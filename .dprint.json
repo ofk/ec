@@ -1,0 +1,27 @@
+{
+  "lineWidth": 104,
+  "indentWidth": 2,
+  "includes": ["**/*.{md,json,yaml,yml,toml,css}"],
+  "excludes": [
+    "**/node_modules",
+    "**/local-only",
+    "**/.astro",
+    "**/dist",
+    "**/generated",
+    "**/reports",
+    "**/test-results",
+    "**/playwright-report",
+    "pnpm-lock.yaml",
+    "AGENTS.md",
+    "design/[0-9]*.md",
+    "design/START-CODEX.md",
+    "reference-data/raw"
+  ],
+  "plugins": [
+    "./node_modules/@dprint/json/plugin.wasm",
+    "./node_modules/@dprint/markdown/plugin.wasm",
+    "./node_modules/@dprint/toml/plugin.wasm",
+    "./node_modules/dprint-plugin-malva/plugin.wasm",
+    "./node_modules/dprint-plugin-yaml/plugin.wasm"
+  ]
+}
