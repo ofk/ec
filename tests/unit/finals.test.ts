@@ -30,7 +30,8 @@ test("four skills are required and neither threshold alone is enough", () => {
     scoreFinal(exam, { ...good, reading: [5, 5, 5, 5, 5], speaking: [3, 3, 3, 3, 2] }),
   ).toMatchObject({ total: 84, pass: false });
   for (const altered of [
-    { ...good, version: 2 },
+    { ...good, version: good.version + 1 },
+    { ...good, version: 1 },
     { ...good, extra: 5 },
     { ...good, speaking: [0, 0, 0, 0, 6] },
     { ...good, reading: [5, 5, 5, 0, 1] },
@@ -38,6 +39,45 @@ test("four skills are required and neither threshold alone is enough", () => {
     expect(() => scoreFinal(exam, altered)).toThrow();
   expect(() => scoreFinal({ ...exam, guide: "変更" }, good)).toThrow();
   expect(finalExam.safeParse({ ...exam, skillMinimum: 59 }).success).toBe(false);
+});
+test("the first level exam recombines familiar words without copying practice sentences", () => {
+  const material = all("data/lessons")
+    .filter((l) => l.id.startsWith("L00-"))
+    .map((l) => lesson.parse(l));
+  const forms = new Set(
+    material.flatMap((l) => l.words.flatMap((w) => w.forms.map((f) => f.toLowerCase()))),
+  );
+  const sentences = (s: string) =>
+    s
+      .split(/[.!?\n]/)
+      .map((part) =>
+        part
+          .replace(/^[ABC]　/u, "")
+          .toLowerCase()
+          .match(/[a-z']+/g)
+          ?.join(" "),
+      )
+      .filter((part): part is string => Boolean(part));
+  const practice = new Set(
+    material.flatMap((l) =>
+      [...l.sentences.map((s) => s.en), ...l.activities.map((a) => a.answer)].flatMap(sentences),
+    ),
+  );
+  const prompts = [exam.reading.passage, exam.listening.passage].flatMap(sentences);
+  expect(prompts.filter((s) => practice.has(s))).toEqual([]);
+  expect(prompts.flatMap((s) => s.split(" ")).filter((word) => !forms.has(word))).toEqual([
+    "max",
+    "sue",
+    "jo",
+    "tom",
+    "lisa",
+  ]);
+  expect(exam.listening.units).toContain("L00-U07");
+  expect(exams[2].listening.units).toContain("L02-U11");
+  for (const f of [exam, exams[2]]) {
+    expect(f.version).toBeGreaterThanOrEqual(2);
+    expect(examKit(f).paper).toContain("カナ");
+  }
 });
 test("each level exam covers current goals and enforces scope, permissions and separation", () => {
   const course = outline.parse(read("data/curriculum/outline.json"));

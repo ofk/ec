@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "final-L00",
   "levelRef": "L00",
-  "version": 1,
+  "version": 2,
   "rightsRef": "author",
   "objectiveRefs": [
     "L00-goal-1",
@@ -15,17 +15,18 @@
   "minimum": 80,
   "skillMinimum": 60,
   "title": "交流会の受付を引き継ぐ",
-  "guide": "実際の個人情報は使いません。読解の名札は Jo、Max、Sue の三人分。音声は別の来場者についての連絡です。名札の読み方は Jo（ジョー）、Max（マックス）、Sue（スー）です。",
+  "guide": "実際の個人情報は使いません。読解の名札は Jo、Max、Sue の三人分。音声は別の来場者についての連絡です。名札の読み方は Jo（ジョー）、Max（マックス）、Sue（スー）です。 聞いた名前は、誰かを区別できるようにカナで書いてもかまいません。",
   "reading": {
     "units": [
       "L00-U01",
+      "L00-U03",
       "L00-U05",
       "L00-U08",
       "L00-U09",
       "L00-U11",
       "L00-U12"
     ],
-    "passage": "A　Hello, Max. Check the new list.\nB　Hi, Sue! Open the bag.\nC　Hello, Jo. A pen and two books.",
+    "passage": "A　Hello, Max. Check the two lists.\nB　Hi, Sue! Open the new bag.\nC　Hello, Jo. A pencil and three books.",
     "items": [
       [
         "Jo の名札と組にするカードはどれですか。",
@@ -36,28 +37,30 @@
         "スー。Hi の後に Sue がある。"
       ],
       [
-        "一覧を確かめるのは誰で、どの一覧ですか。",
-        "マックス。新しい一覧を指定している。"
+        "一覧を確かめるのは誰ですか。いくつの一覧を確かめますか。",
+        "マックスが二つの一覧を確認する。two は lists の数。"
       ],
       [
-        "袋にはどんな操作をしますか。",
-        "開く。Open の指示がある。"
+        "どの袋に、どんな操作をしますか。",
+        "新しい袋を開く。new が目印。"
       ],
       [
         "C の人の持ち物を数と種類の両方で答えます。",
-        "ペン一本と本二冊。a と two がそれぞれの個数。"
+        "鉛筆一本と本三冊。a と three の指す物を区別する。"
       ]
     ]
   },
   "listening": {
     "units": [
       "L00-U01",
-      "L00-U05",
+      "L00-U06",
       "L00-U07",
+      "L00-U09",
       "L00-U10",
-      "L00-U11"
+      "L00-U11",
+      "L00-U12"
     ],
-    "passage": "Hello, Tom. Open the new file. Send it. We get the file. We call Lisa.",
+    "passage": "Hello, Tom. Check the new file. Send it now. We call Lisa on Friday.",
     "items": [
       [
         "最初に使われた挨拶の言葉は何ですか。",
@@ -68,22 +71,22 @@
         "トム。名前の綴りは問わない。"
       ],
       [
-        "その相手が最初に行う操作と対象を答えます。",
-        "新しいファイルを開く。new の情報も必要。"
+        "その相手は最初に、どんな物に何をしますか。物の特徴も答えてください。",
+        "新しいファイルを確認する。new の情報も必要。"
       ],
       [
-        "送るのは呼び掛けた側と呼び掛けられた側のどちらですか。",
-        "呼び掛けられたトム。送る指示の後に話者側の受領が続く。"
+        "送るのは誰で、いつ送るように言われますか。",
+        "トム。今すぐ送る。it は直前のファイルを指す。"
       ],
       [
-        "最後に誰が誰に電話をしますか。",
-        "話者側がリサに電話する。We が主語。"
+        "最後に誰が誰に、何曜日に電話をしますか。",
+        "話者側がリサに金曜日に電話する。We の指す側と曜日の両方を確認する。"
       ]
     ],
     "audio": {
       "id": "final-L00-audio-1",
       "rightsRef": "formant",
-      "sha256": "8b49926ef948e41313f674981b70a4ea49b69d52acaafa6a07997689d0d4d1ef",
+      "sha256": "bd6c9832438995c01cab1f2ede42f53f6e2d5ce42fbc1a6393c57fb6b77ae3f0",
       "voice": "meSpeak 2.0.2 en-us",
       "variant": "米語",
       "method": "TTS"
