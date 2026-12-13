@@ -1,0 +1,34 @@
+{
+  "id": "verified-L01-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U02.column",
+  "contentHash": "6ea1ffc42d5572ab0cf9b6179cc189b6e2d67e86b4215c368c6850558f54399d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節。取得した本文表示の行 7〜129 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "主語形・目的語形の表、help の対象が me になる例と、姿を見せずに名乗る it の節の例を照らした。同じ形で役割が異なる対照に使える。"
+    },
+    {
+      "sourceRef": "basicLink",
+      "locator": "名詞と形容詞を許す動詞、形容詞だけを許す用法。取得した本文表示の行 7〜42 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "公式の Link verbs の一覧と例で be の後ろの名詞と形容詞を確認。名乗りの代名詞の根拠は Personal pronouns 側に分けている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "名乗りの me と助けてもらう人を示す me、状態を示す ready の対照を維持する。語形と機能の関係は確認できるが、時代や文体による格の選択まで決める説明には広げていない。 本文・配点等の継承元は scope-L01-U02.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。名乗りの me と助けを受ける me を動詞の直後というだけで分類しない。ready も並べた検査に、今回読んだ解説の三種類の補語がつながる。文体差や歴史への留保も同じで、basicPron と basicLink の既存の根拠と95点を維持する。 旧審査 contexts-L01-U02.column の判断と指摘を継承。名乗りに使う me と助けを受ける me を比べ、動詞の直後という理由では ready の役割も説明できないと示す。追加した tell me の相手と、主語について述べる feels too long も役割の見分けに役立つ。文体差と成立史を留保した本文・前提は旧 hear 版と同一。既存の資料照合を継承し、同じ配点が妥当と判断した。"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "verified-L01-U09",
+  "schemaVersion": 1,
+  "entityId": "L01-U09",
+  "contentHash": "07d2220e148a829a91d2560d794245591b1c0d7fb7cf76ff7ad843aba23f541d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions。取得した本文表示の行 7〜166 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Yes/No questions と be の表で Are you の語順、所持の have で Do you have を使う一般的な形を確認。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time。取得した本文表示の行 8〜108 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "現在の一般動詞では三人称単数とそれ以外で does と do を選び、二人称で Do you を使う例を確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U09 の照合記録「NGSL 1.2 の原CSVで全18語の見出しと順位を照合。lead 241、cost 252、head 259 等、語義別に順位付けしていない。 変更のない箇所は旧審査 hear-L01-U09 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。do 21、you 10、yes 228、free 395。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U09 の照合記録「変更のない箇所は旧審査 hear-L01-U09 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。簡単な語句で質問と回答を交替する支援付きのやり取りに合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U09 の照合記録「変更のない箇所は旧審査 hear-L01-U09 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。小中の文構造対照で be・do による疑問文を確認。質問と返答の符号は筆記で扱う。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。7場面21例で Does this hall lead と This path leads、Do you understand と Jo understands の呼応を確認。Do you? は理由を理解しているかを前の文から補える。",
+  "translation": "旧審査の記録。cost less は学生料金の比較、spend much on books は使う金額と使い道、head と face は顔の見え方と頭の位置を訳し分けた。until の終点と one が指す本も明確。",
+  "scope": "相手の都合を be で、所持を do で尋ねて応答者の I に替える仕事は変わらない。所持の別形も許容される範囲を保つ。 本文・配点等の継承元は scope-L01-U09。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。小学校解説の支援付きの質問応答と中学校解説の対照表で be や do から始まる疑問文を確認。両形式と短答のやり取り、筆記の符号は不変。原CSVの do 21、lead 241 等と新旧指紋を再照合。 旧審査 contexts-L01-U09 の判断と指摘を継承。道案内、理由の確認や用紙の受け渡しに be と do で問い掛ける形があり、短い応答を扱う既習例を生かす。比較対象を示す than には用法の補足がある。",
+  "audio": "旧審査の記録。米語の見出しと導入例の音声原稿を照合。導く意味の lead は /lid/、understand は第3、idea は第2音節に主強勢。実聴なしで単語単独の lead の読みは別途確認が必要。",
+  "assessment": "旧審査の記録。18語の3種の解答例で学生券から部屋代、写真から帽子へと問いを移す。各試験は be と do の両方、疑問符、口頭での確認を求める指示を維持。"
+}

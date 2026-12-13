@@ -1,0 +1,45 @@
+{
+  "id": "verified-L01-U08",
+  "schemaVersion": 1,
+  "entityId": "L01-U08",
+  "contentHash": "1c73f4c7f4a32aa201626f8e1cd1da016dfd41f02cfe751bf4a9cdb2818d7e5c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions。取得した本文表示の行 7〜166 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "現在形の否定の表で be の直後に not が続く型、所持の have で do を用いる型と別形を照合。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time。取得した本文表示の行 8〜108 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Present simple negatives 節で三人称単数の doesn’t とその他の don’t、後続する動詞の原形を確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U08 の照合記録「NGSL 1.2 の原CSVで build 221、increase 230、program 240 を含む全19見出しの順位が一致。順位の対象は語義ではなく見出し。 変更のない箇所は旧審査 hear-L01-U08 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。not 14、have 8、available 459、no 60。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U08 の照合記録「変更のない箇所は旧審査 hear-L01-U08 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。身の回りの物の貸借を想定し、依頼への応答と短い説明を組み合わせている。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U08 の照合記録「変更のない箇所は旧審査 hear-L01-U08 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。否定平叙文について be の後の not と do の補助を比べられる。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。8場面24例で hold ... against ... の物と接触先、offers と services の語尾の s の役割を確認。I don't. は前の believe the test result を受け、文末の though は肯定に留保を添える。",
+  "translation": "旧審査の記録。an hour away を移動所要時間、a second shelf を追加の棚、without them を数字がなければと訳し分け、語注の one の指示先も店・棚の文脈に対応。",
+  "scope": "鍵の所持と貸出可否の否定を別形式で表す例は両資料に整合。所持の have の別形式を一律に誤りとしないので判定を維持。 本文・配点等の継承元は scope-L01-U08。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。小学校解説の短い指示への応答と中学校解説の対照表の否定文を照合。be と have の否定を使い分ける試験も、原CSVに照らした not 14、have 8、close 239 等も同じ。指紋差が確認状態に限られる。 旧審査 contexts-L01-U08 の判断と指摘を継承。店の閉店時刻、夜間の売上や結果の確認で、主語が異なる否定文と肯定文を行き来する。短い応答を前後の発話に結びつけられる。",
+  "audio": "旧審査の記録。米語IPAと音節・強勢、19語と導入例の合成原稿を確認。動詞 close は語末 /z/、動詞 increase は第2に主強勢。実聴なしで同綴の別の読みとの音の判別は未確認。",
+  "assessment": "旧審査の記録。19語の想起・再訪・転移で主語・物・状況を変更。It doesn't close と People don't believe などで否定を組み立てられ、各試験の be と have の対比・完全形と短縮形の指示を保持。"
+}

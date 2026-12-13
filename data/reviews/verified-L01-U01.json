@@ -1,0 +1,51 @@
+{
+  "id": "verified-L01-U01",
+  "schemaVersion": 1,
+  "entityId": "L01-U01",
+  "contentHash": "994219b8231748b25d7bcc623b23966dfa1d719fbb30d5166df3848c09db0e2a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "冒頭と Common ergative verbs（start, stop）。取得した本文表示の行 7〜45 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "原典の交替動詞の一覧に start と stop があり、試合を始める側を主語にした文と試合自体を主語にした文を照合。表示7〜45行の指紋が一致した。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "主語と動詞を軸に付加情報を含める表、および目的語のない型を確認。Where? のような聞き返しを完全な節とする根拠には使わない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "reference-data/raw/NGSL_1.2_stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L01-U01 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank を追加十五語すべて照合。find 81、over 82、should 89、such 100 は見出し単位で、機器の場面での頻度は不明。 変更のない箇所は旧審査 lexical-L01-U01 から継承。旧版の記録「原CSVを今回照合。既存 start 136、stop 347、fan 1306、motor 2410 に加え、after 84、day 85、where 86、back 94、here 98、every 180、hour 247 を確認。見出しの順位と各語義の必要性を区別している。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "小学校学習指導要領解説 外国語活動・外国語編、PDF 102頁、文構造 a 主語＋動詞",
+      "check": "旧審査 contexts-L01-U01 の照合記録「変更のない箇所は旧審査 lexical-L01-U01 から継承。旧版の記録「今回原文で、副詞句や前置詞句を伴うときにも主語と動詞を捉える指導を確認。追加した worked.duration が時間を示す部分を切り分け、fans が複数であることと動詞形を結び付ける。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "中学校学習指導要領解説 外国語編、PDF 139頁、文・文構造の対照表",
+      "check": "旧審査 contexts-L01-U01 の照合記録「変更のない箇所は旧審査 lexical-L01-U01 から継承。旧版の記録「今回原文から小学校段階の単文・肯定平叙文・主語＋動詞を照合。練習の軸は引き続き機器とその変化。新たな時間・場所の表現を扱っても独立した節が一つの例を維持する。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "such as の一部を単独の限定詞として覚えさせると、例示と程度の強調の違いが不明瞭になる。",
+      "resolution": "such a busy day、such a big city、such a small tool の三例に改め、語義・語注・解説と試験範囲にも反映した版を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。Most fans run と The light on the right means stop で数に合わせて動詞を選び、修飾語に引きずられない。may stop と should check は可能性と勧めを分けている。such a busy day など三例で限定詞の用法を確認した。",
+  "translation": "旧審査の記録。over two fans は台数なので三台以上、over an hour は連続量なので一時間を超えるとする違いが正確。否定の any と even の焦点の訳も場面ごとに確認した。",
+  "scope": "送風機が止まることを台数とともに記録する課題は、変化する物を主語とする型に合う。場所や頻度を添えても、操作した人の報告や疑問文の自作を採点に加えないという旧判断を維持する。 本文・配点等の継承元は scope-L01-U01。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。小学校解説PDF102頁で前置詞句などが加わる場合の主語と動詞の捉え方、中学校解説139頁で小学校の単文の型を照合。送風機の台数で動詞形を決め、時間を添える課題に合う。原表で fan 1306位、stop 347位も確認。指紋の変更は書誌のみで、旧審査で直した such の三例や試験範囲は不変。 旧審査 contexts-L01-U01 の判断と指摘を継承。旧 lexical 版と指紋を照合。送風機の作動時間や点検に広げた六場面で、導入時の各語注、想起・再訪・転移の十八解答と目標参照を確認。How much は量を尋ねるひとまとまりで提示しており、疑問文の組み立ては試験の要求にしない。",
+  "audio": "旧審査の記録。追加十五語と六例の米語TTS原稿を確認。most の語末 /st/ と should の /ʃʊd/、over、any、even の二音節と第一強勢がIPAに合う。実聴はしていない。",
+  "assessment": "旧審査の記録。四技能で動作と装置の台数を保ち、新作の時間や場所に割り振る点数も変わらない。追加語義は候補であり、肯定単文の条件から外れる否定や疑問の産出を得点条件にできない。"
+}

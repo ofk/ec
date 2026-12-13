@@ -132,6 +132,22 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/basicClause.json":
+    "c664098b599e8524e6bd87eb6db9ca82fc941d2e467724dc2ea0bc85e08c168e",
+  "data/sources/basicDef.json": "45694b1ebbd554809d3b56e4ea0bb07536bc1948555f583a6104ccd4eb16b0bf",
+  "data/sources/basicDouble.json":
+    "fc42e24c51263c59bc8243e0d70c33299bbee8690a8e405659a60ec14cd0bd51",
+  "data/sources/basicErg.json": "4cb9e6094fa3c9674adc8ac2ce9bbab0df37e3c134bd697433f8a90cbc9185d6",
+  "data/sources/basicLink.json": "7fbfb64fa5d0c873b51177d778c2cf7d5636902f2d038b1eb842fc3a9ce571b8",
+  "data/sources/basicNeg.json": "3587ba73a002d9d424f9d5ff7d28c5efaf194c8a652323cae5842e1b6ffe25f4",
+  "data/sources/basicPlace.json":
+    "ecc74c68de0fd8033683181bd121e1d5d1135daa06dfa6b0ee853d04a0137fb9",
+  "data/sources/basicPresent.json":
+    "b9b9a30f8b1f5a419c6a5dd145efa2c905b96ef38846ee849bbc9e92c0f9e509",
+  "data/sources/basicPron.json": "256c782c1bc73ef4c822fe19eab70d6f55b372c1f2459c326fc8748fef0859b9",
+  "data/sources/basicThere.json":
+    "b27f6e757b0c3f69f8a430df7df3d86a53a82ab6129a42d551955953c2fbffc3",
+  "data/sources/basicThis.json": "3630ab64795830d7343b40e813283bc10f6e66ac95ea4dd40525af983ed65af1",
   "data/sources/cgAdv1.json": "38297741556fab2e49bf27bc4ef89bd87142f1c479f79a6e91c458fb2d5bae3d",
   "data/sources/cgAdv2.json": "3728011f7a3b2b419e8165faca73c792effa8065c70de9928c5127c20afafd1f",
   "data/sources/cgAdv3.json": "a783a21ae6d5ba327fd070fe3d70657b6e8d7d3a21697cf3de1a86743836ea4a",

@@ -1,0 +1,34 @@
+{
+  "id": "verified-L01-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U05.column",
+  "contentHash": "69ea1ffb02955115a341bb72cae90cc955b236fcf97360e22705634084bc4e01",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance。取得した本文表示の行 8〜45 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "場所には前置詞句のほか副詞も使えるという説明と here の実例があり、特定の前置詞だけを要求するという説明への反例になる。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "put と物と場所を組み合わせる実例を読み直した。止まる場合との削除比較そのものは本章が設けた検査である。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 17,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "put と stop から場所を表す部分を除く検査と、here に置き換える検査は別の仮説を試している。会話上の必要性や統語理論の分類まで実例一つで決めず、旧審査の留保を保つ。 本文・配点等の継承元は scope-L01-U05.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。置き先を消して put と stop を比べ、here に替えても成立することを確かめる。今回確認した前置詞の項目から特定の前置詞が必須だとは導かない。basicPlace と basicClause の旧照合と教材独自の削除検査の区別もそのままで、96点を維持する。 旧審査 contexts-L01-U05.column の判断と指摘を継承。棚の上という語句を put と stop から削る比較で、置き先が結果を決めるという仕組みを説明できる。here への置換が、特定の前置詞が必要という説への反例になる。鍵の場所が会話で必要な場合との区別は、新しい収納例でも保たれる。旧 hear 版の本文と前提は同一。実例の出典照合を継承し、削除の比較は教材独自とみて従来の配点を維持した。"
+}

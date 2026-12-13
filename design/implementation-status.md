@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## 節と語順の基本を扱う14章の照合（2026-12-13）
+
+L03の書誌は `da8b6d5`。British Council の11資料を照合。該当行の演習リンクを外し、他のリンクは表示文字に戻し、各行の両端と空行を除きNFCとLFで11点とも旧指紋を再現。basicThere と basicLink は同じ公式記事のコメントページ上部も使った。L00-U07・U12とL01全12章、各コラムの計28件を、担当した語彙の著者とは別のAIが再確認。書誌確認は37/86。 `mise run gate` は53件合格（`generated/ref1Gate.log`）。
+
 ## L03 比較・数量・時制等の根拠（2026-12-13）
 
 最初の挨拶の更新は `305bde5`。Cambridge の文法解説12点を該当節で照合し、本文抜粋の指紋を再現。副詞の比較は[確認できた同記事のURL](https://dictionary.cambridge.org/grammar/british-grammar/comparison-adverbs-worse-more-easily)を記録。L03-U01〜U08とU09〜U12を異なる独立AIが担当し、著者との重複なしに12章と12コラムの主張と限界を再確認。過去版の審査は保持し、旧指紋を新承認には使っていない。確認済み26/86。 `mise run gate` は53件合格（`generated/ref3Gate.log`）。

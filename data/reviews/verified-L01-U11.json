@@ -1,0 +1,50 @@
+{
+  "id": "verified-L01-U11",
+  "schemaVersion": 1,
+  "entityId": "L01-U11",
+  "contentHash": "dcd4ae73a846477fdbbe6afc9cfeb18c8a15cc77d51612070185a075689a8f6e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThere",
+      "locator": "Grammar explanation, Affirmative。取得した本文表示の行 20〜39 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "公式ページの検索取得本文の Affirmative で単数・複数名詞の存在文を照合。非空行の旧指紋も再現。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Clause structure で、他の主語を置かない場合に there を用いる会議の人数の例を確認。"
+    },
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance。取得した本文表示の行 8〜45 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "場所を表す前置詞句と、here や there などの副詞を列挙。備品のある部屋を添える表現と合う。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U11 の照合記録「NGSL 1.2 原CSVの全19見出しに一致。least 281、within 285、local 300 等。at least のまとまり自体に頻度順位は付けていない。 変更のない箇所は旧審査 hear-L01-U11 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。there 40、some 53、chair 1060、room 254。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U11 の照合記録「変更のない箇所は旧審査 hear-L01-U11 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。聞いて身近な物の基本的表現を理解する目標を、備品の種類と数で実現。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U11 の照合記録「変更のない箇所は旧審査 hear-L01-U11 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。中学校の There ＋ be 動詞の型を、単複の異なる名詞で扱う。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。7場面21例で at least two parents と at least one ticket の数、There are two views. Consider both. の both の指示先、複数形 parties を確認。",
+  "translation": "旧審査の記録。at least ten は十歳を含む下限、within an hour は一時間以内と、時間や年齢の幅が伝わる。there は存在を示す文頭、here は場所という語注も正確。",
+  "scope": "椅子の数で is と are を選び、部屋も指定する設問に整合。個別に列挙する場合の口語と、ひとまとまりの複数形を教える場合は区別される。 本文・配点等の継承元は scope-L01-U11。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。中学校解説の There ＋ be 動詞と、小学校解説の身近な事柄を聞き取る目標に照合。残席や備品の単複、数が確定しない場合の評価は同じ。原CSVの there 40、room 254、least 281 等と正規化後の指紋を確認。 旧審査 contexts-L01-U11 の判断と指摘を継承。保護者の人数、空き室や残った座席、意見の数から行事の存在を伝える場面へ広げ、there is と there are の単複が見える。",
+  "audio": "旧審査の記録。米語の語と例の原稿、IPA、音節数と強勢を照合。often は /t/ を発音しない形、actually は4音節の形、within は第2に主強勢。実聴なし。",
+  "assessment": "旧審査の記録。全19語を想起・再訪・転移と各試験の候補に照合。料金を部屋から机に移す等の応用があり、some と数詞を使って数を特定できるか問う元の条件を保持。"
+}

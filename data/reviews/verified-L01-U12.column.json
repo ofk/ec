@@ -1,0 +1,34 @@
+{
+  "id": "verified-L01-U12.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U12.column",
+  "contentHash": "5c320c9057dd9b78d1acf8b9ee3f36395fdda8b8efe27c7cf539243c882dd5f6",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThis",
+      "locator": "this and these、that and those、With nouns。取得した本文表示の行 7〜57 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "人の紹介と電話での名乗りに this を使える例、名詞とともに用いる説明を確認。物理的な近さを絶対条件にできない。"
+    },
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節。取得した本文表示の行 7〜129 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "電話や戸口など姿が見えない相手に it で名乗る例を確認。指さしによる理解の速さを測定したものではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ道具を指す際も this と it の名詞との組み合わせが異なる。電話の反例や二本を再対比する場合を残し、距離や出現順だけで決めていない。 本文・配点等の継承元は scope-L01-U12.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。二本の道具と電話の名乗りを使い、距離や登場順だけでは this と it を決められないことを示す。実物提示の目標は確認したが、視線の実験的裏付けを追加してはいない。代名詞の照合は旧審査によるため95点を維持。 旧審査 contexts-L01-U12.column の判断と指摘を継承。同じ形の道具を示す前後で it の指示対象の絞り方を比較し、this の名詞との結び付き、電話の例、再対比で距離説や登場順の固定説を吟味。実験による時間測定とは区別し、追加例の this key と it にもつながる。指示語と人称代名詞の2資料は旧審査の照合結果を引き継ぎ、従来の評価を維持。"
+}

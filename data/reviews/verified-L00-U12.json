@@ -1,0 +1,41 @@
+{
+  "id": "verified-L00-U12",
+  "schemaVersion": 1,
+  "entityId": "L00-U12",
+  "contentHash": "aee4538de7481a4226c431145122eba37c806c5084eb935236f023ce5e8bd091",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 hear-L00-U12 の照合記録「前版 codex-daily の照合を継承。付録の挨拶、簡単な指示と応答を確認。役の交替、希望の確認、手渡しと道案内を追加した後も、発話の相手を明示できる。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 hear-L00-U12 の照合記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。check 580、list 523、only 74、look 75、want 76、give 77、first 78、way 80。順位は個別の語義の頻度を表さない。」"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "原文の主語を明示する例に続き、指示や依頼で主語を発音しない型を確認。check や open の選択と操作順は教材の場面による。該当区間の指紋を再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "追加の日本語で「係に渡す」と読めるため、受け手の誤認につながった。",
+      "resolution": "想起・再訪・転移の三つで、係の人に指示することと渡す相手の名前を分けて明記した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 phrases-L00-U12（codex-daily）の出典照合・審査を継承。指示の Check と報告の We check、呼び掛けと名乗りに加え、First で順、only で見る対象を限定。Give it to … と the way to … は人と目的地をそれぞれ続ける。 今回の聴解追加を照合。二つの命令文それぞれで、操作と名詞句の関係を明示している。",
+  "translation": "旧審査の記録。欲しい人と渡す係を区別。再訪では袋がミアへ、図書館での転移ではカードを見た後に地図がケンへ渡る。it の指示対象が訳と対応する。 今回の聴解追加を照合。点検の対象は袋、開く物は新しい一覧。操作の順と対象が訳でも保たれる。",
+  "scope": "We で点検する人を示す報告と、相手が処理する二つの指示を聞き分ける。原典の命令文の扱いと整合し、係を呼び、点検と受け渡しの順を確かめる既存課題を維持できる。 本文・配点等の継承元は scope-L00-U12。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説付録3の挨拶、簡単な指示と応答を、呼びかけから点検・手渡しへ進む活動と再照合。係と受取人を分けた修正や転移の操作順は不変。原CSVでは check 580、list 523、only 74 等、章と試験は再計算した指紋で確認した。 旧審査 hear-L00-U12 の判断と指摘を継承。既存の名乗りと別れのやり取りを保持。新しい三つの練習では相手の希望を聞き、別人に指示し、場所への道を示すまでを練習する。 今回の聴解追加を照合。check と open の組合せを変え、すぐ前の物と別の物には名称を使う。",
+  "audio": "旧審査の記録。前版の所見。「s5 で相手と自分の名前の順を維持。追加の First の /st/、look の /k/、give の /v/、移動先を導く to と結び付く名詞を原稿で確認。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 16件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s2 の We と、s4 の Check で始まる依頼を照合。転移では後ろの Open に list が続く。",
+  "assessment": "旧審査の記録。本を開いて確認する筆記と順番を訂正する発話に対し、追加課題では初めに道を教える場合だけ first の位置を移す。段階試験に必要な応答も残っている。 今回の聴解追加を照合。指示を聞き、新人が最初の操作を一覧に適用しないよう順番と操作を正せる。通常とは動作の順が異なる。"
+}

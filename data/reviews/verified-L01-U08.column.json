@@ -1,0 +1,34 @@
+{
+  "id": "verified-L01-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U08.column",
+  "contentHash": "ab8e449c8bb368be5b965048680a2e1f0366a52c9e148289838ab2017de3ecda",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions。取得した本文表示の行 7〜166 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "work の肯定・否定の対応、be の否定、所持の have が直接先行する疑問にも触れる節を確認。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time。取得した本文表示の行 8〜108 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "三人称単数で疑問文を作る does の後に原形が来る実例と、否定文での同じ形の組み合わせを照合。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "does not have から take に広げて予測する仕組みは元の例に適合。be の反例を扱い、現代の用例のみで語順の歴史を断定していない。 本文・配点等の継承元は scope-L01-U08.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。has と does not have における一致、be を反例にした検査は今回の対照表で確認した範囲と整合。助動詞を使う仕組みの資料照合は従来の British Council の審査から継承し、履修範囲から歴史的理由を断定しておらず94点を維持。 旧審査 contexts-L01-U08.column の判断と指摘を継承。has が have になる問いから、時制と一致を does に担わせる仮説を take に広げて検査。be の反例と所持の have の別形式、歴史は決められないという限界があり、doesn't happen の追加例にもつながる。変更のない British Council 2資料の照合は旧審査を継承し、例から分析へ進む従来の採点根拠は維持可能。"
+}

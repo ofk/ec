@@ -1,0 +1,29 @@
+{
+  "id": "verified-L01-U04.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U04.column",
+  "contentHash": "f53c0f54aa9b879988f955611a531cb74d1d8a8f6bc59f910c38daff75b55d83",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDouble",
+      "locator": "冒頭の二重目的語表と to/for の対照表。取得した本文表示の行 7〜40 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "送付先に to、料理を作る相手には for を使う対照が原典にあり、三動詞は to の表に載る。配送の成功率や使用頻度に関する資料ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "同じ並びでも send なら発送後の紛失を想定でき、所有が成立したと断定できない。原典の to と for の例と、この教材独自の検討を切り分けており、旧採点の範囲を保つ。 本文・配点等の継承元は scope-L01-U04.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。中学校の対照表は語順を確かめる根拠になる。発送後に物が紛失する例から、型だけでは受取完了を保証できないことを考える部分は教材独自の推論として残る。to と for に関する basicDouble の旧照合と区別でき、92点の根拠は不変。 旧審査 contexts-L01-U04.column の判断と指摘を継承。写真を送る、映画の一部を見せる、返事を求める例で共通の語順が見える。発送後に紛失しても送った事実は残るという反例は、型だけで所有の成立まで主張できない理由を示す。to と for の対応は文法資料に基づき、未着は思考実験と区別した。旧 hear 版の本文と前提、出典の範囲は不変で、資料照合と配点を継承した。"
+}
