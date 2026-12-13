@@ -1,0 +1,41 @@
+{
+  "id": "scope-L04-U12",
+  "schemaVersion": 1,
+  "entityId": "L04-U12",
+  "contentHash": "ea22fa5f7ba761d50fded7b272447778588235789f58aff28fb9fab20e57a84e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicArg",
+      "locator": "Toulmin Argument の三要素と関連図",
+      "check": "旧審査 contexts-L04-U12 の照合記録「変更のない箇所は旧審査 hear-L04-U12 から継承。旧版の記録「前版 codex-daily の照合を継承。Purdue の議論モデルで主張、根拠、両者をつなぐ前提を区別し、前提が暗黙にもなり得ることを照合。図書配達は教材上の設定。」」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U12 の照合記録「NGSL 1.2 の原CSVで69見出しを照合。pour 2135、evaluate 2139、ratio 2160、autumn 2792、rose 2798 など。 変更のない箇所は旧審査 hear-L04-U12 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を照合。change 113、reason 256、service 223。語義別の順位としては扱わない。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.140 社会的な話題での活動",
+      "check": "旧審査 contexts-L04-U12 の照合記録「変更のない箇所は旧審査 hear-L04-U12 から継承。旧版の記録「前版 codex-daily の照合を継承。社会的話題に関する要点を読む・聞く、資料に基づき意見と理由を交わす・発表する・書く活動が確認できた。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "大型車の総費用と追加費用の違いが不明瞭で、学校対応の説明も路線変更となっていた。",
+      "resolution": "変更時に追加60ドルと明記し、増車の90ドルと比べる版を確認。学校対応もバスの大きさや台数の変更に揃った。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。配達や運行に関する記述から、We could や I think we should で提案を作れる。比率の順序を the ratio of A to B、拡張の変化を initially と gradually で示す例が明確。",
+  "translation": "旧審査の記録。二つの水路の汚染の兆候、同じ高さの台、賛否を判断する意見を訳し分けている。累積作文は希望45人と定員30人の不足15人、大型車定員50人、追加費用60ドルと90ドルに整合。",
+  "scope": "書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。中学校解説の社会的話題の要点と理由を伴う発表・筆記、原CSVの evaluate 2139位を確認。中学1665見出しから小学校既出61を引いた1604語も再現し、バスの累積作文と別資料での提案を評価する範囲を維持する。 旧審査 contexts-L04-U12 の判断と指摘を継承。L02の demand、L03の survey と museum、L04の capacity、passenger、evaluate の導入を確認。増補を含めて中学校段階の小文字化した1665見出しから小学校既出61件を除き、新規1604件で junior-023 と対応。",
+  "audio": "旧審査の記録。米語IPAと26導入例を照合。evaluate は4音節の第2、ratio は3音節の第1、傷を指す wound は /wund/。同綴語の実際の発音は実聴していない。",
+  "assessment": "旧審査の記録。26場面78問、需給と追加費用からバスを提案し効果の評価も書く累積課題、図書館の席数を使う発表の範囲を確認。別の資料で理由のある代案を認め、一問から全語の習得を推定しない。"
+}

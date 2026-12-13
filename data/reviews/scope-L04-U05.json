@@ -1,0 +1,46 @@
+{
+  "id": "scope-L04-U05",
+  "schemaVersion": 1,
+  "entityId": "L04-U05",
+  "contentHash": "e7b57af09dd496821772e85148b1cb29da8741772ddbeb30b0714fdb4c09aa03",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U05 の照合記録「NGSL 1.2 原CSVで constant 1668、instruction 1672、via 1734、throat 2504、stomach 2637、cough 2774 等、70見出しと順位がすべて一致。 変更のない箇所は旧審査 hear-L04-U05 から継承。旧版の記録「ローカル原表の見出し順位を確認。how 93、learn 261、teach 539。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "旧審査 contexts-L04-U05 の照合記録「変更のない箇所は旧審査 hear-L04-U05 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L04-U05 の照合記録「変更のない箇所は旧審査 hear-L04-U05 から継承。旧版の記録「中学の to 不定詞、疑問詞と不定詞、二重目的語、形式主語の構文。プールの読解で方法と目的を分け、編み物の作文で希望、教わる相手、難易度を言い分ける。」」"
+    },
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Verbs with to-infinitives から Adjectives with to-infinitives の for と of の対比まで",
+      "check": "旧審査 contexts-L04-U05 の照合記録「変更のない箇所は旧審査 hear-L04-U05 から継承。旧版の記録「British Council の動詞一覧の want、目的と why の対応、および hard 等での for の記述を確認。本文表示7〜153行で SHA-256 一致。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "properly の説明が不自然で、どの動作を修飾するか特定しにくかった。",
+      "resolution": "導入例の use にかかりプリンターを正しく使うことを示すと明示した版を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。23場面69例で learned how to use の方法、came to hear の目的、want to give の希望を識別。too weak to compete や stop to kiss の意味も文脈と合う。",
+  "translation": "旧審査の記録。読解の手掛かりとなる properly の修飾先を修正版で確認。multiple が命令か掲示板か、via が仲介者か経路か、the latter が何を受けるかも訳に反映。",
+  "scope": "書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の身近な基本表現と、中学校本文の to 不定詞、how を伴う型、間接目的語、形式主語の区分を確認。プールで目的と方法を分ける課題と properly の訂正を維持。原CSVの how 93、teach 539 等と両指紋を照合。 旧審査 contexts-L04-U05 の判断と指摘を継承。プリンターの正しい使い方を学ぶ例を、画面の設定やドアを閉める方法に応用。乗客に予約方法を教える場合には実際に予約する側を特定できる。",
+  "audio": "旧審査の記録。米語の見出しと導入例の原稿、IPA、強勢・音節を照合。動詞 reject と protest は第2強勢、significantly は5音節第2。実聴なしで We read folk tales の現在形などは合成音の確認が別途必要。",
+  "assessment": "旧審査の記録。70語を想起・再訪・転移と各試験候補に照合。学ぶ人、教える人、予約する人を変えた産出があり、目的の to、want、learn、teach、人を示す for の試験要件は保持。"
+}

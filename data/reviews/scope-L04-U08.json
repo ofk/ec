@@ -1,0 +1,46 @@
+{
+  "id": "scope-L04-U08",
+  "schemaVersion": 1,
+  "entityId": "L04-U08",
+  "contentHash": "a56425d2e3f72b1be490de6a9659040bf1d1b41d2839cc27d0475a9cd80f55e9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicTime",
+      "locator": "Talking about the future と Making hypotheses",
+      "check": "旧審査 contexts-L04-U08 の照合記録「変更のない箇所は旧審査 hear-L04-U08 から継承。旧版の記録「前版 codex-daily の照合を継承。未来の時と条件で現在形を使い、仮定で過去形を使う区別を照合。意志の will の例外があるため「通常」とするのが妥当。」」"
+    },
+    {
+      "sourceRef": "basicWish",
+      "locator": "Wishes と Hypotheses の現在・未来の用法",
+      "check": "旧審査 contexts-L04-U08 の照合記録「変更のない箇所は旧審査 hear-L04-U08 から継承。旧版の記録「前版 codex-daily の照合を継承。wish の現在の願いと過去形、現在・未来の仮定と would/could、were の用例を確認した。」」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U08 の照合記録「NGSL 1.2 原CSVで observation 1868、excuse 1915、luck 1934 に加え ocean 2671、tent 2722、shore 2737 等、全67語の見出し順位に一致。 変更のない箇所は旧審査 hear-L04-U08 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を照合。would 36、could 66、if 34。語義別の順位としては扱わない。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L04-U08 の照合記録「変更のない箇所は旧審査 hear-L04-U08 から継承。旧版の記録「前版 codex-daily の照合を継承。言語材料の基本的な仮定法で現在の事実と異なる想定を扱う。未来条件の現在形と混同させない。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "deserves a cheer の和訳で、勝者の価値そのものを評価するようなぎこちなさがあった。",
+      "resolution": "歓声を送るのがふさわしいという自然な日本語になった再訪課題を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。20場面60例を確認。If we cannot find ... と If I borrowed one ...、If we had another slide, we could ... で現実的な条件と仮定の差を表現。because と because of の後ろも適切。",
+  "translation": "旧審査の記録。partly because が理由の一部を示すこと、シャツ一枚が合わなかったのか買わなかったのかを区別。勝者に歓声を送るにふさわしいという deserve の訳は修正後に自然。",
+  "scope": "書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。中学校解説の基本的な仮定法の項と対照表を確認。実際の条件と現在の事実を置き換えた仮定をテントの例で区別し、過去完了の仮定は試験範囲外のまま。原CSVの if 34、would 36、could 66 等と正規化指紋を照合。 旧審査 contexts-L04-U08 の判断と指摘を継承。宿泊先やテント、発表資料を巡って今の条件を変えた仮定を考えられる。教育活動のやり取りと集中の例を効果を実証した主張とはしていない。",
+  "audio": "旧審査の記録。米語の見出しと導入文の原稿、IPA、音節数・強勢を照合。名詞 update は第1強勢、名詞 excuse は語末 /s/、breathe は /ð/。実聴なしで同綴語の音の選択は未確認。",
+  "assessment": "旧審査の記録。67語を想起・再訪・転移と試験候補に照合。宿泊費や十分な情報があった場合の計算を仮定して表せる。when、because、実現しうる条件と現在の仮定を区別し、過去完了の仮定を出さない試験指示を保持。"
+}

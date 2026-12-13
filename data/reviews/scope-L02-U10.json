@@ -1,0 +1,46 @@
+{
+  "id": "scope-L02-U10",
+  "schemaVersion": 1,
+  "entityId": "L02-U10",
+  "contentHash": "032f6a534f9a0cd877dbdcbb89f2fd1fc645515514c33839963581134912ae85",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L02-U10 の照合記録「NGSL 1.2 原CSVの見出し順・順位を total 569、lie 582、fight 595 等、全26件で照合。語義に固有の頻度は示していない。 変更のない箇所は旧審査 hear-L02-U10 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。thank 244、please 471、help 133。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語1 話すこと、第2章第10節 英語1、2（1）ウ",
+      "check": "旧審査 contexts-L02-U10 の照合記録「変更のない箇所は旧審査 hear-L02-U10 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。動作付きのやり取りと自己紹介の発表、例を参考にした作文、感謝の慣用句の記載に、名札提示・役割交替と筆記が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語1（3）",
+      "check": "旧審査 contexts-L02-U10 の照合記録「変更のない箇所は旧審査 hear-L02-U10 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。日常的な話題で事実や気持ちを整理してやり取りする目標に対し、同僚に依頼し謝意を伝える。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "dailyRequest",
+      "locator": "Word order、Please with imperatives の検索本文",
+      "check": "旧審査 contexts-L02-U10 の照合記録「変更のない箇所は旧審査 hear-L02-U10 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。文中の please は依頼を強め、しばしば強く発音すること、命令文の掲示では冒頭に置く例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "紙を需要に追加する英語の依頼は不自然で、類似する学校の和訳には地域との比較とも読める曖昧さがあった。",
+      "resolution": "画材の需要を確認する依頼と「よく似た学校がこの地域にあった」の語順に修正した版を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。10場面30例を再点検。art materials の必要量を確認する依頼に変更され、check the total demand for の目的が明確。listen to と pay attention to、upon arriving at と in の形も自然。",
+  "translation": "旧審査の記録。similar school と in this area を分けて訳す修正で類似点と場所の関係が明瞭。足の単複、due today の締め切り、fight food waste の趣旨を訳と語注で確認。",
+  "scope": "書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校第4章の動作を伴うやり取り、第2章の依頼と感謝、中学校の身近なやり取りを確認。役割を替える依頼の試験と画材の需要を尋ねる修正版はそのまま。原CSVの please 471、thank 244 等と新旧指紋を照合。 旧審査 contexts-L02-U10 の判断と指摘を継承。学校用品や報告書で相手に頼み、新人の話を聞くよう促し、活動の自己紹介で協力を求める。改まった upon arriving には用法の注がある。",
+  "audio": "旧審査の記録。米語の語と導入例の合成原稿を照合。listen の t を発音せず、due は /du/、material は4音節の第2強勢。実聴なし。",
+  "assessment": "旧審査の記録。26語の3種の解答と試験候補を照合。Please check ... と Can you check, please? を使い分け、自己紹介や依頼と礼への応答、見えない動作の扱いを含む従来の指示を保持。"
+}

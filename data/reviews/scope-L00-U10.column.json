@@ -1,0 +1,34 @@
+{
+  "id": "scope-L00-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U10.column",
+  "contentHash": "8cf482bdeaeab6e6ffc310f2ffce56e7df1c28a529245c8dc285c17b47170e14",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "sendEntry",
+      "locator": "mail / email の語義",
+      "check": "旧審査 hear-L00-U10.column の照合記録「前版 codex-daily の照合を継承。Cambridge の send のメール等に関する定義で、送り出して別の場所に向かわせる語義を確認した。」"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "RECEIVE の語義",
+      "check": "旧審査 hear-L00-U10.column の照合記録「前版 codex-daily の照合を継承。Cambridge の get で物を受け取る語義が明示される。実際のファイルの到着保証とは別問題。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。送信の中断と別人からの受領という双方向の反例、作業の流れと実績の区別を再読。send と get の辞書照合は旧記録の範囲を継承。新たな語義や証拠の追加はなく、比較の前提や適用限界に基づく95点は変わらない。 旧審査 hear-L00-U10.column の判断と指摘を継承。前版 phrases-L00-U10.column（codex-daily）の出典照合・審査を継承。送信後の中断と別人からの受領を対にした検討があり、ファイルが見当たらない事実だけでは未送信を示せないという追加活動と整合する。Cambridge の該当定義二件を検索表示で照合済み。抽出行の指紋は独立再現未確認。 今回の聴解追加を照合。両方の動作を別々に述べるため、送付したという事実だけで受領を保証する説明にはならない。"
+}

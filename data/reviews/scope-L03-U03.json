@@ -1,0 +1,46 @@
+{
+  "id": "scope-L03-U03",
+  "schemaVersion": 1,
+  "entityId": "L03-U03",
+  "contentHash": "6c5e90e3c39790456f27c0b2846be5060e5718af0ac4df46b6f8749970e43dd6",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U03 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank で六十三語を確認。strike 776、agreement 785、treatment 811、jacket 2253、boot 2282、skirt 2451 を含む。接辞を前提にした順位の流用はない。 変更のない箇所は旧審査 hear-L03-U03 から継承。旧版の記録「ローカル原表の見出し順位を確認。read 207、write 121、writer 1024。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U03 の照合記録「変更のない箇所は旧審査 hear-L03-U03 から継承。旧版の記録「中学の語の活用、日常の指示の理解を補う。接辞そのものを独立の学校必修項目として数えていない。」」"
+    },
+    {
+      "sourceRef": "cgAdv3",
+      "locator": "Prefixes・Suffixes・Conversion、接尾辞の分類表",
+      "check": "旧審査 contexts-L03-U03 の照合記録「変更のない箇所は旧審査 hear-L03-U03 から継承。旧版の記録「Suffixes の人を表す二種類の接尾辞と Conversion における形を加えない品詞変更を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "兄と訳した導入・再訪の brother に年齢の手掛かりがなかった。",
+      "resolution": "両例に older を加え、導入の語注と音声用英文でも確認。",
+      "blocking": false
+    },
+    {
+      "problem": "得点を比較すれば配点を判断できるように読めた。",
+      "resolution": "二つの得点を比べる前に規則を確認するよう転移の英文と和訳を更新した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。会議参加者の一覧を書き直す rewrite、旅行を企画する organize と担当者 organizer、interview と interviewer によって、動作と人の関係が追える。Shall I と Shall we の使い分けも自然。",
+  "translation": "旧審査の記録。seek は求める動作、solution は解決策、suffer は損失を被る文脈。promise に動作を続ける例と人・写真を続ける例を訳し分け、brother の年齢関係を修正版で確認。",
+  "scope": "書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文の語を使う活動と日常の短い指示の読解を、誰が読み直し書き直すかを伝える課題に照らした。接辞の分析を学校の独立項目に増やしていない。原CSVの write 121位と writer 1024位も別々に確認。指紋上、規則を先に確認する転移課題を含む修正版が残る。 旧審査 contexts-L03-U03 の判断と指摘を継承。旧 hear 版の書き直しと書き手の区別に、quick と quickly、invest と investment、beauty と beautiful など別の語形成を追加。二十五場面の導入注と七十五解答を照合した。",
+  "audio": "旧審査の記録。六十三語と二十五例の米語TTS原稿を確認。agreement は三音節の第二に主強勢、movement は二音節の第一、identify は四音節の第二。access は名詞の第一強勢。実聴なし。",
+  "assessment": "旧審査の記録。試験は引き続き誰が何を読み直し書き直すかを問い、受容では情報と詳細、産出では要求内容と形を評価。得点と配点を比べる例も解答の規則を先に確かめる文になった。"
+}

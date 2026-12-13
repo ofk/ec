@@ -1,0 +1,29 @@
+{
+  "id": "scope-retrieve-after-success",
+  "schemaVersion": 1,
+  "entityId": "retrieve-after-success",
+  "contentHash": "ebeee94be0b45bd7249406f1cd4d044c4ea23021f0cf5b32a04a8e2b27de467b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "retrieval",
+      "locator": "Science 319, Table 1、Fig.1–2 と本文結果、オンライン付録",
+      "check": "旧審査 hear-retrieve-after-success の照合記録「前版 codex-advanced の照合を継承。初回正答後もテストを行った二条件の一週後再生は約80%、除外した二条件は36%・33%。40語対での結果で、挨拶や最適間隔の検証は含まない。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "書誌の確認状態のみを変更（ngsl、primaryGuide）。今回の差分審査。旧審査が根拠とした40語対の条件比較と1週間後の想起成績は同じ。挨拶の発音に効果が移るか、どの間隔がよいかは別に扱っており、書誌更新は得点に影響しない。 旧審査 hear-retrieve-after-success の判断と指摘を継承。前版 advanced-retrieve-after-success（codex-advanced）の出典照合・審査を継承。正しく返せた挨拶から語対の学習手続に接続し、再提示と再生を分離して初回正答と一週後成績の違いを説明している。選択の練習と手掛かりの増加は機序の候補とし、実験だけで両者を判別できない点を残した。 今回の聴解追加を照合。別の名前と場面で思い出す課題が加わるが、再生練習の効果の大きさや間隔を実証した扱いにはしていない。"
+}

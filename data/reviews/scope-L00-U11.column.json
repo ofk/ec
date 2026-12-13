@@ -1,0 +1,29 @@
+{
+  "id": "scope-L00-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U11.column",
+  "contentHash": "c07a8221ab5784f4f6530775ef691f19cddfdcadd7dfe851c2fd6cc40f4186a8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech, Example の Linking",
+      "check": "旧審査 hear-L00-U11.column の照合記録「前版 codex-daily の照合を継承。TeachingEnglish の冒頭と Example の Linking を照合。語末子音と後続の語頭母音がつながる傾向を示し、全発話の絶対的な義務ではない。抽出指紋も再現した。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。open 語末と new 語頭の /n/ を語の置換で区別し、つなぐ頻度を合成音からは推定しない本文を再読。TeachingEnglish の照合は旧記録による。音声連結の扱いを今回の小学校解説でも確認し、元の反例と留保に基づく95点を維持。 旧審査 hear-L00-U11.column の判断と指摘を継承。前版 phrases-L00-U11.column（codex-daily）の出典照合・審査を継承。open の /n/ と new の /n/ が同じ原理だけで所属を決められない反例になっている。語を入れ替え、消える範囲を比べる検査を追加の use it にも応用できる。連結の頻度を合成音声から推定していない。 今回の聴解追加を照合。対象の語を保ち、操作語末の /n/ から /k/ への変更を比較できる。語と語の境界の検査に別例を加えている。"
+}

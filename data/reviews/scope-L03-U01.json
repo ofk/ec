@@ -1,0 +1,51 @@
+{
+  "id": "scope-L03-U01",
+  "schemaVersion": 1,
+  "entityId": "L03-U01",
+  "contentHash": "32773ed26f3689c65810da106f9431860687a1c6bbf02ee2794e09bf22f6705a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U01 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank に六十三件とも一致。forget 651、growth 678、population 710 に加え、creative 2209、poem 2211、festival 2215 も原表の値を使用。 変更のない箇所は旧審査 hear-L03-U01 から継承。旧版の記録「ローカル原表の見出し順位を確認。room 254、door 490、next 151。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U01 の照合記録「変更のない箇所は旧審査 hear-L03-U01 から継承。旧版の記録「中学の読むことアに対し、掲示の二つの候補を with 以下で選び分ける課題が直接対応する。」」"
+    },
+    {
+      "sourceRef": "cgAdv1",
+      "locator": "Noun phrases 冒頭の定義と head / dependent word(s) の表",
+      "check": "旧審査 contexts-L03-U01 の照合記録「変更のない箇所は旧審査 hear-L03-U01 から継承。旧版の記録「名詞句の主要部と前後の従属部分の定義および場所を後置した表を確認。数の操作例は教材の独自分析。 検索で再取得した指定行の SHA-256 が書誌と一致。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "英文の sister だけでは姉か妹か決まらない。",
+      "resolution": "転移の絵を描いた人物が older sister になり、「姉」と一致した。",
+      "blocking": false
+    },
+    {
+      "problem": "international を行事の規模とだけ説明していた。",
+      "resolution": "複数の国が関わるという説明に変更された。",
+      "blocking": false
+    },
+    {
+      "problem": "世帯当たりの人数を求める指示で世帯数に言及していなかった。",
+      "resolution": "人口と世帯数を用いる指示を英語と日本語の両方で確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。The plants near the nature center are ... と The poem on the final page is ... で、中心の名詞に数が対応する。the final poem on this page と比較して final の範囲も変わる。hit の過去形と caught の対も正確。",
+  "translation": "旧審査の記録。入口の位置を問う exactly where、服のサイズの fit、壁の絵を自分で描いたという myself を確認。地域の経済の成長、住民の平均年齢、一世帯当たりの平均人数は、どの対象の数値かが訳からも分かる。",
+  "scope": "書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文PDF146頁の必要な情報を読み取る目標と、掲示の with 以下で候補を絞る活動が合う。原表の room 254位、door 490位、festival 2215位を確認。旧記録の解答修正と新旧指紋を照らし、人口と世帯数を扱う練習が加わっていても計算を合格条件にしないと確認した。 旧審査 contexts-L03-U01 の判断と指摘を継承。旧 hear 版の教材・設計から差分を分け、二十三場面の導入語注と六十九の想起・再訪・転移解答を照合。部屋とドアを区別する作業を、公園の祭りやページ上の詩などのまとまりに広げている。",
+  "audio": "旧審査の記録。六十三語と二十三例の米語TTS原稿を確認。poem は提示した二音節の形、evening も二音節。represent は第三、international は五音節の第三に主強勢。音声実聴なし。",
+  "assessment": "旧審査の記録。四技能のアンカーと採点は部屋と隣接箇所、案内の向きや訂正を保っている。追加語彙を含めても、人口計算のような他分野の課題を解くことは合格条件ではない。"
+}

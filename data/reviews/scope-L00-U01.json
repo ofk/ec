@@ -1,0 +1,55 @@
+{
+  "id": "scope-L00-U01",
+  "schemaVersion": 1,
+  "entityId": "L00-U01",
+  "contentHash": "559b89447fc8f9fb3e713619996d538f58b5e3761148245e8600e879c0aa63a3",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cefr",
+      "locator": "Companion volume p.74 Conversation, Pre-A1",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。簡単な挨拶の認識と使用を記載。名前を呼んで応答する活動はその一部に合致。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。hello 2803、hi 1826。語義別順位を示す資料ではない。」"
+    },
+    {
+      "sourceRef": "helloRef",
+      "locator": "English, Pronunciation と Interjection",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。米語の /hɛˈloʊ/ と初音節 /hə-/ の異形、対面の挨拶の意味がある。」"
+    },
+    {
+      "sourceRef": "hiRef",
+      "locator": "English, Pronunciation と Interjection",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。/haɪ/ と到着時の親しみのある挨拶の記述を確認。」"
+    },
+    {
+      "sourceRef": "retrieval",
+      "locator": "Science 319, Table 1、Fig.1–2 と本文結果、オンライン付録",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。初回正答後もテストを行った二条件の一週後再生は約80%、除外した二条件は36%・33%。40語対での結果で、挨拶や最適間隔の検証は含まない。」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 話すこと［やり取り］ア、音声やリズム",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。相手のある場面で基本表現を使う課題と、日英の音節に気付く練習が対応。」"
+    },
+    {
+      "sourceRef": "vocatives",
+      "locator": "§4、§5.9、Fig.7、§7",
+      "check": "旧審査 hear-L00-U01 の照合記録「前版 codex-advanced の照合を継承。私的会話100件と放送232件では末尾60件と71件で比率が異なる。前置き直後の9件を冒頭に再分類する手続と、司会者と相手の呼称位置の例を確認。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 advanced-L00-U01（codex-advanced）の出典照合・審査を継承。Hello, Sam. と Hi, Sam! は呼びかけの区切りと相手名の位置が自然。Hi のくだけた用法は関係による傾向とした点が適切。 今回の聴解追加を照合。二人を別々に迎える状況で Hello, Lisa. と Hi, Dan! の名の前のコンマと語順は自然。",
+  "translation": "旧審査の記録。「サム、こんにちは」と名前を先に置いても役割が保たれる。応答時の相手名の入れ替えと自己紹介を区別できる。 今回の聴解追加を照合。先に来るリサ、次のダンはそれぞれ呼び掛けられた人で、名乗った人ではない。",
+  "scope": "書誌の確認状態のみを変更（ngsl、primaryGuide）。今回の差分審査。小学校解説付録3の挨拶のやり取りと音声・リズムの記載、原CSVの hello 2803位、hi 1826位を照合。相手を替えて呼び掛ける練習と試験は同一で、前回の達成範囲の判断を維持する。 旧審査 hear-L00-U01 の判断と指摘を継承。Pre-A1 の挨拶の認識・使用に限定。初対面と顔見知りを分け、呼びかけに応じるやり取りを実際に作る。 今回の聴解追加を照合。元の二種の挨拶だけで、名前が二人に増えた時にも相手を選ぶ課題になっている。",
+  "audio": "旧審査の記録。前版の所見。「hello の第二音節と一音節 hi の対照を確認。聴取と転移に同じ原稿を用いる場面は課題条件の変化として扱う。 語2件・文6件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。想起のサム、再訪のミアは通常のベンと異なり、挨拶部分の二音節と一音節を聞き分ける。",
+  "assessment": "旧審査の記録。Jo と Lee の役割を変えて応答先を問える。初見の話速や訛りへの汎化まで測れるとはいえない。 今回の聴解追加を照合。転移はリサ、ダンの順と短い挨拶の宛先を両方求める。二人目が該当し、章試験のキムとレオは現れない。"
+}

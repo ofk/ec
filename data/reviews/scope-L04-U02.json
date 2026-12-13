@@ -1,0 +1,46 @@
+{
+  "id": "scope-L04-U02",
+  "schemaVersion": 1,
+  "entityId": "L04-U02",
+  "contentHash": "2a3e202c7d056d593c9a571365327e38638082dd372a68097ab64954e89afd6c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U02 の照合記録「NGSL 1.2 原CSVに照らし六十八件の Lemma と SFI Rank が一致。participate 1468、tear 1470、recommendation 1534、cheese 2585、chocolate 2620、rice 2695 を含む。 変更のない箇所は旧審査 hear-L04-U02 から継承。旧版の記録「ローカル原表の見出し順位を確認。build 221、break 368、repair 1878。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "旧審査 contexts-L04-U02 の照合記録「変更のない箇所は旧審査 hear-L04-U02 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L04-U02 の照合記録「変更のない箇所は旧審査 hear-L04-U02 から継承。旧版の記録「中学の現在分詞と過去分詞の形容詞的用法、受け身。読解で造る人、壊れた物、火曜に行われた修理を分ける。」」"
+    },
+    {
+      "sourceRef": "finalePassive",
+      "locator": "Grammar explanation、受身の焦点と作用者の省略",
+      "check": "旧審査 contexts-L04-U02 の照合記録「変更のない箇所は旧審査 hear-L04-U02 から継承。旧版の記録「British Council の焦点移動、行為者を省く事情、be と過去分詞、by 付きの例を確認。本文表示22〜45行の SHA-256 一致。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "推薦の数が多かったのか少なかったのか、元の英文では決まらなかった。",
+      "resolution": "再訪の英文に large が加わり、「あまりに多くて」と対応した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。the tourists exploring the valley は活動中の人を選ぶ。a torn label was found ... は過去分詞の修飾と文の受け身を一文で対照できる。shake、shook、shaken と wake、woke、woken を別々に確認。",
+  "translation": "旧審査の記録。会場の定員が広告に示されることと、広告が定員を示すことの両方向を確認。not necessarily は必ずしもそうとは限らないという訳で、推薦の多さを表す修正版の英文と訳も一致した。",
+  "scope": "書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の基本的な文の型と、中学校本文PDF149頁の現在分詞・過去分詞の形容詞用法と受け身を確認。工事をしている人、破損した物、修理という出来事を分ける読解が対応する。原表の build 221位、break 368位、repair 1878位が一致。試験や例文は旧承認の内容を保つ。 旧審査 contexts-L04-U02 の判断と指摘を継承。旧 hear 版との差分は二十四の場面と六十八の語。七十二解答、導入語注、指導・試験参照を照合。登録済みの代表者、工場で作られる部品、録音後に休む人などで動作と状態を比べられる。",
+  "audio": "旧審査の記録。六十八語と二十四例の米語TTS原稿を確認。破る動詞 tear は /tɛr/、容疑者の suspect は第一強勢、recommendation は五音節の第四強勢。実聴なし。特に tear の単独再生時の異読は未確認。",
+  "assessment": "旧審査の記録。受け身の文と動作中の人の見分けを、橋や店の案内という試験課題で引き続き評価する。位置を示す修飾と本題の動作を区別し、追質問を含む発話も維持。"
+}

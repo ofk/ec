@@ -1,0 +1,35 @@
+{
+  "id": "scope-L00-U04",
+  "schemaVersion": 1,
+  "entityId": "L00-U04",
+  "contentHash": "8a899065070442fee21374a66edd7c2d002a23987f15071aa71c3dbc32069aba",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-basic / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 聞くことウ、PDF pp.26–27",
+      "check": "旧審査 hear-L00-U04 の照合記録「前版 codex-daily の照合を継承。付録の身近な掲示と簡単な指示の理解、聞き返しに関する記述に照らし、文字の説明と場面による識別が一貫している。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 hear-L00-U04 の照合記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。meet 135、meat 1869、we 16、on 17、with 18、this 19、I 20、do 21、as 22。順位は個別の語義の頻度を表さない。」"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.6 IPA、英語の母音と文字の対応例",
+      "check": "旧審査 hear-L00-U04 の照合記録「前版 codex-daily の照合を継承。§3.6 の高い前舌母音の例で meet の ee と meat の ea を確認。PDF の複数節を結ぶ抽出指紋は再現未確認。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 phrases-L00-U04（codex-daily）の出典照合・審査を継承。Meet Ken. と肉の札に加え、Do we meet Ken on this platform? の確認がある。I work with Sue. と I work as a guide. の対比では同じ仕事の動詞を保つ。 今回の聴解追加を照合。動詞 Meet と相手の名前で指示を構成。短い依頼として正しい。",
+  "translation": "旧審査の記録。with の後ろは同僚、as の後ろは自分の職種。再訪の人名交換も訳と一致し、店の札に移ると肉の綴りを選ぶ。 今回の聴解追加を照合。Meet Ben. の相手はベンで、伝言を聞く側が出迎える。",
+  "scope": "書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説付録3の簡単な指示への応答を確認。原CSVの meet 135位、meat 1869位は売り場内での確率ではない。人名や売り場の情報を添えて綴りを選ぶ設問を維持できる。 旧審査 hear-L00-U04 の判断と指摘を継承。米語の /miːt/ だけでは綴りを復元できない。追加したホーム上の確認と棚の上の札にはそれぞれ場所を表す on が使える。転移先の語には語注がある。 今回の聴解追加を照合。既習のペンの短母音と追加の人名を比較。綴り選択には来客という文脈も使う。",
+  "audio": "旧審査の記録。前版の所見。「出迎えと品名の単独例と、新たな疑問文の中の meet を照合。人名や場面が選択の情報になる。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 16件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s1 の Ken と s4 の買い物を比較し、Ben では母音 /ɛ/ を聞く原稿。",
+  "assessment": "旧審査の記録。売り場を明示する聴解は、音だけで二語を区別させない。書く試験は Jo を使い、同僚・会う人を交替する追加の活動も既習形に限る。 今回の聴解追加を照合。食料品の文脈では ea、来客指示では ee。転移では名前の母音の比較を加え、同じ音だけで綴りを決めさせない。"
+}

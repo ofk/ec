@@ -85,6 +85,19 @@ test("deliberate mutations block the pilot", () => {
 
 import { reviewTargets, accepted } from "../../tools/reviews.ts";
 import { reviewRecord } from "../../schemas/review.ts";
+test("verifying a shared source renews the entire chapter review, including columns", () => {
+  const current = reviewTargets(pilot, p, sources);
+  const previous = reviewTargets(
+    pilot,
+    p,
+    sources.map((s) => (s.id === "ngsl" ? { ...s, reviewStatus: "pending" as const } : s)),
+  );
+  for (const [i, target] of current.entries()) {
+    const record = reviewRecord.parse(json("data/reviews/scope-" + target.entityId + ".json"));
+    expect(accepted([record], target)).toBe(true);
+    expect(accepted([record], previous[i])).toBe(false);
+  }
+});
 test("review signatures follow the exact source, exam and chapter", () => {
   const target = reviewTargets(l, p, sources)[1];
   const evidence = target.sourceRefs.map((sourceRef) => ({

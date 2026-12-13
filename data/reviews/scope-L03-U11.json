@@ -1,0 +1,41 @@
+{
+  "id": "scope-L03-U11",
+  "schemaVersion": 1,
+  "entityId": "L03-U11",
+  "contentHash": "aeede82fddf5dfdb3ef6f2128d50d2f9175b241df6d5f65c7bde8a72ae91ef6c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U11 の照合記録「NGSL 1.2 原CSVの見出し順位と追加65語を照合。secret 1276、divide 1316、pool 1336、log 2226、printer 2664 など。 変更のない箇所は旧審査 hear-L03-U11 から継承。旧版の記録「ローカル原表の見出し順位を確認。at 23、about 37、eight 独立見出し外。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U11 の照合記録「変更のない箇所は旧審査 hear-L03-U11 から継承。旧版の記録「中学の日常の聞き取りと音声各項目を、集合連絡からの情報抽出、弱形と連結、訂正時の焦点、確認疑問の抑揚と No の区切りに対応付けられる。」」"
+    },
+    {
+      "sourceRef": "cgAdv11",
+      "locator": "About as a preposition、About as an adverb",
+      "check": "旧審査 contexts-L03-U11 の照合記録「変更のない箇所は旧審査 hear-L03-U11 から継承。旧版の記録「前置詞の話題用法と副詞の概算用法を照合。後者は時刻だけでなく数量にも及ぶが許容差の基準は指定されていない。 検索で再取得した指定行の SHA-256 が書誌と一致。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "転移の除算でプール数がなく、見積もりの十分も時間の長さと判別しづらかった。",
+      "resolution": "each of the four pools と日本語の総数、見積もりと実際の遅れの10分表記を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。船の出発を at eight and at eleven、到着のおよその時刻を at about eight と表す。twice a day と twice last week、計算の divide by と分割の divide into を対照できる。",
+  "translation": "旧審査の記録。initial と actual の見積もりと実績を分け、改訂版で10分の長さを明示。at about の時刻に「ごろ」があり、after an investigation から調査後の間隔を断定していない。",
+  "scope": "書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校の音の連結・強勢・イントネーション・区切りと集合連絡の聴取を照合。原CSVでは at 23位、about 37位、eight は掲載外。eight を小学校での既出語として数えても、時刻を聞き直す評価は変わらない。 旧審査 contexts-L03-U11 の判断と指摘を継承。待ち合わせから船の時刻、荷物の受け渡しへと、既習の時刻に概算を加える。数字を伝える精度を確かめるのに役立ち、作業の記録や人数の表現にも展開する。",
+  "audio": "旧審査の記録。原稿と65語の米語IPAで apparently の第2、engineer の第3、investigation の第4音節の強勢を確認。at about eight の連続部分は原稿の点検に限り、TTSの強弱は実聴していない。",
+  "assessment": "旧審査の記録。24場面72問と4技能試験の範囲を点検。修正済みの四つのプールの問題では割る数を決定できる。試験では訂正の前後の時刻と精度を分け、音声の変種も許容。"
+}

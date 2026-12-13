@@ -1,0 +1,29 @@
+{
+  "id": "scope-L04-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U03.column",
+  "contentHash": "90f7101e8d2f6f5859cb42eba21451e8b4e58691d174631b059b5e64e7aec05c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun",
+      "check": "旧審査 contexts-L04-U03.column の照合記録「変更のない箇所は旧審査 hear-L04-U03.column から継承。旧版の記録「人と物を受ける関係代名詞の説明および省略可能な目的格と省略できない主格の対照を確認。本文表示23〜69行の SHA-256 一致。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。同じ box と that でも後続の節に別の主語があるかで省略の可否が変わる。suddenly を挟む反例も残る。学校資料で確認した制限用法の範囲に収まり、省略の根拠は finaleRelative の旧証跡を継承する。読解時間の予測を実測と区別した98点を維持する。 旧審査 contexts-L04-U03.column の判断と指摘を継承。卒業生を説明する二例から、関係節内に別の主語があるかを復元する検査に進める。同じ box と that を使った対照が名詞と関係詞の種類による説明を退ける。副詞 suddenly を挟む例、非制限用法への適用限界、読解時間の実験との区別も有効。本文と必要目標は旧 hear 版から不変で、出典照合と配点を継承した。"
+}
