@@ -132,6 +132,18 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/cgAdv1.json": "38297741556fab2e49bf27bc4ef89bd87142f1c479f79a6e91c458fb2d5bae3d",
+  "data/sources/cgAdv2.json": "3728011f7a3b2b419e8165faca73c792effa8065c70de9928c5127c20afafd1f",
+  "data/sources/cgAdv3.json": "a783a21ae6d5ba327fd070fe3d70657b6e8d7d3a21697cf3de1a86743836ea4a",
+  "data/sources/cgAdv4.json": "e22ab7a0c9f08543e42624ff3f973d3902d73f74c69c4697ae9b2cfbaabeabee",
+  "data/sources/cgAdv5.json": "623a171ee8e46eace5aec623c5abdd394297714be41f68706e037ff7c9fd90c9",
+  "data/sources/cgAdv6.json": "85f0d38782dec77bf49f1c56642ac870673c707228491fe20e669497d81d64d5",
+  "data/sources/cgAdv7.json": "3b71933b50f8b68b419d25f04d1b97085d583dc30cfd5941a9ca479558e02d30",
+  "data/sources/cgAdv8.json": "f651548ec6a20dcedc2ec7081fd1bc9ea7ff666024963e2894914824d63fad4b",
+  "data/sources/cgAdv10.json": "54f727a51ccd19c2e5d1ba5e9bd5facaf633f011bf7a8d0534aef066eb04d27a",
+  "data/sources/cgAdv11.json": "098b8ae4c04fc18c349360e114e78360fab6b24cfde2bf771fbbd20119fc4b89",
+  "data/sources/cgAdv12.json": "7614c4fb3e7859a63dbfe8f88e82dcb4d75f893c810e2dc982d4f5582141fb0c",
+  "data/sources/cgAdv9.json": "4b9c4c810b92296daa795a07baff3b5d25c34890f2784a33c8c3b18bd1a4c47a",
   "data/sources/cefr.json": "611037886c27212debedd7cbb9cbba44144c8a8a1e06114d8bc419541051c08e",
   "data/sources/helloRef.json": "dce6366af6c8d66ec0a3f481b319e4931e4636af982f15164b2ede5619e9213e",
   "data/sources/hiRef.json": "c8434baa48582a98152a84c62b3d7677e572916fca30be9edd447db5c61f3cf4",

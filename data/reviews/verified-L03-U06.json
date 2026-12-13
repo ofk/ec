@@ -1,0 +1,41 @@
+{
+  "id": "verified-L03-U06",
+  "schemaVersion": 1,
+  "entityId": "L03-U06",
+  "contentHash": "fe9d18c55493bffba276ccb26079b89ae5495518c7b9aaa3174a2e58cb6b6b98",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U06 の照合記録「NGSL 1.2 原CSVで sister 964、estimate 999、content 1025、translate 2310、edit 2311、summary 2318 など64語すべてが見出しと順位で一致。 変更のない箇所は旧審査 hear-L03-U06 から継承。旧版の記録「ローカル原表の見出し順位を確認。become 141、keep 177、call 105。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U06 の照合記録「変更のない箇所は旧審査 hear-L03-U06 から継承。旧版の記録「中学の主語補語二形式と目的語補語二形式を、一つの英作文内で guide、Kay、dark、closed の四語により練習する。」」"
+    },
+    {
+      "sourceRef": "cgAdv6",
+      "locator": "Subject and object complements、Complements and adjuncts。ウェブ検索で閲覧した本文の該当段落（Complements which addを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Subject and object complements で、連結動詞の後で主語を説明する型と、形容詞が目的語を説明する型を確認。後者の定義行が旧指紋と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "unless を伴う転移例が「得るまで」と訳され、時間を表す until と条件の区別が弱くなっていた。",
+      "resolution": "「過半数の票を得ない限り」に変更された転移例と該当課題を再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。18場面54例を照合。become independent、become an independent artist、made me feel welcome のうちどの人の状態・身分かが明確。neither ... nor ... と none of、撮影の意味の shot も自然。",
+  "translation": "旧審査の記録。年上・年下で姉妹を訳し分け、ポンドでの重さと数、代理店と担当者の違いを語注・訳で対応。過半数を発表の条件とする unless の訳も修正後に確認。",
+  "scope": "become なら主語、keep で清潔に保つ例なら部屋を説明するという切り分けが原典の分類に合う。呼び名や状態を述べる練習の審査を維持し、全動詞が同じ形を取るとはしない。 本文・配点等の継承元は scope-L03-U06。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文で主語と目的語を説明する名詞・形容詞の各型を照合。become、keep、call による人物や状態の作文と原CSVの become 141、keep 177、call 105 等を確認。unless の訳の修正も残り、指紋変更は書誌の確認状態のみ。 旧審査 contexts-L03-U06 の判断と指摘を継承。姉妹の将来や笑顔で始まる会話を通じて本人の状態を読める。文末の herself の強調と人を説明する語の働きの違いがコラムにも接続する。",
+  "audio": "旧審査の記録。米語の見出しと例の原稿、音節数、主強勢を照合。名詞 wind は /wɪnd/、動詞 estimate は末尾 /meɪt/、名詞 content は第1強勢、形容詞 appropriate は末尾 /ət/。実聴なしで合成音の語別の選択は未確認。",
+  "assessment": "旧審査の記録。64語の想起・再訪・転移と試験の語義候補を照合。自立と芸術家への夢を表現し分け、試験の become＋名詞・形容詞、call と keep の補語を全て問う条件も保持。"
+}

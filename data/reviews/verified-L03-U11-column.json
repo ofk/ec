@@ -1,0 +1,29 @@
+{
+  "id": "verified-L03-U11-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U11-column",
+  "contentHash": "d13e727bdb2c482b3f7ed1f21cf60cbf0834df1c99799f951287eb768029fd4f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv11",
+      "locator": "About as a preposition、About as an adverb。ウェブ検索で閲覧した本文の該当段落（About makes the timeを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "About as an adverb の時刻・数・量に関する説明と、時刻や経過年数を比べる例を確認した。許容時間を定める数値や遅刻の基準はそこに示されていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "人数の例で一律の分数を、時計の表示方式で一律の割合を検査している。語が示す精度と相手が許す遅れの区別は原典の範囲を守っており、旧判断を維持する。 本文・配点等の継承元は scope-L03-U11-column。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。about が表す概算を行動上の許容時間と分ける議論は旧資料の範囲内。人数や表示方式の反例に変更はなく、eight を先に学ぶことから遅刻の許容幅は決まらないため元の採点を維持する。 旧審査 contexts-L03-U11-column の判断と指摘を継承。船の出発や集合に使った about の有無から、精度の表現と行動上の許容差を分離。資料の概算の用法を引き継ぎ、人数に五分を適用できないこと、時計の表示変更で割合を一定にできないことを例示。許される遅れを固定値にしていない。"
+}

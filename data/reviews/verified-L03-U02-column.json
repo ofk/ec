@@ -1,0 +1,29 @@
+{
+  "id": "verified-L03-U02-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U02-column",
+  "contentHash": "84611bc06a1920f4aed67a073bcb3afa63074ce617fd05481d18a5910f7a8474",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv2",
+      "locator": "Collocation の強弱の説明、Compare 表。ウェブ検索で閲覧した本文の該当段落（Collocations may beを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Compare 表で、wish と結び付く動詞の制約と big に続く名詞の幅を確認。旧指紋を再現でき、個別の運営表現の統計とは区別できる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "wish と big の比較は、品詞が合えば組み替え自由という考えへの反証になる。時制や修飾語を替えて組を保つ分析は教材の工夫で、会議表現の実際の出現率を主張していない。 本文・配点等の継承元は scope-L03-U02-column。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。run a meeting と run a hotel の運営という意味を追い、名詞の自由な交換と固定表現の丸暗記の両方を検討する。今回確認した表の順位で結び付きの強さは測れない。cgAdv2 の旧照合と、置き換えた場面をさらに示せるという留保のまま91点を維持する。 旧審査 contexts-L03-U02-column の判断と指摘を継承。run a hotel の新しい例でも、動詞と目的語を組み合わせて活動の運営を読み取れる。連語の強弱の資料をもとに、品詞だけの自由な交換と丸ごとの暗記を別々に吟味する。交換後の個々の文脈をさらに示す余地は残るが、使用回数や成立史を推定していない。本文・前提は旧 hear 版と同一で、同版の出典照合・配点を継承した。"
+}

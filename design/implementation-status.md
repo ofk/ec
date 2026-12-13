@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## L03 比較・数量・時制等の根拠（2026-12-13）
+
+最初の挨拶の更新は `305bde5`。Cambridge の文法解説12点を該当節で照合し、本文抜粋の指紋を再現。副詞の比較は[確認できた同記事のURL](https://dictionary.cambridge.org/grammar/british-grammar/comparison-adverbs-worse-more-easily)を記録。L03-U01〜U08とU09〜U12を異なる独立AIが担当し、著者との重複なしに12章と12コラムの主張と限界を再確認。過去版の審査は保持し、旧指紋を新承認には使っていない。確認済み26/86。 `mise run gate` は53件合格（`generated/ref3Gate.log`）。
+
 ## 最初の挨拶と2コラムの原典（2026-12-13）
 
 学校基準の更新は `9dfba69`。追加の5点を照合し、L00-U01の全7点を確認。[CEFR](https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4) p.74 の Pre-A1 と4総合尺度を区別。旧指紋の範囲を復元できなかったため、該当する5行の正規化手順を明記し、独立AIが再現。想起練習の研究は表と図を検査できた[著者の研究室版](https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf)へ同一論文の参照先を変更。呼格研究と2つの辞書項目も原文とファイル指紋を照合。辞書は動的なため、取得時点で本文が同じでもファイルの指紋が変わる場合がある。

@@ -1,0 +1,35 @@
+{
+  "id": "verified-L03-U07",
+  "schemaVersion": 1,
+  "entityId": "L03-U07",
+  "contentHash": "a7abea48a7f9b4ace890bbb389294924d68eebcfc27302515f45176360e80a5a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U07 の照合記録「NGSL 1.2 原CSVで prevent 1026、conduct 1054、relative 1088 に加えて場面に合わせた vegetable 2216、menu 2597 等を含む全65件の見出しと順位が一致。 変更のない箇所は旧審査 hear-L03-U07 から継承。旧版の記録「ローカル原表の見出し順位を確認。buy 242、tell 103、for 12。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U07 の照合記録「変更のない箇所は旧審査 hear-L03-U07 から継承。旧版の記録「中学の二重目的語。me と one、me と the price を連続させて、直接目的語の代名詞・名詞の両型を作文で実演する。」」"
+    },
+    {
+      "sourceRef": "cgAdv7",
+      "locator": "Indirect objects 本文と動詞一覧。ウェブ検索で閲覧した本文の該当段落（We can often rephraseを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Indirect objects の語順と一覧で、give・tell は to、buy は for と組むことを確認。言い換えを述べる行の旧指紋が一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。21場面の63例で gave us medical advice、Show us a safe way の二つの目的語、sent free samples to ten stores の宛先と made an extra copy for Jo の受益者を確認。advice、equipment を不可算として扱っている。",
+  "translation": "旧審査の記録。a ride straight home と straight to the farm の行き先、invite ... to の行事と依頼する行為、negative な反応と correct な内容の区別が訳と語注に表れている。",
+  "scope": "buy で購入の受益者を表す二つの語順と、give で渡す相手を示す to の使い分けを原表で照合した。品物と人を別々に特定する課題を維持し、すべての動詞で語順を替えられるとは扱わない。 本文・配点等の継承元は scope-L03-U07。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文の間接目的語の後に名詞・代名詞を置く型を確認。one を使う出題と、手渡し先や受益者を替える活動はそのまま。buy 242、tell 103、for 12 等の原CSV順位と正規化後の指紋を再照合。 旧審査 contexts-L03-U07 の判断と指摘を継承。試供品、コピー、絵の贈り物の受け手だけでなく、届け先や誰のための行動かも考えられる。keep the contest fair は前章の目的語を説明する補語にもつながる。",
+  "audio": "旧審査の記録。米語の見出し、導入文原稿、強勢・音節数を照合。動詞 conduct は第2、administration は5音節の第4、advice は語末 /s/。実聴なしで同綴語の合成の読みは未確認。",
+  "assessment": "旧審査の記録。65語を3種の活動と試験候補へ照合。試行で送った試供品から店舗で顧客に渡す品へ受け手を替えて練習し、試験は one、to、for と人と物の語順を扱う元の要件を保持。"
+}

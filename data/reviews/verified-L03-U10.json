@@ -1,0 +1,41 @@
+{
+  "id": "verified-L03-U10",
+  "schemaVersion": 1,
+  "entityId": "L03-U10",
+  "contentHash": "f218d79d090c7c852bd819a597379fe37ef2fdd2927ddc60689f7bc4fa445d5c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U10 の照合記録「原CSVの Lemma・SFI Rank と追加63語を照合。island 1214、appreciate 1274、flood 2274、forecast 2369、shelter 2581 を含む。語義別には推定しない。 変更のない箇所は旧審査 hear-L03-U10 から継承。旧版の記録「ローカル原表の見出し順位を確認。may 97、should 89、must 160。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U10 の照合記録「変更のない箇所は旧審査 hear-L03-U10 から継承。旧版の記録「中学の助動詞で始まる疑問文を、着席の許可を求めて条件を復唱する対話で練習。」」"
+    },
+    {
+      "sourceRef": "cgAdv10",
+      "locator": "Must の Deductions and conclusions、Must and have (got) to? の Obligations。ウェブ検索で閲覧した本文の該当段落（When we think carefully about factsを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Must and have (got) to? の Obligations で must not の禁止と don’t have to の不要を対照する原文を確認。話者と外部の決まりの違いも傾向として説明される。Deductions and conclusions の指定行で旧指紋が再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "appreciate の再訪訳で、貢献した皆さんが相手のチームであると読み取りにくかった。",
+      "resolution": "「チームの皆さんに、その貢献を私たちが」と受け手、貢献、感謝の主体を示した版を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。撮影許可を尋ねる May I、予定を調べる提案の should、隠すことを禁じる must not hide、支払いの手配が不要な場合の don’t have to を使い分けている。",
+  "translation": "旧審査の記録。on duty と off duty の勤務の有無を訳し分け、neither は二人とも該当しない意味。appreciate の再訪で、感謝される相手がチームであることも改訂後に確認。",
+  "scope": "会場や図書館で禁止と不要を取り違えず、許可や助言とも区別する既存課題を維持できる。今回の原典による直接の裏付けは must の意味と義務をめぐる否定の対照に限る。 本文・配点等の継承元は scope-L03-U10。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校の may で始まる疑問文と助動詞を原文で、may 97位、must 160位を原CSVで照合。着席の許可を求め、条件を復唱する場面と試験に変更がなく、前回の判定を維持する。 旧審査 contexts-L03-U10 の判断と指摘を継承。島を結ぶ交通や勤務中の食事券、講演の予定表など日常の異なる条件に助動詞の強さを適用。公的な計画を表す scheme の地域的な用法に説明がある。",
+  "audio": "旧審査の記録。追加63語の米語IPAと23例の原稿を確認。schedule は /ˈskɛdʒul/、technique は第2、contribution は第3に主強勢。実聴はしていない。",
+  "assessment": "旧審査の記録。23場面69問で許可、助言、義務、禁止を言い分ける機会がある。試験の会場利用や図書館のやり取りでは禁止と不要の取り違えを避ける指示が明示される。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "verified-L03-U04",
+  "schemaVersion": 1,
+  "entityId": "L03-U04",
+  "contentHash": "33c963d082a399b9a14ff9195093aebd3b30b566321b420782627af04a903f0e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U04 の照合記録「NGSL 1.2 の原CSVで追加六十五件の Lemma と SFI Rank が一致。strategy 839、associate 857、profit 900、sugar 2234、bread 2262、salt 2459 を含む。単語の順位と料理で使う頻度を区別した。 変更のない箇所は旧審査 hear-L03-U04 から継承。旧版の記録「ローカル原表の見出し順位を確認。all 33、both 128、of 4。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U04 の照合記録「変更のない箇所は旧審査 hear-L03-U04 から継承。旧版の記録「中学の数量代名詞。二つと四つの袋を話し分け、both と all の双方を代名詞として使用している。」」"
+    },
+    {
+      "sourceRef": "cgAdv4",
+      "locator": "Both with nouns、Both with pronouns、Both as a pronoun。ウェブ検索で閲覧した本文の該当段落（as part of a subjectを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Both with nouns と Both with pronouns、Both as a pronoun で、名詞直前・of と目的格・単独の三用法を照合。指定行の指紋が一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "stars が大会で歌ったという情報だけで二人を人気歌手と訳していた。",
+      "resolution": "導入の和訳を人気者に改め、歌ったことだけを明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "疑問の対象を示す them が著者か新説か曖昧だった。",
+      "resolution": "転移の疑問文で these theories と名詞を繰り返した形を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。Both blue bowls の二つから one で一つを選ぶ。all the boxes except one と all the books except these two では除外対象が箱から本へ変わり、数量表現が働く範囲を確認できる。",
+  "translation": "旧審査の記録。both seats と both matches は二席と二試合、both references と each application は推薦状二通と申請書一件ごとの違いが訳にもある。a quarter と three quarters の割合、歌う人と大会の数も照合した。",
+  "scope": "名詞に付ける both と二つを受ける both of them、単独の both は原典の用法どおり。袋や鍵のどれを指すかを示す課題の旧判断を保ち、all の全用法をこの出典で裏付けたとはしない。 本文・配点等の継承元は scope-L03-U04。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文PDF149頁にある数量を示す代名詞を確認した。袋二つと四つの全体を言い分ける場面で both と all を代名詞として使える。原CSVで both 128位、all 33位、of 4位。新旧指紋を照合し、指示先の名詞を再掲した転移課題や技能別の採点を維持できる。 旧審査 contexts-L03-U04 の判断と指摘を継承。旧 hear 版に対し二十三の場面で導入語注と六十九解答を確認。二つの通信網と一つの通信網全体、全部で三つの通信網の対比も、数量が指す範囲を言い分ける目標に合う。",
+  "audio": "旧審査の記録。米語TTS原稿は追加六十五語と二十三例。形容詞 separate は三音節で第一強勢、動詞 associate は四音節で第二強勢、application は四音節で第三強勢。実聴なし。単独再生の品詞に合う読みは未確認。",
+  "assessment": "旧審査の記録。読解と聴解は色や品目ごとの個数を、作文と発話は二つともと全体の言い分けを問う。四技能のアンカー、各五問、追加語義を候補とする条件を確認した。"
+}

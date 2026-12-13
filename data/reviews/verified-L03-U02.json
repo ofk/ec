@@ -1,0 +1,41 @@
+{
+  "id": "verified-L03-U02",
+  "schemaVersion": 1,
+  "entityId": "L03-U02",
+  "contentHash": "0d7c70796b9d63cd983c2173b7082afe79bb286c5253b241647c33309a9db7e8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U02 の照合記録「NGSL 1.2 原CSVで六十三語の Lemma と SFI Rank を個別に照合。contract 714、review 730、marry 775、mirror 2205、entrance 2225、bell 2691 を確認。語義ごとの順位とは分けている。 変更のない箇所は旧審査 hear-L03-U02 から継承。旧版の記録「ローカル原表の見出し順位を確認。make 48、run 192、meeting 独立見出し外。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U02 の照合記録「変更のない箇所は旧審査 hear-L03-U02 から継承。旧版の記録「中学の高頻度の連語の使用。英作文で計画の作成と会議の進行を別の人に割り振る。個別の連語頻度は未測定。」」"
+    },
+    {
+      "sourceRef": "cgAdv2",
+      "locator": "Collocation の強弱の説明、Compare 表。ウェブ検索で閲覧した本文の該当段落（Collocations may beを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Collocation の定義と強弱の段落で、決まった相手を取る場合と多様な語と組める場合を確認。強弱の説明行が書誌指紋と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "教会での結婚を尋ねる文で sister を姉に限定していた。",
+      "resolution": "再訪の英文で older sister と明示され、年齢関係と訳が一致した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。会議の前に review the comments、一覧を作る made a list、当日の run the meeting と役割を切り替えている。introduce A to B と、argue with 人、argue about 話題の違いも明確。",
+  "translation": "旧審査の記録。目的を明らかにする声明と声明を出す目的の違い、ホテルに泊まる人と運営する人、壁や鏡の下という位置関係を訳し分けた。結婚式の相手と場所も区別されている。",
+  "scope": "一覧作成と会議進行に使う動詞を組で覚える課題は、語の相手に制限の強弱があるという記述に合う。原表は make a list や run a meeting の使用頻度を順位付けしていない。 本文・配点等の継承元は scope-L03-U02。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文PDF148頁でよく用いる連語の扱いを確認。会議の準備と進行を別々の担当に割り振る課題につながる。原CSVで make 48位、run 192位、meeting は独立順位なし。連語自体の使用頻度を算出せず、担当の交換を含む設計と採点も同じため旧判断を保つ。 旧審査 contexts-L03-U02 の判断と指摘を継承。旧 hear 版と比較し、二十四の導入例・語注と七十二の解答を照合。会議の準備と進行で身につける動詞と名詞の組合せを、契約、選挙、映画制作にも広げた。",
+  "audio": "旧審査の記録。追加六十三語と二十四例の米語TTS原稿を確認。名詞 contract は第一強勢、review は第二強勢、introduce は第三強勢。entrance は入り口の名詞で第一強勢。単独読みの実聴はしていない。",
+  "assessment": "旧審査の記録。試験では準備する物と進行者の対応が必要で、発話で担当交換の提案への応答がある。各技能で新出語全体を試す想定はなく、追加語義は課題に合う場合のみ選べる。"
+}

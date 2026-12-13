@@ -1,0 +1,41 @@
+{
+  "id": "verified-L03-U05",
+  "schemaVersion": 1,
+  "entityId": "L03-U05",
+  "contentHash": "ee612053a1f9980f4d2ec30e436358f3547bc1018f22e1616b9df43ab4e88ef3",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U05 の照合記録「NGSL 1.2 原CSVの guess 901、object 942、original 963 のほか silent 2474、quietly 2672、gentle 2750 等を含む65見出し全件が一致。 変更のない箇所は旧審査 hear-L03-U05 から継承。旧版の記録「ローカル原表の見出し順位を確認。more 42、slowly 1512、much 91。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U05 の照合記録「変更のない箇所は旧審査 hear-L03-U05 から継承。旧版の記録「中学の副詞による比較表現。英作文では過去の自分との比較を行い、単に人物を二人並べる課題から進む。」」"
+    },
+    {
+      "sourceRef": "cgAdv5",
+      "locator": "Adverbs with more and most、Comparative adverbs: using than。ウェブ検索で閲覧した本文の該当段落（In more formal situationsを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "更新先で Adverbs with more and most と短い副詞の表、重複への注意を確認。using than の指定行も旧指紋と一致した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "再訪の It's fun! だけでは学習対象の名詞用法か形容詞用法かが学習者に分かりにくい。",
+      "resolution": "It's a lot of fun! と「とても楽しいですよ。」に対応させ、a lot of の後で名詞用法を練習できる版を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。21場面63例において歌唱の比較で用いる than the professional singers do、送風機の much more quietly、時計の a little more slowly の基準と程度が自然。再訪では a lot of fun により名詞の用法が明確。",
+  "translation": "旧審査の記録。完全な静寂と以前より静かな動作の違い、dark hair と dark green hair のかかり先、反射する光がずっと少ないという差を訳で区別。語注の do 不使用箇所や前置詞も導入文と対応する。",
+  "scope": "参照先を同じ Cambridge の比較副詞の項目に更新。長い副詞を more と組み合わせ、faster には重ねない説明を確認した。依頼での調整量までは比較形だけで決まらず、従来の場面課題を維持できる。 本文・配点等の継承元は scope-L03-U05。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文で形容詞・副詞による比較を確認。動作の速さを人や過去の自分と比べる出題、および a lot of fun の修正は不変。原CSVの more 42、slowly 1512、quietly 2672 等と正規化後の両指紋が一致。 旧審査 contexts-L03-U05 の判断と指摘を継承。演奏、送風機の作動音、時計の鳴り方、動物の向きの変え方に副詞の比較を応用。既習の複数や過去形 rang も読み取れる。",
+  "audio": "旧審査の記録。米語の語と導入例の読み上げ原稿、IPA、音節数・主強勢を照合。quietly は3音節第1、responsibility は6音節第4、名詞 object は第1。実聴なしで合成時の語別の読みは未確認。",
+  "assessment": "旧審査の記録。65語の想起・再訪・転移に同じ語義での使用を確認。比較相手を人・機械・時間で変え、試験指示には slowly、much、a little、than の要件と候補語が残る。"
+}
