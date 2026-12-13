@@ -1,0 +1,51 @@
+{
+  "id": "lexical-L01-U01",
+  "schemaVersion": 1,
+  "entityId": "L01-U01",
+  "contentHash": "c6cc513f4d0fd18f3c596a19f5323e833321d10fcf109b83c7ec9c3e0f60b510",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-trial-commute",
+  "author": "codex-trial-start",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "British Council, Ergative verbs 冒頭から Common ergative verbs、試合の開始の例まで",
+      "check": "start、stop の自他両用と試合の主語の交替を今回原文で確認。本章は起動・停止する装置が主語となる側だけで、操作した人まで述べさせない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "British Council, Clause structure and verb patterns の Clause structure、Transitive and intransitive verbs",
+      "check": "今回原文で主語と動詞、追加の副詞的要素、命令文の主語の扱いを照合。場所を聞き返す Where? は対話中の断片として扱い、平叙文の型に無理に当てはめていない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "reference-data/raw/NGSL_1.2_stats.csv の Lemma と SFI Rank",
+      "check": "原CSVを今回照合。既存 start 136、stop 347、fan 1306、motor 2410 に加え、after 84、day 85、where 86、back 94、here 98、every 180、hour 247 を確認。見出しの順位と各語義の必要性を区別している。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "小学校学習指導要領解説 外国語活動・外国語編、PDF 102頁、文構造 a 主語＋動詞",
+      "check": "今回原文で、副詞句や前置詞句を伴うときにも主語と動詞を捉える指導を確認。追加した worked.duration が時間を示す部分を切り分け、fans が複数であることと動詞形を結び付ける。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "中学校学習指導要領解説 外国語編、PDF 139頁、文・文構造の対照表",
+      "check": "今回原文から小学校段階の単文・肯定平叙文・主語＋動詞を照合。練習の軸は引き続き機器とその変化。新たな時間・場所の表現を扱っても独立した節が一つの例を維持する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試行の初稿では展示室の転移聴解が、再訪の答えに here だけを加えた文だった。機器、台数、時間を再訪の記憶だけで答えられた。",
+      "resolution": "展示室では一台のモーターが毎日停止し、一時間後に担当者が戻る。再訪の複数台の送風機の毎時起動・一日後の帰還と区別した。変化も問う設問、英文、訳、解答と音声参照の更新を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "It stops. の it をロボット一台とする文脈がある。二台への変更で They stop here. と一致も変わる。come back の come は L00-U10 で導入済み。every に単数の単位が続く場合と after two hours の複数形を区別している。",
+  "translation": "毎日・一時間ごとの反復と、起点から一時間後という経過を区別。試運転開始を共通の起点とした二つの時刻の差は一時間で合う。here は停止位置の「ここで」と帰着先の「ここへ」の両方に対応する。",
+  "scope": "前版 hear-L01-U01 の指紋を旧正本から再計算し一致を確認。今回は新しく七語と場所・時間の型を導入。全十一語で、例文の語義参照と想起・再訪・転移の産出解答中の該当語形を照合。観光バスでは機器から人に主語が変わり、場所を聞き返す側も演じる。",
+  "audio": "単語十一件、例文十三件の原稿、語形、米語の TTS 指定を確認。hour の h を読まず an を使う点と every の二音節は提示された発音に合う。試運転と展示室では毎日・経過時間を異なる動作に結び付けて聞く。WAV は参照せず、発音の実聴や話者交替の聴きやすさは未確認。",
+  "assessment": "固定アンカーと技能別の問題数・配点を維持。新作四問に where と here、every day、after と hour、come back を振り分けた。各技能で装置の起動・停止も残している。読解・聴解で付加情報の一点を含めて計五点。実際の出題難度の校正は別途必要。"
+}

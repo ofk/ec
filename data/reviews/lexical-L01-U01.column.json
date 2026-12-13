@@ -1,0 +1,34 @@
+{
+  "id": "lexical-L01-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U01.column",
+  "contentHash": "f195f4ba730dba8d5b1d588731dd57739307ad86407d787d3859a88263771e14",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-trial-commute",
+  "author": "codex-trial-start",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "British Council, Ergative verbs 冒頭から Common ergative verbs、試合の開始の例まで",
+      "check": "今回原文を再確認。開閉・沸騰で、自動詞の主語が他動詞の目的語に対応する。start と stop の両方が一覧にあり、start には試合を使う例もある。コラムの送風機は同じ関係を試す独自例。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "British Council, Clause structure and verb patterns の Transitive and intransitive verbs、Other patterns",
+      "check": "今回原文を再確認。歌う例では歌い手を主語に保ったまま目的語の有無が変わる。Other patterns の開閉と沸騰では変化を受ける物が文中で違う位置を占める。歌う例に扇風機と同じ役割交替は生じない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "前版 hear-L01-U01.column の指紋を旧正本で確認。コラム本体と前提IDは同一。今回も原資料と照合した。新しい時間句を外した The motor stops. だけで変化を報告できることが問いへの足場になる。扇風機の位置と動詞の一致を同時に観察し、単なる言い忘れという案を歌う例と比較できる。文法上の役割から操作の有無や実際の処理手順を断定しない。資料は動詞パターンの記述を支え、二段階の説明は学習用の解釈にとどめている。"
+}

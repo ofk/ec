@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-trial-start",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "status": "accepted",
+  "id": "lexical-L02-U08",
+  "entityId": "L02-U08",
+  "contentHash": "d42269f69344440784b1eaf100f584a46c8ba2394f4368de3520196ff79f053c",
+  "kind": "lesson",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma、SFI Rank",
+      "check": "固定CSVのファイル指紋を照合し、meet 135、often 288、near 427 を確認。新しい練習の既習語をこの章の新出語として加算していない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 外国語 第2 英語 2（1）エ・（2）ア、イ",
+      "check": "本文で意味のある場面による反復と、身近な情報を整理してやり取りする活動を確認。地図を示す連絡課題は、習慣と翌日の集合を分けて伝え、相手の聞き返しに答える。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 外国語 第2 英語 2（1）エ 文法事項 d 前置詞",
+      "check": "本文に前置詞があることを確認。今回の near the station と at eight で集合場所と時刻を区別。特定の前置詞ごとの公式指定までは読み取らない。"
+    },
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "British Council「How often」冒頭の一語の頻度表現、a lot の段落、How often 1 直後の every の項",
+      "check": "今回、掲載元で本動詞の前と be の後という基本位置、頻度を示す a lot の節末用法、every と日や時間の組合せを確認。助動詞を含む仕組みの説明と長さの仮説は教材の解釈。書誌の抜粋指紋は再現未確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "音声規則が例に挙げていた line0 は五時の報告だけで、時刻の訂正がなかった。",
+      "resolution": "改訂者が七時から八時に直す既存の line2 へ参照を変更したことを確認。追加の転移課題は例示に使っていない。",
+      "blocking": false
+    }
+  ],
+  "english": "散歩の日課を現在形で述べる。車で移動するとだけ聞いても運転者は分からず、Kim drives. が判断材料になる。Jo walks. は徒歩を表す。提案には Let’s と動詞の原形を設問内で教え、明日の移動には既習の短縮形を使う。",
+  "translation": "毎日五時に集まる場所は here。駅は歩いて向かう先。after an hour は戻るまでの時間で、毎時の集合とする誤読を訂正できる。音声メモは駅の近くを保ち九時を八時に変更。話し手の同乗とキムの運転、ジョーの徒歩が訳と解答で一致する。",
+  "scope": "追加2原稿と3活動を除き音声規則の参照を旧版に戻すと、前回の codex-advanced による承認指紋 63a346ba9710eaea7a5c9368edccc21da85fa35dda6b2e72b0f34f8b72ded342 と一致。今回は L01-U01 の Where?、here、come back、every day、after an hour と L01-U07 の walk、go by car、drive、take the train を再使用する場面を照合。L02-U02 の未来表現、L02-U03 の駅の表現につながる。語形の再出現だけで定着を判定しない。",
+  "audio": "追加2原稿の語注・訳・参照先と meSpeak 2.0.2 en-us の表示を確認。散歩は英文を示す読解。相乗りの転移は設問に英文を載せず、直前の場所訂正とは異なる時刻の訂正を聞く。WAV の実聴は行わず、対照強勢と合成品質は未確認。",
+  "assessment": "固定試験は場所・時・頻度の理解、訂正の把握、作文と応答が目標。新しい転移は九時から八時への変更で、固定の八時から九時への依頼と答えが異なる。移動手段に基づく場所の決めつけを避けて地図を指す練習は、書く・話す目標と整合。試験の採点精度や難度は未測定。"
+}

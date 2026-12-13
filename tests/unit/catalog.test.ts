@@ -114,3 +114,59 @@ test("initial level teaches every due frequency item with real examples and thre
     }
   }
 });
+
+test("time and travel words have distinct productive practice and recur in the meeting lesson", () => {
+  const next = lesson.parse(json("data/lessons/L02-U08.json"));
+  const later = next.activities.filter((a) =>
+    ["L02-U08.readSchedule", "L02-U08.hearRideChange", "L02-U08.sendRideChange"].includes(a.id),
+  );
+  const formsIn = (s: string): string[] => s.toLowerCase().match(/[a-z']+/g) ?? [];
+  const reuse = later.flatMap((a) => {
+    const sentence = next.sentences.find((s) => s.id === a.sentenceRef);
+    return formsIn(sentence?.en ?? a.answer);
+  });
+  for (const [unit, words] of [
+    ["L01-U01", ["where", "here", "back", "every", "day", "after", "hour"]],
+    ["L01-U07", ["train", "car", "walk", "drive"]],
+  ] as const) {
+    const p = plan.parse(json("data/curriculum/units/" + unit + ".json"));
+    const l = lesson.parse(json("data/lessons/" + unit + ".json"));
+    const productive = p.objectives
+      .filter((o) => o.skill === "speaking" || o.skill === "writing")
+      .map((o) => o.id);
+    for (const lemma of words) {
+      const word = l.words.find((w) => w.lemma === lemma)!;
+      expect(p.senseRefs).toContain(word.id);
+      for (const section of p.exam.sections) expect(formsIn(section.instructions)).toContain(lemma);
+      const answers = new Set<string>();
+      for (const stage of ["retrieval", "revisit", "transfer"]) {
+        const task = l.activities.find(
+          (a) =>
+            a.stage === stage &&
+            a.targets.includes(word.id) &&
+            a.objectiveRefs.some((id) => productive.includes(id)) &&
+            word.forms.some((form) => formsIn(a.answer).includes(form)),
+        );
+        expect(task, word.id + " " + stage).toBeDefined();
+        answers.add(task!.answer);
+      }
+      expect(answers.size, word.id).toBe(3);
+      expect(
+        word.forms.some((form) => reuse.includes(form)),
+        word.id,
+      ).toBe(true);
+    }
+  }
+});
+
+test("the new listening transfer changes the equipment and timing of the rehearsed report", () => {
+  const l = lesson.parse(json("data/lessons/L01-U01.json"));
+  const rehearsal = l.activities.find((a) => a.id === "L01-U01.trial.revisit.interval")!;
+  const transfer = l.activities.find((a) => a.id === "L01-U01.trial.transfer.exhibit")!;
+  const recording = l.sentences.find((s) => s.id === transfer.sentenceRef)!;
+  expect(rehearsal.answer).toContain("fans start every hour");
+  expect(recording.en).toContain("motor stops every day");
+  expect(recording.en).toContain("after an hour");
+  expect(transfer.answer).toContain(recording.en);
+  expect(transfer.prompt).not.toMatch(/motor|モーター|毎日|一時間/);
+});

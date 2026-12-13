@@ -8,8 +8,8 @@
     "primaryGuide",
     "juniorGuide"
   ],
-  "introduction": "通勤方法を紹介します。相手は今どこにいるかを知りたいのでしょうか。それとも日頃の習慣でしょうか。",
-  "summary": "今も続く習慣を現在形で示します。goes と takes を交互に読み、語尾の振動の違いを確かめます。",
+  "introduction": "通勤方法を紹介します。「車で通う人」と「運転する人」を別々に記録するとしたら、同じ名前を両方の欄に書いてよいでしょうか。ふだんの行動を表す文から、分かることを整理します。",
+  "summary": "車で通うことだけが分かれば goes by car、自分で運転して通うなら drives to work と言えます。どちらも一人の同僚についての表現です。主語を I に替えて言い直し、次は徒歩、電車、バスでの通勤も説明してみましょう。",
   "words": [
     {
       "id": "L01-U07.go.travel",
@@ -115,15 +115,120 @@
         "variant": "米語",
         "sha256": "74352e75f6cbc6b8f467c5bbf6680c5adb22607b697071d2de0fbf9b18045e92"
       }
+    },
+    {
+      "id": "L01-U07.train.transport",
+      "lemma": "train",
+      "pos": "名詞",
+      "ipa": "/treɪn/",
+      "syllables": 1,
+      "stress": "一音節。/t/ と /r/ の間に母音を入れず、/eɪ/ を一つの山に。",
+      "forms": [
+        "train",
+        "trains"
+      ],
+      "meaning": "列車、ここでは通勤に使う電車。",
+      "pattern": "go by train / take the train",
+      "exampleRef": "L01-U07.s3",
+      "register": "いつもの交通手段は by train、電車に乗ることは take the train と言えます。",
+      "selection": "NGSL 1.2 見出し順位 289。語義別の順位は不明。バスと電車を使い分け、行きと帰りの経路を伝えます。",
+      "audio": {
+        "id": "L01-U07-commute-train",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cc1621df5c5347922ee230923737a48af4a90290f84851e59689dc95bfa16b3f"
+      }
+    },
+    {
+      "id": "L01-U07.car.vehicle",
+      "lemma": "car",
+      "pos": "名詞",
+      "ipa": "/kɑr/",
+      "syllables": 1,
+      "stress": "一音節。ここでは米語の発音で語末の r まで続けます。",
+      "forms": [
+        "car",
+        "cars"
+      ],
+      "meaning": "車、乗用車。",
+      "pattern": "go by car",
+      "exampleRef": "L01-U07.carpool",
+      "register": "by car は移動手段を示します。乗せてもらう人も使えます。",
+      "selection": "NGSL 1.2 見出し順位 260。語義別の順位は不明。運転者が分からない場合にも、確かな情報を伝えます。",
+      "audio": {
+        "id": "L01-U07-commute-car",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5b5d7b65384a2f5ffade96e12045e51a5ef51c839161a8dde2ae3eb9a952f1a6"
+      }
+    },
+    {
+      "id": "L01-U07.walk.onFoot",
+      "lemma": "walk",
+      "pos": "動詞",
+      "ipa": "/wɔk/",
+      "syllables": 1,
+      "stress": "一音節。l は読まず、語末の /k/ の後に母音を足しません。",
+      "forms": [
+        "walk",
+        "walks",
+        "walked",
+        "walking"
+      ],
+      "meaning": "歩く、歩いて行く。",
+      "pattern": "walk to work",
+      "exampleRef": "L01-U07.onFoot",
+      "register": "通勤の話では walk to work で「職場まで歩く」。動詞自体に移動の仕方が含まれます。",
+      "selection": "NGSL 1.2 見出し順位 339。語義別の順位は不明。乗り物を使わない場合の通勤方法を説明します。",
+      "audio": {
+        "id": "L01-U07-commute-walk",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7a62fd7627b7ac27a40765fa82602ceaa31c37445b6a4d282018740ad1710637"
+      }
+    },
+    {
+      "id": "L01-U07.drive.operate",
+      "lemma": "drive",
+      "pos": "動詞",
+      "ipa": "/draɪv/",
+      "syllables": 1,
+      "stress": "一音節。/aɪ/ を一つの山に。最後は上の歯と下唇を軽く触れ合わせて /v/。",
+      "forms": [
+        "drive",
+        "drives",
+        "drove",
+        "driven",
+        "driving"
+      ],
+      "meaning": "自分で車を運転する。",
+      "pattern": "drive to work",
+      "exampleRef": "L01-U07.driver",
+      "register": "運転を担当する人を主語にして、車通勤の様子を具体的に伝えます。",
+      "selection": "NGSL 1.2 見出し順位 387。語義別の順位は不明。乗る人と運転者を区別し、相乗りの分担を伝えます。",
+      "audio": {
+        "id": "L01-U07-commute-drive",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "19466ed3c70e31632c84cbd5112590d6508632f33d8a94e0f2488a18250606f1"
+      }
     }
   ],
   "constructions": [
     {
       "id": "L01-U07.habit",
-      "form": "主語 ＋ usually ＋ 動詞の現在形",
-      "meaning": "いつもとは限らない、ふだんの行動を伝えます。",
-      "conditions": "I や they なら go、take。一人の名前や she なら goes、takes。usually はここでは一般動詞の前です。",
-      "contrast": "go by bus と take the bus はどちらもバスを使う意味です。by bus に the は入りません。",
+      "form": "主語 ＋（usually）＋ 動詞の現在形",
+      "meaning": "ふだんの行動を伝えます。usually を添えると「たいてい」と頻度も示せます。",
+      "conditions": "I や they なら go、take、walk、drive。一人の名前や she なら goes、takes、walks、drives。usually はここでは一般動詞の前です。",
+      "contrast": "go by bus と take the bus はどちらもバスを使う意味です。交通手段を示す by bus、by train、by car に冠詞は付きません。",
       "exampleRef": "L01-U07.s2"
     }
   ],
@@ -131,7 +236,7 @@
     {
       "id": "L01-U07.sound.third",
       "rule": "goes の末尾 /z/ は声帯が振動し、takes の末尾 /s/ は息の摩擦が中心です。",
-      "contrast": "直前の母音と /k/ の差を意識します。どちらの語尾にも別の母音を入れません。",
+      "contrast": "母音で終わる go と /v/ で終わる drive には /z/ を、/k/ で終わる take と walk には /s/ を続けます。どの語尾にも母音を足しません。",
       "exampleRef": "L01-U07.s5"
     }
   ],
@@ -175,7 +280,7 @@
       "id": "L01-U07.s2",
       "en": "Jo usually takes the bus.",
       "ja": "ジョーはたいていバスを使います。",
-      "analysis": "一人の習慣なので takes。usually が頻度を示します。",
+      "analysis": "主語の Jo は三人称単数なので takes。I なら take です。usually が頻度を示します。",
       "constructionRefs": [
         "L01-U07.habit"
       ],
@@ -237,7 +342,7 @@
         },
         {
           "surface": "train",
-          "gloss": "電車"
+          "senseRef": "L01-U07.train.transport"
         }
       ],
       "audio": {
@@ -276,7 +381,7 @@
         },
         {
           "surface": "train",
-          "gloss": "電車"
+          "senseRef": "L01-U07.train.transport"
         },
         {
           "surface": "We",
@@ -343,7 +448,7 @@
         },
         {
           "surface": "train",
-          "gloss": "電車"
+          "senseRef": "L01-U07.train.transport"
         }
       ],
       "audio": {
@@ -391,7 +496,7 @@
         },
         {
           "surface": "train",
-          "gloss": "電車"
+          "senseRef": "L01-U07.train.transport"
         },
         {
           "surface": "They",
@@ -425,6 +530,245 @@
       "constructionRefs": [
         "L01-U07.habit"
       ]
+    },
+    {
+      "id": "L01-U07.carpool",
+      "en": "We usually go by car.",
+      "ja": "私たちはふだん車で通います。",
+      "analysis": "分かるのは移動手段までです。誰がハンドルを握るのかは、まだ空欄にしておきます。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で（交通手段）"
+        },
+        {
+          "surface": "car",
+          "senseRef": "L01-U07.car.vehicle"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-commute-carpool",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "86467ab267a73c31ab0085421e3cdb1a45e8c409e775b6c53dc69b0fea71e49a"
+      }
+    },
+    {
+      "id": "L01-U07.driver",
+      "en": "Kim usually drives to work.",
+      "ja": "キムはふだん自分で車を運転して職場に行きます。",
+      "analysis": "運転するのは主語の Kim です。to work はここでは「職場へ」という行き先です。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "drives",
+          "senseRef": "L01-U07.drive.operate"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "work",
+          "gloss": "職場"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-commute-driver",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d2555eca14dcd99285fa234584c46195ae95e77233b71606015405b64f810e70"
+      }
+    },
+    {
+      "id": "L01-U07.onFoot",
+      "en": "Mia usually walks to work.",
+      "ja": "ミアはふだん職場まで歩きます。",
+      "analysis": "walks は歩いて行くことを一語で示します。drives と同じ位置に置き、語尾は /s/ に変わります。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Mia",
+          "gloss": "人名ミア"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "walks",
+          "senseRef": "L01-U07.walk.onFoot"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "work",
+          "gloss": "職場"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-commute-onFoot",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "fbb948d6bb083ea57d379a35618e3df37a159018c16c7578bb8ef2577992e4ff"
+      }
+    },
+    {
+      "id": "L01-U07.carAudio",
+      "en": "Ben and Jo go by car. Jo usually drives.",
+      "ja": "ベンとジョーは車で通います。運転はたいていジョーがします。",
+      "analysis": "二人が車を利用し、一人がふだんの運転を担当します。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で（交通手段）"
+        },
+        {
+          "surface": "car",
+          "senseRef": "L01-U07.car.vehicle"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "drives",
+          "senseRef": "L01-U07.drive.operate"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-commute-carAudio",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6b61d4f83af0ff2f8bcc03fd157ca6954c8a7f20ef30af9ba5b0d3c7a1367414"
+      }
+    },
+    {
+      "id": "L01-U07.tripAudio",
+      "en": "Kim and Lee usually go there by car. Lee drives. Sam walks.",
+      "ja": "キムとリーはふだんそこへ車で行きます。リーが運転し、サムは歩いて行きます。",
+      "analysis": "車で行くのは二人です。二文目と三文目の主語はそれぞれ一人です。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名リー"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "there",
+          "gloss": "そこへ"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で（交通手段）"
+        },
+        {
+          "surface": "car",
+          "senseRef": "L01-U07.car.vehicle"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名リー"
+        },
+        {
+          "surface": "drives",
+          "senseRef": "L01-U07.drive.operate"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "walks",
+          "senseRef": "L01-U07.walk.onFoot"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-commute-tripAudio",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b1502caf5f8717fe4dd185b926fe1555da569ad5a6217d09fe630a6bd0889139"
+      }
     }
   ],
   "activities": [
@@ -447,9 +791,9 @@
     {
       "id": "L01-U07.explanation",
       "stage": "explanation",
-      "prompt": "通勤手段と習慣を説明するときに、何を先に判断しますか。",
-      "answer": "I や they なら go、take。一人の名前や she なら goes、takes。usually はここでは一般動詞の前です。",
-      "reason": "go by bus と take the bus はどちらもバスを使う意味です。by bus に the は入りません。",
+      "prompt": "通勤方法を記録するとき、何を先に判断しますか。車なら必ず自分で運転するのでしょうか。",
+      "answer": "まず主語と動詞を組にします。I go、Jo goes のように主語で動詞の形が変わります。続いて、go by train や go by car は乗り物、walk と drive は本人の行動を表すことに注目します。",
+      "reason": "相乗りの例で We go by car. と聞くと、車を使うことが分かります。I drive. と続けば、話し手が運転することまで分かります。",
       "objectiveRefs": [
         "L01-U07.goal.reading",
         "L01-U07.goal.listening",
@@ -462,7 +806,11 @@
         "L01-U07.bus.transport",
         "L01-U07.usually.frequency",
         "L01-U07.habit",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport",
+        "L01-U07.car.vehicle",
+        "L01-U07.walk.onFoot",
+        "L01-U07.drive.operate"
       ]
     },
     {
@@ -470,7 +818,7 @@
       "stage": "worked",
       "prompt": "Jo usually takes the bus.　文を区切り、意味を追います。",
       "answer": "ジョーはたいていバスを使います。",
-      "reason": "一人の習慣なので takes。usually が頻度を示します。",
+      "reason": "主語の Jo は三人称単数なので takes。I なら take です。usually が頻度を示します。",
       "objectiveRefs": [
         "L01-U07.goal.reading"
       ],
@@ -536,6 +884,40 @@
       "sentenceRef": "L01-U07.s2"
     },
     {
+      "id": "L01-U07.routes",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、「私はたいてい電車で、ジョーはたいてい車で通う」を二文で書きます。ジョーが運転しているかは不明です。",
+      "answer": "I usually take the train. Jo usually goes by car.",
+      "reason": "電車は I usually go by train. も使えます。ジョーは同乗者かもしれないので、ここでは移動手段だけを書きます。",
+      "objectiveRefs": [
+        "L01-U07.goal.writing"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.usually.frequency",
+        "L01-U07.train.transport",
+        "L01-U07.car.vehicle",
+        "L01-U07.habit"
+      ]
+    },
+    {
+      "id": "L01-U07.drivers",
+      "stage": "retrieval",
+      "prompt": "「リーは職場まで歩く。私は運転して職場に行く」を声に出します。歩く人の動詞の語尾まで発音します。",
+      "answer": "Lee walks to work. I drive to work.",
+      "reason": "to work が行き先です。主語が Lee なら walks、自分が運転するなら I drive を使います。",
+      "objectiveRefs": [
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.walk.onFoot",
+        "L01-U07.drive.operate",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
       "id": "L01-U07.processing",
       "stage": "processing",
       "prompt": "We usually take the train. He goes by bus. で頻度を明示したのはどの人たち？",
@@ -549,6 +931,24 @@
         "L01-U07.take.ride",
         "L01-U07.bus.transport",
         "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.train.transport"
+      ]
+    },
+    {
+      "id": "L01-U07.travelRecord",
+      "stage": "processing",
+      "prompt": "通勤届に Pat usually goes by car. Sue walks to work. とあります。「パットが運転、スーが同乗」と記録してよいですか。",
+      "answer": "運転者は不明です。スーは歩いて通います。",
+      "reason": "一文目からはパットのふだんの交通手段まで、二文目からはスー自身の移動の仕方までが分かります。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.usually.frequency",
+        "L01-U07.car.vehicle",
+        "L01-U07.walk.onFoot",
         "L01-U07.habit"
       ]
     },
@@ -568,8 +968,27 @@
         "L01-U07.bus.transport",
         "L01-U07.usually.frequency",
         "L01-U07.habit",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport"
       ]
+    },
+    {
+      "id": "L01-U07.hearDriver",
+      "stage": "listening",
+      "prompt": "相乗りの連絡です。車を使う人の名前を全員挙げてください。たいてい運転するのは誰でしょう。",
+      "answer": "ベンとジョーが車を使い、ふだんの運転はジョーです。 Ben and Jo go by car. Jo usually drives.",
+      "reason": "go の主語は二人、drives の主語はジョー一人です。usually がかかるのは二文目の動詞です。",
+      "objectiveRefs": [
+        "L01-U07.goal.listening"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.car.vehicle",
+        "L01-U07.usually.frequency",
+        "L01-U07.drive.operate",
+        "L01-U07.habit"
+      ],
+      "sentenceRef": "L01-U07.carAudio"
     },
     {
       "id": "L01-U07.writing",
@@ -585,7 +1004,8 @@
         "L01-U07.take.ride",
         "L01-U07.bus.transport",
         "L01-U07.usually.frequency",
-        "L01-U07.habit"
+        "L01-U07.habit",
+        "L01-U07.train.transport"
       ]
     },
     {
@@ -622,7 +1042,8 @@
         "L01-U07.take.ride",
         "L01-U07.bus.transport",
         "L01-U07.habit",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport"
       ]
     },
     {
@@ -642,7 +1063,8 @@
         "L01-U07.bus.transport",
         "L01-U07.usually.frequency",
         "L01-U07.habit",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport"
       ]
     },
     {
@@ -658,9 +1080,30 @@
         "L01-U07.habit",
         "L01-U07.usually.frequency",
         "L01-U07.go.travel",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport"
       ],
       "sentenceRef": "L01-U07.s3"
+    },
+    {
+      "id": "L01-U07.share",
+      "stage": "revisit",
+      "prompt": "先ほどの答えを伏せて、同僚のメモを三人分の通勤紹介に直します。「スーは徒歩。私とサムはたいてい車。運転役はサム」。三文で言ってから書きます。",
+      "answer": "Sue walks to work. Sam and I usually go by car. Sam drives.",
+      "reason": "スーとサムを別々に主語にすると walks と drives。二人をまとめると go に戻ります。",
+      "objectiveRefs": [
+        "L01-U07.goal.writing",
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.car.vehicle",
+        "L01-U07.usually.frequency",
+        "L01-U07.walk.onFoot",
+        "L01-U07.drive.operate",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
     },
     {
       "id": "L01-U07.transfer",
@@ -679,7 +1122,8 @@
         "L01-U07.bus.transport",
         "L01-U07.usually.frequency",
         "L01-U07.habit",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport"
       ]
     },
     {
@@ -697,9 +1141,50 @@
         "L01-U07.go.travel",
         "L01-U07.take.ride",
         "L01-U07.bus.transport",
-        "L01-U07.sound.third"
+        "L01-U07.sound.third",
+        "L01-U07.train.transport"
       ],
       "sentenceRef": "L01-U07.listeningExtension"
+    },
+    {
+      "id": "L01-U07.teamTravel",
+      "stage": "transfer",
+      "prompt": "週末の練習会です。「私たちはたいてい車で行き、私が運転する。リーは歩いて行く」。会場までの行き方を、新しい仲間に三文で書いて伝え、声でも言ってみましょう。",
+      "answer": "We usually go by car. I drive. Lee walks.",
+      "reason": "一文目は乗り物、二文目は運転する人、三文目は徒歩で来る人を示します。目的地が共有されていれば行き先を省けます。",
+      "objectiveRefs": [
+        "L01-U07.goal.speaking",
+        "L01-U07.goal.writing"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.usually.frequency",
+        "L01-U07.car.vehicle",
+        "L01-U07.walk.onFoot",
+        "L01-U07.drive.operate",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.hearTrip",
+      "stage": "transfer",
+      "prompt": "別のグループの活動記録を聞きます。三人の名前とそれぞれの移動手段を聞き取ってください。運転を担当するのは誰ですか。",
+      "answer": "キムとリーはたいてい車で、運転するのはリーです。サムは徒歩です。 Kim and Lee usually go there by car. Lee drives. Sam walks.",
+      "reason": "車で通う二人の名前のうち、drives の直前の名前が運転者です。最後の walks の末尾は /s/ です。",
+      "objectiveRefs": [
+        "L01-U07.goal.listening"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.usually.frequency",
+        "L01-U07.car.vehicle",
+        "L01-U07.drive.operate",
+        "L01-U07.walk.onFoot",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ],
+      "sentenceRef": "L01-U07.tripAudio"
     }
   ],
   "columns": [
@@ -747,7 +1232,7 @@
         {
           "id": "L01-U07.evidence",
           "type": "evidence",
-          "body": "British Council の Present simple は、今も定期的に起きる出来事と一般に成り立つことを分け、頻度を示す副詞も紹介しています。この語形変化を通勤の例に当てはめると、He takes ...（彼は乗る）に対して They take ...（彼らは乗る）です。週一度でも毎日でも、一人なら takes のままです。語尾の s は習慣の強さを符号化してはいません。"
+          "body": "British Council の Present simple は、今も定期的に起きる出来事と一般に成り立つことを分け、頻度を示す副詞も紹介しています。この語形変化を通勤の例に当てはめると、He takes ...（彼は乗る）に対して They take ...（彼らは乗る）です。週一度でも毎日でも、主語が He なら takes のままです。語尾の s は習慣の強さを符号化してはいません。"
         },
         {
           "id": "L01-U07.alternative",

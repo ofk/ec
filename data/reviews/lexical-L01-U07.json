@@ -1,0 +1,46 @@
+{
+  "id": "lexical-L01-U07",
+  "schemaVersion": 1,
+  "entityId": "L01-U07",
+  "contentHash": "3f4744de96a338b7b72a8b9f7fe5e4055adf9e029217d55c2bd54ba9e70ba826",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-lexical-review",
+  "author": "codex-trial-commute",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "British Council, Present simple 冒頭、Present simple questions、Present simple negatives、Present simple and present time",
+      "check": "旧版 hear-L01-U07 の書誌を継承し、今回も掲載先を確認。三人称単数、頻度副詞、規則的な行為と一般的事実の区別を照合した。通勤手段や take の対照は教材独自の適用。登録されたウェブ抜粋の指紋の再現は行っていない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 生CSV、Lemma と SFI Rank",
+      "check": "SHA-256 が登録値と一致。go 31、take 59、bus 810、usually 555、train 289、car 260、walk 339、drive 387 を今回の原表で照合。語義ごとの順位は示していない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "付録3 PDF pp.157–158 外国語活動 英語 1、2",
+      "check": "旧版と同じ資料を開き、身近な事柄を聞き、基本表現を用いて伝え合う目標を確認。通勤は成人向けに選んだ場面。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "第2章 動詞の時制及び相など、PDF p.49、本文 p.46",
+      "check": "旧版での対応づけを踏まえ、今回は現在形による反復行為の例を解説本文で確認。junior-065 の通勤手段を二文で書く課題と整合する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "従来の s2 と worked の説明は単数であれば一律に takes とする読みが残っていた。",
+      "resolution": "Jo は三人称単数で、I なら take となる対照を両方に明示したことを確認。drivers の理由でも Lee と I を明記した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧版の本文指紋と出典依存を照合してから、改訂後の全11例・22活動を確認。by train と take the train の冠詞の違いが一貫している。go by car は同乗でも使え、drive は運転者を示す。walk と drive に行き先を続ける例と、目的地が共有された練習会の省略とを使い分けている。",
+  "translation": "「たいてい」の範囲を確認。Ben と Jo が車を使い、通常運転するのは Jo という訳からは、例外なく Jo とは読めない。通勤届で Pat の運転を推定せず、Sue の徒歩を独立に判断させる。",
+  "scope": "8語義と目標を照合。旧版で語注だった train が電車の意味で例文・想起・再訪・旅行の報告に接続。新規の car、walk、drive はメモを三文に直す再訪から練習会の案内に移り、同じ現在形で手段と担当者を分ける。",
+  "audio": "原稿・音声ID・米語TTS指定を確認。hearTrip は Kim と Lee が車、Lee が運転、Sam が徒歩の原稿と一致。新4語のIPAと語末音を照合し、CMUdict の train、car、walk、walks、drive、drives も補助確認。walk の母音は米語の一変種。波形は利用条件に従い未参照で発音実聴も未実施。",
+  "assessment": "既存の4技能・各5問の設計を保持。各技能で新作4問に追加4語を分けて扱い、読解・作文では手段しか分からない場合の推論を制限し、聴解・応答では徒歩と運転を区別する。実出題と学習者の達成は未確認。"
+}

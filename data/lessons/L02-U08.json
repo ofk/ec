@@ -102,7 +102,7 @@
       "id": "L02-U08.sound.timeStress",
       "rule": "訂正では新しく伝える時刻を少し長く、はっきり言います。",
       "contrast": "時刻が同じで場所を直すときは、場所を目立たせます。合成音声の強さは目安です。",
-      "exampleRef": "L02-U08.line0"
+      "exampleRef": "L02-U08.line2"
     }
   ],
   "sentences": [
@@ -384,6 +384,200 @@
       "constructionRefs": [
         "L02-U08.adjunct"
       ]
+    },
+    {
+      "id": "L02-U08.walkSchedule",
+      "en": "We meet here at five every day. We walk to the station. We come back here after an hour.",
+      "ja": "私たちは毎日五時にここに集まります。駅まで歩きます。一時間たつとここに戻ってきます。",
+      "analysis": "every day は集まる頻度、after an hour は出発から戻るまでの時間です。come back here で出発点に戻ります。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここで"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "five",
+          "gloss": "五時"
+        },
+        {
+          "surface": "every",
+          "gloss": "〜ごとに"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "walk",
+          "gloss": "歩いて行く"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "come",
+          "gloss": "来る"
+        },
+        {
+          "surface": "back",
+          "gloss": "元の場所へ"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここへ"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜経ってから"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "hour",
+          "gloss": "時間"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ],
+      "audio": {
+        "id": "L02-U08-walkSchedule",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b29f7d21b78843745e91d16e0b6e0aa13040def5d3d309bc39478444b4b46dee"
+      }
+    },
+    {
+      "id": "L02-U08.rideChange",
+      "en": "Kim and I go by car. Kim drives. Jo walks. We meet near the station at nine. Sorry, at eight.",
+      "ja": "キムと私は車で行きます。運転するのはキムです。ジョーは歩いて行きます。駅の近くで九時に集まります。すみません、八時です。",
+      "analysis": "by car だけでは決まらない運転者を次の一文が示します。最後に訂正されるのは時刻だけです。",
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "キム"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "go",
+          "gloss": "行く"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で（移動手段）"
+        },
+        {
+          "surface": "car",
+          "gloss": "車"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "キム"
+        },
+        {
+          "surface": "drives",
+          "gloss": "運転する"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "ジョー"
+        },
+        {
+          "surface": "walks",
+          "gloss": "歩いて行く"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "near",
+          "senseRef": "L02-U08.near.close"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九時"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "すみません"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "eight",
+          "gloss": "八時"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ],
+      "audio": {
+        "id": "L02-U08-rideChange",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5a1c09472bbe08ed0feb61f8004bb7c5a2ee22aad7fada7b5f3093f22972e63a"
+      }
     }
   ],
   "activities": [
@@ -496,6 +690,21 @@
       "targets": [
         "L02-U08.adjunct"
       ]
+    },
+    {
+      "id": "L02-U08.readSchedule",
+      "stage": "processing",
+      "prompt": "散歩の案内です。We meet here at five every day. We walk to the station. We come back here after an hour. 集合はどこで、何時ですか。「一時間ごとに集まる」と記録した人に、どの表現を読み違えたのか説明してください。",
+      "answer": "毎日五時にここで集合します。after an hour は戻るまでの時間です。",
+      "reason": "meet に付く every day が「毎日」。come back に付く after an hour は「一時間後に」です。「一時間ごとに」なら every hour です。駅は途中の目的地です。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading"
+      ],
+      "targets": [
+        "L02-U08.meet.gather",
+        "L02-U08.adjunct"
+      ],
+      "sentenceRef": "L02-U08.walkSchedule"
     },
     {
       "id": "L02-U08.listening",
@@ -627,6 +836,40 @@
         "L02-U08.sound.timeStress"
       ],
       "sentenceRef": "L02-U08.listeningExtension"
+    },
+    {
+      "id": "L02-U08.hearRideChange",
+      "stage": "transfer",
+      "prompt": "三人で出かける日の音声メモです。相乗りする二人のうち、運転するのは誰ですか。徒歩の人、集合場所、訂正前と訂正後の時刻も書き留めてください。",
+      "answer": "運転はキム。話し手も車に乗り、ジョーは徒歩です。集合は駅の近くで、九時から八時に変わりました。　Kim and I go by car. Kim drives. Jo walks. We meet near the station at nine. Sorry, at eight.",
+      "reason": "車を使う二人のうち、drives の主語が運転者です。最後の at eight が at nine を置き換えます。場所は near the station のままです。",
+      "objectiveRefs": [
+        "L02-U08.goal.listening"
+      ],
+      "targets": [
+        "L02-U08.near.close",
+        "L02-U08.meet.gather",
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ],
+      "sentenceRef": "L02-U08.rideChange"
+    },
+    {
+      "id": "L02-U08.sendRideChange",
+      "stage": "transfer",
+      "prompt": "別の日の連絡です。待ち合わせを提案する表現は Let’s ＋ 動詞の原形です。地図を一緒に見ながら、次のメモを英語にしてください。「駅の近くでよく会います。明日はここで七時に会いましょう。私は電車で行きます」。相手に場所だけ聞き返されたら、地図を指して答えます。二人分のやり取りも声に出しましょう。",
+      "answer": "We often meet near the station. Let's meet here at seven tomorrow. I'll take the train.　相手の聞き返しは Where?　地図を指して Here.",
+      "reason": "often は普段の頻度、at seven tomorrow は次の約束を示します。ここでの here は地図を一緒に見ているので通じます。電車の利用から集合場所が駅だとは決められません。",
+      "objectiveRefs": [
+        "L02-U08.goal.writing",
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.often.frequency",
+        "L02-U08.meet.gather",
+        "L02-U08.near.close",
+        "L02-U08.adjunct"
+      ]
     }
   ],
   "columns": [

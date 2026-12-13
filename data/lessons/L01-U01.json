@@ -9,8 +9,8 @@
     "primaryGuide",
     "juniorGuide"
   ],
-  "introduction": "試運転の手順を英語で記録します。「動くのは何か」と「動かすのは誰か」は別の問いです。まず前者だけを報告できる形を作ります。",
-  "summary": "一つの主語と現在の動詞で出来事を一つ述べます。次に機器の数を変え、名詞と動詞のどちらに s が残るか確かめます。",
+  "introduction": "試運転で「止まります」とだけ聞いたら、何を確認しますか。まず何がどう動くかを英語で記録します。次に、運搬ロボットが止まる場所、送風機が動く頻度、モーターが止まるまでの時間を順に伝えます。",
+  "summary": "点検記録を「何が」「どうなる」でいったん区切り、台数を変えて名詞と動詞の語尾を確かめます。次に停止位置を尋ね、指さして答えてください。最後に「毎時間止まる」と「一時間後に止まる」を言い分け、どちらが繰り返す動きか説明しましょう。",
   "words": [
     {
       "id": "L01-U01.start.run",
@@ -115,6 +115,176 @@
         "variant": "米語",
         "sha256": "994aea83551c9c1f6b64fa9e231383ec7bab4faffa7ae87161442ee6c6fa385c"
       }
+    },
+    {
+      "id": "L01-U01.where.place",
+      "lemma": "where",
+      "pos": "疑問副詞",
+      "ipa": "/wɛr/",
+      "syllables": 1,
+      "stress": "唇を丸めて /w/ から始めます。",
+      "forms": [
+        "where"
+      ],
+      "meaning": "どこで、どこに。",
+      "pattern": "Where?",
+      "exampleRef": "L01-U01.record.position",
+      "register": "直前の話について場所だけを聞き返すとき、この一語で通じます。",
+      "selection": "NGSL 1.2 見出し順位 86。語義別の順位は不明。停止位置を確かめる。",
+      "audio": {
+        "id": "L01-U01-trial-where",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0089150b213662f1cb885693f1414336c686ca0dd65cf4e41c96b19c73c2ec91"
+      }
+    },
+    {
+      "id": "L01-U01.here.location",
+      "lemma": "here",
+      "pos": "副詞",
+      "ipa": "/hɪr/",
+      "syllables": 1,
+      "stress": "息を出して /h/ で始めます。",
+      "forms": [
+        "here"
+      ],
+      "meaning": "ここで、ここに。",
+      "pattern": "stop here",
+      "exampleRef": "L01-U01.record.position",
+      "register": "自分のいる所や指し示す所です。来る動きに添えれば「ここへ」と訳せます。",
+      "selection": "NGSL 1.2 見出し順位 98。語義別の順位は不明。停止位置を説明する。",
+      "audio": {
+        "id": "L01-U01-trial-here",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5937be05eeb7af88fd4cb9ac2b8350cc09c9beae3f13d74d01317ff8de0e0c1a"
+      }
+    },
+    {
+      "id": "L01-U01.back.return",
+      "lemma": "back",
+      "pos": "副詞",
+      "ipa": "/bæk/",
+      "syllables": 1,
+      "stress": "一音節で、最後の /k/ の後に母音を足しません。",
+      "forms": [
+        "back"
+      ],
+      "meaning": "元の場所へ。",
+      "pattern": "come back",
+      "exampleRef": "L01-U01.record.return",
+      "register": "既習の come（来る）に添えると「戻ってくる」。点検者の行き来を伝えます。",
+      "selection": "NGSL 1.2 見出し順位 94。語義別の順位は不明。点検場所に戻る動きを述べる。",
+      "audio": {
+        "id": "L01-U01-trial-back",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f36819d1b00e73ce141ac2da2040c1bb008c47d4500a0247e24ca58213d3bdd8"
+      }
+    },
+    {
+      "id": "L01-U01.every.each",
+      "lemma": "every",
+      "pos": "限定詞",
+      "ipa": "/ˈɛvri/",
+      "syllables": 2,
+      "stress": "ここでは最初の音節を強く、二音節で発音します。",
+      "forms": [
+        "every"
+      ],
+      "meaning": "一つ一つの、〜ごとに。",
+      "pattern": "every day",
+      "exampleRef": "L01-U01.record.routine",
+      "register": "この使い方では後ろに単数形を置きます。every hour なら「一時間ごとに」です。",
+      "selection": "NGSL 1.2 見出し順位 180。語義別の順位は不明。運転の繰り返しを表す。",
+      "audio": {
+        "id": "L01-U01-trial-every",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a7a2ad006ee6856a02233491fc66dfca28f4f2f23d44d9ad8c75c4e59b5ac938"
+      }
+    },
+    {
+      "id": "L01-U01.day.period",
+      "lemma": "day",
+      "pos": "名詞",
+      "ipa": "/deɪ/",
+      "syllables": 1,
+      "stress": "/eɪ/ を一音節の中で滑らかに動かします。",
+      "forms": [
+        "day",
+        "days"
+      ],
+      "meaning": "日。一日を単位として数えます。",
+      "pattern": "every day",
+      "exampleRef": "L01-U01.record.routine",
+      "register": "「毎日」は二語に分けて書きます。二日なら two days。",
+      "selection": "NGSL 1.2 見出し順位 85。語義別の順位は不明。日ごとの動作を記録する。",
+      "audio": {
+        "id": "L01-U01-trial-day",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "10103193c79e2bb982efc5d302bcf444dcf5d5c946df3accffc4db7c6de5788b"
+      }
+    },
+    {
+      "id": "L01-U01.after.elapsed",
+      "lemma": "after",
+      "pos": "前置詞",
+      "ipa": "/ˈæftɚ/",
+      "syllables": 2,
+      "stress": "初めの音節を強く。/f/ の次に /t/ を続けます。",
+      "forms": [
+        "after"
+      ],
+      "meaning": "〜が経ってから。",
+      "pattern": "after an hour",
+      "exampleRef": "L01-U01.record.elapsed",
+      "register": "経過した時間を後ろに置きます。起点がいつかは前の説明や状況で決まります。",
+      "selection": "NGSL 1.2 見出し順位 84。語義別の順位は不明。試運転を始めてからの経過を表す。",
+      "audio": {
+        "id": "L01-U01-trial-after",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b37a493357be25aaa6a95f40b4347811ca26b61c9cdf6c62b720540cb8dbba12"
+      }
+    },
+    {
+      "id": "L01-U01.hour.duration",
+      "lemma": "hour",
+      "pos": "名詞",
+      "ipa": "/aʊr/",
+      "syllables": 1,
+      "stress": "ここでは /aʊ/ から /r/ までを一音節で示します。語頭の h は読みません。",
+      "forms": [
+        "hour",
+        "hours"
+      ],
+      "meaning": "時間。長さの単位で、一時間は60分です。",
+      "pattern": "an hour",
+      "exampleRef": "L01-U01.record.elapsed",
+      "register": "母音で始まる音に合わせて an hour。一時間を強調するときは one hour、二時間は two hours です。",
+      "selection": "NGSL 1.2 見出し順位 247。語義別の順位は不明。運転の長さを時間単位で伝える。",
+      "audio": {
+        "id": "L01-U01-trial-hour",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "31e6c20bab160234b11468722f518d54acb39d10526bf91de78fe22e80ea7202"
+      }
     }
   ],
   "constructions": [
@@ -122,9 +292,17 @@
       "id": "L01-U01.sv",
       "form": "S ＋ V",
       "meaning": "S は主語、V は時制を示す動詞。start と stop はここでは装置の変化だけを述べる自動詞です。",
-      "conditions": "一台なら The fan starts. 複数なら The fans start. 主語が第三者で単数の現在形では動詞に s を加えます。主語から書き、平叙文の末尾はピリオドです。",
+      "conditions": "一台なら The fan starts. 複数なら The fans start. 主語が三人称単数のとき、現在形では動詞に s を加えます。主語から書き、平叙文の末尾はピリオドです。",
       "contrast": "Stop! は「止まれ」という命令。The motor stops. はモーターの停止を述べる肯定の文です。停止という意味でも文法上は否定ではありません。",
       "exampleRef": "L01-U01.s3"
+    },
+    {
+      "id": "L01-U01.detail",
+      "form": "S ＋ V に場所や時間を添える",
+      "meaning": "The motor stops.（モーターが止まる）に after an hour を足すと、止まるまでにどれだけ時間が経つかが分かります。",
+      "conditions": "この章では、起動や停止を述べた後ろに、場所の here、頻度の every day、経過を示す after an hour などを置きます。場所と時間を両方示す例では、場所が先です。",
+      "contrast": "The fan starts every hour. は一時間ごとの起動。The fan starts after an hour. は一時間経ってからの起動で、繰り返すかどうかは分かりません。",
+      "exampleRef": "L01-U01.record.elapsed"
     }
   ],
   "phonology": [
@@ -345,6 +523,366 @@
       "constructionRefs": [
         "L01-U01.sv"
       ]
+    },
+    {
+      "id": "L01-U01.record.position",
+      "en": "It stops. Where? It stops here.",
+      "ja": "「それが止まります」「どこで？」「ここで止まります」",
+      "analysis": "試運転中のロボット一台を it で受けます。二人目が場所だけを聞き返し、一人目が停止位置を指し示します。最後の文から here を外すと最初の文に戻ります。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "Where",
+          "senseRef": "L01-U01.where.place"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "here",
+          "senseRef": "L01-U01.here.location"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-position",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f171e8cc2ea990996276751a1abe63816b2f47b4c8ea036e1819e836460e1c8c"
+      }
+    },
+    {
+      "id": "L01-U01.record.return",
+      "en": "We come back here.",
+      "ja": "私たちはここへ戻ってきます。",
+      "analysis": "点検者が出発地点で手順を説明しています。come here なら「ここへ来る」、come back here なら「ここへ戻ってくる」。主語が we なので come のままです。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "come",
+          "gloss": "来る"
+        },
+        {
+          "surface": "back",
+          "senseRef": "L01-U01.back.return"
+        },
+        {
+          "surface": "here",
+          "senseRef": "L01-U01.here.location"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-return",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f08e48a3187bb4cba5c87d29a4e678936ca6be3e33db9ced65d8c4f0cee41534"
+      }
+    },
+    {
+      "id": "L01-U01.record.routine",
+      "en": "The fan starts every day.",
+      "ja": "送風機は毎日起動します。",
+      "analysis": "動くのは一台の送風機。every day は動作を繰り返す頻度です。何日分の記録でも、主語が単数なら動詞は starts です。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "fan",
+          "senseRef": "L01-U01.fan.machine"
+        },
+        {
+          "surface": "starts",
+          "senseRef": "L01-U01.start.run"
+        },
+        {
+          "surface": "every",
+          "senseRef": "L01-U01.every.each"
+        },
+        {
+          "surface": "day",
+          "senseRef": "L01-U01.day.period"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-routine",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d7358a0da92d42503538d53c538bdcf93b31607281912203c423e3d346ecc6b8"
+      }
+    },
+    {
+      "id": "L01-U01.record.elapsed",
+      "en": "The motor stops after an hour.",
+      "ja": "モーターは一時間経つと止まります。",
+      "analysis": "ここでは起動を時間の起点にします。午前九時に起動するなら、停止は午前十時。after an hour だけでは何時に止まるかは決まりません。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "motor",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "after",
+          "senseRef": "L01-U01.after.elapsed"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "hour",
+          "senseRef": "L01-U01.hour.duration"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-elapsed",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "deeb3654d622add975deb1aba05a864aa1a3701b652ddd253c99da52aaf8185f"
+      }
+    },
+    {
+      "id": "L01-U01.record.timer",
+      "en": "The fans start every day. They stop after two hours.",
+      "ja": "送風機は複数台で毎日起動し、二時間経つと止まります。",
+      "analysis": "they は前の文の fans を指します。every day で頻度、after two hours で一回の運転時間が分かります。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "fans",
+          "senseRef": "L01-U01.fan.machine"
+        },
+        {
+          "surface": "start",
+          "senseRef": "L01-U01.start.run"
+        },
+        {
+          "surface": "every",
+          "senseRef": "L01-U01.every.each"
+        },
+        {
+          "surface": "day",
+          "senseRef": "L01-U01.day.period"
+        },
+        {
+          "surface": "They",
+          "gloss": "それらは"
+        },
+        {
+          "surface": "stop",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "after",
+          "senseRef": "L01-U01.after.elapsed"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "hours",
+          "senseRef": "L01-U01.hour.duration"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-timer",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4f38652918e4d798ace85cd470261016a392c4b5b10d27fbaee83d7650ffde74"
+      }
+    },
+    {
+      "id": "L01-U01.record.returnTime",
+      "en": "We come back after an hour. The motor stops after two hours.",
+      "ja": "私たちは一時間後に戻ってきます。モーターは二時間後に止まります。",
+      "analysis": "試運転開始を共通の起点にします。最初の主語 we は点検者、次の主語 the motor は装置です。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "come",
+          "gloss": "来る"
+        },
+        {
+          "surface": "back",
+          "senseRef": "L01-U01.back.return"
+        },
+        {
+          "surface": "after",
+          "senseRef": "L01-U01.after.elapsed"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "hour",
+          "senseRef": "L01-U01.hour.duration"
+        },
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "motor",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "after",
+          "senseRef": "L01-U01.after.elapsed"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "hours",
+          "senseRef": "L01-U01.hour.duration"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-returnTime",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3a09e9f1ef1b6203668557913b68865bd9b8c5f688740b61dde7420ef08f7a20"
+      }
+    },
+    {
+      "id": "L01-U01.record.exhibit",
+      "en": "The motor stops every day. We come back here after an hour.",
+      "ja": "モーターは毎日止まります。私たちは一時間後にここへ戻ってきます。",
+      "analysis": "The motor は一台なので stops と続きます。every day はモーターが止まる頻度、after an hour は担当者が展示室を離れてから戻るまでの時間です。",
+      "constructionRefs": [
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "motor",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "every",
+          "senseRef": "L01-U01.every.each"
+        },
+        {
+          "surface": "day",
+          "senseRef": "L01-U01.day.period"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "come",
+          "gloss": "来る"
+        },
+        {
+          "surface": "back",
+          "senseRef": "L01-U01.back.return"
+        },
+        {
+          "surface": "here",
+          "senseRef": "L01-U01.here.location"
+        },
+        {
+          "surface": "after",
+          "senseRef": "L01-U01.after.elapsed"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "hour",
+          "senseRef": "L01-U01.hour.duration"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-trial-record-exhibit",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8cc46cf798495e8b62f115f84e0b917ce4696fb2132bc9633fd2738506474d0d"
+      }
     }
   ],
   "activities": [
@@ -367,8 +905,8 @@
       "id": "L01-U01.explanation",
       "stage": "explanation",
       "prompt": "装置の起動と停止を実況するときに、何を先に判断しますか。",
-      "answer": "一台なら The fan starts. 複数なら The fans start. 主語が第三者で単数の現在形では動詞に s を加えます。主語から書き、平叙文の末尾はピリオドです。",
-      "reason": "Stop! は「止まれ」という命令。The motor stops. はモーターの停止を述べる肯定の文です。停止という意味でも文法上は否定ではありません。",
+      "answer": "一台なら The fan starts. 複数なら The fans start. 主語が三人称単数のとき、現在形では動詞に s を加えます。主語から書き、平叙文の末尾はピリオドです。 起動・停止の文ができたら、場所を聞き返す Where? に here で答えます。点検者の動きなら We come back. で「私たちは戻ってくる」です。",
+      "reason": "Stop! は「止まれ」という命令。The motor stops. はモーターの停止を述べる肯定の文です。停止という意味でも文法上は否定ではありません。 時間は every day（毎日）と after an hour（一時間後に）に分けて練習します。",
       "objectiveRefs": [
         "L01-U01.goal.reading",
         "L01-U01.goal.listening",
@@ -381,7 +919,15 @@
         "L01-U01.fan.machine",
         "L01-U01.motor.device",
         "L01-U01.sv",
-        "L01-U01.sound.cluster"
+        "L01-U01.sound.cluster",
+        "L01-U01.where.place",
+        "L01-U01.here.location",
+        "L01-U01.back.return",
+        "L01-U01.every.each",
+        "L01-U01.day.period",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.detail"
       ]
     },
     {
@@ -400,11 +946,29 @@
       ]
     },
     {
+      "id": "L01-U01.trial.worked.duration",
+      "stage": "worked",
+      "prompt": "The fans stop after an hour. を、何が／どうなる／どれだけ経ってから、に分けます。",
+      "answer": "The fans ／ stop ／ after an hour.　送風機が複数台、一時間後に止まります。",
+      "reason": "hour は時間の単位で、台数とは無関係です。主語の fans を先に見て、動詞を stop と決めます。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading"
+      ],
+      "targets": [
+        "L01-U01.fan.machine",
+        "L01-U01.stop.halt",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ]
+    },
+    {
       "id": "L01-U01.completion",
       "stage": "completion",
       "prompt": "The motor ___ . 「モーターが動き出す」を start から作ると？",
       "answer": "starts",
-      "reason": "motor が単数の第三者です。",
+      "reason": "主語の The motor は三人称単数なので、現在形の start に s を付けます。",
       "objectiveRefs": [
         "L01-U01.goal.writing"
       ],
@@ -452,6 +1016,44 @@
       "sentenceRef": "L01-U01.s1"
     },
     {
+      "id": "L01-U01.trial.retrieval.position",
+      "stage": "retrieval",
+      "prompt": "ロボット一台が止まると聞きました。英文を隠し、「どこで？」と一語で聞き返す人と、「それはここで止まります」と答える人の両方を演じてください。",
+      "answer": "Where?　It stops here.",
+      "reason": "最初の人が知りたいのは場所です。次の人は一台を it で受け、stops の後に場所を添えます。",
+      "objectiveRefs": [
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.where.place",
+        "L01-U01.here.location",
+        "L01-U01.stop.halt",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ]
+    },
+    {
+      "id": "L01-U01.trial.retrieval.timing",
+      "stage": "retrieval",
+      "prompt": "見本を伏せて点検の流れを二文で書きます。モーター一台は毎日起動します。起動から一時間経つと、私たちが戻ってきます。",
+      "answer": "The motor starts every day. We come back after an hour.",
+      "reason": "一文目は動作の繰り返し、二文目は戻るまでの長さです。毎日という意味では day を単数にします。",
+      "objectiveRefs": [
+        "L01-U01.goal.writing"
+      ],
+      "targets": [
+        "L01-U01.motor.device",
+        "L01-U01.start.run",
+        "L01-U01.every.each",
+        "L01-U01.day.period",
+        "L01-U01.back.return",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ]
+    },
+    {
       "id": "L01-U01.processing",
       "stage": "processing",
       "prompt": "The motor starts. The fan stops. を読み、二つの単文の主語と自動詞をそれぞれ指してください。",
@@ -466,6 +1068,25 @@
         "L01-U01.fan.machine",
         "L01-U01.motor.device",
         "L01-U01.sv"
+      ]
+    },
+    {
+      "id": "L01-U01.trial.processing.schedule",
+      "stage": "processing",
+      "prompt": "二枚の記録は The motor stops every hour. と The motor stops after an hour. です。午前九時に起動して十時に停止。十一時にも停止する予定が読み取れるのはどちらですか。",
+      "answer": "最初の記録です。一時間ごとに停止します。",
+      "reason": "後の記録から分かるのは、起動して一時間経つと止まることです。次の起動や停止の予定までは書かれていません。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading"
+      ],
+      "targets": [
+        "L01-U01.motor.device",
+        "L01-U01.stop.halt",
+        "L01-U01.every.each",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.sv",
+        "L01-U01.detail"
       ]
     },
     {
@@ -485,6 +1106,28 @@
         "L01-U01.sv",
         "L01-U01.sound.cluster"
       ]
+    },
+    {
+      "id": "L01-U01.trial.listening.timer",
+      "stage": "listening",
+      "prompt": "換気の設定です。起動するのは一台ですか、複数台ですか。動かす頻度と、一回の運転の長さも記録してください。",
+      "answer": "複数台が毎日起動し、二時間で止まります。　The fans start every day. They stop after two hours.",
+      "reason": "fans と、それを受ける they が複数の手掛かりです。毎日と二時間後は別々の動詞に結び付けます。",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.fan.machine",
+        "L01-U01.start.run",
+        "L01-U01.every.each",
+        "L01-U01.day.period",
+        "L01-U01.stop.halt",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "sentenceRef": "L01-U01.record.timer"
     },
     {
       "id": "L01-U01.writing",
@@ -575,10 +1218,69 @@
       "sentenceRef": "L01-U01.s3"
     },
     {
+      "id": "L01-U01.trial.revisit.interval",
+      "stage": "revisit",
+      "prompt": "少し間を置き、先ほどの点検記録を変更します。複数の送風機が一時間ごとに起動します。私たちは一日後に戻ってきます。二文で言ってから書いてください。",
+      "answer": "The fans start every hour. We come back after a day.",
+      "reason": "一時間ごとなら every hour。一日経ってからなら after a day です。day と hour が入れ替わっても、頻度と経過を表す語は役割を保ちます。",
+      "objectiveRefs": [
+        "L01-U01.goal.speaking",
+        "L01-U01.goal.writing"
+      ],
+      "targets": [
+        "L01-U01.fan.machine",
+        "L01-U01.start.run",
+        "L01-U01.every.each",
+        "L01-U01.hour.duration",
+        "L01-U01.back.return",
+        "L01-U01.after.elapsed",
+        "L01-U01.day.period",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ]
+    },
+    {
+      "id": "L01-U01.trial.revisit.location",
+      "stage": "revisit",
+      "prompt": "今度はロボットが二台です。停止地点を聞き返す一語と、「それらはここで止まります」という返事を思い出して発音します。",
+      "answer": "Where?　They stop here.",
+      "reason": "it から they に変えたので、動詞は stops から stop に変わります。聞き返しと場所の語は変わりません。",
+      "objectiveRefs": [
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.where.place",
+        "L01-U01.here.location",
+        "L01-U01.stop.halt",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ]
+    },
+    {
+      "id": "L01-U01.trial.revisit.return",
+      "stage": "revisit",
+      "prompt": "試運転が始まってから、点検者が戻るのと装置が止まるのでは、どちらが何時間先ですか。音声だけで判断してください。",
+      "answer": "点検者が一時間先です。　We come back after an hour. The motor stops after two hours.",
+      "reason": "どちらも試運転開始から数えます。点検者が戻るのは一時間後、モーターが止まるのは二時間後です。",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.back.return",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.motor.device",
+        "L01-U01.stop.halt",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "sentenceRef": "L01-U01.record.returnTime"
+    },
+    {
       "id": "L01-U01.transfer",
       "stage": "transfer",
-      "prompt": "換気制御の説明で、先にモーター数台が起動、その後に扇風機一台が起動する仕様を二文で書き、口頭でも伝えます。",
-      "answer": "The motors start. The fan starts.",
+      "prompt": "換気制御の説明で、先にモーター数台が停止し、その後に送風機一台が起動する仕様を二文で書き、口頭でも伝えます。",
+      "answer": "The motors stop. The fan starts.",
       "reason": "文を挙げた順が手順です。単独の動詞だけでは装置も数も伝わりません。語頭の二子音も確認します。",
       "objectiveRefs": [
         "L01-U01.goal.reading",
@@ -612,6 +1314,52 @@
         "L01-U01.sound.cluster"
       ],
       "sentenceRef": "L01-U01.listeningExtension"
+    },
+    {
+      "id": "L01-U01.trial.transfer.tour",
+      "stage": "transfer",
+      "prompt": "観光バスの乗務員と乗客の会話です。停車すると聞いた乗客が「どこで？」と尋ねます。乗務員は地図を指し、「私たちは毎日ここで止まります。二時間後に戻ってきます」と説明します。両方のせりふを書き、声に出してください。",
+      "answer": "Where?　We stop here every day. We come back after two hours.",
+      "reason": "乗務員が自分たちを主語にするので We stop です。here が場所、every day が頻度です。二時間なら hours と複数形にします。",
+      "objectiveRefs": [
+        "L01-U01.goal.writing",
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.where.place",
+        "L01-U01.here.location",
+        "L01-U01.stop.halt",
+        "L01-U01.every.each",
+        "L01-U01.day.period",
+        "L01-U01.back.return",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ]
+    },
+    {
+      "id": "L01-U01.trial.transfer.exhibit",
+      "stage": "transfer",
+      "prompt": "展示室の担当者は、装置に決まった変化が起きると部屋を離れます。引き継ぎを聞き、どの装置が何台、どう変化するか、どのくらいの頻度かを記録します。担当者が戻るまでの時間も答えてください。",
+      "answer": "モーター一台が毎日止まります。担当者たちは一時間後にここへ戻ってきます。　The motor stops every day. We come back here after an hour.",
+      "reason": "motor に複数の語尾がなく、stops に s が付きます。毎日という情報は停止に、一時間後という情報は担当者が戻ることに結び付きます。",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.motor.device",
+        "L01-U01.stop.halt",
+        "L01-U01.every.each",
+        "L01-U01.day.period",
+        "L01-U01.back.return",
+        "L01-U01.here.location",
+        "L01-U01.after.elapsed",
+        "L01-U01.hour.duration",
+        "L01-U01.sv",
+        "L01-U01.detail"
+      ],
+      "sentenceRef": "L01-U01.record.exhibit"
     }
   ],
   "columns": [
