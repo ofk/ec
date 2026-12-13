@@ -1,0 +1,29 @@
+{
+  "id": "verified-L04-U12.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U12.column",
+  "contentHash": "3f663d4a67b87aebad97351fc95e23e7b94165f428734745990a0c8f9bddc4d9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicArg",
+      "locator": "Toulmin Argument の三要素と関連図。取得した本文表示の行 30〜46 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "根拠と主張を結ぶ前提について定義と応用例を本文で照合した。三つは六要素のうち基本の部分とされており、配達の能力や住民の価値判断はこの資料の実測事項ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一便十軒なら月曜に五軒、土曜に十軒配れるという仮定を検討し、月曜利用者の維持や運転手の確保により結論が変わる点も説明する。旧審査どおり、町の効果を調査したと扱わない。 本文・配点等の継承元は scope-L04-U12.column。 書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。配達とバスの例で、需要、定員、費用を結論へ結ぶ前提を検討する内容は同じ。運転手の確保等で異なる結論も可能で、旧資料の議論モデルと教材独自の数値を区別した採点は変更不要。 旧審査 contexts-L04-U12.column の判断と指摘を継承。配達の件数とバスの席数はいずれも需要、定員、費用を判断材料とする。旧資料の主張・根拠・前提の区別と独自の計算例を分け、月曜の利用継続や運転手の確保で別の結論も成り立つと示す。実際の需要を調べたとの主張はない。"
+}

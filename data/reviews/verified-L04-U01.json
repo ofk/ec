@@ -1,0 +1,40 @@
+{
+  "id": "verified-L04-U01",
+  "schemaVersion": 1,
+  "entityId": "L04-U01",
+  "contentHash": "27fee974cb07f735dd5b8c09f10d70cc9e2284b4be0fabfdb3b11ea4df417fbe",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U01 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank を追加七十件で照合。dear 1401、wood 1467、celebration 2477、friendship 2486、greet 2614 を含む。複合語の頻度とは区別した。 変更のない箇所は旧審査 hear-L04-U01 から継承。旧版の記録「ローカル原表の見出し順位を確認。think 47、if 34、possible 290。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "旧審査 contexts-L04-U01 の照合記録「変更のない箇所は旧審査 hear-L04-U01 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L04-U01 の照合記録「変更のない箇所は旧審査 hear-L04-U01 から継承。旧版の記録「中学の複文。雨がやめば出発できるという内容を if で条件付きにし、話者の見込みとして作文する。」」"
+    },
+    {
+      "sourceRef": "finaleClause",
+      "locator": "Main (independent) clauses and subordinate (dependent) clauses と Clauses: coordinated、検索時の本文抜粋から空行を除く。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Main (independent) clauses and subordinate (dependent) clauses で主節の独立性と定形の従属節を確認。等位節の節まで空行を除いて指紋を再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。I think the cat climbed ... の判断と If the truck arrives early, I think ... の条件つきの見込みを区別。deny that に続く内容と、never denied の否定の範囲も前後に合う。load の目的語に車両と荷物の両方がある。",
+  "translation": "旧審査の記録。onto と from で枝が行き先か出発点かを、on the same route では経路の一致と地点の一致を区別した。bath bomb と glue gun はそれぞれ入浴剤と工作用具を示す複合語に限定して読める。",
+  "scope": "主節と従属節を区別する記述に照らし、会える見込みと雨がやむ条件を分けて伝える課題を維持できる。主語と時制のある動詞がそろっても、実行を約束した事実に変わるとはしない。 本文・配点等の継承元は scope-L04-U01。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の単文を足場に中学校本文PDF148〜149頁の複文と接続詞へ進む範囲を確認。雨がやむ条件と、会えそうだという判断の両方を求める。保存CSVの if 34位、think 47位、possible 290位とも合う。旧承認と提案を再計算し、予定を確定事項としない評価条件が保たれていた。 旧審査 contexts-L04-U01 の判断と指摘を継承。旧 hear 版の教材と計画からの差分を確認。二十五の導入例と語注、七十五の産出解答を照合した。客室の鍵や配達の場面で、条件が満たされたときの提案や見通しを述べている。",
+  "audio": "旧審査の記録。米語TTSの追加七十語・二十五例の原稿を照合。動詞 decrease は第二強勢、名詞 mouth は語末 /θ/、celebration は四音節の第三強勢。実聴はしていないため単語で異なる品詞の読みにならないかは未確認。",
+  "assessment": "旧審査の記録。四技能で条件と話者の見込みをともに求める。予定の確定との区別や、発話後の条件の聞き返しが保たれる。条件の節だけの再生や、出題されなかった語の理解を評価する仕様ではない。"
+}

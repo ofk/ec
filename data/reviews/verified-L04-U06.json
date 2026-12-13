@@ -1,0 +1,46 @@
+{
+  "id": "verified-L04-U06",
+  "schemaVersion": 1,
+  "entityId": "L04-U06",
+  "contentHash": "1a69437dac68f9f094c0badfc305c575c307034c1a9a759c04ca7da2fda4d405",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U06 の照合記録「NGSL 1.2 原CSVで legislation 1735、construct 1759、communicate 1800、web 2223、click 2514、website 2764 など全69見出しの順位が一致。 変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「ローカル原表の見出し順位を確認。enjoy 504、avoid 851、reading 独立見出し外。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "旧審査 contexts-L04-U06 の照合記録「変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「身近な活動を伝える基礎的な動名詞の使用と照合した。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L04-U06 の照合記録「変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「中学の動名詞とその目的語用法。英作文で Making a list を主語にし、planning と rushing を楽しむ活動と避ける対象として書き分けている。」」"
+    },
+    {
+      "sourceRef": "finaleGerund",
+      "locator": "-ing forms as nouns、主語と目的語の例。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "British Council の表示8〜38行を再照合し、-ing 形の名詞的用法、主語と動詞の目的語になる例、enjoy と avoid の一覧を確認。旧指紋と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "二文目の alive も keep の後に置いたかのように読める用法説明だった。",
+      "resolution": "kept the window shut と They are still alive. を分け、それぞれ説明される対象を明示した版で確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。21場面63例で Implementing ... takes、Acknowledging ... and rewarding ... are、suggested attaching、avoid clicking を比較。行動のまとまりと動詞の一致、前置詞の後の動名詞に矛盾なし。",
+  "translation": "旧審査の記録。a dozen と two dozen の数量、advise の相手、prior notice の時機を訳に反映。窓が閉じた状態と植物が生きている状態を説明する実際の節を修正版で確認。",
+  "scope": "仕事の前後で何を読むかを活動としてまとめ、主語にしたり enjoy や avoid の対象にしたりする課題を確認した。動名詞の記述に沿い、進行中の動作と混同させない。 本文・配点等の継承元は scope-L04-U06。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の基本的な動名詞と中学校本文の動名詞・目的語用法を照合。Making a list と楽しむ・避ける活動の違い、窓と植物の説明の訂正は維持。原CSVで enjoy 504、avoid 851、reading の独立見出しなしを確認し、両指紋を再計算。 旧審査 contexts-L04-U06 の判断と指摘を継承。図表の添付、橋の建設、語句を覚えてやり取りする例を通じて、活動全体が主語か、提案や回避の対象かを読める。hell のくだけた強い調子も明示。",
+  "audio": "旧審査の記録。米語の合成原稿、IPA、音節数・強勢を確認。動詞 advise の語末は /z/、construct は第2強勢、legislation は4音節第3。実聴なしで合成した同綴語の発音は別途確認が必要。",
+  "assessment": "旧審査の記録。69語すべてを3種の活動・試験候補に照合。clicking の目的語用法と主語用法の両方を産出し、試験の enjoy と avoid、動名詞と進行形の区別も維持。"
+}

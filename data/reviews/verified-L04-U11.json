@@ -1,0 +1,41 @@
+{
+  "id": "verified-L04-U11",
+  "schemaVersion": 1,
+  "entityId": "L04-U11",
+  "contentHash": "153b2e32ad1850bbe0e54b0d9669eed4fa5f303830644f7011a05a25d58c7712",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSteps",
+      "locator": "Transitions within paragraphs の順序と因果の分類。取得した本文表示の行 78〜88 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "ユタ大学の Transitions within paragraphs の表で first、then、finally を順序の欄に、so を因果の欄に確認した。then は時間の欄にもある。表示78〜88行の非空行で旧指紋が一致。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U11 の照合記録「NGSL 1.2 の原CSVで70語を全件照合。crack 2068、FALSE 2098、convert 2110、grammar 2687、noun 2799 を含む。 変更のない箇所は旧審査 hear-L04-U11 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を照合。first 78、then 71、finally 499。語義別の順位としては扱わない。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.140 日常的な話題での活動",
+      "check": "旧審査 contexts-L04-U11 の照合記録「変更のない箇所は旧審査 hear-L04-U11 から継承。旧版の記録「前版 codex-daily の照合を継承。身近な話題の概要、整理したやり取りと発表、出来事を説明する筆記の四項目を照合。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "換算を扱う行で導入例と再訪例に草稿と組み立て後のずれがあった。",
+      "resolution": "改訂版で空間の計測からメートル換算に進む導入例、フィートからの換算を尋ねる再訪例、語注の一致を照合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。先に床のぬれを見てから流しのひびを発見する順番、先に原因を切り分けてから雑音を除く手順、書き換えと復元の順番を逆にした計算式の例を確認。",
+  "translation": "旧審査の記録。virtually blank はほぼ空白、not anymore は以前からの変化を示す。トラック横の幅を測ってからメートルに換算する例の順序と対象も訳と一致。",
+  "scope": "名簿を印刷した順序と日付の誤りを発見した順序を復元し、刷り直す理由を別に問う。接続表現の分類はこの区別を支え、次回の点検をどこへ移すかは事情に応じて答える設計のままである。 本文・配点等の継承元は scope-L04-U11。 書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。中学校解説の概要聴取、事実を整理したやり取り・発表・筆記の記述と、原CSVの first 78位、then 71位、finally 499位を確認。出来事や手順の順を伝える課題の判定は変わらない。 旧審査 contexts-L04-U11 の判断と指摘を継承。ちょっとした失敗の経緯を既習の過去形で述べ、名簿を出す前の点検や次回持参する予備のケーブルなど次の行動も説明できる。",
+  "audio": "旧審査の記録。米語IPAと26場面の原稿を確認。phenomenon は4音節の第2、underlie は第3、換算する動詞 convert は第2に主強勢。実聴なし。",
+  "assessment": "旧審査の記録。26場面78問は作業手順、発見、失敗の理由の違いを扱う。試験では日付の確認や書類の誤りの発見だけでなく次に行う改善策も尋ねる。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "verified-L04-U04",
+  "schemaVersion": 1,
+  "entityId": "L04-U04",
+  "contentHash": "c2daa7973f8b7e6772109eacd4703d57132634badc2d187cf46ca57a79374969",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U04 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank が七十件とも一致。soft 1601、row 1602、debt 1624、yard 1667、loud 2249、guitar 2589、piano 2591 を含む。 変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「ローカル原表の見出し順位を確認。ask 134、sure 279、tell 103。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "旧審査 contexts-L04-U04 の照合記録「変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L04-U04 の照合記録「変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「中学の目的語の that 節と疑問詞節を読む・話す活動で扱う。作文では told Tom that、asked me when、am sure that の三型を区別。」」"
+    },
+    {
+      "sourceRef": "finaleReport",
+      "locator": "Indirect speech: reporting questions と typical errors。検索時の本文抜粋から空行を除く。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "間接話法の陳述と質問の区別、when・where を含む報告例を確認。reporting questions から最初の when の正例までの26非空行に typical errors の7非空行を続け、旧指紋を再現。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "win を優勝としたが、一試合の勝利という読みもあった。",
+      "resolution": "再訪は「彼らの勝利」とした。",
+      "blocking": false
+    },
+    {
+      "problem": "故郷の町への到着を述べる It を具体物を指す語として注釈していた。",
+      "resolution": "後ろの to 以下を受ける仮の主語という導入注に修正された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。Do you know why the cast ... sat ...? と Which row did you sit in ...? を比較できる。where I should mail でも内側は主語と助動詞の順。arise、arose、arisen をそれぞれ使い分けている。",
+  "translation": "旧審査の記録。音量の大小を loud と soft、庭から出る方向と庭の中へ入る方向を from と into に合わせて訳す。勝利の範囲と、故郷に着いて安心したことを表す形式主語の語注は修正版と一致。",
+  "scope": "受付で開く時刻を尋ねたことを報告する際、when や where の後で主語を動詞の前に置く活動は原典の間接話法に合う。伝えた内容と質問を区別し、返答の有無を推測しない採点を維持する。 本文・配点等の継承元は scope-L04-U04。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の基本的な応答を踏まえ、中学校本文PDF149頁で that 節と疑問詞節を目的語に取る型、間接目的語を伴う型、be と形容詞に that 節が続く型を確認。質問と確定事項を伝え分ける活動に合う。原表の ask 134位、tell 103位、sure 279位は一致し、旧版の追質問や語注に変更はない。 旧審査 contexts-L04-U04 の判断と指摘を継承。旧 hear 版に対して七十語、二十四場面、七十二解答と導入語注を照合。舞台、応募作品の送り先、父の引退などで、質問した内容と伝え聞いた出来事を区別する練習になっている。",
+  "audio": "旧審査の記録。七十語と二十四例の米語TTS原稿を確認。列の row は /roʊ/、piano は三音節の第二、動詞 import は第二、名詞 discount は第一に主強勢。debt は b を発音しない。実聴なし。",
+  "assessment": "旧審査の記録。確定した内容と未知の質問、聞いた人と聞かれた人を問う四技能のアンカーを維持。質問、返答、第三者への伝達を発話で追う。指定された情報の正確さを基準に、単語の登場だけで習得を判断しない。"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "verified-L04-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U10.column",
+  "contentHash": "02dbcf6cd8b551b640f2aa39b69f1ed28cef714b62af08e9b517075fd15448e0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising の直接話法と要約。取得した本文表示の行 7〜25 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "元の発言と要約を並べる解説を確認。発話の形式と会話全体で追う話題を分ける検査は本章の応用。"
+    },
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Using Quotation Marks、Direct Quotations、米国式。取得した本文表示の行 28〜47 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Direct Quotations の説明は引用した言葉の正確さと一対の記号を根拠付ける。対象を一つに絞り込む手段まで引用符が与えるとは読めない。"
+    },
+    {
+      "sourceRef": "basicOne",
+      "locator": "one と ones の単数・複数、修飾語と組み合わせる例。取得した本文表示の行 7〜22 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "公式例で色を使って車を選び、the と one の後に位置を添えて人も選べる。同種の中から選ぶ働きに合い、既出の個体か別の個体かは文脈次第。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "発言ごとに I の指す人が変わっても同じバッグを it で追える。the blue one を選ぶと紛失品そのものだった可能性もあり、one は別物と断定していない。候補が残れば確認するという限界まで含めて旧配点を維持する。 本文・配点等の継承元は scope-L04-U10.column。 書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。引用が終わっても共有した対象を指せる例と、one が常に別物を示すという説への反例は同一。旧三資料の照合を引き継ぎ、候補が複数なら確認するという限界も含めて旧得点を維持する。 旧審査 contexts-L04-U10.column の判断と指摘を継承。前版の三資料の審査を引き継ぎ、直接引用の境界と会話で共有される対象の持続を分けた。制服の one と them、始球式の one とも整合する。色を示す例で one が必ず別物という仮説を退け、複数の候補が残る場合には再確認を促す。"
+}

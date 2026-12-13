@@ -1,0 +1,29 @@
+{
+  "id": "verified-L04-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U01.column",
+  "contentHash": "9721fcea0746c5789f027aa24558064bf08e717b4cb609be8df6741c92c4fe35",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleClause",
+      "locator": "Main (independent) clauses and subordinate (dependent) clauses と Clauses: coordinated、検索時の本文抜粋から空行を除く。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "定形・非定形の従属節と文頭の if 節を確認。主節と従属節の見出しから Clauses: coordinated 末尾までの15非空行を LF でつなぎ旧指紋と照合した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "原典で if 節が先に出る例を確認し、先頭の主語と動詞だけで主節を見分ける案への反例が成立する。判断と実行のどちらに条件が掛かるかは文脈も見るという留保も妥当。 本文・配点等の継承元は scope-L04-U01.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。if 節が先頭でも主節の位置は別に判断し、主語と動詞を含む条件を独立した事実として報告できないと示す。今回の複文の照合で実行と判断のどちらに条件がかかるかまでは定まらない。finaleClause の旧証跡と文脈への留保に基づき92点を維持する。 旧審査 contexts-L04-U01.column の判断と指摘を継承。配達の見込みでも if の節を前に置けるので、先頭を主節とする予測が外れる。定形を含むことと独立した報告であることの違いを主節と従属節の資料で支え、実行と判断のどちらに条件がかかるかは文脈に依存するとしている。本文・必要目標は旧 hear 版と同一で、同版の資料照合と採点根拠を継承した。"
+}

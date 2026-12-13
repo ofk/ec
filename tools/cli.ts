@@ -132,6 +132,29 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/basicTime.json": "0fd0f0c34a8df8339408a67c84a42d3a1254abd09215d8725854d6a3592090de",
+  "data/sources/basicVerb.json": "336c1e9fe931874b6ec277858f17bb965b0e84516bac97d58c1e5a5dfaca739b",
+  "data/sources/basicWish.json": "bee5dbd06f00f6b8a66f4e232da099200cb2d0a8646c91ff8c65c640be52cabc",
+  "data/sources/finaleClause.json":
+    "aa1d7076403625b2e192b66077a0b13aa15904c956bba4e9f84984d1dca2c4a9",
+  "data/sources/finaleGerund.json":
+    "ef381a1ba54c01c77f7e79dbf2ba5e0bb79618ad50f4d0ea09b75f7eb0f8dd4e",
+  "data/sources/finalePassive.json":
+    "b58525acc9473df36d2b6e0198e21ba8e69482221a81080d1cff85a4e52533d2",
+  "data/sources/finalePurpose.json":
+    "dc6c0ab33b4bf68b4a7145ec2ed96f1fa5a44273caf6c05aca0d82dce1e8b565",
+  "data/sources/finaleRelative.json":
+    "5c7fa9e202708fc6fcb73ace56f361a17eae53e56e6aaf5561de2e354eed45dc",
+  "data/sources/finaleReport.json":
+    "b7eea209622ea8b4eb0729af41e9c222bf6049a3888855bd132330d11599db9e",
+  "data/sources/basicArg.json": "bfd3cd7b2dda2cd278d972f60dbe32276601fbef91dcb56c254e98b53f696cf1",
+  "data/sources/basicOne.json": "73eeeec464189a325f614ffadc2c3768cd97ff3a572ce3780c0830c6fafd1114",
+  "data/sources/basicPerf.json": "4afee3e6e4235845dbd4b4c3a2c5e4b7ffc374bad59a6c8eda2c8895829b0bf3",
+  "data/sources/basicQuote.json":
+    "e6c9bab2c25b957424832f139f897c48d6228c9728cc8b405f5e7513fec53e95",
+  "data/sources/basicSay.json": "7cfc55bd728b8d10b9007e80ee29c9567b01691cc14098ab4474c24128b513d9",
+  "data/sources/basicSteps.json":
+    "0a8ea343288bf82e60c148ae812de38e767bae08231d5d13b6539099ecbe5949",
   "data/sources/basicClause.json":
     "c664098b599e8524e6bd87eb6db9ca82fc941d2e467724dc2ea0bc85e08c168e",
   "data/sources/basicDef.json": "45694b1ebbd554809d3b56e4ea0bb07536bc1948555f583a6104ccd4eb16b0bf",

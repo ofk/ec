@@ -1,0 +1,29 @@
+{
+  "id": "verified-L04-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U02.column",
+  "contentHash": "b20e334bc8ff678b682b412da3887111c80ed70ec48c5443df98f41bf4394c5e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finalePassive",
+      "locator": "Grammar explanation、受身の焦点と作用者の省略。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Grammar explanation の不明・明白・伏せたい場合の説明と、How we make the passive の行為者を明示する例と省く例を確認。表示22〜45行で同じ指紋を得た。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "話題を橋に置くことと造った班を伏せることは原典でも別の選択になる。能動文で they の指示先が不明な反例もあり、受け身から書き手の責任回避を断定できないという結論は適切。 本文・配点等の継承元は scope-L04-U02.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。橋を起点にした受け身でも by で造った班を特定でき、能動文でも they が誰か分からないことがある。中学校の受け身の位置づけを確認した今回も、行為者を省く理由は finalePassive の旧照合による。担当を特定するには台帳を要する場合まで含め、96点を継承する。 旧審査 contexts-L04-U02.column の判断と指摘を継承。by another storm を添える例とラベルが見つかったことだけを伝える例で、受け身を選ぶことと行為の主体を省くことを別々に観察できる。能動文でも they の対象が不明な反例があり、担当の台帳まで参照して判断するという限界の扱いも残る。旧 hear 版と本文・解放前提は同じ。出典照合と採点根拠を継承した。"
+}
