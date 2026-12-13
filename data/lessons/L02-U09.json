@@ -334,6 +334,97 @@
         "variant": "米語",
         "sha256": "2c348de929ef2bfcdb3e585b0345e238d4be44f89e6a898aef563fa341054c20"
       }
+    },
+    {
+      "id": "L02-U09.listeningExtension",
+      "en": "I can't meet on Tuesday because I work, but I can meet on Sunday and bring the book.",
+      "ja": "火曜は仕事なので会えませんが、日曜なら会って本を持って行けます。",
+      "analysis": "but で可否を対比し、後半の can に meet と bring の二つの動作を続けます。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can't",
+          "gloss": "できない"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Tuesday",
+          "gloss": "火曜"
+        },
+        {
+          "surface": "because",
+          "senseRef": "L02-U09.because.cause"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "but",
+          "senseRef": "L02-U09.but.contrast"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Sunday",
+          "gloss": "日曜"
+        },
+        {
+          "surface": "and",
+          "senseRef": "L02-U09.and.add"
+        },
+        {
+          "surface": "bring",
+          "gloss": "持ってくる"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        }
+      ],
+      "audio": {
+        "id": "L02-U09-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c8b1e9ddd67fd1eaa5dc1fc5cd370666848c288d00e0a36b8d826eab1c4f8e7e"
+      },
+      "constructionRefs": [
+        "L02-U09.coordinate"
+      ]
     }
   ],
   "activities": [
@@ -415,6 +506,23 @@
         "L02-U09.coordinate",
         "L02-U09.sound.linkWords"
       ]
+    },
+    {
+      "id": "L02-U09.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "日程の返事を聞き、会える日と、仕事が入った日を分けます。理由がどちらの日に掛かるか、聞こえた順で説明します。",
+      "answer": "今日は会えます。明日は仕事で会えません。 確認用の英文は「I can meet today, but I can't meet tomorrow because I work.」です。",
+      "reason": "but の後は tomorrow に関する否定です。直後の because でその都合の理由を加えています。",
+      "objectiveRefs": [
+        "L02-U09.goal.listening"
+      ],
+      "targets": [
+        "L02-U09.coordinate",
+        "L02-U09.but.contrast",
+        "L02-U09.because.cause",
+        "L02-U09.sound.linkWords"
+      ],
+      "sentenceRef": "L02-U09.line0"
     },
     {
       "id": "L02-U09.processing",
@@ -507,6 +615,22 @@
       ]
     },
     {
+      "id": "L02-U09.hear.revisit",
+      "stage": "revisit",
+      "prompt": "勤務表の連絡です。二つの候補から選ぶ話ですか、それとも両方の報告ですか。曜日とつなぎの語を順に言います。",
+      "answer": "両方とも勤務日です。Tuesday、and、Friday の順です。 確認用の英文は「I work on Tuesday and Friday.」です。",
+      "reason": "and は前後の曜日を両方とも work に結び付けます。会える日を直接答えた連絡ではありません。",
+      "objectiveRefs": [
+        "L02-U09.goal.listening"
+      ],
+      "targets": [
+        "L02-U09.coordinate",
+        "L02-U09.and.add",
+        "L02-U09.sound.linkWords"
+      ],
+      "sentenceRef": "L02-U09.line3"
+    },
+    {
       "id": "L02-U09.transfer",
       "stage": "transfer",
       "prompt": "同じチームで、あなたとサムは電話できるが、キムは仕事で無理。三人の都合を一度に報告し、意味で区切って発話する。",
@@ -525,6 +649,24 @@
         "L02-U09.coordinate",
         "L02-U09.sound.linkWords"
       ]
+    },
+    {
+      "id": "L02-U09.hear.transfer",
+      "stage": "transfer",
+      "prompt": "図書館で資料を受け取る約束です。会えない曜日とその理由、代わりに会える曜日、その日に追加でできることを聞き取ります。",
+      "answer": "火曜は仕事なので会えず、日曜なら会える上に本も持って来られます。 確認用の英文は「I can't meet on Tuesday because I work, but I can meet on Sunday and bring the book.」です。",
+      "reason": "because 以下は火曜に会えない理由です。but の後で日曜が代案となり、and の後で本を持って来ることも加わります。",
+      "objectiveRefs": [
+        "L02-U09.goal.listening"
+      ],
+      "targets": [
+        "L02-U09.coordinate",
+        "L02-U09.because.cause",
+        "L02-U09.but.contrast",
+        "L02-U09.and.add",
+        "L02-U09.sound.linkWords"
+      ],
+      "sentenceRef": "L02-U09.listeningExtension"
     }
   ],
   "columns": [

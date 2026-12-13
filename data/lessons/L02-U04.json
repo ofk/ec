@@ -270,6 +270,73 @@
         "variant": "米語",
         "sha256": "2faca68c4479627e4ccf238ba45dca06bb553fd32fb7fd511e0e87a4cc87d7f5"
       }
+    },
+    {
+      "id": "L02-U04.listeningExtension",
+      "en": "Can you help Jo? Yes, I can. But I must wait here.",
+      "ja": "ジョーを手伝えますか。はい、できます。ただ、私はここで待っていなければなりません。",
+      "analysis": "Can you の依頼に I can と答え、繰り返しになる help Jo を省きます。but の後は must と原形 wait です。",
+      "tokens": [
+        {
+          "surface": "Can",
+          "senseRef": "L02-U04.can.able"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "help",
+          "gloss": "手伝う"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can",
+          "senseRef": "L02-U04.can.able"
+        },
+        {
+          "surface": "But",
+          "gloss": "ただ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "must",
+          "senseRef": "L02-U04.must.duty"
+        },
+        {
+          "surface": "wait",
+          "gloss": "待つ"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここで"
+        }
+      ],
+      "audio": {
+        "id": "L02-U04-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f275c9c0d25ec9be363a58c810da965b6151be2b6830771a8a931f51c09011ab"
+      },
+      "constructionRefs": [
+        "L02-U04.modal"
+      ]
     }
   ],
   "activities": [
@@ -351,6 +418,22 @@
         "L02-U04.modal",
         "L02-U04.sound.canWeak"
       ]
+    },
+    {
+      "id": "L02-U04.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "作業を頼んだ後の返事です。誰が誰を助けられますか。助け終わったという報告ですか。聞こえた助動詞を言ってください。",
+      "answer": "話し手が聞き手を手伝えます。完了の報告ではありません。助動詞は can。 確認用の英文は「I can help you.」です。",
+      "reason": "I と help の間で can は弱く聞こえることがあります。後ろの you は助けてもらう側です。",
+      "objectiveRefs": [
+        "L02-U04.goal.listening"
+      ],
+      "targets": [
+        "L02-U04.modal",
+        "L02-U04.can.able",
+        "L02-U04.sound.canWeak"
+      ],
+      "sentenceRef": "L02-U04.line0"
     },
     {
       "id": "L02-U04.processing",
@@ -443,6 +526,23 @@
       ]
     },
     {
+      "id": "L02-U04.hear.revisit",
+      "stage": "revisit",
+      "prompt": "一度離れてから二つの指示を聞きます。必ず守ることと、勧められたことを分け、名前の出た相手も答えます。",
+      "answer": "ここで待つことが必須。ベンに電話するのは勧めです。 確認用の英文は「You must wait here. You should call Ben.」です。",
+      "reason": "must の後が待機、should の後が電話です。二つとも主語は you ですが強さが違います。",
+      "objectiveRefs": [
+        "L02-U04.goal.listening"
+      ],
+      "targets": [
+        "L02-U04.modal",
+        "L02-U04.must.duty",
+        "L02-U04.should.advice",
+        "L02-U04.sound.canWeak"
+      ],
+      "sentenceRef": "L02-U04.line1"
+    },
+    {
       "id": "L02-U04.transfer",
       "stage": "transfer",
       "prompt": "明日の受付で、あなたは手伝えるが会場で待つ義務もある。友人にはトムに電話するよう勧める。三つの強さを声で区別する。",
@@ -461,6 +561,23 @@
         "L02-U04.modal",
         "L02-U04.sound.canWeak"
       ]
+    },
+    {
+      "id": "L02-U04.hear.transfer",
+      "stage": "transfer",
+      "prompt": "店を一人で担当している人に応援を頼みました。依頼の対象、返事の可否、返事に付いた場所の制約を聞いて、誰かを店の外に迎えに行ってもらえるか判断します。",
+      "answer": "ジョーの手伝いを頼み、引き受けてもらえました。ただしここで待つ必要があるため、外に迎えに行くことは頼めません。 確認用の英文は「Can you help Jo? Yes, I can. But I must wait here.」です。",
+      "reason": "Can you の後の help Jo が依頼。Yes, I can が受諾で、その後の must wait here が場所の制約を加えます。",
+      "objectiveRefs": [
+        "L02-U04.goal.listening"
+      ],
+      "targets": [
+        "L02-U04.modal",
+        "L02-U04.can.able",
+        "L02-U04.must.duty",
+        "L02-U04.sound.canWeak"
+      ],
+      "sentenceRef": "L02-U04.listeningExtension"
     }
   ],
   "columns": [

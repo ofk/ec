@@ -265,6 +265,61 @@
         "variant": "米語",
         "sha256": "3c5fbd936def22e6d004cb4394cf8f46cd147cceb72b0f73d929db4bcdd1cce1"
       }
+    },
+    {
+      "id": "L02-U02.listeningExtension",
+      "en": "Will you call Ben today? I'll call Jo tomorrow.",
+      "ja": "今日ベンに電話してくれますか。明日は私がジョーに電話します。",
+      "analysis": "Will you の問いと I will の短縮形を対にし、どちらも助動詞の後は原形 call を使います。",
+      "tokens": [
+        {
+          "surface": "Will",
+          "senseRef": "L02-U02.will.decision"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L02-U02.call.phone"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "I'll",
+          "senseRef": "L02-U02.will.decision"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L02-U02.call.phone"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "tomorrow",
+          "senseRef": "L02-U02.tomorrow.next"
+        }
+      ],
+      "audio": {
+        "id": "L02-U02-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cc5c46349bb33e549fca1ec8efcf9fd31af776c95a41c24d224474f4ce192265"
+      },
+      "constructionRefs": [
+        "L02-U02.future"
+      ]
     }
   ],
   "activities": [
@@ -346,6 +401,24 @@
         "L02-U02.future",
         "L02-U02.sound.futureWeak"
       ]
+    },
+    {
+      "id": "L02-U02.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "電話をかける人を募った直後の返事です。誰が引き受け、いつ、誰にかけますか。冒頭の短い音も再現してください。",
+      "answer": "話し手が明日メグに。冒頭は「アイル」に近い一音節です。 確認用の英文は「I'll call Meg tomorrow.」です。",
+      "reason": "I と will が縮まった I'll の最後に /l/ が残ります。依頼された直後なので、申し出と読めます。",
+      "objectiveRefs": [
+        "L02-U02.goal.listening"
+      ],
+      "targets": [
+        "L02-U02.future",
+        "L02-U02.will.decision",
+        "L02-U02.call.phone",
+        "L02-U02.tomorrow.next",
+        "L02-U02.sound.futureWeak"
+      ],
+      "sentenceRef": "L02-U02.line0"
     },
     {
       "id": "L02-U02.processing",
@@ -438,6 +511,23 @@
       ]
     },
     {
+      "id": "L02-U02.hear.revisit",
+      "stage": "revisit",
+      "prompt": "予定表を見ながらの伝言です。電話の相手と日を聞き直し、予定を表す部分を動作の前まで言ってください。",
+      "answer": "明日キムに電話します。動作の前までが I'm going to です。 確認用の英文は「I'm going to call Kim tomorrow.」です。",
+      "reason": "going の後の to と call を続けて聞きます。移動先の地名ではなく、予定に入れた動作です。",
+      "objectiveRefs": [
+        "L02-U02.goal.listening"
+      ],
+      "targets": [
+        "L02-U02.future",
+        "L02-U02.call.phone",
+        "L02-U02.tomorrow.next",
+        "L02-U02.sound.futureWeak"
+      ],
+      "sentenceRef": "L02-U02.line1"
+    },
+    {
       "id": "L02-U02.transfer",
       "stage": "transfer",
       "prompt": "明日の客先への電話は既に予定済み。今日も必要と聞き、自分から追加を引き受ける。Lin を相手にして短く発話。",
@@ -456,6 +546,24 @@
         "L02-U02.future",
         "L02-U02.sound.futureWeak"
       ]
+    },
+    {
+      "id": "L02-U02.hear.transfer",
+      "stage": "transfer",
+      "prompt": "店の予約確認を二人で分けます。同僚一人からの伝言です。あなたに回された電話と、相手が自分で引き受けた電話を、日と宛先で書き分けてください。",
+      "answer": "聞き手には今日ベンへの電話を依頼し、話し手は明日ジョーへの電話を引き受けています。 確認用の英文は「Will you call Ben today? I'll call Jo tomorrow.」です。",
+      "reason": "Will you は相手にその気があるか尋ねる形で、ここでは依頼です。続く I'll は同じ話し手が自分の担当を申し出る形です。",
+      "objectiveRefs": [
+        "L02-U02.goal.listening"
+      ],
+      "targets": [
+        "L02-U02.future",
+        "L02-U02.will.decision",
+        "L02-U02.call.phone",
+        "L02-U02.tomorrow.next",
+        "L02-U02.sound.futureWeak"
+      ],
+      "sentenceRef": "L02-U02.listeningExtension"
     }
   ],
   "columns": [

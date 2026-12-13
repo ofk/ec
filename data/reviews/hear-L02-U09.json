@@ -1,0 +1,40 @@
+{
+  "id": "hear-L02-U09",
+  "schemaVersion": 1,
+  "entityId": "L02-U09",
+  "contentHash": "89b5ef3419a7820b39360fc852771cd98cb6471bbe538499f025cee10baedb63",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。but 25、because 62、and 3。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "前版（codex-advanced）での出典照合を継承。基本表現を場面に応じて交わす目標が予定の提案・質問の土台になる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "前版（codex-advanced）での出典照合を継承。重文・複文と接続詞が明記され、but と because を併用する筆記と、and の二つの働きの読み分けに合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyLink",
+      "locator": "Conjunctions: contrasting, But、Although/though、But or although? の検索本文",
+      "check": "前版（codex-advanced）での出典照合を継承。but は等位に同種の要素をつなぎ、although を伴う節は主節より前に置ける。接続詞ごと移す場合と節順だけ変える場合を区別できる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。and で動作、曜日、節をつなぐ違いを区別。but で候補日を対比し because で断る理由を加える形は自然。 追加文の確認。can't meet の理由を because 以下で示し、but 後の can に meet と bring を並列する。on Tuesday と on Sunday の境界が明確。",
+  "translation": "前版（codex-advanced）の確認。火曜と金曜の並列、月曜を断って金曜なら会えるという案内を別々に照合した。仕事がどの日の理由かが訳に残る。 追加訳の確認。火曜は仕事で不可、日曜なら会って本も持参できる。「持って行けます」は発話者側、解答の「持って来られます」は受取側から同じ行為を捉える。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 480ea459b93865cf0d9a1a30adef85b14a3eb826ef6e031d4eccdf3114985a85 と一致。 既習の can と曜日を利用して、等位接続と理由を述べる従属節の使い分けへ進む。 既習の可否と曜日に因果・対比・追加を重ねる。図書館での受け渡しという設定の範囲で理解できる。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「I can't meet on Tuesday because I work, but I can meet on Sunday and bring the book.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。聴取と筆記で会える曜日を逆にし、転移では理由の掛かる人まで判定させる。試験で別の曜日を使い直せる。 追加三活動の評価。今日と明日の否定の範囲、二つの曜日を結ぶ and の働きを確認後、火曜の制約、日曜の代案と本の持参を正しく聞き分けさせる。"
+}

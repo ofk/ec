@@ -274,6 +274,73 @@
         "variant": "米語",
         "sha256": "6c69d179daf6f92f81497c94d8eb2f7da0c8c9ceb3f16c647e5021dd153a8fc1"
       }
+    },
+    {
+      "id": "L02-U03.listeningExtension",
+      "en": "I know the station. Tom is waiting for me near the station.",
+      "ja": "私はその駅を知っています。トムが駅の近くで私を待っています。",
+      "analysis": "know の対象を the station で示し、次に is waiting の相手を for、場所を near で補います。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "know",
+          "senseRef": "L02-U03.know.familiar"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "station",
+          "senseRef": "L02-U03.station.train"
+        },
+        {
+          "surface": "Tom",
+          "gloss": "人名トム"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜している"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L02-U03.wait.stay"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を待って"
+        },
+        {
+          "surface": "me",
+          "gloss": "私"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近くで"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "station",
+          "senseRef": "L02-U03.station.train"
+        }
+      ],
+      "audio": {
+        "id": "L02-U03-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "53e327b8e0213f0dfa92a3d0c28159d266f9689a861bd783578e1302faf24633"
+      },
+      "constructionRefs": [
+        "L02-U03.progressive"
+      ]
     }
   ],
   "activities": [
@@ -355,6 +422,23 @@
         "L02-U03.progressive",
         "L02-U03.sound.nasal"
       ]
+    },
+    {
+      "id": "L02-U03.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "合流する仲間の伝言です。一人だけが話題ですか。今の行動と場所を聞き取り、動作の終わりの音をまねます。",
+      "answer": "複数の仲間が駅で待っています。動作語の終わりは /ɪŋ/。 確認用の英文は「We are waiting at the station.」です。",
+      "reason": "We are が話し手を含む複数を示します。waiting で進行中の動作、at の後で場所が分かります。",
+      "objectiveRefs": [
+        "L02-U03.goal.listening"
+      ],
+      "targets": [
+        "L02-U03.progressive",
+        "L02-U03.wait.stay",
+        "L02-U03.station.train",
+        "L02-U03.sound.nasal"
+      ],
+      "sentenceRef": "L02-U03.line0"
     },
     {
       "id": "L02-U03.processing",
@@ -447,6 +531,23 @@
       ]
     },
     {
+      "id": "L02-U03.hear.revisit",
+      "stage": "revisit",
+      "prompt": "前に出た人の名前を思い出し、駅で待機中だと記録してよいか判断します。聞こえた動詞も答えてください。",
+      "answer": "ベンについて、駅を知っているとだけ分かります。待機中とは記録できません。動詞は knows。 確認用の英文は「Ben knows the station.」です。",
+      "reason": "knows は知識を表す現在形で、駅は知っている対象です。今どこにいるかは述べていません。",
+      "objectiveRefs": [
+        "L02-U03.goal.listening"
+      ],
+      "targets": [
+        "L02-U03.progressive",
+        "L02-U03.know.familiar",
+        "L02-U03.station.train",
+        "L02-U03.sound.nasal"
+      ],
+      "sentenceRef": "L02-U03.line3"
+    },
+    {
       "id": "L02-U03.transfer",
       "stage": "transfer",
       "prompt": "駅を知らない友人の代わりに、駅を知っているナオがジョーを待っていると連絡する。",
@@ -465,6 +566,24 @@
         "L02-U03.progressive",
         "L02-U03.sound.nasal"
       ]
+    },
+    {
+      "id": "L02-U03.hear.transfer",
+      "stage": "transfer",
+      "prompt": "出張中の仲間から合流場所の連絡が来ました。駅を知っているのは誰で、実際に誰がどこで誰を待っていると分かりますか。",
+      "answer": "駅を知るのは話し手。トムが駅の近くで話し手を待っています。 確認用の英文は「I know the station. Tom is waiting for me near the station.」です。",
+      "reason": "一文目は I know で話し手の知識。二文目は Tom is waiting で待つ人が分かり、for me と near the station で相手と場所が決まります。",
+      "objectiveRefs": [
+        "L02-U03.goal.listening"
+      ],
+      "targets": [
+        "L02-U03.progressive",
+        "L02-U03.know.familiar",
+        "L02-U03.station.train",
+        "L02-U03.wait.stay",
+        "L02-U03.sound.nasal"
+      ],
+      "sentenceRef": "L02-U03.listeningExtension"
     }
   ],
   "columns": [

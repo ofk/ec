@@ -1,0 +1,40 @@
+{
+  "id": "hear-L02-U07",
+  "schemaVersion": 1,
+  "entityId": "L02-U07",
+  "contentHash": "02da9ab40ee3ee0ff79ae098ca8f6908099e703771b3725489b2ba4aa350995e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。fast 631、small 186、than 69。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "前版（codex-advanced）での出典照合を継承。be 動詞に形容詞を続ける文が土台で、比較の基準を加える前の構造に対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "前版（codex-advanced）での出典照合を継承。形容詞や副詞による比較表現に対し、箱の比較の読み分けと移動手段の速さを言い換える練習が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyCompare",
+      "locator": "Adjectives with one syllable と Adjectives with two or more syllables",
+      "check": "前版（codex-advanced）での出典照合を継承。big の子音字重複、happy と crowded の差、simple に二形式の例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。is faster と goes faster の両方が成立し、補語になる形容詞と動詞を修飾する副詞の働きを分けた。 追加文の確認。is smaller で大きさを述べ、goes faster で進む速さを比較する。後半の faster は語彙欄の補足にもある副詞の用法で、比較相手を前半から補える。",
+  "translation": "前版（codex-advanced）の確認。赤と青の大小・到着順は読み課題と聞き取りで逆だが、各解答はそれぞれの文に合う。先着を同時発送の条件で扱うのも適切。 追加訳の確認。小さいバスと速く走る電車に主語が替わる。訳は比較する属性と方向を維持している。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 67ce58bc3d026d35bcde2c49b6bc20f6c7e92c4f8431829987deae76024b3ce5 と一致。 二者の色や指示語を維持し、small と fast の比較級を目的別に選択する。 どちらが小さいかと速く進むかを二通りの比較級で聞く。初めの比較だけに than を付けた自然な会話の範囲。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「The bus is smaller than the train, but the train goes faster.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。箱・配送と旅行の比較で、寸法と速さの別々の軸を使う。発話で主語を替えた際も than 以下の基準を確かめられる。 追加三活動の評価。this と that で手元と奥を分け、再訪で goes の後に聞こえる速さを特定する。転移の条件に従えば小ささを優先する人にはバス、速さなら電車で一致する。"
+}

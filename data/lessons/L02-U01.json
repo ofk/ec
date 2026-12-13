@@ -273,6 +273,53 @@
         "variant": "米語",
         "sha256": "0e61b1513c948b56fa15d548fb631e06bebfb82aa93f81aa7b3125c3fef50c9d"
       }
+    },
+    {
+      "id": "L02-U01.listeningExtension",
+      "en": "Yesterday we visited Mia and saw Tom.",
+      "ja": "昨日、私たちはミアを訪ね、トムに会いました。",
+      "analysis": "主語 we に規則形 visited と不規則形 saw を and で並べ、相手を別々に置きます。",
+      "tokens": [
+        {
+          "surface": "Yesterday",
+          "senseRef": "L02-U01.yesterday.time"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "visited",
+          "senseRef": "L02-U01.visit.go"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名ミア"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "saw",
+          "senseRef": "L02-U01.see.meet"
+        },
+        {
+          "surface": "Tom",
+          "gloss": "人名トム"
+        }
+      ],
+      "audio": {
+        "id": "L02-U01-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "32c89956b6467bffef592e19e4479b0c7fa1ccc6d6bfde791b9e35e367301e8a"
+      },
+      "constructionRefs": [
+        "L02-U01.past"
+      ]
     }
   ],
   "activities": [
@@ -354,6 +401,23 @@
         "L02-U01.past",
         "L02-U01.sound.pastEnding"
       ]
+    },
+    {
+      "id": "L02-U01.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "訪問記録を聞き、相手と日を思い出してください。動詞の最後に一音節増えたのはどこですか。",
+      "answer": "相手はジョー、日は昨日。訪ねる動詞の末尾です。 確認用の英文は「I visited Jo yesterday.」です。",
+      "reason": "visited は visit の /t/ の後に /ɪd/ が付きます。末尾の yesterday と同じく一度の過去の出来事を示します。",
+      "objectiveRefs": [
+        "L02-U01.goal.listening"
+      ],
+      "targets": [
+        "L02-U01.past",
+        "L02-U01.visit.go",
+        "L02-U01.yesterday.time",
+        "L02-U01.sound.pastEnding"
+      ],
+      "sentenceRef": "L02-U01.line0"
     },
     {
       "id": "L02-U01.processing",
@@ -446,6 +510,24 @@
       ]
     },
     {
+      "id": "L02-U01.hear.revisit",
+      "stage": "revisit",
+      "prompt": "しばらく後に二人の名前を聞き直します。いつもの訪問先と実際に昨日会った相手を分け、過去を示す動詞を繰り返してください。",
+      "answer": "日曜の訪問先はリー、昨日会った相手はキム。過去形は saw。 確認用の英文は「We visit Lee on Sundays. Yesterday we saw Kim.」です。",
+      "reason": "on Sundays は繰り返し。Yesterday の後の saw は see が形を替えたもので、語尾が増えなくても過去です。",
+      "objectiveRefs": [
+        "L02-U01.goal.listening"
+      ],
+      "targets": [
+        "L02-U01.past",
+        "L02-U01.visit.go",
+        "L02-U01.yesterday.time",
+        "L02-U01.see.meet",
+        "L02-U01.sound.pastEnding"
+      ],
+      "sentenceRef": "L02-U01.line3"
+    },
+    {
       "id": "L02-U01.transfer",
       "stage": "transfer",
       "prompt": "日曜の訪問ルートと昨日の実績が違いました。リーとキムを使い分けて引き継ぎ、規則語尾を付ける場合の音も示す。",
@@ -464,6 +546,24 @@
         "L02-U01.past",
         "L02-U01.sound.pastEnding"
       ]
+    },
+    {
+      "id": "L02-U01.hear.transfer",
+      "stage": "transfer",
+      "prompt": "訪問活動を終えた仲間からの報告です。業務日誌に訪ねた人と会った人を分けて記入します。二つの行動は同じ日ですか。根拠も言ってください。",
+      "answer": "昨日ミアを訪ね、トムに会いました。両方とも昨日です。 確認用の英文は「Yesterday we visited Mia and saw Tom.」です。",
+      "reason": "visited のすぐ後が訪問先、saw の次が会った相手です。どちらも過去形で、冒頭の Yesterday が二つの動作に掛かります。",
+      "objectiveRefs": [
+        "L02-U01.goal.listening"
+      ],
+      "targets": [
+        "L02-U01.past",
+        "L02-U01.yesterday.time",
+        "L02-U01.visit.go",
+        "L02-U01.see.meet",
+        "L02-U01.sound.pastEnding"
+      ],
+      "sentenceRef": "L02-U01.listeningExtension"
     }
   ],
   "columns": [

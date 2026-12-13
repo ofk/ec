@@ -327,6 +327,97 @@
         "variant": "米語",
         "sha256": "3582a641cddd7017b2911ccb2680d0688783ab5bd71df1bbdd2ef848a6929f8c"
       }
+    },
+    {
+      "id": "L02-U12.listeningExtension",
+      "en": "We meet every day in the same park. Tomorrow we'll meet in a different place, near the station.",
+      "ja": "私たちは毎日同じ公園で集まります。明日は別の場所、駅の近くで会います。",
+      "analysis": "every に単数の day、the same に park を続けます。明日の予定では a different place を near the station で具体化します。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "every",
+          "gloss": "毎〜"
+        },
+        {
+          "surface": "day",
+          "senseRef": "L02-U12.day.calendar"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "same",
+          "senseRef": "L02-U12.same.equal"
+        },
+        {
+          "surface": "park",
+          "gloss": "公園"
+        },
+        {
+          "surface": "Tomorrow",
+          "gloss": "明日"
+        },
+        {
+          "surface": "we'll",
+          "gloss": "私たちは〜する"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "different",
+          "senseRef": "L02-U12.different.unlike"
+        },
+        {
+          "surface": "place",
+          "gloss": "場所"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近く"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        }
+      ],
+      "audio": {
+        "id": "L02-U12-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b58bec5cf659c1c3488a99c23a708e49961548d4c4a3015894e1ac60714be420"
+      },
+      "constructionRefs": [
+        "L02-U12.routine"
+      ]
     }
   ],
   "activities": [
@@ -408,6 +499,24 @@
         "L02-U12.routine",
         "L02-U12.sound.contrast"
       ]
+    },
+    {
+      "id": "L02-U12.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "二人の勤務の紹介です。共通点と異なる点を一つずつ聞き、日付欄と時刻欄のどちらを同じ内容で埋められるか答えます。",
+      "answer": "勤務日は同じですが、時間は違います。同じにできるのは日付欄です。 確認用の英文は「We work on the same day but at different times.」です。",
+      "reason": "same の直後が day、different の直後が times です。比較する語の直後の名詞までを一組として聞きます。",
+      "objectiveRefs": [
+        "L02-U12.goal.listening"
+      ],
+      "targets": [
+        "L02-U12.routine",
+        "L02-U12.same.equal",
+        "L02-U12.day.calendar",
+        "L02-U12.different.unlike",
+        "L02-U12.sound.contrast"
+      ],
+      "sentenceRef": "L02-U12.line0"
     },
     {
       "id": "L02-U12.processing",
@@ -500,6 +609,22 @@
       ]
     },
     {
+      "id": "L02-U12.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で生活習慣についての一言を聞きます。何をどのくらいの頻度でしますか。決まった時刻まで分かりますか。",
+      "answer": "毎日お茶を飲みます。時刻は分かりません。 確認用の英文は「I have tea every day.」です。",
+      "reason": "have の後が tea なので飲む動作です。every day は日ごとの繰り返しを示しますが、何時かは示しません。",
+      "objectiveRefs": [
+        "L02-U12.goal.listening"
+      ],
+      "targets": [
+        "L02-U12.routine",
+        "L02-U12.day.calendar",
+        "L02-U12.sound.contrast"
+      ],
+      "sentenceRef": "L02-U12.line1"
+    },
+    {
       "id": "L02-U12.transfer",
       "stage": "transfer",
       "prompt": "交流会で、毎日お茶を飲む点は同じ、時刻は別という二人を紹介。明日は七時に職場で会おうと初めて提案し、相手が八時を望んだらその場で応じる。",
@@ -518,6 +643,24 @@
         "L02-U12.routine",
         "L02-U12.sound.contrast"
       ]
+    },
+    {
+      "id": "L02-U12.hear.transfer",
+      "stage": "transfer",
+      "prompt": "地域の集まりに初参加します。普段はどのくらいの頻度でどこに集まるのか、明日は何が変わるのかを聞き、明日どこへ行けばよいか答えます。",
+      "answer": "毎日、同じ公園に集まります。明日は場所が変わり、駅の近くに行きます。 確認用の英文は「We meet every day in the same park. Tomorrow we'll meet in a different place, near the station.」です。",
+      "reason": "every day と the same park がいつもの予定。Tomorrow が例外の日、a different place が変更する項目で、最後に駅が目印だと分かります。",
+      "objectiveRefs": [
+        "L02-U12.goal.listening"
+      ],
+      "targets": [
+        "L02-U12.routine",
+        "L02-U12.day.calendar",
+        "L02-U12.same.equal",
+        "L02-U12.different.unlike",
+        "L02-U12.sound.contrast"
+      ],
+      "sentenceRef": "L02-U12.listeningExtension"
     }
   ],
   "columns": [

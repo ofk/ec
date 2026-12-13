@@ -262,6 +262,61 @@
         "variant": "米語",
         "sha256": "ce5a708b0f2851cf490033fdc8f76253b5858a3d1e91ced9512c550c4ecbab0a"
       }
+    },
+    {
+      "id": "L02-U06.listeningExtension",
+      "en": "Which book is yours? The new one is mine.",
+      "ja": "どの本があなたのですか。新しい方が私のです。",
+      "analysis": "Which に book を添えて尋ね、答えでは book の繰り返しを one で受けます。",
+      "tokens": [
+        {
+          "surface": "Which",
+          "gloss": "どの（後ろに品名を置く）"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "yours",
+          "gloss": "あなたのもの"
+        },
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "one",
+          "gloss": "同種の物"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "mine",
+          "senseRef": "L02-U06.mine.possess"
+        }
+      ],
+      "audio": {
+        "id": "L02-U06-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "01ad2601bf2ea1781b579d20b734108ad92646f9d107e54684e2c51656df6e46"
+      },
+      "constructionRefs": [
+        "L02-U06.possession"
+      ]
     }
   ],
   "activities": [
@@ -343,6 +398,23 @@
         "L02-U06.possession",
         "L02-U06.sound.whOnset"
       ]
+    },
+    {
+      "id": "L02-U06.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "二つの荷物を前にした会話です。問いは人名を求めていますか。返事をした人の物は、その人の手元と離れた所のどちらですか。",
+      "answer": "人名でなく荷物を選ぶ問いです。返事をした人の手元の物です。 確認用の英文は「Which is yours? This is mine.」です。",
+      "reason": "Which で候補を選ばせ、返事では This で手元の物を示し、mine で自分の所有だと答えます。",
+      "objectiveRefs": [
+        "L02-U06.goal.listening"
+      ],
+      "targets": [
+        "L02-U06.possession",
+        "L02-U06.which.choice",
+        "L02-U06.mine.possess",
+        "L02-U06.sound.whOnset"
+      ],
+      "sentenceRef": "L02-U06.line0"
     },
     {
       "id": "L02-U06.processing",
@@ -435,6 +507,22 @@
       ]
     },
     {
+      "id": "L02-U06.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に別の荷物を確認します。近くか遠くか、持ち主は誰か、名前の末尾はどんな音かを答えてください。",
+      "answer": "離れた所にあるサムの物です。名前の最後に /z/ が付きます。 確認用の英文は「Whose is that? That is Sam's.」です。",
+      "reason": "Whose が尋ねるのは持ち主。that は離れた物で、Sam's の /m/ の後は有声の /z/ です。",
+      "objectiveRefs": [
+        "L02-U06.goal.listening"
+      ],
+      "targets": [
+        "L02-U06.possession",
+        "L02-U06.whose.owner",
+        "L02-U06.sound.whOnset"
+      ],
+      "sentenceRef": "L02-U06.line1"
+    },
+    {
       "id": "L02-U06.transfer",
       "stage": "transfer",
       "prompt": "会議の後、二台の端末が残っています。どちらが相手のか、一台を指して誰のかを続けて尋ね、自分の一台を示す。",
@@ -453,6 +541,22 @@
         "L02-U06.possession",
         "L02-U06.sound.whOnset"
       ]
+    },
+    {
+      "id": "L02-U06.hear.transfer",
+      "stage": "transfer",
+      "prompt": "読書会の忘れ物です。受付が探しているのは持ち主の名前と返事をする人の本のどちらですか。持ち帰る本の特徴と、持ち主も聞き取ります。",
+      "answer": "返事をする人の本を選ぶ問いです。新しい方がその人の本です。 確認用の英文は「Which book is yours? The new one is mine.」です。",
+      "reason": "Which book で選ぶ範囲を本に絞ります。the new one が新しい本を指し、mine が話し手自身の所有を表します。",
+      "objectiveRefs": [
+        "L02-U06.goal.listening"
+      ],
+      "targets": [
+        "L02-U06.possession",
+        "L02-U06.mine.possess",
+        "L02-U06.sound.whOnset"
+      ],
+      "sentenceRef": "L02-U06.listeningExtension"
     }
   ],
   "columns": [

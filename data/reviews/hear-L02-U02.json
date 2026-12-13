@@ -1,0 +1,51 @@
+{
+  "id": "hear-L02-U02",
+  "schemaVersion": 1,
+  "entityId": "L02-U02",
+  "contentHash": "dba2d4724e7f31b8a9e6cd4e4c8926088c37a20b003a0782e2da833a12d94650",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。will 28、tomorrow 726、call 105。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "前版（codex-advanced）での出典照合を継承。身近な場面に応じ情報を整理して伝える活動に、電話当番の調整が合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "前版（codex-advanced）での出典照合を継承。will で始まる疑問文と助動詞等による未来表現を確認。依頼と予定を両方作る課題がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyFuture",
+      "locator": "Grammar explanation の三形式",
+      "check": "前版（codex-advanced）での出典照合を継承。will はその場、going to は事前の決定、進行形は時と場所などを調整済みの予定の例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の発話試験の着信応対なら I’ll answer it. 等が自然。call を使う本編とは動作が違う。",
+      "resolution": "客先への発信を引き受ける設定に変更済みで、再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "Will you で依頼した相手について、返答がないのに今日電話すると確定したように読めた。",
+      "resolution": "聞き手への電話の依頼と自分が引き受けた電話に分けた解答、相手の意思を問う形がここで依頼になるという理由を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。I’ll call. の自発的な申し出、Will you call ...? の依頼、事前に決めた予定の going to の使い方が自然。 追加文の確認。Will you call Ben today? で相手の意向を尋ね、同じ人が I'll call Jo tomorrow. と自分の担当を申し出る。両方とも call は原形。",
+  "translation": "前版（codex-advanced）の確認。「電話する」を発信として「明日」と「今日」を訳し分ける。Will you ...? の意図を場面で判断する点も妥当。 追加訳の確認。今日ベンにかけてくれるかという問いと、明日ジョーにかけるという申し出を区別し、二人で予約確認を分ける場面に合う。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 8b523e16264485f003fa9ad7e46433bedccdfe912b519c35c5aacbaf165b3582 と一致。 主語に応じる be と一定の will の違いを確認し、予定と当番追加を同時に伝える。 募集直後と予定表を見ている場面を置き、応答の意図を聞き取らせる。転移は will と主語の順に応じた依頼と申し出に限る。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Will you call Ben today? I'll call Jo tomorrow.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。発話試験の客先への発信と依頼の二場面を再確認。筆記は相手を替えて予定と意向を区別する。 追加三活動の評価。メグへの申し出、キムへの予定を区別し、転移では二つの日と宛先に加えて担当を割り振る声の働きを確かめる。聞き手の承諾を推測していない。"
+}

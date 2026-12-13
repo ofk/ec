@@ -267,6 +267,69 @@
         "variant": "米語",
         "sha256": "64eb38e0794ce456ba6d3d51fd54f308b8ff3ee7e346b654e42cb82c2d10cef2"
       }
+    },
+    {
+      "id": "L02-U11.listeningExtension",
+      "en": "Tea at nine or ten? Nine, please. What a great idea!",
+      "ja": "お茶は九時と十時のどちらにしますか。九時でお願いします。いいですね。",
+      "analysis": "二つ目の時刻では共通の at を省き、時刻だけで選びます。What a に形容詞と単数名詞を続けて感想を述べます。",
+      "tokens": [
+        {
+          "surface": "Tea",
+          "gloss": "お茶"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九時"
+        },
+        {
+          "surface": "or",
+          "senseRef": "L02-U11.or.option"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十時"
+        },
+        {
+          "surface": "Nine",
+          "gloss": "九時"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "What",
+          "senseRef": "L02-U11.what.exclaim"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "great",
+          "gloss": "すばらしい"
+        },
+        {
+          "surface": "idea",
+          "senseRef": "L02-U11.idea.proposal"
+        }
+      ],
+      "audio": {
+        "id": "L02-U11-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "26556683e42d026aceadb291150bb3e344ba67ef3a17f5eba170fb1e36a18fa8"
+      },
+      "constructionRefs": [
+        "L02-U11.choice"
+      ]
     }
   ],
   "activities": [
@@ -348,6 +411,22 @@
         "L02-U11.choice",
         "L02-U11.sound.choiceTune"
       ]
+    },
+    {
+      "id": "L02-U11.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "客に差し出す前に声を聞きます。二種類とも注文されましたか。候補を聞こえた順に挙げ、判断した理由を答えます。",
+      "answer": "注文はまだ決まっていません。お茶、コーヒーの順で、どちらにするかを尋ねました。 確認用の英文は「Tea or coffee?」です。",
+      "reason": "tea と coffee の間の or で選択肢だと分かります。両方を加える and とは役割が異なります。",
+      "objectiveRefs": [
+        "L02-U11.goal.listening"
+      ],
+      "targets": [
+        "L02-U11.choice",
+        "L02-U11.or.option",
+        "L02-U11.sound.choiceTune"
+      ],
+      "sentenceRef": "L02-U11.line0"
     },
     {
       "id": "L02-U11.processing",
@@ -440,6 +519,23 @@
       ]
     },
     {
+      "id": "L02-U11.hear.revisit",
+      "stage": "revisit",
+      "prompt": "打ち合わせの返事を聞き直します。案について質問しましたか、気持ちを表しましたか。評価を表す語も言ってください。",
+      "answer": "感心した気持ちです。great が案を高く評価しています。 確認用の英文は「What a great idea!」です。",
+      "reason": "What に a great idea が続く感嘆の形です。案の内容を尋ねているわけではありません。",
+      "objectiveRefs": [
+        "L02-U11.goal.listening"
+      ],
+      "targets": [
+        "L02-U11.choice",
+        "L02-U11.what.exclaim",
+        "L02-U11.idea.proposal",
+        "L02-U11.sound.choiceTune"
+      ],
+      "sentenceRef": "L02-U11.line1"
+    },
+    {
       "id": "L02-U11.transfer",
       "stage": "transfer",
       "prompt": "遠隔の仲間と明日の電話を調整する。七時か八時かを、最後を下げて尋ねる。八時と聞き、よい案だと感想を返す。",
@@ -458,6 +554,24 @@
         "L02-U11.choice",
         "L02-U11.sound.choiceTune"
       ]
+    },
+    {
+      "id": "L02-U11.hear.transfer",
+      "stage": "transfer",
+      "prompt": "出発前に食堂でお茶にする相談です。二つの候補時刻を聞こえた順に並べ、決まった時刻と、提案した人の最後の反応を答えます。",
+      "answer": "九時と十時のうち九時が選ばれ、提案した人はすばらしい案だと喜びました。 確認用の英文は「Tea at nine or ten? Nine, please. What a great idea!」です。",
+      "reason": "or の前後が候補です。後の返事で最初の候補 Nine が繰り返され、What a great idea で好意的に応じます。",
+      "objectiveRefs": [
+        "L02-U11.goal.listening"
+      ],
+      "targets": [
+        "L02-U11.choice",
+        "L02-U11.or.option",
+        "L02-U11.what.exclaim",
+        "L02-U11.idea.proposal",
+        "L02-U11.sound.choiceTune"
+      ],
+      "sentenceRef": "L02-U11.listeningExtension"
     }
   ],
   "columns": [

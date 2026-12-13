@@ -1,0 +1,51 @@
+{
+  "id": "hear-L02-U10",
+  "schemaVersion": 1,
+  "entityId": "L02-U10",
+  "contentHash": "4f1d449d561f1944fb230e9df2d05c74744968fd65982c4713cae509dbd40cfe",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。thank 244、please 471、help 133。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語1 話すこと、第2章第10節 英語1、2（1）ウ",
+      "check": "前版（codex-advanced）での出典照合を継承。動作付きのやり取りと自己紹介の発表、例を参考にした作文、感謝の慣用句の記載に、名札提示・役割交替と筆記が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語1（3）",
+      "check": "前版（codex-advanced）での出典照合を継承。日常的な話題で事実や気持ちを整理してやり取りする目標に対し、同僚に依頼し謝意を伝える。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyRequest",
+      "locator": "Word order、Please with imperatives の検索本文",
+      "check": "前版（codex-advanced）での出典照合を継承。文中の please は依頼を強め、しばしば強く発音すること、命令文の掲示では冒頭に置く例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "発表で何を見せるか初稿では曖昧だった。",
+      "resolution": "名札を描き同僚に示しながら話す指示を改訂稿で確認。",
+      "blocking": false
+    },
+    {
+      "problem": "転移の「誰の助けを頼んだのか」は助ける人を問う解釈も可能で、キムが助けられる側という解答とずれ得る。",
+      "resolution": "「誰を手伝ってほしいと頼んだのか」への変更を再照合し、help の後の Kim を答える問いになったことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。Can you help me, please? と Please help Lee. は自然な依頼。OK. の後の Thank you. と You’re welcome. の役割も適切。 追加文の確認。Can you help Kim, please? に Sorry, I can't. と応じ、依頼者が Thank you anyway. と締めるやり取りが自然。",
+  "translation": "前版（codex-advanced）の確認。頼む人と手伝われる人を区別できるよう、名前と目的語を訳し分けている。感謝への返答は「どういたしまして」に相当。 追加訳の確認。キムが助けを受ける側だと分かり、断りを受けた後でも謝意を伝える anyway の含みを訳している。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 91eb0a3a648d997c2b0fe5f1e3fe350c81ef3fb683c05a5ba6781da0de987542 と一致。 自己紹介、対象の共有、快諾、礼と応答の順。名札を見せる指示と指差し・うなずき・役割交替を確認。 自己紹介から依頼へ移る合図、謝意に対する応答、断りに対する謝意を短い定型表現で扱う。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Can you help Kim, please? Sorry, I can't. Thank you anyway.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。対面での指差しと、名前を明示する電話の違いがある。例文から職場を変える作文と、承諾後のやり取りを評価可能。 追加三活動の評価。トムの職場と依頼、礼を言われた二人目の返答に続いて、転移ではキムへの手助け、断り、お礼の順を確かめる。語句から話者の役割が判断できる。"
+}

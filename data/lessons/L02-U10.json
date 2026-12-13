@@ -292,6 +292,69 @@
         "variant": "米語",
         "sha256": "4f45fd2fdc0680ec16c220884e1149d58ecc311639395ccb19c6222035c5b1ef"
       }
+    },
+    {
+      "id": "L02-U10.listeningExtension",
+      "en": "Can you help Kim, please? Sorry, I can't. Thank you anyway.",
+      "ja": "キムを手伝っていただけますか。すみません、できません。それでも、ありがとうございます。",
+      "analysis": "Can you の依頼に I can't と短く答えます。お礼に anyway を添え、依頼がかなわなかった場合の謝意を表します。",
+      "tokens": [
+        {
+          "surface": "Can",
+          "gloss": "〜できますか"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "help",
+          "senseRef": "L02-U10.help.assist"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "please",
+          "senseRef": "L02-U10.please.request"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "すみません"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can't",
+          "gloss": "できない"
+        },
+        {
+          "surface": "Thank",
+          "senseRef": "L02-U10.thank.gratitude"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたに"
+        },
+        {
+          "surface": "anyway",
+          "gloss": "それでも"
+        }
+      ],
+      "audio": {
+        "id": "L02-U10-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "eece3249e62a1be672b42d96590397f1b30622499e213c38f3342378f538973a"
+      },
+      "constructionRefs": [
+        "L02-U10.request"
+      ]
     }
   ],
   "activities": [
@@ -373,6 +436,23 @@
         "L02-U10.request",
         "L02-U10.sound.polite"
       ]
+    },
+    {
+      "id": "L02-U10.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "受付での一言です。名乗った人と、その人の仕事場所を答え、最後は自己紹介の続きか、何かを求めたのかを判断します。",
+      "answer": "トムがここで働いていると紹介し、最後に自分を手伝ってほしいと頼んでいます。 確認用の英文は「I'm Tom. I work here. Can you help me, please?」です。",
+      "reason": "I'm の後の名前、I work の後の here に続き、Can you で相手への働き掛けに変わります。me はトムです。",
+      "objectiveRefs": [
+        "L02-U10.goal.listening"
+      ],
+      "targets": [
+        "L02-U10.request",
+        "L02-U10.help.assist",
+        "L02-U10.please.request",
+        "L02-U10.sound.polite"
+      ],
+      "sentenceRef": "L02-U10.line0"
     },
     {
       "id": "L02-U10.processing",
@@ -465,6 +545,22 @@
       ]
     },
     {
+      "id": "L02-U10.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後の短いやり取りです。感謝を受け取ったのは一人目と二人目のどちらですか。お礼に返した言葉もまねます。",
+      "answer": "二人目が感謝を受け、どういたしましてと答えます。返事は You're welcome. です。 確認用の英文は「Thank you. You're welcome.」です。",
+      "reason": "Thank you. が謝意を表し、続く返答はその謝意に応じています。新しい依頼を受けた返事とは区別します。",
+      "objectiveRefs": [
+        "L02-U10.goal.listening"
+      ],
+      "targets": [
+        "L02-U10.request",
+        "L02-U10.thank.gratitude",
+        "L02-U10.sound.polite"
+      ],
+      "sentenceRef": "L02-U10.line1"
+    },
+    {
       "id": "L02-U10.transfer",
       "stage": "transfer",
       "prompt": "初めての電話で駅のジョーと名乗り、メグを手伝えるか尋ね、了承後に礼を言う。身振りなしで対象を明確にする。",
@@ -483,6 +579,24 @@
         "L02-U10.request",
         "L02-U10.sound.polite"
       ]
+    },
+    {
+      "id": "L02-U10.hear.transfer",
+      "stage": "transfer",
+      "prompt": "催しの受付で二人が話しています。誰を手伝ってほしいと頼んだのか、引き受けられたか、最後に頼んだ人はどう応じたかを順にメモします。",
+      "answer": "キムを手伝ってほしいという頼みです。相手は謝って断り、頼んだ人はそれでもお礼を言いました。 確認用の英文は「Can you help Kim, please? Sorry, I can't. Thank you anyway.」です。",
+      "reason": "help の直後の Kim が対象。Sorry に続く can't で断り、最後は Thank you anyway で、無理だった相手にも礼を言います。",
+      "objectiveRefs": [
+        "L02-U10.goal.listening"
+      ],
+      "targets": [
+        "L02-U10.request",
+        "L02-U10.help.assist",
+        "L02-U10.please.request",
+        "L02-U10.thank.gratitude",
+        "L02-U10.sound.polite"
+      ],
+      "sentenceRef": "L02-U10.listeningExtension"
     }
   ],
   "columns": [

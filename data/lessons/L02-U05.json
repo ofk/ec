@@ -271,6 +271,81 @@
         "variant": "米語",
         "sha256": "b5c10a2bf14f7d2ac3a1a09f17b4c14e5570a3d1cbcb00120f9076f89247b60f"
       }
+    },
+    {
+      "id": "L02-U05.listeningExtension",
+      "en": "Two cups of water for Sam and a cup of water for Lee, please.",
+      "ja": "サムに水を二杯、リーに水を一杯お願いします。",
+      "analysis": "数の違う二つの注文を and で結び、各組の for の後ろに受取人を置きます。",
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "L02-U05.two.number"
+        },
+        {
+          "surface": "cups",
+          "senseRef": "L02-U05.cup.vessel"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の入った"
+        },
+        {
+          "surface": "water",
+          "senseRef": "L02-U05.water.drink"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "cup",
+          "senseRef": "L02-U05.cup.vessel"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の入った"
+        },
+        {
+          "surface": "water",
+          "senseRef": "L02-U05.water.drink"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名リー"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ],
+      "audio": {
+        "id": "L02-U05-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f52132ee47025a002d33bc5b3666448ef2947adebd4d62a6f109f7d50f437f41"
+      },
+      "constructionRefs": [
+        "L02-U05.count"
+      ]
     }
   ],
   "activities": [
@@ -352,6 +427,24 @@
         "L02-U05.count",
         "L02-U05.sound.measure"
       ]
+    },
+    {
+      "id": "L02-U05.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "注文を聞き、何を何杯か答えます。どの語の最後に複数を示す音が付いていますか。",
+      "answer": "水二杯。カップを表す語の最後に /s/ が付きます。 確認用の英文は「Two cups of water, please.」です。",
+      "reason": "two の後の cups が数を受け、軽い of の後ろが中身です。water に複数語尾は付きません。",
+      "objectiveRefs": [
+        "L02-U05.goal.listening"
+      ],
+      "targets": [
+        "L02-U05.count",
+        "L02-U05.two.number",
+        "L02-U05.cup.vessel",
+        "L02-U05.water.drink",
+        "L02-U05.sound.measure"
+      ],
+      "sentenceRef": "L02-U05.line0"
     },
     {
       "id": "L02-U05.processing",
@@ -444,6 +537,23 @@
       ]
     },
     {
+      "id": "L02-U05.hear.revisit",
+      "stage": "revisit",
+      "prompt": "前に出た短い注文です。聞こえた数は器の数ですか。配る人数と、追加で確かめる必要のある情報を答えます。",
+      "answer": "二人分の水です。必要な杯数は分からないので確認します。 確認用の英文は「Water for two, please.」です。",
+      "reason": "for two は水を受け取る人数を指定します。two cups とは数える対象が違います。",
+      "objectiveRefs": [
+        "L02-U05.goal.listening"
+      ],
+      "targets": [
+        "L02-U05.count",
+        "L02-U05.water.drink",
+        "L02-U05.two.number",
+        "L02-U05.sound.measure"
+      ],
+      "sentenceRef": "L02-U05.line3"
+    },
+    {
       "id": "L02-U05.transfer",
       "stage": "transfer",
       "prompt": "小さな会議で水を一杯ずつ二人へ。さらに空のカップを二つ頼みます。注文を一息ずつ区切り、器の合計も説明する。",
@@ -462,6 +572,24 @@
         "L02-U05.count",
         "L02-U05.sound.measure"
       ]
+    },
+    {
+      "id": "L02-U05.hear.transfer",
+      "stage": "transfer",
+      "prompt": "練習会の給水係です。二つの受取先に水を配ります。名前ごとの杯数と、合計で水を何杯用意するかを聞き取ってください。",
+      "answer": "サムに二杯、リーに一杯で、水は合計三杯です。 確認用の英文は「Two cups of water for Sam and a cup of water for Lee, please.」です。",
+      "reason": "最初の two cups と後半の a cup を足します。どちらも of water まで聞こえるので空のカップは含みません。",
+      "objectiveRefs": [
+        "L02-U05.goal.listening"
+      ],
+      "targets": [
+        "L02-U05.count",
+        "L02-U05.two.number",
+        "L02-U05.cup.vessel",
+        "L02-U05.water.drink",
+        "L02-U05.sound.measure"
+      ],
+      "sentenceRef": "L02-U05.listeningExtension"
     }
   ],
   "columns": [

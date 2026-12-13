@@ -1,0 +1,40 @@
+{
+  "id": "hear-L02-U08",
+  "schemaVersion": 1,
+  "entityId": "L02-U08",
+  "contentHash": "63a346ba9710eaea7a5c9368edccc21da85fa35dda6b2e72b0f34f8b72ded342",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。often 288、near 427、meet 135。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "前版（codex-advanced）での出典照合を継承。身近な事柄の情報を整理する課題に、変更前後の集合時刻を比べる活動が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "前版（codex-advanced）での出典照合を継承。前置詞の使用を確認。near the station と at six で場所・時刻を表し、時刻だけを訂正できる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "How often 冒頭、a lot の段落",
+      "check": "前版（codex-advanced）での出典照合を継承。一語の頻度副詞は普通は本動詞の前、be の後。頻度を示す a lot は節末に置くと記載。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。We often meet near the station at five. と I am often here at nine. で often の基本位置が対照的。予定を述べる現在形も場面に合う。 追加文の確認。often のある習慣の文を受けて there で場所を指し、Sorry, near the park. でそこだけ言い直す留守録の流れが成立。",
+  "translation": "前版（codex-advanced）の確認。near と at の扱いが一貫し、there が前の場所を受ける点と一時間の前後を確認。 追加訳の確認。「そこに五時」の後で公園の近くと言い直す。よくある集合場所を示す文と当日の文を区別した訳。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の b6b3f05b5a801273a9a9f4521652223093f367ac11078a0842519235487b67d5 と一致。 頻度・場所・時刻のどれが変わるかを絞り込む。訂正時には発音の強さを動かすことが目的と結び付く。 集合の頻度・時・場所を聞き、言い直し部分で置き換わる情報を判断させる。新しい時制の分析を必要としない。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「We often meet near the station. Today we meet there at five. Sorry, near the park.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。普段の頻度だけで今日の時刻は決まらず、訂正された時刻と維持された場所を同時に答えなければならない設定がよい。 追加三活動の評価。駅の近くでの習慣、時しか指定しない別の連絡と対照し、転移で場所のみを訂正する。最終回答が公園の近く、五時のままである根拠を原稿から取れる。"
+}

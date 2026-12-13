@@ -1,0 +1,46 @@
+{
+  "id": "hear-L02-U05",
+  "schemaVersion": 1,
+  "entityId": "L02-U05",
+  "contentHash": "f838cebd080abce427e811b60ff2e7f71e5b888969bce4bec4453b02abdff6b9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。water 322、cup 1491、two 独立掲載なし。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "前版（codex-advanced）での出典照合を継承。場面に合わせた情報整理と基本表現による伝達に、配膳メモと注文の訂正が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）ア",
+      "check": "前版（codex-advanced）での出典照合を継承。語と語の連結による音の変化は音声（イ）に該当し、cups of で弱形を意識させる。語数の達成判定には使わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyCount",
+      "locator": "Measures and examples の検索本文",
+      "check": "前版（codex-advanced）での出典照合を継承。飲料の注文、砂糖の単位、食品の種類の例で、通常不可算の名詞の可算用法を確認。水の売店は独自設定。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "一つの器を再利用すると器の合計は一意に決まらない。",
+      "resolution": "冒頭に一杯ごとに別のカップを用意する条件が明記されたことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。Two cups of water, please. は自然な注文。容器だけを追加する場合に of water を省く対比が成立する。 追加文の確認。Two cups of water と a cup of water に別々の for 句を付け、最後の please で一続きの注文にしている。数と語尾が対応。",
+  "translation": "前版（codex-advanced）の確認。for two は二人分、two cups は二杯。追加の器を含む合計五つと転移の四つを計算し直した。 追加訳の確認。サムに水二杯、リーに水一杯と、容器による単位と受取先を訳し分けている。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 14b2326a70ae86ef71dc5c53a748106b1b1d1467d8ad6fcd7178fc5287e623d5 と一致。 一杯ごとに別のカップを用意する設定を確認。数詞を受ける単位名の単複と、物質としての water を区別できる。 同じ数え方を二度聞いて合計する。人数と量を混同せず、専門的な計量表現を必要としない。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Two cups of water for Sam and a cup of water for Lee, please.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。二人分と三杯の情報を別に尋ねる試験や、客が増えたとき数量を訂正する発話は場面に即している。 追加三活動の評価。想起で複数語尾が cups に付く点、再訪で for two は二人分で杯数未指定の点を問う。転移では二杯と一杯を足し三杯とする解答が正しい。"
+}

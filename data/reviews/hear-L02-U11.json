@@ -1,0 +1,46 @@
+{
+  "id": "hear-L02-U11",
+  "schemaVersion": 1,
+  "entityId": "L02-U11",
+  "contentHash": "0269fbb5186546bba1dda8466aba80dc374d72c50302944b853f7e6d71a122c0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。or 29、what 51、idea 251。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語1（3）、第2章第10節 英語1",
+      "check": "前版（codex-advanced）での出典照合を継承。実物を交えた身近な題材の発表や意見の交換、具体情報の聴取に、飲み物と時計を見せる発表と時刻選択が合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語2（1）イ・エ",
+      "check": "前版（codex-advanced）での出典照合を継承。感嘆符、or を含む疑問文、基本的な感嘆文の記載を確認。選択肢提示と賛同の書き分けが対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyChoice",
+      "locator": "Different types of alternative question、Responding to alternative questions の検索本文",
+      "check": "前版（codex-advanced）での出典照合を継承。普通は yes のみで答えず、交通手段の有無では文脈によって肯否で答えられる用例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿では発表の視覚的な手掛かりが指定されなかった。",
+      "resolution": "飲み物と時計の実物か絵を示す指示を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。Tea or coffee? の省略形と Can we meet at five or six? の両方が自然。What a great idea! では可算単数の冠詞がある。 追加文の確認。Tea at nine or ten? は時刻を選ぶ省略表現として成立し、Nine, please. の選択と What a great idea! の感嘆が聞き分けられる。",
+  "translation": "前版（codex-advanced）の確認。質問と感嘆を訳し分け、普段コーヒーを飲む人がお茶を頼む場面も認めている。 追加訳の確認。九時と十時を候補とし、九時を選ぶ返事、案を良く評価する反応を「いいですね」とする訳が通る。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の ebfb6a8b34024bd4e9fa345019b5c1973ec48198dfdd2c22bb29009ba498d435 と一致。 絵や実物を使った休憩習慣の発表、二択への回答、希望の聞き返し、疑問符と感嘆符の書き分けがある。 二択の or と What a に続く感嘆を、飲み物や時刻の既知語彙で使う。時刻の前置詞を共有できる点も分析している。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Tea at nine or ten? Nine, please. What a great idea!」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。聴取で曜日と時刻を対応させ、筆記では選択と評価を別々の符号で示す。相手の希望を聞き返す段階も評価できる。 追加三活動の評価。飲み物の候補をまだ注文確定と扱わず、案への感嘆を質問から区別する。転移の決定時刻は後続の返事で九時と分かり、最後に好意的な反応がある。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "hear-L02-U06",
+  "schemaVersion": 1,
+  "entityId": "L02-U06",
+  "contentHash": "78f906b93c0f599c65dbc97da081904d9614cf9f0ab5418596cc8c55e1e8ac47",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。which 39、whose 独立掲載なし、mine 937。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "前版（codex-advanced）での出典照合を継承。基本的な疑問文や代名詞を使い身近な情報を交換する目標を土台とする。which と whose の指定は中学校側。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "前版（codex-advanced）での出典照合を継承。which・whose で始まる疑問文、指示・疑問の代名詞が明記され、手元の品の選択と持ち主の照会に合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyPossess",
+      "locator": "Possessives: pronouns 表と上着の例",
+      "check": "前版（codex-advanced）での出典照合を継承。my と mine の対応、名詞の反復を避ける説明、別の色の上着を所有者別に対比する例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の that の距離を「相手から」と説明すると視点がずれる。",
+      "resolution": "読み分けの理由が「ここでは話し手から離れた品」に修正されたことを再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "名詞を伴う Which book の Which が、単独で使う疑問代名詞の語義に結び付けられていた。",
+      "resolution": "限定詞に対応する「どの（後ろに品名を置く）」への差し替えを確認。転移で疑問代名詞を使ったことにする対象指定も除かれた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。Which is yours? に This is mine.、Whose is that? に That is Sam’s. と答える。選択と所有者を求める問いが自然に分かれた。 追加文の確認。Which book is yours? では Which が book を限定し、答えの the new one は本を指す。yours と mine の使い分けが自然。",
+  "translation": "前版（codex-advanced）の確認。「手元」「離れた」を話し手基準に改訂したことを確認。mine を答えた人から解釈している。 追加訳の確認。「どの本」と尋ね「新しい方」と答える訳で、質問者にとっての「あなた」が答える人の「私」に切り替わる。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の ee83962616c8bcbc2751bcb958d55c8b5969500d7042b427511089a18561dda3 と一致。 which、whose を単独で使う場合と名詞に付ける場合を分け、this と that は単独で指示する活動がある。 既存の Which is yours? に品名を添えた形と、one で名詞の重複を避ける部分に説明がある。持ち主の特定を中心に聞ける。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Which book is yours? The new one is mine.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。品名を使えない筆記で疑問代名詞が必要になる。落とし物から端末への転移でも、品物と持ち主を順に特定する。 追加三活動の評価。手元の荷物を選ぶ問いと、離れた物の持ち主を尋ねる問いを分け、Sam's の有声語尾も確認。転移では本を選ぶ問いに対し新しい本が応答者の物と判断できる。"
+}

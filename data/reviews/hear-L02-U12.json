@@ -1,0 +1,46 @@
+{
+  "id": "hear-L02-U12",
+  "schemaVersion": 1,
+  "entityId": "L02-U12",
+  "contentHash": "eba6ba08a452e2785759817c30cede8f90e31fbdc8a2c90a1426410d38041c89",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版（codex-advanced）での出典照合を継承。day 85、different 149、same 122。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語2（1）イ、第2章第10節 英語1",
+      "check": "前版（codex-advanced）での出典照合を継承。日外の生活習慣の違いと異文化交流、話の大意、即時の応答、考えの発表に対応する活動を確認。実際の交流経験の有無までは評価しない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語1（1）・（3）・（4）",
+      "check": "前版（codex-advanced）での出典照合を継承。日常の概要聴取と事実・意見の整理に、勤務日と開始時刻の比較、相手への提案が合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "dailyCulture",
+      "locator": "Plurilingualism and pluriculturalism 冒頭",
+      "check": "前版（codex-advanced）での出典照合を継承。独立し静的に並ぶ複数文化の捉え方と、個人の経験や知識を状況に応じて使う見方を区別。始業時刻のデータは示さない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "国内の別地域だけでも成立する設定では異文化交流の機会が曖昧。読解で Jo の休日は特定できなかった。",
+      "resolution": "異文化背景の人との実際の交流と単独練習を区別し、読解の設問を日曜の勤務者へ修正した版を照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-advanced）の確認。every day と on different days、at the same time の組み合わせに一貫性がある。人を替えた際の三単現にも誤りがない。 追加文の確認。every day と in the same park に対し、Tomorrow we'll meet in a different place と予告し near the station で場所を補う。単数の place にも a がある。",
+  "translation": "前版（codex-advanced）の確認。開始時刻が同じで曜日が異なる聴取と、同じ日に異なる時刻で働く例を正しく区別。then の説明も加わる。 追加訳の確認。毎日の集合場所を同じ公園とし、明日の例外を駅の近くとする。駅構内とまで特定していない。",
+  "scope": "旧版の確認者は codex-advanced。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の a943c0d2ec2ae7a769c8509823c43cdaffe2407cfccffe88e64d88cf279e7825 と一致。 日本と外国で暮らす相手と実際に日課を交換する指示を確認。単独で曜日を替える練習は交流の準備までと解釈する。 同じ点と異なる点、頻度を表す短い句を、既習の明日の予告と組み合わせる。different が単数でも使える例の訳と注釈が合う。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「We meet every day in the same park. Tomorrow we'll meet in a different place, near the station.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-advanced）の評価。日曜の勤務者と変更後の訪問日を問う読解に改訂済み。実際に得た回答を使って提案する試験では情報整理と相手への配慮が要る。 追加三活動の評価。同じ勤務日と異なる勤務時間、毎日の習慣から時刻までは分からない点を聞き、最後は例外の行き先を特定する。明日の集合地に公園と答えない根拠がある。"
+}

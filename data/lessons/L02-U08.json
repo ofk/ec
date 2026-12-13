@@ -301,6 +301,89 @@
         "variant": "米語",
         "sha256": "89bb047471a156d6b42735516aaefc2926db43daa07ea5c14d3c2213cd734ed1"
       }
+    },
+    {
+      "id": "L02-U08.listeningExtension",
+      "en": "We often meet near the station. Today we meet there at five. Sorry, near the park.",
+      "ja": "私たちはよく駅の近くで会います。今日はそこに五時です。すみません、公園の近くです。",
+      "analysis": "often で習慣を示し、there で先の場所を受けます。言い直しでは near 以下だけを入れ替えます。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "often",
+          "senseRef": "L02-U08.often.frequency"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "near",
+          "senseRef": "L02-U08.near.close"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "Today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "there",
+          "gloss": "そこで"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "five",
+          "gloss": "五時"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "すみません"
+        },
+        {
+          "surface": "near",
+          "senseRef": "L02-U08.near.close"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "park",
+          "gloss": "公園"
+        }
+      ],
+      "audio": {
+        "id": "L02-U08-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e06dc1e6bcf457f5d1fb25ac2f9dd8ed68a8790ea3eefc49cb80e4bbf1432267"
+      },
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ]
     }
   ],
   "activities": [
@@ -382,6 +465,24 @@
         "L02-U08.adjunct",
         "L02-U08.sound.timeStress"
       ]
+    },
+    {
+      "id": "L02-U08.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "集合の連絡を聞き、今回ただ一度の約束か、よくある予定かを判断します。場所と時刻も答えてください。",
+      "answer": "よくある予定で、駅の近くに五時です。 確認用の英文は「We often meet near the station at five.」です。",
+      "reason": "meet の前の often が頻度を表します。near の後が場所、at の後が時刻です。",
+      "objectiveRefs": [
+        "L02-U08.goal.listening"
+      ],
+      "targets": [
+        "L02-U08.adjunct",
+        "L02-U08.often.frequency",
+        "L02-U08.meet.gather",
+        "L02-U08.near.close",
+        "L02-U08.sound.timeStress"
+      ],
+      "sentenceRef": "L02-U08.line0"
     },
     {
       "id": "L02-U08.processing",
@@ -474,6 +575,22 @@
       ]
     },
     {
+      "id": "L02-U08.hear.revisit",
+      "stage": "revisit",
+      "prompt": "あとで届いた連絡は、いつの何時の予定ですか。場所も指定されましたか。時間を示す二か所を順に答えます。",
+      "answer": "今日の六時です。場所の指定はありません。最初が Today、最後が at six です。 確認用の英文は「Today we meet at six.」です。",
+      "reason": "冒頭の Today で一日に限り、at の直後の six で時刻を示します。会う場所はこの音声だけでは分かりません。",
+      "objectiveRefs": [
+        "L02-U08.goal.listening"
+      ],
+      "targets": [
+        "L02-U08.adjunct",
+        "L02-U08.meet.gather",
+        "L02-U08.sound.timeStress"
+      ],
+      "sentenceRef": "L02-U08.line1"
+    },
+    {
       "id": "L02-U08.transfer",
       "stage": "transfer",
       "prompt": "別の班に予定を引き継ぎます。ふだんは職場の近くでよく会い、明日は例外で駅の近くに九時と伝えます。時刻を強調して復唱してください。",
@@ -492,6 +609,24 @@
         "L02-U08.adjunct",
         "L02-U08.sound.timeStress"
       ]
+    },
+    {
+      "id": "L02-U08.hear.transfer",
+      "stage": "transfer",
+      "prompt": "散歩の集合場所を案内する留守番電話です。普段の場所、今回の場所と時刻を分けてメモし、最後に訂正されたのがどの項目か答えます。",
+      "answer": "普段は駅の近く。今日は公園の近くに五時です。最後の訂正は場所です。 確認用の英文は「We often meet near the station. Today we meet there at five. Sorry, near the park.」です。",
+      "reason": "Today の文で五時と聞いた後、Sorry に続く near the park が場所だけを更新します。五時はそのままです。",
+      "objectiveRefs": [
+        "L02-U08.goal.listening"
+      ],
+      "targets": [
+        "L02-U08.adjunct",
+        "L02-U08.often.frequency",
+        "L02-U08.meet.gather",
+        "L02-U08.near.close",
+        "L02-U08.sound.timeStress"
+      ],
+      "sentenceRef": "L02-U08.listeningExtension"
     }
   ],
   "columns": [

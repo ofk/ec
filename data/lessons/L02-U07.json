@@ -306,6 +306,73 @@
         "variant": "米語",
         "sha256": "d2e46b8b84fc7a56bf8e4251420e59b26d9e92f3af21dd77a8c47fdbf9f50736"
       }
+    },
+    {
+      "id": "L02-U07.listeningExtension",
+      "en": "The bus is smaller than the train, but the train goes faster.",
+      "ja": "バスの方が電車より小さいですが、電車の方が速く走ります。",
+      "analysis": "is smaller で大きさを、goes faster で進む速さを比べます。後半では比較相手のバスを省きます。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "smaller",
+          "senseRef": "L02-U07.small.size"
+        },
+        {
+          "surface": "than",
+          "senseRef": "L02-U07.than.compare"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "goes",
+          "gloss": "進む"
+        },
+        {
+          "surface": "faster",
+          "senseRef": "L02-U07.fast.speed"
+        }
+      ],
+      "audio": {
+        "id": "L02-U07-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a18853e2efe880dc778aeac921e6b7a621573d51d7de0f3ce5fe30fe5c542e93"
+      },
+      "constructionRefs": [
+        "L02-U07.compare"
+      ]
     }
   ],
   "activities": [
@@ -387,6 +454,23 @@
         "L02-U07.compare",
         "L02-U07.sound.thanWeak"
       ]
+    },
+    {
+      "id": "L02-U07.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "梱包する人の手元と奥に箱があります。小さい方はどこですか。二つの箱を指す言葉を順に思い出してください。",
+      "answer": "手元が小さい方です。手元は this、奥は that です。 確認用の英文は「This box is smaller than that box.」です。",
+      "reason": "This box が主語で smaller がその大きさを示します。than の後ろの that box は比較の基準です。",
+      "objectiveRefs": [
+        "L02-U07.goal.listening"
+      ],
+      "targets": [
+        "L02-U07.compare",
+        "L02-U07.small.size",
+        "L02-U07.than.compare",
+        "L02-U07.sound.thanWeak"
+      ],
+      "sentenceRef": "L02-U07.line1"
     },
     {
       "id": "L02-U07.processing",
@@ -479,6 +563,23 @@
       ]
     },
     {
+      "id": "L02-U07.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で乗り物の案内を聞き直します。速く走るのはどちらですか。速さを示す音の直前で何を表す語が聞こえますか。",
+      "answer": "電車が速く走ります。直前には進む動きを表す goes があります。 確認用の英文は「The train goes faster than the bus.」です。",
+      "reason": "goes faster の組で走り方を比べています。弱い than に続く bus は基準です。",
+      "objectiveRefs": [
+        "L02-U07.goal.listening"
+      ],
+      "targets": [
+        "L02-U07.compare",
+        "L02-U07.fast.speed",
+        "L02-U07.than.compare",
+        "L02-U07.sound.thanWeak"
+      ],
+      "sentenceRef": "L02-U07.line3"
+    },
+    {
       "id": "L02-U07.transfer",
       "stage": "transfer",
       "prompt": "旅行で、赤いかばんは青より小さく、電車はバスより速いと説明する。than を弱め、比較の向きを保つ。",
@@ -497,6 +598,24 @@
         "L02-U07.compare",
         "L02-U07.sound.thanWeak"
       ]
+    },
+    {
+      "id": "L02-U07.hear.transfer",
+      "stage": "transfer",
+      "prompt": "旅行の移動手段を相談します。荷物の少ない人は小さい乗り物を、急ぐ人は速い乗り物を選びます。それぞれどちらを勧めますか。比較の順を手掛かりにしてください。",
+      "answer": "小さい方を選ぶ人にはバス、急ぐ人には電車です。 確認用の英文は「The bus is smaller than the train, but the train goes faster.」です。",
+      "reason": "主語は最初が bus、後半が train です。smaller の比較と goes faster の比較では主語が入れ替わります。",
+      "objectiveRefs": [
+        "L02-U07.goal.listening"
+      ],
+      "targets": [
+        "L02-U07.compare",
+        "L02-U07.small.size",
+        "L02-U07.than.compare",
+        "L02-U07.fast.speed",
+        "L02-U07.sound.thanWeak"
+      ],
+      "sentenceRef": "L02-U07.listeningExtension"
     }
   ],
   "columns": [
