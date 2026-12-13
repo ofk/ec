@@ -2,7 +2,40 @@
 
 成人の日本語母語話者（特にソフトウェアエンジニア）が、英語をほぼ忘れた状態から自立した専門職英語の運用まで学ぶ、データ駆動の固定教育課程。英語力の低さを知的能力の低さと混同しない。言語学による体系化、検索練習・分散学習、言語処理の自動化、初見課題への転移を統合する。
 
-設計版 0.6。この初期リポジトリは設計文書のみ。実装、教材データ、設定、依存関係、ビルド成果物はまだ存在しない。Codex は `AGENTS.md` と [設計目次](design/00-INDEX.md) を起点に実装する。
+設計版 0.6。現在は開発プレビューです。全10段階・120章の配列とレベル目標を収録し、実際に学習できるのは L00-U01 の1章です。教材とコラムは独立レビュー前です。[進捗と未充足項目](design/implementation-status.md) を参照してください。
+
+## 初回セットアップと閲覧
+
+mise の導入済み環境で、設定内容を確認してからリポジトリ直下で実行します。確認済み環境は macOS arm64 と mise 2026.12.5 です。初回はツール、依存と Chromium の取得にネット接続が必要です。
+
+```sh
+mise trust mise.toml
+mise install
+mise run setup
+mise run build:preview
+mise run preview:partial
+```
+
+表示された 127.0.0.1 の URL をブラウザで開きます。静的ファイルは `dist/preview/` に生成されます。終了は Ctrl+C です。既定の `mise run build`、`pnpm build` は完全版専用で、不足がある現在は失敗します。完全版の出力先は `dist/personal/` です。
+
+## 初章の学習と試験
+
+1. ホームから章に進み、診断、例、想起、音声、作文、発話の順に取り組みます。単語帳は英語から意味、意味から英語、音から意味を別々に記録します。
+2. 「章試験へ」で章進級を選び、指示をコピーします。コピー不可なら全文を手動選択します。外部の音声対応 AI に貼り付け、試験中は元のページを開いたままにします。再読込や受験モード変更で受験 ID が替わります。個人情報や資料を送信しないでください。
+3. 試験官が返した JSON 本体だけを貼り付けて「採点を確認」を押します。確認後「結果を保存」を押すまで履歴に入りません。受験 ID・版・全20問・配点を検査し、端末で合否を計算します。音声を評価できない場合は未評価です。AI の難度や採点精度は未検証です。
+4. 進級試験で総合80点以上かつ4技能それぞれ15/25点以上で章合格です。章末のコラムは合格後も初めは閉じています。読了は不要です。練習では直近の弱点を使えます。定着確認は初回合格の7日後、30日後を目安に学習記録から行います。
+
+## 保存と復元
+
+履歴はブラウザの LocalStorage にのみ保存します。ブラウザやホスト、ポートを変更すると別の保存領域になります。端末のデータを消す前に「記録」→「書き出す」で表示される JSON を手元のファイルに保存してください。復元は同じ版の JSON を貼り付けて「復元内容を確認」→「この内容で置換」です。「前の控えを表示」で置換直前のデータを確認できます。自動マージ・異なる版の自動引継ぎは未対応です。
+
+## 検証と正本
+
+- `mise run format` で整形します。`mise run gate` は全入力の部分検証、整形確認、lint、型検査、単体・統合テストを実行します。コミット時にも自動実行します。`mise run test:astro` で不正な Astro の検出を確認します。
+- `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → build → test:e2e の順で、失敗時に停止します。
+- `mise run report` は正式版の不足も検出して非ゼロ終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
+- `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。
+- [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) は Browne, Culligan & Phillips 作成、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) です。配布 CSV をそのまま保持し、派生した見出し語の章割当表にも同じ条件を適用します。語義・CEFR との対応は教材側の判断です。
 
 ## 利用者に提供するもの
 
@@ -18,6 +51,6 @@ mise、Node.js、pnpm、Astro、TypeScript、Oxlint、Oxfmt、dprint、ローカ
 
 ## 設計文書
 
-[design/00-INDEX.md](design/00-INDEX.md) に要求仕様、教育設計、カリキュラム、データ、検証、コラム、試験、サイト、開発環境、実装計画、出典調査の順で整理した。実装時に必要な設定は Codex が作成する。`docs/` は将来の成果物出力先候補として予約し、設計文書を置かない。
+[design/00-INDEX.md](design/00-INDEX.md) に要求仕様、教育設計、カリキュラム、データ、検証、コラム、試験、サイト、開発環境、実装計画、出典調査の順で整理した。`docs/` は将来の成果物出力先候補として予約し、設計文書を置かない。
 
 実装開始用プロンプトは [design/START-CODEX.md](design/START-CODEX.md) を参照。
