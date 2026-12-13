@@ -537,7 +537,7 @@
     {
       "id": "L01-U08.transfer",
       "stage": "transfer",
-      "prompt": "予約先で扇風機があるか聞かれました。手元には無いと伝え、別室にはあるものの使用できないと口頭とメールで説明します。",
+      "prompt": "予約先で扇風機があるか聞かれました。手元には無いと伝え、相手も知っている別室の担当者にはあるものの使用できないと口頭とメールで説明します。",
       "answer": "No, I don't have a fan. They have a fan. It isn't available.",
       "reason": "別室の担当者を they としました。have と be の否定を分けて、短縮形にも n を残します。",
       "objectiveRefs": [
