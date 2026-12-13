@@ -34,7 +34,7 @@ import { expectedUnits, requiredUnits, validate, issue, sha, type Issue } from "
 const [action = "validate", requestedProfile, requestedEdition] = process.argv.slice(2);
 const build = buildSettings(requestedProfile, requestedEdition);
 const { profile, edition, scope, preview, outputKey } = build;
-const schoolOnly = scope === "school";
+const partial = scope !== "course";
 const required = requiredUnits(scope);
 const reportDir = outputKey === "personal" ? "reports/" : "reports/" + outputKey + "/";
 const issues: Issue[] = [];
@@ -135,8 +135,14 @@ const finalIssues = course
   ? checkFinals(finals, course, plans, lessons, licenses, profile, asset)
   : [];
 issues.push(...finalIssues);
-const recaps = files("data/spiral", spiral);
-const recapReviews = files("data/spiral-reviews", spiralReview);
+const allRecaps = files("data/spiral", spiral);
+const recaps = allRecaps.filter((r) => required.includes(r.id));
+const excludedRecaps = allRecaps.filter((r) => !required.includes(r.id));
+for (const r of excludedRecaps)
+  for (const entry of r.entries) outsideAudio.add(entry.audio.id + ".wav");
+const recapReviews = files("data/spiral-reviews", spiralReview).filter(
+  (r) => !excludedRecaps.some((b) => b.id === r.id),
+);
 const recap = checkSpiral(
   recaps,
   recapReviews,
@@ -147,6 +153,7 @@ const recap = checkSpiral(
   profile,
   asset,
   !preview,
+  scope,
 );
 issues.push(...recap.issues);
 for (const file of existsSync("assets") ? readdirSync("assets") : []) {
@@ -500,7 +507,7 @@ if (errors.length) {
 } else if (action === "compile") {
   const used = plans.filter((p) => lessons.some((l) => l.id === p.id));
   output("generated/course.json", {
-    outline: schoolOnly ? { ...course, levels: course.levels.slice(0, 5) } : course,
+    outline: partial ? { ...course, levels: course.levels.slice(0, required.length / 12) } : course,
     school: {
       primary: detail!.school.primary.length,
       junior: detail!.school.junior.length,
@@ -538,6 +545,6 @@ if (errors.length) {
     edition,
   });
   outputFinals(finals, build, asset);
-  if (schoolOnly) outputAudit(auditList(lessons, recaps, finals, reviewIndex), build);
+  if (!preview) outputAudit(auditList(lessons, recaps, finals, reviewIndex), build);
   output("generated/manifest.json", manifest);
 }

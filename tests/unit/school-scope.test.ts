@@ -8,11 +8,13 @@ test("the school edition requires exactly five full levels without altering the 
   const baseline = school.parse(JSON.parse(readFileSync("reference-data/school.json", "utf8")));
   for (const [scope, count] of [
     ["school", 60],
+    ["b1", 84],
+    ["b2", 108],
     ["course", 120],
   ] as const) {
     const ids = requiredUnits(scope);
     expect(ids).toHaveLength(count);
-    expect(ids.at(-1)).toBe(scope === "school" ? "L04-U12" : "L09-U12");
+    expect(ids.at(-1)).toBe("L0" + (count / 12 - 1) + "-U12");
     const report = coverage([], [], baseline, ["final-L00"], scope);
     expect(report.missingFinals).toHaveLength(count / 12 - 1);
     expect(report.missingFinals).toContain("final-L04");

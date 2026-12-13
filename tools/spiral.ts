@@ -1,14 +1,24 @@
 import type { Lesson, Plan, Rights, Target } from "../schemas/model.ts";
 import type { FinalExam } from "../schemas/final.ts";
 import type { Spiral, SpiralReview } from "../schemas/spiral.ts";
-import { requiredUnits, issue, sha, permitted, type Issue } from "./validate.ts";
-const units = requiredUnits("school");
+import { requiredUnits, issue, sha, permitted, type Scope, type Issue } from "./validate.ts";
+const course = requiredUnits("course");
 export const endReview = "school-end";
+export const boundaries = [
+  { id: endReview, last: "L04-U12", title: "学校課程の総復習" },
+  { id: "b1-end", last: "L06-U12", title: "B1課程の総復習" },
+  { id: "b2-end", last: "L08-U12", title: "B2課程の総復習" },
+  { id: "c1-end", last: "L09-U12", title: "C1志向課程の総復習" },
+];
+export function terminalReview(id: string) {
+  return boundaries.find((b) => b.id === id);
+}
 export function destination(id: string, index: number) {
-  const pos = units.indexOf(id);
+  const pos = course.indexOf(id);
   if (pos < 0 || index < 0 || !Number.isInteger(index)) throw Error("復習の章と位置を確認");
-  // Mix three consecutive lessons, without moving the last lessons outside school.
-  return units[pos + 1 + (index % 3)] ?? endReview;
+  const boundary = boundaries.find((b) => id <= b.last)!;
+  const next = course[pos + 1 + (index % 3)];
+  return next && next <= boundary.last ? next : boundary.id;
 }
 export function wordForms(s: string) {
   return s.match(/[\p{L}’'-]+/gu)?.map((t) => t.toLowerCase()) ?? [];
@@ -41,7 +51,9 @@ export function checkSpiral(
   target: Target,
   asset: (id: string) => Buffer | undefined,
   strict: boolean,
+  scope: Scope = "school",
 ) {
+  const units = requiredUnits(scope);
   const issues: Issue[] = [];
   const required = plans.filter((p) => units.includes(p.id)).flatMap((p) => p.senseRefs);
   const known = new Map<string, string>();
@@ -112,7 +124,7 @@ export function checkSpiral(
       if (new Set(forms).size !== forms.length || forms.some((f) => !words.includes(f)))
         error("VOC-03", "語注と語形を確認");
       for (const w of new Set(words)) {
-        if (!forms.includes(w) && (known.get(w) ?? "~") > (at === endReview ? units.at(-1)! : at))
+        if (!forms.includes(w) && (known.get(w) ?? "~") > (terminalReview(at)?.last ?? at))
           error("VOC-03", "復習時点にない表記に語注が必要 " + w);
       }
       if (!permitted(licenses, target, row.audio.rightsRef)) error("RGT-01", "音声の権利を確認");
@@ -137,15 +149,16 @@ export function checkSpiral(
   if (strict)
     for (const id of units)
       if (!count.has(id)) issues.push(issue("VOC-02", id, "spiral", "章をまたぐ復習が未定義"));
-  const terminal = schedule.filter((row) => row.at === endReview);
+  const terminal = schedule.filter((row) => terminalReview(row.at));
   return {
     issues,
     coverage: {
       required: required.length,
       linked: claims.size,
       missing,
-      inLaterChapters: schedule.filter((row) => row.at !== endReview).flatMap((row) => row.targets)
-        .length,
+      inLaterChapters: schedule
+        .filter((row) => !terminalReview(row.at))
+        .flatMap((row) => row.targets).length,
       finalReview: {
         questions: terminal.length,
         senses: terminal.flatMap((row) => row.targets).length,

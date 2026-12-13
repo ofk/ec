@@ -1,4 +1,8 @@
-# 実装状態（2026-12-13）
+# 実装状態（2026-12-14）
+
+## L05〜L09 制作開始（2026-12-14）
+
+[ADR-0027](decisions/0027-upper-course-plan.md) を採用。着手時の学校版の回帰は `mise run verify:school` で全107ブラウザー試験に成功（`generated/upperBaseline.log`）。[ADR-0028](decisions/0028-course-boundaries.md) に従って `mise run verify:b1`、`mise run verify:b2` の累積範囲を84・108章に固定。総復習の出題先、参照語形の期限、対象音声、点検票を分離。既定は120章。変更後の `mise run gate` は68件成功、`mise run build:school` は2,626ページ・36,008リンク・4,521音声を確認（`generated/g28.log`、`generated/s28.log`）。この時点の実績は下記学校版の通り。後半60章と別紙5試験は未収録。次に独立した必修配当と試験仕様を固定する。
 
 ## 次工程の提案　L05〜L09（2026-12-13）
 

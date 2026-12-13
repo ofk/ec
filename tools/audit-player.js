@@ -120,7 +120,13 @@ field("export").onclick = () => {
   );
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
-  link.download = "school-audit.json";
+  link.download =
+    "audit-" +
+    location.pathname
+      .split("/")
+      .at(-2)
+      .replace(/^audit-/, "") +
+    ".json";
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   dirty = false;

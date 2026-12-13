@@ -15,9 +15,9 @@ export const expectedUnits = Array.from(
   { length: 120 },
   (_, i) => "L0" + Math.floor(i / 12) + "-U" + String((i % 12) + 1).padStart(2, "0"),
 );
-export type Scope = "school" | "course";
+export type Scope = "school" | "b1" | "b2" | "course";
 export function requiredUnits(scope: Scope) {
-  return scope === "school" ? expectedUnits.slice(0, 60) : expectedUnits;
+  return expectedUnits.slice(0, { school: 60, b1: 84, b2: 108, course: 120 }[scope]);
 }
 export function issue(
   code: string,
@@ -298,8 +298,8 @@ export function validate(
         error("PHO-01", l.id, goal.id, "想起・再訪の異なる音声と新しい転移用音声を確認");
     }
     const evidence = reviewTargets(l, p, sources);
-    if (full && requiredUnits("school").includes(l.id) && l.columns.length < 2)
-      error("COL-02", l.id, "columns", "学校範囲は異なる問いのコラムを2本以上");
+    if (full && l.columns.length < 2)
+      error("COL-02", l.id, "columns", "各章に異なる問いのコラムを2本以上");
     const questions = new Set<string>();
     for (const c of l.columns) {
       const key = c.summaryQuestion.normalize("NFKC").replace(/[\s。！？!?]/gu, "");

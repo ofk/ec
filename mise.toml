@@ -91,6 +91,50 @@ run = [
   "mise run test:e2e:school",
 ]
 
+[tasks."validate:b1"]
+run = "node tools/cli.ts validate personal b1"
+
+[tasks."build:b1"]
+run = "node tools/build.ts personal b1"
+
+[tasks."preview:b1"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=b1 pnpm exec astro preview --ignore-lock --host 127.0.0.1"
+
+[tasks."test:e2e:b1"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=b1 pnpm exec playwright test -c config/playwright.ts"
+
+[tasks."verify:b1"]
+run = [
+  "mise run format:check",
+  "mise run lint",
+  "mise run validate:b1",
+  "mise run test",
+  "mise run build:b1",
+  "mise run test:e2e:b1",
+]
+
+[tasks."validate:b2"]
+run = "node tools/cli.ts validate personal b2"
+
+[tasks."build:b2"]
+run = "node tools/build.ts personal b2"
+
+[tasks."preview:b2"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=b2 pnpm exec astro preview --ignore-lock --host 127.0.0.1"
+
+[tasks."test:e2e:b2"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=b2 pnpm exec playwright test -c config/playwright.ts"
+
+[tasks."verify:b2"]
+run = [
+  "mise run format:check",
+  "mise run lint",
+  "mise run validate:b2",
+  "mise run test",
+  "mise run build:b2",
+  "mise run test:e2e:b2",
+]
+
 [tasks.build]
 run = "node tools/build.ts personal"
 

@@ -5,7 +5,7 @@ interface Props {
   lesson: Lesson;
   plan: Plan;
   recapCount?: number | undefined;
-  lastReview?: boolean | undefined;
+  lastReview?: { id: string; title: string } | undefined;
 }
 const confidence = {
   attested: "文献で確認",
@@ -234,7 +234,7 @@ const labels = {
   )}
   {lastReview && (
     <p>
-      <a href="/recap/school-end/">学校課程の総復習へ</a>
+      <a href={"/recap/" + lastReview.id + "/"}>{lastReview.title}へ</a>
       　最後の3章で学んだ語を使ってみましょう。
     </p>
   )}

@@ -44,7 +44,18 @@ test("spaced review uses the fixed denominator, never schedules outside school, 
       if (i + 1 + (n % 3) >= 60) expect(at).toBe(endReview);
       else expect(expectedUnits.indexOf(at) - i).toBe(1 + (n % 3));
     }
-  expect(() => destination("L05-U01", 0)).toThrow();
+  expect(() => destination("L10-U01", 0)).toThrow();
+  expect(destination("L05-U12", 2)).toBe("L06-U03");
+  expect(destination("L07-U12", 0)).toBe("L08-U01");
+  for (const [level, end] of [
+    ["L06", "b1-end"],
+    ["L08", "b2-end"],
+    ["L09", "c1-end"],
+  ]) {
+    expect(destination(level + "-U10", 2)).toBe(end);
+    expect(destination(level + "-U11", 0)).toBe(level + "-U12");
+    expect(destination(level + "-U12", 0)).toBe(end);
+  }
   expect(cloze(rows[1].entries[0], lessons[1].words)).toBe("A ____ for Max.");
 });
 test("dropping, duplicating or relabelling a target, leaking answers, missing notes and tampering are detected", () => {

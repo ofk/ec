@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import type { Plan, Lesson, Source } from "../schemas/model.ts";
 import type { Outline } from "../schemas/catalog.ts";
 import type { Spiral } from "../schemas/spiral.ts";
-import { reviewSets, endReview } from "./spiral.ts";
+import { reviewSets, boundaries, terminalReview } from "./spiral.ts";
 import { prompt } from "./prompt.ts";
 import { ruleOf, type Catalog } from "../src/lib/progress.ts";
 export function citationOf(source: Source) {
@@ -79,7 +79,7 @@ export function routes(course: Course) {
     unit?: string;
     recap?: string;
     recapCount?: number;
-    lastReview?: boolean;
+    lastReview?: { id: string; title: string } | undefined;
     level?: string;
     sense?: string;
     prompt?: { standard: string; written: string };
@@ -97,10 +97,10 @@ export function routes(course: Course) {
     pages.push({ slug: "levels/" + level.id, title: level.id + " の目標", level: level.id });
   const sets = reviewSets(course.recaps);
   for (const [id, entries] of sets) {
-    if (id === endReview || plans.some((p) => p.id === id))
+    if (terminalReview(id) || plans.some((p) => p.id === id))
       pages.push({
         slug: "recap/" + id,
-        title: id === endReview ? "学校課程の総復習" : "前の章の語彙を使う",
+        title: terminalReview(id)?.title ?? "前の章の語彙を使う",
         recap: id,
         recapCount: entries.length,
       });
@@ -112,7 +112,7 @@ export function routes(course: Course) {
         title: p.title,
         unit: p.id,
         recapCount: sets.get(p.id)?.length,
-        lastReview: p.id === "L04-U12" && sets.has(endReview),
+        lastReview: boundaries.find((b) => b.last === p.id && sets.has(b.id)),
       },
       {
         slug: "exam/" + p.id,
