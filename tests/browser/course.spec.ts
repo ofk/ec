@@ -284,7 +284,7 @@ test("copy fallback, qualification vs school and external records", async ({ pag
     score: "70",
   }))
     await page.fill("[name=" + name + "]", value);
-  await page.click("form button");
+  await page.click("#external-form button");
   await expect(page.locator("#external")).toContainText("記録テスト");
   await expect(page.locator("#history")).toContainText("未合格");
 });

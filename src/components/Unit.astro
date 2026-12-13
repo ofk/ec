@@ -21,6 +21,12 @@ const { lesson: l, plan: p, recapCount, lastReview } = Astro.props;
 const contexts = l.constructions.filter((g) => g.lexicalRefs);
 const contextual = new Set(contexts.flatMap((g) => g.lexicalRefs!));
 const core = l.words.filter((w) => !contextual.has(w.id));
+const played = new Set([
+  ...core.map((w) => w.exampleRef),
+  ...contexts.map((g) => g.exampleRef),
+  ...l.activities.map((a) => a.sentenceRef),
+]);
+const more = l.sentences.filter((s) => !played.has(s.id));
 const firstRetrieval = l.activities.find((a) => a.stage === "retrieval");
 const labels = {
   diagnosis: "初見の診断",
@@ -191,6 +197,31 @@ const labels = {
         })}
     </section>
   ))}
+  {more.length > 0 && (
+    <section>
+      <h2>もう一つの場面で聞く</h2>
+      <p>
+        どんな場面か想像してから英文と訳を確認しましょう。音声なしでも読めます。
+      </p>
+      {more.map((s, i) => (
+        <div class="example" data-extra-example={s.id}>
+          <audio
+            controls
+            preload="none"
+            aria-label={"追加の例文 " + (i + 1)}
+            src={"/audio/" + s.audio.id + ".wav"}
+          ></audio>
+          <details>
+            <summary>英文と訳を確認する</summary>
+            <p lang="en">{s.en}</p>
+            <p>
+              {s.ja}　{s.analysis}
+            </p>
+          </details>
+        </div>
+      ))}
+    </section>
+  )}
   <h2 id="review" tabindex="-1">
     振り返り
   </h2>

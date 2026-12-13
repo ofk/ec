@@ -201,13 +201,10 @@ function drawLevels() {
     link.textContent = unit + "　" + [...skills].join("・");
     missing.append(link, document.createElement("br"));
   }
-  const root = find("level-results");
-  root.replaceChildren();
   for (const level of levels) {
     if (!catalog.finals?.some((k) => k.id === level.exam)) continue;
-    const section = add(root, "section", "");
-    section.id = "result-" + level.id;
-    section.className = "panel";
+    const section = find("result-" + level.id);
+    section.replaceChildren();
     add(section, "h3", level.id + "　" + level.cefr);
     add(section, "p", label(level));
     if (level.complete) add(section, "p", level.hints + "（参考）");

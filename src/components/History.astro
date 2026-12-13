@@ -1,3 +1,14 @@
+---
+import type { Catalog } from "../lib/progress.ts";
+interface Props {
+  catalog: Catalog;
+}
+const { catalog } = Astro.props;
+const available = catalog.levels?.filter((l) =>
+  catalog.finals?.some((f) => f.id === l.exam),
+);
+---
+
 <h1>学習記録</h1>
 <section id="finals">
   <h2>段階の修了</h2>
@@ -12,7 +23,15 @@
     </p>
     <div id="missing-evidence"></div>
   </details>
-  <div id="level-results"></div>
+  <div id="level-results">
+    {available?.map((l) => (
+      <section class="panel" id={"result-" + l.id} tabindex="-1">
+        <h3>
+          {l.id}　{l.cefr}
+        </h3>
+      </section>
+    ))}
+  </div>
   <details id="record-final" class="panel">
     <summary>試験官の採点票を取り込む</summary>
     <p>

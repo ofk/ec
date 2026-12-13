@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, writeFileSync, readFileSync, mkdirSync, readdirSync } from "node:fs";
 import { progressCatalog, readCourse, routes } from "./site.ts";
 import { sha } from "./validate.ts";
+import { checkLinks } from "./links.ts";
 import { buildSettings } from "./build-settings.ts";
 const { profile, edition, outputKey } = buildSettings(process.argv[2], process.argv[3]);
 process.env.COURSE_EDITION = edition;
@@ -26,7 +27,9 @@ for (const { audio } of recordings) {
 const paths = new Set(
   routes(course).map((r) => (r.params.path ? r.params.path + "/" : "") + "index.html"),
 );
-const wav = new Set(recordings.map((r) => "audio/" + r.audio.id + ".wav"));
+const recordingsByPath = new Set(recordings.map((r) => "audio/" + r.audio.id + ".wav"));
+const wav = new Set(recordingsByPath);
+const html = new Map<string, string>();
 for (const name of readdirSync(out, { recursive: true, encoding: "utf8", withFileTypes: true })) {
   if (name.isDirectory()) continue;
   const relative = name.parentPath.slice(out.length + 1);
@@ -42,10 +45,13 @@ for (const name of readdirSync(out, { recursive: true, encoding: "utf8", withFil
     /local-only\/|<script[^>]+src=["']https?:|<audio[^>]+src=["']https?:/.test(bytes.toString())
   )
     throw Error("unapproved dependency");
+  if (path.endsWith(".html")) html.set(path, bytes.toString("utf8"));
   files[path] = sha(bytes);
 }
 if (paths.size || wav.size) throw Error("missing routes or audio");
+const navigation = checkLinks(html, recordingsByPath);
+console.log("Navigation", navigation);
 writeFileSync(
   "generated/output-" + outputKey + ".json",
-  JSON.stringify({ profile, edition, files }, null, 2) + "\n",
+  JSON.stringify({ profile, edition, files, navigation }, null, 2) + "\n",
 );
