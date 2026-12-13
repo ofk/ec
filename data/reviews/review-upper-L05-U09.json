@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L05-U09",
+  "schemaVersion": 1,
+  "entityId": "L05-U09",
+  "contentHash": "4bac47850fa142b947e7f50671dee6730969922daf351e30d57e15f72d72d9bb",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucFail",
+      "locator": "Collins COBUILD fail の動詞1〜4、活用、発音",
+      "check": "試みの不成功と機器の不具合、fail to と事柄自体の失敗を確認。転送と扉の動作の使い分けができている。抽出指紋も再現。"
+    },
+    {
+      "sourceRef": "ucCause",
+      "locator": "LearnEnglish Teens 接続詞の説明と because、so の結果・目的の例",
+      "check": "理由を示す節と結果を示す節を照合。本文は so の結果用法に限定し、目的用法まで同じ因果の向きと決めていない。表示6行の指紋も再現。"
+    },
+    {
+      "sourceRef": "ucCondition",
+      "locator": "Stanford Encyclopedia of Philosophy、§2、§4 のセミナーの対照とまとめ",
+      "check": "出来事そのものの説明とそう判断する根拠を対比する原文を確認。札は自作の応用で、条件の一般理論をそのまま so の文法に置き換えていない。指紋も再現。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch College Contrasting and Clarifying の曜日・場所の対照説明",
+      "check": "一文内の比較と他の人の前提を訂正する場合を照合し、出典指紋を再現。仕分けの例は後者を異なる誤解に展開している。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL_1.2_stats.csv の Lemma と SFI Rank、upper-vocabulary L05-U09 の5組",
+      "check": "原表の指紋、fail 711位と第2335〜2350位のうち配当された15見出しを照合。offense は take offense at、angle は観点に絞っており、各語義の頻度とは扱っていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験の動画と見本の写真の対照文の形が近く、扉の失敗回数にも曖昧さが残った。",
+      "resolution": "写真はコピー後に理由を問う構成にし、裏の扉は Both times を先に明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "箱を戻す指示とその場に置く記述が食い違い、仕分け以外の工程の成否が未明示だった。",
+      "resolution": "その場に残す規則で統一し、読み取りは済んだと設定に追加した。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の it、for、at の関係が読み取りにくかった。",
+      "resolution": "時間の形式主語、理由、程度の注釈がそれぞれ付いたことを確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "主語に transfer や call を取る fail と failed to open を区別し、because が失敗理由、so が取った対応を示す。take offense at、specialize in、dependent on の組合せも一貫する。",
+  "translation": "写真は複製できたが送れないこと、乾燥だけ失敗したこと、裏の扉の失敗が二度あったことを英語と照合。復習で時間の it と感心した理由を示す for の語注を補った。",
+  "scope": "試験の動画操作を対照させる文と写真の見本の構文を分離。注文・曲名・発券の試験に対し、地図の再送や映写機、時計の電池交換を用いるため別の条件での報告が必要になる。",
+  "audio": "16語の強勢と音声割当を確認。原稿では作業名や前後の扉、何回目かを成否の語と合わせて聞く。音量や実際の合成音声の対照強勢は未確認。",
+  "assessment": "同じ地図が最後は送れたことを反証とし、改名が効いたと結論しない。時計の試験で順序を復元し、原因が確定できるかを口頭で説明する転移課題につながる。"
+}

@@ -1,0 +1,1880 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U08",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bInstall",
+    "bImperative",
+    "bConjunctionStudy",
+    "basicNeg",
+    "aSentenceStress",
+    "ngsl"
+  ],
+  "introduction": "辞書を初めて使う人と一緒に、追加の音声を入れます。新しい音声パックを入れる項目と、古いパックを消す項目が並んでいます。手順を読むときは動詞に注目し、相手に実演するときは、操作する前に禁止が届くようにしてください。",
+  "summary": "相手が途中で手を止めたのは操作順が分からなかったからですか。それとも禁止がいつまで続くか分からなかったからですか。迷わせた箇所だけを言い直し、翌日は別のアプリの導入を見本なしで案内しましょう。",
+  "words": [
+    {
+      "id": "L05-U08.focus.install",
+      "lemma": "install",
+      "pos": "動詞",
+      "forms": [
+        "install",
+        "installs",
+        "installed",
+        "installing"
+      ],
+      "ipa": "/ɪnˈstɑl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U08-term-install",
+        "rightsRef": "formant",
+        "sha256": "e4e9572bd2b96c7b7078f2e3dcca6145008c39f3800d67a90c767def363fe560",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "（ソフトを）導入して使える状態にする",
+      "register": "機器に新しい機能を入れる手順で使います。導入する物を直後に、導入先は on の後に置けます。ファイルを受け取っただけで導入が済んだとは限りません。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1924。語義別の順位ではありません。",
+      "pattern": "Open the dictionary and install the audio pack. Do not remove the old pack yet.　辞書を開いて音声パックを入れてください。古いパックはまだ削除しないでください。",
+      "exampleRef": "L05-U08.worked"
+    },
+    {
+      "id": "L05-U08.scene.rough",
+      "lemma": "rough",
+      "pos": "形容詞",
+      "forms": [
+        "rough"
+      ],
+      "ipa": "/rʌf/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-rough",
+        "rightsRef": "formant",
+        "sha256": "c4bb9ea5a155908944ac9e67aa1afe5abfb2e5076e6100f44b5382c04d749312",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大まかな",
+      "register": "rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "selection": "NGSL 1.2 見出し順位 2319。語義別の順位ではありません。",
+      "pattern": "We have only a rough idea of how long recovery took for these infants.　この乳児たちの回復にかかった期間はおおよそしか分かりません。",
+      "exampleRef": "L05-U08.usage.rough.example"
+    },
+    {
+      "id": "L05-U08.scene.recovery",
+      "lemma": "recovery",
+      "pos": "名詞",
+      "forms": [
+        "recovery"
+      ],
+      "ipa": "/rɪˈkʌvəri/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U08-term-recovery",
+        "rightsRef": "formant",
+        "sha256": "64f4ae4b274da714e4707caac8ad880b49a358f0122ae9626808285f1a522e97",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "回復",
+      "register": "rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "selection": "NGSL 1.2 見出し順位 2321。語義別の順位ではありません。",
+      "pattern": "We have only a rough idea of how long recovery took for these infants.　この乳児たちの回復にかかった期間はおおよそしか分かりません。",
+      "exampleRef": "L05-U08.usage.rough.example"
+    },
+    {
+      "id": "L05-U08.scene.infant",
+      "lemma": "infant",
+      "pos": "名詞",
+      "forms": [
+        "infant",
+        "infants",
+        "infant's"
+      ],
+      "ipa": "/ˈɪnfənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U08-term-infant",
+        "rightsRef": "formant",
+        "sha256": "f5a459cf0a1e85081e8f8c670eb75525c0aaced22f854bc43445bcb296534c67",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "乳児",
+      "register": "rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "selection": "NGSL 1.2 見出し順位 2330。語義別の順位ではありません。",
+      "pattern": "We have only a rough idea of how long recovery took for these infants.　この乳児たちの回復にかかった期間はおおよそしか分かりません。",
+      "exampleRef": "L05-U08.usage.rough.example"
+    },
+    {
+      "id": "L05-U08.scene.seal",
+      "lemma": "seal",
+      "pos": "動詞",
+      "forms": [
+        "seal",
+        "sealed"
+      ],
+      "ipa": "/sil/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-seal",
+        "rightsRef": "formant",
+        "sha256": "11c30480c31c2a8b7457fe81c9fc8c7f02c6644a709dbcdb4995f23a9b3bd798",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "密閉する",
+      "register": "seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "selection": "NGSL 1.2 見出し順位 2322。語義別の順位ではありません。",
+      "pattern": "I wrapped both tubes but sealed only one.　筒を二本とも包みましたが、密閉したのは一本だけです。",
+      "exampleRef": "L05-U08.usage.seal.example"
+    },
+    {
+      "id": "L05-U08.scene.tube",
+      "lemma": "tube",
+      "pos": "名詞",
+      "forms": [
+        "tube",
+        "tubes"
+      ],
+      "ipa": "/tub/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-tube",
+        "rightsRef": "formant",
+        "sha256": "e793f65761be4111cb848b3c95bc874e661065b3cc4dbb412d6c5aa227bd5d48",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "筒",
+      "register": "seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "selection": "NGSL 1.2 見出し順位 2323。語義別の順位ではありません。",
+      "pattern": "I wrapped both tubes but sealed only one.　筒を二本とも包みましたが、密閉したのは一本だけです。",
+      "exampleRef": "L05-U08.usage.seal.example"
+    },
+    {
+      "id": "L05-U08.scene.wrap",
+      "lemma": "wrap",
+      "pos": "動詞",
+      "forms": [
+        "wrap",
+        "wrapped",
+        "wrapping"
+      ],
+      "ipa": "/ræp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-wrap",
+        "rightsRef": "formant",
+        "sha256": "55544e717f6aeb40cc7ae3a3b2a932b64cac4d530cee8378a286372aecd1c995",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "包む",
+      "register": "seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "selection": "NGSL 1.2 見出し順位 2334。語義別の順位ではありません。",
+      "pattern": "I wrapped both tubes but sealed only one.　筒を二本とも包みましたが、密閉したのは一本だけです。",
+      "exampleRef": "L05-U08.usage.seal.example"
+    },
+    {
+      "id": "L05-U08.scene.tower",
+      "lemma": "tower",
+      "pos": "名詞",
+      "forms": [
+        "tower",
+        "towers"
+      ],
+      "ipa": "/ˈtaʊɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U08-term-tower",
+        "rightsRef": "formant",
+        "sha256": "0e42447674a8631bb8754a7becd3c971859e0e6438c885cff9759650a3409944",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "塔",
+      "register": "mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "selection": "NGSL 1.2 見出し順位 2324。語義別の順位ではありません。",
+      "pattern": "Which tower did the operator mount the light on?　操作担当者はどの塔に照明を取り付けましたか。",
+      "exampleRef": "L05-U08.usage.tower.example"
+    },
+    {
+      "id": "L05-U08.scene.mount",
+      "lemma": "mount",
+      "pos": "動詞",
+      "forms": [
+        "mount",
+        "mounted"
+      ],
+      "ipa": "/maʊnt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-mount",
+        "rightsRef": "formant",
+        "sha256": "1f8ce58523baf3a7b26b506dd1a45a8c53776a4f6c34194d86eb459046c876c8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "取り付ける",
+      "register": "mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "selection": "NGSL 1.2 見出し順位 2333。語義別の順位ではありません。",
+      "pattern": "Which tower did the operator mount the light on?　操作担当者はどの塔に照明を取り付けましたか。",
+      "exampleRef": "L05-U08.usage.tower.example"
+    },
+    {
+      "id": "L05-U08.scene.operator",
+      "lemma": "operator",
+      "pos": "名詞",
+      "forms": [
+        "operator",
+        "operators"
+      ],
+      "ipa": "/ˈɑpəreɪtɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U08-term-operator",
+        "rightsRef": "formant",
+        "sha256": "05fdcfdeba0a8a9973e0b58e510e75e1b2e8f88b113f3348785c1356117b472f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "操作担当者",
+      "register": "mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "selection": "NGSL 1.2 見出し順位 2329。語義別の順位ではありません。",
+      "pattern": "Which tower did the operator mount the light on?　操作担当者はどの塔に照明を取り付けましたか。",
+      "exampleRef": "L05-U08.usage.tower.example"
+    },
+    {
+      "id": "L05-U08.scene.characterize",
+      "lemma": "characterize",
+      "pos": "動詞",
+      "forms": [
+        "characterize",
+        "characterized"
+      ],
+      "ipa": "/ˈkærəktəraɪz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U08-term-characterize",
+        "rightsRef": "formant",
+        "sha256": "c642dedf49049b7cfe5d06ef4600f52c396d4814aa93d761172b6b846e509b9c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "特徴を述べる",
+      "register": "characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "selection": "NGSL 1.2 見出し順位 2325。語義別の順位ではありません。",
+      "pattern": "She specified the exact cost but characterized the benefits only as small.　彼女は正確な費用を明示しましたが、効果については小さいとしか述べませんでした。",
+      "exampleRef": "L05-U08.usage.characterize.example"
+    },
+    {
+      "id": "L05-U08.scene.specify",
+      "lemma": "specify",
+      "pos": "動詞",
+      "forms": [
+        "specify",
+        "specified",
+        "specifying"
+      ],
+      "ipa": "/ˈspɛsəfaɪ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U08-term-specify",
+        "rightsRef": "formant",
+        "sha256": "dbe255c74825d5da3b4e2579041aa99a2209379805c25b284a70c7bd34eaf010",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "明記する",
+      "register": "characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "selection": "NGSL 1.2 見出し順位 2326。語義別の順位ではありません。",
+      "pattern": "She specified the exact cost but characterized the benefits only as small.　彼女は正確な費用を明示しましたが、効果については小さいとしか述べませんでした。",
+      "exampleRef": "L05-U08.usage.characterize.example"
+    },
+    {
+      "id": "L05-U08.scene.exact",
+      "lemma": "exact",
+      "pos": "形容詞",
+      "forms": [
+        "exact"
+      ],
+      "ipa": "/ɪɡˈzækt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U08-term-exact",
+        "rightsRef": "formant",
+        "sha256": "03b9addb3068c71a9cbe07cb80d071d8c9102ec04cae444037d302ed43147919",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "正確な",
+      "register": "characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "selection": "NGSL 1.2 見出し順位 2327。語義別の順位ではありません。",
+      "pattern": "She specified the exact cost but characterized the benefits only as small.　彼女は正確な費用を明示しましたが、効果については小さいとしか述べませんでした。",
+      "exampleRef": "L05-U08.usage.characterize.example"
+    },
+    {
+      "id": "L05-U08.scene.spin",
+      "lemma": "spin",
+      "pos": "動詞",
+      "forms": [
+        "spin",
+        "spins",
+        "spinning"
+      ],
+      "ipa": "/spɪn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-spin",
+        "rightsRef": "formant",
+        "sha256": "08e93996e918502ad1706382fc4c6fb24e7c10a26559b7dfb2146e78e3bfee84",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "回転する",
+      "register": "spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "selection": "NGSL 1.2 見出し順位 2328。語義別の順位ではありません。",
+      "pattern": "Don't drag the cart if the wheels spin and dig into the mud.　車輪が空転して泥にめり込むなら台車を引きずらないでください。",
+      "exampleRef": "L05-U08.usage.spin.example"
+    },
+    {
+      "id": "L05-U08.scene.dig",
+      "lemma": "dig",
+      "pos": "動詞",
+      "forms": [
+        "dig",
+        "digs",
+        "digging"
+      ],
+      "ipa": "/dɪɡ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-dig",
+        "rightsRef": "formant",
+        "sha256": "7aa0882de026186af1b06336f6122eeb6b712b44e8c29331e0b76684c5c720d4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "掘る、intoと組んでめり込む",
+      "register": "spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "selection": "NGSL 1.2 見出し順位 2331。語義別の順位ではありません。",
+      "pattern": "Don't drag the cart if the wheels spin and dig into the mud.　車輪が空転して泥にめり込むなら台車を引きずらないでください。",
+      "exampleRef": "L05-U08.usage.spin.example"
+    },
+    {
+      "id": "L05-U08.scene.drag",
+      "lemma": "drag",
+      "pos": "動詞",
+      "forms": [
+        "drag",
+        "drags",
+        "dragging"
+      ],
+      "ipa": "/dræɡ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U08-term-drag",
+        "rightsRef": "formant",
+        "sha256": "afa3ee2bd6bd6c8f0a93c96d88fb402e69dec33f2f17e055728df1bd3a43135a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "引きずる",
+      "register": "spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "selection": "NGSL 1.2 見出し順位 2332。語義別の順位ではありません。",
+      "pattern": "Don't drag the cart if the wheels spin and dig into the mud.　車輪が空転して泥にめり込むなら台車を引きずらないでください。",
+      "exampleRef": "L05-U08.usage.spin.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U08.manual",
+      "form": "動詞の原形 ＋ 対象 ＋ and ＋ 動詞の原形 ＋ 対象。Do not ＋ 動詞の原形。",
+      "meaning": "手順書では操作する人を省いて、動詞から指示を始められます。続けて行う操作を and でつなぎ、禁止する操作は別の文で示すと、どこから禁止かが明確です。",
+      "conditions": "一つずつ動詞を探して、その前に do not があるかを見ます。実行する操作を先に並べ、禁止の対象は別に書きます。順番が大事なら first（最初に）や then（次に）を補います。",
+      "contrast": "Do not install the game.（ゲームを入れないで）は禁止です。You do not install the game. は普通「あなたはゲームを入れない」という説明です。口頭の禁止には短い Don't も使えます。",
+      "exampleRef": "L05-U08.worked"
+    },
+    {
+      "id": "L05-U08.usage.rough",
+      "lexicalRefs": [
+        "L05-U08.scene.rough",
+        "L05-U08.scene.recovery",
+        "L05-U08.scene.infant"
+      ],
+      "form": "The article gives a rough picture of the infant's recovery.",
+      "meaning": "記事は乳児の回復の様子を大まかに伝えています。",
+      "conditions": "rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "contrast": "We have only a rough idea of how long recovery took for these infants.　この乳児たちの回復にかかった期間はおおよそしか分かりません。",
+      "exampleRef": "L05-U08.usage.rough.example"
+    },
+    {
+      "id": "L05-U08.usage.seal",
+      "lexicalRefs": [
+        "L05-U08.scene.seal",
+        "L05-U08.scene.tube",
+        "L05-U08.scene.wrap"
+      ],
+      "form": "Seal the tube before you wrap it in paper.",
+      "meaning": "筒を紙で包む前に、口をしっかり閉じます。",
+      "conditions": "seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "contrast": "I wrapped both tubes but sealed only one.　筒を二本とも包みましたが、密閉したのは一本だけです。",
+      "exampleRef": "L05-U08.usage.seal.example"
+    },
+    {
+      "id": "L05-U08.usage.tower",
+      "lexicalRefs": [
+        "L05-U08.scene.tower",
+        "L05-U08.scene.mount",
+        "L05-U08.scene.operator"
+      ],
+      "form": "The operator mounted a camera on the tower.",
+      "meaning": "操作担当者は塔にカメラを取り付けました。",
+      "conditions": "mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "contrast": "Which tower did the operator mount the light on?　操作担当者はどの塔に照明を取り付けましたか。",
+      "exampleRef": "L05-U08.usage.tower.example"
+    },
+    {
+      "id": "L05-U08.usage.characterize",
+      "lexicalRefs": [
+        "L05-U08.scene.characterize",
+        "L05-U08.scene.specify",
+        "L05-U08.scene.exact"
+      ],
+      "form": "The guide characterized the delay as short but did not specify the exact time.",
+      "meaning": "説明書には短い遅れとありましたが、正確な時間の記載はありませんでした。",
+      "conditions": "characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "contrast": "She specified the exact cost but characterized the benefits only as small.　彼女は正確な費用を明示しましたが、効果については小さいとしか述べませんでした。",
+      "exampleRef": "L05-U08.usage.characterize.example"
+    },
+    {
+      "id": "L05-U08.usage.spin",
+      "lexicalRefs": [
+        "L05-U08.scene.spin",
+        "L05-U08.scene.dig",
+        "L05-U08.scene.drag"
+      ],
+      "form": "The wheels spin and dig into the sand when we drag the cart.",
+      "meaning": "台車を引きずると車輪が回転して砂にめり込みます。",
+      "conditions": "spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "contrast": "Don't drag the cart if the wheels spin and dig into the mud.　車輪が空転して泥にめり込むなら台車を引きずらないでください。",
+      "exampleRef": "L05-U08.usage.spin.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U08.sound.instruction",
+      "rule": "手順を一部訂正するとき、Do NOT の not を少し長く、はっきり言ってから動詞に続けてみましょう。最後の子音を大きく破裂させることより、否定を担う音節を聞き落とさせないことを優先します。",
+      "contrast": "次の動詞や対象が強く聞こえることもあります。動詞の前に否定がないか、少し戻って聞きます。指示を強く発音するだけでは、do not の否定は伝わりません。",
+      "exampleRef": "L05-U08.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U08.worked",
+      "en": "Open the dictionary and install the audio pack. Do not remove the old pack yet.",
+      "ja": "辞書を開いて音声パックを入れてください。古いパックはまだ削除しないでください。",
+      "analysis": "Open と install は読み手が順にする操作です。続く not を際立たせて remove に進みます。まだ消さない物は古い方です。削除できる時点はこの二文にはありません。",
+      "audio": {
+        "id": "L05-U08-line-0",
+        "rightsRef": "formant",
+        "sha256": "d9136303887f0489836c1ea08791f448abfdb464ec31be39cbd1371348c83746",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.manual"
+      ],
+      "tokens": [
+        {
+          "surface": "Open",
+          "gloss": "開く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "dictionary",
+          "gloss": "辞書"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "install",
+          "senseRef": "L05-U08.focus.install"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "audio",
+          "gloss": "音声の"
+        },
+        {
+          "surface": "pack",
+          "gloss": "ひとまとめにしたデータ"
+        },
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて禁止"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜してはいけない"
+        },
+        {
+          "surface": "remove",
+          "gloss": "削除する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        },
+        {
+          "surface": "pack",
+          "gloss": "ひとまとめにしたデータ"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.listening.1",
+      "en": "Install the reader. Do not open any books yet.",
+      "ja": "読書アプリを入れてください。本はまだ一冊も開かないでください。",
+      "analysis": "先に行う install には否定が付きません。do に続いて not を確かめ、後ろの open までつなげます。",
+      "audio": {
+        "id": "L05-U08-line-1",
+        "rightsRef": "formant",
+        "sha256": "5c1f03502c9a65e7097ba2b5f1498dcac6539d85f85775883e857e7cf0b64ba9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.manual"
+      ],
+      "tokens": [
+        {
+          "surface": "Install",
+          "gloss": "（ソフトを）導入して使える状態にする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "reader",
+          "gloss": "読書アプリ"
+        },
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて禁止"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜してはいけない"
+        },
+        {
+          "surface": "open",
+          "gloss": "開く"
+        },
+        {
+          "surface": "any",
+          "gloss": "否定文で一つも〜ない"
+        },
+        {
+          "surface": "books",
+          "gloss": "本"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.listening.2",
+      "en": "Install the music app and open the free lesson. Do not buy the full course.",
+      "ja": "音楽アプリを入れ、無料のレッスンを開いてください。コース全体を購入しないでください。",
+      "analysis": "open までは肯定の指示です。buy の前に do not が入ります。最後の動詞だけを手順に加えないようにします。",
+      "audio": {
+        "id": "L05-U08-line-2",
+        "rightsRef": "formant",
+        "sha256": "ab367f437e40dc62dec53ba5a8e915ff0ef5271791b8259db01de65048ae6af9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.manual"
+      ],
+      "tokens": [
+        {
+          "surface": "Install",
+          "gloss": "（ソフトを）導入して使える状態にする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽"
+        },
+        {
+          "surface": "app",
+          "gloss": "アプリ"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "open",
+          "gloss": "開く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "free",
+          "gloss": "無料の"
+        },
+        {
+          "surface": "lesson",
+          "gloss": "レッスン"
+        },
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて禁止"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜してはいけない"
+        },
+        {
+          "surface": "buy",
+          "gloss": "購入する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "full",
+          "gloss": "全体の"
+        },
+        {
+          "surface": "course",
+          "gloss": "講座"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.listening.3",
+      "en": "Do not start the lesson. First install the update, then check the sound.",
+      "ja": "レッスンを始めないでください。まず更新を適用し、それから音を確認してください。",
+      "analysis": "冒頭の禁止を切り分けて、first と then で残る二つを並べます。音を確認したら直ちに開始するとは言っていません。",
+      "audio": {
+        "id": "L05-U08-line-3",
+        "rightsRef": "formant",
+        "sha256": "23a2f32692b70a986b8b18eda534e62611c754d0ab43bafc27eceeaf340c5ce3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.manual"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて禁止"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜してはいけない"
+        },
+        {
+          "surface": "start",
+          "gloss": "開始する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "lesson",
+          "gloss": "レッスン"
+        },
+        {
+          "surface": "First",
+          "gloss": "まず"
+        },
+        {
+          "surface": "install",
+          "gloss": "（ソフトを）導入して使える状態にする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "update",
+          "gloss": "更新用データ"
+        },
+        {
+          "surface": "then",
+          "gloss": "次に"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sound",
+          "gloss": "音"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.listening.4",
+      "en": "Install the timer on the kitchen tablet. Set it for five minutes, but do not start it until the bread is in the oven.",
+      "ja": "台所のタブレットにタイマーを入れます。5分に設定しますが、パンがオーブンに入るまでは作動させないでください。",
+      "analysis": "設定は先にできます。開始はパンの場所を確認してからです。do not を発音して、開始の催促と取り違えられないようにします。",
+      "audio": {
+        "id": "L05-U08-line-4",
+        "rightsRef": "formant",
+        "sha256": "8d99a927056f95a874373b25f449a2bb1b2219b0af6364fac31dc902cdcdc237",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.manual"
+      ],
+      "tokens": [
+        {
+          "surface": "Install",
+          "gloss": "（ソフトを）導入して使える状態にする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "timer",
+          "gloss": "タイマー"
+        },
+        {
+          "surface": "on",
+          "gloss": "導入先の〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "kitchen",
+          "gloss": "台所の"
+        },
+        {
+          "surface": "tablet",
+          "gloss": "タブレット端末"
+        },
+        {
+          "surface": "Set",
+          "gloss": "設定する"
+        },
+        {
+          "surface": "it",
+          "gloss": "タイマーを・タイマーが"
+        },
+        {
+          "surface": "for",
+          "gloss": "時間の長さを示す"
+        },
+        {
+          "surface": "five",
+          "gloss": "5"
+        },
+        {
+          "surface": "minutes",
+          "gloss": "分"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし"
+        },
+        {
+          "surface": "do",
+          "gloss": "not と合わせて禁止"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜してはいけない"
+        },
+        {
+          "surface": "start",
+          "gloss": "開始する"
+        },
+        {
+          "surface": "it",
+          "gloss": "タイマーを・タイマーが"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜するまで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bread",
+          "gloss": "パン"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "oven",
+          "gloss": "オーブン"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.usage.rough.example",
+      "en": "The article gives a rough picture of the infant's recovery.",
+      "ja": "記事は乳児の回復の様子を大まかに伝えています。",
+      "analysis": "rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "audio": {
+        "id": "L05-U08-line-5",
+        "rightsRef": "formant",
+        "sha256": "a3155cf0ecf77f5b772d128fb9e4377f2be72a9424ac7ce7d7f54c85d3198307",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.usage.rough"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "article",
+          "gloss": "記事"
+        },
+        {
+          "surface": "gives",
+          "gloss": "示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "rough",
+          "senseRef": "L05-U08.scene.rough"
+        },
+        {
+          "surface": "picture",
+          "gloss": "全体像"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "infant's",
+          "senseRef": "L05-U08.scene.infant"
+        },
+        {
+          "surface": "recovery",
+          "senseRef": "L05-U08.scene.recovery"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.usage.seal.example",
+      "en": "Seal the tube before you wrap it in paper.",
+      "ja": "筒を紙で包む前に、口をしっかり閉じます。",
+      "analysis": "seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "audio": {
+        "id": "L05-U08-line-6",
+        "rightsRef": "formant",
+        "sha256": "26862800590eb5f287718f7fa37483fa1dd1750a54900b476867e9c70e05a66f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.usage.seal"
+      ],
+      "tokens": [
+        {
+          "surface": "Seal",
+          "senseRef": "L05-U08.scene.seal"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "tube",
+          "senseRef": "L05-U08.scene.tube"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "wrap",
+          "senseRef": "L05-U08.scene.wrap"
+        },
+        {
+          "surface": "it",
+          "gloss": "筒を"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で包んで"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.usage.tower.example",
+      "en": "The operator mounted a camera on the tower.",
+      "ja": "操作担当者は塔にカメラを取り付けました。",
+      "analysis": "mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "audio": {
+        "id": "L05-U08-line-7",
+        "rightsRef": "formant",
+        "sha256": "74d2b6bf665b1c76ea928d33c9de7c6f31fe378e7d14119789d6cf5d9c047034",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.usage.tower"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "operator",
+          "senseRef": "L05-U08.scene.operator"
+        },
+        {
+          "surface": "mounted",
+          "senseRef": "L05-U08.scene.mount"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "tower",
+          "senseRef": "L05-U08.scene.tower"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.usage.characterize.example",
+      "en": "The guide characterized the delay as short but did not specify the exact time.",
+      "ja": "説明書には短い遅れとありましたが、正確な時間の記載はありませんでした。",
+      "analysis": "characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "audio": {
+        "id": "L05-U08-line-8",
+        "rightsRef": "formant",
+        "sha256": "3061a02f31be09f91ae6ae4b426fac84e0a0b5581876d44789c2f3089f98ea2e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.usage.characterize"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guide",
+          "gloss": "説明書"
+        },
+        {
+          "surface": "characterized",
+          "senseRef": "L05-U08.scene.characterize"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の否定を作る"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "specify",
+          "senseRef": "L05-U08.scene.specify"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "exact",
+          "senseRef": "L05-U08.scene.exact"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間の長さ"
+        }
+      ]
+    },
+    {
+      "id": "L05-U08.usage.spin.example",
+      "en": "The wheels spin and dig into the sand when we drag the cart.",
+      "ja": "台車を引きずると車輪が回転して砂にめり込みます。",
+      "analysis": "spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "audio": {
+        "id": "L05-U08-line-9",
+        "rightsRef": "formant",
+        "sha256": "7d14a7a26cbdea0b0476864d0e067533261fb1769fdefa86af32b60465f6c43c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U08.usage.spin"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wheels",
+          "gloss": "車輪"
+        },
+        {
+          "surface": "spin",
+          "senseRef": "L05-U08.scene.spin"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "dig",
+          "senseRef": "L05-U08.scene.dig"
+        },
+        {
+          "surface": "into",
+          "gloss": "〜の中へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sand",
+          "gloss": "砂"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜するとき"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "drag",
+          "senseRef": "L05-U08.scene.drag"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cart",
+          "gloss": "台車"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U08-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Install the clock. Do not start it yet. 時計アプリは入れてよいですか。何を待ちますか。",
+      "answer": "入れる指示があります。起動は待ちます。",
+      "reason": "禁止の do not があるのは二文目で、it は導入する時計アプリです。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「説明・手順文・README」の手掛かりを探します。",
+      "answer": "動詞の原形 ＋ 対象 ＋ and ＋ 動詞の原形 ＋ 対象。Do not ＋ 動詞の原形。",
+      "reason": "機器に新しい機能を入れる手順で使います。導入する物を直後に、導入先は on の後に置けます。ファイルを受け取っただけで導入が済んだとは限りません。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading",
+        "L05-U08-goal-listening",
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.scene.rough",
+        "L05-U08.scene.recovery",
+        "L05-U08.scene.infant",
+        "L05-U08.scene.seal",
+        "L05-U08.scene.tube",
+        "L05-U08.scene.wrap",
+        "L05-U08.scene.tower",
+        "L05-U08.scene.mount",
+        "L05-U08.scene.operator",
+        "L05-U08.scene.characterize",
+        "L05-U08.scene.specify",
+        "L05-U08.scene.exact",
+        "L05-U08.scene.spin",
+        "L05-U08.scene.dig",
+        "L05-U08.scene.drag",
+        "L05-U08.manual",
+        "L05-U08.usage.rough",
+        "L05-U08.usage.seal",
+        "L05-U08.usage.tower",
+        "L05-U08.usage.characterize",
+        "L05-U08.usage.spin",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。辞書を開いて音声パックを入れてください。古いパックはまだ削除しないでください。",
+      "answer": "Open the dictionary and install the audio pack. Do not remove the old pack yet.",
+      "reason": "Open と install は読み手が順にする操作です。続く not を際立たせて remove に進みます。まだ消さない物は古い方です。削除できる時点はこの二文にはありません。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading",
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08-completion",
+      "stage": "completion",
+      "prompt": "「編集ソフトを入れてください。初期設定は変えないでください」。Install the editor. ___ ___ change the default settings. の空所を短縮しない二語で埋めます。",
+      "answer": "Do not",
+      "reason": "change の前に禁止を置きます。install の前に入れると、導入そのものを止めてしまいます。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading",
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "禁止だけを英語で言い直します。否定を相手に伝えるため、どこを際立たせますか。",
+      "answer": "Do not open any books yet.　ここでは not を際立たせます。",
+      "reason": "先に行う install には否定が付きません。do に続いて not を確かめ、後ろの open までつなげます。　音声を確認　Install the reader. Do not open any books yet.　読書アプリを入れてください。本はまだ一冊も開かないでください。",
+      "objectiveRefs": [
+        "L05-U08-goal-listening",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ],
+      "sentenceRef": "L05-U08.listening.1"
+    },
+    {
+      "id": "L05-U08.usage.rough.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。記事は乳児の回復の様子を大まかに伝えています。",
+      "answer": "The article gives a rough picture of the infant's recovery.",
+      "reason": "rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.rough",
+        "L05-U08.scene.rough",
+        "L05-U08.scene.recovery",
+        "L05-U08.scene.infant"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.seal.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。筒を紙で包む前に、口をしっかり閉じます。",
+      "answer": "Seal the tube before you wrap it in paper.",
+      "reason": "seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.seal",
+        "L05-U08.scene.seal",
+        "L05-U08.scene.tube",
+        "L05-U08.scene.wrap"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.tower.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。操作担当者は塔にカメラを取り付けました。",
+      "answer": "The operator mounted a camera on the tower.",
+      "reason": "mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.tower",
+        "L05-U08.scene.tower",
+        "L05-U08.scene.mount",
+        "L05-U08.scene.operator"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.characterize.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。説明書には短い遅れとありましたが、正確な時間の記載はありませんでした。",
+      "answer": "The guide characterized the delay as short but did not specify the exact time.",
+      "reason": "characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.characterize",
+        "L05-U08.scene.characterize",
+        "L05-U08.scene.specify",
+        "L05-U08.scene.exact"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.spin.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。台車を引きずると車輪が回転して砂にめり込みます。",
+      "answer": "The wheels spin and dig into the sand when we drag the cart.",
+      "reason": "spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.spin",
+        "L05-U08.scene.spin",
+        "L05-U08.scene.dig",
+        "L05-U08.scene.drag"
+      ]
+    },
+    {
+      "id": "L05-U08-processing",
+      "stage": "processing",
+      "prompt": "Install the calendar and choose a color. Do not share it until the team leader checks the dates. The leader has checked the color but has not seen the dates. いま設定できる項目と、まだ先に進めない操作を示します。何の確認が足りませんか。",
+      "answer": "色を選ぶことはできます。日付の確認が済んでいないので、予定表の共有を待ちます。",
+      "reason": "until の後にあるのは日付です。同じ人が色を確認していても、この禁止を解く条件は満たしていません。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08-audio-task-1",
+      "stage": "listening",
+      "prompt": "無料の部分だけ試します。実行する操作を順に示し、最後に聞いた動詞の操作をするか答えます。",
+      "answer": "アプリを入れて無料のレッスンを開きます。コース全体は買いません。",
+      "reason": "open までは肯定の指示です。buy の前に do not が入ります。最後の動詞だけを手順に加えないようにします。　音声を確認　Install the music app and open the free lesson. Do not buy the full course.　音楽アプリを入れ、無料のレッスンを開いてください。コース全体を購入しないでください。",
+      "objectiveRefs": [
+        "L05-U08-goal-listening"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ],
+      "sentenceRef": "L05-U08.listening.2"
+    },
+    {
+      "id": "L05-U08-writing",
+      "stage": "writing",
+      "prompt": "絵を描くアプリを入れ、見本の絵を開くよう案内します。その絵に上書き保存しないよう、別の一文で禁止も書きます。上書きするには save over を使えます。",
+      "answer": "Install the drawing app and open the sample picture. Do not save over it.",
+      "reason": "and の両側を実行する指示にし、保存のうち元の見本を置き換える操作だけを禁じます。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual"
+      ]
+    },
+    {
+      "id": "L05-U08-speaking",
+      "stage": "speaking",
+      "prompt": "同僚に翻訳ツールを導入して言語を二つ選ぶ手順を実演します。「もう文章を貼り付けますか」と言われたら、まだ貼らずにまず言語を確認しようと答えます。",
+      "answer": "Install the translation tool and choose two languages. No, don't paste the text yet. Let's check the languages first.",
+      "reason": "相手の問いには短縮形でも禁止を明確に伝えられます。貼り付けの代わりに、次にする操作を一つ示します。",
+      "objectiveRefs": [
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。辞書を開いて音声パックを入れてください。古いパックはまだ削除しないでください。",
+      "answer": "Open the dictionary and install the audio pack. Do not remove the old pack yet.",
+      "reason": "手順を一部訂正するとき、Do NOT の not を少し長く、はっきり言ってから動詞に続けてみましょう。最後の子音を大きく破裂させることより、否定を担う音節を聞き落とさせないことを優先します。",
+      "objectiveRefs": [
+        "L05-U08-goal-listening",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ],
+      "sentenceRef": "L05-U08.worked"
+    },
+    {
+      "id": "L05-U08-audio-task-2",
+      "stage": "revisit",
+      "prompt": "一番先に聞こえた動作をしてよいですか。先にすることを英語で二つ言います。",
+      "answer": "レッスンの開始は禁止です。Install the update. Check the sound.",
+      "reason": "冒頭の禁止を切り分けて、first と then で残る二つを並べます。音を確認したら直ちに開始するとは言っていません。　音声を確認　Do not start the lesson. First install the update, then check the sound.　レッスンを始めないでください。まず更新を適用し、それから音を確認してください。",
+      "objectiveRefs": [
+        "L05-U08-goal-listening",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ],
+      "sentenceRef": "L05-U08.listening.3"
+    },
+    {
+      "id": "L05-U08.usage.rough.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この乳児たちの回復にかかった期間はおおよそしか分かりません。",
+      "answer": "We have only a rough idea of how long recovery took for these infants.",
+      "reason": "最初の用例と比べましょう。The article gives a rough picture of the infant's recovery.　rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.usage.rough",
+        "L05-U08.scene.rough",
+        "L05-U08.scene.recovery",
+        "L05-U08.scene.infant"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.seal.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。筒を二本とも包みましたが、密閉したのは一本だけです。",
+      "answer": "I wrapped both tubes but sealed only one.",
+      "reason": "最初の用例と比べましょう。Seal the tube before you wrap it in paper.　seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.usage.seal",
+        "L05-U08.scene.seal",
+        "L05-U08.scene.tube",
+        "L05-U08.scene.wrap"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.tower.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。操作担当者はどの塔に照明を取り付けましたか。",
+      "answer": "Which tower did the operator mount the light on?",
+      "reason": "最初の用例と比べましょう。The operator mounted a camera on the tower.　mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.usage.tower",
+        "L05-U08.scene.tower",
+        "L05-U08.scene.mount",
+        "L05-U08.scene.operator"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.characterize.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼女は正確な費用を明示しましたが、効果については小さいとしか述べませんでした。",
+      "answer": "She specified the exact cost but characterized the benefits only as small.",
+      "reason": "最初の用例と比べましょう。The guide characterized the delay as short but did not specify the exact time.　characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.usage.characterize",
+        "L05-U08.scene.characterize",
+        "L05-U08.scene.specify",
+        "L05-U08.scene.exact"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.spin.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。車輪が空転して泥にめり込むなら台車を引きずらないでください。",
+      "answer": "Don't drag the cart if the wheels spin and dig into the mud.",
+      "reason": "最初の用例と比べましょう。The wheels spin and dig into the sand when we drag the cart.　spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "objectiveRefs": [
+        "L05-U08-goal-writing"
+      ],
+      "targets": [
+        "L05-U08.usage.spin",
+        "L05-U08.scene.spin",
+        "L05-U08.scene.dig",
+        "L05-U08.scene.drag"
+      ]
+    },
+    {
+      "id": "L05-U08-audio-task-3",
+      "stage": "transfer",
+      "prompt": "料理教室の助手です。導入先と時間を英語でメモし、パンがまだ机の上にあることを説明して担当者に待つよう声をかけます。",
+      "answer": "Kitchen tablet, five minutes. The bread is still on the table. Please do not start the timer yet.",
+      "reason": "設定は先にできます。開始はパンの場所を確認してからです。do not を発音して、開始の催促と取り違えられないようにします。　音声を確認　Install the timer on the kitchen tablet. Set it for five minutes, but do not start it until the bread is in the oven.　台所のタブレットにタイマーを入れます。5分に設定しますが、パンがオーブンに入るまでは作動させないでください。",
+      "objectiveRefs": [
+        "L05-U08-goal-listening",
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ],
+      "sentenceRef": "L05-U08.listening.4"
+    },
+    {
+      "id": "L05-U08-transfer",
+      "stage": "transfer",
+      "prompt": "音声日記の案内です。The recorder needs a sound pack. Use the small pack on phones and the large one on computers. Keep the original files. 携帯電話の利用者向けに、どちらを入れるかと、してはいけない操作を英語で書きます。パソコンならどうするかも口頭で補います。",
+      "answer": "Install the small sound pack on your phone. Do not delete the original files. On a computer, install the large pack.",
+      "reason": "必要な物を機器別に特定し、元のファイルを保つ指示を削除の禁止に変えました。保存の指示は両方に共通です。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading",
+        "L05-U08-goal-writing",
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.focus.install",
+        "L05-U08.manual",
+        "L05-U08.sound.instruction"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.rough.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。二人の乳児の名前を出さずに回復の経過を大まかに説明できますか。",
+      "answer": "Can you give a rough account of the recovery of both infants without using their names?",
+      "reason": "最初の用例と比べましょう。The article gives a rough picture of the infant's recovery.　rough が picture や idea を修飾すると、細部を省いた概略を指せます。ここでは回復が順調だったかは判断できません。",
+      "objectiveRefs": [
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.rough",
+        "L05-U08.scene.rough",
+        "L05-U08.scene.recovery",
+        "L05-U08.scene.infant"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.seal.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。配送用に包む前に筒が密閉されているか確かめてください。",
+      "answer": "Please check that the tube is sealed before wrapping it for delivery.",
+      "reason": "最初の用例と比べましょう。Seal the tube before you wrap it in paper.　seal は開口部を閉じる、wrap は外を覆う操作です。先に書かれた方を先に行うとは限らないので before に注目します。",
+      "objectiveRefs": [
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.seal",
+        "L05-U08.scene.seal",
+        "L05-U08.scene.tube",
+        "L05-U08.scene.wrap"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.tower.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。塔に標識を取り付けられるか操作担当者に尋ねてください。",
+      "answer": "Ask the operator whether we can mount a sign on the tower.",
+      "reason": "最初の用例と比べましょう。The operator mounted a camera on the tower.　mount A on B の A は取り付ける物、B は取り付け先です。疑問文ではどちらを尋ねているかを確かめましょう。",
+      "objectiveRefs": [
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.tower",
+        "L05-U08.scene.tower",
+        "L05-U08.scene.mount",
+        "L05-U08.scene.operator"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.characterize.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。問題の特徴を一文で説明し、発生した正確な日付を明記してください。",
+      "answer": "Please characterize the problem in one sentence and specify the exact date it began.",
+      "reason": "最初の用例と比べましょう。The guide characterized the delay as short but did not specify the exact time.　characterize A as B はどのようなものと捉えたかを述べます。specify は条件や値をはっきり示す場合に使います。",
+      "objectiveRefs": [
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.characterize",
+        "L05-U08.scene.characterize",
+        "L05-U08.scene.specify",
+        "L05-U08.scene.exact"
+      ]
+    },
+    {
+      "id": "L05-U08.usage.spin.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。このおもちゃを引きずるとなぜ車輪が回って穴を掘るのでしょうか。",
+      "answer": "Why do the wheels spin and dig holes when I drag this toy?",
+      "reason": "最初の用例と比べましょう。The wheels spin and dig into the sand when we drag the cart.　spin は車輪自体の動き、drag は人が物を引く動作です。dig into の後に何に食い込むのかを続けます。",
+      "objectiveRefs": [
+        "L05-U08-goal-speaking"
+      ],
+      "targets": [
+        "L05-U08.usage.spin",
+        "L05-U08.scene.spin",
+        "L05-U08.scene.dig",
+        "L05-U08.scene.drag"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U08.column.1",
+      "title": "消したら戻せない、は削除の命令か",
+      "category": "構文と発話行為",
+      "depth": "synthesis",
+      "summaryQuestion": "命令形で始まる and の文を、実行する手順として読めないのはどんなときか。",
+      "requiredUnitRefs": [
+        "L05-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U08-goal-reading",
+        "L05-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "命令形で始まる and の文を、実行する手順として読めないのはどんなときか。",
+          "answerRefs": [
+            "L05-U08.column.1.p2",
+            "L05-U08.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U08.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U08.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U08.column.1.p1",
+          "type": "connection",
+          "body": "手順を実演していたら、次の三行が出てきました。Save a copy and close the file.（コピーを保存してファイルを閉じてください）。Save a copy and you can try again.（コピーを保存すればやり直せます）。Delete the only copy and you will lose your work.（唯一のコピーを消せば作業内容を失います）。本編で学んだ Do not は一度も出てきません。それでも三行目の動詞だけは、実行の一覧に入れるのをためらいませんか。"
+        },
+        {
+          "id": "L05-U08.column.1.p2",
+          "type": "mechanism",
+          "body": "最初の一行では、受け手が行う動作が and の後にも続きます。後の二行では、そこから先に主語と、操作によって何が可能になるか、何が起きるかを述べる文があります。ここでは前半に条件の読みが生まれます。やり直したい人なら二行目の前半を勧めと受け取れます。作業内容を残したい人にとって三行目は警告になります。「もしこの操作をしたら」という読みが同じでも、その操作へ相手を促す働きまで等しいとは限りません。"
+        },
+        {
+          "id": "L05-U08.column.1.p3",
+          "type": "evidence",
+          "body": "Scontras と Gibson は、命令形に and で平叙文をつなぐ型で、後半の結果が望ましいかどうかと、前半の形を変えました。文脈の後に置いた文の自然さを五段階で評定させ、米国内の英語母語話者132人の回答を分析しています。前半に強調の do を足すと、望ましい結果のとき、元の型に比べて推定評定が約0.82点下がりました。望ましくない結果のときには、下がり幅がさらに約0.38点大きくなりました。ここで足したのは肯定を強める do です。禁止の do not を付けた実験ではありません。"
+        },
+        {
+          "id": "L05-U08.column.1.p4",
+          "type": "alternative",
+          "body": "結果の悪さだけで文の評価が一定量下がるのなら、同じ結果を保って do だけ加えたときの差は両群で同じになるはずです。下がり幅の差は説明が要ります。一つの案は、勧めの意味が残る型と純粋な条件の型とで文の組み立てが違うと考えることです。別の案は、構造を共通にしたまま、避けたい結果へ相手を誘うような強調が会話の目的と合いにくいと説明することです。論文でもこの区別を一つの実験だけでは決着させていません。"
+        },
+        {
+          "id": "L05-U08.column.1.p5",
+          "type": "limitations",
+          "body": "三行目がとどめる働きをするのは、後ろが削除の結果を述べ、受け手は作業を残したいと想定したからです。不要な練習用データを完全に消したい人なら、結果の評価が変わります。研究で集めたのも自然さの判断です。実際に誤って削除する人の割合には換算できません。手順を作る側なら、避けてほしい操作には本編の禁止文を加え、結果から意図を推測する負担を減らせます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U08.column.1.c1",
+          "statement": "米国内の英語母語話者132人分を分析した五段階の自然さ評定では、強調の do 追加に対する望ましい結果での推定係数は −0.818、望ましくない結果との交互作用は −0.379 だった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bConjunctionStudy",
+              "locator": "要旨・§3.3〜3.7・表2・§3.8・§4",
+              "relation": "結果の望ましさだけで決まる説明と、前半の形によって差が変わる説明を比べた。"
+            }
+          ],
+          "limitations": "命令形と平叙文を接続する実験で、禁止の理解や操作ミスを測っていない。構造を二つに分ける分析と会話上の説明の余地が残る。",
+          "blockRef": "L05-U08.column.1.p3"
+        },
+        {
+          "id": "L05-U08.column.1.c2",
+          "statement": "肯定命令を強調する do と、動詞の原形の前で否定を作る do not が使われる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bImperative",
+              "locator": "Imperatives with do と Negative imperatives",
+              "relation": "実験操作で追加した語と、本編で禁止を作る二語の役割を分けた。"
+            }
+          ],
+          "limitations": "単独の命令についての記述から and の後に結果が続く文の自然さまでは予測できない。",
+          "blockRef": "L05-U08.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bConjunctionStudy",
+        "bImperative"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U08.column.2",
+      "title": "画面の前にいる「あなた」を文に戻す",
+      "category": "統語論と対話",
+      "depth": "synthesis",
+      "summaryQuestion": "禁止の文に相手を表す you を書き足すと、なぜ説明や質問にも読めるのか。",
+      "requiredUnitRefs": [
+        "L05-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U08-goal-reading",
+        "L05-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "禁止の文に相手を表す you を書き足すと、なぜ説明や質問にも読めるのか。",
+          "answerRefs": [
+            "L05-U08.column.2.p2",
+            "L05-U08.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U08.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U08.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U08.column.2.p1",
+          "type": "connection",
+          "body": "共同作業で、印刷を担当する人と確認だけをする人がいます。Don't print the draft.（下書きを印刷しないでください）という禁止が、自分に向けたものか不安になりました。そこで受け手を明記しようとします。You don't print the draft. と Don't you print the draft. の二通りを並べてみてください。単に先頭に主語を足すと、どんな読み方が増えるでしょうか。"
+        },
+        {
+          "id": "L05-U08.column.2.p2",
+          "type": "mechanism",
+          "body": "本編の短い指示では、その場の聞き手が操作する人だと分かります。これと似た You don't print the draft. は「あなたは下書きを印刷しません」と普段の担当を説明する形にもなります。仕事の分担を決める人が言えば、そこから指示を読み取ることもできます。一方、Don't you print the draft. は「あなたは下書きを印刷するんじゃないよ」と相手を強く意識させる禁止として作れます。この型では、否定を担う部分が相手を表す語より前にあります。"
+        },
+        {
+          "id": "L05-U08.column.2.p3",
+          "type": "evidence",
+          "body": "Cambridge の文法解説は、命令文では通常聞き手を主語として表に出さないこと、強調して you を置く否定命令では don't の後に置くことを説明しています。ところが、British Council の疑問文の説明では、助動詞を主語の前に置くと、はい・いいえで答える問いが作れます。そこで Don't you print the draft?（あなたは下書きを印刷しないのですか）という問いも組み立てられます。単語の並びを見て否定の部分と主語を見つけても、そこで分類を終えられません。"
+        },
+        {
+          "id": "L05-U08.column.2.p4",
+          "type": "alternative",
+          "body": "「先頭が don't で、その次が人なら禁止」と仮定して、二つの続きで試しましょう。相手が印刷ボタンに手を伸ばしたとき、話し手がさらに「私が確認するまで待って」と言えば、禁止として筋が通ります。普段の作業を尋ねる聞き取り調査で、「いつも画面だけで確認するのですか」と重ねれば、最初も問いだったと考えられます。書く人は句点と疑問符を使い分けられますが、聞く人にその印は見えません。"
+        },
+        {
+          "id": "L05-U08.column.2.p5",
+          "type": "limitations",
+          "body": "受け手の名を書き足すことと、文を指示として分かりやすくすることは別の課題です。聞き手を特定するなら、例えば Lee, please don't print the draft.（リーさん、下書きは印刷しないでください）と呼びかけを切り離せます。you の位置から、説明・強い禁止・質問のどれが候補になるかは絞れます。どれほど強く響くか、相手がどう受け止めるかは、二つの文法解説からは決められません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U08.column.2.c1",
+          "statement": "通常の命令では聞き手に当たる主語を明示せず、強調の you を使う否定命令では don't の後に置ける。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bImperative",
+              "locator": "冒頭の主語と動詞の説明、Imperatives with subject pronouns",
+              "relation": "印刷を止める文と担当の説明の語順を比較する手掛かりとした。"
+            }
+          ],
+          "limitations": "直接的な響きへの注意はあるが、話者の立場や文化ごとの反応を測定していない。",
+          "blockRef": "L05-U08.column.2.p3"
+        },
+        {
+          "id": "L05-U08.column.2.c2",
+          "statement": "諾否疑問では動詞群の最初の要素を主語の前に置き、一般動詞の単純現在の疑問や否定には do 系を用いる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives",
+              "relation": "禁止と否定疑問の表面の並びが一致し得ることを、命令文の資料と合わせて考えた。"
+            }
+          ],
+          "limitations": "発話意図の判定は自作の文脈による。語順だけで常に禁止と疑問が区別できるとは示さない。",
+          "blockRef": "L05-U08.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bImperative",
+        "basicNeg"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

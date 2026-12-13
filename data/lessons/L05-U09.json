@@ -1,0 +1,1872 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucFail",
+    "ucCause",
+    "ucCondition",
+    "ucContrast",
+    "ngsl"
+  ],
+  "introduction": "展覧会の写真を送ると、何度試しても一枚だけ送れません。同僚からは「カメラが壊れたの」と聞かれました。どこまではできて、何に失敗したのか、分かっている原因と自分の対応とを分けて報告しましょう。",
+  "summary": "操作の名前を二つ書き、できた方とできなかった方を声で対比できましたか。明日もう一度、条件を一つ変えた試行を説明し、原因を示す表示がない場合には分からない点も添えてください。",
+  "words": [
+    {
+      "id": "L05-U09.focus.fail",
+      "lemma": "fail",
+      "pos": "動詞",
+      "forms": [
+        "fail",
+        "fails",
+        "failed",
+        "failing"
+      ],
+      "ipa": "/feɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U09-term-fail",
+        "rightsRef": "formant",
+        "sha256": "a4340dfc01a28affd8cacdf7f0b4866dd3aa779c81a568d7219d0fd0e2c02fb5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "うまくいかない",
+      "register": "手順や試みそのものを主語にできます。原因を説明したいときは、何に失敗したのかを明らかにしてから理由を加えます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 711。語義別の順位ではありません。",
+      "pattern": "I copied the photo without trouble. Why couldn't I send it? The transfer failed because the file was too large.　写真は問題なくコピーできました。なぜ送れなかったのでしょうか。ファイルが大きすぎたために転送に失敗しました。",
+      "exampleRef": "L05-U09.worked"
+    },
+    {
+      "id": "L05-U09.scene.anticipate",
+      "lemma": "anticipate",
+      "pos": "動詞",
+      "forms": [
+        "anticipate",
+        "anticipated"
+      ],
+      "ipa": "/ænˈtɪsəpeɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U09-term-anticipate",
+        "rightsRef": "formant",
+        "sha256": "7453022fe6c5b2143835ec56aeab30d18c0b03b5bb5ae203c4214a012948a1a8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "予想する",
+      "register": "anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "selection": "NGSL 1.2 見出し順位 2335。語義別の順位ではありません。",
+      "pattern": "She had more anxiety after surgery than she had anticipated.　手術後の不安は彼女が予想していた以上でした。",
+      "exampleRef": "L05-U09.usage.anticipate.example"
+    },
+    {
+      "id": "L05-U09.scene.anxiety",
+      "lemma": "anxiety",
+      "pos": "名詞",
+      "forms": [
+        "anxiety"
+      ],
+      "ipa": "/æŋˈzaɪəti/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U09-term-anxiety",
+        "rightsRef": "formant",
+        "sha256": "2c4e3ba70ad2ca1aa6493cfd6bee9e976e303d63110b675919dcd0a1eb1c6053",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不安",
+      "register": "anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "selection": "NGSL 1.2 見出し順位 2340。語義別の順位ではありません。",
+      "pattern": "She had more anxiety after surgery than she had anticipated.　手術後の不安は彼女が予想していた以上でした。",
+      "exampleRef": "L05-U09.usage.anticipate.example"
+    },
+    {
+      "id": "L05-U09.scene.surgery",
+      "lemma": "surgery",
+      "pos": "名詞",
+      "forms": [
+        "surgery"
+      ],
+      "ipa": "/ˈsɝdʒəri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-surgery",
+        "rightsRef": "formant",
+        "sha256": "4c3a9546bd0bd1c0deefd86cab50936e98ff8dbcbef4c71fe8bdbe04e18559f5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "手術",
+      "register": "anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "selection": "NGSL 1.2 見出し順位 2349。語義別の順位ではありません。",
+      "pattern": "She had more anxiety after surgery than she had anticipated.　手術後の不安は彼女が予想していた以上でした。",
+      "exampleRef": "L05-U09.usage.anticipate.example"
+    },
+    {
+      "id": "L05-U09.scene.dependent",
+      "lemma": "dependent",
+      "pos": "形容詞",
+      "forms": [
+        "dependent"
+      ],
+      "ipa": "/dɪˈpɛndənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-dependent",
+        "rightsRef": "formant",
+        "sha256": "57419f96bb0be55e2f42cfabac97d0b26959368440acd2f8cb0d4ce27b8220cb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "頼っている",
+      "register": "specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "selection": "NGSL 1.2 見出し順位 2336。語義別の順位ではありません。",
+      "pattern": "The center specializes in helping teenagers become less dependent on cars.　その施設は十代の人たちが車への依存を減らすための支援を専門としています。",
+      "exampleRef": "L05-U09.usage.dependent.example"
+    },
+    {
+      "id": "L05-U09.scene.teenager",
+      "lemma": "teenager",
+      "pos": "名詞",
+      "forms": [
+        "teenager",
+        "teenagers"
+      ],
+      "ipa": "/ˈtineɪdʒɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-teenager",
+        "rightsRef": "formant",
+        "sha256": "541d1e5d0d2b7b199926e945f4f29851491dc53b96336bc246ecd486f5408378",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "十代の人（13〜19歳）",
+      "register": "specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "selection": "NGSL 1.2 見出し順位 2346。語義別の順位ではありません。",
+      "pattern": "The center specializes in helping teenagers become less dependent on cars.　その施設は十代の人たちが車への依存を減らすための支援を専門としています。",
+      "exampleRef": "L05-U09.usage.dependent.example"
+    },
+    {
+      "id": "L05-U09.scene.specialize",
+      "lemma": "specialize",
+      "pos": "動詞",
+      "forms": [
+        "specialize",
+        "specializes"
+      ],
+      "ipa": "/ˈspɛʃəlaɪz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-specialize",
+        "rightsRef": "formant",
+        "sha256": "9393ff3ebd005af0447cfe5fea9bccd322e6513d2cc8a3b838e13b623d36af37",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "専門にする",
+      "register": "specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "selection": "NGSL 1.2 見出し順位 2337。語義別の順位ではありません。",
+      "pattern": "The center specializes in helping teenagers become less dependent on cars.　その施設は十代の人たちが車への依存を減らすための支援を専門としています。",
+      "exampleRef": "L05-U09.usage.dependent.example"
+    },
+    {
+      "id": "L05-U09.scene.angle",
+      "lemma": "angle",
+      "pos": "名詞",
+      "forms": [
+        "angle",
+        "angles"
+      ],
+      "ipa": "/ˈæŋɡəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U09-term-angle",
+        "rightsRef": "formant",
+        "sha256": "b662052f74fa87ba0c2b224212c2db3e35dd1ecb26428206abbc2420ecb35fa3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "観点",
+      "register": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "selection": "NGSL 1.2 見出し順位 2338。語義別の順位ではありません。",
+      "pattern": "From this angle, the question is precisely where we detected the virus.　この観点からは、ウイルスを検出した正確な場所が問題です。",
+      "exampleRef": "L05-U09.usage.angle.example"
+    },
+    {
+      "id": "L05-U09.scene.precisely",
+      "lemma": "precisely",
+      "pos": "副詞",
+      "forms": [
+        "precisely"
+      ],
+      "ipa": "/prɪˈsaɪsli/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-precisely",
+        "rightsRef": "formant",
+        "sha256": "eb915a94bd0bce4eaa7a682d3e23d986ccfd8a7aa15071e60ba7d2b4c9834abb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "正確に",
+      "register": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "selection": "NGSL 1.2 見出し順位 2342。語義別の順位ではありません。",
+      "pattern": "From this angle, the question is precisely where we detected the virus.　この観点からは、ウイルスを検出した正確な場所が問題です。",
+      "exampleRef": "L05-U09.usage.angle.example"
+    },
+    {
+      "id": "L05-U09.scene.detect",
+      "lemma": "detect",
+      "pos": "動詞",
+      "forms": [
+        "detect",
+        "detected"
+      ],
+      "ipa": "/dɪˈtɛkt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U09-term-detect",
+        "rightsRef": "formant",
+        "sha256": "9bc074e541e920ff80781943cf7d067e7ae41dada267cec12dfebed653dea414",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "検出する",
+      "register": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "selection": "NGSL 1.2 見出し順位 2345。語義別の順位ではありません。",
+      "pattern": "From this angle, the question is precisely where we detected the virus.　この観点からは、ウイルスを検出した正確な場所が問題です。",
+      "exampleRef": "L05-U09.usage.angle.example"
+    },
+    {
+      "id": "L05-U09.scene.virus",
+      "lemma": "virus",
+      "pos": "名詞",
+      "forms": [
+        "virus",
+        "viruses"
+      ],
+      "ipa": "/ˈvaɪrəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U09-term-virus",
+        "rightsRef": "formant",
+        "sha256": "01f484fdc6b706dc90469d824469e01fc0bf49ab4fde7c8cd3dcfeadcc2e497b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ウイルス",
+      "register": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "selection": "NGSL 1.2 見出し順位 2341。語義別の順位ではありません。",
+      "pattern": "From this angle, the question is precisely where we detected the virus.　この観点からは、ウイルスを検出した正確な場所が問題です。",
+      "exampleRef": "L05-U09.usage.angle.example"
+    },
+    {
+      "id": "L05-U09.scene.rival",
+      "lemma": "rival",
+      "pos": "名詞",
+      "forms": [
+        "rival",
+        "rivals"
+      ],
+      "ipa": "/ˈraɪvəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U09-term-rival",
+        "rightsRef": "formant",
+        "sha256": "f769994824cf1771f3bc9b64b686f6f5500c20f9af5241e57e4f860267996e42",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "競争相手",
+      "register": "take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "selection": "NGSL 1.2 見出し順位 2343。語義別の順位ではありません。",
+      "pattern": "Neither rival took offense at the remark.　二人のライバルはどちらもその発言に気を悪くしませんでした。",
+      "exampleRef": "L05-U09.usage.rival.example"
+    },
+    {
+      "id": "L05-U09.scene.offense",
+      "lemma": "offense",
+      "pos": "名詞",
+      "forms": [
+        "offense"
+      ],
+      "ipa": "/əˈfɛns/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U09-term-offense",
+        "rightsRef": "formant",
+        "sha256": "455015090d2c409db6c1595e92f6c896557ba14bfbb5bf9f10ee7054f7444a93",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "気分を害すること",
+      "register": "take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "selection": "NGSL 1.2 見出し順位 2344。語義別の順位ではありません。",
+      "pattern": "Neither rival took offense at the remark.　二人のライバルはどちらもその発言に気を悪くしませんでした。",
+      "exampleRef": "L05-U09.usage.rival.example"
+    },
+    {
+      "id": "L05-U09.scene.admire",
+      "lemma": "admire",
+      "pos": "動詞",
+      "forms": [
+        "admire",
+        "admired"
+      ],
+      "ipa": "/ədˈmaɪr/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U09-term-admire",
+        "rightsRef": "formant",
+        "sha256": "8eb7853852ca3085961a581b83ccbf697b6bd41159493e8415c74ec8e9ea67e4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "感心する",
+      "register": "moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "selection": "NGSL 1.2 見出し順位 2347。語義別の順位ではありません。",
+      "pattern": "We admired the musician's skill at playing at a moderate volume.　私たちはその音楽家が程よい音量で演奏する技量に感心しました。",
+      "exampleRef": "L05-U09.usage.admire.example"
+    },
+    {
+      "id": "L05-U09.scene.moderate",
+      "lemma": "moderate",
+      "pos": "形容詞",
+      "forms": [
+        "moderate"
+      ],
+      "ipa": "/ˈmɑdərət/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-moderate",
+        "rightsRef": "formant",
+        "sha256": "7d179fbb82e8e323b6a220b95d1a4df581a43c2d423ec17bb12579940a62bfcd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "中程度の",
+      "register": "moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "selection": "NGSL 1.2 見出し順位 2348。語義別の順位ではありません。",
+      "pattern": "We admired the musician's skill at playing at a moderate volume.　私たちはその音楽家が程よい音量で演奏する技量に感心しました。",
+      "exampleRef": "L05-U09.usage.admire.example"
+    },
+    {
+      "id": "L05-U09.scene.musician",
+      "lemma": "musician",
+      "pos": "名詞",
+      "forms": [
+        "musician",
+        "musicians",
+        "musician's"
+      ],
+      "ipa": "/mjuˈzɪʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U09-term-musician",
+        "rightsRef": "formant",
+        "sha256": "b60c2485370b909b47b0f614f87bad1c77d7137a9588a008a7478e14df7362cb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "音楽家",
+      "register": "moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "selection": "NGSL 1.2 見出し順位 2350。語義別の順位ではありません。",
+      "pattern": "We admired the musician's skill at playing at a moderate volume.　私たちはその音楽家が程よい音量で演奏する技量に感心しました。",
+      "exampleRef": "L05-U09.usage.admire.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U09.incident",
+      "form": "結果 ＋ because ＋ 原因。原因, ＋ so ＋ 結果。",
+      "meaning": "because の後は「なぜそうなったのか」への答えです。ここでの so の後は「そのためどうなったか」への答えです。どちらも主語と動詞を備えた節で説明します。",
+      "conditions": "失敗した操作、画面が知らせた理由、自分が取った対応を別々に書きます。表示で確認した原因は because の後ろに、自分で選んだ対応はその理由を述べた後に so を置いて続けられます。",
+      "contrast": "The test failed, so we stopped.（試験がうまくいかなかったので停止しました）と The test failed because we stopped.（私たちが停止したので試験はうまくいきませんでした）では、何が何を引き起こしたかが逆になります。",
+      "exampleRef": "L05-U09.worked"
+    },
+    {
+      "id": "L05-U09.usage.anticipate",
+      "lexicalRefs": [
+        "L05-U09.scene.anticipate",
+        "L05-U09.scene.anxiety",
+        "L05-U09.scene.surgery"
+      ],
+      "form": "We anticipated some anxiety before surgery.",
+      "meaning": "手術の前には多少の不安があるだろうと考えていました。",
+      "conditions": "anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "contrast": "She had more anxiety after surgery than she had anticipated.　手術後の不安は彼女が予想していた以上でした。",
+      "exampleRef": "L05-U09.usage.anticipate.example"
+    },
+    {
+      "id": "L05-U09.usage.dependent",
+      "lexicalRefs": [
+        "L05-U09.scene.dependent",
+        "L05-U09.scene.teenager",
+        "L05-U09.scene.specialize"
+      ],
+      "form": "I specialize in teaching teenagers who are still dependent on their parents.",
+      "meaning": "私はまだ親に頼っている十代の人たちを専門に教えています。",
+      "conditions": "specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "contrast": "The center specializes in helping teenagers become less dependent on cars.　その施設は十代の人たちが車への依存を減らすための支援を専門としています。",
+      "exampleRef": "L05-U09.usage.dependent.example"
+    },
+    {
+      "id": "L05-U09.usage.angle",
+      "lexicalRefs": [
+        "L05-U09.scene.angle",
+        "L05-U09.scene.precisely",
+        "L05-U09.scene.detect",
+        "L05-U09.scene.virus"
+      ],
+      "form": "Consider another angle. When precisely did the software detect the virus?",
+      "meaning": "別の観点で考えてください。そのソフトがウイルスを検出したのは正確にはいつですか。",
+      "conditions": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "contrast": "From this angle, the question is precisely where we detected the virus.　この観点からは、ウイルスを検出した正確な場所が問題です。",
+      "exampleRef": "L05-U09.usage.angle.example"
+    },
+    {
+      "id": "L05-U09.usage.rival",
+      "lexicalRefs": [
+        "L05-U09.scene.rival",
+        "L05-U09.scene.offense"
+      ],
+      "form": "My rival took offense at the joke.",
+      "meaning": "競争相手はその冗談に気を悪くしました。",
+      "conditions": "take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "contrast": "Neither rival took offense at the remark.　二人のライバルはどちらもその発言に気を悪くしませんでした。",
+      "exampleRef": "L05-U09.usage.rival.example"
+    },
+    {
+      "id": "L05-U09.usage.admire",
+      "lexicalRefs": [
+        "L05-U09.scene.admire",
+        "L05-U09.scene.moderate",
+        "L05-U09.scene.musician"
+      ],
+      "form": "I admire musicians who can keep a moderate pace.",
+      "meaning": "適度な速さを保てる音楽家に感心します。",
+      "conditions": "moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "contrast": "We admired the musician's skill at playing at a moderate volume.　私たちはその音楽家が程よい音量で演奏する技量に感心しました。",
+      "exampleRef": "L05-U09.usage.admire.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U09.sound.failure",
+      "rule": "コピーは成功し送信が失敗したと言うなら、copy と send のように対比する動作の部分を周囲よりはっきり読みます。どちらを訂正しているのかを相手に示すためです。",
+      "contrast": "対比する語が聞こえたら、それぞれの動作に対して worked、failed など結果を表す語を探します。目立つ語がいつも失敗を表すとは限りません。",
+      "exampleRef": "L05-U09.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U09.worked",
+      "en": "I copied the photo without trouble. Why couldn't I send it? The transfer failed because the file was too large.",
+      "ja": "写真は問題なくコピーできました。なぜ送れなかったのでしょうか。ファイルが大きすぎたために転送に失敗しました。",
+      "analysis": "copied と send を対にして、成功した操作と失敗した操作を分けます。transfer は後者を指し、大きさの説明は because の後にあります。",
+      "audio": {
+        "id": "L05-U09-line-0",
+        "rightsRef": "formant",
+        "sha256": "5ce75454878874e86f899dd56ed1d2dd1903664a4287a4c3f8c301563959eac9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.incident"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "copied",
+          "gloss": "複製した"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "photo",
+          "gloss": "写真"
+        },
+        {
+          "surface": "without",
+          "gloss": "〜なしで"
+        },
+        {
+          "surface": "trouble",
+          "gloss": "問題"
+        },
+        {
+          "surface": "Why",
+          "gloss": "なぜ"
+        },
+        {
+          "surface": "couldn't",
+          "gloss": "〜できなかった"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、またはそれは"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "transfer",
+          "gloss": "転送"
+        },
+        {
+          "surface": "failed",
+          "senseRef": "L05-U09.focus.fail"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "large",
+          "gloss": "大きい"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.listening.1",
+      "en": "The search worked, but the download failed.",
+      "ja": "検索はできましたが、ダウンロードはうまくいきませんでした。",
+      "analysis": "search と download の順番と、それぞれに続く worked と failed を一組ずつ思い出します。",
+      "audio": {
+        "id": "L05-U09-line-1",
+        "rightsRef": "formant",
+        "sha256": "0abca929a08d4f7f25cb3f3e104c7a3e5c3267ab54d1aa9f9c9e74f262d0041e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.incident"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "search",
+          "gloss": "検索"
+        },
+        {
+          "surface": "worked",
+          "gloss": "うまくいった"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "download",
+          "gloss": "ダウンロード"
+        },
+        {
+          "surface": "failed",
+          "gloss": "うまくいかない"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.listening.2",
+      "en": "The dish was clean, but it was still wet. The drying cycle failed because the door was open.",
+      "ja": "皿はきれいになりましたが、まだぬれていました。扉が開いていたため、乾燥の工程がうまくいきませんでした。",
+      "analysis": "clean と wet は別の特徴です。because の後ろの状態が乾燥に失敗した理由です。",
+      "audio": {
+        "id": "L05-U09-line-2",
+        "rightsRef": "formant",
+        "sha256": "7a74698343300e8f526c5289b6e2b015d625c16cfee90a4b5c4c22fafc2ce56c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.incident"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "dish",
+          "gloss": "皿"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "clean",
+          "gloss": "きれいな"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、またはそれは"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "wet",
+          "gloss": "ぬれた"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "drying",
+          "gloss": "乾燥の"
+        },
+        {
+          "surface": "cycle",
+          "gloss": "工程"
+        },
+        {
+          "surface": "failed",
+          "gloss": "うまくいかない"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "door",
+          "gloss": "扉"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた状態の、または開く"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.listening.3",
+      "en": "The first call failed, so I sent a message. The second call worked. I still don't know what went wrong.",
+      "ja": "最初の通話はうまくいかなかったので、メッセージを送りました。二度目の通話は成功しました。何がいけなかったのかまだ分かりません。",
+      "analysis": "first と second の後で結果が変わります。so は失敗を受けた対応を導き、原因は不明だと最後に明言しています。",
+      "audio": {
+        "id": "L05-U09-line-3",
+        "rightsRef": "formant",
+        "sha256": "24dc0ffccba1f25861661557565761832b3f78b0b0fe531de0ce6b8cf4605644",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.incident"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "call",
+          "gloss": "通話"
+        },
+        {
+          "surface": "failed",
+          "gloss": "うまくいかない"
+        },
+        {
+          "surface": "so",
+          "gloss": "そのため"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "sent",
+          "gloss": "送った"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "message",
+          "gloss": "メッセージ"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "second",
+          "gloss": "二回目の"
+        },
+        {
+          "surface": "call",
+          "gloss": "通話"
+        },
+        {
+          "surface": "worked",
+          "gloss": "うまくいった"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "don't",
+          "gloss": "〜しない"
+        },
+        {
+          "surface": "know",
+          "gloss": "分かる"
+        },
+        {
+          "surface": "what",
+          "gloss": "何が"
+        },
+        {
+          "surface": "went",
+          "gloss": "wrong と合わせて問題が起きた"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "うまくいかない状態で"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.listening.4",
+      "en": "I tested both doors twice. The front door opened each time. Both times, the back door failed to open, so I called the manager.",
+      "ja": "両方の扉を二回ずつ試しました。前の扉は毎回開きました。裏の扉は二回とも開かなかったので、管理者に電話しました。",
+      "analysis": "front と back の違いを聞きます。failed to open はうまく開かなかったという意味で、両方の回で失敗したのは裏の扉です。",
+      "audio": {
+        "id": "L05-U09-line-4",
+        "rightsRef": "formant",
+        "sha256": "3f1e2f625ef66ebca96998164ab7613ada603fbf7129295b73b7bf592700a34e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.incident"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "doors",
+          "gloss": "扉、複数"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二回"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "front",
+          "gloss": "正面の"
+        },
+        {
+          "surface": "door",
+          "gloss": "扉"
+        },
+        {
+          "surface": "opened",
+          "gloss": "開いた"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "time",
+          "gloss": "回"
+        },
+        {
+          "surface": "Both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "times",
+          "gloss": "回、複数"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "back",
+          "gloss": "裏の"
+        },
+        {
+          "surface": "door",
+          "gloss": "扉"
+        },
+        {
+          "surface": "failed",
+          "gloss": "うまくいかない"
+        },
+        {
+          "surface": "to",
+          "gloss": "後の動詞の内容を示す"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた状態の、または開く"
+        },
+        {
+          "surface": "so",
+          "gloss": "そのため"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "called",
+          "gloss": "電話した"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "manager",
+          "gloss": "管理者"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.usage.anticipate.example",
+      "en": "We anticipated some anxiety before surgery.",
+      "ja": "手術の前には多少の不安があるだろうと考えていました。",
+      "analysis": "anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "audio": {
+        "id": "L05-U09-line-5",
+        "rightsRef": "formant",
+        "sha256": "8130ccd116f7adbc83eddcc58e2fcd8a8969af30920a35a6cf3be568f08efd78",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.usage.anticipate"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "anticipated",
+          "senseRef": "L05-U09.scene.anticipate"
+        },
+        {
+          "surface": "some",
+          "gloss": "いくらかの"
+        },
+        {
+          "surface": "anxiety",
+          "senseRef": "L05-U09.scene.anxiety"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "surgery",
+          "senseRef": "L05-U09.scene.surgery"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.usage.dependent.example",
+      "en": "I specialize in teaching teenagers who are still dependent on their parents.",
+      "ja": "私はまだ親に頼っている十代の人たちを専門に教えています。",
+      "analysis": "specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "audio": {
+        "id": "L05-U09-line-6",
+        "rightsRef": "formant",
+        "sha256": "b2ffc40022b6e59e8c8b50f103fcb18baccd3f3d1bc357621c099b281302f095",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.usage.dependent"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "specialize",
+          "senseRef": "L05-U09.scene.specialize"
+        },
+        {
+          "surface": "in",
+          "gloss": "専門分野を示す"
+        },
+        {
+          "surface": "teaching",
+          "gloss": "教えること"
+        },
+        {
+          "surface": "teenagers",
+          "senseRef": "L05-U09.scene.teenager"
+        },
+        {
+          "surface": "who",
+          "gloss": "直前の人たちを説明する"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "dependent",
+          "senseRef": "L05-U09.scene.dependent"
+        },
+        {
+          "surface": "on",
+          "gloss": "頼る相手を示す"
+        },
+        {
+          "surface": "their",
+          "gloss": "彼らの"
+        },
+        {
+          "surface": "parents",
+          "gloss": "親"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.usage.angle.example",
+      "en": "Consider another angle. When precisely did the software detect the virus?",
+      "ja": "別の観点で考えてください。そのソフトがウイルスを検出したのは正確にはいつですか。",
+      "analysis": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "audio": {
+        "id": "L05-U09-line-7",
+        "rightsRef": "formant",
+        "sha256": "6ea075200c7968d648dc305ea49ee537979b3186b880b5002af10e4afc0d37ab",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.usage.angle"
+      ],
+      "tokens": [
+        {
+          "surface": "Consider",
+          "gloss": "考える"
+        },
+        {
+          "surface": "another",
+          "gloss": "別の"
+        },
+        {
+          "surface": "angle",
+          "senseRef": "L05-U09.scene.angle"
+        },
+        {
+          "surface": "When",
+          "gloss": "いつ。"
+        },
+        {
+          "surface": "precisely",
+          "senseRef": "L05-U09.scene.precisely"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "software",
+          "gloss": "ソフトウェア"
+        },
+        {
+          "surface": "detect",
+          "senseRef": "L05-U09.scene.detect"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "virus",
+          "senseRef": "L05-U09.scene.virus"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.usage.rival.example",
+      "en": "My rival took offense at the joke.",
+      "ja": "競争相手はその冗談に気を悪くしました。",
+      "analysis": "take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "audio": {
+        "id": "L05-U09-line-8",
+        "rightsRef": "formant",
+        "sha256": "7b2f89dd66367bcab01cc6657d58b30a2349cd7976d26c81a151cfae90fcdab9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.usage.rival"
+      ],
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "rival",
+          "senseRef": "L05-U09.scene.rival"
+        },
+        {
+          "surface": "took",
+          "gloss": "offense と合わせて気分を害した"
+        },
+        {
+          "surface": "offense",
+          "senseRef": "L05-U09.scene.offense"
+        },
+        {
+          "surface": "at",
+          "gloss": "気を悪くした対象"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "joke",
+          "gloss": "冗談"
+        }
+      ]
+    },
+    {
+      "id": "L05-U09.usage.admire.example",
+      "en": "I admire musicians who can keep a moderate pace.",
+      "ja": "適度な速さを保てる音楽家に感心します。",
+      "analysis": "moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "audio": {
+        "id": "L05-U09-line-9",
+        "rightsRef": "formant",
+        "sha256": "010208d73841d6f97a57baad73b6c3157253feb5d8381ccbfca7952dfbe9a1b5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U09.usage.admire"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "admire",
+          "senseRef": "L05-U09.scene.admire"
+        },
+        {
+          "surface": "musicians",
+          "senseRef": "L05-U09.scene.musician"
+        },
+        {
+          "surface": "who",
+          "gloss": "直前の人を説明する"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる。"
+        },
+        {
+          "surface": "keep",
+          "gloss": "保つ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "moderate",
+          "senseRef": "L05-U09.scene.moderate"
+        },
+        {
+          "surface": "pace",
+          "gloss": "速さ"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The lights went out, so we stopped the show. 照明の消灯と公演の中断のうち、ここで結果とされるのはどちらですか。",
+      "answer": "公演の中断です。",
+      "reason": "so が後から起きた結果を導きます。照明が消えた原因までは書かれていません。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「問題報告・変更説明」の手掛かりを探します。",
+      "answer": "結果 ＋ because ＋ 原因。原因, ＋ so ＋ 結果。",
+      "reason": "手順や試みそのものを主語にできます。原因を説明したいときは、何に失敗したのかを明らかにしてから理由を加えます。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading",
+        "L05-U09-goal-listening",
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.scene.anticipate",
+        "L05-U09.scene.anxiety",
+        "L05-U09.scene.surgery",
+        "L05-U09.scene.dependent",
+        "L05-U09.scene.teenager",
+        "L05-U09.scene.specialize",
+        "L05-U09.scene.angle",
+        "L05-U09.scene.precisely",
+        "L05-U09.scene.detect",
+        "L05-U09.scene.virus",
+        "L05-U09.scene.rival",
+        "L05-U09.scene.offense",
+        "L05-U09.scene.admire",
+        "L05-U09.scene.moderate",
+        "L05-U09.scene.musician",
+        "L05-U09.incident",
+        "L05-U09.usage.anticipate",
+        "L05-U09.usage.dependent",
+        "L05-U09.usage.angle",
+        "L05-U09.usage.rival",
+        "L05-U09.usage.admire",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。写真は問題なくコピーできました。なぜ送れなかったのでしょうか。ファイルが大きすぎたために転送に失敗しました。",
+      "answer": "I copied the photo without trouble. Why couldn't I send it? The transfer failed because the file was too large.",
+      "reason": "copied と send を対にして、成功した操作と失敗した操作を分けます。transfer は後者を指し、大きさの説明は because の後にあります。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading",
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09-completion",
+      "stage": "completion",
+      "prompt": "「電池が切れていたため試験がうまくいかなかった」。The test failed ___ the battery was dead. に because と so のどちらを入れますか。",
+      "answer": "because",
+      "reason": "失敗の理由を後ろから述べています。so を入れると電池切れを結果として報告することになります。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading",
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二つの操作名と結果が対になるように英文を再現してください。",
+      "answer": "The search worked, but the download failed.",
+      "reason": "search と download の順番と、それぞれに続く worked と failed を一組ずつ思い出します。　音声を確認　The search worked, but the download failed.　検索はできましたが、ダウンロードはうまくいきませんでした。",
+      "objectiveRefs": [
+        "L05-U09-goal-listening",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ],
+      "sentenceRef": "L05-U09.listening.1"
+    },
+    {
+      "id": "L05-U09.usage.anticipate.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。手術の前には多少の不安があるだろうと考えていました。",
+      "answer": "We anticipated some anxiety before surgery.",
+      "reason": "anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.anticipate",
+        "L05-U09.scene.anticipate",
+        "L05-U09.scene.anxiety",
+        "L05-U09.scene.surgery"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.dependent.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。私はまだ親に頼っている十代の人たちを専門に教えています。",
+      "answer": "I specialize in teaching teenagers who are still dependent on their parents.",
+      "reason": "specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.dependent",
+        "L05-U09.scene.dependent",
+        "L05-U09.scene.teenager",
+        "L05-U09.scene.specialize"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.angle.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。別の観点で考えてください。そのソフトがウイルスを検出したのは正確にはいつですか。",
+      "answer": "Consider another angle. When precisely did the software detect the virus?",
+      "reason": "angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.angle",
+        "L05-U09.scene.angle",
+        "L05-U09.scene.precisely",
+        "L05-U09.scene.detect",
+        "L05-U09.scene.virus"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.rival.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。競争相手はその冗談に気を悪くしました。",
+      "answer": "My rival took offense at the joke.",
+      "reason": "take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.rival",
+        "L05-U09.scene.rival",
+        "L05-U09.scene.offense"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.admire.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。適度な速さを保てる音楽家に感心します。",
+      "answer": "I admire musicians who can keep a moderate pace.",
+      "reason": "moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.admire",
+        "L05-U09.scene.admire",
+        "L05-U09.scene.moderate",
+        "L05-U09.scene.musician"
+      ]
+    },
+    {
+      "id": "L05-U09-processing",
+      "stage": "processing",
+      "prompt": "I tried to send a large map twice. Both transfers failed. A small map went through. Then I changed the name of the large file and sent it again. This time it worked. 同僚は「大きい地図は送れない。名前が原因だ」と言いました。記録で反論できる点と、まだ確定できない点を示してください。",
+      "answer": "大きい地図も最後には送れました。名前を変えた後で成功しましたが、名前が失敗の原因だったかはこの記録だけでは決められません。",
+      "reason": "一回目と二回目だけで判断せず、最後に何を送ったかを追います。Then が示すのは順序で、送った時刻などほかの条件も変わり得ます。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09-audio-task-1",
+      "stage": "listening",
+      "prompt": "汚れと水分のどちらが残りましたか。失敗した工程とその理由も説明してください。",
+      "answer": "水分が残りました。扉が開いていたので乾燥に失敗しました。",
+      "reason": "clean と wet は別の特徴です。because の後ろの状態が乾燥に失敗した理由です。　音声を確認　The dish was clean, but it was still wet. The drying cycle failed because the door was open.　皿はきれいになりましたが、まだぬれていました。扉が開いていたため、乾燥の工程がうまくいきませんでした。",
+      "objectiveRefs": [
+        "L05-U09-goal-listening"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ],
+      "sentenceRef": "L05-U09.listening.2"
+    },
+    {
+      "id": "L05-U09-writing",
+      "stage": "writing",
+      "prompt": "映写機を二度試すと、二度とも音は出たのに映像は出ませんでした。映像用のケーブルが外れていることが原因と確認できたので、つなぎ直しました。because と so で分けて英語で報告してください。",
+      "answer": "I tested the projector twice. I heard sound both times, but the picture failed to appear because the video cable was disconnected. I found the problem, so I connected the cable again.",
+      "reason": "二回に共通する成否と理由を書き、原因の発見と自分の行動とを so で結びます。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident"
+      ]
+    },
+    {
+      "id": "L05-U09-speaking",
+      "stage": "speaking",
+      "prompt": "レジの係として、現金払いはできたがカード決済に失敗したと英語で報告します。「カードが原因ですか」と問われたら、まだ分からないと答えてください。",
+      "answer": "The cash payment worked, but the card payment failed. I don't know why yet.",
+      "reason": "cash と card で決済方法を対比してから、原因については別に答えます。",
+      "objectiveRefs": [
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。写真は問題なくコピーできました。なぜ送れなかったのでしょうか。ファイルが大きすぎたために転送に失敗しました。",
+      "answer": "I copied the photo without trouble. Why couldn't I send it? The transfer failed because the file was too large.",
+      "reason": "コピーは成功し送信が失敗したと言うなら、copy と send のように対比する動作の部分を周囲よりはっきり読みます。どちらを訂正しているのかを相手に示すためです。",
+      "objectiveRefs": [
+        "L05-U09-goal-listening",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ],
+      "sentenceRef": "L05-U09.worked"
+    },
+    {
+      "id": "L05-U09-audio-task-2",
+      "stage": "revisit",
+      "prompt": "通話は何回目に成功しましたか。失敗の原因と失敗後の対応のうち分かるのはどちらですか。",
+      "answer": "二回目に成功しました。分かるのは失敗後にメッセージを送ったという対応です。",
+      "reason": "first と second の後で結果が変わります。so は失敗を受けた対応を導き、原因は不明だと最後に明言しています。　音声を確認　The first call failed, so I sent a message. The second call worked. I still don't know what went wrong.　最初の通話はうまくいかなかったので、メッセージを送りました。二度目の通話は成功しました。何がいけなかったのかまだ分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-listening",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ],
+      "sentenceRef": "L05-U09.listening.3"
+    },
+    {
+      "id": "L05-U09.usage.anticipate.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。手術後の不安は彼女が予想していた以上でした。",
+      "answer": "She had more anxiety after surgery than she had anticipated.",
+      "reason": "最初の用例と比べましょう。We anticipated some anxiety before surgery.　anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.usage.anticipate",
+        "L05-U09.scene.anticipate",
+        "L05-U09.scene.anxiety",
+        "L05-U09.scene.surgery"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.dependent.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その施設は十代の人たちが車への依存を減らすための支援を専門としています。",
+      "answer": "The center specializes in helping teenagers become less dependent on cars.",
+      "reason": "最初の用例と比べましょう。I specialize in teaching teenagers who are still dependent on their parents.　specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.usage.dependent",
+        "L05-U09.scene.dependent",
+        "L05-U09.scene.teenager",
+        "L05-U09.scene.specialize"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.angle.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この観点からは、ウイルスを検出した正確な場所が問題です。",
+      "answer": "From this angle, the question is precisely where we detected the virus.",
+      "reason": "最初の用例と比べましょう。Consider another angle. When precisely did the software detect the virus?　angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.usage.angle",
+        "L05-U09.scene.angle",
+        "L05-U09.scene.precisely",
+        "L05-U09.scene.detect",
+        "L05-U09.scene.virus"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.rival.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。二人のライバルはどちらもその発言に気を悪くしませんでした。",
+      "answer": "Neither rival took offense at the remark.",
+      "reason": "最初の用例と比べましょう。My rival took offense at the joke.　take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.usage.rival",
+        "L05-U09.scene.rival",
+        "L05-U09.scene.offense"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.admire.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。私たちはその音楽家が程よい音量で演奏する技量に感心しました。",
+      "answer": "We admired the musician's skill at playing at a moderate volume.",
+      "reason": "最初の用例と比べましょう。I admire musicians who can keep a moderate pace.　moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "objectiveRefs": [
+        "L05-U09-goal-writing"
+      ],
+      "targets": [
+        "L05-U09.usage.admire",
+        "L05-U09.scene.admire",
+        "L05-U09.scene.moderate",
+        "L05-U09.scene.musician"
+      ]
+    },
+    {
+      "id": "L05-U09-audio-task-3",
+      "stage": "transfer",
+      "prompt": "二つの扉の試行結果を英語でメモし、どちらで問題が繰り返されたかを対応と合わせて口頭で伝えましょう。",
+      "answer": "The front door worked twice. The back door failed both times, so I called the manager.",
+      "reason": "front と back の違いを聞きます。failed to open はうまく開かなかったという意味で、両方の回で失敗したのは裏の扉です。　音声を確認　I tested both doors twice. The front door opened each time. Both times, the back door failed to open, so I called the manager.　両方の扉を二回ずつ試しました。前の扉は毎回開きました。裏の扉は二回とも開かなかったので、管理者に電話しました。",
+      "objectiveRefs": [
+        "L05-U09-goal-listening",
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ],
+      "sentenceRef": "L05-U09.listening.4"
+    },
+    {
+      "id": "L05-U09-transfer",
+      "stage": "transfer",
+      "prompt": "展示時計の記録です。Test one with a new battery. The clock worked. Test two with the old battery. The clock stopped. Test three with the new battery. The clock worked again. 新旧どの順で試すと停止したかを英語で書き、もう一度同じ比較をする手順と、故障箇所を断定できるかを口頭で伝えます。",
+      "answer": "The clock stopped on the second test with the old battery. Let's try the new battery, then the old one, then the new one again. We still need to find out why the clock stopped.",
+      "reason": "停止の直前だけでなく、前後の成功も再現手順に含めます。電池ごとの違いが手掛かりになる一方で、止まる仕組みは記録されていません。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading",
+        "L05-U09-goal-writing",
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.focus.fail",
+        "L05-U09.incident",
+        "L05-U09.sound.failure"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.anticipate.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。手術にこれほどの不安を感じると予想していましたか。",
+      "answer": "Did you anticipate this level of anxiety about the surgery?",
+      "reason": "最初の用例と比べましょう。We anticipated some anxiety before surgery.　anticipate の目的語は予想した内容です。予想の記述だけでは、実際に感じた不安の程度は分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.anticipate",
+        "L05-U09.scene.anticipate",
+        "L05-U09.scene.anxiety",
+        "L05-U09.scene.surgery"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.dependent.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。公共交通に頼っている十代の人たちを対象にした訓練がご専門ですか。",
+      "answer": "Do you specialize in training teenagers who are dependent on public transport?",
+      "reason": "最初の用例と比べましょう。I specialize in teaching teenagers who are still dependent on their parents.　specialize in の後に専門分野や行為、dependent on の後に頼る対象を置きます。前置詞を取り違えないよう両方を一組ずつ覚えます。",
+      "objectiveRefs": [
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.dependent",
+        "L05-U09.scene.dependent",
+        "L05-U09.scene.teenager",
+        "L05-U09.scene.specialize"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.angle.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。別の見方をしましょう。どの機器がウイルスを検出したのか正確に教えてもらえますか。",
+      "answer": "Let's try another angle. Can you tell me precisely which device detected the virus?",
+      "reason": "最初の用例と比べましょう。Consider another angle. When precisely did the software detect the virus?　angle はここでは問いを立てる視点です。precisely を疑問詞と結び付け、正確に知りたいのが時点か場所かを示します。",
+      "objectiveRefs": [
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.angle",
+        "L05-U09.scene.angle",
+        "L05-U09.scene.precisely",
+        "L05-U09.scene.detect",
+        "L05-U09.scene.virus"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.rival.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。競争相手は記事の見出しに気を悪くしたのでしょうか。",
+      "answer": "Did our rivals take offense at the title of the article?",
+      "reason": "最初の用例と比べましょう。My rival took offense at the joke.　take offense at は人が何かに気分を害することです。発言者がわざと傷つけたかはこの表現だけでは分かりません。",
+      "objectiveRefs": [
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.rival",
+        "L05-U09.scene.rival",
+        "L05-U09.scene.offense"
+      ]
+    },
+    {
+      "id": "L05-U09.usage.admire.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ほどほどの予算で優れた音楽を作る点で、どの音楽家を尊敬していますか。",
+      "answer": "Which musician do you admire for making great music on a moderate budget?",
+      "reason": "最初の用例と比べましょう。I admire musicians who can keep a moderate pace.　moderate が速さ、音量、金額のどれを修飾しているかを確かめます。admire A for B の B は評価の理由です。",
+      "objectiveRefs": [
+        "L05-U09-goal-speaking"
+      ],
+      "targets": [
+        "L05-U09.usage.admire",
+        "L05-U09.scene.admire",
+        "L05-U09.scene.moderate",
+        "L05-U09.scene.musician"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U09.column.1",
+      "title": "赤い札が失敗を起こしたのか",
+      "category": "推論と因果説明",
+      "depth": "synthesis",
+      "summaryQuestion": "so の後に失敗を述べたら、前に述べたものが失敗の原因と言えるか。",
+      "requiredUnitRefs": [
+        "L05-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U09-goal-reading",
+        "L05-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "so の後に失敗を述べたら、前に述べたものが失敗の原因と言えるか。",
+          "answerRefs": [
+            "L05-U09.column.1.p2",
+            "L05-U09.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U09.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U09.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U09.column.1.p1",
+          "type": "connection",
+          "body": "陶芸教室では焼き上がった品を一つずつ検査し、ひびのある皿の箱に赤い札を付けます。問合せに対して係は There is a red tag on the box, so the plate must have failed the check.（箱に赤い札が付いているので、皿は検査に通らなかったのでしょう）と答えました。札を外せば、検査に通った皿が一枚増えることになりますか。"
+        },
+        {
+          "id": "L05-U09.column.1.p2",
+          "type": "mechanism",
+          "body": "まず時刻を二列に並べます。作業場では皿にひびを見つけ、検査を不合格とし、最後に箱に札を付けました。窓口では順番が違います。係は札を見つけ、そこから先ほどの検査結果を推測しました。英文で so の後に進むのは、この人の判断です。札があるという事実は、係がそう判断した理由にはなりますが、皿が検査に通らなかった理由は箱の中にあります。"
+        },
+        {
+          "id": "L05-U09.column.1.p3",
+          "type": "evidence",
+          "body": "アンドリュー・ブレナンは『スタンフォード哲学百科事典』の条件についての項目で、ある出来事の説明になることと、その出来事があったと考える根拠になることを、セミナーをめぐる二つの筋書きで区別しています。もとの議論は主に if の分析です。ここでは区別の仕方を報告文に借り、札を付ける係と札を読む係の二人を置きました。札だけを外すと窓口の係は手掛かりを失いますが、作業場の検査記録は変わりません。"
+        },
+        {
+          "id": "L05-U09.column.1.p4",
+          "type": "alternative",
+          "body": "では「札はいつも判断の材料にすぎない」と言えるでしょうか。別の工程を加えます。配達員は赤い札を見たら箱を運ばず、その場に残す決まりです。The box had a red tag, so the driver left it behind.（箱に赤い札が付いていたため、配達員はその箱を置いていきました）。ほかの条件がそろい、札がなければ必ず運ぶとすれば、札の有無で今度は配達の結果まで変わります。何の理由を尋ねるかで答えが変わるのです。"
+        },
+        {
+          "id": "L05-U09.column.1.p5",
+          "type": "limitations",
+          "body": "札を外す操作は、二つの筋書きにどの違いが出るかを調べる想像上の検査です。貼り間違いもあるなら、窓口の推測そのものが外れます。結論を急ぐ前に、報告したいのは起きたことか、そのことを知った経緯かと問い直します。so の前だけを指して「原因はこれです」と言うより、検査記録にひびと書かれていたのか、札からの推測にとどまるのかを確かめる方が、次に調べる場所が明瞭になります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U09.column.1.c1",
+          "statement": "ある事態が成立する理由と、その事態が成立すると考える証拠は一致しない場合がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucCondition",
+              "locator": "§4 Inferences, Reasons for Thinking, and Reasons Why、セミナーの二つの筋書きとまとめ",
+              "relation": "条件文の議論にある区別を、検査の結果と推測を別の時点に置いた作例に応用した。"
+            }
+          ],
+          "limitations": "この項目の議論は so の文法分類や札を使った実験結果を示したものではない。",
+          "blockRef": "L05-U09.column.1.p3"
+        },
+        {
+          "id": "L05-U09.column.1.c2",
+          "statement": "so は節をつなぎ、結果を示すのに使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucCause",
+              "locator": "because と so の説明、および結果と目的の例",
+              "relation": "結果に当たる節で話し手が判断を述べる場面を作り、作業の順と比較した。"
+            }
+          ],
+          "limitations": "結果を示す用法の説明だけでは現実の因果関係を証明できない。",
+          "blockRef": "L05-U09.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucCondition",
+        "ucCause"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U09.column.2",
+      "title": "同じ失敗を三通りに訂正する",
+      "category": "談話と対照強勢",
+      "depth": "synthesis",
+      "summaryQuestion": "同じ英単語を同じ順で言い直しても、訂正する箇所を変えられるのはなぜか。",
+      "requiredUnitRefs": [
+        "L05-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U09-goal-reading",
+        "L05-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ英単語を同じ順で言い直しても、訂正する箇所を変えられるのはなぜか。",
+          "answerRefs": [
+            "L05-U09.column.2.p2",
+            "L05-U09.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U09.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U09.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U09.column.2.p1",
+          "type": "connection",
+          "body": "二台の機械が、赤と青の二種類のカードを読み取って仕分けています。読み取りは済み、仕分けだけに失敗したとします。受け取った報告は The first machine failed to sort the blue cards.（一台目の機械は青いカードを仕分けられませんでした）。聞き手が「二台目だね」と確認してきました。この文を一語も足さずに言い直すとき、一か所だけ目立たせるとしたら、どの語を選びますか。"
+        },
+        {
+          "id": "L05-U09.column.2.p2",
+          "type": "mechanism",
+          "body": "本編では、成功と失敗が別々の動作に対応する文を練習しました。今度は一文だけですが、相手の問い返しの中に比較の相手が残っています。二台目という仮の報告と正しい報告を重ねると、取り替える箇所は first（一台目の）です。ほかの情報をそのままにして first をはっきり言えば、何を置き換えてほしいかを知らせる手掛かりになります。"
+        },
+        {
+          "id": "L05-U09.column.2.p3",
+          "type": "evidence",
+          "body": "ニューヨーク市立大学バルーク校の対照強勢の解説には、一つの文の中で二つの候補を対比する場合のほか、聞き手が想定した場所を別の話者が訂正する場合があります。この違いを手掛かりに、先ほどの一文を固定し、確認の言葉だけを変えて試します。「赤が問題だったんだね」なら blue（青い）を、「読み取りで失敗したんだね」なら sort（仕分ける）を際立たせてみてください。失敗を示す failed の位置も意味も変わっていません。"
+        },
+        {
+          "id": "L05-U09.column.2.p4",
+          "type": "alternative",
+          "body": "「いつも新しく出た語だけを強めればいい」という説明も考えられます。ところが係が一台目も二台目もすでに紹介し、赤と青のカードも目の前に広げてから、相手が赤と取り違えた場合はどうでしょう。blue はすでに話に出ています。それでも色を訂正するには blue が対比の中心になります。反対に、初めて登場する二台目の機械のことを尋ねられても、一台目を指して直すなら言い直す文に second は出ません。"
+        },
+        {
+          "id": "L05-U09.column.2.p5",
+          "type": "limitations",
+          "body": "では first が目立っていれば、二台目の方は正常だとまで言えるでしょうか。二台とも調子が悪い日に、一台目の記録を読み上げているのかもしれません。強勢は相手がどこに注目すべきかを示す助けにはなりますが、報告しなかった機械の成否を記録してはくれません。訂正の候補がいくつも残るなら、I mean the first machine.（一台目のことです）と対象を短く言い添えましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U09.column.2.c1",
+          "statement": "対照を伝える強勢は、一文内の比較でも、先行する発話を訂正する場面でも使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucContrast",
+              "locator": "Contrasting and Clarifying の冒頭、曜日の対照と場所の訂正を比較する説明",
+              "relation": "一つの報告に対する三つの異なる問い返しを用意し、対比する語が変わるかを検討した。"
+            }
+          ],
+          "limitations": "強勢配置の知覚率を実測した資料としては扱わず、ほかの機械の状態も推論しない。",
+          "blockRef": "L05-U09.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucContrast"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

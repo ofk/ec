@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L05-U08",
+  "schemaVersion": 1,
+  "entityId": "L05-U08",
+  "contentHash": "7e0e0c6903c3d9e8df9566e921cf633f8fda0c8c0178115368b3d3838061588c",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bInstall",
+      "locator": "install verb (READY TO USE) の米語発音と computing",
+      "check": "導入先にプログラムを置き使えるようにする意味と第2音節の強勢を照合。ファイル受領、導入、起動を別操作として扱っている。"
+    },
+    {
+      "sourceRef": "bImperative",
+      "locator": "冒頭と Imperatives with subject pronouns、Imperatives with do、Negative imperatives",
+      "check": "主語の通常の省略、動詞原形、否定での do not と don't、強調の do および don't に続く you の位置を照合。禁止を明確にする手順と二つのコラムを支える。"
+    },
+    {
+      "sourceRef": "bConjunctionStudy",
+      "locator": "§3.3〜3.8、表2、§4 の総合考察",
+      "check": "米国内の英語母語話者132人分の五段階評定で、望ましい結果への強調 do の係数−0.818、望ましくない場合の追加の交互作用−0.379を確認。二構造の分析と語用論を加えた統一分析を区別し、禁止や操作の成否を直接測ったとは書かない。"
+    },
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives",
+      "check": "動詞の先頭要素を主語の前に置くこと、一般動詞の現在形で do を使うこと、not の短縮を照合。否定疑問と禁止が同じ並びを持てる例に整合する。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "Sentence stress の定義と In the classroom",
+      "check": "重要な情報と伝えたい意味によって文の強勢位置が動く説明を確認。本文は訂正箇所の not を際立たせる練習に絞り、必ず強くなるとは断定しない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "install 1924位と rough 2319位から wrap 2334位に分布する配当15語を行別に確認。見出しと選定理由の順位が一致し、ソフト導入一義の頻度とはしていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "本文に現れない二つのボタンが導入にあった。",
+      "resolution": "音声パックの導入と旧パックの削除という見本の二つの項目に対応させたことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "遅れの長さの time、時を導く when、dig into に旧語義のみが残っていた。",
+      "resolution": "時間の長さ、〜するとき、into と組んでめり込む意味を語注・語義で再照合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "アプリの導入と無料レッスン、パンを入れるまでの開始保留で、実行する手順と禁止の対象が異なる。補助語の seal と wrap の順、characterize A as B と specify の補部も適切。",
+  "translation": "reader は読書アプリ、アプリを受ける install は導入、update の場合は更新の適用。5分の設定と開始の区別、正確な時間と遅れの概略、車輪がめり込む意味が対応。",
+  "scope": "L05-U08 の実行順、禁止、待機の終点を別々に復元できる。補助5組15語も状況と品詞を必要な範囲に絞り、乳児の回復例では健康状態を推定しない。",
+  "audio": "IPA、語強勢、台本と音声IDの対応を照合。install の第2音節と訂正時の not の文強勢を切り分けている。音声の実聴による評価は行っていない。",
+  "assessment": "タイマーを先に設定する課題と、機種別に音声データを選んで削除を止める課題がある。試験の地図、テスト印刷、写真用の追加機能、名前登録では終了の合図と禁止操作を変えて初見の判断を求める。"
+}

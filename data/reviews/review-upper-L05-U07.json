@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L05-U07",
+  "schemaVersion": 1,
+  "entityId": "L05-U07",
+  "contentHash": "a9e2f161157c7db7cb037e71a084e964b599f316dc308e89cd900aa4501b4862",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aDerivation",
+      "locator": "Essentials of Linguistics, 2nd edition §5.6、表1・表2と Order of Affixation",
+      "check": "四行の指紋を再現。un- が動詞か形容詞に付き、-ness が形容詞から名詞、-able が動詞から形容詞を作ることと、unkindness の内部構造の二案を照合。ひもの札は教材独自の予測として扱う。"
+    },
+    {
+      "sourceRef": "aStressStudy",
+      "locator": "Moore-Cantwell, Phonology 37、出版社PDFで§2、§3.2〜3.4と図7",
+      "check": "§2の二行から指紋を再現。§3.2では単母音で終わる三つの軽音節を使い、母音の提示長は約400ミリ秒に調整。二リストの割当と分析に残った65名を確認。条件別の77％と58％は§3.4の本文で照合し、参加者の割合とは捉えない。"
+    },
+    {
+      "sourceRef": "aPronPossible",
+      "locator": "Cambridge Dictionary, How to pronounce possible の米語表記",
+      "check": "検索結果に表示された当該発音項目の米語表記から指紋を再現し、語頭の主強勢を確認。長さの記号は教材の米語表記で省略されている。"
+    },
+    {
+      "sourceRef": "aPronPossibility",
+      "locator": "Cambridge Dictionary, How to pronounce possibility の米語表記",
+      "check": "検索結果に表示された辞書項目の米語表記から指紋を再現。五音節で最初の副強勢、第三音節の主強勢が説明と一致。録音は照合していない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV の Lemma と SFI Rank",
+      "check": "possible 290位、apologize 2301位、exposure 2307位、establishment 2317位ほか全16語の順位と配当を照合。接辞の生産性や意味の順位へ拡張していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "digital と conventional film cameras を等位に置くと film が両方のカメラに掛かるとも読める。",
+      "resolution": "両方に cameras を明記した例文と想起課題を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "実験の刺激を短く軽い音節と書くと、調整した音声の長さと音韻上の軽さが混ざる。",
+      "resolution": "単母音で終わる軽い音節を三つとした改稿を、§3.2 の刺激条件に照らして再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "形容詞の補語と名詞を取る位置から possible と possibility を比べ、improve では語頭だけの判断を止めている。貸す側、提唱する対象、権利を得る人の語順が例文と練習で一貫する。",
+  "translation": "カメラの種類の修正を確認し、film のフィルムと映像、露光と堆積物の用法、仮主語と否定の対訳を点検した。船による明日の移動や屋内公演を確定した予定と誤って訳していない。",
+  "scope": "重点語と補助語六組の16語を確認。L03-U03 で接頭辞と品詞を見直す復習から、別の表示語の意味を判断する課題へ戻れる。",
+  "audio": "主強勢と副強勢の辞書上の位置、否定の有無と強勢を分ける設問、台本と音声IDの対応を確認。合成音の聴き取りや響きの実測は含めない。",
+  "assessment": "読めない名前、日付変更、入手できない商品、当日の変更手続きは配達、川の移動、屋外公演、衣類の乾燥から分離されている。語族の意味と状況の判断を組み合わせる課題になっている。"
+}
