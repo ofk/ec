@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "basicClause"
+  ],
+  "introduction": "出発の直前に係が交代します。新しい担当者が順番を取り違えないように、確認と受け渡しを二つの短い指示にまとめましょう。",
+  "words": [
+    {
+      "id": "check.verify",
+      "lemma": "check",
+      "pos": "動詞",
+      "ipa": "/tʃɛk/",
+      "forms": [
+        "check",
+        "checks",
+        "checked",
+        "checking"
+      ],
+      "syllables": 1,
+      "stress": "一音節。語末は息を止める。",
+      "meaning": "確かめる、点検する。",
+      "register": "作業に漏れがないかを確認する場面。",
+      "pattern": "check the list",
+      "exampleRef": "L00-U12.s1",
+      "selection": "NGSL 1.2 見出し順位 580。語義別の順位は不明。出発前チェックを代行するために選んだ語。",
+      "audio": {
+        "id": "L00-U12-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3de4f5d9ca784c2927b7f99de24cf9533ba44bf635653d1b538d85ebd4111752"
+      }
+    },
+    {
+      "id": "list.record",
+      "lemma": "list",
+      "pos": "名詞",
+      "ipa": "/lɪst/",
+      "forms": [
+        "list",
+        "lists"
+      ],
+      "syllables": 1,
+      "stress": "一音節。最後の二子音をまとめる。",
+      "meaning": "項目の一覧表。",
+      "register": "紙でも画面上でも使える。",
+      "pattern": "the new list",
+      "exampleRef": "L00-U12.s1",
+      "selection": "NGSL 1.2 見出し順位 523。語義別の順位は不明。出発前チェックを代行するために選んだ語。",
+      "audio": {
+        "id": "L00-U12-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6144ca6ad50d0d830935cf30d04188778db013f01c9ce0e2414237162f87e2a2"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U12.sequence",
+      "form": "動詞 ＋ 対象。次の動詞 ＋ 対象。",
+      "meaning": "担当者に二つの作業を順に依頼します。",
+      "conditions": "ここでは読み上げた順に実行する約束です。対象が変わるときは、物の名前をもう一度出します。",
+      "contrast": "Check the list. では相手に頼みます。We check the list. は自分たちの作業を述べます。",
+      "exampleRef": "L00-U12.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U12.sound.chunk",
+      "rule": "ひと区切りで特に際立つ音節の強さを核強勢と呼びます。対象を初めて伝えるときは Check the LIST. のように読みます。",
+      "contrast": "開くのではなく確かめるのだと直すなら CHECK the list. のように動作を目立たせます。合成音声とは別に自分で強さを変えてください。",
+      "exampleRef": "L00-U12.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U12.s1",
+      "en": "Check the new list. Open the file.",
+      "ja": "新しい一覧を確認し、ファイルを開いてください。",
+      "analysis": "二つの指示で対象が変わります。",
+      "constructionRefs": [
+        "L00-U12.sequence"
+      ],
+      "tokens": [
+        {
+          "surface": "Check",
+          "senseRef": "check.verify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "list",
+          "senseRef": "list.record"
+        },
+        {
+          "surface": "Open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        }
+      ],
+      "audio": {
+        "id": "L00-U12-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ba8076d630b3ffb13011856be874f6e81a2c7e51b3b2b50f721117f115bf5b3a"
+      }
+    },
+    {
+      "id": "L00-U12.s2",
+      "en": "We check the list.",
+      "ja": "私たちは一覧を確認します。",
+      "analysis": "We が作業の担当を明示します。",
+      "constructionRefs": [
+        "L00-U12.sequence"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちが"
+        },
+        {
+          "surface": "check",
+          "senseRef": "check.verify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "senseRef": "list.record"
+        }
+      ],
+      "audio": {
+        "id": "L00-U12-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "baa7b75a18bd4dba69b0297ed51a68e599c98454099a159dfda1d277806c0035"
+      }
+    },
+    {
+      "id": "L00-U12.s3",
+      "en": "Open the file. Check the list.",
+      "ja": "ファイルを開き、一覧を確認してください。",
+      "analysis": "一つ目の指示は開く操作です。",
+      "constructionRefs": [
+        "L00-U12.sequence"
+      ],
+      "tokens": [
+        {
+          "surface": "Open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "Check",
+          "senseRef": "check.verify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "senseRef": "list.record"
+        }
+      ],
+      "audio": {
+        "id": "L00-U12-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "00603b48c6a5f91b00c7b1235f74726f4f6708ea0e22d320e435a60bdde2274b"
+      }
+    },
+    {
+      "id": "L00-U12.s4",
+      "en": "Check the list. Send it.",
+      "ja": "一覧を確かめてから、それを送ってください。",
+      "analysis": "二文目も一覧が対象です。",
+      "constructionRefs": [
+        "L00-U12.sequence"
+      ],
+      "tokens": [
+        {
+          "surface": "Check",
+          "senseRef": "check.verify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "senseRef": "list.record"
+        },
+        {
+          "surface": "Send",
+          "gloss": "送って"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        }
+      ],
+      "audio": {
+        "id": "L00-U12-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4f77cc965405e9eb722e22990bf3ce8ba6c1a0282594cdf59344a460c83e6df2"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U12.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Check the list. と The list. のうち、何をすべきかまで分かるのはどちらですか。",
+      "answer": "最初の文です。",
+      "reason": "Check が具体的な作業を指定します。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.explanation",
+      "stage": "explanation",
+      "prompt": "Check the new list. Open the file. を二つに区切り、各対象に声の山を置きます。どこで山を作りますか。",
+      "answer": "LIST、続いて FILE。",
+      "reason": "それぞれの動詞に対応する物を聞き手が区別できるようにします。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening",
+        "L00-U12.goal.writing",
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.worked",
+      "stage": "worked",
+      "prompt": "一覧の確認をこちらの分担として報告するには、指示の前に何を足しますか。",
+      "answer": "We を前に置き、We check the list.",
+      "reason": "作業の担当が明示されると、この文は手順の説明として読めます。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.completion",
+      "stage": "completion",
+      "prompt": "一覧を確認し、同じものを送ります。Check the list. Send ___. を完成します。",
+      "answer": "it。",
+      "reason": "直前の list を受けます。",
+      "objectiveRefs": [
+        "L00-U12.goal.writing"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.retrieval",
+      "stage": "retrieval",
+      "prompt": "一覧を確認、新しいファイルを開く。この順で二文を復元し、対象を一つずつ強めて読みます。",
+      "answer": "Check the list. Open the new file.",
+      "reason": "LIST と FILE を目立たせ、対象が変わるので it を避けます。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening",
+        "L00-U12.goal.writing",
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.processing",
+      "stage": "processing",
+      "prompt": "Open the list. Check the file. を読み、点検する物と開く物を実行順に言います。",
+      "answer": "まず一覧を開き、次にファイルを点検します。",
+      "reason": "check の直後のまとまりが点検の対象です。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.listening",
+      "stage": "listening",
+      "prompt": "出発前の二つの作業を聞き、各区切りの動作と対象を組にして答えます。",
+      "answer": "ファイルを開く → 一覧を確認する。",
+      "reason": "前半の file と後半の list を動詞と組み合わせます。",
+      "objectiveRefs": [
+        "L00-U12.goal.listening"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ],
+      "sentenceRef": "L00-U12.s3"
+    },
+    {
+      "id": "L00-U12.writing",
+      "stage": "writing",
+      "prompt": "一覧を確かめてから同じ一覧を送るよう、引き継ぎのメモを二文で書きます。",
+      "answer": "Check the list. Send it.",
+      "reason": "二文の先頭を大文字にし、二文目では対象を代名詞で示します。",
+      "objectiveRefs": [
+        "L00-U12.goal.writing"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.speaking",
+      "stage": "speaking",
+      "prompt": "「一覧を開くのですね」と聞かれました。確認するのだと訂正し、その後で袋を開くよう伝えます。",
+      "answer": "CHECK the list. Open the BAG.",
+      "reason": "最初は動作の訂正、次は新しい対象に声の山を置きます。",
+      "objectiveRefs": [
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.repetition",
+      "stage": "repetition",
+      "prompt": "二つの作業を復唱し、最後の it を具体的な名詞句に戻します。",
+      "answer": "Check the list. Send it. ／ the list",
+      "reason": "作業は変わっても対象は一つです。",
+      "objectiveRefs": [
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ],
+      "sentenceRef": "L00-U12.s4"
+    },
+    {
+      "id": "L00-U12.revisit",
+      "stage": "revisit",
+      "prompt": "翌朝、一覧の確認をまず自分たちの分担として述べ、次に相手への依頼に変えます。強める対象はどれですか。",
+      "answer": "We check the list. → Check the list. ／ LIST",
+      "reason": "担当者を述べる文から依頼に変えても、対象は一覧のままです。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening",
+        "L00-U12.goal.writing",
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.transfer",
+      "stage": "transfer",
+      "prompt": "発送係の新人が「先に一覧を送ります」と言いました。先に袋を点検し、次に新しい一覧を送るよう順番を直します。",
+      "answer": "Check the bag. Send the new list.",
+      "reason": "物が二つあるので名前を使い分け、BAG と LIST を各区切りで強めます。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening",
+        "L00-U12.goal.writing",
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U12.column",
+      "title": "言わなかった担当者は誰か",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "Check the list. の先頭に人の名前がなくても、誰が動くか分かるのはなぜか。",
+      "requiredUnitRefs": [
+        "L00-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "Check the list. の先頭に人の名前がなくても、誰が動くか分かるのはなぜか。",
+          "answerRefs": [
+            "L00-U12.b1",
+            "L00-U12.b2",
+            "L00-U12.b3",
+            "L00-U12.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U12.b1"
+      ],
+      "connectionRefs": [
+        "L00-U12.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U12.b0",
+          "type": "connection",
+          "body": "出発前の係が We check the list. と読み上げたとき、聞いていた人まで手を動かすとは限らない。ところが、係が一覧を差し出し、相手の方を見て Check the list. と言えば、受け取った人が点検を始めても不思議はない。短くなった方が、目の前の人の仕事として伝わりやすいのはなぜだろう。"
+        },
+        {
+          "id": "L00-U12.b1",
+          "type": "mechanism",
+          "body": "一つ目では We という主語が動作を担う人の範囲を示す。二つ目は動詞の原形から始まる命令文だ。普通は、言葉を向けた相手が行動するよう求めるためにこの形を使える。文の中に担当者を表す語がないとき、誰に対して言ったかという発話の状況が、聞き手の解釈を支える。the list はどちらの場合も点検を受ける物のままである。"
+        },
+        {
+          "id": "L00-U12.b2",
+          "type": "evidence",
+          "body": "British Council の節構造の解説は、主語のある英語の文を紹介した後で、命令文をその例外として挙げる。使い道には命令に加えて招待や依頼も含まれる。つまり、主語を声に出さずに動詞から始めるという観察だけで、どれほど強制力のある頼みかまで決めることはできない。引き継ぎの例でも、二人の関係や口調が伝わり方を左右する。"
+        },
+        {
+          "id": "L00-U12.b3",
+          "type": "alternative",
+          "body": "では時間がないので最初の語を省いただけだと考えたらどうなるか。We check the list. から機械的に We を取れば確かに同じ文字列になる。だが、こちらが受け持つと説明したつもりで相手に Check the list. と告げれば、分担を逆に取られかねない。単なる短縮という説明では、依頼として受け取られる理由が残る。"
+        },
+        {
+          "id": "L00-U12.b4",
+          "type": "limitations",
+          "body": "複数の人に向かって同じ文を言えば、全員の仕事なのか一人に頼んだのかまでは決まらない。こういうときには、最初の章で扱った呼び掛けが役立つ。名前を呼び、相手の応答を聞いてから頼む。命令文の見分けと実際の担当の確認とは、ともに必要な別々の作業だ。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U12.evidence0",
+          "statement": "主語を明示しない命令文があり、命令のほか招待や依頼にも使える。",
+          "limitations": "発話の相手や場面ごとの丁寧さは形からだけでは決められない。",
+          "status": "established",
+          "blockRef": "L00-U12.b2",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure、except for the imperative 以下",
+              "relation": "本文の照合対象は「主語を明示しない命令文があり、命令のほか招待や依頼にも使える。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "basicClause"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "動作、対象、順番をそれぞれ確かめます。段階試験に備え、別の人が作った初見の手順を読み、聞き、書き直し、声で引き継ぐ練習をしましょう。"
+}

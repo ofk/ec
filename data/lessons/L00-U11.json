@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U11",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "connectedSpeech"
+  ],
+  "introduction": "指示を電話で受け、同僚に取り次ぎます。短い指示は、一つに聞こえる音の列から動作と対象を取り出す練習になります。まず説明の音だけで操作を想像してください。",
+  "words": [
+    {
+      "id": "open.access",
+      "lemma": "open",
+      "pos": "動詞",
+      "ipa": "/oʊpən/",
+      "forms": [
+        "open",
+        "opens",
+        "opened",
+        "opening"
+      ],
+      "syllables": 2,
+      "stress": "最初の音節を強く。",
+      "meaning": "開く。",
+      "register": "ファイルを表示する場面でも使える。",
+      "pattern": "open the file",
+      "exampleRef": "L00-U11.s1",
+      "selection": "NGSL 1.2 見出し順位 214。語義別の順位は不明。口頭の操作を再現し次の人へ伝えるために選んだ語。",
+      "audio": {
+        "id": "L00-U11-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "07bbe4cad4780e860066edbc5cae436cdcdfcaf198b014ef55d2e5cde6cd0251"
+      }
+    },
+    {
+      "id": "it.object",
+      "lemma": "it",
+      "pos": "代名詞",
+      "ipa": "/ɪt/",
+      "forms": [
+        "it"
+      ],
+      "syllables": 1,
+      "stress": "一音節。動作を強調するときは軽く。",
+      "meaning": "それを。",
+      "register": "話し手と聞き手が一つの物を特定できるとき。",
+      "pattern": "open it",
+      "exampleRef": "L00-U11.s1",
+      "selection": "NGSL 1.2 見出し順位 9。語義別の順位は不明。口頭の操作を再現し次の人へ伝えるために選んだ語。",
+      "audio": {
+        "id": "L00-U11-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c30ec08c113cd492989a2313b7b269b892b9cbfe36eed3a020d2b7276f5f6bfe"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U11.command",
+      "form": "動詞の原形 ＋ it",
+      "meaning": "相手に、話題の物への操作を求める命令文です。",
+      "conditions": "動詞の原形は人や時に合わせた変化を付けない形です。it はここでは動作の対象となる目的語です。",
+      "contrast": "Open the file. は物を名指しします。Open it. では、直前の会話や指差しからどれを開くかが分かる必要があります。",
+      "exampleRef": "L00-U11.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U11.sound.link",
+      "rule": "open の最後の /n/ から it の /ɪ/ へ声を切らずに移るのが連結の一例です。",
+      "contrast": "二語の間に休みを入れた丁寧な読みと比べましょう。/n/ の後に別の母音を挟まずに続けます。",
+      "exampleRef": "L00-U11.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U11.s1",
+      "en": "Open it.",
+      "ja": "それを開いて。",
+      "analysis": "Open が操作、it が話題のファイルを指します。",
+      "constructionRefs": [
+        "L00-U11.command"
+      ],
+      "tokens": [
+        {
+          "surface": "Open",
+          "senseRef": "open.access"
+        },
+        {
+          "surface": "it",
+          "senseRef": "it.object"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3a0ebdde03f542c6dc56a3311a77dae91e56a149610b1b9e0792ef93eb76324b"
+      }
+    },
+    {
+      "id": "L00-U11.s2",
+      "en": "Open the file.",
+      "ja": "ファイルを開いて。",
+      "analysis": "it の代わりに名称で指定します。",
+      "constructionRefs": [
+        "L00-U11.command"
+      ],
+      "tokens": [
+        {
+          "surface": "Open",
+          "senseRef": "open.access"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "81cd126dcc5c87fa65a86532792c6ef8434f7a2fee5143a63e9e7e73df7c7ab2"
+      }
+    },
+    {
+      "id": "L00-U11.s3",
+      "en": "Send it.",
+      "ja": "それを送って。",
+      "analysis": "同じ対象への操作を変えました。send の最後は /d/。",
+      "constructionRefs": [
+        "L00-U11.command"
+      ],
+      "tokens": [
+        {
+          "surface": "Send",
+          "gloss": "送って"
+        },
+        {
+          "surface": "it",
+          "senseRef": "it.object"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c06a3396ec3bb5712a347a940169896248318ef3c1bb102f52cac5cc506b5eef"
+      }
+    },
+    {
+      "id": "L00-U11.s4",
+      "en": "Open the book. Send it.",
+      "ja": "本を開いて。それを送って。",
+      "analysis": "直前に示した本を it が受けています。",
+      "constructionRefs": [
+        "L00-U11.command"
+      ],
+      "tokens": [
+        {
+          "surface": "Open",
+          "senseRef": "open.access"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "Send",
+          "gloss": "送って"
+        },
+        {
+          "surface": "it",
+          "senseRef": "it.object"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "183bb5740647577a4d35e12fcf0f7318267b0f54427532ed1ec47430c6d52aea"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U11.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "画面に二つのファイルがあり、どちらも指していません。Open it. だけで確実に選べますか。",
+      "answer": "どちらかを尋ねる必要があります。",
+      "reason": "it の指す候補が二つ残っています。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.explanation",
+      "stage": "explanation",
+      "prompt": "ファイルが一つだけあります。文字を隠し、音をまねてから操作を示します。どの音の後で二語に分けますか。",
+      "answer": "開く動作。Open の /n/ の後で it。",
+      "reason": "/n/ と /ɪ/ がつながっても、動作と対象を表す二語です。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.listening",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ],
+      "sentenceRef": "L00-U11.s1"
+    },
+    {
+      "id": "L00-U11.worked",
+      "stage": "worked",
+      "prompt": "Open the file. の対象をそのまま短く言い直します。置き換える部分は何語分ですか。",
+      "answer": "the file の二語を it にして Open it.",
+      "reason": "名詞だけを取り替えて the it とはしません。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.completion",
+      "stage": "completion",
+      "prompt": "話題は一冊の本。___ it. に「開いて」の動作を書き足します。",
+      "answer": "Open it.",
+      "reason": "命令文では動詞の原形で始めます。",
+      "objectiveRefs": [
+        "L00-U11.goal.writing"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.retrieval",
+      "stage": "retrieval",
+      "prompt": "開封の操作を二語で思い出し、つなげて言ってから書きます。",
+      "answer": "Open it.",
+      "reason": "/n/ から /ɪ/ へ連結しても、紙では空白を残します。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.listening",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.processing",
+      "stage": "processing",
+      "prompt": "説明で聞いた指示は Send it. と Open it. のどちらですか。両方を読み、操作の違いを指で示します。",
+      "answer": "後者。前者は送信、後者は開く操作です。",
+      "reason": "it は共通で、違うのは語頭から聞こえる動作の部分です。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.listening",
+      "stage": "listening",
+      "prompt": "先ほどの操作の後に別の指示が来ます。聞いて動作を選び、it の直前の子音を答えます。",
+      "answer": "送る。/d/ の後に it が続きます。",
+      "reason": "/s/ から始まる send。語末が次の母音へ続いても動作は一つです。",
+      "objectiveRefs": [
+        "L00-U11.goal.listening"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ],
+      "sentenceRef": "L00-U11.s3"
+    },
+    {
+      "id": "L00-U11.writing",
+      "stage": "writing",
+      "prompt": "どの本かまだ分からない相手に、本を開く指示と、続いてそれを送る指示を書きます。本は一冊です。",
+      "answer": "Open the book. Send it.",
+      "reason": "最初に名前を出し、次は代名詞で受けます。",
+      "objectiveRefs": [
+        "L00-U11.goal.writing"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.speaking",
+      "stage": "speaking",
+      "prompt": "開く物は何か聞かれたので、新しいファイルだと伝え、短い指示を繰り返します。",
+      "answer": "The new file. Open it.",
+      "reason": "物を特定してから /n/ と次の母音を続けます。",
+      "objectiveRefs": [
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.repetition",
+      "stage": "repetition",
+      "prompt": "二つの指示を復唱し、二番目の it が何を指すか言います。",
+      "answer": "Open the book. Send it. ／ 本。",
+      "reason": "最初に名前が出た対象を保ちます。",
+      "objectiveRefs": [
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ],
+      "sentenceRef": "L00-U11.s4"
+    },
+    {
+      "id": "L00-U11.revisit",
+      "stage": "revisit",
+      "prompt": "昨日の指示を思い出します。Openit. と書いてよいでしょうか。正しい形を書き、つなげて読みます。",
+      "answer": "Open it. と空けます。",
+      "reason": "音の連結と文字の区切りは別の手掛かりです。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.listening",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.transfer",
+      "stage": "transfer",
+      "prompt": "荷物の受け取り口で、特定の袋を指差して開けるよう伝えます。指が見えない電話ならどう変えますか。",
+      "answer": "対面では Open it. ／ 電話では Open the bag.",
+      "reason": "/n/ に続く it だけでは、見えない相手に袋という情報は伝わりません。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.listening",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "open.access",
+        "it.object",
+        "L00-U11.command",
+        "L00-U11.sound.link"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U11.column",
+      "title": "耳には空白が届かない",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "Open it. が一続きに聞こえても、二語だと分かる手掛かりは何だろう。",
+      "requiredUnitRefs": [
+        "L00-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "Open it. が一続きに聞こえても、二語だと分かる手掛かりは何だろう。",
+          "answerRefs": [
+            "L00-U11.b1",
+            "L00-U11.b2",
+            "L00-U11.b3",
+            "L00-U11.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U11.b1"
+      ],
+      "connectionRefs": [
+        "L00-U11.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U11.b0",
+          "type": "connection",
+          "body": "Open the file. と Open it. を交互に言ってみよう。短い方を紙に書けば、どこに空白を入れるか迷わないかもしれない。そこで今度は、空白に当たる長さだけ必ず音を止めるという約束で同じ二文を読む。普段の読みと比べてずいぶん途切れて感じられるなら、紙の上の境界と耳で拾う切れ目を同一視していた可能性がある。"
+        },
+        {
+          "id": "L00-U11.b1",
+          "type": "mechanism",
+          "body": "open の最後の /n/ を少し延ばすと、舌先に近い所は上の歯茎に付き、鼻から息が抜ける。そこから舌を離して次の母音へ移れば、声を止め直す必要はない。すると /n/ と it の母音が一続きに耳に入る。聞き手には、今の子音が前の語を終えたのか、次の語を始めたのかという問題が生じる。"
+        },
+        {
+          "id": "L00-U11.b2",
+          "type": "evidence",
+          "body": "British Council の TeachingEnglish は、続けて話すと語末の子音が次の語頭の母音とつながる傾向を、連結という現象の一つとして挙げている。本章の組み合わせなら、open を単独で言ったときにも残る /n/ を手掛かりにできる。さらに Open the file. と比べると、変わるのは対象を指す後半だ。音と、同じ場所に入る語句の両方から境界を探せる。"
+        },
+        {
+          "id": "L00-U11.b3",
+          "type": "alternative",
+          "body": "一方で /n/ は常に前の語に付ける、と覚えたらどうか。the new file では、真ん中の語を外して the file と言える。ここで消える /n/ は new の最初の音だ。母音に先立つ /n/ が聞こえたことだけでは所属先を一意に決められない。既に知る語を入れ替えて、何が一緒に消えるかを試す理由がここにある。"
+        },
+        {
+          "id": "L00-U11.b4",
+          "type": "limitations",
+          "body": "連結は強制されるものでも、英語が速いせいで起こる誤りでもない。言い直しで区切った発話も通じるし、合成音声の一例から人がどれほど頻繁につなぐかは推定できない。聞き取りに迷ったら、間があるかだけに頼らず、操作を別のものに替え、どの音が対象とともに残るかを調べてみよう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U11.evidence0",
+          "statement": "語末子音と次の語頭母音が語境界を越えてつながる傾向がある。",
+          "limitations": "本章の発話の音響測定や頻度を示すデータではない。",
+          "status": "established",
+          "blockRef": "L00-U11.b2",
+          "evidence": [
+            {
+              "sourceRef": "connectedSpeech",
+              "locator": "Example、Linking",
+              "relation": "本文の照合対象は「語末子音と次の語頭母音が語境界を越えてつながる傾向がある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "connectedSpeech"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "空白が聞こえなくても、動作とその対象を取り出せます。次回は同じ物を名指す指示と、it を使う指示を続けて書き、自然につなげて読みます。"
+}

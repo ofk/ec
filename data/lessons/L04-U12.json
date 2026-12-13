@@ -1,0 +1,778 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L04-U12",
+  "sourceRefs": [
+    "basicArg",
+    "ngsl",
+    "juniorGuide"
+  ],
+  "introduction": "町の図書配達について、住民役と運営者役で案を比較します。この章の町、人数、サービスの内容は練習用の架空の設定です。読んだ資料と聞いた説明の数字を混ぜず、どこまでが事実で、どこからが自分の提案かを示します。",
+  "summary": "資料の中心的な問題を一文で示し、数値二つで裏付けます。改善案と別案を比較し、未確定の影響は may で限定します。意見が異なれば、どの条件を重視したか質問しましょう。",
+  "words": [
+    {
+      "id": "L04-U12.change.modify",
+      "lemma": "change",
+      "pos": "動詞",
+      "ipa": "/tʃeɪndʒ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "change",
+        "changes",
+        "changed",
+        "changing"
+      ],
+      "meaning": "仕組みなどを変更する。",
+      "pattern": "change the service",
+      "exampleRef": "L04-U12.s2",
+      "register": "変える対象を明示します。",
+      "selection": "NGSL 1.2 見出し順位 113。語義別の順位は不明。「公共サービスの資料を比較し提案を質疑する」課題に使う。",
+      "audio": {
+        "id": "L04-U12-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a80bd80c3544f1e8e4db258583c6d700a7549ce658967cf91a95da828ea28ce1"
+      }
+    },
+    {
+      "id": "L04-U12.reason.cause",
+      "lemma": "reason",
+      "pos": "名詞",
+      "ipa": "/ˈrizən/",
+      "syllables": 2,
+      "stress": "第一音節に強勢。",
+      "forms": [
+        "reason",
+        "reasons"
+      ],
+      "meaning": "考えや行動の理由。",
+      "pattern": "one reason",
+      "exampleRef": "L04-U12.s3",
+      "register": "説明を求めるときにも使います。",
+      "selection": "NGSL 1.2 見出し順位 256。語義別の順位は不明。「公共サービスの資料を比較し提案を質疑する」課題に使う。",
+      "audio": {
+        "id": "L04-U12-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3fe50b684880f4a0bfa5ba68b0dd0f2003ff3c64813f3a82c278fa7d6a5fce52"
+      }
+    },
+    {
+      "id": "L04-U12.service.public",
+      "lemma": "service",
+      "pos": "名詞",
+      "ipa": "/ˈsɝvɪs/",
+      "syllables": 2,
+      "stress": "第一音節に強勢。",
+      "forms": [
+        "service",
+        "services"
+      ],
+      "meaning": "住民などに提供されるサービス。",
+      "pattern": "a book delivery service",
+      "exampleRef": "L04-U12.s1",
+      "register": "ここでは自治体の事業。",
+      "selection": "NGSL 1.2 見出し順位 223。語義別の順位は不明。「公共サービスの資料を比較し提案を質疑する」課題に使う。",
+      "audio": {
+        "id": "L04-U12-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d1f133ba347d2e22528b729ba24c0535bc7bdad09ad9856f3269ac7af43f798c"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U12.argument",
+      "form": "資料の事実 ＋ I think we should… because… ＋ We could… instead.",
+      "meaning": "資料中の現状、取るべきだと考える行動、その理由、別の方法をつなぎます。may は予想、should は提言、could は選択肢の提示に使えます。",
+      "conditions": "読むときも聞くときも利用希望と提供できる人数を分けます。提案を発表するときは、何人に届くか、費用はどうかの順に整理してから、相手に理由を尋ねます。",
+      "contrast": "More people want it. は希望者が多いという記述。We should add a trip. は増便の提案で、資料だけから唯一の答えには決まりません。",
+      "exampleRef": "L04-U12.s2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U12.sound.emphasis",
+      "rule": "希望者と定員を比較するなら人数に、曜日を選び直すなら曜日に強勢を集めます。同じ文でも答えたい問いに合わせて焦点を移します。",
+      "contrast": "すべてを同じ強さにせず、数字と単位は続けて読みます。機械音声の強弱と一致させる必要はありません。",
+      "exampleRef": "L04-U12.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U12.s1",
+      "en": "Our town offers a book delivery service on Monday.",
+      "ja": "私たちの町は月曜に本の配達サービスを提供します。",
+      "analysis": "提供者は町、提供日は月曜。利用者の評価には触れていません。",
+      "constructionRefs": [
+        "L04-U12.argument"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "town",
+          "gloss": "町"
+        },
+        {
+          "surface": "offers",
+          "gloss": "提供する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "delivery",
+          "gloss": "配達"
+        },
+        {
+          "surface": "service",
+          "senseRef": "L04-U12.service.public"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "Monday",
+          "gloss": "月曜日"
+        }
+      ],
+      "audio": {
+        "id": "L04-U12-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a27fd968ee72e2dc7380fd14cf696240dfb7b1a45583712ab8126e338d518ca0"
+      }
+    },
+    {
+      "id": "L04-U12.s2",
+      "en": "I think we should change the service because more people want it on Saturday.",
+      "ja": "土曜の方が希望者が多いので、サービスを変更すべきだと思います。",
+      "analysis": "should 以下が主張で、because 以下に比較の理由を置きます。",
+      "constructionRefs": [
+        "L04-U12.argument"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "think",
+          "gloss": "考える"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜した方がよい"
+        },
+        {
+          "surface": "change",
+          "senseRef": "L04-U12.change.modify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "service",
+          "senseRef": "L04-U12.service.public"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多く"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "want",
+          "gloss": "希望する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "Saturday",
+          "gloss": "土曜日"
+        }
+      ],
+      "audio": {
+        "id": "L04-U12-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "95154ae19ad554c89b25f88a6446c2ca08206cc57616ca9e52c233badb4aafc8"
+      }
+    },
+    {
+      "id": "L04-U12.s3",
+      "en": "One reason is that ten families need books on Saturday.",
+      "ja": "一つの理由は、十世帯が土曜日に本を必要としていることです。",
+      "analysis": "that 以下が理由の内容です。人数と世帯数を取り違えないようにします。",
+      "constructionRefs": [
+        "L04-U12.argument"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "reason",
+          "senseRef": "L04-U12.reason.cause"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "that",
+          "gloss": "その・〜ということ"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "families",
+          "gloss": "世帯"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "books",
+          "gloss": "本の複数"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "Saturday",
+          "gloss": "土曜日"
+        }
+      ],
+      "audio": {
+        "id": "L04-U12-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0b651a59f2e47033f476b10a4261c25515cbfdc542eaf068f4ba8e97e94331c3"
+      }
+    },
+    {
+      "id": "L04-U12.s4",
+      "en": "Twenty people want books on Saturday. We can deliver to only ten people that day. We could add a trip, but it may cost more. We could deliver on two days instead.",
+      "ja": "土曜の希望者は二十人です。その日に届けられるのは十人だけです。増便もできますが、費用が増えるかもしれません。代わりに二日に分けて届ける案もあります。",
+      "analysis": "希望と能力の差は十人。増便と曜日分散が案で、費用増は予測です。",
+      "constructionRefs": [
+        "L04-U12.argument"
+      ],
+      "tokens": [
+        {
+          "surface": "Twenty",
+          "gloss": "二十"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "want",
+          "gloss": "希望する"
+        },
+        {
+          "surface": "books",
+          "gloss": "本の複数"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "Saturday",
+          "gloss": "土曜日"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "届ける"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "only",
+          "gloss": "わずか"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "that",
+          "gloss": "その・〜ということ"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜する案もある"
+        },
+        {
+          "surface": "add",
+          "gloss": "追加する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "trip",
+          "gloss": "一回の運行"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "may",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用がかかる"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多く"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜する案もある"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "届ける"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "days",
+          "gloss": "日々"
+        },
+        {
+          "surface": "instead",
+          "gloss": "代わりに"
+        }
+      ],
+      "audio": {
+        "id": "L04-U12-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "aab3b1772f861dc396371956448ba5ed7b90c8875b5544913c71877e49a4bd77"
+      }
+    },
+    {
+      "id": "L04-U12.s5",
+      "en": "We could move the service from Monday to Saturday.",
+      "ja": "配達を月曜から土曜へ移す案もあります。",
+      "analysis": "from が元の曜日、to が移動先。二日とも配達するとは言っていません。",
+      "constructionRefs": [
+        "L04-U12.argument"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜する案もある"
+        },
+        {
+          "surface": "move",
+          "gloss": "移す"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "service",
+          "senseRef": "L04-U12.service.public"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "Monday",
+          "gloss": "月曜日"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "Saturday",
+          "gloss": "土曜日"
+        }
+      ],
+      "audio": {
+        "id": "L04-U12-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "edccf7a67c2fc53e4a056444c143f91b52ab37fd6f3761f7debde7149352f5a5"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We may need more drivers. は運転手不足の確定情報ですか。",
+      "answer": "必要になる可能性を伝えています。",
+      "reason": "may が話し手の見込みを表します。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading"
+      ],
+      "targets": [
+        "L04-U12.argument"
+      ]
+    },
+    {
+      "id": "L04-U12-explanation",
+      "stage": "explanation",
+      "prompt": "公共サービスの資料を比較し提案を質疑するときに、何を先に判断しますか。",
+      "answer": "読むときも聞くときも利用希望と提供できる人数を分けます。提案を発表するときは、何人に届くか、費用はどうかの順に整理してから、相手に理由を尋ねます。",
+      "reason": "More people want it. は希望者が多いという記述。We should add a trip. は増便の提案で、資料だけから唯一の答えには決まりません。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading",
+        "L04-U12-goal-listening",
+        "L04-U12-goal-writing",
+        "L04-U12-goal-speaking"
+      ],
+      "targets": [
+        "L04-U12.change.modify",
+        "L04-U12.reason.cause",
+        "L04-U12.service.public",
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    },
+    {
+      "id": "L04-U12-worked",
+      "stage": "worked",
+      "prompt": "I think we should change the service because more people want it on Saturday.　文を区切り、意味を追います。",
+      "answer": "土曜の方が希望者が多いので、サービスを変更すべきだと思います。",
+      "reason": "should 以下が主張で、because 以下に比較の理由を置きます。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading"
+      ],
+      "targets": [
+        "L04-U12.change.modify",
+        "L04-U12.service.public",
+        "L04-U12.argument"
+      ]
+    },
+    {
+      "id": "L04-U12-completion",
+      "stage": "completion",
+      "prompt": "「一つの理由は、十世帯が配達を必要とすることです」を One ___ is ___ ten families need the service. に補います。",
+      "answer": "reason ／ that",
+      "reason": "that の後に具体的な理由を主語と動詞で置きます。",
+      "objectiveRefs": [
+        "L04-U12-goal-writing"
+      ],
+      "targets": [
+        "L04-U12.reason.cause",
+        "L04-U12.service.public",
+        "L04-U12.argument"
+      ]
+    },
+    {
+      "id": "L04-U12-retrieval",
+      "stage": "retrieval",
+      "prompt": "「サービスを変えるべきだ。理由の一つは土曜の希望者が多いこと。月曜に増便する案もある」を資料を見ずに英語にし、曜日を対比して読みます。",
+      "answer": "We should change the service. One reason is that more people want it on Saturday. We could add a trip on Monday instead.",
+      "reason": "月曜案だけでは土曜の希望を満たせないので、曜日を変えられる人がいるか確認が必要です。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading",
+        "L04-U12-goal-writing",
+        "L04-U12-goal-speaking"
+      ],
+      "targets": [
+        "L04-U12.change.modify",
+        "L04-U12.reason.cause",
+        "L04-U12.service.public",
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    },
+    {
+      "id": "L04-U12-processing",
+      "stage": "processing",
+      "prompt": "町の案内です。Our van delivers books to ten homes on Monday. Only five homes need it then. Fifteen homes want it on Saturday. We can move the trip or add a new one. A new trip may cost more. 配達車（van）の使い方の課題、二案と懸念を要約します。",
+      "answer": "月曜は十軒分の枠に五軒の需要。一方土曜は十五軒が希望します。運行日の移動か増便が候補で、増便は費用増の可能性があります。",
+      "reason": "then は月曜を指します。移動だけでは月曜希望者が困るかもしれず、全員に届く保証はありません。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading"
+      ],
+      "targets": [
+        "L04-U12.argument"
+      ]
+    },
+    {
+      "id": "L04-U12-listening",
+      "stage": "listening",
+      "prompt": "別の町の図書配達について英字を見ずに聞き、何人分足りないか、二つの案と未確定の懸念をまとめます。",
+      "answer": "Twenty people want books on Saturday. We can deliver to only ten people that day. We could add a trip, but it may cost more. We could deliver on two days instead.　土曜の希望者は二十人です。その日に届けられるのは十人だけです。増便もできますが、費用が増えるかもしれません。代わりに二日に分けて届ける案もあります。",
+      "reason": "希望と能力の差は十人。増便と曜日分散が案で、費用増は予測です。 すべてを同じ強さにせず、数字と単位は続けて読みます。機械音声の強弱と一致させる必要はありません。",
+      "sentenceRef": "L04-U12.s4",
+      "objectiveRefs": [
+        "L04-U12-goal-listening"
+      ],
+      "targets": [
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    },
+    {
+      "id": "L04-U12-writing",
+      "stage": "writing",
+      "prompt": "上の案内を受け、希望数の対比、選ぶ案と理由、もう一つの方法、確認すべき点を含む短い意見を町宛てに書きます。",
+      "answer": "Five homes need the service on Monday, but fifteen want it on Saturday. I think we should add a trip because both groups need books. We could move the trip instead. Can we pay for an extra trip?",
+      "reason": "両方の曜日を残す理由を示しています。予算を優先して移動を選び、月曜の利用者への対応を書く案も認めます。",
+      "objectiveRefs": [
+        "L04-U12-goal-writing"
+      ],
+      "targets": [
+        "L04-U12.service.public",
+        "L04-U12.argument"
+      ]
+    },
+    {
+      "id": "L04-U12-speaking",
+      "stage": "speaking",
+      "prompt": "別の町で聞いた「土曜に二十人希望、十人分だけ配達可」を基に、住民として提案と理由を発表します。運営者が Let's use two days. と言ったら理由を尋ね、It may cost less. と返されたら資料に戻って応じます。",
+      "answer": "Twenty people want books on Saturday. We can serve only ten. I think we should add a trip because ten people need help. — Why do you want to use two days? — That may cost less, but can ten people change days?",
+      "reason": "希望数と対応数の差に根拠を置きます。曜日を変えられるかは未知なので質問で確かめます。",
+      "objectiveRefs": [
+        "L04-U12-goal-speaking"
+      ],
+      "targets": [
+        "L04-U12.change.modify",
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    },
+    {
+      "id": "L04-U12-repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、要点と対比への焦点に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "We could move the service from Monday to Saturday.　配達を月曜から土曜へ移す案もあります。",
+      "reason": "希望者と定員を比較するなら人数に、曜日を選び直すなら曜日に強勢を集めます。同じ文でも答えたい問いに合わせて焦点を移します。",
+      "sentenceRef": "L04-U12.s5",
+      "objectiveRefs": [
+        "L04-U12-goal-listening",
+        "L04-U12-goal-speaking"
+      ],
+      "targets": [
+        "L04-U12.service.public",
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    },
+    {
+      "id": "L04-U12-revisit",
+      "stage": "revisit",
+      "prompt": "案内を隠し月曜と土曜の希望数を言い、曜日を動かす案とその理由を発表して、月曜利用者への質問を足します。",
+      "answer": "Five homes want the service on Monday and fifteen on Saturday. We could change the day. One reason is that more homes want it on Saturday. Would Saturday work for you?",
+      "reason": "曜日と数の組を保ちます。賛成者の数だけでは少ない側の都合は分かりません。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading",
+        "L04-U12-goal-writing",
+        "L04-U12-goal-speaking"
+      ],
+      "targets": [
+        "L04-U12.change.modify",
+        "L04-U12.reason.cause",
+        "L04-U12.service.public",
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    },
+    {
+      "id": "L04-U12-transfer",
+      "stage": "transfer",
+      "prompt": "公共相談窓口の案内です。The service has ten places in the morning and ten in the afternoon. Five people want the morning and fifteen want the afternoon. We could change the hours or add staff. 定員（places）の再配分か増員（add staff）か。二文で問題と提案を書き、理由と反論への答えを口頭で加えます。",
+      "answer": "Five people want the morning, but fifteen want the afternoon. I think we should change the hours. One reason is that we have enough places for the day. — What about the staff? — We should ask if five places can move to the afternoon.",
+      "reason": "相談枠は合計二十枠で足りますが、時間帯が合いません。担当者を動かせるかは確認事項です。二つの人数を対比して伝えます。",
+      "objectiveRefs": [
+        "L04-U12-goal-reading",
+        "L04-U12-goal-writing",
+        "L04-U12-goal-speaking"
+      ],
+      "targets": [
+        "L04-U12.change.modify",
+        "L04-U12.reason.cause",
+        "L04-U12.service.public",
+        "L04-U12.argument",
+        "L04-U12.sound.emphasis"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U12.column",
+      "title": "同じ数を見て提案が分かれる理由",
+      "category": "談話の構成と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "土曜日の希望者が多ければ、配達を土曜に移すべきだと結論できますか。",
+      "requiredUnitRefs": [
+        "L04-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U12-goal-reading"
+      ],
+      "questions": [
+        {
+          "question": "土曜日の希望者が多ければ、配達を土曜に移すべきだと結論できますか。",
+          "answerRefs": [
+            "L04-U12.connection",
+            "L04-U12.mechanism",
+            "L04-U12.evidence",
+            "L04-U12.alternative",
+            "L04-U12.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U12.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U12.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U12.connection",
+          "type": "connection",
+          "body": "「月曜に五軒、土曜に十五軒」。案内の数字を正しく読めた二人が、一人は曜日の変更、もう一人は増便を選びました。どちらも理由は土曜の希望者が多いからだと言います。because の後ろが同じでも結論が分かれるなら、どこに違いがあるのでしょう。"
+        },
+        {
+          "id": "L04-U12.mechanism",
+          "type": "mechanism",
+          "body": "試しに運行は一日だけ、どちらの曜日でも一便十軒まで、希望日以外は受け取れないと仮定します。一便で届ける軒数を最大にしたいなら、月曜は五軒、土曜は十軒。土曜が有利です。ここでは数字に「限られた一便で多くの家に届けたい」という判断基準と、土曜にも同じだけ運べるという見積もりを加えています。元の案内だけでは土曜の配達能力はまだ分かりません。"
+        },
+        {
+          "id": "L04-U12.evidence",
+          "type": "evidence",
+          "body": "Purdue OWL の Toulmin Argument は、議論の基本として主張、支えになる事実や証拠、両者を結ぶ前提を区別します。最後の前提は明示されないこともあります。今回の試算は町の実績でも同資料の調査結果でもありません。前提を変えると提案の説得力がどう動くかを見るための例です。"
+        },
+        {
+          "id": "L04-U12.alternative",
+          "type": "alternative",
+          "body": "一便という条件を外し、「今の利用者が一軒も利用できなくなる事態は避けたい」と考えます。土曜日だけに移せば新たに十軒に届けられても、月曜の五軒は利用できません。増便できる予算があるなら、月曜を残す案にも理由があります。逆に土曜の運転手が一人も確保できなければ、希望数がどれほど大きくても、どちらの案もそのままでは実行できません。"
+        },
+        {
+          "id": "L04-U12.limitations",
+          "type": "limitations",
+          "body": "この違いを英語で表すとき、十軒に届けられる条件には If we can serve ten homes（十軒に届けられるなら）、費用の見通しには It may cost more.（費用が増えるかもしれない）が使えます。それでも何を優先すべきかは文法だけでは決まりません。相手と同じ数字を読み上げ続けるより、何を守りたいか、どの条件なら実行できるかを分けて尋ねてみましょう。条件を問うなら Can we pay for two trips?（二便分の費用を出せますか）と具体化できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U12.claim",
+          "statement": "トゥールミンの議論のモデルには主張と根拠に加え、それらを結ぶ明示または暗黙の前提がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicArg",
+              "locator": "Toulmin Argument の三要素と関連図",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "議論の組み立てを点検する道具であり、架空の事例の効果や住民の価値判断を実証する資料ではない。",
+          "blockRef": "L04-U12.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicArg"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

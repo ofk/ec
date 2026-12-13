@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L04-U10",
+  "sourceRefs": [
+    "basicSay",
+    "basicQuote",
+    "basicOne",
+    "ngsl",
+    "juniorGuide"
+  ],
+  "introduction": "貸出窓口に残す記録を作ります。二人とも「私」と言いました。誰の言葉をどこからどこまで引いたのか分かれば、持ち主と借りたい人を後からたどれます。",
+  "summary": "発言を一対の引用符で囲み、発言者を添えます。話者が変わるたびに I を割り当て直し、it が指す個体と one で受ける種類を区別します。",
+  "words": [
+    {
+      "id": "L04-U10.say.speak",
+      "lemma": "say",
+      "pos": "動詞",
+      "ipa": "/seɪ/",
+      "syllables": 1,
+      "stress": "一音節。過去形は /sɛd/。",
+      "forms": [
+        "say",
+        "says",
+        "said",
+        "saying"
+      ],
+      "meaning": "言う。",
+      "pattern": "Mia said",
+      "exampleRef": "L04-U10.s1",
+      "register": "発言を中立的に伝えます。",
+      "selection": "NGSL 1.2 見出し順位 30。語義別の順位は不明。「誰の発言かを保って伝える」課題に使う。",
+      "audio": {
+        "id": "L04-U10-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "163f337e11c48073c6e8fce29dfc675997b8d4995600ce28769d1a5cce687bf0"
+      }
+    },
+    {
+      "id": "L04-U10.reply.respond",
+      "lemma": "reply",
+      "pos": "動詞",
+      "ipa": "/rɪˈplaɪ/",
+      "syllables": 2,
+      "stress": "後ろに強勢。",
+      "forms": [
+        "reply",
+        "replies",
+        "replied",
+        "replying"
+      ],
+      "meaning": "返答する。",
+      "pattern": "Ben replied",
+      "exampleRef": "L04-U10.s2",
+      "register": "先の発言への反応を示します。",
+      "selection": "NGSL 1.2 見出し順位 1108。語義別の順位は不明。「誰の発言かを保って伝える」課題に使う。",
+      "audio": {
+        "id": "L04-U10-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e315d6846eae7f31d464e79ab7b140bdac646e3ea48cd4fb750bcadfc7d32c5e"
+      }
+    },
+    {
+      "id": "L04-U10.quote.words",
+      "lemma": "quote",
+      "pos": "名詞",
+      "ipa": "/kwoʊt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "quote",
+        "quotes"
+      ],
+      "meaning": "引用した言葉。",
+      "pattern": "an exact quote",
+      "exampleRef": "L04-U10.s3",
+      "register": "会話やメモでも使う名詞。",
+      "selection": "NGSL 1.2 見出し順位 1433。語義別の順位は不明。「誰の発言かを保って伝える」課題に使う。",
+      "audio": {
+        "id": "L04-U10-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "74b6d220a8826e82a1e70346731edeb3ca9df2a33bf3f786b522aaf6ec422292"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U10.quote",
+      "form": "話者 ＋ said・replied, “発言.” ／ “発言,” ＋ 話者 ＋ said・replied.",
+      "meaning": "引用符の内側には実際の発言を置きます。独立した一文なら大文字から始めます。この章では米国式に合わせ、コンマやピリオドを閉じ引用符の内側に置きます。",
+      "conditions": "発言者を前に置く場合は said の後にコンマ。後に置く場合、平叙文末をコンマに替えます。発言自体が質問なら疑問符を内側に残します。",
+      "contrast": "I have it. なら話題のその物を、I have one. なら同種の物を一つ持っています。後者だけでは同じ物か断定できません。",
+      "exampleRef": "L04-U10.s2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U10.sound.quoteTone",
+      "rule": "話者の名と発言の間で音の高さを立て直してみます。二人目の質問は、最後の語で少し上げて読みます。",
+      "contrast": "音程だけで発言者は決まりません。said や replied と結び付く名前を必ず確認します。",
+      "exampleRef": "L04-U10.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U10.s1",
+      "en": "Mia said, “This blue bag is mine.”",
+      "ja": "ミアは「この青いバッグは私のです」と言った。",
+      "analysis": "mine の持ち主は記録者ではなく発言者ミアです。",
+      "constructionRefs": [
+        "L04-U10.quote"
+      ],
+      "tokens": [
+        {
+          "surface": "Mia",
+          "gloss": "人名"
+        },
+        {
+          "surface": "said",
+          "senseRef": "L04-U10.say.speak"
+        },
+        {
+          "surface": "This",
+          "gloss": "これ"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い"
+        },
+        {
+          "surface": "bag",
+          "gloss": "バッグ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "mine",
+          "gloss": "私のもの"
+        }
+      ],
+      "audio": {
+        "id": "L04-U10-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0c96e684f5fe774a148e49430e035603e59f041e1bb298bf07ded4b4707af7af"
+      }
+    },
+    {
+      "id": "L04-U10.s2",
+      "en": "“I have a red one,” Ben replied.",
+      "ja": "「僕は赤いのを持っているよ」とベンが答えた。",
+      "analysis": "前の発言の bag を one で受けます。色が違う二つの品です。",
+      "constructionRefs": [
+        "L04-U10.quote"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "one",
+          "gloss": "同種の物を一つ"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名"
+        },
+        {
+          "surface": "replied",
+          "senseRef": "L04-U10.reply.respond"
+        }
+      ],
+      "audio": {
+        "id": "L04-U10-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "546e5fb883e032dc52868b00f8779844bcb1acaf4c9c4dd98b261998967f0c0c"
+      }
+    },
+    {
+      "id": "L04-U10.s3",
+      "en": "This is an exact quote from the note. “I need a pen.”",
+      "ja": "これはメモからの正確な引用です。「ペンが必要です」",
+      "analysis": "発言そのものを二つ目の文で示します。書いた人の名前は不明です。",
+      "constructionRefs": [
+        "L04-U10.quote"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "gloss": "これ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "exact",
+          "gloss": "正確な"
+        },
+        {
+          "surface": "quote",
+          "senseRef": "L04-U10.quote.words"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜からの"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "note",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        }
+      ],
+      "audio": {
+        "id": "L04-U10-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8213fd8a80b04508104d2b22ec5803cc2449a6b1e780504695093c897e00344d"
+      }
+    },
+    {
+      "id": "L04-U10.s4",
+      "en": "Kim said, “I left my bag at the desk.” Lee replied, “I found it.”",
+      "ja": "キムは「窓口にバッグを置き忘れた」と言い、リーは「私が見つけた」と返した。",
+      "analysis": "二番目の I はリー。it は窓口でも別のバッグでもなく、キムが置き忘れたバッグです。",
+      "constructionRefs": [
+        "L04-U10.quote"
+      ],
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "said",
+          "senseRef": "L04-U10.say.speak"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "left",
+          "gloss": "置き忘れた"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "bag",
+          "gloss": "バッグ"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜の場所に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "desk",
+          "gloss": "机"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "replied",
+          "senseRef": "L04-U10.reply.respond"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        }
+      ],
+      "audio": {
+        "id": "L04-U10-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "aa1e84380e8ddece7e5a3ecd8ecedc1fe2aae51c6fa1db5d2876ff57fcfd137b"
+      }
+    },
+    {
+      "id": "L04-U10.s5",
+      "en": "Sam said, “I have a pen.” Mia replied, “May I borrow it?”",
+      "ja": "サムが「ペンを持っているよ」と言い、ミアが「借りてもいい？」と答えた。",
+      "analysis": "二人目の I は借りる側で、it はサムの示したペンです。",
+      "constructionRefs": [
+        "L04-U10.quote"
+      ],
+      "tokens": [
+        {
+          "surface": "Sam",
+          "gloss": "人名"
+        },
+        {
+          "surface": "said",
+          "senseRef": "L04-U10.say.speak"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名"
+        },
+        {
+          "surface": "replied",
+          "senseRef": "L04-U10.reply.respond"
+        },
+        {
+          "surface": "May",
+          "gloss": "〜してもよいか"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "borrow",
+          "gloss": "借りる"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        }
+      ],
+      "audio": {
+        "id": "L04-U10-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f6bbd673fe9b7175e4cf1894e8f3da4085fcebdfe79fce2769e62a791c910c61"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Emi said, “I have it.” の I は記録者ですか。",
+      "answer": "エミ本人を指します。",
+      "reason": "引用の内側では元の話者が基準です。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.quote"
+      ]
+    },
+    {
+      "id": "L04-U10-explanation",
+      "stage": "explanation",
+      "prompt": "誰の発言かを保って伝えるときに、何を先に判断しますか。",
+      "answer": "発言者を前に置く場合は said の後にコンマ。後に置く場合、平叙文末をコンマに替えます。発言自体が質問なら疑問符を内側に残します。",
+      "reason": "I have it. なら話題のその物を、I have one. なら同種の物を一つ持っています。後者だけでは同じ物か断定できません。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading",
+        "L04-U10-goal-listening",
+        "L04-U10-goal-writing",
+        "L04-U10-goal-speaking"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote.words",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    },
+    {
+      "id": "L04-U10-worked",
+      "stage": "worked",
+      "prompt": "“I have a red one,” Ben replied.　文を区切り、意味を追います。",
+      "answer": "「僕は赤いのを持っているよ」とベンが答えた。",
+      "reason": "前の発言の bag を one で受けます。色が違う二つの品です。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading"
+      ],
+      "targets": [
+        "L04-U10.reply.respond",
+        "L04-U10.quote"
+      ]
+    },
+    {
+      "id": "L04-U10-completion",
+      "stage": "completion",
+      "prompt": "I need a key, Ben said. を発言者が後のまま直します。",
+      "answer": "“I need a key,” Ben said.",
+      "reason": "発言を囲み、コンマを内側に置きます。",
+      "objectiveRefs": [
+        "L04-U10-goal-writing"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.quote"
+      ]
+    },
+    {
+      "id": "L04-U10-retrieval",
+      "stage": "retrieval",
+      "prompt": "「これは正確な引用です」に続け、エミが I have a bag. と言い、ケンが I have one too. と答えた記録を書いて読み上げます。",
+      "answer": "This is an exact quote. Emi said, “I have a bag.” Ken replied, “I have one too.”",
+      "reason": "one はバッグ。話者の交替で音を立て直します。正確と書けるのは発言の記録がある場合です。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading",
+        "L04-U10-goal-writing",
+        "L04-U10-goal-speaking"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote.words",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    },
+    {
+      "id": "L04-U10-processing",
+      "stage": "processing",
+      "prompt": "“I need a pen,” Kai said. “I have one,” Lou replied. “Can I use it?” Kai asked. の三つの I と最後の it を対応付けます。",
+      "answer": "順にカイ、ルー、カイ。it はルーが持つペン。",
+      "reason": "必要な種類を one で受け、ペンが特定されたら it で追えます。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote"
+      ]
+    },
+    {
+      "id": "L04-U10-listening",
+      "stage": "listening",
+      "prompt": "画面を見ずに聞き、誰が何をどこに置き忘れ、誰がそれを見つけたかを報告します。",
+      "answer": "Kim said, “I left my bag at the desk.” Lee replied, “I found it.”　キムは「窓口にバッグを置き忘れた」と言い、リーは「私が見つけた」と返した。",
+      "reason": "二番目の I はリー。it は窓口でも別のバッグでもなく、キムが置き忘れたバッグです。 音程だけで発言者は決まりません。said や replied と結び付く名前を必ず確認します。",
+      "sentenceRef": "L04-U10.s4",
+      "objectiveRefs": [
+        "L04-U10-goal-listening"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    },
+    {
+      "id": "L04-U10-writing",
+      "stage": "writing",
+      "prompt": "記録に引用符がありません。Mia said, I found a card. Is it mine? Ben replied. を直し、誰が何を尋ねたか書き添えます。",
+      "answer": "Mia said, “I found a card.” “Is it mine?” Ben replied. ベンは自分のカードか尋ねました。",
+      "reason": "疑問符はベンの質問の一部です。mine が指す人物もそこで変わります。",
+      "objectiveRefs": [
+        "L04-U10-goal-writing"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote"
+      ]
+    },
+    {
+      "id": "L04-U10-speaking",
+      "stage": "speaking",
+      "prompt": "エミが赤いかばんを持っていると言い、サムが借りたいと応じたやり取りを話者名付きで口頭再現し、Who wants the bag? に答えます。",
+      "answer": "Emi said, “I have a red bag.” Sam replied, “Can I borrow it?” — Sam does.",
+      "reason": "相手が話者を見失わないよう、名前の後で声の調子を切り替えます。",
+      "objectiveRefs": [
+        "L04-U10-goal-speaking"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    },
+    {
+      "id": "L04-U10-repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、引用境界の音調に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Sam said, “I have a pen.” Mia replied, “May I borrow it?”　サムが「ペンを持っているよ」と言い、ミアが「借りてもいい？」と答えた。",
+      "reason": "話者の名と発言の間で音の高さを立て直してみます。二人目の質問は、最後の語で少し上げて読みます。",
+      "sentenceRef": "L04-U10.s5",
+      "objectiveRefs": [
+        "L04-U10-goal-listening",
+        "L04-U10-goal-speaking"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    },
+    {
+      "id": "L04-U10-revisit",
+      "stage": "revisit",
+      "prompt": "quote の意味を思い出してから、先ほどのペンの会話を一方は話者名を前、他方は後ろにして書き、読みます。",
+      "answer": "quote は引用した言葉。Sam said, “I have a pen.” “May I borrow it?” Mia replied.",
+      "reason": "疑問符を保ち、replied まで読んで返事をした人を示します。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading",
+        "L04-U10-goal-writing",
+        "L04-U10-goal-speaking"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote.words",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    },
+    {
+      "id": "L04-U10-transfer",
+      "stage": "transfer",
+      "prompt": "鍵を巡る会話を記録します。キムの I need a key. にリーが I have one. と答えたときの引用を書き、続けてキムに「それを借りてもいい？」と言わせます。",
+      "answer": "Kim said, “I need a key.” Lee replied, “I have one.” Kim asked, “May I borrow it?”",
+      "reason": "三発言の記録が引用（quote）の範囲です。最後はリーの鍵を指すので it を選び、質問の音調で締めます。",
+      "objectiveRefs": [
+        "L04-U10-goal-reading",
+        "L04-U10-goal-writing",
+        "L04-U10-goal-speaking"
+      ],
+      "targets": [
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.quote.words",
+        "L04-U10.quote",
+        "L04-U10.sound.quoteTone"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U10.column",
+      "title": "I は交替し、it は残る",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "話者が交替したら、代名詞の指す相手もすべて交替するのでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U10-goal-reading"
+      ],
+      "questions": [
+        {
+          "question": "話者が交替したら、代名詞の指す相手もすべて交替するのでしょうか。",
+          "answerRefs": [
+            "L04-U10.connection",
+            "L04-U10.mechanism",
+            "L04-U10.evidence",
+            "L04-U10.alternative",
+            "L04-U10.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U10.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U10.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U10.connection",
+          "type": "connection",
+          "body": "キムの “I left my bag at the desk.”（私は窓口にバッグを置き忘れた）を聞き、リーが “I found it.”（私がそれを見つけた）と答えます。ここで I は別の人を指すのに it は前の人が話したバッグを指したままです。話者の交替に合わせてすべての代名詞の対応表を消してしまうと、何を見つけたのか分からなくなります。"
+        },
+        {
+          "id": "L04-U10.mechanism",
+          "type": "mechanism",
+          "body": "二つの問いを別に持ってみましょう。一つは「いま引用している声は誰か」です。記録者が何人いようと、一つの引用内の I はその声の主を指します。もう一つは「この二人が追っている話題は何か」です。二人目は一人目の話を聞いた上で応答するので、二人がすでに共有している対象を it で受けられます。引用符は一人分の言葉の境界を示しますが、会話参加者の記憶までそこで区切るわけではありません。"
+        },
+        {
+          "id": "L04-U10.evidence",
+          "type": "evidence",
+          "body": "Purdue OWL の引用ガイドは原文の言葉をそのまま取り込むことと引用符の対を説明します。British Council の Reported speech にも、発話の記録と内容の要約を並べた例があります。同機関の one と ones の項では、色の違いなどで同種の中から対象を選ぶ例が確認できます。二つの問いの使い分けは、この区別を窓口で試すための整理です。"
+        },
+        {
+          "id": "L04-U10.alternative",
+          "type": "alternative",
+          "body": "試しにリーの返答を I found one.（一つ見つけた）に替えます。見つけたのはバッグの一つだと言えても、キムが取りに来た品と同じだとはまだ言えません。逆に「one は必ず別物」と決めても困ります。二つから the blue one（青い方）を選んだ結果、それがまさに紛失品だった可能性があるからです。"
+        },
+        {
+          "id": "L04-U10.limitations",
+          "type": "limitations",
+          "body": "この読み方にも限界があります。キムが鍵とかばんを両方なくしたなら、I found it. の it だけでは不十分かもしれません。引用が一字一句正確でも、対象の特定には失敗できます。どちらを指したのか分からない記録なら、推測で語を補う前に、見つけたのはどちらかを本人に尋ね直しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U10.claim",
+          "statement": "直接引用は元の言葉を保つ記録で、要約とは区別できる。one は修飾語を伴って同じ種類のものを選び出すのにも使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicSay",
+              "locator": "Reporting and summarising の直接話法と要約",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicQuote",
+              "locator": "Using Quotation Marks、Direct Quotations、米国式",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicOne",
+              "locator": "one と ones の単数・複数、修飾語と組み合わせる例",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "発言者や指示対象が一意に決まるかは前後の情報に依存する。",
+          "blockRef": "L04-U10.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicSay",
+        "basicQuote",
+        "basicOne"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

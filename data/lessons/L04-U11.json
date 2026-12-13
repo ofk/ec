@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L04-U11",
+  "sourceRefs": [
+    "basicSteps",
+    "ngsl",
+    "juniorGuide"
+  ],
+  "introduction": "イベントの名簿を刷り直した人の説明から、次回の担当者が使える手順を作ります。起きた順を再現してから、失敗を防ぐために何を先に移すべきか考えます。",
+  "summary": "first、then、finally で経緯を並べます。原因を because で示し、次回の順番を明示して、判断の理由を質問し合いましょう。",
+  "words": [
+    {
+      "id": "L04-U11.first.sequence",
+      "lemma": "first",
+      "pos": "副詞",
+      "ipa": "/fɝst/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "first"
+      ],
+      "meaning": "最初に。",
+      "pattern": "First, I printed",
+      "exampleRef": "L04-U11.s1",
+      "register": "行動を列挙する冒頭。文末にも置けます。",
+      "selection": "NGSL 1.2 見出し順位 78。語義別の順位は不明。「失敗の経緯から手順を書き直す」課題に使う。",
+      "audio": {
+        "id": "L04-U11-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "21a425ab40212a168d1a408e5796f585e6e4e64aa8ef68fcdcda207af417a523"
+      }
+    },
+    {
+      "id": "L04-U11.then.next",
+      "lemma": "then",
+      "pos": "副詞",
+      "ipa": "/ðɛn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "then"
+      ],
+      "meaning": "それから、その次に。",
+      "pattern": "Then I saw",
+      "exampleRef": "L04-U11.s2",
+      "register": "出来事の間隔の長さは決めません。",
+      "selection": "NGSL 1.2 見出し順位 71。語義別の順位は不明。「失敗の経緯から手順を書き直す」課題に使う。",
+      "audio": {
+        "id": "L04-U11-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "295c513602d4a4adaeee0c5904376361fd7da3e19055b3f82954a3f7f597374c"
+      }
+    },
+    {
+      "id": "L04-U11.finally.last",
+      "lemma": "finally",
+      "pos": "副詞",
+      "ipa": "/ˈfaɪnəli/",
+      "syllables": 3,
+      "stress": "最初に強勢。",
+      "forms": [
+        "finally"
+      ],
+      "meaning": "最後に、ついに。",
+      "pattern": "Finally, I printed",
+      "exampleRef": "L04-U11.s3",
+      "register": "過程を経た末の出来事にも使います。",
+      "selection": "NGSL 1.2 見出し順位 499。語義別の順位は不明。「失敗の経緯から手順を書き直す」課題に使う。",
+      "audio": {
+        "id": "L04-U11-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "29eaf0fd6efc6dcb0b40955ecef6ae2c7ead6cfbd643434dd4ce43445bf11ac1"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U11.procedure",
+      "form": "First, 出来事. Then 出来事. Finally, 結末. Next time, 改善案.",
+      "meaning": "出来事を過去形で順に報告します。理由が分かれば because で補い、次回の行動は will で予告できます。",
+      "conditions": "最初の行動、問題に気付いたきっかけ、最終的な対応を区切って話します。聞き手は Why で理由を尋ね、話す側も相手の経験や考えを聞きます。",
+      "contrast": "then はその後という順序。原因まで伝えるなら、なぜその対応が必要だったかを一文で説明します。",
+      "exampleRef": "L04-U11.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U11.sound.steps",
+      "rule": "first と finally の頭に山を置き、短く間を取って出来事に進みます。then の後は次の動作までつなげてみましょう。",
+      "contrast": "順序語だけを強く読むと肝心の出来事が埋もれます。wrong と right のような変化を示す語にも重みを置きます。",
+      "exampleRef": "L04-U11.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U11.s1",
+      "en": "First, I printed the list.",
+      "ja": "まず名簿を印刷しました。",
+      "analysis": "印刷した時点では問題を指摘していません。",
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ],
+      "tokens": [
+        {
+          "surface": "First",
+          "senseRef": "L04-U11.first.sequence"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷した"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "gloss": "名簿"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a832d86af36854ae2a6f4542bda930ceeaf30e872f0afc2e07e27d1a679fefe0"
+      }
+    },
+    {
+      "id": "L04-U11.s2",
+      "en": "Then I saw the wrong date.",
+      "ja": "その後、日付の間違いに気付きました。",
+      "analysis": "誤りに気付いた時点を表します。誤った日付を書き込んだ時点とは違います。",
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ],
+      "tokens": [
+        {
+          "surface": "Then",
+          "senseRef": "L04-U11.then.next"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "saw",
+          "gloss": "気付いた"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "誤った"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c0cd0715f263cd3760a93429bb5e5702b511d803c29ab2275f0deab9f15e9ade"
+      }
+    },
+    {
+      "id": "L04-U11.s3",
+      "en": "Finally, I printed a new copy because the list was old.",
+      "ja": "最後に、名簿が古かったので新しいものを一部印刷しました。",
+      "analysis": "finally が結末の位置、because 以下が刷り直した理由です。",
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ],
+      "tokens": [
+        {
+          "surface": "Finally",
+          "senseRef": "L04-U11.finally.last"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "copy",
+          "gloss": "一部"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "gloss": "名簿"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b3b0a25a452bd3ef14bfb71224929e9c033382d1941ab2414639b5e7fe8227e1"
+      }
+    },
+    {
+      "id": "L04-U11.s4",
+      "en": "First, I went to the bank. Then I waited in the wrong line. I asked for help. Finally, I joined the right line.",
+      "ja": "まず銀行に行きました。次に、間違った列で待ちました。助けを求め、最後に正しい列に並びました。",
+      "analysis": "銀行での列の間違いとその解決が概要です。誰に助けを求めたかは不明です。",
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ],
+      "tokens": [
+        {
+          "surface": "First",
+          "senseRef": "L04-U11.first.sequence"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "went",
+          "gloss": "行った"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bank",
+          "gloss": "銀行"
+        },
+        {
+          "surface": "Then",
+          "senseRef": "L04-U11.then.next"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "waited",
+          "gloss": "待った"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "誤った"
+        },
+        {
+          "surface": "line",
+          "gloss": "列"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "asked",
+          "gloss": "尋ねた"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "help",
+          "gloss": "助ける"
+        },
+        {
+          "surface": "Finally",
+          "senseRef": "L04-U11.finally.last"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "joined",
+          "gloss": "加わった"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "right",
+          "gloss": "正しい"
+        },
+        {
+          "surface": "line",
+          "gloss": "列"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8998218c04788286f9f5b987458d90d0244cb3f86d4a17bf0d6d67db5f309ee8"
+      }
+    },
+    {
+      "id": "L04-U11.s5",
+      "en": "First, I got on the wrong bus. Then I got off. Finally, I took another bus home.",
+      "ja": "まず違うバスに乗ってしまいました。それから降りて、最後に別のバスで帰宅しました。",
+      "analysis": "三つの動作の境界をたどります。another は最初とは別の一台です。",
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ],
+      "tokens": [
+        {
+          "surface": "First",
+          "senseRef": "L04-U11.first.sequence"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "got",
+          "gloss": "乗った"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "誤った"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "Then",
+          "senseRef": "L04-U11.then.next"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "got",
+          "gloss": "乗った"
+        },
+        {
+          "surface": "off",
+          "gloss": "降りて"
+        },
+        {
+          "surface": "Finally",
+          "senseRef": "L04-U11.finally.last"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "took",
+          "gloss": "利用した"
+        },
+        {
+          "surface": "another",
+          "gloss": "別の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "home",
+          "gloss": "家に"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d408bd49b43cff1a98d1d49a6513808e2da7fd7af6d30e461849f6da69c8adac"
+      }
+    },
+    {
+      "id": "L04-U11.s6",
+      "en": "Next time, I will check the date before I print the list.",
+      "ja": "次回は名簿を印刷する前に日付を確認します。",
+      "analysis": "before の後の印刷より先に、日付を確認する手順です。",
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ],
+      "tokens": [
+        {
+          "surface": "Next",
+          "gloss": "次の"
+        },
+        {
+          "surface": "time",
+          "gloss": "回"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜するつもり"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷する"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "gloss": "名簿"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "25b84d4ed471e6d7453e0ac38751f8a53c6400e44d9c0441ba7eeb308dcde7d8"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U11-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I printed it. Then I checked it. で先にしたのは点検ですか。",
+      "answer": "いいえ、先に印刷しました。",
+      "reason": "then はこの記録で二番目にした動作の前にあります。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading"
+      ],
+      "targets": [
+        "L04-U11.then.next",
+        "L04-U11.procedure"
+      ]
+    },
+    {
+      "id": "L04-U11-explanation",
+      "stage": "explanation",
+      "prompt": "失敗の経緯から手順を書き直すときに、何を先に判断しますか。",
+      "answer": "最初の行動、問題に気付いたきっかけ、最終的な対応を区切って話します。聞き手は Why で理由を尋ね、話す側も相手の経験や考えを聞きます。",
+      "reason": "then はその後という順序。原因まで伝えるなら、なぜその対応が必要だったかを一文で説明します。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading",
+        "L04-U11-goal-listening",
+        "L04-U11-goal-writing",
+        "L04-U11-goal-speaking"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    },
+    {
+      "id": "L04-U11-worked",
+      "stage": "worked",
+      "prompt": "Finally, I printed a new copy because the list was old.　文を区切り、意味を追います。",
+      "answer": "最後に、名簿が古かったので新しいものを一部印刷しました。",
+      "reason": "finally が結末の位置、because 以下が刷り直した理由です。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading"
+      ],
+      "targets": [
+        "L04-U11.finally.last",
+        "L04-U11.procedure"
+      ]
+    },
+    {
+      "id": "L04-U11-completion",
+      "stage": "completion",
+      "prompt": "___, I got on. Then I saw the wrong number. ___, I got off. に始まりと結末の順序語を補います。",
+      "answer": "First ／ Finally",
+      "reason": "乗車、気付き、降車の三段階です。",
+      "objectiveRefs": [
+        "L04-U11-goal-writing"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure"
+      ]
+    },
+    {
+      "id": "L04-U11-retrieval",
+      "stage": "retrieval",
+      "prompt": "名簿印刷、日付の誤りの発見、再印刷の経緯を三つの順序語を使って見ずに書き、読んでみます。",
+      "answer": "First, I printed the list. Then I saw the wrong date. Finally, I printed a new copy.",
+      "reason": "発見が印刷の後だったと伝わるよう、順序語と動作の両方を際立たせます。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading",
+        "L04-U11-goal-writing",
+        "L04-U11-goal-speaking"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    },
+    {
+      "id": "L04-U11-processing",
+      "stage": "processing",
+      "prompt": "First, I left home. Then I went back because I had no key. Finally, I found it on my desk. 家に戻った理由と、今後先にできる確認を答えます。",
+      "answer": "鍵が手元になかったからです。出る前に持ち物を確認できます。",
+      "reason": "because 以下は明示された理由。今後の確認はそこから考えた案です。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure"
+      ]
+    },
+    {
+      "id": "L04-U11-listening",
+      "stage": "listening",
+      "prompt": "画面を隠し、一連の出来事を通して聞きます。どこで何に困り、途中で何をして、どうなったかを二文程度でまとめます。",
+      "answer": "First, I went to the bank. Then I waited in the wrong line. I asked for help. Finally, I joined the right line.　まず銀行に行きました。次に、間違った列で待ちました。助けを求め、最後に正しい列に並びました。",
+      "reason": "銀行での列の間違いとその解決が概要です。誰に助けを求めたかは不明です。 順序語だけを強く読むと肝心の出来事が埋もれます。wrong と right のような変化を示す語にも重みを置きます。",
+      "sentenceRef": "L04-U11.s4",
+      "objectiveRefs": [
+        "L04-U11-goal-listening"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    },
+    {
+      "id": "L04-U11-writing",
+      "stage": "writing",
+      "prompt": "イベント名簿を印刷後、古い名簿だったと気付いて刷り直しました。次の担当者に経緯と改善策を四文で伝えます。",
+      "answer": "First, I printed the list. Then I saw the date. Finally, I printed a new copy because the list was old. Next time, I will check the date first.",
+      "reason": "事後に見た日付を次回は事前に見る流れで一つの報告にします。",
+      "objectiveRefs": [
+        "L04-U11-goal-writing"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure"
+      ]
+    },
+    {
+      "id": "L04-U11-speaking",
+      "stage": "speaking",
+      "prompt": "別のバスに乗り直して帰った経験を三文で発表します。Why did you get off? に答えて相手の確認方法を尋ね返し、I check the number. と言われたら次回の手順を伝えます。",
+      "answer": "First, I got on a bus. Then I got off. Finally, I took another bus home. — Because I was on the wrong bus. What do you check? — Next time, I will check the number first.",
+      "reason": "発表の後は理由を述べて相手に話す番を渡します。相手の助言を最後の手順に反映します。",
+      "objectiveRefs": [
+        "L04-U11-goal-speaking"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    },
+    {
+      "id": "L04-U11-repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、順序語と区切りに注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "First, I got on the wrong bus. Then I got off. Finally, I took another bus home.　まず違うバスに乗ってしまいました。それから降りて、最後に別のバスで帰宅しました。",
+      "reason": "first と finally の頭に山を置き、短く間を取って出来事に進みます。then の後は次の動作までつなげてみましょう。",
+      "sentenceRef": "L04-U11.s5",
+      "objectiveRefs": [
+        "L04-U11-goal-listening",
+        "L04-U11-goal-speaking"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    },
+    {
+      "id": "L04-U11-revisit",
+      "stage": "revisit",
+      "prompt": "銀行での失敗を聞き直す前に、順序語三つで再現します。次に改善後の手順だけを二文で言います。",
+      "answer": "First, I waited in the wrong line. Then I asked for help. Finally, I joined the right line. → First, I will ask for help. Then I will join the right line.",
+      "reason": "変更したのは助けを求める時点です。手順の間を短く切ります。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading",
+        "L04-U11-goal-writing",
+        "L04-U11-goal-speaking"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    },
+    {
+      "id": "L04-U11-transfer",
+      "stage": "transfer",
+      "prompt": "店でサイズを確認せず箱を買い、小さすぎて交換しました。経緯と改善案を四文でまとめ、なぜ交換したかに口頭で答えます。交換するは exchange。",
+      "answer": "First, I bought a box. Then I saw it was too small. Finally, I exchanged it. Next time, I will check the size first. — I exchanged it because it was too small.",
+      "reason": "最後に知ったことを、次回の判断では先に使います。順序と理由を聞き分けられるように読みます。",
+      "objectiveRefs": [
+        "L04-U11-goal-reading",
+        "L04-U11-goal-writing",
+        "L04-U11-goal-speaking"
+      ],
+      "targets": [
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U11.column",
+      "title": "その後に起きたことと、そうした理由",
+      "category": "談話の構成と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "Then I saw the wrong date. から、日付が間違ったのは印刷の後だと言えるでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U11-goal-reading"
+      ],
+      "questions": [
+        {
+          "question": "Then I saw the wrong date. から、日付が間違ったのは印刷の後だと言えるでしょうか。",
+          "answerRefs": [
+            "L04-U11.connection",
+            "L04-U11.mechanism",
+            "L04-U11.evidence",
+            "L04-U11.alternative",
+            "L04-U11.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U11.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U11.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U11.connection",
+          "type": "connection",
+          "body": "名簿を刷り直した人の話を再生します。First, I printed the list. Then I saw the wrong date.（最初に印刷し、それから日付の間違いに気付いた）。これを「印刷したために日付が違った」と要約したら、印刷機の調査が始まりそうです。ところが話し手は古い名簿を選んだだけかもしれません。どこで意味が増えたのでしょうか。"
+        },
+        {
+          "id": "L04-U11.mechanism",
+          "type": "mechanism",
+          "body": "順番を付ける対象を見直します。最初の文で過去の出来事を示すのは printed、次の文では saw です。wrong は日付をどう捉えたかを示すだけで、日付が変わった出来事を記録していません。then が順番を示すのは印刷と発見の間です。誤りが生じた時点と発見した時点を分ければ、発見が後でも誤りが先に存在できる理由が分かります。"
+        },
+        {
+          "id": "L04-U11.evidence",
+          "type": "evidence",
+          "body": "ユタ大学ライティングセンターの Transitions は段落内の接続表現を整理し、first、then、finally を順序の欄に、so などを原因と結果の欄に置いています。この機能の区別を使うと、二つの続き方を比べられます。Then I printed a new copy. は次に新しい一部を印刷したと報告します。The list was old, so I printed a new copy. なら、古さが刷り直しにつながったという話者の判断まで示します。"
+        },
+        {
+          "id": "L04-U11.alternative",
+          "type": "alternative",
+          "body": "それでも前後関係から理由を察せる場合はあります。間違いを発見した直後に印刷し直したと聞けば、修正が目的だと推測したくなります。では、実はもう一人参加者が来て部数が足りなくなった、と補ってみましょう。先の then の文と矛盾せずに別の理由を追加できます。順序から想像した原因が唯一の答えかどうかを試す方法です。"
+        },
+        {
+          "id": "L04-U11.limitations",
+          "type": "limitations",
+          "body": "順序語は説明の項目を並べる場合にも使えます。発表で first と言ったから、現実にもそれが最初の出来事だったとは限りません。次回の手順を直すには、原因の確認も必要です。古い名簿を選んだのなら版の確認を、部数が問題なら人数の確認を最初に移すなど、同じ日誌から別の改善策が生まれます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U11.claim",
+          "statement": "順序をつける first、then、finally と、因果関係を示す so などは作文指導で別の機能として整理されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicSteps",
+              "locator": "Transitions within paragraphs の順序と因果の分類",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "個々の出来事の因果や、時間順と語り順の一致を保証する分類ではない。",
+          "blockRef": "L04-U11.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicSteps"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}
