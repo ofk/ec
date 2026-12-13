@@ -1,0 +1,24 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { test, expect } from "vitest";
+import { lesson } from "../../schemas/model.ts";
+import { dialogue, spokenTurn, speakers } from "../../tools/dialogue.ts";
+import { sha } from "../../tools/validate.ts";
+test("the two synthetic voices differ on identical input and a duplicate profile is rejected", () => {
+  const words = "Could you repeat the last word?";
+  expect(sha(spokenTurn(words, "en-us", 145))).not.toBe(sha(spokenTurn(words, "en", 145)));
+  expect(() => dialogue("One. // Two.", ["en-us", "en-us"], 145)).toThrow();
+  expect(() => dialogue("One. // ", ["en-us", "en"], 145)).toThrow();
+});
+test("dialogue recordings reproduce each turn in the assigned voice including the intervening silence", () => {
+  const found: string[] = [];
+  for (const name of readdirSync("data/lessons").filter((f) => f >= "L06-U09.json")) {
+    const l = lesson.parse(JSON.parse(readFileSync("data/lessons/" + name, "utf8")));
+    for (const s of l.sentences.filter((row) => row.en.includes(" // "))) {
+      const recorded = readFileSync("assets/" + s.audio.id + ".wav");
+      const rendered = dialogue(s.en, speakers(s.audio), l.id < "L07" ? 145 : 165);
+      expect(sha(recorded), s.id).toBe(sha(rendered));
+      found.push(l.id);
+    }
+  }
+  expect(found.filter((id) => id === "L06-U09")).toHaveLength(4);
+});

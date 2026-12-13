@@ -1,0 +1,1788 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucRepeat",
+    "ucApposition",
+    "ucContrast",
+    "bClarify",
+    "ucRepair",
+    "ngsl"
+  ],
+  "introduction": "劇場の手伝いを頼まれました。相手の説明を聞いて、あなたは二人に連絡するつもりです。ところが相手は連絡先を一つしか書いてくれません。相手が言い落としたのか、自分が一人分の説明を二人だと思ったのか、どの部分を聞き直せば見分けられますか。",
+  "summary": "確かめたいのは言葉の音、誰を指すか、合意できたかのどれでしたか。最初の二つなら聞き取れた部分を残して問い直し、最後なら自分で言い直して相手の確認を待ちます。別の伝言で説明を一つの名前に置き換えられるか試しましょう。",
+  "words": [
+    {
+      "id": "L06-U09.focus.repeat",
+      "lemma": "repeat",
+      "pos": "動詞",
+      "forms": [
+        "repeat",
+        "repeats",
+        "repeated",
+        "repeating"
+      ],
+      "ipa": "/rɪˈpit/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U09-term-repeat",
+        "rightsRef": "formant",
+        "sha256": "70cfeb3bc4054c212aae13c8aea840bac8756acf969b5aac24590a2b8823582f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を繰り返して言う",
+      "register": "人に同じことをもう一度言ってもらうとき、repeat の後ろに聞き返したい部分を置けます。別の人から聞いた言葉を復唱する場合にも使います。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1253。語義別の順位ではありません。",
+      "pattern": "Could you repeat the name? Did you say Sam, the stage manager?　名前をもう一度言ってもらえますか。舞台監督のサムと言いましたか。",
+      "exampleRef": "L06-U09.worked"
+    },
+    {
+      "id": "L06-U09.scene.personnel",
+      "lemma": "personnel",
+      "pos": "名詞",
+      "forms": [
+        "personnel"
+      ],
+      "ipa": "/pɝsəˈnɛl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U09-term-personnel",
+        "rightsRef": "formant",
+        "sha256": "5180c255922c7aab296b0ec77d875c370c0ebf657caebfb3a153949171e339fc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "職員",
+      "register": "disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2501。語義別の順位ではありません。",
+      "pattern": "Did the personnel at both sites disagree about which problem to tackle first?　両拠点の職員はどの問題に先に取り組むかで意見が分かれたのですか。",
+      "exampleRef": "L06-U09.usage.personnel.example"
+    },
+    {
+      "id": "L06-U09.scene.disagree",
+      "lemma": "disagree",
+      "pos": "動詞",
+      "forms": [
+        "disagree",
+        "disagreed"
+      ],
+      "ipa": "/ˌdɪsəˈɡri/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U09-term-disagree",
+        "rightsRef": "formant",
+        "sha256": "638d6f5164bbc7bfbcad3581d69664f6664f3099e51c0bc44d925aaeccf1f214",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "意見が一致しない",
+      "register": "disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2503。語義別の順位ではありません。",
+      "pattern": "Did the personnel at both sites disagree about which problem to tackle first?　両拠点の職員はどの問題に先に取り組むかで意見が分かれたのですか。",
+      "exampleRef": "L06-U09.usage.personnel.example"
+    },
+    {
+      "id": "L06-U09.scene.tackle",
+      "lemma": "tackle",
+      "pos": "動詞",
+      "forms": [
+        "tackle",
+        "tackled"
+      ],
+      "ipa": "/ˈtækəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U09-term-tackle",
+        "rightsRef": "formant",
+        "sha256": "5b6e28e2069adb1b618a278b0ea92cee1b9fdafc12f8fdd1788df047be416524",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "取り組む",
+      "register": "disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2506。語義別の順位ではありません。",
+      "pattern": "Did the personnel at both sites disagree about which problem to tackle first?　両拠点の職員はどの問題に先に取り組むかで意見が分かれたのですか。",
+      "exampleRef": "L06-U09.usage.personnel.example"
+    },
+    {
+      "id": "L06-U09.scene.imagination",
+      "lemma": "imagination",
+      "pos": "名詞",
+      "forms": [
+        "imagination"
+      ],
+      "ipa": "/ɪˌmædʒəˈneɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L06-U09-term-imagination",
+        "rightsRef": "formant",
+        "sha256": "ab7d641be68cc8956d68dbed5dc3a7be4764f7b550ff50102eae9c7edb142280",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "想像力",
+      "register": "insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2502。語義別の順位ではありません。",
+      "pattern": "What insight did the talk give you into the link between imagination and joy?　想像力と喜びの結び付きについて、講演から何を学びましたか。",
+      "exampleRef": "L06-U09.usage.imagination.example"
+    },
+    {
+      "id": "L06-U09.scene.insight",
+      "lemma": "insight",
+      "pos": "名詞",
+      "forms": [
+        "insight"
+      ],
+      "ipa": "/ˈɪnsaɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U09-term-insight",
+        "rightsRef": "formant",
+        "sha256": "3df6227f43508424a8d452a260185632f69069ea61d7411b4cba52851793fb82",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "洞察",
+      "register": "insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2505。語義別の順位ではありません。",
+      "pattern": "What insight did the talk give you into the link between imagination and joy?　想像力と喜びの結び付きについて、講演から何を学びましたか。",
+      "exampleRef": "L06-U09.usage.imagination.example"
+    },
+    {
+      "id": "L06-U09.scene.joy",
+      "lemma": "joy",
+      "pos": "名詞",
+      "forms": [
+        "joy"
+      ],
+      "ipa": "/dʒɔɪ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U09-term-joy",
+        "rightsRef": "formant",
+        "sha256": "c8af7b1fb3d3d680074e78b6fa46cacfd7abe95405c6f91ea540babf370cc11b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "喜び",
+      "register": "insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2510。語義別の順位ではありません。",
+      "pattern": "What insight did the talk give you into the link between imagination and joy?　想像力と喜びの結び付きについて、講演から何を学びましたか。",
+      "exampleRef": "L06-U09.usage.imagination.example"
+    },
+    {
+      "id": "L06-U09.scene.forever",
+      "lemma": "forever",
+      "pos": "副詞",
+      "forms": [
+        "forever"
+      ],
+      "ipa": "/fɚˈɛvɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U09-term-forever",
+        "rightsRef": "formant",
+        "sha256": "049ad8574d02d98b26def69c89b7380f8c2d2500036374b886f847cd077401e4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "いつまでも",
+      "register": "seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "selection": "NGSL 1.2 見出し順位 2507。語義別の順位ではありません。",
+      "pattern": "Did the trip seem to take forever when you were pregnant?　妊娠していたとき、その移動はとても長く感じましたか。",
+      "exampleRef": "L06-U09.usage.forever.example"
+    },
+    {
+      "id": "L06-U09.scene.pregnant",
+      "lemma": "pregnant",
+      "pos": "形容詞",
+      "forms": [
+        "pregnant"
+      ],
+      "ipa": "/ˈprɛɡnənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U09-term-pregnant",
+        "rightsRef": "formant",
+        "sha256": "0f6ba20f986884d17258ada390bca6df55060dff73ebaec6c5114523916e2c21",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "妊娠している",
+      "register": "seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "selection": "NGSL 1.2 見出し順位 2511。語義別の順位ではありません。",
+      "pattern": "Did the trip seem to take forever when you were pregnant?　妊娠していたとき、その移動はとても長く感じましたか。",
+      "exampleRef": "L06-U09.usage.forever.example"
+    },
+    {
+      "id": "L06-U09.scene.exceed",
+      "lemma": "exceed",
+      "pos": "動詞",
+      "forms": [
+        "exceed",
+        "exceeded"
+      ],
+      "ipa": "/ɪkˈsid/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U09-term-exceed",
+        "rightsRef": "formant",
+        "sha256": "e0cf46f77369e3cde3ced4980a1d0f89831d5bfc1b4d0ff15c19bf7591551b37",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "超える",
+      "register": "exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "selection": "NGSL 1.2 見出し順位 2508。語義別の順位ではありません。",
+      "pattern": "Will our expenditure exceed the limit this year?　今年の支出は上限を超えそうですか。",
+      "exampleRef": "L06-U09.usage.exceed.example"
+    },
+    {
+      "id": "L06-U09.scene.expenditure",
+      "lemma": "expenditure",
+      "pos": "名詞",
+      "forms": [
+        "expenditure"
+      ],
+      "ipa": "/ɪkˈspɛndɪtʃɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U09-term-expenditure",
+        "rightsRef": "formant",
+        "sha256": "8f9a60f2f362f94bfcdd0218aa08ba8f0a6b6999671ad0c3b90c21ad2c9dbec7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "支出",
+      "register": "exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "selection": "NGSL 1.2 見出し順位 2509。語義別の順位ではありません。",
+      "pattern": "Will our expenditure exceed the limit this year?　今年の支出は上限を超えそうですか。",
+      "exampleRef": "L06-U09.usage.exceed.example"
+    },
+    {
+      "id": "L06-U09.scene.reliable",
+      "lemma": "reliable",
+      "pos": "形容詞",
+      "forms": [
+        "reliable"
+      ],
+      "ipa": "/rɪˈlaɪəbəl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U09-term-reliable",
+        "rightsRef": "formant",
+        "sha256": "310764ed1705fe49525eb61e0eacd693bdcb40789b9af0453856a30582453b61",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "信頼できる",
+      "register": "gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "selection": "NGSL 1.2 見出し順位 2512。語義別の順位ではありません。",
+      "pattern": "Is the new recording gear reliable?　新しい録音機材は信頼できますか。",
+      "exampleRef": "L06-U09.usage.reliable.example"
+    },
+    {
+      "id": "L06-U09.scene.gear",
+      "lemma": "gear",
+      "pos": "名詞",
+      "forms": [
+        "gear"
+      ],
+      "ipa": "/ɡɪr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U09-term-gear",
+        "rightsRef": "formant",
+        "sha256": "1788ea3d4a94db0ab855e2f9e21b5ec2645b593e99cf7e214ca85bfaae34d044",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "用具",
+      "register": "gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "selection": "NGSL 1.2 見出し順位 2513。語義別の順位ではありません。",
+      "pattern": "Is the new recording gear reliable?　新しい録音機材は信頼できますか。",
+      "exampleRef": "L06-U09.usage.reliable.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U09.clarify",
+      "form": "名詞のまとまり, ＋ 同じ人や物を示す別の名詞のまとまり",
+      "meaning": "前の名詞に並べて、その人や物を別の言葉で示す関係を同格といいます。すでに誰か分かる場合でも、名前に役割を添えれば、相手が別人を思い浮かべるのを防げます。",
+      "conditions": "まず誰のことかを仮に一人に決め、片方の説明だけで同じ動作を頼めるかを試します。補足なら書くときにはコンマで区切ります。二人の可能性もあれば一人か二人か聞き返し、返答を受けてから復唱します。",
+      "contrast": "Call Pat, our guide.（案内役のパットに電話してください）なら一人です。Call Pat and our guide.（パットと案内役に電話してください）なら普通は別々に数えます。",
+      "exampleRef": "L06-U09.worked"
+    },
+    {
+      "id": "L06-U09.usage.personnel",
+      "lexicalRefs": [
+        "L06-U09.scene.personnel",
+        "L06-U09.scene.disagree",
+        "L06-U09.scene.tackle"
+      ],
+      "form": "The two teams of maintenance personnel disagree on how to tackle the problem.",
+      "meaning": "保守担当者の二つの班は問題への取り組み方で意見が分かれています。",
+      "conditions": "disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "contrast": "Did the personnel at both sites disagree about which problem to tackle first?　両拠点の職員はどの問題に先に取り組むかで意見が分かれたのですか。",
+      "exampleRef": "L06-U09.usage.personnel.example"
+    },
+    {
+      "id": "L06-U09.usage.imagination",
+      "lexicalRefs": [
+        "L06-U09.scene.imagination",
+        "L06-U09.scene.insight",
+        "L06-U09.scene.joy"
+      ],
+      "form": "The book offers insight into the joy of using your imagination.",
+      "meaning": "その本は想像力を使う喜びを理解する手掛かりになります。",
+      "conditions": "insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "contrast": "What insight did the talk give you into the link between imagination and joy?　想像力と喜びの結び付きについて、講演から何を学びましたか。",
+      "exampleRef": "L06-U09.usage.imagination.example"
+    },
+    {
+      "id": "L06-U09.usage.forever",
+      "lexicalRefs": [
+        "L06-U09.scene.forever",
+        "L06-U09.scene.pregnant"
+      ],
+      "form": "When I was pregnant, the wait for the bus seemed to last forever.",
+      "meaning": "妊娠していたとき、バスを待つ時間が永遠に続くように思えました。",
+      "conditions": "seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "contrast": "Did the trip seem to take forever when you were pregnant?　妊娠していたとき、その移動はとても長く感じましたか。",
+      "exampleRef": "L06-U09.usage.forever.example"
+    },
+    {
+      "id": "L06-U09.usage.exceed",
+      "lexicalRefs": [
+        "L06-U09.scene.exceed",
+        "L06-U09.scene.expenditure"
+      ],
+      "form": "Expenditure exceeded income in July.",
+      "meaning": "七月は支出が収入を上回りました。",
+      "conditions": "exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "contrast": "Will our expenditure exceed the limit this year?　今年の支出は上限を超えそうですか。",
+      "exampleRef": "L06-U09.usage.exceed.example"
+    },
+    {
+      "id": "L06-U09.usage.reliable",
+      "lexicalRefs": [
+        "L06-U09.scene.reliable",
+        "L06-U09.scene.gear"
+      ],
+      "form": "We need reliable gear for the trip.",
+      "meaning": "その旅行には信頼できる用具が必要です。",
+      "conditions": "gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "contrast": "Is the new recording gear reliable?　新しい録音機材は信頼できますか。",
+      "exampleRef": "L06-U09.usage.reliable.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U09.sound.rephrase",
+      "rule": "名前を聞き返すときは name、担当を聞き返すなら job などを際立たせます。聞き取った候補を示して確かめるときは、その語に重みを置いて終わりを少し上げてみましょう。",
+      "contrast": "語尾が上がるのは聞き返しの手掛かりの一つです。聞き手が驚いている場合もあります。次の人が同じ語を繰り返したか、別の語に直したかまで聞きます。",
+      "exampleRef": "L06-U09.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U09.worked",
+      "en": "Could you repeat the name? Did you say Sam, the stage manager?",
+      "ja": "名前をもう一度言ってもらえますか。舞台監督のサムと言いましたか。",
+      "analysis": "名前に注意を向ける name と、確認する候補の Sam をはっきり読みます。the stage manager は同じ人の仕事を添えています。これだけでは確認の返事はまだありません。",
+      "audio": {
+        "id": "L06-U09-line-0",
+        "rightsRef": "formant",
+        "sha256": "948970cebdb336cfed5f603d3bcd1317e9516a48854133657a2bbb253e5de4ab",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.clarify"
+      ],
+      "tokens": [
+        {
+          "surface": "Could",
+          "gloss": "you と合わせて丁寧に頼む"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "repeat",
+          "senseRef": "L06-U09.focus.repeat"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "name",
+          "gloss": "名前"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "say",
+          "gloss": "言う"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "サム、人名"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "stage",
+          "gloss": "舞台の"
+        },
+        {
+          "surface": "manager",
+          "gloss": "責任者、stage manager で舞台監督"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.listening.1",
+      "en": "Could you repeat the last word? // Paint. I mean the paint for the wall.",
+      "ja": "一人目が最後の一語をもう一度頼み、二人目がペンキ、壁に使うペンキだと説明しました。",
+      "analysis": "last word が範囲です。二人目が同じ語を使い、壁という手掛かりを足しています。",
+      "audio": {
+        "id": "L06-U09-line-1",
+        "rightsRef": "formant",
+        "sha256": "da4a091dc2f25ddf5afaa82ea22f22106d874cf856c2117ee07cfb4a7d284ad1",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.clarify"
+      ],
+      "tokens": [
+        {
+          "surface": "Could",
+          "gloss": "you と合わせて丁寧に頼む"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "repeat",
+          "gloss": "〜を繰り返して言う"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "word",
+          "gloss": "語"
+        },
+        {
+          "surface": "Paint",
+          "gloss": "ペンキ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜のことを言う、意味する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "paint",
+          "gloss": "ペンキ"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に使う、wait for で〜を待つ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "wall",
+          "gloss": "壁"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.listening.2",
+      "en": "Did you say the red file? // The red folder, the one on the top shelf. // The folder, not the file? // That's right.",
+      "ja": "一人目は赤いファイルかと尋ねました。二人目は赤いフォルダー、一番上の棚の物だと訂正しました。一人目がファイルではなくフォルダーかと聞き、二人目が認めました。",
+      "analysis": "red は変わりません。folder の後の the one は同じフォルダーです。一人目の再確認を二人目が認めています。",
+      "audio": {
+        "id": "L06-U09-line-2",
+        "rightsRef": "formant",
+        "sha256": "798489fa8ea984005c77c416772562a05812e91d91570a0642c9ef03add0e646",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.clarify"
+      ],
+      "tokens": [
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "say",
+          "gloss": "言う"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "folder",
+          "gloss": "フォルダー"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "one",
+          "gloss": "前の物を指す"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "top",
+          "gloss": "一番上の"
+        },
+        {
+          "surface": "shelf",
+          "gloss": "棚"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "folder",
+          "gloss": "フォルダー"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "That's",
+          "gloss": "that is の短縮形"
+        },
+        {
+          "surface": "right",
+          "gloss": "正しい"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.listening.3",
+      "en": "Please wait for May, our new coach. // Do you mean two people? // No, just May. She starts today.",
+      "ja": "一人目が、新しいコーチのメイを待つように頼みました。二人目が二人のことかと尋ねると、一人目がメイだけで今日から勤務すると答えました。",
+      "analysis": "二人目には別々の人に聞こえました。just May で人数が確定します。",
+      "audio": {
+        "id": "L06-U09-line-3",
+        "rightsRef": "formant",
+        "sha256": "a4a3a53aa0297e1675cd3410f2923717e3c4a1a9e45b469c70199a90248a041e",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.clarify"
+      ],
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "wait",
+          "gloss": "待つ"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に使う、wait for で〜を待つ"
+        },
+        {
+          "surface": "May",
+          "gloss": "メイ、人名"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "coach",
+          "gloss": "コーチ"
+        },
+        {
+          "surface": "Do",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜のことを言う、意味する"
+        },
+        {
+          "surface": "two",
+          "gloss": "二人の"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "May",
+          "gloss": "メイ、人名"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "starts",
+          "gloss": "仕事を始める"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.listening.4",
+      "en": "Please send the note to our editor. // Do you mean Ben? // No, I mean Kim, our new editor. // I'll send it to Kim, then. // Exactly.",
+      "ja": "一人目は編集者にメモを送るよう頼みました。二人目がベンかと聞くと、一人目は新しい編集者のキムだと直しました。二人目がキムに送ると復唱し、一人目が同意しました。",
+      "analysis": "名前を聞き返して役職の指す人を更新します。訂正で終わらず、最後の Exactly で双方の確認が取れます。",
+      "audio": {
+        "id": "L06-U09-line-4",
+        "rightsRef": "formant",
+        "sha256": "9c8b044a6b282ece2b15801d1efee2e4fe97b0cc5f625aaf7344fc774024c704",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.clarify"
+      ],
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "note",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "editor",
+          "gloss": "編集者"
+        },
+        {
+          "surface": "Do",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜のことを言う、意味する"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "ベン、人名"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜のことを言う、意味する"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "キム、人名"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "editor",
+          "gloss": "編集者"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "私は〜します"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "キム、人名"
+        },
+        {
+          "surface": "then",
+          "gloss": "それなら"
+        },
+        {
+          "surface": "Exactly",
+          "gloss": "その通り"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.usage.personnel.example",
+      "en": "The two teams of maintenance personnel disagree on how to tackle the problem.",
+      "ja": "保守担当者の二つの班は問題への取り組み方で意見が分かれています。",
+      "analysis": "disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "audio": {
+        "id": "L06-U09-line-5",
+        "rightsRef": "formant",
+        "sha256": "9d3bed5cdb060829c2f79225aaafe2f3b11f9f042f145b9f0e68cbf051a6f745",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.usage.personnel"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "teams",
+          "gloss": "班"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "maintenance",
+          "gloss": "保守"
+        },
+        {
+          "surface": "personnel",
+          "senseRef": "L06-U09.scene.personnel"
+        },
+        {
+          "surface": "disagree",
+          "senseRef": "L06-U09.scene.disagree"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "how",
+          "gloss": "どのように"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く"
+        },
+        {
+          "surface": "tackle",
+          "senseRef": "L06-U09.scene.tackle"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "problem",
+          "gloss": "問題"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.usage.imagination.example",
+      "en": "The book offers insight into the joy of using your imagination.",
+      "ja": "その本は想像力を使う喜びを理解する手掛かりになります。",
+      "analysis": "insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "audio": {
+        "id": "L06-U09-line-6",
+        "rightsRef": "formant",
+        "sha256": "23e5d7bda231fbb8323879222f6cc5380129439ac706b32894b71e38767f1743",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.usage.imagination"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "book",
+          "gloss": "本、書籍。"
+        },
+        {
+          "surface": "offers",
+          "gloss": "与える"
+        },
+        {
+          "surface": "insight",
+          "senseRef": "L06-U09.scene.insight"
+        },
+        {
+          "surface": "into",
+          "gloss": "洞察の対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "joy",
+          "senseRef": "L06-U09.scene.joy"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "using",
+          "gloss": "使うこと"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "imagination",
+          "senseRef": "L06-U09.scene.imagination"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.usage.forever.example",
+      "en": "When I was pregnant, the wait for the bus seemed to last forever.",
+      "ja": "妊娠していたとき、バスを待つ時間が永遠に続くように思えました。",
+      "analysis": "seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "audio": {
+        "id": "L06-U09-line-7",
+        "rightsRef": "formant",
+        "sha256": "dc76c5bc61a537fe88a5b608f5e2f1e2e7d03ec0ffb44e273411b51e7a58153f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.usage.forever"
+      ],
+      "tokens": [
+        {
+          "surface": "When",
+          "gloss": "〜のとき"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "pregnant",
+          "senseRef": "L06-U09.scene.pregnant"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wait",
+          "gloss": "待ち時間"
+        },
+        {
+          "surface": "for",
+          "gloss": "待っている対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス。"
+        },
+        {
+          "surface": "seemed",
+          "gloss": "〜のようだった"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞を導く"
+        },
+        {
+          "surface": "last",
+          "gloss": "続く"
+        },
+        {
+          "surface": "forever",
+          "senseRef": "L06-U09.scene.forever"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.usage.exceed.example",
+      "en": "Expenditure exceeded income in July.",
+      "ja": "七月は支出が収入を上回りました。",
+      "analysis": "exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "audio": {
+        "id": "L06-U09-line-8",
+        "rightsRef": "formant",
+        "sha256": "b425497f780d93bed22870e4e677e1a93f21f475cd2de9aeecc6e72d8ab1aa04",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.usage.exceed"
+      ],
+      "tokens": [
+        {
+          "surface": "Expenditure",
+          "senseRef": "L06-U09.scene.expenditure"
+        },
+        {
+          "surface": "exceeded",
+          "senseRef": "L06-U09.scene.exceed"
+        },
+        {
+          "surface": "income",
+          "gloss": "収入"
+        },
+        {
+          "surface": "in",
+          "gloss": "月名の前で〜に"
+        },
+        {
+          "surface": "July",
+          "gloss": "七月"
+        }
+      ]
+    },
+    {
+      "id": "L06-U09.usage.reliable.example",
+      "en": "We need reliable gear for the trip.",
+      "ja": "その旅行には信頼できる用具が必要です。",
+      "analysis": "gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "audio": {
+        "id": "L06-U09-line-9",
+        "rightsRef": "formant",
+        "sha256": "5be43d7177cdaae73bb3d8e36a1a5e9dc3a350a27d25333188e9639500243269",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U09.usage.reliable"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "reliable",
+          "senseRef": "L06-U09.scene.reliable"
+        },
+        {
+          "surface": "gear",
+          "senseRef": "L06-U09.scene.gear"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "trip",
+          "gloss": "旅行"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I spoke to Jo, the cook. 話した相手として、この文に何人出てきますか。",
+      "answer": "一人です。",
+      "reason": "the cook はジョーの説明です。別の料理人にも会ったとは書いてありません。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「会話の修復・言い換え」の手掛かりを探します。",
+      "answer": "名詞のまとまり, ＋ 同じ人や物を示す別の名詞のまとまり",
+      "reason": "人に同じことをもう一度言ってもらうとき、repeat の後ろに聞き返したい部分を置けます。別の人から聞いた言葉を復唱する場合にも使います。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading",
+        "L06-U09-goal-listening",
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.scene.personnel",
+        "L06-U09.scene.disagree",
+        "L06-U09.scene.tackle",
+        "L06-U09.scene.imagination",
+        "L06-U09.scene.insight",
+        "L06-U09.scene.joy",
+        "L06-U09.scene.forever",
+        "L06-U09.scene.pregnant",
+        "L06-U09.scene.exceed",
+        "L06-U09.scene.expenditure",
+        "L06-U09.scene.reliable",
+        "L06-U09.scene.gear",
+        "L06-U09.clarify",
+        "L06-U09.usage.personnel",
+        "L06-U09.usage.imagination",
+        "L06-U09.usage.forever",
+        "L06-U09.usage.exceed",
+        "L06-U09.usage.reliable",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。名前をもう一度言ってもらえますか。舞台監督のサムと言いましたか。",
+      "answer": "Could you repeat the name? Did you say Sam, the stage manager?",
+      "reason": "名前に注意を向ける name と、確認する候補の Sam をはっきり読みます。the stage manager は同じ人の仕事を添えています。これだけでは確認の返事はまだありません。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading",
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09-completion",
+      "stage": "completion",
+      "prompt": "「運転手のリーにお礼を言ってください」。Please thank Lee ___ our driver. の空所は and とコンマのどちらですか。",
+      "answer": "コンマ",
+      "reason": "二つ目の名詞は同じ一人の係を補足しています。and を入れると別の人がいるという読みを招きます。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading",
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "一人目の問いを英語で復唱し、二人目が繰り返した語と用途を答えてください。",
+      "answer": "Could you repeat the last word? Paint で、壁用です。",
+      "reason": "last word が範囲です。二人目が同じ語を使い、壁という手掛かりを足しています。　音声を確認　Could you repeat the last word? // Paint. I mean the paint for the wall.　一人目が最後の一語をもう一度頼み、二人目がペンキ、壁に使うペンキだと説明しました。",
+      "objectiveRefs": [
+        "L06-U09-goal-listening",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ],
+      "sentenceRef": "L06-U09.listening.1"
+    },
+    {
+      "id": "L06-U09.usage.personnel.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。保守担当者の二つの班は問題への取り組み方で意見が分かれています。",
+      "answer": "The two teams of maintenance personnel disagree on how to tackle the problem.",
+      "reason": "disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.personnel",
+        "L06-U09.scene.personnel",
+        "L06-U09.scene.disagree",
+        "L06-U09.scene.tackle"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.imagination.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その本は想像力を使う喜びを理解する手掛かりになります。",
+      "answer": "The book offers insight into the joy of using your imagination.",
+      "reason": "insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.imagination",
+        "L06-U09.scene.imagination",
+        "L06-U09.scene.insight",
+        "L06-U09.scene.joy"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.forever.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。妊娠していたとき、バスを待つ時間が永遠に続くように思えました。",
+      "answer": "When I was pregnant, the wait for the bus seemed to last forever.",
+      "reason": "seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.forever",
+        "L06-U09.scene.forever",
+        "L06-U09.scene.pregnant"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.exceed.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。七月は支出が収入を上回りました。",
+      "answer": "Expenditure exceeded income in July.",
+      "reason": "exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.exceed",
+        "L06-U09.scene.exceed",
+        "L06-U09.scene.expenditure"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.reliable.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その旅行には信頼できる用具が必要です。",
+      "answer": "We need reliable gear for the trip.",
+      "reason": "gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.reliable",
+        "L06-U09.scene.reliable",
+        "L06-U09.scene.gear"
+      ]
+    },
+    {
+      "id": "L06-U09-processing",
+      "stage": "processing",
+      "prompt": "I made a list during the call. “Please send the plan to Hana, the designer,” said Jo. I wrote Hana on the first line and Designer on the next. Then Jo added, “Please include Dan, the new photographer.” I read my notes back. Jo said, “Just two people. You wrote a job on one line.” 連絡先をどう書き直しますか。電話相手と送付先の区別も説明します。",
+      "answer": "送付先はデザイナーのハナと新しく加わった写真家のダンです。電話で頼んでいるジョーは送付先に入っていません。",
+      "reason": "Designer だけの行は前の人の職業です。後半でも職業と名前を一組にします。最後の人数の確認とも合います。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09-audio-task-1",
+      "stage": "listening",
+      "prompt": "色と物の種類のどちらを訂正しましたか。場所の補足と、合意を示す最後の英語も答えてください。",
+      "answer": "種類をフォルダーに直しました。一番上の棚にあり、最後は That's right. です。",
+      "reason": "red は変わりません。folder の後の the one は同じフォルダーです。一人目の再確認を二人目が認めています。　音声を確認　Did you say the red file? // The red folder, the one on the top shelf. // The folder, not the file? // That's right.　一人目は赤いファイルかと尋ねました。二人目は赤いフォルダー、一番上の棚の物だと訂正しました。一人目がファイルではなくフォルダーかと聞き、二人目が認めました。",
+      "objectiveRefs": [
+        "L06-U09-goal-listening"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ],
+      "sentenceRef": "L06-U09.listening.2"
+    },
+    {
+      "id": "L06-U09-writing",
+      "stage": "writing",
+      "prompt": "注文先へ、必要なのは緑の箱で、中身は小型のランプだと伝えます。緑の箱を「小型ランプの入った方」と言い換え、箱の色を復唱してもらう短い英文を書いてください。",
+      "answer": "We need the green box, the one with the small lamps. Could you repeat the color of the box?",
+      "reason": "二通りに言った箱は一つで、確認を求める情報は色だと明記します。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify"
+      ]
+    },
+    {
+      "id": "L06-U09-speaking",
+      "stage": "speaking",
+      "prompt": "友人に、二人で飼っている雌猫のモモに餌をやるよう英語で頼みます。相手が犬の名前を言ったら動物の種類を訂正し、名前を復唱してもらいます。正しく復唱したら答えてください。",
+      "answer": "Please feed Momo, our cat. No, the cat. Could you repeat her name? Yes, Momo. Thank you.",
+      "reason": "聞き手が別の動物を挙げたら cat を際立たせます。確認する名前は聞き手から返してもらってから認めます。",
+      "objectiveRefs": [
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。名前をもう一度言ってもらえますか。舞台監督のサムと言いましたか。",
+      "answer": "Could you repeat the name? Did you say Sam, the stage manager?",
+      "reason": "名前を聞き返すときは name、担当を聞き返すなら job などを際立たせます。聞き取った候補を示して確かめるときは、その語に重みを置いて終わりを少し上げてみましょう。",
+      "objectiveRefs": [
+        "L06-U09-goal-listening",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ],
+      "sentenceRef": "L06-U09.worked"
+    },
+    {
+      "id": "L06-U09-audio-task-2",
+      "stage": "revisit",
+      "prompt": "誰を何人待ちますか。聞き違えた人がしている質問を英語で再現しましょう。",
+      "answer": "コーチのメイ一人です。Do you mean two people?",
+      "reason": "二人目には別々の人に聞こえました。just May で人数が確定します。　音声を確認　Please wait for May, our new coach. // Do you mean two people? // No, just May. She starts today.　一人目が、新しいコーチのメイを待つように頼みました。二人目が二人のことかと尋ねると、一人目がメイだけで今日から勤務すると答えました。",
+      "objectiveRefs": [
+        "L06-U09-goal-listening",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ],
+      "sentenceRef": "L06-U09.listening.3"
+    },
+    {
+      "id": "L06-U09.usage.personnel.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。両拠点の職員はどの問題に先に取り組むかで意見が分かれたのですか。",
+      "answer": "Did the personnel at both sites disagree about which problem to tackle first?",
+      "reason": "最初の用例と比べましょう。The two teams of maintenance personnel disagree on how to tackle the problem.　disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.usage.personnel",
+        "L06-U09.scene.personnel",
+        "L06-U09.scene.disagree",
+        "L06-U09.scene.tackle"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.imagination.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。想像力と喜びの結び付きについて、講演から何を学びましたか。",
+      "answer": "What insight did the talk give you into the link between imagination and joy?",
+      "reason": "最初の用例と比べましょう。The book offers insight into the joy of using your imagination.　insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.usage.imagination",
+        "L06-U09.scene.imagination",
+        "L06-U09.scene.insight",
+        "L06-U09.scene.joy"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.forever.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。妊娠していたとき、その移動はとても長く感じましたか。",
+      "answer": "Did the trip seem to take forever when you were pregnant?",
+      "reason": "最初の用例と比べましょう。When I was pregnant, the wait for the bus seemed to last forever.　seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.usage.forever",
+        "L06-U09.scene.forever",
+        "L06-U09.scene.pregnant"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.exceed.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。今年の支出は上限を超えそうですか。",
+      "answer": "Will our expenditure exceed the limit this year?",
+      "reason": "最初の用例と比べましょう。Expenditure exceeded income in July.　exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.usage.exceed",
+        "L06-U09.scene.exceed",
+        "L06-U09.scene.expenditure"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.reliable.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。新しい録音機材は信頼できますか。",
+      "answer": "Is the new recording gear reliable?",
+      "reason": "最初の用例と比べましょう。We need reliable gear for the trip.　gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "objectiveRefs": [
+        "L06-U09-goal-writing"
+      ],
+      "targets": [
+        "L06-U09.usage.reliable",
+        "L06-U09.scene.reliable",
+        "L06-U09.scene.gear"
+      ]
+    },
+    {
+      "id": "L06-U09-audio-task-3",
+      "stage": "transfer",
+      "prompt": "送付先の名前と役割を英語でメモし、最初の候補も挙げて、どこで合意できたかを口頭で報告してください。",
+      "answer": "Kim, the new editor. The first guess was Ben. The second speaker said Kim, and the first speaker agreed.",
+      "reason": "名前を聞き返して役職の指す人を更新します。訂正で終わらず、最後の Exactly で双方の確認が取れます。　音声を確認　Please send the note to our editor. // Do you mean Ben? // No, I mean Kim, our new editor. // I'll send it to Kim, then. // Exactly.　一人目は編集者にメモを送るよう頼みました。二人目がベンかと聞くと、一人目は新しい編集者のキムだと直しました。二人目がキムに送ると復唱し、一人目が同意しました。",
+      "objectiveRefs": [
+        "L06-U09-goal-listening",
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ],
+      "sentenceRef": "L06-U09.listening.4"
+    },
+    {
+      "id": "L06-U09-transfer",
+      "stage": "transfer",
+      "prompt": "連絡帳に Bring the spare wheel, the small one in the garage. とあります。助手は I'll bring two wheels. と返しました。英語で訂正のメモを書き、どれを持ってくるか口頭で復唱してもらいます。助手が「車庫の小さい車輪を一つ」と答えたら合意を伝えてください。",
+      "answer": "We only need one wheel, the small one in the garage. Could you repeat which wheel you'll bring? Yes, that's the one.",
+      "reason": "the small one は二つ目の品物ではありません。数を直した後、場所も含めた答えを得たところで合意します。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading",
+        "L06-U09-goal-writing",
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.focus.repeat",
+        "L06-U09.clarify",
+        "L06-U09.sound.rephrase"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.personnel.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。職員の間で原因についての意見が分かれていますが、遅れには一緒に対処できます。",
+      "answer": "Our personnel disagree on the cause, but we can still tackle the delay together.",
+      "reason": "最初の用例と比べましょう。The two teams of maintenance personnel disagree on how to tackle the problem.　disagree on の後ろは意見の異なる点です。意見が一致していないからといって、問題に取り組むこと自体に反対とは限りません。",
+      "objectiveRefs": [
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.personnel",
+        "L06-U09.scene.personnel",
+        "L06-U09.scene.disagree",
+        "L06-U09.scene.tackle"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.imagination.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。彼女の想像力がどう人に喜びをもたらすか説明し、インタビューで得た洞察を一つ挙げてください。",
+      "answer": "Describe how her imagination brings people joy. Give one insight from the interview.",
+      "reason": "最初の用例と比べましょう。The book offers insight into the joy of using your imagination.　insight into は何を深く理解できたのかを示します。the joy of の後ろには喜びのもとになる行為を置けます。",
+      "objectiveRefs": [
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.imagination",
+        "L06-U09.scene.imagination",
+        "L06-U09.scene.insight",
+        "L06-U09.scene.joy"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.forever.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。姉は妊娠中です。一日がとても長く感じるそうです。何か手伝えますか。",
+      "answer": "My sister is pregnant. She says the days seem to last forever. How can we help?",
+      "reason": "最初の用例と比べましょう。When I was pregnant, the wait for the bus seemed to last forever.　seem と一緒に使った forever は話者の感覚的な長さを示せます。正確な所要時間は別に尋ねます。",
+      "objectiveRefs": [
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.forever",
+        "L06-U09.scene.forever",
+        "L06-U09.scene.pregnant"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.exceed.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。支出が予算を超えたとのことですが、今月の予算のことですか。",
+      "answer": "You said expenditure exceeded the budget. Did you mean the budget for this month?",
+      "reason": "最初の用例と比べましょう。Expenditure exceeded income in July.　exceed のすぐ後に比較の基準を置きます。上限と同額なら超えたとは言いません。",
+      "objectiveRefs": [
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.exceed",
+        "L06-U09.scene.exceed",
+        "L06-U09.scene.expenditure"
+      ]
+    },
+    {
+      "id": "L06-U09.usage.reliable.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。信頼できる機材というのは、カメラのことですか、音響設備のことですか。",
+      "answer": "When you said reliable gear, did you mean the camera or the sound equipment?",
+      "reason": "最初の用例と比べましょう。We need reliable gear for the trip.　gear はここでは用具類をまとめた語です。個数を伝えたいときは機材ごとの名前を使う方法もあります。",
+      "objectiveRefs": [
+        "L06-U09-goal-speaking"
+      ],
+      "targets": [
+        "L06-U09.usage.reliable",
+        "L06-U09.scene.reliable",
+        "L06-U09.scene.gear"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U09.column.1",
+      "title": "二人のミナを一人にするには",
+      "category": "同格表現と指示対象",
+      "depth": "phenomenon",
+      "summaryQuestion": "名前と役職を並べたとき、どちらから言っても相手は同じ一人を選べるか。",
+      "requiredUnitRefs": [
+        "L06-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U09-goal-reading",
+        "L06-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "名前と役職を並べたとき、どちらから言っても相手は同じ一人を選べるか。",
+          "answerRefs": [
+            "L06-U09.column.1.p2",
+            "L06-U09.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U09.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U09.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U09.column.1.p1",
+          "type": "connection",
+          "body": "見学会の連絡先を一人だけ決めます。Send it to Mina, the artist.（画家のミナにそれを送ってください）と書いたとき、名簿にミナが一人なら、相手は名前だけで選べます。では、同じ会にミナがもう一人参加することになったらどうでしょう。二人の職業は違います。今までコンマの後ろで言い添えていた職業は、まだ「なくてもよい情報」と呼べますか。"
+        },
+        {
+          "id": "L06-U09.column.1.p2",
+          "type": "mechanism",
+          "body": "三人の名簿を作ります。画家のミナ、記者のミナ、画家のケンです。Mina だけを残すと二人、the artist だけでも職業に合う人は二人です。両方が当てはまるのは一人です。今度は Send it to the artist Mina.（画家のミナに送ってください）と書いてみます。画家というまとまりの中でどちらを指すかを、続く名前で決めています。名前を抜くと困るのは、ミナが一人だった初めの名簿と違うところです。"
+        },
+        {
+          "id": "L06-U09.column.1.p3",
+          "type": "evidence",
+          "body": "パデュー大学の同格の解説では、ある名詞のそばに、説明したり特定したりするための名詞などを置きます。同格の部分がないと誰の話か分からない場合と、それがなくても文が明瞭な場合とで、コンマの扱いも分けられています。人名と肩書のどちらがいつも必要という区別ではありません。ここまでの名簿は、誰かを特定する作業に何が必要かを数えられるようにした例です。"
+        },
+        {
+          "id": "L06-U09.column.1.p4",
+          "type": "alternative",
+          "body": "では、最初の書き方では同じ名前の二人を絶対に区別できないでしょうか。電話の相手と画家のミナについてしばらく話した後で、念のため役割を添えて宛先を告げる場面を考えます。名簿は三人のままでも、名前を聞いた時点で相手は一人を選べるかもしれません。逆に、会に画家のミナがさらに一人加わると、名前と役職の両方を伝えただけでは、初めて名簿を見た人には決められません。"
+        },
+        {
+          "id": "L06-U09.column.1.p5",
+          "type": "limitations",
+          "body": "順序を逆にしても同じ人を指定できる場合はあります。しかし、どの情報で一人に絞れていると書き手が見込んでいるかは、順序と区切りに表れ得ます。書き手の見込みが外れる場合もあります。送り先を確かめるなら、両方を復唱しても曖昧さが残る時点で、出展番号のような別の手掛かりを求めましょう。コンマを一つ書くだけで名簿の重複は消えません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U09.column.1.c1",
+          "statement": "並べた名詞のまとまりが、対象を特定するのに必要な場合と、特定済みの対象に説明を添える場合で区切り方が変わる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucApposition",
+              "locator": "Appositives の定義と Punctuation of appositives",
+              "relation": "名前と職業の重複する名簿を作って、片方の情報を取り去る検査を行った。"
+            }
+          ],
+          "limitations": "名簿から候補を数える操作は作例で、すべての話者が同じ人を最初に思い浮かべることを示したものではない。",
+          "blockRef": "L06-U09.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucApposition"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U09.column.2",
+      "title": "長く聞き返すと短く答えられるか",
+      "category": "会話分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "もう一度言ってほしいとき、聞き手が候補まで示すと相手の言い直しはどう変わるか。",
+      "requiredUnitRefs": [
+        "L06-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U09-goal-reading",
+        "L06-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "もう一度言ってほしいとき、聞き手が候補まで示すと相手の言い直しはどう変わるか。",
+          "answerRefs": [
+            "L06-U09.column.2.p2",
+            "L06-U09.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U09.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U09.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U09.column.2.p1",
+          "type": "connection",
+          "body": "同僚が Please bring the blue notebook to the café at noon.（正午に青いノートを喫茶店へ持ってきてください）と言いました。場所だけがはっきり聞き取れず、喫茶店かもしれないと思いました。Pardon?（何とおっしゃいましたか）、Where?（どこですか）、Did you say the café?（喫茶店と言いましたか）の三つを紙に書きます。直後の相手の返事が短く済みそうな順に並べるなら、どれを最初にしますか。"
+        },
+        {
+          "id": "L06-U09.column.2.p2",
+          "type": "mechanism",
+          "body": "初めの聞き返しだけでは、物、場所、時刻のどこを聞き落としたかは相手に分かりません。全部を繰り返すのは一つの解決策です。二番目なら場所に絞れます。三番目は場所の候補まで入れてあるので、相手は合っている場合に Yes. とだけ答えて用を済ませられます。自分が聞き返す部分を長くしても、二人のやり取りで相手が言い直す部分は短くなるかもしれません。"
+        },
+        {
+          "id": "L06-U09.column.2.p3",
+          "type": "evidence",
+          "body": "ディンゲマンセらは五大陸の十二言語にわたる日常会話を調べ、聞き取りや理解の問題を相手に知らせる方法を比較しました。問題箇所を指定しない求め、特定の箇所を尋ねる求め、理解の候補を差し出す確認という三つの型です。聞き返しの長さを文字表記で測ると、平均はこの順に約3.7、10.4、13.0文字でした。一方、相手が言い直した部分の長さを、もとの発言に対して比べた値は、同じ順で小さくなっています。"
+        },
+        {
+          "id": "L06-U09.column.2.p4",
+          "type": "alternative",
+          "body": "「長い質問なら何でもよい」と読むと行き過ぎです。Could you please repeat everything you just said?（たった今おっしゃったことを全部繰り返していただけますか）は長くても、聞き落とした所を指定していません。また Did you say the station?（駅と言いましたか）と間違った候補を出したら、相手は No. の後で正しい場所を説明する必要が出てくるかもしれません。文字を増やすことと、解決に使える情報を増やすことを分けて考えます。"
+        },
+        {
+          "id": "L06-U09.column.2.p5",
+          "type": "limitations",
+          "body": "三つ目を最初に置く予想は平均の傾向とは合いますが、一回ごとの返答の長さや、やり取り全体にかかる秒数まで決めることはできません。自然会話を比較した研究で、同じ人に三通りの台本を読ませた実験ではありません。聞こえた候補に自信がなければ、無理に地名を作らず場所を尋ねるだけでも、何を言い直してほしいかが伝わります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U09.column.2.c1",
+          "statement": "十二言語の会話資料で、箇所を限定し候補を示す型ほど聞き返しの平均文字数は多く、元発話に対する修復の相対的な長さは小さかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucRepair",
+              "locator": "Dingemanse ほか、資料抽出、三つの聞き返しの分類と開始・応答の相対的な長さ",
+              "relation": "三つの英語の問いを自作し、相手がどこまで言い直す必要があるかと測定された傾向を照合した。"
+            }
+          ],
+          "limitations": "観察された関連であり、質問を機械的に長くすれば返答が短くなるという因果の証明や英語だけの平均値ではない。",
+          "blockRef": "L06-U09.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucRepair"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

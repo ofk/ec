@@ -1,0 +1,1731 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U07",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aProgress",
+    "aHave",
+    "aAspects",
+    "basicPerf",
+    "ngsl"
+  ],
+  "introduction": "正午に進み具合を尋ねられました。手元には昨日の報告と今の集計があります。数の多い班が予定に近いでしょうか。まず一文で答え、不安が残ったら、時点、数えている物、予定数のどれか一つを選んで確かめてみましょう。",
+  "summary": "昨日の数と今の合計を二重に数えず、何が終わって何を待っているか説明できましたか。短い音が抜けたら主語のすぐ後だけを聞き直し、数が混ざったら時点を行の先頭に置きます。翌日、別の引き継ぎで効果を確かめます。",
+  "words": [
+    {
+      "id": "L06-U07.focus.progress",
+      "lemma": "progress",
+      "pos": "名詞",
+      "forms": [
+        "progress"
+      ],
+      "ipa": "/ˈprɑɡrɛs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U07-term-progress",
+        "rightsRef": "formant",
+        "sha256": "f7e9e4bbccac4d000d7825c0b7fbba29fbd6bafcfb7c458cc3e1b92b296caf8a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "進み具合、進展",
+      "register": "状況の報告で make progress と組み合わせます。この意味では一つ、二つと数えず、どのくらい進んだかを表します。確認済みの件数を続けると伝わりやすくなります。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1101。語義別の順位ではありません。",
+      "pattern": "We have made progress on the map. We have added six of the nine stops. We are waiting for three names.　地図の作業が進みました。九つの停留所のうち六つを加えました。三つの名前を待っています。",
+      "exampleRef": "L06-U07.worked"
+    },
+    {
+      "id": "L06-U07.scene.publisher",
+      "lemma": "publisher",
+      "pos": "名詞",
+      "forms": [
+        "publisher",
+        "publishers"
+      ],
+      "ipa": "/ˈpʌblɪʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U07-term-publisher",
+        "rightsRef": "formant",
+        "sha256": "5a1ab918ad04a5924a991ad38fa123a6b117575ec11f94cbaff47d1ac1253b60",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "出版社",
+      "register": "a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "selection": "NGSL 1.2 見出し順位 2476。語義別の順位ではありません。",
+      "pattern": "Which publisher wants a guide to the profession of teaching classical music?　クラシック音楽の指導という仕事についての案内を求めているのはどの出版社ですか。",
+      "exampleRef": "L06-U07.usage.publisher.example"
+    },
+    {
+      "id": "L06-U07.scene.classical",
+      "lemma": "classical",
+      "pos": "形容詞",
+      "forms": [
+        "classical"
+      ],
+      "ipa": "/ˈklæsɪkəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U07-term-classical",
+        "rightsRef": "formant",
+        "sha256": "4d28002452556147de501594e9edc23a083aa394e056cf922063abd4cdee52e9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "クラシック音楽の",
+      "register": "a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "selection": "NGSL 1.2 見出し順位 2480。語義別の順位ではありません。",
+      "pattern": "Which publisher wants a guide to the profession of teaching classical music?　クラシック音楽の指導という仕事についての案内を求めているのはどの出版社ですか。",
+      "exampleRef": "L06-U07.usage.publisher.example"
+    },
+    {
+      "id": "L06-U07.scene.profession",
+      "lemma": "profession",
+      "pos": "名詞",
+      "forms": [
+        "profession"
+      ],
+      "ipa": "/prəˈfɛʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U07-term-profession",
+        "rightsRef": "formant",
+        "sha256": "3e314e6b52110005946b7c01ca98dcc6f73a49412afd94dd63f31374a3262054",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "専門職",
+      "register": "a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "selection": "NGSL 1.2 見出し順位 2487。語義別の順位ではありません。",
+      "pattern": "Which publisher wants a guide to the profession of teaching classical music?　クラシック音楽の指導という仕事についての案内を求めているのはどの出版社ですか。",
+      "exampleRef": "L06-U07.usage.publisher.example"
+    },
+    {
+      "id": "L06-U07.scene.golf",
+      "lemma": "golf",
+      "pos": "名詞",
+      "forms": [
+        "golf"
+      ],
+      "ipa": "/ɡɑlf/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U07-term-golf",
+        "rightsRef": "formant",
+        "sha256": "012f09f110e86a512f8e2d9b13c487481a49dbdae2c094363b8af6f6338c384e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ゴルフ",
+      "register": "versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "selection": "NGSL 1.2 見出し順位 2478。語義別の順位ではありません。",
+      "pattern": "What did the golf club decide about cash versus tickets as compensation?　補償に現金と利用券のどちらを使うかについてゴルフ場はどう決めましたか。",
+      "exampleRef": "L06-U07.usage.golf.example"
+    },
+    {
+      "id": "L06-U07.scene.versus",
+      "lemma": "versus",
+      "pos": "前置詞",
+      "forms": [
+        "versus"
+      ],
+      "ipa": "/ˈvɝsəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U07-term-versus",
+        "rightsRef": "formant",
+        "sha256": "175eaf121924c9ac9b7ad0ff4e07ce305d3b8f1098f25a472499c5ab43881ed2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜対",
+      "register": "versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "selection": "NGSL 1.2 見出し順位 2482。語義別の順位ではありません。",
+      "pattern": "What did the golf club decide about cash versus tickets as compensation?　補償に現金と利用券のどちらを使うかについてゴルフ場はどう決めましたか。",
+      "exampleRef": "L06-U07.usage.golf.example"
+    },
+    {
+      "id": "L06-U07.scene.compensation",
+      "lemma": "compensation",
+      "pos": "名詞",
+      "forms": [
+        "compensation"
+      ],
+      "ipa": "/ˌkɑmpənˈseɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U07-term-compensation",
+        "rightsRef": "formant",
+        "sha256": "8e0d0c63425d9cea91ce92c42940652938cec6e08cb042fdddca59e52bab543e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "補償",
+      "register": "versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "selection": "NGSL 1.2 見出し順位 2479。語義別の順位ではありません。",
+      "pattern": "What did the golf club decide about cash versus tickets as compensation?　補償に現金と利用券のどちらを使うかについてゴルフ場はどう決めましたか。",
+      "exampleRef": "L06-U07.usage.golf.example"
+    },
+    {
+      "id": "L06-U07.scene.weigh",
+      "lemma": "weigh",
+      "pos": "動詞",
+      "forms": [
+        "weigh",
+        "weighed"
+      ],
+      "ipa": "/weɪ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U07-term-weigh",
+        "rightsRef": "formant",
+        "sha256": "510355b1bdd717b3cfd1b795054c6f8bccaab871aeb8d1c9e9019ef478b410db",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "慎重に検討する",
+      "register": "weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2481。語義別の順位ではありません。",
+      "pattern": "Did they weigh the risks before modifying the plan to cover the deficit?　赤字を埋める計画を変更する前に危険性を検討しましたか。",
+      "exampleRef": "L06-U07.usage.weigh.example"
+    },
+    {
+      "id": "L06-U07.scene.deficit",
+      "lemma": "deficit",
+      "pos": "名詞",
+      "forms": [
+        "deficit"
+      ],
+      "ipa": "/ˈdɛfəsɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U07-term-deficit",
+        "rightsRef": "formant",
+        "sha256": "ed8dbec1aadb3a66b92884a0bd908b84e2ad9cb1ce3d7820003b8315054d4f78",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "赤字",
+      "register": "weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2483。語義別の順位ではありません。",
+      "pattern": "Did they weigh the risks before modifying the plan to cover the deficit?　赤字を埋める計画を変更する前に危険性を検討しましたか。",
+      "exampleRef": "L06-U07.usage.weigh.example"
+    },
+    {
+      "id": "L06-U07.scene.modify",
+      "lemma": "modify",
+      "pos": "動詞",
+      "forms": [
+        "modify",
+        "modified",
+        "modifying"
+      ],
+      "ipa": "/ˈmɑdəfaɪ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U07-term-modify",
+        "rightsRef": "formant",
+        "sha256": "31d9e0b764912085e5ae0b54a3da9704d1833dc0120bdd2467bd5836c3002de5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一部を変更する",
+      "register": "weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2484。語義別の順位ではありません。",
+      "pattern": "Did they weigh the risks before modifying the plan to cover the deficit?　赤字を埋める計画を変更する前に危険性を検討しましたか。",
+      "exampleRef": "L06-U07.usage.weigh.example"
+    },
+    {
+      "id": "L06-U07.scene.flash",
+      "lemma": "flash",
+      "pos": "動詞",
+      "forms": [
+        "flash",
+        "flashed",
+        "flashes"
+      ],
+      "ipa": "/flæʃ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U07-term-flash",
+        "rightsRef": "formant",
+        "sha256": "bdb5b344854ee4d341aecdad54f9a71640538367006bf98d5ba38c8f9feb4c1b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ぱっと光る",
+      "register": "literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "selection": "NGSL 1.2 見出し順位 2485。語義別の順位ではありません。",
+      "pattern": "Did the screen literally flash all night, or just for an hour?　画面は本当に一晩中点滅しましたか、それとも一時間だけですか。",
+      "exampleRef": "L06-U07.usage.flash.example"
+    },
+    {
+      "id": "L06-U07.scene.literally",
+      "lemma": "literally",
+      "pos": "副詞",
+      "forms": [
+        "literally"
+      ],
+      "ipa": "/ˈlɪtərəli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U07-term-literally",
+        "rightsRef": "formant",
+        "sha256": "11de2afd299f540664de9405589504596aab2c99d1902507a4ce006ee6a87903",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "文字どおりに",
+      "register": "literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "selection": "NGSL 1.2 見出し順位 2488。語義別の順位ではありません。",
+      "pattern": "Did the screen literally flash all night, or just for an hour?　画面は本当に一晩中点滅しましたか、それとも一時間だけですか。",
+      "exampleRef": "L06-U07.usage.flash.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U07.update",
+      "form": "We have made progress. We have ＋ 過去分詞 ＋ 完了数 ＋ of ＋ 全体数と単位。",
+      "meaning": "進み具合を示す文に、今までに済ませた件数を添えます。完了数は全体数と同じ単位にそろえ、同じ時点の目標と比べます。",
+      "conditions": "昨日この作業を始めたとします。前回の合計を過去形で、今までの合計を現在完了で言い、差を求めます。We finished two yesterday. は昨日の二件です。We have finished five in total. がそれを含むなら、新たに済んだのは三件です。",
+      "contrast": "We have finished five more. はさらに五件済んだという増分です。昨日と合わせて七件です。in total と more で、前の数が今の数に含まれるかを調べます。",
+      "exampleRef": "L06-U07.worked"
+    },
+    {
+      "id": "L06-U07.usage.publisher",
+      "lexicalRefs": [
+        "L06-U07.scene.publisher",
+        "L06-U07.scene.classical",
+        "L06-U07.scene.profession"
+      ],
+      "form": "The publisher asked three classical musicians about their profession.",
+      "meaning": "出版社はクラシックの音楽家三人に職業について尋ねました。",
+      "conditions": "a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "contrast": "Which publisher wants a guide to the profession of teaching classical music?　クラシック音楽の指導という仕事についての案内を求めているのはどの出版社ですか。",
+      "exampleRef": "L06-U07.usage.publisher.example"
+    },
+    {
+      "id": "L06-U07.usage.golf",
+      "lexicalRefs": [
+        "L06-U07.scene.golf",
+        "L06-U07.scene.versus",
+        "L06-U07.scene.compensation"
+      ],
+      "form": "The golf club discussed refunds versus other forms of compensation.",
+      "meaning": "ゴルフ場は返金とそれ以外の補償方法を比較検討しました。",
+      "conditions": "versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "contrast": "What did the golf club decide about cash versus tickets as compensation?　補償に現金と利用券のどちらを使うかについてゴルフ場はどう決めましたか。",
+      "exampleRef": "L06-U07.usage.golf.example"
+    },
+    {
+      "id": "L06-U07.usage.weigh",
+      "lexicalRefs": [
+        "L06-U07.scene.weigh",
+        "L06-U07.scene.deficit",
+        "L06-U07.scene.modify"
+      ],
+      "form": "We weighed two ways to modify the plan and reduce the deficit.",
+      "meaning": "計画を修正して赤字を減らす二つの方法を慎重に検討しました。",
+      "conditions": "weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "contrast": "Did they weigh the risks before modifying the plan to cover the deficit?　赤字を埋める計画を変更する前に危険性を検討しましたか。",
+      "exampleRef": "L06-U07.usage.weigh.example"
+    },
+    {
+      "id": "L06-U07.usage.flash",
+      "lexicalRefs": [
+        "L06-U07.scene.flash",
+        "L06-U07.scene.literally"
+      ],
+      "form": "The light literally flashed a hundred times. I counted.",
+      "meaning": "ランプは文字どおり百回光りました。数えたのです。",
+      "conditions": "literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "contrast": "Did the screen literally flash all night, or just for an hour?　画面は本当に一晩中点滅しましたか、それとも一時間だけですか。",
+      "exampleRef": "L06-U07.usage.flash.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U07.sound.update",
+      "rule": "We have の have は単独で強く読む /hæv/ より弱い /həv/ や /əv/ になり、短縮形 we've では /v/ が直前の母音に続きます。",
+      "contrast": "完了した作業の語に移る前に、上の歯を下唇に軽く当て、声を出したまま息を通します。have が短くても、後ろの過去分詞と合わせて聞きます。短縮しない言い方でも練習できます。",
+      "exampleRef": "L06-U07.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U07.worked",
+      "en": "We have made progress on the map. We have added six of the nine stops. We are waiting for three names.",
+      "ja": "地図の作業が進みました。九つの停留所のうち六つを加えました。三つの名前を待っています。",
+      "analysis": "have を軽く、made と added を明瞭に読みます。六つは今までの合計で、九つとの差の三つは名前を待つ分です。完成予定時刻はまだ分かりません。",
+      "audio": {
+        "id": "L06-U07-line-0",
+        "rightsRef": "formant",
+        "sha256": "6f10acb2e4df57b3805a3c214f3603ad883bb7589d38a436fb588422a34478e6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.update"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る、または今ある数を示す"
+        },
+        {
+          "surface": "made",
+          "gloss": "progress と合わせて進んだ"
+        },
+        {
+          "surface": "progress",
+          "senseRef": "L06-U07.focus.progress"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に関して、曜日を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る、または今ある数を示す"
+        },
+        {
+          "surface": "added",
+          "gloss": "加えた"
+        },
+        {
+          "surface": "six",
+          "gloss": "六つ、六件"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜のうち"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九つの"
+        },
+        {
+          "surface": "stops",
+          "gloss": "停留所"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜している"
+        },
+        {
+          "surface": "waiting",
+          "gloss": "待っている"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のために"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つ、三時"
+        },
+        {
+          "surface": "names",
+          "gloss": "名前"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.listening.1",
+      "en": "We've made progress on the invitations. We've printed thirty of the fifty cards.",
+      "ja": "招待状の作業が進みました。五十枚のうち三十枚を印刷しました。",
+      "analysis": "printed の前に短い音があります。thirty は済んだ枚数で、fifty は全体です。",
+      "audio": {
+        "id": "L06-U07-line-1",
+        "rightsRef": "formant",
+        "sha256": "0faa3527a905d5f0c5c311b017b389084708c4307bb03482d747c0a12a744279",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.update"
+      ],
+      "tokens": [
+        {
+          "surface": "We've",
+          "gloss": "we have の短縮形"
+        },
+        {
+          "surface": "made",
+          "gloss": "progress と合わせて進んだ"
+        },
+        {
+          "surface": "progress",
+          "gloss": "進み具合"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に関して、曜日を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "invitations",
+          "gloss": "招待状"
+        },
+        {
+          "surface": "We've",
+          "gloss": "we have の短縮形"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷した"
+        },
+        {
+          "surface": "thirty",
+          "gloss": "三十"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜のうち"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "fifty",
+          "gloss": "五十"
+        },
+        {
+          "surface": "cards",
+          "gloss": "カード"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.listening.2",
+      "en": "We had seven replies on Friday. We have eleven now. We've heard from four more people, but we still need six replies.",
+      "ja": "金曜には返事が七件ありました。今は十一件です。さらに四人から返事がありましたが、まだ六件必要です。",
+      "analysis": "have eleven は今ある数です。短縮された have の後に heard が続く所は、新たに返事が来たことを表します。",
+      "audio": {
+        "id": "L06-U07-line-2",
+        "rightsRef": "formant",
+        "sha256": "99a70f5b2f0be58cfae2467b1fe41768c6967417e1dc94445c939ecf287be678",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.update"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "had",
+          "gloss": "〜があった"
+        },
+        {
+          "surface": "seven",
+          "gloss": "七件"
+        },
+        {
+          "surface": "replies",
+          "gloss": "返事"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に関して、曜日を示す"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る、または今ある数を示す"
+        },
+        {
+          "surface": "eleven",
+          "gloss": "十一件"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "We've",
+          "gloss": "we have の短縮形"
+        },
+        {
+          "surface": "heard",
+          "gloss": "from と合わせて便りを受けた"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "four",
+          "gloss": "四人、四時"
+        },
+        {
+          "surface": "more",
+          "gloss": "さらに"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要としている"
+        },
+        {
+          "surface": "six",
+          "gloss": "六つ、六件"
+        },
+        {
+          "surface": "replies",
+          "gloss": "返事"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.listening.3",
+      "en": "Our goal was to test both microphones by three. It's four now. We've tested one. The other one needs a new battery.",
+      "ja": "三時までにマイク二本を試す予定でした。今は四時です。一本を試しました。もう一本には新しい電池が要ります。",
+      "analysis": "both で二本と分かります。短い We've の後ろの tested が済んだ作業です。",
+      "audio": {
+        "id": "L06-U07-line-3",
+        "rightsRef": "formant",
+        "sha256": "c54f7f0179bf631ff7a8c1f4fea7e2e115d8b3fbf6f78eb512e595ac5c7fc9f1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.update"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "goal",
+          "gloss": "目標"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "to",
+          "gloss": "次にする動作を示す"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "both",
+          "gloss": "二つとも"
+        },
+        {
+          "surface": "microphones",
+          "gloss": "マイク"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つ、三時"
+        },
+        {
+          "surface": "It's",
+          "gloss": "it is の短縮形で時刻を示す"
+        },
+        {
+          "surface": "four",
+          "gloss": "四人、四時"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "We've",
+          "gloss": "we have の短縮形"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "one",
+          "gloss": "一本"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "other",
+          "gloss": "残りの"
+        },
+        {
+          "surface": "one",
+          "gloss": "一本"
+        },
+        {
+          "surface": "needs",
+          "gloss": "必要としている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "battery",
+          "gloss": "電池"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.listening.4",
+      "en": "We've made progress on the signs. The plan was to hang five by noon. It's noon, and we've hung three. We need a longer ladder for the other two.",
+      "ja": "看板の作業が進みました。正午までに五枚を取り付ける予定でした。今が正午で、三枚を取り付けました。残り二枚にはもっと長いはしごが必要です。",
+      "analysis": "hang の過去分詞が hung です。全体から残りを出し、その二枚に必要な物を依頼します。",
+      "audio": {
+        "id": "L06-U07-line-4",
+        "rightsRef": "formant",
+        "sha256": "ade195fae3907a34cfa5d235cd77e17630125317e776eedd65d31697ee996e4b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.update"
+      ],
+      "tokens": [
+        {
+          "surface": "We've",
+          "gloss": "we have の短縮形"
+        },
+        {
+          "surface": "made",
+          "gloss": "progress と合わせて進んだ"
+        },
+        {
+          "surface": "progress",
+          "gloss": "進み具合"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に関して、曜日を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "signs",
+          "gloss": "看板"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "to",
+          "gloss": "次にする動作を示す"
+        },
+        {
+          "surface": "hang",
+          "gloss": "掛ける、取り付ける"
+        },
+        {
+          "surface": "five",
+          "gloss": "五枚"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        },
+        {
+          "surface": "It's",
+          "gloss": "it is の短縮形で時刻を示す"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "we've",
+          "gloss": "we have の短縮形"
+        },
+        {
+          "surface": "hung",
+          "gloss": "取り付けた"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つ、三時"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要としている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "longer",
+          "gloss": "もっと長い"
+        },
+        {
+          "surface": "ladder",
+          "gloss": "はしご"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "other",
+          "gloss": "残りの"
+        },
+        {
+          "surface": "two",
+          "gloss": "二枚"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.usage.publisher.example",
+      "en": "The publisher asked three classical musicians about their profession.",
+      "ja": "出版社はクラシックの音楽家三人に職業について尋ねました。",
+      "analysis": "a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "audio": {
+        "id": "L06-U07-line-5",
+        "rightsRef": "formant",
+        "sha256": "fd4ca0b9b96ed48bcd5e978d2f156bedca4657c7b83004ed15026509fc7d5e9f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.usage.publisher"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "publisher",
+          "senseRef": "L06-U07.scene.publisher"
+        },
+        {
+          "surface": "asked",
+          "gloss": "尋ねた"
+        },
+        {
+          "surface": "three",
+          "gloss": "三人の"
+        },
+        {
+          "surface": "classical",
+          "senseRef": "L06-U07.scene.classical"
+        },
+        {
+          "surface": "musicians",
+          "gloss": "音楽家たち"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について。"
+        },
+        {
+          "surface": "their",
+          "gloss": "彼らの"
+        },
+        {
+          "surface": "profession",
+          "senseRef": "L06-U07.scene.profession"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.usage.golf.example",
+      "en": "The golf club discussed refunds versus other forms of compensation.",
+      "ja": "ゴルフ場は返金とそれ以外の補償方法を比較検討しました。",
+      "analysis": "versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "audio": {
+        "id": "L06-U07-line-6",
+        "rightsRef": "formant",
+        "sha256": "73e33cdf4886e7cfec04f377de19e5131f094a77a2b558b8091bf4ac0aa49f71",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.usage.golf"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "golf",
+          "senseRef": "L06-U07.scene.golf"
+        },
+        {
+          "surface": "club",
+          "gloss": "クラブ、ゴルフ場"
+        },
+        {
+          "surface": "discussed",
+          "gloss": "話し合った"
+        },
+        {
+          "surface": "refunds",
+          "gloss": "返金"
+        },
+        {
+          "surface": "versus",
+          "senseRef": "L06-U07.scene.versus"
+        },
+        {
+          "surface": "other",
+          "gloss": "ほかの"
+        },
+        {
+          "surface": "forms",
+          "gloss": "方法"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "compensation",
+          "senseRef": "L06-U07.scene.compensation"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.usage.weigh.example",
+      "en": "We weighed two ways to modify the plan and reduce the deficit.",
+      "ja": "計画を修正して赤字を減らす二つの方法を慎重に検討しました。",
+      "analysis": "weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "audio": {
+        "id": "L06-U07-line-7",
+        "rightsRef": "formant",
+        "sha256": "e38c81187128c358a5e6f19653f7df867e578ad4849d0a6f004470d3b3cb1384",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.usage.weigh"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "weighed",
+          "senseRef": "L06-U07.scene.weigh"
+        },
+        {
+          "surface": "two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "ways",
+          "gloss": "方法"
+        },
+        {
+          "surface": "to",
+          "gloss": "方法の内容を示す"
+        },
+        {
+          "surface": "modify",
+          "senseRef": "L06-U07.scene.modify"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "reduce",
+          "gloss": "減らす"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "deficit",
+          "senseRef": "L06-U07.scene.deficit"
+        }
+      ]
+    },
+    {
+      "id": "L06-U07.usage.flash.example",
+      "en": "The light literally flashed a hundred times. I counted.",
+      "ja": "ランプは文字どおり百回光りました。数えたのです。",
+      "analysis": "literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "audio": {
+        "id": "L06-U07-line-8",
+        "rightsRef": "formant",
+        "sha256": "2ab4fb5df76b71a69097183d514289acaaa2c6a842748baa744dc42eeb1284df",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U07.usage.flash"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "light",
+          "gloss": "ランプ"
+        },
+        {
+          "surface": "literally",
+          "senseRef": "L06-U07.scene.literally"
+        },
+        {
+          "surface": "flashed",
+          "senseRef": "L06-U07.scene.flash"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "hundred",
+          "gloss": "百"
+        },
+        {
+          "surface": "times",
+          "gloss": "回"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "counted",
+          "gloss": "数えた"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U07-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We have cleaned eight rooms in total. Four of those were ready yesterday. 今までに掃除したのは十二部屋でしょうか。",
+      "answer": "八部屋です。",
+      "reason": "in total で合計、of those でそのうちの四部屋と分かります。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「進捗報告・理由・比較」の手掛かりを探します。",
+      "answer": "We have made progress. We have ＋ 過去分詞 ＋ 完了数 ＋ of ＋ 全体数と単位。",
+      "reason": "状況の報告で make progress と組み合わせます。この意味では一つ、二つと数えず、どのくらい進んだかを表します。確認済みの件数を続けると伝わりやすくなります。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading",
+        "L06-U07-goal-listening",
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.scene.publisher",
+        "L06-U07.scene.classical",
+        "L06-U07.scene.profession",
+        "L06-U07.scene.golf",
+        "L06-U07.scene.versus",
+        "L06-U07.scene.compensation",
+        "L06-U07.scene.weigh",
+        "L06-U07.scene.deficit",
+        "L06-U07.scene.modify",
+        "L06-U07.scene.flash",
+        "L06-U07.scene.literally",
+        "L06-U07.update",
+        "L06-U07.usage.publisher",
+        "L06-U07.usage.golf",
+        "L06-U07.usage.weigh",
+        "L06-U07.usage.flash",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。地図の作業が進みました。九つの停留所のうち六つを加えました。三つの名前を待っています。",
+      "answer": "We have made progress on the map. We have added six of the nine stops. We are waiting for three names.",
+      "reason": "have を軽く、made と added を明瞭に読みます。六つは今までの合計で、九つとの差の三つは名前を待つ分です。完成予定時刻はまだ分かりません。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading",
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07-completion",
+      "stage": "completion",
+      "prompt": "「作業はかなり進みました」と伝えます。We have ___ good progress. に make、made のどちらを入れますか。",
+      "answer": "made",
+      "reason": "現在完了は have に過去分詞を続けます。good は進み具合を説明しています。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading",
+        "L06-U07-goal-writing"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "短くなった助動詞を戻して、二文目を英語で言い直します。残りは何枚ですか。",
+      "answer": "We have printed thirty of the fifty cards.　残りは二十枚です。",
+      "reason": "printed の前に短い音があります。thirty は済んだ枚数で、fifty は全体です。　音声を確認　We've made progress on the invitations. We've printed thirty of the fifty cards.　招待状の作業が進みました。五十枚のうち三十枚を印刷しました。",
+      "objectiveRefs": [
+        "L06-U07-goal-listening",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ],
+      "sentenceRef": "L06-U07.listening.1"
+    },
+    {
+      "id": "L06-U07.usage.publisher.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。出版社はクラシックの音楽家三人に職業について尋ねました。",
+      "answer": "The publisher asked three classical musicians about their profession.",
+      "reason": "a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.publisher",
+        "L06-U07.scene.publisher",
+        "L06-U07.scene.classical",
+        "L06-U07.scene.profession"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.golf.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ゴルフ場は返金とそれ以外の補償方法を比較検討しました。",
+      "answer": "The golf club discussed refunds versus other forms of compensation.",
+      "reason": "versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.golf",
+        "L06-U07.scene.golf",
+        "L06-U07.scene.versus",
+        "L06-U07.scene.compensation"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.weigh.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。計画を修正して赤字を減らす二つの方法を慎重に検討しました。",
+      "answer": "We weighed two ways to modify the plan and reduce the deficit.",
+      "reason": "weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.weigh",
+        "L06-U07.scene.weigh",
+        "L06-U07.scene.deficit",
+        "L06-U07.scene.modify"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.flash.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ランプは文字どおり百回光りました。数えたのです。",
+      "answer": "The light literally flashed a hundred times. I counted.",
+      "reason": "literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.flash",
+        "L06-U07.scene.flash",
+        "L06-U07.scene.literally"
+      ]
+    },
+    {
+      "id": "L06-U07-processing",
+      "stage": "processing",
+      "prompt": "The morning goal was to fit one handle on each of ten doors and paint four signs. It is now noon. We have fitted eight handles and painted all four signs. Yesterday we fitted four handles, so we have doubled our daily count so far. The last two handles are still on the truck. We cannot finish the doors until the truck arrives. 「昨日の倍だから予定通り」と言ってよいですか。午前の目標ごとに説明し、次の確認先を挙げます。",
+      "answer": "看板は四枚とも塗れました。取っ手は昨日の四個から今日八個に倍増しても、午前の目標十個に二個足りません。配送担当に到着予定を尋ねます。",
+      "reason": "昨日の件数と今日の目標を区別します。all four は完了を示し、still on the truck が残る作業の制約です。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07-audio-task-1",
+      "stage": "listening",
+      "prompt": "現在の合計、増えた数、残りを分けます。have の後ろがすぐ数になった所も復唱します。",
+      "answer": "合計十一件、増加四件、残り六件です。We have eleven now.",
+      "reason": "have eleven は今ある数です。短縮された have の後に heard が続く所は、新たに返事が来たことを表します。　音声を確認　We had seven replies on Friday. We have eleven now. We've heard from four more people, but we still need six replies.　金曜には返事が七件ありました。今は十一件です。さらに四人から返事がありましたが、まだ六件必要です。",
+      "objectiveRefs": [
+        "L06-U07-goal-listening"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ],
+      "sentenceRef": "L06-U07.listening.2"
+    },
+    {
+      "id": "L06-U07-writing",
+      "stage": "writing",
+      "prompt": "今日の目標は午前中に六人に連絡することでした。昼までに四人と話し、二人は電話に出ませんでした。進捗と残りの対応を同僚に書きます。",
+      "answer": "We've made progress, but we missed our goal of speaking to six people by noon. We've spoken to four people. The other two didn't answer, so we'll try again later.",
+      "reason": "発信自体は六件でも、目標は人と話すことです。その違いを説明できる表現にします。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update"
+      ]
+    },
+    {
+      "id": "L06-U07-speaking",
+      "stage": "speaking",
+      "prompt": "先週は二つの会場のどちらにも席を用意できませんでした。今は両会場とも座席の準備が終わり、音響の確認だけが残っています。進展を報告し、「すぐに開場できますか」と聞かれたら残る作業を理由に答えます。",
+      "answer": "Last week we had no seats ready in either hall. We've made progress. We've set up the seats in both halls. We can't open yet because we still need to check the sound.",
+      "reason": "either と否定で先週はどちらも未完了、both で今は両方の座席がそろったと伝えます。座席と開場の準備は範囲が異なります。",
+      "objectiveRefs": [
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。地図の作業が進みました。九つの停留所のうち六つを加えました。三つの名前を待っています。",
+      "answer": "We have made progress on the map. We have added six of the nine stops. We are waiting for three names.",
+      "reason": "We have の have は単独で強く読む /hæv/ より弱い /həv/ や /əv/ になり、短縮形 we've では /v/ が直前の母音に続きます。",
+      "objectiveRefs": [
+        "L06-U07-goal-listening",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ],
+      "sentenceRef": "L06-U07.worked"
+    },
+    {
+      "id": "L06-U07-audio-task-2",
+      "stage": "revisit",
+      "prompt": "期限と現在時刻を聞き分け、進んだ割合と遅れている理由を答えます。",
+      "answer": "三時が期限で、今は四時です。半分が済み、もう一本は電池待ちです。",
+      "reason": "both で二本と分かります。短い We've の後ろの tested が済んだ作業です。　音声を確認　Our goal was to test both microphones by three. It's four now. We've tested one. The other one needs a new battery.　三時までにマイク二本を試す予定でした。今は四時です。一本を試しました。もう一本には新しい電池が要ります。",
+      "objectiveRefs": [
+        "L06-U07-goal-listening",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ],
+      "sentenceRef": "L06-U07.listening.3"
+    },
+    {
+      "id": "L06-U07.usage.publisher.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。クラシック音楽の指導という仕事についての案内を求めているのはどの出版社ですか。",
+      "answer": "Which publisher wants a guide to the profession of teaching classical music?",
+      "reason": "最初の用例と比べましょう。The publisher asked three classical musicians about their profession.　a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing"
+      ],
+      "targets": [
+        "L06-U07.usage.publisher",
+        "L06-U07.scene.publisher",
+        "L06-U07.scene.classical",
+        "L06-U07.scene.profession"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.golf.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。補償に現金と利用券のどちらを使うかについてゴルフ場はどう決めましたか。",
+      "answer": "What did the golf club decide about cash versus tickets as compensation?",
+      "reason": "最初の用例と比べましょう。The golf club discussed refunds versus other forms of compensation.　versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing"
+      ],
+      "targets": [
+        "L06-U07.usage.golf",
+        "L06-U07.scene.golf",
+        "L06-U07.scene.versus",
+        "L06-U07.scene.compensation"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.weigh.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。赤字を埋める計画を変更する前に危険性を検討しましたか。",
+      "answer": "Did they weigh the risks before modifying the plan to cover the deficit?",
+      "reason": "最初の用例と比べましょう。We weighed two ways to modify the plan and reduce the deficit.　weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing"
+      ],
+      "targets": [
+        "L06-U07.usage.weigh",
+        "L06-U07.scene.weigh",
+        "L06-U07.scene.deficit",
+        "L06-U07.scene.modify"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.flash.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。画面は本当に一晩中点滅しましたか、それとも一時間だけですか。",
+      "answer": "Did the screen literally flash all night, or just for an hour?",
+      "reason": "最初の用例と比べましょう。The light literally flashed a hundred times. I counted.　literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "objectiveRefs": [
+        "L06-U07-goal-writing"
+      ],
+      "targets": [
+        "L06-U07.usage.flash",
+        "L06-U07.scene.flash",
+        "L06-U07.scene.literally"
+      ]
+    },
+    {
+      "id": "L06-U07-audio-task-3",
+      "stage": "transfer",
+      "prompt": "現場の係に予定と現状を英語でメモし、次に必要な物を理由付きで口頭で依頼します。",
+      "answer": "We planned to hang five signs by noon. We have hung three. Could you bring a longer ladder for the last two?",
+      "reason": "hang の過去分詞が hung です。全体から残りを出し、その二枚に必要な物を依頼します。　音声を確認　We've made progress on the signs. The plan was to hang five by noon. It's noon, and we've hung three. We need a longer ladder for the other two.　看板の作業が進みました。正午までに五枚を取り付ける予定でした。今が正午で、三枚を取り付けました。残り二枚にはもっと長いはしごが必要です。",
+      "objectiveRefs": [
+        "L06-U07-goal-listening",
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ],
+      "sentenceRef": "L06-U07.listening.4"
+    },
+    {
+      "id": "L06-U07-transfer",
+      "stage": "transfer",
+      "prompt": "編集の引き継ぎです。We've cut ten minutes from the film. We planned to cut eight. The sound is still out of step with the picture. 映像の短縮と音の調整を別々に英語で記録します。もう上映できるかと聞かれたら確認事項を一つ口頭で返します。",
+      "answer": "We've cut two minutes more than planned. The sound still needs work. Can we check the sound against the picture before the show?",
+      "reason": "短縮の量は予定を超えました。超えたことが望ましいとも、音の調整まで済んだとも決められません。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading",
+        "L06-U07-goal-writing",
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.focus.progress",
+        "L06-U07.update",
+        "L06-U07.sound.update"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.publisher.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。どうやって専門職に就いたかとクラシック音楽を選んだ理由を出版社に伝えてください。",
+      "answer": "Tell the publisher how you entered the profession and why you chose classical music.",
+      "reason": "最初の用例と比べましょう。The publisher asked three classical musicians about their profession.　a publisher は出版を担う会社にも人にも使えます。profession は収入を得る活動のうち、特に訓練や専門知識を要する仕事に使える語です。",
+      "objectiveRefs": [
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.publisher",
+        "L06-U07.scene.publisher",
+        "L06-U07.scene.classical",
+        "L06-U07.scene.profession"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.golf.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ゴルフの無料レッスンと現金による補償にかかる費用を比べてください。",
+      "answer": "Compare the cost of free golf lessons versus cash compensation.",
+      "reason": "最初の用例と比べましょう。The golf club discussed refunds versus other forms of compensation.　versus は二つの案を並べて比べるときにも使います。ここで refunds は補償の一種なので other を落とさず読みましょう。",
+      "objectiveRefs": [
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.golf",
+        "L06-U07.scene.golf",
+        "L06-U07.scene.versus",
+        "L06-U07.scene.compensation"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.weigh.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。赤字が出ています。予算を変更する前に代案を慎重に比べてください。",
+      "answer": "We have a deficit. Please weigh the alternatives before you modify the budget.",
+      "reason": "最初の用例と比べましょう。We weighed two ways to modify the plan and reduce the deficit.　weigh の後に方法やリスクがあれば、物の重さを量る意味から離れて検討すると読めます。検討だけで変更したとは限りません。",
+      "objectiveRefs": [
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.weigh",
+        "L06-U07.scene.weigh",
+        "L06-U07.scene.deficit",
+        "L06-U07.scene.modify"
+      ]
+    },
+    {
+      "id": "L06-U07.usage.flash.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。表示は文字どおり毎秒光ります。間隔を確認できますか。",
+      "answer": "The sign flashes literally every second. Can you check the timing?",
+      "reason": "最初の用例と比べましょう。The light literally flashed a hundred times. I counted.　literally は強調にも使われます。数えたという後続の説明を根拠に、ここでは誇張せず百回だと述べていると読めます。",
+      "objectiveRefs": [
+        "L06-U07-goal-speaking"
+      ],
+      "targets": [
+        "L06-U07.usage.flash",
+        "L06-U07.scene.flash",
+        "L06-U07.scene.literally"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U07.column.1",
+      "title": "進み具合は数えられないのか",
+      "category": "名詞の可算性と測定",
+      "depth": "phenomenon",
+      "summaryQuestion": "一日に二度も仕事が進んだのに、なぜ progress を二つと数えないのか。",
+      "requiredUnitRefs": [
+        "L06-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U07-goal-reading",
+        "L06-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "一日に二度も仕事が進んだのに、なぜ progress を二つと数えないのか。",
+          "answerRefs": [
+            "L06-U07.column.1.p2",
+            "L06-U07.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U07.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U07.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U07.column.1.p1",
+          "type": "connection",
+          "body": "壁の端から絵を描き始め、朝に一メートル、午後にもう一メートル塗りました。We made progress twice today.（今日は二度作業が進みました）と書いた後、何を二つと数えたか考えてみましょう。二つの進展でしょうか。作業した機会でしょうか。明日は同じ二メートルを一度に描くとします。今日より少ししか進まないと報告する理由はあるでしょうか。"
+        },
+        {
+          "id": "L06-U07.column.1.p2",
+          "type": "mechanism",
+          "body": "数を置くには、どこからどこまでで一つとするかを決める必要があります。壁に一メートルずつ線を引けば、何区画塗ったかを問えます。休憩で区切れば、何回作業したかを問えます。線を半メートルごとに引き直すだけで、塗った区画数は倍になります。休憩が増えたわけでも、仕事が余計に進んだわけでもありません。数える単位の選び方によって、同じ出来事に違う数が付けられます。"
+        },
+        {
+          "id": "L06-U07.column.1.p3",
+          "type": "evidence",
+          "body": "Cambridge の文法解説は progress を一つ、二つと数えない名詞として扱い、make と組み合わせることが多いと説明します。英語でこうした扱いをする名詞を不可算名詞と呼びます。We painted two sections.（二区画塗りました）の sections なら数える区切りを与えられます。We made progress. だけでは、区画なのか回数なのか、面積や長さなのかを決めていません。"
+        },
+        {
+          "id": "L06-U07.column.1.p4",
+          "type": "alternative",
+          "body": "「物に触れられないから数えられない」という説明はどうでしょう。We reached two goals.（二つの目標を達成しました）の目標も手で触れることはできませんが、区画を塗ることと道具を片付けることを一つずつ数えられます。逆に、数えない名詞では量を比べられないという考えも試せます。同じ幅と仕上げで、昨日は一メートル、今日は二メートルなら、We made more progress today.（今日は前より進みました）と言えます。"
+        },
+        {
+          "id": "L06-U07.column.1.p5",
+          "type": "limitations",
+          "body": "この例で twice が数えたのは仕事が進んだ機会です。進み具合を報告する際に、回数と作業量のどちらを比較するかは話し手が補います。壁の区切りの例は、語の扱いを納得する工夫です。区切りさえ想像すれば全ての名詞の文法を予測できるという証明ではありません。数を伝える必要があれば、区画や回数を明示するのが有効です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U07.column.1.c1",
+          "statement": "進展を表す progress は不可算名詞として扱い、make と組み合わせることが多い。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aProgress",
+              "locator": "Progress の不可算名詞の説明と make の用例",
+              "relation": "進展と、進展した機会や塗った区画を区別し、同じ仕事を複数の単位で測る例を作った。"
+            }
+          ],
+          "limitations": "区切りの有無から全ての名詞の数え方が導けるという主張ではない。",
+          "blockRef": "L06-U07.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aProgress"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U07.column.2",
+      "title": "一時間の作業で何台仕上がったか",
+      "category": "完了と進行の意味論",
+      "depth": "phenomenon",
+      "summaryQuestion": "いままで作業していたことを認めながら、一台も仕上がっていないと言えるのはどの報告か。",
+      "requiredUnitRefs": [
+        "L06-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U07-goal-reading",
+        "L06-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "いままで作業していたことを認めながら、一台も仕上がっていないと言えるのはどの報告か。",
+          "answerRefs": [
+            "L06-U07.column.2.p2",
+            "L06-U07.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U07.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U07.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U07.column.2.p1",
+          "type": "connection",
+          "body": "自転車の整備会で二人の声を聞きました。I've cleaned three bikes.（自転車を三台きれいにしました）と I've been cleaning three bikes.（自転車三台の掃除をしてきました）です。二人とも一時間前から作業しています。ここで一人だけが続けて None of them is ready yet.（どれもまだ準備できていません）と言いました。どちらの人か言い当てられるでしょうか。"
+        },
+        {
+          "id": "L06-U07.column.2.p2",
+          "type": "mechanism",
+          "body": "まず、作業台を離れてよい条件は掃除の完了だけだと決めます。最初の人の言い方は三台それぞれで掃除が済んだという報告になります。二人目の言い方は、三台を相手に取り組んできた作業を内側から見せます。タイヤを三台分順に洗った後、まだどの車体も拭いていないという筋も作れます。数字は同じでも、前者では終えた対象の数、後者では手を付けた対象の数として読めます。"
+        },
+        {
+          "id": "L06-U07.column.2.p3",
+          "type": "evidence",
+          "body": "Cambridge の解説は、動作を表す動詞を現在完了の単純形にすると出来事の完了を際立たせられる一方、have been と動詞の -ing 形を使う現在完了進行形では過去から今に続く活動を表せると対比します。British Council も活動が続く場合を説明します。自転車の例で確かめたいのは、その活動の説明に台数が含まれていても、一台ごとの終了点を通過したことまで表すかです。"
+        },
+        {
+          "id": "L06-U07.column.2.p4",
+          "type": "alternative",
+          "body": "ところが整備会の出口で別の人がベルを取り付ける必要があれば、掃除を終えた三台にも「まだ準備できていない」と言えます。こうなると最初の報告とも矛盾しません。そこで続きを I haven't finished cleaning even one.（掃除を終えたのは一台もありません）に替えます。同じ三台の同じ掃除について話す限り、今度は最初の報告と衝突します。準備が整ったかと、掃除が終わったかを分けたことで、どの食い違いが言い方から生まれたのかが見えます。"
+        },
+        {
+          "id": "L06-U07.column.2.p5",
+          "type": "limitations",
+          "body": "初めの問いに、準備の意味を確かめず答えることはできません。進行形を聞いただけで完了がゼロと決めるのも早く、二台を終えて三台目に取り組んでいる場合もあります。時制の名前から残りを計算せず、担当者が数えている対象と、何を済ませれば一件と記録するかを確かめます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U07.column.2.c1",
+          "statement": "動作を表す動詞で現在完了の単純形は完了を際立たせ、進行形で過去から今までの活動を述べられる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aAspects",
+              "locator": "Completed or continuing events の対比",
+              "relation": "三台という対象数を固定し、掃除が済んだ台数までその言い方で伝わるかを検討した。"
+            }
+          ],
+          "limitations": "いつでも二形式が異なる事実を表すとは限らず、完了条件は語と場面に依存する。",
+          "blockRef": "L06-U07.column.2.p3"
+        },
+        {
+          "id": "L06-U07.column.2.c2",
+          "statement": "過去から今に続く活動を述べる現在完了進行形の用法がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPerf",
+              "locator": "Present perfect continuous、過去に始まった活動の継続",
+              "relation": "活動の対象を示す数を、そのまま完了数と読むことへの反例に用いた。"
+            }
+          ],
+          "limitations": "個別の自転車の仕上がりや作業者の能力を示す資料ではない。",
+          "blockRef": "L06-U07.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aAspects",
+        "basicPerf"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

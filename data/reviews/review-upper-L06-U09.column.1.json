@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L06-U09.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U09.column.1",
+  "contentHash": "a7345c226519b163622ce865193469b8550bb23fb080c27d217d533cbdf56ba3",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucApposition",
+      "locator": "Purdue OWL の Appositives の定義、Punctuation of appositives",
+      "check": "名詞に説明や特定を担う名詞などを並べることを確認。情報が対象の特定に不可欠かどうかに応じてコンマを使い分ける説明が、名簿の設定を変える例に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "in July の in が空間の意味に偏り、new photographer を新人と限定していた。",
+      "resolution": "月名の前での意味を補い、写真家は新しく加わった人と記すよう修正された。",
+      "blocking": false
+    },
+    {
+      "problem": "第2コラムの聞き取れなかった場所について、候補を提示できる根拠が弱かった。",
+      "resolution": "場所は不明瞭ながら喫茶店と推測した前提を加え、三つの聞き返しを同じ状況で比べられることを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "聞き返しの音調に既登録資料と重なる書誌があった。",
+      "resolution": "既存 bClarify に統一し、該当節と補助資料を再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "ミナ、画家、両条件を満たす人を数え、コンマと語順に関する説明を、先行会話と完全な同名同職の反例で試す。口頭の人数を保証する主張をせず、名簿の条件の下の推論として成立する。"
+}

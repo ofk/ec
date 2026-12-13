@@ -1,0 +1,66 @@
+{
+  "id": "review-upper-L06-U09",
+  "schemaVersion": 1,
+  "entityId": "L06-U09",
+  "contentHash": "b9802d2b65e1140b29edc7034ed30aeb557958fc18e221ec50fde374901b76f2",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucRepeat",
+      "locator": "Collins COBUILD の repeat の語形、発言・動作の反復および米音欄",
+      "check": "自分の発言や他者の言葉を再び述べる用法があり、復唱してもらう見本と住所の復唱に合う。動作自体を繰り返す用法の区別も可能。"
+    },
+    {
+      "sourceRef": "ucApposition",
+      "locator": "Purdue OWL の Appositives の定義、Punctuation of appositives",
+      "check": "名詞に説明や特定を担う名詞などを並べることを確認。情報が対象の特定に不可欠かどうかに応じてコンマを使い分ける説明が、名簿の設定を変える例に合う。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch の Contrasting and Clarifying、例の前後",
+      "check": "対照させたい語を一人の文内でも応答間でも強められる。聞き返し、種類の言い直し、聞き手の復唱で異なる箇所に着目する練習を支える。"
+    },
+    {
+      "sourceRef": "bClarify",
+      "locator": "Requests for Clarification 冒頭と Practice 1",
+      "check": "疑問の語尾を上げて聞き返す用法と、聞き取れたが信じにくい場合を確認。章は上昇だけで意図を決めず応答も聞くよう制限した。"
+    },
+    {
+      "sourceRef": "ucRepair",
+      "locator": "PLOS ONE e0136100 の十二言語の資料抽出、修復開始三種と長さの分析",
+      "check": "自由な聞き返し、箇所の限定、候補の提示という比較、平均3.7、10.4、13.0文字を照合した。元の発話に対する修復の相対的な長さの縮小と全体の所要時間は区別されている。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の見出しと順位、ファイル指紋",
+      "check": "repeat 1253、personnel 2501 から gear 2513 までの配当12語の各順位を照合。反復発話という語義単位の順位にしていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "in July の in が空間の意味に偏り、new photographer を新人と限定していた。",
+      "resolution": "月名の前での意味を補い、写真家は新しく加わった人と記すよう修正された。",
+      "blocking": false
+    },
+    {
+      "problem": "第2コラムの聞き取れなかった場所について、候補を提示できる根拠が弱かった。",
+      "resolution": "場所は不明瞭ながら喫茶店と推測した前提を加え、三つの聞き返しを同じ状況で比べられることを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "聞き返しの音調に既登録資料と重なる書誌があった。",
+      "resolution": "既存 bClarify に統一し、該当節と補助資料を再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "repeat の目的語を一語、氏名、内容を示す節へ変化させ、同格で一人を二通りに指すことと複数の人を挙げることを区別した。補助例は disagree on と issue への tackle、expenditure と exceed の役割を維持した。",
+  "translation": "電話相手のジョーと送信先二人を区別し、写真家の経験年数を訳に加えていない。フォルダーとファイルの訂正、コーチの人数、送付先の候補と合意を日本語でも話者別に追える。",
+  "scope": "同格による言い換えを聞き返しや復唱の応答につなぎ、誤解が解消されたか点検する。発展では対象の特定と、返答の相対的な長さという異なる問いを設定している。",
+  "audio": "13見出しの発音表記、10台本と割当を点検。会話4件の発話数は順に2、4、3、5で、一人目と二人目の交替と meSpeak en-us / en の合成表示に対応する。音声自体の聴感や休止時間を測ったものではない。",
+  "assessment": "人物・職業の誤解や資料の種別、車輪の数を修正させ、試験は版の違い、集まるホール、週、港行きの確認と分離。発話では繰り返した相手への確認まで求めている。"
+}

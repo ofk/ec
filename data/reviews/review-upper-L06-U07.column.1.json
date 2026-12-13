@@ -1,0 +1,50 @@
+{
+  "id": "review-upper-L06-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U07.column.1",
+  "contentHash": "64f6d1bf4c53b42799ea2774b9e89a4665297d4b9c351345cc5f98ad6474fe1f",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aProgress",
+      "locator": "Progress の冒頭の make を含む文と不可算の説明",
+      "check": "進展を表す名詞と make の組み合わせを確認。回数や長さに区切りを与える壁の思考実験は独自の説明であり、物理的な可触性から数え方を導いていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初日以前の完了分が不明で昨日からの増分を確定できなかった。",
+      "resolution": "作業開始を昨日と明示し、累積数との差を取れる。",
+      "blocking": false
+    },
+    {
+      "problem": "扉の枚数と取っ手の個数の対応が明示されなかった。",
+      "resolution": "扉十枚に一個ずつという目標を明示し、残り二個と判断できる。",
+      "blocking": false
+    },
+    {
+      "problem": "three classical musicians の語注が物の個数を示していた。",
+      "resolution": "三人のとする修正を再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "発話練習と試験の比較方法と応答が近かった。",
+      "resolution": "会場の座席と音響確認を区別して開場の可否を判断する発話に変更した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ長さの壁で休憩と区画を独立に変え、進み具合、回数、塗った量を分ける。目標を数えられる事実が可触性説に効く。教材内の例は測定の説明に有効だが語ごとの可算性の予測までは扱えない。"
+}

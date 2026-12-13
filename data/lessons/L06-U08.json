@@ -1,0 +1,1715 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U08",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bSuggest",
+    "bSuggestion",
+    "bMitTone",
+    "bPragmatics",
+    "ngsl"
+  ],
+  "introduction": "手順書を見てもらったら、疑問文の横に「ここは直してください」と書き込みがありました。両方とも作業の指示でしょうか。読み手が困った所、解決案、締め切りを別々に拾い、どれを今直すか判断します。意図が曖昧な所では、自分の解釈を相手に確かめます。",
+  "summary": "「なぜ」に理由を答えた所と、提案への賛否を返した所を比べます。選んだ返事で相手の疑問が残るなら、前後を読み直し、期限だけならその部分を聞き直します。次の見直しでは変更案を一つ疑問形で伝え、相手に選ぶ余地があるかも言葉にしてください。",
+  "words": [
+    {
+      "id": "L06-U08.focus.suggest",
+      "lemma": "suggest",
+      "pos": "動詞",
+      "forms": [
+        "suggest",
+        "suggests",
+        "suggested",
+        "suggesting"
+      ],
+      "ipa": "/səˈdʒɛst/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U08-term-suggest",
+        "rightsRef": "formant",
+        "sha256": "67f107f0e727f095a559a3e66b1b42a45064d84dd80273536bc6a84005ad6609",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を提案する",
+      "register": "会話でも文章でも、相手に案を示すときに使います。suggest adding ... は「〜を加えることを提案する」です。誰が加えるのかを明示するには suggest that we add ... のようにします。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 329。語義別の順位ではありません。",
+      "pattern": "I suggest adding a warning. Why don't we put it at the top? Other ideas are welcome.　注意書きを加えることを提案します。冒頭に置いてはどうでしょう。ほかの案も歓迎します。",
+      "exampleRef": "L06-U08.worked"
+    },
+    {
+      "id": "L06-U08.scene.equation",
+      "lemma": "equation",
+      "pos": "名詞",
+      "forms": [
+        "equation"
+      ],
+      "ipa": "/ɪˈkweɪʒən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U08-term-equation",
+        "rightsRef": "formant",
+        "sha256": "9fb69a498f5c3b29d5f4e04e881413b17d5a0abc00da2b73194157a895913085",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "方程式",
+      "register": "assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "selection": "NGSL 1.2 見出し順位 2489。語義別の順位ではありません。",
+      "pattern": "Which letter did you assign to inflation in this equation?　この方程式で物価上昇に割り当てた文字はどれですか。",
+      "exampleRef": "L06-U08.usage.equation.example"
+    },
+    {
+      "id": "L06-U08.scene.inflation",
+      "lemma": "inflation",
+      "pos": "名詞",
+      "forms": [
+        "inflation"
+      ],
+      "ipa": "/ɪnˈfleɪʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U08-term-inflation",
+        "rightsRef": "formant",
+        "sha256": "2d50d548f24894eda6dabafc390b3a2d8552a39e97fa86c74f223484f624d57c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "物価上昇",
+      "register": "assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "selection": "NGSL 1.2 見出し順位 2494。語義別の順位ではありません。",
+      "pattern": "Which letter did you assign to inflation in this equation?　この方程式で物価上昇に割り当てた文字はどれですか。",
+      "exampleRef": "L06-U08.usage.equation.example"
+    },
+    {
+      "id": "L06-U08.scene.assign",
+      "lemma": "assign",
+      "pos": "動詞",
+      "forms": [
+        "assign",
+        "assigned"
+      ],
+      "ipa": "/əˈsaɪn/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U08-term-assign",
+        "rightsRef": "formant",
+        "sha256": "74e3096b23763d97d24734d7cd4b4c7ade1fd5fa004c6f9efb11b45815020305",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "割り当てる",
+      "register": "assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "selection": "NGSL 1.2 見出し順位 2493。語義別の順位ではありません。",
+      "pattern": "Which letter did you assign to inflation in this equation?　この方程式で物価上昇に割り当てた文字はどれですか。",
+      "exampleRef": "L06-U08.usage.equation.example"
+    },
+    {
+      "id": "L06-U08.scene.gesture",
+      "lemma": "gesture",
+      "pos": "名詞",
+      "forms": [
+        "gesture",
+        "gestures"
+      ],
+      "ipa": "/ˈdʒɛstʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U08-term-gesture",
+        "rightsRef": "formant",
+        "sha256": "d377b47597372f65058393273dd87b9c35df5c6051009077b728b57827046fb5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "身ぶり",
+      "register": "entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "selection": "NGSL 1.2 見出し順位 2490。語義別の順位ではありません。",
+      "pattern": "Could you entertain the children with those fantastic gestures?　そのすばらしい身ぶりで子どもたちを楽しませてもらえますか。",
+      "exampleRef": "L06-U08.usage.gesture.example"
+    },
+    {
+      "id": "L06-U08.scene.entertain",
+      "lemma": "entertain",
+      "pos": "動詞",
+      "forms": [
+        "entertain",
+        "entertained"
+      ],
+      "ipa": "/ˌɛntɚˈteɪn/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U08-term-entertain",
+        "rightsRef": "formant",
+        "sha256": "798954333fbb15108e7354fe12dcb87b3e4f4219c24d3534b228e3184ad84c9c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "楽しませる",
+      "register": "entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "selection": "NGSL 1.2 見出し順位 2491。語義別の順位ではありません。",
+      "pattern": "Could you entertain the children with those fantastic gestures?　そのすばらしい身ぶりで子どもたちを楽しませてもらえますか。",
+      "exampleRef": "L06-U08.usage.gesture.example"
+    },
+    {
+      "id": "L06-U08.scene.fantastic",
+      "lemma": "fantastic",
+      "pos": "形容詞",
+      "forms": [
+        "fantastic"
+      ],
+      "ipa": "/fænˈtæstɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U08-term-fantastic",
+        "rightsRef": "formant",
+        "sha256": "a36e59b36a30497e26983087a37ebc6cb6f0458e23de6879a23f1b85ca65a4a6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "すばらしい",
+      "register": "entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "selection": "NGSL 1.2 見出し順位 2492。語義別の順位ではありません。",
+      "pattern": "Could you entertain the children with those fantastic gestures?　そのすばらしい身ぶりで子どもたちを楽しませてもらえますか。",
+      "exampleRef": "L06-U08.usage.gesture.example"
+    },
+    {
+      "id": "L06-U08.scene.historic",
+      "lemma": "historic",
+      "pos": "形容詞",
+      "forms": [
+        "historic"
+      ],
+      "ipa": "/hɪˈstɔrɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U08-term-historic",
+        "rightsRef": "formant",
+        "sha256": "746e9e2b50265e88fb58270282d600e07264688f863ed05990e4863427855912",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "歴史的に重要な",
+      "register": "historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2495。語義別の順位ではありません。",
+      "pattern": "Why did you describe the vote on remote therapy as historic?　遠隔療法についての採決を歴史的だと述べた理由は何ですか。",
+      "exampleRef": "L06-U08.usage.historic.example"
+    },
+    {
+      "id": "L06-U08.scene.remote",
+      "lemma": "remote",
+      "pos": "形容詞",
+      "forms": [
+        "remote"
+      ],
+      "ipa": "/rɪˈmoʊt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U08-term-remote",
+        "rightsRef": "formant",
+        "sha256": "fb8cd610c1e7e73a7a8a0fd9c3f9203c8c8da941a2e0ccfbc34e248865c247e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "遠隔の",
+      "register": "historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2497。語義別の順位ではありません。",
+      "pattern": "Why did you describe the vote on remote therapy as historic?　遠隔療法についての採決を歴史的だと述べた理由は何ですか。",
+      "exampleRef": "L06-U08.usage.historic.example"
+    },
+    {
+      "id": "L06-U08.scene.therapy",
+      "lemma": "therapy",
+      "pos": "名詞",
+      "forms": [
+        "therapy"
+      ],
+      "ipa": "/ˈθɛrəpi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U08-term-therapy",
+        "rightsRef": "formant",
+        "sha256": "861335ffd80bc93ceb92859809083a814bbf34b4dfe12eb2672df38ec54dd4a8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "療法",
+      "register": "historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2498。語義別の順位ではありません。",
+      "pattern": "Why did you describe the vote on remote therapy as historic?　遠隔療法についての採決を歴史的だと述べた理由は何ですか。",
+      "exampleRef": "L06-U08.usage.historic.example"
+    },
+    {
+      "id": "L06-U08.scene.injure",
+      "lemma": "injure",
+      "pos": "動詞",
+      "forms": [
+        "injure",
+        "injured"
+      ],
+      "ipa": "/ˈɪndʒɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U08-term-injure",
+        "rightsRef": "formant",
+        "sha256": "d450907afc4d3028c7815ee49e0dc4540ba19b04e28aefc1eb0d68dee76dde2f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "傷める",
+      "register": "injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2496。語義別の順位ではありません。",
+      "pattern": "Did you injure your hand twisting the orange cap?　オレンジ色のふたをひねって手を傷めたのですか。",
+      "exampleRef": "L06-U08.usage.injure.example"
+    },
+    {
+      "id": "L06-U08.scene.orange",
+      "lemma": "orange",
+      "pos": "形容詞",
+      "forms": [
+        "orange"
+      ],
+      "ipa": "/ˈɔrɪndʒ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U08-term-orange",
+        "rightsRef": "formant",
+        "sha256": "67b93042220ffbc48e700d65bdc573283eb7e4af3be865507f7d9a7ffe81579f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "オレンジ色の",
+      "register": "injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2499。語義別の順位ではありません。",
+      "pattern": "Did you injure your hand twisting the orange cap?　オレンジ色のふたをひねって手を傷めたのですか。",
+      "exampleRef": "L06-U08.usage.injure.example"
+    },
+    {
+      "id": "L06-U08.scene.twist",
+      "lemma": "twist",
+      "pos": "動詞",
+      "forms": [
+        "twist",
+        "twisted",
+        "twisting"
+      ],
+      "ipa": "/twɪst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U08-term-twist",
+        "rightsRef": "formant",
+        "sha256": "af291534ebb6c850516904ab75e039bd0e58a0107f1c9cd09e7c3f292a1b690f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ひねる",
+      "register": "injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2500。語義別の順位ではありません。",
+      "pattern": "Did you injure your hand twisting the orange cap?　オレンジ色のふたをひねって手を傷めたのですか。",
+      "exampleRef": "L06-U08.usage.injure.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U08.hedge",
+      "form": "Why don't we ＋ 動詞の原形 ...? ／ How about ＋ 動詞の -ing 形 ...?",
+      "meaning": "Why don't we ...? は「私たちで〜してはどうですか」と具体策を持ち掛けられます。How about ...? なら行動を案として示せます。相手からどんな返事を期待するかを考えます。",
+      "conditions": "問題を挙げた後に新しい案が出れば、まず賛否や代案を求める提案と考えます。理由を知りたいときは Is there a reason ...?（何か理由がありますか）などで今のやり方を尋ねます。変更が必要かは別に確認します。",
+      "contrast": "Why did you move the note?（どうして注を移しましたか）なら過去の理由を答えます。Why don't we move the note?（注を移してはどうですか）なら次に行うことを相談できます。",
+      "exampleRef": "L06-U08.worked"
+    },
+    {
+      "id": "L06-U08.usage.equation",
+      "lexicalRefs": [
+        "L06-U08.scene.equation",
+        "L06-U08.scene.inflation",
+        "L06-U08.scene.assign"
+      ],
+      "form": "Assign a value to each letter in the equation for inflation.",
+      "meaning": "物価上昇を表す方程式の文字にそれぞれ値を割り当ててください。",
+      "conditions": "assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "contrast": "Which letter did you assign to inflation in this equation?　この方程式で物価上昇に割り当てた文字はどれですか。",
+      "exampleRef": "L06-U08.usage.equation.example"
+    },
+    {
+      "id": "L06-U08.usage.gesture",
+      "lexicalRefs": [
+        "L06-U08.scene.gesture",
+        "L06-U08.scene.entertain",
+        "L06-U08.scene.fantastic"
+      ],
+      "form": "The actor entertained us with a fantastic series of gestures.",
+      "meaning": "俳優はすばらしい一連の身ぶりで私たちを楽しませました。",
+      "conditions": "entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "contrast": "Could you entertain the children with those fantastic gestures?　そのすばらしい身ぶりで子どもたちを楽しませてもらえますか。",
+      "exampleRef": "L06-U08.usage.gesture.example"
+    },
+    {
+      "id": "L06-U08.usage.historic",
+      "lexicalRefs": [
+        "L06-U08.scene.historic",
+        "L06-U08.scene.remote",
+        "L06-U08.scene.therapy"
+      ],
+      "form": "The writer called the first remote therapy session a historic event.",
+      "meaning": "書き手は最初の遠隔療法の実施を歴史的な出来事と呼びました。",
+      "conditions": "historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "contrast": "Why did you describe the vote on remote therapy as historic?　遠隔療法についての採決を歴史的だと述べた理由は何ですか。",
+      "exampleRef": "L06-U08.usage.historic.example"
+    },
+    {
+      "id": "L06-U08.usage.injure",
+      "lexicalRefs": [
+        "L06-U08.scene.injure",
+        "L06-U08.scene.orange",
+        "L06-U08.scene.twist"
+      ],
+      "form": "I injured my wrist trying to twist the orange handle.",
+      "meaning": "オレンジ色の取っ手をひねろうとして手首を傷めました。",
+      "conditions": "injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "contrast": "Did you injure your hand twisting the orange cap?　オレンジ色のふたをひねって手を傷めたのですか。",
+      "exampleRef": "L06-U08.usage.injure.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U08.sound.request",
+      "rule": "話し合いで言い方を和らげたいときの練習です。Why don't we ...? の新しい案を表す語で少し声を上げ、そこから穏やかに下げてから、相手の返事を待ちます。",
+      "contrast": "上昇してから下降する動きは理由を問う文にもあります。音の高さで丁寧さや必須かどうかは決まりません。命令と聞こえないようにしたければ、別の案も歓迎すると言葉で添えます。",
+      "exampleRef": "L06-U08.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U08.worked",
+      "en": "I suggest adding a warning. Why don't we put it at the top? Other ideas are welcome.",
+      "ja": "注意書きを加えることを提案します。冒頭に置いてはどうでしょう。ほかの案も歓迎します。",
+      "analysis": "suggest の後の adding が変更案、次の疑問文が置き場所の提案です。top で少し上げて下げ、最後まで聞いて代案を出せると判断します。",
+      "audio": {
+        "id": "L06-U08-line-0",
+        "rightsRef": "formant",
+        "sha256": "4cdeb3d64d0f13f477b8c4415bf33f91409a817503ae8620c4e9a8e8e668d569",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.hedge"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "suggest",
+          "senseRef": "L06-U08.focus.suggest"
+        },
+        {
+          "surface": "adding",
+          "gloss": "加えること"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "warning",
+          "gloss": "注意書き"
+        },
+        {
+          "surface": "Why",
+          "gloss": "なぜ、提案を切り出す語"
+        },
+        {
+          "surface": "don't",
+          "gloss": "we と続けて提案を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "put",
+          "gloss": "置く"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、注意書きを"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜のところに"
+        },
+        {
+          "surface": "the",
+          "gloss": "相手に分かるものを指す"
+        },
+        {
+          "surface": "top",
+          "gloss": "冒頭、上の方"
+        },
+        {
+          "surface": "Other",
+          "gloss": "ほかの"
+        },
+        {
+          "surface": "ideas",
+          "gloss": "複数の案"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、複数"
+        },
+        {
+          "surface": "welcome",
+          "gloss": "歓迎される"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.listening.1",
+      "en": "Why don't we add a sample? A blank page can be confusing.",
+      "ja": "見本を加えてはどうですか。空白のページでは戸惑うことがあります。",
+      "analysis": "疑問形の後に blank page の問題があり、見本を加える理由になります。",
+      "audio": {
+        "id": "L06-U08-line-1",
+        "rightsRef": "formant",
+        "sha256": "025485c205bc3d23daf70ef23b22f82f927cd801b0fa2bd73c375392224cfe55",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.hedge"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "gloss": "なぜ、提案を切り出す語"
+        },
+        {
+          "surface": "don't",
+          "gloss": "we と続けて提案を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "add",
+          "gloss": "加える"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "sample",
+          "gloss": "見本"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "blank",
+          "gloss": "空白の"
+        },
+        {
+          "surface": "page",
+          "gloss": "ページ"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜することがある、〜してよい"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "confusing",
+          "gloss": "人を戸惑わせる"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.listening.2",
+      "en": "Please correct the date today. How about adding the day of the week too? That part can wait.",
+      "ja": "今日中に日付を直してください。曜日も加えてはどうでしょう。そちらは後回しで構いません。",
+      "analysis": "命令文の today と、提案の直後にある can wait の対象を区別します。",
+      "audio": {
+        "id": "L06-U08-line-2",
+        "rightsRef": "formant",
+        "sha256": "9083d19ffda1ba9cdd8040e8390ce4e96231e89c3ce344a6c8f2d20322a57494",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.hedge"
+      ],
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "correct",
+          "gloss": "訂正する"
+        },
+        {
+          "surface": "the",
+          "gloss": "相手に分かるものを指す"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日中に"
+        },
+        {
+          "surface": "How",
+          "gloss": "about と続けて提案する"
+        },
+        {
+          "surface": "about",
+          "gloss": "how と合わせて〜はどうか"
+        },
+        {
+          "surface": "adding",
+          "gloss": "加えること"
+        },
+        {
+          "surface": "the",
+          "gloss": "相手に分かるものを指す"
+        },
+        {
+          "surface": "day",
+          "gloss": "日、ここでは曜日"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "the",
+          "gloss": "相手に分かるものを指す"
+        },
+        {
+          "surface": "week",
+          "gloss": "週"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜も"
+        },
+        {
+          "surface": "That",
+          "gloss": "その、それを"
+        },
+        {
+          "surface": "part",
+          "gloss": "部分"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜することがある、〜してよい"
+        },
+        {
+          "surface": "wait",
+          "gloss": "後回しにできる"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.listening.3",
+      "en": "Why don't we print both pages? That's my suggestion. Is there a reason we only print the first one now?",
+      "ja": "両方のページを印刷してはどうですか。これが私の提案です。今は最初の一枚しか印刷しないのには理由がありますか。",
+      "analysis": "suggestion で直前の問いの意図が分かります。最後の now は現状を指しています。",
+      "audio": {
+        "id": "L06-U08-line-3",
+        "rightsRef": "formant",
+        "sha256": "a92c5624c66a8cd4f773a15b64ef5005aeb03e164dcfe402639789498010eb3b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.hedge"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "gloss": "なぜ、提案を切り出す語"
+        },
+        {
+          "surface": "don't",
+          "gloss": "we と続けて提案を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷する"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "pages",
+          "gloss": "複数のページ"
+        },
+        {
+          "surface": "That's",
+          "gloss": "それが〜だ"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "suggestion",
+          "gloss": "提案"
+        },
+        {
+          "surface": "Is",
+          "gloss": "〜がある"
+        },
+        {
+          "surface": "there",
+          "gloss": "is と組んで存在を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "reason",
+          "gloss": "理由"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷する"
+        },
+        {
+          "surface": "the",
+          "gloss": "相手に分かるものを指す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここではページ"
+        },
+        {
+          "surface": "now",
+          "gloss": "現在は"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.listening.4",
+      "en": "The music covers your voice. We need to fix that before Friday. Why don't we try a quieter song? We could also record your voice again.",
+      "ja": "音楽であなたの声が聞き取れません。金曜より前に直す必要があります。もっと静かな曲を試してはどうでしょう。声を録り直すこともできます。",
+      "analysis": "before Friday は問題を解決する期限です。also の前後に二つの案があります。曲を選ぶ人は明示されていません。",
+      "audio": {
+        "id": "L06-U08-line-4",
+        "rightsRef": "formant",
+        "sha256": "b8dd72dd16ef9b3ab8c460d45e19be283559bcd3ab3d32ffcda662a4bf77e9da",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.hedge"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "相手に分かるものを指す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽"
+        },
+        {
+          "surface": "covers",
+          "gloss": "覆って聞こえなくする"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "voice",
+          "gloss": "声"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要がある"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "fix",
+          "gloss": "直す"
+        },
+        {
+          "surface": "that",
+          "gloss": "その、それを"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜より前に"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜日"
+        },
+        {
+          "surface": "Why",
+          "gloss": "なぜ、提案を切り出す語"
+        },
+        {
+          "surface": "don't",
+          "gloss": "we と続けて提案を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "try",
+          "gloss": "試す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "quieter",
+          "gloss": "より静かな"
+        },
+        {
+          "surface": "song",
+          "gloss": "曲"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜することもできる"
+        },
+        {
+          "surface": "also",
+          "gloss": "〜も"
+        },
+        {
+          "surface": "record",
+          "gloss": "録音する"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "voice",
+          "gloss": "声"
+        },
+        {
+          "surface": "again",
+          "gloss": "再び"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.usage.equation.example",
+      "en": "Assign a value to each letter in the equation for inflation.",
+      "ja": "物価上昇を表す方程式の文字にそれぞれ値を割り当ててください。",
+      "analysis": "assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "audio": {
+        "id": "L06-U08-line-5",
+        "rightsRef": "formant",
+        "sha256": "c7f810a925082660c93f680f8a17b99e29bed630de5084489fad8c7eaa7078be",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.usage.equation"
+      ],
+      "tokens": [
+        {
+          "surface": "Assign",
+          "senseRef": "L06-U08.scene.assign"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "value",
+          "gloss": "値"
+        },
+        {
+          "surface": "to",
+          "gloss": "割当先を示す"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "letter",
+          "gloss": "文字"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "equation",
+          "senseRef": "L06-U08.scene.equation"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "inflation",
+          "senseRef": "L06-U08.scene.inflation"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.usage.gesture.example",
+      "en": "The actor entertained us with a fantastic series of gestures.",
+      "ja": "俳優はすばらしい一連の身ぶりで私たちを楽しませました。",
+      "analysis": "entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "audio": {
+        "id": "L06-U08-line-6",
+        "rightsRef": "formant",
+        "sha256": "8a82119ddef471fbfde73c236276792999f0e9990f25ebf77fbdb84fc14c8be2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.usage.gesture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "actor",
+          "gloss": "俳優"
+        },
+        {
+          "surface": "entertained",
+          "senseRef": "L06-U08.scene.entertain"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちを"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜を使って"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "fantastic",
+          "senseRef": "L06-U08.scene.fantastic"
+        },
+        {
+          "surface": "series",
+          "gloss": "一連のもの"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "gestures",
+          "senseRef": "L06-U08.scene.gesture"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.usage.historic.example",
+      "en": "The writer called the first remote therapy session a historic event.",
+      "ja": "書き手は最初の遠隔療法の実施を歴史的な出来事と呼びました。",
+      "analysis": "historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "audio": {
+        "id": "L06-U08-line-7",
+        "rightsRef": "formant",
+        "sha256": "1509523e497721e547d09112f814858ccf7f776852b196a1e96a6d4dc6d82250",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.usage.historic"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "writer",
+          "gloss": "書き手"
+        },
+        {
+          "surface": "called",
+          "gloss": "〜と呼んだ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "remote",
+          "senseRef": "L06-U08.scene.remote"
+        },
+        {
+          "surface": "therapy",
+          "senseRef": "L06-U08.scene.therapy"
+        },
+        {
+          "surface": "session",
+          "gloss": "一回の実施"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "historic",
+          "senseRef": "L06-U08.scene.historic"
+        },
+        {
+          "surface": "event",
+          "gloss": "出来事"
+        }
+      ]
+    },
+    {
+      "id": "L06-U08.usage.injure.example",
+      "en": "I injured my wrist trying to twist the orange handle.",
+      "ja": "オレンジ色の取っ手をひねろうとして手首を傷めました。",
+      "analysis": "injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "audio": {
+        "id": "L06-U08-line-8",
+        "rightsRef": "formant",
+        "sha256": "ef3f5c6b3f674ac99ada5f06206501a6856834f991ff9d9555144af5c1664a29",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U08.usage.injure"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "injured",
+          "senseRef": "L06-U08.scene.injure"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "wrist",
+          "gloss": "手首"
+        },
+        {
+          "surface": "trying",
+          "gloss": "〜しようとして"
+        },
+        {
+          "surface": "to",
+          "gloss": "試みる動作を示す"
+        },
+        {
+          "surface": "twist",
+          "senseRef": "L06-U08.scene.twist"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "orange",
+          "senseRef": "L06-U08.scene.orange"
+        },
+        {
+          "surface": "handle",
+          "gloss": "取っ手"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U08-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "How about adding a map? We have room for one. 地図がない理由を尋ねていますか。何を返すと話が進みますか。",
+      "answer": "地図を加える提案です。賛成か、別の案があるかを返します。",
+      "reason": "How about の後にこれからできる作業があります。場所があるという説明もその案を後押しします。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「コードレビュー・丁寧な質問」の手掛かりを探します。",
+      "answer": "Why don't we ＋ 動詞の原形 ...? ／ How about ＋ 動詞の -ing 形 ...?",
+      "reason": "会話でも文章でも、相手に案を示すときに使います。suggest adding ... は「〜を加えることを提案する」です。誰が加えるのかを明示するには suggest that we add ... のようにします。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading",
+        "L06-U08-goal-listening",
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.scene.equation",
+        "L06-U08.scene.inflation",
+        "L06-U08.scene.assign",
+        "L06-U08.scene.gesture",
+        "L06-U08.scene.entertain",
+        "L06-U08.scene.fantastic",
+        "L06-U08.scene.historic",
+        "L06-U08.scene.remote",
+        "L06-U08.scene.therapy",
+        "L06-U08.scene.injure",
+        "L06-U08.scene.orange",
+        "L06-U08.scene.twist",
+        "L06-U08.hedge",
+        "L06-U08.usage.equation",
+        "L06-U08.usage.gesture",
+        "L06-U08.usage.historic",
+        "L06-U08.usage.injure",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。注意書きを加えることを提案します。冒頭に置いてはどうでしょう。ほかの案も歓迎します。",
+      "answer": "I suggest adding a warning. Why don't we put it at the top? Other ideas are welcome.",
+      "reason": "suggest の後の adding が変更案、次の疑問文が置き場所の提案です。top で少し上げて下げ、最後まで聞いて代案を出せると判断します。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading",
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08-completion",
+      "stage": "completion",
+      "prompt": "図を二つに分けては、と相談します。Why don't we ___ the diagram in two? 空所は split と splitting のどちらですか。",
+      "answer": "split",
+      "reason": "don't we の後は動詞の原形です。How about で始めるなら splitting を使えます。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading",
+        "L06-U08-goal-writing"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "最初の提案を英語で復唱し、何が問題か答えてください。",
+      "answer": "Why don't we add a sample? 空白のページでは戸惑うことです。",
+      "reason": "疑問形の後に blank page の問題があり、見本を加える理由になります。　音声を確認　Why don't we add a sample? A blank page can be confusing.　見本を加えてはどうですか。空白のページでは戸惑うことがあります。",
+      "objectiveRefs": [
+        "L06-U08-goal-listening",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ],
+      "sentenceRef": "L06-U08.listening.1"
+    },
+    {
+      "id": "L06-U08.usage.equation.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。物価上昇を表す方程式の文字にそれぞれ値を割り当ててください。",
+      "answer": "Assign a value to each letter in the equation for inflation.",
+      "reason": "assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.equation",
+        "L06-U08.scene.equation",
+        "L06-U08.scene.inflation",
+        "L06-U08.scene.assign"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.gesture.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。俳優はすばらしい一連の身ぶりで私たちを楽しませました。",
+      "answer": "The actor entertained us with a fantastic series of gestures.",
+      "reason": "entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.gesture",
+        "L06-U08.scene.gesture",
+        "L06-U08.scene.entertain",
+        "L06-U08.scene.fantastic"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.historic.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。書き手は最初の遠隔療法の実施を歴史的な出来事と呼びました。",
+      "answer": "The writer called the first remote therapy session a historic event.",
+      "reason": "historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.historic",
+        "L06-U08.scene.historic",
+        "L06-U08.scene.remote",
+        "L06-U08.scene.therapy"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.injure.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。オレンジ色の取っ手をひねろうとして手首を傷めました。",
+      "answer": "I injured my wrist trying to twist the orange handle.",
+      "reason": "injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.injure",
+        "L06-U08.scene.injure",
+        "L06-U08.scene.orange",
+        "L06-U08.scene.twist"
+      ]
+    },
+    {
+      "id": "L06-U08-processing",
+      "stage": "processing",
+      "prompt": "I tried your guide on a small phone. The last picture covers the address. Please fix that before the guide goes out on Monday. Why don't we use a smaller picture? Moving it would work too. One more question. Why did you remove the phone number? 月曜までに解決する問題、選べる方法、理由を伝える必要がある変更を分けてください。",
+      "answer": "月曜に案内が出る前に、住所が隠れるのを直します。画像を小さくするか移動するかは選べます。電話番号を削った理由を説明します。",
+      "reason": "Please fix that が求めるのは重なりの解消です。too が別案を認め、最後は過去の作業について did を使って尋ねています。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08-audio-task-1",
+      "stage": "listening",
+      "prompt": "今日直す箇所と、急がない提案を分けてください。",
+      "answer": "日付の訂正は今日中です。曜日を加える案は急ぎません。",
+      "reason": "命令文の today と、提案の直後にある can wait の対象を区別します。　音声を確認　Please correct the date today. How about adding the day of the week too? That part can wait.　今日中に日付を直してください。曜日も加えてはどうでしょう。そちらは後回しで構いません。",
+      "objectiveRefs": [
+        "L06-U08-goal-listening"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ],
+      "sentenceRef": "L06-U08.listening.2"
+    },
+    {
+      "id": "L06-U08-writing",
+      "stage": "writing",
+      "prompt": "原稿の見直しで、例を一つ足す案を疑問形で出します。先に自分は最初の手順が分からなかったと伝え、別の方法でも構わないと英語で書いてください。",
+      "answer": "I couldn't follow the first step. How about adding an example? Other solutions are fine too.",
+      "reason": "困った所を示し、実現方法に選ぶ余地を残します。about の後に動作を置くなら -ing 形です。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge"
+      ]
+    },
+    {
+      "id": "L06-U08-speaking",
+      "stage": "speaking",
+      "prompt": "会場の案内係です。看板をもっと高い位置に移す案を英語で出します。「今日は動かせません」と返されたら、この方向からは見えにくいと伝え、別の案を尋ねます。",
+      "answer": "Why don't we move the sign higher? It's hard to see from here. What else could we try?",
+      "reason": "高くするという変更に声の山を置きます。実行できないと言われたら目的に戻り、案を出す順番を相手に渡します。",
+      "objectiveRefs": [
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。注意書きを加えることを提案します。冒頭に置いてはどうでしょう。ほかの案も歓迎します。",
+      "answer": "I suggest adding a warning. Why don't we put it at the top? Other ideas are welcome.",
+      "reason": "話し合いで言い方を和らげたいときの練習です。Why don't we ...? の新しい案を表す語で少し声を上げ、そこから穏やかに下げてから、相手の返事を待ちます。",
+      "objectiveRefs": [
+        "L06-U08-goal-listening",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ],
+      "sentenceRef": "L06-U08.worked"
+    },
+    {
+      "id": "L06-U08-audio-task-2",
+      "stage": "revisit",
+      "prompt": "最初と最後の問いには、それぞれ何を答えればよいですか。",
+      "answer": "最初に二枚とも印刷する案への賛否を、最後に今一枚だけ印刷する理由を答えます。",
+      "reason": "suggestion で直前の問いの意図が分かります。最後の now は現状を指しています。　音声を確認　Why don't we print both pages? That's my suggestion. Is there a reason we only print the first one now?　両方のページを印刷してはどうですか。これが私の提案です。今は最初の一枚しか印刷しないのには理由がありますか。",
+      "objectiveRefs": [
+        "L06-U08-goal-listening",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ],
+      "sentenceRef": "L06-U08.listening.3"
+    },
+    {
+      "id": "L06-U08.usage.equation.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この方程式で物価上昇に割り当てた文字はどれですか。",
+      "answer": "Which letter did you assign to inflation in this equation?",
+      "reason": "最初の用例と比べましょう。Assign a value to each letter in the equation for inflation.　assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing"
+      ],
+      "targets": [
+        "L06-U08.usage.equation",
+        "L06-U08.scene.equation",
+        "L06-U08.scene.inflation",
+        "L06-U08.scene.assign"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.gesture.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。そのすばらしい身ぶりで子どもたちを楽しませてもらえますか。",
+      "answer": "Could you entertain the children with those fantastic gestures?",
+      "reason": "最初の用例と比べましょう。The actor entertained us with a fantastic series of gestures.　entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing"
+      ],
+      "targets": [
+        "L06-U08.usage.gesture",
+        "L06-U08.scene.gesture",
+        "L06-U08.scene.entertain",
+        "L06-U08.scene.fantastic"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.historic.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。遠隔療法についての採決を歴史的だと述べた理由は何ですか。",
+      "answer": "Why did you describe the vote on remote therapy as historic?",
+      "reason": "最初の用例と比べましょう。The writer called the first remote therapy session a historic event.　historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing"
+      ],
+      "targets": [
+        "L06-U08.usage.historic",
+        "L06-U08.scene.historic",
+        "L06-U08.scene.remote",
+        "L06-U08.scene.therapy"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.injure.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。オレンジ色のふたをひねって手を傷めたのですか。",
+      "answer": "Did you injure your hand twisting the orange cap?",
+      "reason": "最初の用例と比べましょう。I injured my wrist trying to twist the orange handle.　injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "objectiveRefs": [
+        "L06-U08-goal-writing"
+      ],
+      "targets": [
+        "L06-U08.usage.injure",
+        "L06-U08.scene.injure",
+        "L06-U08.scene.orange",
+        "L06-U08.scene.twist"
+      ]
+    },
+    {
+      "id": "L06-U08-audio-task-3",
+      "stage": "transfer",
+      "prompt": "直す問題と期限を英語でメモし、提案の一つを選び、誰が作業するか口頭で確かめてください。",
+      "answer": "Make my voice clear before Friday. Let's try a quieter song. Should I choose one?",
+      "reason": "before Friday は問題を解決する期限です。also の前後に二つの案があります。曲を選ぶ人は明示されていません。　音声を確認　The music covers your voice. We need to fix that before Friday. Why don't we try a quieter song? We could also record your voice again.　音楽であなたの声が聞き取れません。金曜より前に直す必要があります。もっと静かな曲を試してはどうでしょう。声を録り直すこともできます。",
+      "objectiveRefs": [
+        "L06-U08-goal-listening",
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ],
+      "sentenceRef": "L06-U08.listening.4"
+    },
+    {
+      "id": "L06-U08-transfer",
+      "stage": "transfer",
+      "prompt": "試食会の感想です。The soup got cold in the large bowls. Why don't we use small cups? We could serve the soup later instead. Is there a reason you serve it so early? 二案を英語で書き、今は調理室が早く閉まるためだと口頭で答えます。次回試したい案を一つ提案してください。",
+      "answer": "We could use small cups or serve the soup later. We serve it early because the kitchen closes early. Why don't we try small cups next time?",
+      "reason": "理由を聞く最後の問いには現状の事情を返します。instead で別案と分かります。閉室時刻を考慮して容器の案を選べます。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading",
+        "L06-U08-goal-writing",
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.focus.suggest",
+        "L06-U08.hedge",
+        "L06-U08.sound.request"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.equation.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。二つ目の方程式では物価上昇を別の記号で表してはどうでしょうか。",
+      "answer": "Could we assign a different symbol to inflation in the second equation?",
+      "reason": "最初の用例と比べましょう。Assign a value to each letter in the equation for inflation.　assign A to B の A は割り当てるもの、B はその割当先です。文字に値を与える場合と、ある量に文字を割り当てる場合を比べます。",
+      "objectiveRefs": [
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.equation",
+        "L06-U08.scene.equation",
+        "L06-U08.scene.inflation",
+        "L06-U08.scene.assign"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.gesture.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。身ぶりは見事でしたが、観客は楽しめたでしょうか。",
+      "answer": "The gestures were fantastic, but did they entertain the audience?",
+      "reason": "最初の用例と比べましょう。The actor entertained us with a fantastic series of gestures.　entertain の相手を先に置き、with で手段を続けます。fantastic はここでは演技への強い賛辞です。",
+      "objectiveRefs": [
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.gesture",
+        "L06-U08.scene.gesture",
+        "L06-U08.scene.entertain",
+        "L06-U08.scene.fantastic"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.historic.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。記事は遠隔療法の歴史的な変化と呼んでいます。どんな根拠がありますか。",
+      "answer": "The article calls this a historic change in remote therapy. What evidence does it give?",
+      "reason": "最初の用例と比べましょう。The writer called the first remote therapy session a historic event.　historic には重要だという評価が入ります。遠隔で初めて行ったのがこの施設でのことか、より広い範囲のことかは別に確かめます。",
+      "objectiveRefs": [
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.historic",
+        "L06-U08.scene.historic",
+        "L06-U08.scene.remote",
+        "L06-U08.scene.therapy"
+      ]
+    },
+    {
+      "id": "L06-U08.usage.injure.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。作業者がオレンジ色の取っ手をひねったときに腕を傷めました。設計を変えられますか。",
+      "answer": "The worker injured her arm when she twisted the orange handle. Could we change the design?",
+      "reason": "最初の用例と比べましょう。I injured my wrist trying to twist the orange handle.　injure の目的語は傷めた体の部分、twist の目的語はひねる対象です。色の情報から該当する部品を区別できます。",
+      "objectiveRefs": [
+        "L06-U08-goal-speaking"
+      ],
+      "targets": [
+        "L06-U08.usage.injure",
+        "L06-U08.scene.injure",
+        "L06-U08.scene.orange",
+        "L06-U08.scene.twist"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U08.column.1",
+      "title": "提案の宛先と、作業をする人",
+      "category": "統語論",
+      "depth": "phenomenon",
+      "summaryQuestion": "提案を受け取った人の名前が書いてあれば、誰が作業するかも文から分かるのか。",
+      "requiredUnitRefs": [
+        "L06-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U08-goal-reading",
+        "L06-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "提案を受け取った人の名前が書いてあれば、誰が作業するかも文から分かるのか。",
+          "answerRefs": [
+            "L06-U08.column.1.p2",
+            "L06-U08.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U08.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U08.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U08.column.1.p1",
+          "type": "connection",
+          "body": "作業表の「試験を担当する人」の欄が空いています。会議の記録を開くと、I suggested a second test to Lee.（私はリーに二度目の試験を提案した）とあります。提案はこの後採用され、リーとキムのどちらか一人が試すことになりました。この行の記録だけを根拠に、リーの名前を表に書けるでしょうか。まず自分なら何を書くか、どの英語を手掛かりにしたかをメモしてください。"
+        },
+        {
+          "id": "L06-U08.column.1.p2",
+          "type": "mechanism",
+          "body": "この文には、提案するという出来事があります。その中で、I が提案者、a second test が案の内容、to Lee が伝えた相手です。ところが試験そのものにも、実際に機械を動かす人がいます。二つの出来事に同じ人が関わることはありますが、まずは「誰に言ったか」と「誰が試すか」に別々の記入欄を用意してみます。提案という外側の出来事に書いた名前を、案の中にも書き移せるかが問題です。"
+        },
+        {
+          "id": "L06-U08.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの文法解説では、名詞で案を述べるときに相手を to で示す形と、行動を提案するときに that で文を入れる形を分けています。ここで会議の記録を書き直します。I suggested to Lee that Kim run a second test.（私はリーに、キムがもう一度試験をするよう提案した）。こう書けば、to の後ろにリーを残したまま、試す人の候補はキムだと指定できます。二つの欄に違う名前が入る例です。"
+        },
+        {
+          "id": "L06-U08.column.1.p4",
+          "type": "alternative",
+          "body": "「名前が一人しか出ないなら、その人に任せたと読める」と考えた人もいるでしょう。リーが唯一の試験担当者なら自然な推測です。ところがリーが機械の使用を許可する管理者で、試験を実施するのはキムだけと決まっていたらどうでしょう。どちらの職場でも冒頭の報告ができます。I suggested testing it again.（もう一度試すことを提案した）のように -ing 形だけで案を述べた場合にも、担当者を補える職場と補えない職場があります。"
+        },
+        {
+          "id": "L06-U08.column.1.p5",
+          "type": "limitations",
+          "body": "宛先が分かっても、担当者を文から一人に決められるとは限りません。さらに、提案の文にキムが明記されたところで、その案がそのまま承認されたかは別の記録が必要です。最初の作業表に必要なのは提案された人選でしょうか、決定した人選でしょうか。後者なら Who will run the test?（試験は誰がしますか）と、作業の方を主語から尋ねてみましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U08.column.1.c1",
+          "statement": "提案の受け手を to で示す形と、提案する行為を節で述べる形があり、誰の行為かを文脈に委ねて -ing 形を用いることもできる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bSuggest",
+              "locator": "Suggest + noun phrase、Suggest + that-clause、Suggest + -ing form",
+              "relation": "連絡先と作業担当者を別にした自作の会議記録に当てはめた。"
+            }
+          ],
+          "limitations": "特定の職場での分担や、提案が実現する確率を示す説明ではない。",
+          "blockRef": "L06-U08.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bSuggest"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U08.column.2",
+      "title": "「どうして」に答えたら話が止まった",
+      "category": "語用論・音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "Why don't we で始まる同じ一文を、理由を求める問いと提案のどちらに取るか、語尾の音で決められるか。",
+      "requiredUnitRefs": [
+        "L06-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U08-goal-reading",
+        "L06-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "Why don't we で始まる同じ一文を、理由を求める問いと提案のどちらに取るか、語尾の音で決められるか。",
+          "answerRefs": [
+            "L06-U08.column.2.p2",
+            "L06-U08.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U08.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U08.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U08.column.2.p1",
+          "type": "connection",
+          "body": "点検会の録音を整理中です。Why don't we test it outside? とだけ聞き取れました。「どうして屋外で試さないのですか」に対しては、Because the cable is too short.（ケーブルが短すぎるからです）と答えられます。「屋外で試してはどうですか」なら、Good idea.（いいですね）と返せます。では録音の最後で声が下がったとき、前者を候補から消してもよいでしょうか。"
+        },
+        {
+          "id": "L06-U08.column.2.p2",
+          "type": "mechanism",
+          "body": "この問いには二つの手掛かりが重なっています。まず、why を使って、ある行動をしない理由を問えます。もう一つは、本編で学んだように、しない理由があるかを問う形を使って行動を提案できることです。前者では今までの判断について説明が得られれば話が進みます。後者では次に何を試すかが決まれば話が進みます。少し声を上げて下げる練習をした人は、この動きをどちらの返事と結び付けたでしょうか。"
+        },
+        {
+          "id": "L06-U08.column.2.p3",
+          "type": "evidence",
+          "body": "ハーシュバーグの概説には、疑問詞を使う問いを、情報を求める場合と提案などに使う場合とに分けた知覚研究の紹介があります。その予備的な結果では、情報を求めると取られた例に高く始まり低くなってまた上がる型が多く、提案などと取られた例には末尾が下がる型が多くありました。ところが概説は、末尾が下がる型がそもそも疑問詞を使う問いの典型とされる点にも注意を向けます。理由を問うときには下げない、とは言えません。"
+        },
+        {
+          "id": "L06-U08.column.2.p4",
+          "type": "alternative",
+          "body": "同じ録音を二つの会議に置いてみます。一方では「毎回、室内で測っています」と旧手順を紹介し、司会が理由の記録を頼んだところです。もう一方では「この部屋では音が響きすぎます」と困り、次に試す場所を募っています。語尾だけで意図が決まるなら、どちらでも同じ答えを選ぶはずです。けれども前者で「いいですね」と言っても、記録に必要な説明は手に入りません。"
+        },
+        {
+          "id": "L06-U08.column.2.p5",
+          "type": "limitations",
+          "body": "これは場面を変えた思考実験で、その録音を聞く人の割合を測った結果ではありません。理由が障害なら、それを答えること自体が提案への返事にもなります。迷ったら The cable is short. Should we get a longer one?（ケーブルが短いです。もっと長い物を用意しましょうか）と、理由を伝えた上で次の行動も確かめられます。音調は候補を考える助けになりますが、一方を捨てる判定規則にはできません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U08.column.2.c1",
+          "statement": "Why don’t で始まる疑問形で具体的な提案を示す用法がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bSuggestion",
+              "locator": "Why not …? and why don’t …? の具体的な提案",
+              "relation": "検査場所を尋ねる自作の文に、理由の質問と提案の二通りの返答を置いた。"
+            }
+          ],
+          "limitations": "この文法資料は音調別の受け取り方の頻度を示していない。",
+          "blockRef": "L06-U08.column.2.p3"
+        },
+        {
+          "id": "L06-U08.column.2.c2",
+          "statement": "疑問詞のある問いで、情報を求める解釈と提案などの解釈に音調の違いが報告される一方、提案で観察された下降は疑問詞を含む問いでも典型的とされる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bPragmatics",
+              "locator": "§5.4 Speech Acts の例35bと直後の予備的な知覚研究の紹介",
+              "relation": "末尾が下がっただけでは理由の問いを候補から外せない根拠にした。"
+            }
+          ],
+          "limitations": "概説中の特定の研究紹介に沿う。全話者の解釈や、丁寧さを決める規則には広げない。",
+          "blockRef": "L06-U08.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bSuggestion",
+        "bPragmatics"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "review-upper-L06-U07.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U07.column.2",
+  "contentHash": "0e20018300152a8b36f140d4e6273797dc4121719aed377d070a78707d993c0a",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aAspects",
+      "locator": "Completed or continuing events の冒頭",
+      "check": "動作の完了と過去から続く活動の対比が、三台に手を付けた場合と三台の作業を終えた場合の検討を支える。進行形を未完了数の保証にしない。"
+    },
+    {
+      "sourceRef": "basicPerf",
+      "locator": "Present perfect continuous の形成と活動の継続",
+      "check": "have/has been に -ing 形を続ける規則と現在までの継続用法を確認。台数や整備条件の関係は教材が仮定を操作して検討する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初日以前の完了分が不明で昨日からの増分を確定できなかった。",
+      "resolution": "作業開始を昨日と明示し、累積数との差を取れる。",
+      "blocking": false
+    },
+    {
+      "problem": "扉の枚数と取っ手の個数の対応が明示されなかった。",
+      "resolution": "扉十枚に一個ずつという目標を明示し、残り二個と判断できる。",
+      "blocking": false
+    },
+    {
+      "problem": "three classical musicians の語注が物の個数を示していた。",
+      "resolution": "三人のとする修正を再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "発話練習と試験の比較方法と応答が近かった。",
+      "resolution": "会場の座席と音響確認を区別して開場の可否を判断する発話に変更した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "三台という対象の数を固定しながら、作業を終えた台数と切り分ける。ベルの取付けを加えて ready の曖昧さを示し、掃除の完了を明示して再検証する。二つの文法解説の支える範囲と個々の車体の仕上がりを区別した。"
+}

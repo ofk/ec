@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L06-U08.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U08.column.1",
+  "contentHash": "669029d9391c819fa0f737e8175cacfa8747e1d8b94194ffbb1d34104b35c22e",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSuggest",
+      "locator": "Suggest + noun phrase、Suggest + that-clause、Suggest + -ing form",
+      "check": "受け手を to で示し、行為は節で述べることもできる。実行者が文脈から分かる場合の -ing 形も確認。人選の決定は自作の職場での推論に限る。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初回の補助例で the first remote therapy session の first に副詞の訳が出ていた。",
+      "resolution": "名詞を修飾する「最初の」への修正を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "試す人の欄を埋められるかという問いで、受け手と実行者という別の役割に注意を向ける。リーの職務だけ変えた場合を比較し、人名の有無と人選の決定も区別。担当が常に文から一意に読めるとの誤用を避けた。"
+}
