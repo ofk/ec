@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L00-U10",
+  "schemaVersion": 1,
+  "entityId": "L00-U10",
+  "contentHash": "ad4774b2e9146baa7949aa24ca656d054913e0fa34b1fe3bb7181ca0835f32d7",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（ア）語や句における発音",
+      "check": "語末子音への留意を確認。send と get に母音を足さない練習が対応する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "send 323、get 43、you 10。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "sendEntry",
+      "locator": "Cambridge Dictionary, send verb, POST/EMAIL の検索本文",
+      "check": "物を別の場所へ向かわせる送付の意味と電子メールを含むことを確認。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "Cambridge Dictionary, get verb、受取の定義",
+      "check": "受け取る、手に入れるという意味の範囲を確認。受領を表す一用法に絞っている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "手順を述べる現在形として We send the file. と You get the file. が自然。send と get の対象をそろえている。",
+  "translation": "受け渡しの向きが逆でも「こちら」「相手」の対応と、送る・受け取るの区別が維持される。",
+  "scope": "前章の the new file を使い、同じ主語でも役割を入れ替えられる。二者間で受け渡し成立の想定が明示される。",
+  "audio": "/s/ と /ɡ/ の語頭、語末の /d/ と /t/ を区別し、聞き取りは語頭と鼻音にも着目させる原稿。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "受領を先に述べる転移が、説明順と物の流れを切り離す。図示と二文の産出で判断を往復できる。"
+}

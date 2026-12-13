@@ -1,0 +1,29 @@
+{
+  "id": "advanced-names-in-dialogue",
+  "schemaVersion": 1,
+  "entityId": "names-in-dialogue",
+  "contentHash": "8f3c03cc6522643908c70a99fc420b8aef1b393af6ff2029bda8c4bea0f81224",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "vocatives",
+      "locator": "§4、§5.9、Fig.7、§7",
+      "check": "私的会話100件と放送232件では末尾60件と71件で比率が異なる。前置き直後の9件を冒頭に再分類する手続と、司会者と相手の呼称位置の例を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二者でも名前を呼ぶという疑問に対して、関係の表示と宛先の特定を比べる。分母や位置の分類で印象が変わることまで追え、放送と私的会話の差に因果を帰さない。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "advanced-L00-U05",
+  "schemaVersion": 1,
+  "entityId": "L00-U05",
+  "contentHash": "8ff143ddd1fef0fd78deaca26d995430312159199acf1eaf087dfb82ae3f105f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 音声やリズム、英語と日本語の違い",
+      "check": "語を例に日英のリズムに気付かせる方針を確認。二つの文具名の強勢位置を動きで示す活動と対応。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "paper 425、pencil 独立掲載なし、and 3。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§§3.10、3.11 Stress 冒頭と囲み",
+      "check": "音節核と周辺部の区別、強さ・長さ・高さによる卓立、強勢間隔で言語を二分する説への留保を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿では筆記試験の三語指定が本編と一致しなかった。",
+      "resolution": "鉛筆一本を明示し、四語を指定した改訂版と再照合済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "材料の paper と一本の a pencil は冠詞が異なる。並べ替え後もまとまりを保ち、and の弱形の扱いが自然。",
+  "translation": "日本語「ペンシル」の四拍と英語二音節は数え方の違いとしており、長さを強制しない訳と説明。",
+  "scope": "音節核と語頭強勢に注目し、日英リズム比較と持参品の発声に結び付く。",
+  "audio": "A pen and a pencil. では後半の弱音節が識別に必要。二打の間隔を固定しない手順も妥当。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "筆記が鉛筆一本を指定する四語に改訂され、Paper and a pencil. と整合。聴取では語順と強勢を別々に問える。"
+}

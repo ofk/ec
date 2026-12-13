@@ -1,0 +1,46 @@
+{
+  "id": "advanced-L02-U11",
+  "schemaVersion": 1,
+  "entityId": "L02-U11",
+  "contentHash": "ebfb6a8b34024bd4e9fa345019b5c1973ec48198dfdd2c22bb29009ba498d435",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "or 29、what 51、idea 251。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語1（3）、第2章第10節 英語1",
+      "check": "実物を交えた身近な題材の発表や意見の交換、具体情報の聴取に、飲み物と時計を見せる発表と時刻選択が合う。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語2（1）イ・エ",
+      "check": "感嘆符、or を含む疑問文、基本的な感嘆文の記載を確認。選択肢提示と賛同の書き分けが対応。"
+    },
+    {
+      "sourceRef": "dailyChoice",
+      "locator": "Different types of alternative question、Responding to alternative questions の検索本文",
+      "check": "普通は yes のみで答えず、交通手段の有無では文脈によって肯否で答えられる用例を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿では発表の視覚的な手掛かりが指定されなかった。",
+      "resolution": "飲み物と時計の実物か絵を示す指示を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Tea or coffee? の省略形と Can we meet at five or six? の両方が自然。What a great idea! では可算単数の冠詞がある。",
+  "translation": "質問と感嘆を訳し分け、普段コーヒーを飲む人がお茶を頼む場面も認めている。",
+  "scope": "絵や実物を使った休憩習慣の発表、二択への回答、希望の聞き返し、疑問符と感嘆符の書き分けがある。",
+  "audio": "二時刻のうち後者を選ぶ原稿。上昇・下降で選択を示すのは練習方針であり、解釈を音調だけに依存させない。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "聴取で曜日と時刻を対応させ、筆記では選択と評価を別々の符号で示す。相手の希望を聞き返す段階も評価できる。"
+}

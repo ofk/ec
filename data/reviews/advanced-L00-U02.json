@@ -1,0 +1,35 @@
+{
+  "id": "advanced-L00-U02",
+  "schemaVersion": 1,
+  "entityId": "L00-U02",
+  "contentHash": "678b1c4ca31db8dde61bee7ba97103f0e1fd3f161e128870fd58f81f0b737904",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 聞くことウ、PDF pp.26–27",
+      "check": "文字の名称と語中の音の区別、大小の活字体への対応を要求し、E と I の処理に合う。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "pen 2320、pin 独立掲載なし。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "pinTrajectory",
+      "locator": "§§2.1–2.3、Fig.2、§4",
+      "check": "J の18面接、91対37例、20%と80%の間の距離、推定差95 Hzと30 ms、距離と長さの相関を確認。中点のみの検定と結果が違う。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "棚札と聞き返しに限った単語発話として自然。PIN が別の語にもなることを文具の場面で処理している。",
+  "translation": "品名の「留め針」と文字 I の「アイ」を分けた訳で、順番と重複も一致。",
+  "scope": "大小26組の書き分けに加え E、I の識別から棚札への転記を課す。録音での字名練習は二つに限る。",
+  "audio": "E. I. と Pin. Pen. は字名と単語の対象を分けている。母音を区別する変種が前提である旨も確認。 語2件・文5件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "二つの字名を聞いて書く課題と、聞き返しに中央の字名を添える試験で、綴りと発音を別に点検できる。"
+}

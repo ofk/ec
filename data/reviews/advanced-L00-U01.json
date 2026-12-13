@@ -1,0 +1,55 @@
+{
+  "id": "advanced-L00-U01",
+  "schemaVersion": 1,
+  "entityId": "L00-U01",
+  "contentHash": "05444352988c90b539d6a1ae2dda7fadca4a7b5d2af4624fe0c69cbcc695cb9c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cefr",
+      "locator": "Companion volume p.74 Conversation, Pre-A1",
+      "check": "簡単な挨拶の認識と使用を記載。名前を呼んで応答する活動はその一部に合致。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "hello 2803、hi 1826。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "helloRef",
+      "locator": "English, Pronunciation と Interjection",
+      "check": "米語の /hɛˈloʊ/ と初音節 /hə-/ の異形、対面の挨拶の意味がある。"
+    },
+    {
+      "sourceRef": "hiRef",
+      "locator": "English, Pronunciation と Interjection",
+      "check": "/haɪ/ と到着時の親しみのある挨拶の記述を確認。"
+    },
+    {
+      "sourceRef": "retrieval",
+      "locator": "Science 319, Table 1、Fig.1–2 と本文結果、オンライン付録",
+      "check": "初回正答後もテストを行った二条件の一週後再生は約80%、除外した二条件は36%・33%。40語対での結果で、挨拶や最適間隔の検証は含まない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 話すこと［やり取り］ア、音声やリズム",
+      "check": "相手のある場面で基本表現を使う課題と、日英の音節に気付く練習が対応。"
+    },
+    {
+      "sourceRef": "vocatives",
+      "locator": "§4、§5.9、Fig.7、§7",
+      "check": "私的会話100件と放送232件では末尾60件と71件で比率が異なる。前置き直後の9件を冒頭に再分類する手続と、司会者と相手の呼称位置の例を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Hello, Sam. と Hi, Sam! は呼びかけの区切りと相手名の位置が自然。Hi のくだけた用法は関係による傾向とした点が適切。",
+  "translation": "「サム、こんにちは」と名前を先に置いても役割が保たれる。応答時の相手名の入れ替えと自己紹介を区別できる。",
+  "scope": "Pre-A1 の挨拶の認識・使用に限定。初対面と顔見知りを分け、呼びかけに応じるやり取りを実際に作る。",
+  "audio": "hello の第二音節と一音節 hi の対照を確認。聴取と転移に同じ原稿を用いる場面は課題条件の変化として扱う。 語2件・文6件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "Jo と Lee の役割を変えて応答先を問える。初見の話速や訛りへの汎化まで測れるとはいえない。"
+}

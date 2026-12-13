@@ -19,7 +19,10 @@ import { validate } from "../../tools/validate.ts";
 import { readdirSync } from "node:fs";
 const json = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const p = plan.parse(json("data/curriculum/units/L00-U01.json"));
-const l = lesson.parse(json("data/lessons/L00-U01.json"));
+const pilot = lesson.parse(json("data/lessons/L00-U01.json"));
+// Model the unsigned draft separately from the reviewed canonical file.
+const l = structuredClone(pilot);
+for (const column of l.columns) column.reviewStatus = "pending";
 const licenses = readdirSync("data/rights").map((f) => rights.parse(json("data/rights/" + f)));
 const sources = readdirSync("data/sources").map((f) => source.parse(json("data/sources/" + f)));
 function codes(row: typeof l, full = false) {
@@ -29,7 +32,7 @@ function codes(row: typeof l, full = false) {
     .filter((i) => i.severity === "error")
     .map((i) => i.code);
 }
-test("pilot is preview only", () => {
+test("unsigned pilot is preview only", () => {
   expect(codes(l)).toEqual([]);
   expect(codes(l, true)).toContain("COL-02");
   expect(codes(l, true)).toContain("QA-01");
@@ -124,4 +127,20 @@ test("review signatures follow the exact source, exam and chapter", () => {
   const altered = structuredClone(l);
   altered.columns[0].reviewStatus = "reviewed";
   expect(codes(altered)).toContain("COL-01");
+});
+
+test("the reviewed pilot needs a distinct approval for each current target", () => {
+  const records = readdirSync("data/reviews").map((file) =>
+    reviewRecord.parse(json("data/reviews/" + file)),
+  );
+  const targets = reviewTargets(pilot, p, sources);
+  for (const target of targets) {
+    expect(accepted(records, target)).toBe(true);
+    const omitted = records.filter((r) => r.entityId !== target.entityId);
+    expect(accepted(omitted, target)).toBe(false);
+    const changed = structuredClone(p);
+    changed.exam.sections[0].anchor += "（別問題）";
+    expect(accepted(records, reviewTargets(pilot, changed, sources)[0])).toBe(false);
+  }
+  expect(codes(pilot)).toContain("COL-01");
 });

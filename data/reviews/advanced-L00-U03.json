@@ -1,0 +1,41 @@
+{
+  "id": "advanced-L00-U03",
+  "schemaVersion": 1,
+  "entityId": "L00-U03",
+  "contentHash": "125f981870ceefff95fc94ac08bdf72cab50383567831508dd447489d9cdf0d3",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 音声やリズム、英語と日本語の違い",
+      "check": "日本語で挿入しがちな母音を避け、子音の聞き取り・発音を練習する構成が対応。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "ship 1093、chip 1910、a 6。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.4 図3.10、Affricates",
+      "check": "閉鎖の解放に伴う摩擦を説明。英語でも破裂音と摩擦音の連続との差が問題になる例を明記。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "s2 の「ch の直前」は別の子音を挿入すると誤読する余地がある。",
+      "resolution": "「ch の音の初め」に修正されたことを確認し、音韻節とも再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "A ship. と A chip. は中身を問われた返事として妥当。a の条件を直後の音と可算単数に結びつけている。",
+  "translation": "船は模型の設定を冒頭で補足し、電子部品と取り違えない。チップ一個・船一隻の順も保存。",
+  "scope": "前章との比較で、母音の置換から語頭の対立へ注目を移す。A pin. を既習の名詞で新しく組み立てられる。",
+  "audio": "同じ /ɪp/ の前の閉鎖に注意させる原稿。s2 は「ch の音の初め」で、調音の説明と一致。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "二箱目だけを条件にした受取判断と、一箱目だけを別の品に替える伝言は、両方の名詞と順を聞く必要がある。"
+}

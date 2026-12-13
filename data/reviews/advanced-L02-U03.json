@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L02-U03",
+  "schemaVersion": 1,
+  "entityId": "L02-U03",
+  "contentHash": "2ee708431d8e60ddd24d207e7427997ec8b450b4c66f437581bc9fd51ba5fabd",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "know 41、wait 403、station 709。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "身近な事柄の情報を整理して伝える目標に対し、待ち合わせの相手と場所を伝える。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "動詞の時制及び相の現在進行形と、駅で誰を待つか記す筆記が対応。"
+    },
+    {
+      "sourceRef": "dailyState",
+      "locator": "Grammar explanation, know と think の例",
+      "check": "know は通常単純形。think を意見と進行中の思考で対照する記述を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "I know the station. と Kim is waiting for Ben near the station. で、状態と進行中の行動に自然な形を選ぶ。wait の相手には for がある。",
+  "translation": "「駅を知る」と「駅の近くで待つ」を分け、誰が誰を待つかも維持。here での応答は場所を共有できる場面で成立する。",
+  "scope": "三単現と be の人称変化を既習として、現在進行形を待ち合わせ相手への連絡に使える。",
+  "audio": "待つ相手と場所を for と near で聞き分ける。waiting と station の鼻音の違いを舌の位置で説明する。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "試験は人を入れ替え、駅を知っている人と待つ人を別にする。動詞の訳だけでは筆記を完了できない。"
+}

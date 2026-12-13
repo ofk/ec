@@ -1,0 +1,35 @@
+{
+  "id": "advanced-L00-U07",
+  "schemaVersion": 1,
+  "entityId": "L00-U07",
+  "contentHash": "c5c3beb07de1027b7fb9d0fa027cd101bb0a1c752f7d14475a323eb1512fd332",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 書くことア、語順への気付き",
+      "check": "音声で慣れた語順に注意して書写する目標を確認。文を聞いた後に写して人名を替える活動がある。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "help 133、call 105、they 13。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Transitive and intransitive verbs",
+      "check": "主語となる名詞句、命令文での例外、他動詞に続く目的語を確認。語順の機械的な判定の根拠とはしていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Kim and Jo help Lee. の複合主語を They で受け、call と help に人を直接続ける構文が一貫している。",
+  "translation": "電話する相手の「に」と助ける相手の「を」が英語では同じ位置に対応。二件の引き継ぎで人名の取り違えはない。",
+  "scope": "既習の We と and を使い、日英の語順を比較してから They call Pat. の書写と部分置換を行う。",
+  "audio": "二件の連絡を一続きにした原稿に対して、変更した相手名を際立たせる発話練習になる。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "受付で担当を保ち相手だけ入れ替える課題は語順の理解を必要とする。試験の転記後にも一箇所だけ変える検査がある。"
+}

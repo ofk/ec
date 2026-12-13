@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L00-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U11.column",
+  "contentHash": "03d2b53512d074e36d0943de98d3d03d32fd8c82c03de0d72ba4afc1e3c37b0c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech, Example の Linking",
+      "check": "語末の子音と次の語頭母音をつなげる傾向を記述。全ての境界で音が連続する規則とはしていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "語末の鼻音から次の母音へ移る調音を説明し、語の置換で残る音を使って境界を探す。new の /n/ が後ろに属する反例と、合成音の頻度推定への留保がある。"
+}

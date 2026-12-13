@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L00-U12.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U12.column",
+  "contentHash": "02ba0b9d7f5c295e23c54e00f0cd86b64c0171fb5b8e0732cc1aeda175aec812",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure、命令文の例外",
+      "check": "命令文で主語を表さないことがあるほか、命令・招き・依頼に用いられるとの記述を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 13,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "We の単なる省略という仮説では担当が変わり得ることを説明しにくい。命令形と状況による相手の決定を分け、複数の受け手がいるときは第一章の呼び掛けを再利用できる。"
+}

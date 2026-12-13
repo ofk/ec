@@ -1,0 +1,35 @@
+{
+  "id": "advanced-L00-U04",
+  "schemaVersion": 1,
+  "entityId": "L00-U04",
+  "contentHash": "0b7d06e0a031a2089202d678c521fd480904e6004aa0b2444e4853a8d51c8e95",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 聞くことウ、PDF pp.26–27",
+      "check": "文字名称と語中で実現する音の違いを確認。綴りを字名で補う活動はこれを応用する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "meet 135、meat 1869。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.6 IPA、英語の母音と文字の対応例",
+      "check": "同じ非円唇前舌狭母音の綴りとして meet の ee と meat の ea が並ぶ。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Meet Ken. は宛先に出迎えを頼む指示。Meat. は売り場の分類や買い物メモに限って用い、同音語を自然に配した。",
+  "translation": "「出迎えて」「会って」の違いは場面による。食材と動作を取り違える訳はない。",
+  "scope": "既習の文字名を聞き返しに使い、新しい ee と ea の対照を音、字、意味の三方向で復習できる。",
+  "audio": "Meet Sue. と Meat. A pen. は単独の同音語の判別を求めず、後続情報で区別できる。head の対照も妥当。 語2件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "売り場という状況を示して綴りを問う試験は同音だけに依存しない。肉売り場に人名付きの指示を貼る反例が場所だけの推測を防ぐ。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "advanced-L02-U06",
+  "schemaVersion": 1,
+  "entityId": "L02-U06",
+  "contentHash": "ee83962616c8bcbc2751bcb958d55c8b5969500d7042b427511089a18561dda3",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "which 39、whose 独立掲載なし、mine 937。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "基本的な疑問文や代名詞を使い身近な情報を交換する目標を土台とする。which と whose の指定は中学校側。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "which・whose で始まる疑問文、指示・疑問の代名詞が明記され、手元の品の選択と持ち主の照会に合う。"
+    },
+    {
+      "sourceRef": "dailyPossess",
+      "locator": "Possessives: pronouns 表と上着の例",
+      "check": "my と mine の対応、名詞の反復を避ける説明、別の色の上着を所有者別に対比する例を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の that の距離を「相手から」と説明すると視点がずれる。",
+      "resolution": "読み分けの理由が「ここでは話し手から離れた品」に修正されたことを再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Which is yours? に This is mine.、Whose is that? に That is Sam’s. と答える。選択と所有者を求める問いが自然に分かれた。",
+  "translation": "「手元」「離れた」を話し手基準に改訂したことを確認。mine を答えた人から解釈している。",
+  "scope": "which、whose を単独で使う場合と名詞に付ける場合を分け、this と that は単独で指示する活動がある。",
+  "audio": "which /w/ と whose /h/ の対照を米語の範囲で扱い、誰の物かは返答まで聞く原稿。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "品名を使えない筆記で疑問代名詞が必要になる。落とし物から端末への転移でも、品物と持ち主を順に特定する。"
+}

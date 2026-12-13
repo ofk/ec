@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L00-U06.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U06.column",
+  "contentHash": "ad104912926af47a4095a28dec2e32f81ec12e5e971a81e697d51adc90681813",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes、Typical word-class suffixes の検索本文",
+      "check": "book に本と予約の名詞・動詞の例があり、接尾辞の判定には例外があることを確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "a と We の後に一語で閉じるという検査範囲が明確で、仕事と作品という可算性の差が検査失敗の別の説明になる。辞書の内部表現を例だけで決められない点も扱う。"
+}

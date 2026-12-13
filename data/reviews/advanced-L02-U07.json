@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L02-U07",
+  "schemaVersion": 1,
+  "entityId": "L02-U07",
+  "contentHash": "67ce58bc3d026d35bcde2c49b6bc20f6c7e92c4f8431829987deae76024b3ce5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "fast 631、small 186、than 69。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "be 動詞に形容詞を続ける文が土台で、比較の基準を加える前の構造に対応。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "形容詞や副詞による比較表現に対し、箱の比較の読み分けと移動手段の速さを言い換える練習が対応。"
+    },
+    {
+      "sourceRef": "dailyCompare",
+      "locator": "Adjectives with one syllable と Adjectives with two or more syllables",
+      "check": "big の子音字重複、happy と crowded の差、simple に二形式の例を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "is faster と goes faster の両方が成立し、補語になる形容詞と動詞を修飾する副詞の働きを分けた。",
+  "translation": "赤と青の大小・到着順は読み課題と聞き取りで逆だが、各解答はそれぞれの文に合う。先着を同時発送の条件で扱うのも適切。",
+  "scope": "二者の色や指示語を維持し、small と fast の比較級を目的別に選択する。",
+  "audio": "than の弱形と比較の対象を目立たせる練習。到着速度を比べる二文では、どちらの色かが要点になる。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "箱・配送と旅行の比較で、寸法と速さの別々の軸を使う。発話で主語を替えた際も than 以下の基準を確かめられる。"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L02-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U08.column",
+  "contentHash": "d2abb0520d22ec151e1fc01d74fe59942718e2a5ff5e5b7d46c6a83f5072be32",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "How often 冒頭、a lot の段落",
+      "check": "一語の頻度副詞は普通は本動詞の前、be の後。頻度を示す a lot は節末に置くと記載。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 21,
+    "evidence": 17,
+    "alternatives": 13,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "often と動詞の並びを be・助動詞・一般動詞で比べ、同じ頻度でも a lot は同じ位置に入らないと示す。長さ説は語数や種類が同時に変わるため未検証と限定。基本位置の説明として機能する。"
+}

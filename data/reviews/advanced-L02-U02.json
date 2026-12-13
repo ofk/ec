@@ -1,0 +1,46 @@
+{
+  "id": "advanced-L02-U02",
+  "schemaVersion": 1,
+  "entityId": "L02-U02",
+  "contentHash": "8b523e16264485f003fa9ad7e46433bedccdfe912b519c35c5aacbaf165b3582",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "will 28、tomorrow 726、call 105。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "身近な場面に応じ情報を整理して伝える活動に、電話当番の調整が合う。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "will で始まる疑問文と助動詞等による未来表現を確認。依頼と予定を両方作る課題がある。"
+    },
+    {
+      "sourceRef": "dailyFuture",
+      "locator": "Grammar explanation の三形式",
+      "check": "will はその場、going to は事前の決定、進行形は時と場所などを調整済みの予定の例を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の発話試験の着信応対なら I’ll answer it. 等が自然。call を使う本編とは動作が違う。",
+      "resolution": "客先への発信を引き受ける設定に変更済みで、再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "I’ll call. の自発的な申し出、Will you call ...? の依頼、事前に決めた予定の going to の使い方が自然。",
+  "translation": "「電話する」を発信として「明日」と「今日」を訳し分ける。Will you ...? の意図を場面で判断する点も妥当。",
+  "scope": "主語に応じる be と一定の will の違いを確認し、予定と当番追加を同時に伝える。",
+  "audio": "I’ll の一音節と語末 /l/ に着目。疑問文で主語と電話相手の取り違えを検出できる原稿。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "発話試験の客先への発信と依頼の二場面を再確認。筆記は相手を替えて予定と意向を区別する。"
+}

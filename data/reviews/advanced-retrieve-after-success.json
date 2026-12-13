@@ -1,0 +1,29 @@
+{
+  "id": "advanced-retrieve-after-success",
+  "schemaVersion": 1,
+  "entityId": "retrieve-after-success",
+  "contentHash": "781d42fb01a6db0778eab6f226633f24a6b99c53b5bbc9e6f31e1ff63f18c4cc",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "retrieval",
+      "locator": "Science 319, Table 1、Fig.1–2 と本文結果、オンライン付録",
+      "check": "初回正答後もテストを行った二条件の一週後再生は約80%、除外した二条件は36%・33%。40語対での結果で、挨拶や最適間隔の検証は含まない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "正しく返せた挨拶から語対の学習手続に接続し、再提示と再生を分離して初回正答と一週後成績の違いを説明している。選択の練習と手掛かりの増加は機序の候補とし、実験だけで両者を判別できない点を残した。"
+}

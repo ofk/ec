@@ -1,0 +1,35 @@
+{
+  "id": "advanced-L00-U09",
+  "schemaVersion": 1,
+  "entityId": "L00-U09",
+  "contentHash": "37597fb2a627749ad95b67e55b9413f47d15c0dda2d479907a0a0b17c4d5f05a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（オ）文における基本的な区切り",
+      "check": "まとまった表現に音声で触れ、区切りを理解と表現に用いる目標に対し、二項目の聞き分けと発声が対応する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "new 79、file 835、the 1。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "wordClass",
+      "locator": "Phrase classes の検索本文",
+      "check": "名詞句の主要部に名詞、動詞句の主要部に動詞を据え、前後に語が付くという記述に合う。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "A new file. と The new file. は初出か特定可能かに応じた選択。We check the new book. の目的語を動詞句から正しく取り出す。",
+  "translation": "「例の」で共有された指示を明示し、new が本に付く場合とファイルに付く場合の訳が入れ替わっていない。",
+  "scope": "check を訳して動詞句とその内部の名詞句を扱う。二品の案内で冠詞を次のまとまりの目印にできる。",
+  "audio": "The new book. The file. と The book. The new file. は new の位置の違いを聞く対照。無音の有無に頼らず解釈できる。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "形容詞がどの品に掛かるかを聞く課題と、初出の袋と特定済みのファイルを区別する転移が有効。発話アンカーでは new をどちらに付けたいか出題時に明示するとよい。"
+}

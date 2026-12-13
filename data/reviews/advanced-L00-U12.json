@@ -1,0 +1,35 @@
+{
+  "id": "advanced-L00-U12",
+  "schemaVersion": 1,
+  "entityId": "L00-U12",
+  "contentHash": "1d680a284939cc2a0b73defb33496b9cc9a99b24ff2905e747df143420190626",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（ウ）強勢と（オ）区切り",
+      "check": "基本の強勢と区切りを確認。二つの指示をそれぞれ意味でまとめ、訂正箇所を強調する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "check 580、list 523。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure、命令文の例外",
+      "check": "命令文で主語を表さないことがあるほか、命令・招き・依頼に用いられるとの記述を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Check the list. と We check the list. を命令と分担の記述に使い分け、同じ対象を指す場合の Send it. も自然。",
+  "translation": "新しい一覧と新しいファイルを混同せず、点検と開く操作の順序が各訳と解答で対応。",
+  "scope": "既習の命令、名詞句、代名詞を二つの手順に統合。指示どおりの順に行うという場面の前提も示している。",
+  "audio": "LIST と FILE を強める読みと、訂正で CHECK を強める読みを分け、合成音の再現だけを求めない。 語2件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "伝票で対象と動作を組にし、口頭で逆順を直す。手順の産出と誤解の修正の両方を測れる。"
+}

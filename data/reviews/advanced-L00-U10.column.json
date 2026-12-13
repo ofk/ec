@@ -1,0 +1,34 @@
+{
+  "id": "advanced-L00-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U10.column",
+  "contentHash": "8b92a27a8685fe17377b0d491be0ab017c8d2d1c1e22ebdeaf0b7534d79276d8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "sendEntry",
+      "locator": "Cambridge Dictionary, send verb, POST/EMAIL の検索本文",
+      "check": "物を別の場所へ向かわせる送付の意味と電子メールを含むことを確認。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "Cambridge Dictionary, get verb、受取の定義",
+      "check": "受け取る、手に入れるという意味の範囲を確認。受領を表す一用法に絞っている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 21,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "矢印を二段階に分けることで、通信断と共同作業者の送付が互いに逆方向の推論を阻むことを示す。辞書が裏付けるのは語義で、これらの設定や配達保証ではない。現在形の手順と一回の実績も区別している。"
+}

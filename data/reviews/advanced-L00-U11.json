@@ -1,0 +1,41 @@
+{
+  "id": "advanced-L00-U11",
+  "schemaVersion": 1,
+  "entityId": "L00-U11",
+  "contentHash": "c2310b8531fa381c1fc0cf0cd429bd895c550ffdc37e82738310bcd883f17669",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（イ）、読むことイ",
+      "check": "語末と次の語の連結、音で慣れた表現の意味を読むことが、同じ操作の聴取と文字での選択に対応。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "open 214、it 9。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech, Example の Linking",
+      "check": "語末の子音と次の語頭母音をつなげる傾向を記述。全ての境界で音が連続する規則とはしていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿では open の表記で強勢記号が抜けていた。",
+      "resolution": "改訂後の /ˈoʊpən/ と「最初の音節を強く」の一致を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Open it. と Open the file. の交替が自然。the file 全体が it に替わり、対象が特定できなければ名詞を出す手順に合う。",
+  "translation": "開く、送るという二操作と、指示対象がどの物かを訳し分ける。電話では指差しが通じないという条件も明確。",
+  "scope": "説明の段階で音をまね、後に既習の指示を文字と対応させる。身近な物の聞き取りと語の連結に合う。",
+  "audio": "open の初頭強勢の改訂を確認。/n/ と /ɪ/、/d/ と /ɪ/ が続いても二語と判断する原稿。 語2件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "Open it. と Send it. を読んでから聞いた操作を選び、指定物を変えて書く。空白のない誤綴りとの比較で再確認できる。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "advanced-L02-U05",
+  "schemaVersion": 1,
+  "entityId": "L02-U05",
+  "contentHash": "14b2326a70ae86ef71dc5c53a748106b1b1d1467d8ad6fcd7178fc5287e623d5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "water 322、cup 1491、two 独立掲載なし。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "場面に合わせた情報整理と基本表現による伝達に、配膳メモと注文の訂正が対応。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）ア",
+      "check": "語と語の連結による音の変化は音声（イ）に該当し、cups of で弱形を意識させる。語数の達成判定には使わない。"
+    },
+    {
+      "sourceRef": "dailyCount",
+      "locator": "Measures and examples の検索本文",
+      "check": "飲料の注文、砂糖の単位、食品の種類の例で、通常不可算の名詞の可算用法を確認。水の売店は独自設定。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "一つの器を再利用すると器の合計は一意に決まらない。",
+      "resolution": "冒頭に一杯ごとに別のカップを用意する条件が明記されたことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Two cups of water, please. は自然な注文。容器だけを追加する場合に of water を省く対比が成立する。",
+  "translation": "for two は二人分、two cups は二杯。追加の器を含む合計五つと転移の四つを計算し直した。",
+  "scope": "一杯ごとに別のカップを用意する設定を確認。数詞を受ける単位名の単複と、物質としての water を区別できる。",
+  "audio": "cups of の /s/ を残し of の弱形へつなぐ説明がある。水三杯と空の器二つの聞き分けが可能な原稿。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "二人分と三杯の情報を別に尋ねる試験や、客が増えたとき数量を訂正する発話は場面に即している。"
+}

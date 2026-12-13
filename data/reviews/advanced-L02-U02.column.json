@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L02-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U02.column",
+  "contentHash": "04edf88ac4eed692e252e9c574ccd2b308f6c2cfe7b6a5203fa3131e50837fad",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyFuture",
+      "locator": "Grammar explanation の三形式",
+      "check": "will はその場、going to は事前の決定、進行形は時と場所などを調整済みの予定の例を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "発話・実行・決定という三時点を分ける。既存の予定を改めて請け合う反例が「時制で決定時を判定できる」という誤解を防ぐ。意図的な予定という範囲を守り、出典の例から使用率を導かない。"
+}

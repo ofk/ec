@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L02-U04",
+  "schemaVersion": 1,
+  "entityId": "L02-U04",
+  "contentHash": "193eda94089bf0c9c184417de495c0af4239b51d3fe475baea5f10eeb3ee5f12",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "can 38、must 160、should 89。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "can 疑問と基本的な命令文を確認。Wait here. への了解と電話依頼の辞退に当てはまる。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "文法事項の助動詞に対し、三種の仕事を可能・義務・助言に分けて解釈する。"
+    },
+    {
+      "sourceRef": "dailyModal",
+      "locator": "Prohibition、must not/mustn’t、No obligation",
+      "check": "禁止と義務なしを明確に区分し、後者で希望により行える例がある。許可の論理的含意までは原典に帰していない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Can Ken wait here? の原形と You must wait here. の義務、You should call Ben. の勧めを区別。Can you ...? は引き継ぎ時に自然な依頼。",
+  "translation": "「できますか」と「できません」のやり取りでは、応じられないことが Sorry と否定形にも対応。",
+  "scope": "can 疑問と、指示を了解してから別の依頼を断り頼み返す応答がある。三助動詞を選び直す制約も明確。",
+  "audio": "can の強形・弱形と米語の否定形を扱い、母音だけに頼らない指針に沿う。聴取では二発話の役割を判別する。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "電話の依頼に応じられないことを伝え、代案を出す。義務を助言に変える筆記で強さの違いも評価できる。"
+}

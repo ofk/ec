@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L02-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U05.column",
+  "contentHash": "e5b9700a03a658576e50025927884ca352a376a9cd4e980bc3e5e95138ad3fb9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyCount",
+      "locator": "Measures and examples の検索本文",
+      "check": "飲料の注文、砂糖の単位、食品の種類の例で、通常不可算の名詞の可算用法を確認。水の売店は独自設定。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "容器一個で二杯を量る例と、店で単位を共有する例を比べる。瓶売り・産地別の注文によって cup を一律に復元する説の限界が分かる。物質の性質と数の区切りを区別した。 "
+}

@@ -1,0 +1,35 @@
+{
+  "id": "advanced-L00-U06",
+  "schemaVersion": 1,
+  "entityId": "L00-U06",
+  "contentHash": "cb1f08f3ae7ea0a27943c9e9803442b9901d821ee6731f45272ceccbd5562847",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 目標、基本表現の書き写しと語順",
+      "check": "操作を通して文構造に気付かせる趣旨に対応。品詞名の説明は成人向けの補助。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "work 67、plan 232、we 16。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes、Typical word-class suffixes の検索本文",
+      "check": "book に本と予約の名詞・動詞の例があり、接尾辞の判定には例外があることを確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "A plan. と We plan. を見出し・短い役割の報告として比較できる。We work and plan. の動詞二語の等位も正しい。",
+  "translation": "「私たち」に話し手を含め、work の「仕事」と「働く」を使用環境で訳し分ける。",
+  "scope": "前章の and を動詞にも広げ、名詞と動詞の区別を主語という機能から切り離した。単独の掲示の曖昧さも扱う。",
+  "audio": "二文の順を確かめる原稿と、訂正時に WE を目立たせる練習を区別している。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "部署の見出しと本文を同じ語で作る課題で、語形だけに頼れないことを評価可能。試験では we の後に置く語の区別も問う。"
+}

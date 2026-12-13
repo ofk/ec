@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L02-U01",
+  "schemaVersion": 1,
+  "entityId": "L02-U01",
+  "contentHash": "1d3295a8a7c5f070cf40323c97d9547d79d97c865f0708fa42568e959d21c7f3",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "visit 333、see 50、yesterday 703。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "活用頻度の高い基本的な過去形に触れる要求と昨日の訪問先を読む課題が対応。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "時制及び相の過去形に対し、習慣と切り分ける日報の筆記がある。"
+    },
+    {
+      "sourceRef": "dailyPast",
+      "locator": "Albright & Hayes, Abstract、§4.1.1",
+      "check": "規則形の評定にも語幹音が影響。産出の規則形81.5%は二実験の合計、8.7%と18.5%は各実験の不規則形産出。交互評定による手掛かりの説明も原典にある。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "I visited Meg and saw Tom yesterday. は二つの過去、Who did you see? では did の後に原形を取り、語形が正しい。",
+  "translation": "習慣と昨日の区別が固有名と対応。see はここで「会う」。再訪欄の括弧は重点語の意味と追記されたため、句全体の訳と区別できる。",
+  "scope": "前章群の主語と目的語に、visit の規則変化と saw を加え、小中の過去表現を使う。",
+  "audio": "visited の /ɪd/、worked の /t/、called の /d/ の説明と、Yesterday I saw Sam. から原形を復元する聴取を点検。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "同じ人の習慣と昨日の実績を取り違えると引き継ぎが成立しない。読みと筆記試験では人名を変えて転移できる。"
+}

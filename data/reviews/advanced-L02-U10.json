@@ -1,0 +1,46 @@
+{
+  "id": "advanced-L02-U10",
+  "schemaVersion": 1,
+  "entityId": "L02-U10",
+  "contentHash": "91eb0a3a648d997c2b0fe5f1e3fe350c81ef3fb683c05a5ba6781da0de987542",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "thank 244、please 471、help 133。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語1 話すこと、第2章第10節 英語1、2（1）ウ",
+      "check": "動作付きのやり取りと自己紹介の発表、例を参考にした作文、感謝の慣用句の記載に、名札提示・役割交替と筆記が対応。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語1（3）",
+      "check": "日常的な話題で事実や気持ちを整理してやり取りする目標に対し、同僚に依頼し謝意を伝える。"
+    },
+    {
+      "sourceRef": "dailyRequest",
+      "locator": "Word order、Please with imperatives の検索本文",
+      "check": "文中の please は依頼を強め、しばしば強く発音すること、命令文の掲示では冒頭に置く例を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "発表で何を見せるか初稿では曖昧だった。",
+      "resolution": "名札を描き同僚に示しながら話す指示を改訂稿で確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Can you help me, please? と Please help Lee. は自然な依頼。OK. の後の Thank you. と You’re welcome. の役割も適切。",
+  "translation": "頼む人と手伝われる人を区別できるよう、名前と目的語を訳し分けている。感謝への返答は「どういたしまして」に相当。",
+  "scope": "自己紹介、対象の共有、快諾、礼と応答の順。名札を見せる指示と指差し・うなずき・役割交替を確認。",
+  "audio": "三つの応答で依頼と承諾と感謝の順を聞く原稿。please の強さで印象が変わる可能性に留めた。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "対面での指差しと、名前を明示する電話の違いがある。例文から職場を変える作文と、承諾後のやり取りを評価可能。"
+}

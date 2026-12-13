@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L00-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U02.column",
+  "contentHash": "5c938f9e82ec84082c0b68c1b870db15bf793cc3af9d1128ca7c56bdc8b7f909",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "pinTrajectory",
+      "locator": "§§2.1–2.3、Fig.2、§4",
+      "check": "J の18面接、91対37例、20%と80%の間の距離、推定差95 Hzと30 ms、距離と長さの相関を確認。中点のみの検定と結果が違う。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "「中央の音」と「音の時間的中点」の違いから、二時点間の距離が何を失うかまで説明する。単一話者のクラス差と聞き取りを区別し、長さを制御する追試案に具体性がある。"
+}

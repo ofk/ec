@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L02-U09",
+  "schemaVersion": 1,
+  "entityId": "L02-U09",
+  "contentHash": "480ea459b93865cf0d9a1a30adef85b14a3eb826ef6e031d4eccdf3114985a85",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "but 25、because 62、and 3。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "基本表現を場面に応じて交わす目標が予定の提案・質問の土台になる。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "重文・複文と接続詞が明記され、but と because を併用する筆記と、and の二つの働きの読み分けに合う。"
+    },
+    {
+      "sourceRef": "dailyLink",
+      "locator": "Conjunctions: contrasting, But、Although/though、But or although? の検索本文",
+      "check": "but は等位に同種の要素をつなぎ、although を伴う節は主節より前に置ける。接続詞ごと移す場合と節順だけ変える場合を区別できる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "and で動作、曜日、節をつなぐ違いを区別。but で候補日を対比し because で断る理由を加える形は自然。",
+  "translation": "火曜と金曜の並列、月曜を断って金曜なら会えるという案内を別々に照合した。仕事がどの日の理由かが訳に残る。",
+  "scope": "既習の can と曜日を利用して、等位接続と理由を述べる従属節の使い分けへ進む。",
+  "audio": "接続詞で必ず停止せず節をまとめる方針が適切。理由を先に述べて最後に代案を出す聞き取り原稿を確認。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "聴取と筆記で会える曜日を逆にし、転移では理由の掛かる人まで判定させる。試験で別の曜日を使い直せる。"
+}

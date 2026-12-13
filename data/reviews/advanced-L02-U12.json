@@ -1,0 +1,46 @@
+{
+  "id": "advanced-L02-U12",
+  "schemaVersion": 1,
+  "entityId": "L02-U12",
+  "contentHash": "a943c0d2ec2ae7a769c8509823c43cdaffe2407cfccffe88e64d88cf279e7825",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "day 85、different 149、same 122。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第4章 英語2（1）イ、第2章第10節 英語1",
+      "check": "日外の生活習慣の違いと異文化交流、話の大意、即時の応答、考えの発表に対応する活動を確認。実際の交流経験の有無までは評価しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語1（1）・（3）・（4）",
+      "check": "日常の概要聴取と事実・意見の整理に、勤務日と開始時刻の比較、相手への提案が合う。"
+    },
+    {
+      "sourceRef": "dailyCulture",
+      "locator": "Plurilingualism and pluriculturalism 冒頭",
+      "check": "独立し静的に並ぶ複数文化の捉え方と、個人の経験や知識を状況に応じて使う見方を区別。始業時刻のデータは示さない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "国内の別地域だけでも成立する設定では異文化交流の機会が曖昧。読解で Jo の休日は特定できなかった。",
+      "resolution": "異文化背景の人との実際の交流と単独練習を区別し、読解の設問を日曜の勤務者へ修正した版を照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "every day と on different days、at the same time の組み合わせに一貫性がある。人を替えた際の三単現にも誤りがない。",
+  "translation": "開始時刻が同じで曜日が異なる聴取と、同じ日に異なる時刻で働く例を正しく区別。then の説明も加わる。",
+  "scope": "日本と外国で暮らす相手と実際に日課を交換する指示を確認。単独で曜日を替える練習は交流の準備までと解釈する。",
+  "audio": "例の最後の文で共通点と相違点をまとめる原稿。時刻と曜日のどちらを強めるかを情報に応じて変える。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "日曜の勤務者と変更後の訪問日を問う読解に改訂済み。実際に得た回答を使って提案する試験では情報整理と相手への配慮が要る。"
+}

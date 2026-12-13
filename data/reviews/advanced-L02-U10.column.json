@@ -1,0 +1,29 @@
+{
+  "id": "advanced-L02-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U10.column",
+  "contentHash": "a10c6488cac36d8616180238737c253a8696b885d9a3b97b5b6e60e37b1b116c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyRequest",
+      "locator": "Word order、Please with imperatives の検索本文",
+      "check": "文中の please は依頼を強め、しばしば強く発音すること、命令文の掲示では冒頭に置く例を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "please の位置と強さに既に何度頼んだかという要因を加える。冒頭の比較だけでは因果を判別できず、切実さと怒りを区別する計画が要るという説明が的確。"
+}

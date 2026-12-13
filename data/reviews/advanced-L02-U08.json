@@ -1,0 +1,40 @@
+{
+  "id": "advanced-L02-U08",
+  "schemaVersion": 1,
+  "entityId": "L02-U08",
+  "contentHash": "b6b3f05b5a801273a9a9f4521652223093f367ac11078a0842519235487b67d5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "often 288、near 427、meet 135。語義別順位を示す資料ではない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "身近な事柄の情報を整理する課題に、変更前後の集合時刻を比べる活動が対応。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "前置詞の使用を確認。near the station と at six で場所・時刻を表し、時刻だけを訂正できる。"
+    },
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "How often 冒頭、a lot の段落",
+      "check": "一語の頻度副詞は普通は本動詞の前、be の後。頻度を示す a lot は節末に置くと記載。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "We often meet near the station at five. と I am often here at nine. で often の基本位置が対照的。予定を述べる現在形も場面に合う。",
+  "translation": "near と at の扱いが一貫し、there が前の場所を受ける点と一時間の前後を確認。",
+  "scope": "頻度・場所・時刻のどれが変わるかを絞り込む。訂正時には発音の強さを動かすことが目的と結び付く。",
+  "audio": "七時を八時に訂正する聴取原稿と、自分で六時を五時に直す練習の両方がある。合成音声の強さの留保も妥当。 語3件・文4件の原稿と生成情報（meSpeak 2.0.2 en-us 米語 TTS）を点検。利用制約によりWAVの実聴・音質判定は対象外。",
+  "assessment": "普段の頻度だけで今日の時刻は決まらず、訂正された時刻と維持された場所を同時に答えなければならない設定がよい。"
+}
