@@ -1,6 +1,7 @@
 ---
 import { terminalReview, reviewSets, cloze } from "../../tools/spiral.ts";
-import { readCourse } from "../../tools/site.ts";
+import { availableGroups } from "../lib/groups.ts";
+import { progressCatalog, readCourse } from "../../tools/site.ts";
 interface Props {
   at: string;
   title: string;
@@ -8,6 +9,9 @@ interface Props {
 const { at, title } = Astro.props;
 const { lessons, recaps } = readCourse();
 const end = terminalReview(at);
+const group = availableGroups(progressCatalog(readCourse())).find(
+  (g) => g.id === at,
+);
 const pending = !lessons.some((l) => l.id === (end?.last ?? at));
 const back = pending ? "/course/" : "/units/" + (end?.last ?? at) + "/#review";
 const entries = reviewSets(recaps).get(at)!;
@@ -85,6 +89,10 @@ const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
     })}
   </section>
 ))}
-<a class="primary" href={end && !pending ? "/progress/#record-final" : back}>
-  {pending ? "課程一覧へ" : end ? "段階試験の記録へ" : at + " の振り返りへ"}
+<a class="primary" href={group ? "/groups/" + group.key + "/" : back}>
+  {pending
+    ? "課程一覧へ"
+    : group
+      ? group.name + "のまとめと段階試験へ"
+      : "振り返りへ"}
 </a>

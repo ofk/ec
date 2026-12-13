@@ -4,12 +4,8 @@ import type { Spiral, SpiralReview } from "../schemas/spiral.ts";
 import { requiredUnits, issue, sha, permitted, type Scope, type Issue } from "./validate.ts";
 const course = requiredUnits("course");
 export const endReview = "school-end";
-export const boundaries = [
-  { id: endReview, last: "L04-U12", title: "学校課程の総復習" },
-  { id: "b1-end", last: "L06-U12", title: "B1課程の総復習" },
-  { id: "b2-end", last: "L08-U12", title: "B2課程の総復習" },
-  { id: "c1-end", last: "L09-U12", title: "C1志向課程の総復習" },
-];
+import { boundaries } from "../src/lib/groups.ts";
+export { boundaries };
 export function terminalReview(id: string) {
   return boundaries.find((b) => b.id === id);
 }

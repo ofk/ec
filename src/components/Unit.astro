@@ -1,9 +1,11 @@
 ---
+import type { Group } from "../lib/groups.ts";
 import Skip from "./Skip.astro";
 import type { Lesson, Plan } from "../../schemas/model.ts";
 interface Props {
   lesson: Lesson;
   plan: Plan;
+  group?: Group | undefined;
   recapCount?: number | undefined;
   lastReview?: { id: string; title: string } | undefined;
 }
@@ -17,7 +19,7 @@ const confidence = {
   counterfactual: "反実仮想",
   pedagogical_analogy: "学習用の比喩",
 };
-const { lesson: l, plan: p, recapCount, lastReview } = Astro.props;
+const { lesson: l, plan: p, group, recapCount, lastReview } = Astro.props;
 const contexts = l.constructions.filter((g) => g.lexicalRefs);
 const contextual = new Set(contexts.flatMap((g) => g.lexicalRefs!));
 const core = l.words.filter((w) => !contextual.has(w.id));
@@ -28,6 +30,9 @@ const played = new Set([
 ]);
 const more = l.sentences.filter((s) => !played.has(s.id));
 const firstRetrieval = l.activities.find((a) => a.stage === "retrieval");
+const listenAgain = l.activities.find(
+  (a) => a.stage === "transfer" && a.sentenceRef,
+);
 const labels = {
   diagnosis: "初見の診断",
   explanation: "仕組み",
@@ -35,8 +40,8 @@ const labels = {
   completion: "穴を埋める",
   retrieval: "見ずに思い出す",
   processing: "意味を取る",
-  listening: "音から選ぶ",
-  writing: "一行を書く",
+  listening: "聞いて確かめる",
+  writing: "英語で書く",
   speaking: "声で返す",
   repetition: "聞いて繰り返す",
   revisit: "もう一度、記憶から",
@@ -138,6 +143,18 @@ const labels = {
           }
         ></audio>
       )}
+      {a.sentenceRef && (
+        <details data-transcript>
+          <summary>台本だけを読む</summary>
+          <p lang="en">{l.sentences.find((s) => s.id === a.sentenceRef)!.en}</p>
+        </details>
+      )}
+      {a.stage === "transfer" &&
+        !a.sentenceRef &&
+        a.id === p.coaching?.retry &&
+        listenAgain && (
+          <a href={"#" + listenAgain.id}>この章の転移課題の音声に戻る</a>
+        )}
       {["explanation", "worked"].includes(a.stage) ? (
         <div class="callout">
           <strong>{a.answer}</strong>
@@ -239,6 +256,7 @@ const labels = {
       <p>
         復習したらブラウザーでここに戻り、
         <a href={"#" + p.coaching.retry}>別の場面で試す</a>。
+        {listenAgain && <a href={"#" + listenAgain.id}>音声でもう一度試す</a>}
       </p>
     </aside>
   )}
@@ -251,7 +269,7 @@ const labels = {
   {lastReview && (
     <p>
       <a href={"/recap/" + lastReview.id + "/"}>{lastReview.title}へ</a>
-      　最後の3章で学んだ語を使ってみましょう。
+      　最終章までに再出題されなかった語を使ってみましょう。
     </p>
   )}
   <button id="read" type="button">
@@ -263,6 +281,17 @@ const labels = {
   <p>
     <a href={"/exam/" + p.id + "/?mode=written"}>音声なしで章試験を受ける</a>
   </p>
+  {p.id.endsWith("U12") && group && (
+    <section class="callout">
+      <h2>この段階のまとめ</h2>
+      <p>
+        <a href={"/groups/" + group.key + "/"}>{group.name}のまとめと復習</a>
+      </p>
+      <a href={"/progress/#result-" + p.id.slice(0, 3)}>
+        段階試験の進め方と成績
+      </a>
+    </section>
+  )}
   <h2 id="columns">発展コラム</h2>
   <p>任意の読み物です。開閉も読了も記録しません。</p>
   {l.columns.map((c) => (

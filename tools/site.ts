@@ -1,4 +1,5 @@
 import { settingsFromEnv, type BuildSettings } from "./build-settings.ts";
+import { availableGroups, type Group } from "../src/lib/groups.ts";
 import { readFileSync } from "node:fs";
 import type { Plan, Lesson, Source } from "../schemas/model.ts";
 import type { Outline } from "../schemas/catalog.ts";
@@ -77,6 +78,7 @@ export function routes(course: Course) {
     slug: string;
     title: string;
     unit?: string;
+    group?: Group;
     recap?: string;
     recapCount?: number;
     lastReview?: { id: string; title: string } | undefined;
@@ -93,6 +95,8 @@ export function routes(course: Course) {
     { slug: "progress", title: "学習記録" },
     { slug: "sources", title: "出典" },
   ];
+  for (const group of availableGroups(catalog))
+    pages.push({ slug: "groups/" + group.key, title: group.name + "のまとめ", group });
   for (const level of outline.levels)
     pages.push({ slug: "levels/" + level.id, title: level.id + " の目標", level: level.id });
   const sets = reviewSets(course.recaps);

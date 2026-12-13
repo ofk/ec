@@ -1,3 +1,4 @@
+import { availableGroups } from "./groups.ts";
 import { type ExamKey, type Sitting, validSheet, grade } from "./level-score.ts";
 import type { Plan } from "../../schemas/model.ts";
 import { readJson } from "../../tools/json.ts";
@@ -263,11 +264,12 @@ export function restore(input: string, catalog: Catalog): Progress {
         typeof v.read === "boolean",
     );
   }
+  const allowedCards = new Set<unknown>(cards.length ? catalog.rules.flatMap((r) => r.cards) : []);
   for (const c of cards) {
     shape(c, "id day due step");
     unique(c.id);
     check(
-      catalog.rules.some((r) => r.cards.some((id) => id === c.id)) &&
+      allowedCards.has(c.id) &&
         typeof c.day === "string" &&
         isDay(c.day) &&
         typeof c.step === "number" &&
@@ -428,7 +430,24 @@ export function attainment(state: Progress, catalog: Catalog, day = localDay(new
     ["L00", "L01", "L02", "L03", "L04"].every((id) =>
       levels.some((l) => l.id === id && l.complete),
     );
-  return { levels, incomplete, baseline, done, covered: map.length - incomplete.length };
+  const groups = availableGroups(catalog).map((group) => {
+    const stages = group.levels.map((id) => levels.find((l) => l.id === id)!);
+    const rules = catalog.rules.filter((r) => group.levels.includes(r.unit.slice(0, 3)));
+    const passes = rules.map((r) => chapterPass(state, r));
+    const missing = rules.filter((_, i) => !passes[i]);
+    const exams = stages.filter((l) => !l.examPass);
+    const complete = group.key === "school" ? done : stages.every((l) => l.complete);
+    return {
+      ...group,
+      complete,
+      missing,
+      exams,
+      chapters: rules.length,
+      skipped: passes.filter((p) => p === "skip").length,
+      written: passes.filter((p) => p === "written").length,
+    };
+  });
+  return { levels, groups, incomplete, baseline, done, covered: map.length - incomplete.length };
 }
 function checkFirstReading(sittings: Sitting[]) {
   const seen = new Set<string>();

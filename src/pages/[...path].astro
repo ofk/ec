@@ -1,4 +1,6 @@
 ---
+import Group from "../components/Group.astro";
+import { availableGroups } from "../lib/groups.ts";
 import Layout from "../components/Layout.astro";
 import Recap from "../components/Recap.astro";
 import Unit from "../components/Unit.astro";
@@ -12,6 +14,7 @@ export function getStaticPaths() {
 type Props = ReturnType<typeof routes>[number]["props"];
 const {
   slug,
+  group,
   title,
   unit,
   recap,
@@ -35,11 +38,13 @@ const marks = (l: (typeof outline.levels)[number]) =>
       m.label +
       (m.type === "eiken_readiness_hint" ? " 受験目安" : ""),
   );
+const groups = availableGroups(catalog);
 const initial = outline.levels[0];
 const position = lessons.findIndex((l) => l.id === unit);
 ---
 
 <Layout title={title} catalog={catalog} edition={edition}>
+  {group && <Group group={group} />}
   {recap && <Recap at={recap} title={title} />}
   {slug === "" && (
     <>
@@ -72,6 +77,9 @@ const position = lessons.findIndex((l) => l.id === unit);
         </a>
       </div>
       <h2>次の節目</h2>
+      <a hidden id="home-group" href="/course/">
+        課程のまとめ
+      </a>
       <p id="milestone">
         内部修了済みの段階はありません。{initial.id} では「
         {initial.objectives[3].canDo}」が目標です。
@@ -90,6 +98,16 @@ const position = lessons.findIndex((l) => l.id === unit);
         を軸にした内部の学習目標です。学校の履修範囲、英検の受験目安、実際の資格は別々に扱います。英検5・4級は公式の
         CEFR 算出範囲外です。
       </p>
+      {groups
+        .filter((g) => !level || g.levels.includes(level))
+        .map((g) => (
+          <p>
+            <a href={"/groups/" + g.key + "/"}>
+              {g.levels.join("・")}　{g.name}のまとめ
+            </a>
+            　<span data-group-status={g.key}></span>
+          </p>
+        ))}
       {slug === "course" &&
         edition === "preview" &&
         [...reviewSets(readCourse().recaps).keys()]
@@ -158,16 +176,9 @@ const position = lessons.findIndex((l) => l.id === unit);
         plan={plan}
         recapCount={recapCount}
         lastReview={lastReview}
+        group={groups.find((g) => g.levels.includes(plan.id.slice(0, 3)))}
       />
-      {plan.id.endsWith("U12") && (
-        <section class="callout">
-          <h2>この段階のまとめ</h2>
-          <p>章の振り返りを終えたら、別紙の四技能試験に取り組みます。</p>
-          <a href={"/progress/#result-" + plan.id.slice(0, 3)}>
-            段階試験の進め方と成績
-          </a>
-        </section>
-      )}
+
       <nav>
         {position > 0 && (
           <a href={"/units/" + lessons[position - 1].id + "/"}>← 前章</a>
@@ -184,6 +195,27 @@ const position = lessons.findIndex((l) => l.id === unit);
       <p>
         答えを思い出してから開きます。新規は1回6枚まで。復習は端末の日付で1・3・7・14・30日後、失敗時は翌日に戻ります。
       </p>
+      <form action="/cards/" method="get">
+        <label>
+          復習する範囲
+          <select name="scope" id="card-scope">
+            <option value="">全課程</option>
+            {groups.map((g) => (
+              <option value={g.key}>
+                {g.name}（{g.levels.join("・")}）
+              </option>
+            ))}
+            {outline.levels
+              .filter((l) =>
+                lessons.some((lesson) => lesson.id.startsWith(l.id)),
+              )
+              .map((l) => (
+                <option value={l.id}>{l.id} のみ</option>
+              ))}
+          </select>
+        </label>{" "}
+        <button type="submit">範囲を切り替える</button>
+      </form>
       <p id="card-count" role="status"></p>
       {allWords.flatMap((w) =>
         ["meaning", "word", "sound"].map((dir) => (
@@ -308,7 +340,7 @@ const position = lessons.findIndex((l) => l.id === unit);
       <h1>{title}</h1>
       <p>
         音声は独自原稿を meSpeak
-        2.0.2（米語）で合成しています。人間による検聴は未了です。英語学習者への効果は未測定です。
+        2.0.2（米語のほか、対話では複数の英語音声を使用）で合成しています。人間による検聴は未了です。英語学習者への効果は未測定です。
       </p>
       {sources.map((s) => (
         <section id={s.id} class="panel">

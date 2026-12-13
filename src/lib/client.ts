@@ -1,3 +1,4 @@
+import { availableGroups, cardScope } from "./groups.ts";
 import {
   addAttempt,
   addSitting,
@@ -96,7 +97,11 @@ const skipPanel = document.querySelector<HTMLElement>("[data-skip-unit]");
 const skipRule = catalog.rules.find((r) => r.unit === skipPanel?.dataset.skipUnit);
 if (skipRule) {
   const next = catalog.rules[catalog.rules.indexOf(skipRule) + 1];
-  if (next) {
+  const group = availableGroups(catalog).find((g) => g.last === skipRule.unit);
+  if (group) {
+    find<HTMLAnchorElement>("after-skip").href = "/groups/" + group.key + "/";
+    find("after-skip").textContent = group.name + "のまとめへ";
+  } else if (next) {
     find<HTMLAnchorElement>("after-skip").href = "/units/" + next.unit + "/";
     find("after-skip").textContent = "次章へ";
   }
@@ -123,13 +128,58 @@ function gradeLabel(s: ReturnType<typeof grade>) {
   );
 }
 function drawLevels() {
-  const { levels, done, baseline, incomplete, covered } = attainment(state, catalog);
+  const { levels, groups, done, baseline, incomplete, covered } = attainment(state, catalog);
+  for (const group of groups) {
+    for (const node of all('[data-group-status="' + group.key + '"]')) {
+      node.textContent =
+        (group.complete ? "修了（内部評価）" : "未修了") +
+        " · " +
+        (group.chapters - group.missing.length) +
+        "/" +
+        group.chapters +
+        "章合格 · 別紙 " +
+        (group.levels.length - group.exams.length) +
+        "/" +
+        group.levels.length;
+    }
+    const modes = document.querySelector<HTMLElement>('[data-group-modes="' + group.key + '"]');
+    if (modes)
+      modes.textContent =
+        "章合格のうち、音声なし " + group.written + "章、スキップ " + group.skipped + "章";
+    const link = document.querySelector<HTMLAnchorElement>('[data-group-next="' + group.key + '"]');
+    if (!link) continue;
+    const unit = group.missing[0],
+      exam = group.exams[0];
+    const test = exam && (!unit || exam.id < unit.unit.slice(0, 3));
+    link.href = test
+      ? "/progress/#result-" + exam.id
+      : unit
+        ? "/units/" + unit.unit + "/"
+        : group.complete
+          ? "#practice"
+          : "/progress/#finals";
+    link.textContent = test
+      ? exam.id + " の段階試験を確認する"
+      : unit
+        ? unit.unit + " を学ぶ"
+        : group.complete
+          ? "もう一度練習する"
+          : "学校の必修項目を確認する";
+  }
   const finished = levels.filter((l) => l.complete).at(-1);
   const next = levels.find((l) => !l.complete);
   if (find("resume")) {
     const last = state.visits.toSorted((a, b) => b.last.localeCompare(a.last))[0];
     const active = levels.find((l) => l.id === last?.unit.slice(0, 3)) ?? next ?? levels.at(-1);
     if (active) {
+      const group = groups.find((g) => g.levels.includes(active.id));
+      if (group) {
+        const link = find<HTMLAnchorElement>("home-group");
+        link.hidden = false;
+        link.textContent = group.name + "のまとめ" + (group.complete ? "（修了）" : "");
+        link.href = "/groups/" + group.key + "/";
+      }
+      const target = group ? levels.find((l) => group.levels.includes(l.id) && !l.complete) : next;
       find("studying").textContent = (active.complete ? "復習中　" : "学習中　") + active.id;
       find("cefr").textContent = active.cefr;
       find("hints").textContent = active.hints;
@@ -139,23 +189,23 @@ function drawLevels() {
       find("milestone").textContent =
         head +
         (done ? "義務教育の英語範囲を修了（本教材内）。" : "") +
-        (next
-          ? next.id +
+        (target
+          ? target.id +
             "　" +
-            next.goal +
+            target.goal +
             "。" +
-            (next.passed === 12 && !next.examPass ? "別紙の段階試験に進めます。" : "")
-          : !done
+            (target.passed === 12 && !target.examPass ? "別紙の段階試験に進めます。" : "")
+          : group?.key === "school" && !done
             ? "学校範囲の評価状況を学習記録で確認してください。"
-            : "");
+            : "課程のまとめで復習できます。");
       const resume = find<HTMLAnchorElement>("resume");
       const r =
         catalog.rules.find((r) => r.unit === last?.unit) ??
         catalog.rules.find((r) => !mastered(state, r)) ??
-        catalog.rules[0];
+        catalog.rules.at(-1)!;
       find("current").textContent = r.title ?? r.unit;
       resume.href = "/units/" + r.unit + "/";
-      resume.textContent = last ? "続きから読む" : "学習を始める";
+      resume.textContent = last ? "続きから読む" : mastered(state, r) ? "復習する" : "学習を始める";
       find("resume-label").textContent = last
         ? "最後に開いた章　" + last.unit
         : "学習する章　" + r.unit;
@@ -239,6 +289,13 @@ function drawLevels() {
           draw();
       };
     });
+    const group = groups.find((g) => g.levels.includes(level.id));
+    if (group) {
+      const back = document.createElement("a");
+      back.textContent = group.name + "のまとめで修了状況を確認";
+      back.href = "/groups/" + group.key + "/";
+      section.append(back);
+    }
     const details = add(section, "details", "");
     add(details, "summary", "試験の進め方");
     add(
@@ -614,17 +671,24 @@ if (exam) {
   };
 }
 if (find("card-count")) {
-  const cards = all("[data-card]");
-  const due = cards.filter((c) =>
-    state.cards.some((r) => r.id === c.dataset.card && r.due <= today()),
-  );
-  const fresh = cards.filter((c) => !state.cards.some((r) => r.id === c.dataset.card)).slice(0, 6);
+  const select = find<HTMLSelectElement>("card-scope");
+  const scope = new URLSearchParams(location.search).get("scope") ?? "";
+  select.value = Array.from(select.options).some((o) => o.value === scope) ? scope : "";
+  const allowed = cardScope(catalog, select.value);
+  const records = new Map(state.cards.map((c) => [c.id, c]));
+  const cards = all("[data-card]").filter((c) => allowed.has(c.dataset.card!));
+  const day = today();
+  const due = cards.filter((c) => (records.get(c.dataset.card!)?.due ?? "9999-12-31") <= day);
+  const fresh = cards.filter((c) => !records.has(c.dataset.card!)).slice(0, 6);
   const queue = [...due, ...fresh];
   function next() {
     cards.forEach((c) => {
       c.hidden = c !== queue[0];
     });
-    const deadline = state.cards.map((c) => c.due).sort()[0];
+    const deadline = state.cards
+      .filter((c) => allowed.has(c.id))
+      .map((c) => c.due)
+      .sort()[0];
     find("card-count").textContent = queue.length
       ? "残り " + queue.length + " 枚"
       : "今回はここまで。" + (deadline ? " 次回 " + deadline : "");

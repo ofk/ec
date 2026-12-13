@@ -1,0 +1,116 @@
+---
+import { readCourse } from "../../tools/site.ts";
+import { reviewSets } from "../../tools/spiral.ts";
+import type { Group } from "../lib/groups.ts";
+interface Props {
+  group: Group;
+}
+const { group: g } = Astro.props;
+const course = readCourse();
+const sets = reviewSets(course.recaps);
+const lessons = course.lessons.filter((l) =>
+  g.levels.includes(l.id.slice(0, 3)),
+);
+const count = lessons.flatMap((l) => l.words).length;
+const questions = course.recaps
+  .filter((b) => g.levels.includes(b.id.slice(0, 3)))
+  .flatMap((b) => b.entries).length;
+const end = sets.get(g.id);
+const stages = [
+  ["processing", "読む"],
+  ["listening", "聞く"],
+  ["writing", "書く"],
+  ["speaking", "話す"],
+];
+---
+
+<a href="/course/">← 課程一覧</a>
+<p class="eyebrow">{g.levels.join("・")}</p>
+<h1>{g.name}のまとめ</h1>
+<section class="callout">
+  <strong data-group-status={g.key}>修了状況</strong>
+  <p data-group-modes={g.key}></p>
+  <a data-group-next={g.key} href="#steps">
+    修了までの手順
+  </a>
+</section>
+<p>
+  この範囲の全章と各段階の別紙試験に合格すると修了です。
+  {g.key === "school"
+    ? "さらに学校の必修142項目について該当技能の評価が必要です。"
+    : "前の課程の知識は前提です。前後の課程の受験記録は問いません。"}{" "}
+  本教材内の判定で、資格の認定とは別です。
+</p>
+<h2 id="steps">段階別の点検</h2>
+<p>
+  未合格の章を終え、練習で苦手な技能を確かめます。スキップは無採点、音声なしの章試験は聴解・発話が未評価です。四技能の別紙試験はどちらの場合も必要です。
+</p>
+{g.levels.map((level) => (
+  <section class="panel">
+    <h3>
+      <a href={"/levels/" + level + "/"}>{level} の目標と目次</a>
+    </h3>
+    <p>
+      <a data-level-status={level} href={"/progress/#result-" + level}>
+        段階試験の進め方と成績
+      </a>
+    </p>
+    <details>
+      <summary>12章の合格状況と技能別練習</summary>
+      {lessons
+        .filter((l) => l.id.startsWith(level))
+        .map((l) => (
+          <div data-chapter={l.id}>
+            <p>
+              <a href={"/units/" + l.id + "/"}>
+                {l.id}　{course.plans.find((p) => p.id === l.id)!.title}
+              </a>
+              　<span data-status={l.id}>未合格</span>
+            </p>
+            <nav aria-label={l.id + " の復習"}>
+              {stages.map(([stage, label]) => (
+                <a
+                  href={
+                    "/units/" +
+                    l.id +
+                    "/#" +
+                    l.activities.find((a) => a.stage === stage)!.id
+                  }
+                >
+                  {label}
+                </a>
+              ))}
+              {sets.has(l.id) && (
+                <a href={"/recap/" + l.id + "/"}>
+                  語彙 {sets.get(l.id)!.length}問
+                </a>
+              )}
+              <a href={"/exam/" + l.id + "/"}>章試験</a>
+            </nav>
+          </div>
+        ))}
+    </details>
+  </section>
+))}
+{g.key === "school" && (
+  <p>
+    <a href="/progress/#finals">学校の必修項目と不足する評価を確認する</a>
+  </p>
+)}
+<h2 id="practice">課程内で復習する</h2>
+<p>
+  <a href={"/cards/?scope=" + g.key}>この課程の単語帳（{count}語義）</a>
+</p>
+<p>
+  別の文脈で使う練習は全{questions}
+  問です。各章に配当した問題は上の「合格状況と技能別練習」から選べます。
+</p>
+{end && (
+  <p>
+    <a href={"/recap/" + g.id + "/"}>
+      {g.title}（{end.length}問）
+    </a>
+    　最終章までに再登場しなかった語を扱います。
+  </p>
+)}
+<a href={"/units/" + g.last + "/#review"}>最終章の振り返りに戻る</a>

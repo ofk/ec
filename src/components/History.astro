@@ -1,4 +1,5 @@
 ---
+import { availableGroups } from "../lib/groups.ts";
 import type { Catalog } from "../lib/progress.ts";
 interface Props {
   catalog: Catalog;
@@ -15,6 +16,12 @@ const available = catalog.levels?.filter((l) =>
   <p>
     各段階の12章と別紙の四技能試験に合格すると、その段階を修了します。内部評価であり、英検や学校の資格とは別です。
   </p>
+  {availableGroups(catalog).map((g) => (
+    <p>
+      <a href={"/groups/" + g.key + "/"}>{g.name}のまとめ</a>　
+      <span data-group-status={g.key}></span>
+    </p>
+  ))}
   <p id="school-result" class="callout" role="status"></p>
   <details id="unassessed">
     <summary>評価が残る章を確認</summary>
