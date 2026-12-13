@@ -1,0 +1,51 @@
+{
+  "id": "hear-L01-U08",
+  "schemaVersion": 1,
+  "entityId": "L01-U08",
+  "contentHash": "0982374f355df6a408d0c0c0fe816bf544b0ae9adcfd26c396291bc071b1ad8f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "前版（codex-daily）での出典照合を継承。所持 have に do を使う質問・否定と別形式、be の表、work の三単現否定を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "前版（codex-daily）での出典照合を継承。三人称単数に does が現れる説明と、does の後に原形が来る例文を照合。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。not 14、have 8、available 459、no 60。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。身の回りの物の貸借を想定し、依頼への応答と短い説明を組み合わせている。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。否定平叙文について be の後の not と do の補助を比べられる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "所持と可否の試験対象が練習と重複し、転移で they の指示対象が分かりにくかった。",
+      "resolution": "鍵と扇風機、ペンとカードに変更。別室の担当者を共通知識とする説明も追加済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。所持の一般動詞 have と状態をつなぐ be が異なる位置で not を取る。does の後ろに原形を置いている。 追加文の確認。do not have、肯定の have、is not available とつなぐ。単数の motor を It で受けるため、どの品の状態を否定したか明確。",
+  "translation": "前版（codex-daily）の確認。貸出不能と非所持を混同せず、No の応答と not の否定も分けている。 追加訳の確認。ペンの不所持とモーターが手元にあっても利用できないことが対応する。故障などの原因は加えていない。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の c7c5b3ba53868d604e9dc9bddce91564213296b4af0f31fd782194f306dd0a92 と一致。 書く活動では三単現の一般動詞と be の両方で否定平叙文を実現する。 have の否定と be の否定を順に扱い、既習の備品名と代名詞で転移させる。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「No, we do not have a pen. We have a motor. It is not available.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。貸出条件を所持と可否の二軸で扱い、読み・聞きでは異なる肯定と否定の組にした。 追加三活動の評価。鍵の利用ができない旨と所持していない旨を別々に聞いた後、貸出場面で所有と利用可否を物ごとに判定する。否定が掛かる位置の根拠は原稿どおり。"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hear-L01-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U11.column",
+  "contentHash": "c48605ac4582552d08cac1bf64c86f17bb6ad8aede551732d4f1c5d94bd7e51b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThere",
+      "locator": "Grammar explanation, Affirmative",
+      "check": "前版（codex-daily）での出典照合を継承。存在文の単複と口語で列挙するときの例外を確認した。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "前版（codex-daily）での出典照合を継承。通常の主語位置を埋める there の説明がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance",
+      "check": "前版（codex-daily）での出典照合を継承。場所の副詞の一覧に here と there がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の c29b9290dd9e1250daa504fdeea28fb2fa6694daa8dba8327ce2b4d3e66fa840 と一致。 旧版の採点根拠と配点を継承。文頭と末尾の there を here での代替と削除で検査。位置の共有による省略も区別する。複数の品物を口頭で列挙する場合に触れ、数の対応を一律の規則にしていない。 今回はコラム本体・必要目標の同一性と追加聴解の影響を確認。冒頭の There と末尾の場所句の関係が分かる二例で、存在の構文と場所を指す there の区別を妨げない。"
+}

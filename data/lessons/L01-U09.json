@@ -392,6 +392,89 @@
         "variant": "米語",
         "sha256": "a7f958ace72279a7326f9c68b260a31be473ac3f8f5ac2208d0d8d8e051c730e"
       }
+    },
+    {
+      "id": "L01-U09.listeningExtension",
+      "en": "Are you free now? Yes, I am. Do you have the list? No, I do not.",
+      "ja": "今、手が空いていますか。はい。例の一覧を持っていますか。いいえ、持っていません。",
+      "analysis": "状態を聞く Are you と、持ち物を聞く Do you を使い分けます。最後の do not は have the list の否定を示します。",
+      "tokens": [
+        {
+          "surface": "Are",
+          "gloss": "〜ですか"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "free",
+          "senseRef": "L01-U09.free.available"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "Yes",
+          "senseRef": "L01-U09.yes.reply"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "am",
+          "gloss": "〜です"
+        },
+        {
+          "surface": "Do",
+          "senseRef": "L01-U09.do.auxiliary"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "do",
+          "senseRef": "L01-U09.do.auxiliary"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        }
+      ],
+      "audio": {
+        "id": "L01-U09-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2ed5f3585ddb5e90d46d982330e6a6e86abc79bd64b687c3b1ed1d9f18af8726"
+      },
+      "constructionRefs": [
+        "L01-U09.polar"
+      ]
     }
   ],
   "activities": [
@@ -483,6 +566,24 @@
         "L01-U09.polar",
         "L01-U09.sound.rise"
       ]
+    },
+    {
+      "id": "L01-U09.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "質問と返事を聞きます。相手に尋ねたのは品物が必要かどうかですか、すでに持っているかどうかですか。返事も示してください。",
+      "answer": "鍵が必要かどうかを尋ね、必要だと答えています。　Do you need the key? Yes, I do.",
+      "reason": "Do you の後が need。返事の Yes, I do. では need the key を繰り返していません。",
+      "objectiveRefs": [
+        "L01-U09.goal.listening"
+      ],
+      "targets": [
+        "L01-U09.polar",
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.sound.rise"
+      ],
+      "sentenceRef": "L01-U09.s3"
     },
     {
       "id": "L01-U09.processing",
@@ -592,6 +693,23 @@
       ]
     },
     {
+      "id": "L01-U09.hear.revisit",
+      "stage": "revisit",
+      "prompt": "再生して、頼み事を始められそうな相手かどうかを、質問された状態と返事を根拠に判断します。",
+      "answer": "手が空いているかと聞かれ、空いていないと答えています。今の依頼は待つのがよさそうです。　Are you free? No, I'm not.",
+      "reason": "Are you free? の free は時間の余裕です。No に続く not も状態の否定です。依頼自体を断ったかどうかは別です。",
+      "objectiveRefs": [
+        "L01-U09.goal.listening"
+      ],
+      "targets": [
+        "L01-U09.polar",
+        "L01-U09.you.addressee",
+        "L01-U09.free.available",
+        "L01-U09.sound.rise"
+      ],
+      "sentenceRef": "L01-U09.s5"
+    },
+    {
       "id": "L01-U09.transfer",
       "stage": "transfer",
       "prompt": "会議の司会を交代したい場面で、同僚が空いているか、配布用カードを使うかを聞き、どちらにも肯定で答える台本を読みます。",
@@ -610,6 +728,25 @@
         "L01-U09.polar",
         "L01-U09.sound.rise"
       ]
+    },
+    {
+      "id": "L01-U09.hear.transfer",
+      "stage": "transfer",
+      "prompt": "作業所で同じ人に二つ確かめました。今すぐ手伝えるかの目安と、点検に使う物について、質問と答えを一組ずつ報告します。",
+      "answer": "今は手が空いています。一覧を持っているかと聞かれ、持っていないと答えています。　Are you free now? Yes, I am. Do you have the list? No, I do not.",
+      "reason": "最初は Are と am、次は Do と do not が対応します。二つ目の返事の No を最初の質問に戻さないようにします。",
+      "objectiveRefs": [
+        "L01-U09.goal.listening"
+      ],
+      "targets": [
+        "L01-U09.polar",
+        "L01-U09.you.addressee",
+        "L01-U09.free.available",
+        "L01-U09.yes.reply",
+        "L01-U09.do.auxiliary",
+        "L01-U09.sound.rise"
+      ],
+      "sentenceRef": "L01-U09.listeningExtension"
     }
   ],
   "columns": [

@@ -297,6 +297,81 @@
         "variant": "米語",
         "sha256": "654e1b197635c9f922e39e0510590f9d883d6afcfa82c579a2a731accf9a1097"
       }
+    },
+    {
+      "id": "L04-U03.listeningExtension",
+      "en": "The bag that I found was Kim's. The man who helped Kim called me.",
+      "ja": "私が見つけたかばんはキムの物でした。キムを手伝った男性が私に電話しました。",
+      "analysis": "that は found の目的語に、who は helped の主語に当たります。主節で伝えるのは持ち主と連絡です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "bag",
+          "gloss": "かばん"
+        },
+        {
+          "surface": "that",
+          "senseRef": "L04-U03.that.relative"
+        },
+        {
+          "surface": "I",
+          "gloss": "私が"
+        },
+        {
+          "surface": "found",
+          "senseRef": "L04-U03.find.discover"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "Kim's",
+          "gloss": "キムの物"
+        },
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "man",
+          "gloss": "男性"
+        },
+        {
+          "surface": "who",
+          "senseRef": "L04-U03.who.relative"
+        },
+        {
+          "surface": "helped",
+          "gloss": "手伝った"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "called",
+          "gloss": "電話した"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        }
+      ],
+      "audio": {
+        "id": "L04-U03-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4ac75bbee6af21a12b92b808d17c60a00f477143b78a2e5b04f65b7f093baf8f"
+      },
+      "constructionRefs": [
+        "L04-U03.relative"
+      ]
     }
   ],
   "activities": [
@@ -378,6 +453,23 @@
         "L04-U03.relative",
         "L04-U03.sound.restrictive"
       ]
+    },
+    {
+      "id": "L04-U03.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "調査報告の一文です。何についての話で、誰がそれを見つけ、その物はどんな状態でしたか。途中に聞こえる主語も再現してください。",
+      "answer": "古い地図についての話で、見つけたのは私たちです。途中の主語は we です。 確認用の英文は「The map that we found was old.」です。",
+      "reason": "that の後に we found と続くので、見つけた対象を map に戻せます。文全体で伝えたい状態は was old です。",
+      "objectiveRefs": [
+        "L04-U03-goal-listening"
+      ],
+      "targets": [
+        "L04-U03.relative",
+        "L04-U03.that.relative",
+        "L04-U03.find.discover",
+        "L04-U03.sound.restrictive"
+      ],
+      "sentenceRef": "L04-U03.line1"
     },
     {
       "id": "L04-U03-processing",
@@ -470,6 +562,23 @@
       ]
     },
     {
+      "id": "L04-U03.hear.revisit",
+      "stage": "revisit",
+      "prompt": "後で電話の記録を聞き直します。見つかった物と電話を受けた人を答えます。発見者と電話をかけた人は同じですか。",
+      "answer": "見つかったのは鍵、電話を受けたのはジョーです。発見者が電話をかけました。 確認用の英文は「The man who found the key called Jo.」です。",
+      "reason": "who のすぐ後が found。ここに別の主語はなく man が発見者です。続く called の主語も同じ男性です。",
+      "objectiveRefs": [
+        "L04-U03-goal-listening"
+      ],
+      "targets": [
+        "L04-U03.relative",
+        "L04-U03.who.relative",
+        "L04-U03.find.discover",
+        "L04-U03.sound.restrictive"
+      ],
+      "sentenceRef": "L04-U03.line0"
+    },
+    {
       "id": "L04-U03-transfer",
       "stage": "transfer",
       "prompt": "美術館で「私が見つけた写真を、部屋を開けた女性に渡した」と口頭報告し、だれが写真を見つけたか確認に答える。",
@@ -488,6 +597,24 @@
         "L04-U03.relative",
         "L04-U03.sound.restrictive"
       ]
+    },
+    {
+      "id": "L04-U03.hear.transfer",
+      "stage": "transfer",
+      "prompt": "忘れ物の受け渡しの報告です。かばんを見つけたのは誰か、かばんの持ち主は誰かを聞き取ります。最後の電話はどの人から誰へのものですか。",
+      "answer": "かばんを見つけたのは話し手で、キムの物だと判明しました。電話はキムを助けた男性から話し手宛てです。 確認用の英文は「The bag that I found was Kim's. The man who helped Kim called me.」です。",
+      "reason": "that I found は私が見つけたという説明です。who helped Kim は男性を絞り、主節の called me はその男性から私への連絡です。",
+      "objectiveRefs": [
+        "L04-U03-goal-listening"
+      ],
+      "targets": [
+        "L04-U03.relative",
+        "L04-U03.that.relative",
+        "L04-U03.find.discover",
+        "L04-U03.who.relative",
+        "L04-U03.sound.restrictive"
+      ],
+      "sentenceRef": "L04-U03.listeningExtension"
     }
   ],
   "columns": [

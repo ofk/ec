@@ -337,6 +337,53 @@
         "variant": "米語",
         "sha256": "07bb6be0fe0d727fdc736ae6597b748f7441d19c690506797550cfb12685ee8f"
       }
+    },
+    {
+      "id": "L01-U03.listeningExtension",
+      "en": "They need the box. We use it.",
+      "ja": "あの人たちはその箱を必要としています。私たちがそれを使っています。",
+      "analysis": "need が取る目的語は the box、use が取る it も同じ箱です。使う側と必要とする側が異なります。",
+      "tokens": [
+        {
+          "surface": "They",
+          "gloss": "彼らは"
+        },
+        {
+          "surface": "need",
+          "senseRef": "L01-U03.need.require"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "use",
+          "senseRef": "L01-U03.use.operate"
+        },
+        {
+          "surface": "it",
+          "senseRef": "L01-U03.it.object"
+        }
+      ],
+      "audio": {
+        "id": "L01-U03-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8db4ec4eaebc1cc9d2b61ff9ed783e5e69dd9f5086dfbeba2818fe6e2e10d28d"
+      },
+      "constructionRefs": [
+        "L01-U03.svo"
+      ]
     }
   ],
   "activities": [
@@ -429,6 +476,25 @@
         "L01-U03.svo",
         "L01-U03.sound.object"
       ]
+    },
+    {
+      "id": "L01-U03.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "声だけを手掛かりに、話し手が使う物と、聞き手が必要としている物は同じか、品名と一緒に答えます。",
+      "answer": "同じ鍵です。話し手が使い、聞き手が必要としています。　I use the key. You need it.",
+      "reason": "後半は You need it。最後の it が前半の the key を受けます。同じ鍵について、使う人から必要とする人へ話が移ります。",
+      "objectiveRefs": [
+        "L01-U03.goal.listening"
+      ],
+      "targets": [
+        "L01-U03.svo",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.need.require",
+        "L01-U03.it.object",
+        "L01-U03.sound.object"
+      ],
+      "sentenceRef": "L01-U03.s3"
     },
     {
       "id": "L01-U03.processing",
@@ -538,6 +604,23 @@
       ]
     },
     {
+      "id": "L01-U03.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に再生します。何のために使うかは聞き取れますか。使う物そのものの名前も聞こえますか。",
+      "answer": "ドアのために使います。品名そのものは言っていません。　I use it for the door.",
+      "reason": "use it のつながりの後に for the door と用途が来ます。it だけから鍵だと決めることはできません。",
+      "objectiveRefs": [
+        "L01-U03.goal.listening"
+      ],
+      "targets": [
+        "L01-U03.svo",
+        "L01-U03.use.operate",
+        "L01-U03.it.object",
+        "L01-U03.sound.object"
+      ],
+      "sentenceRef": "L01-U03.s2"
+    },
+    {
       "id": "L01-U03.transfer",
       "stage": "transfer",
       "prompt": "ホテルで自分が指定の鍵を必要とし、別の人たちがその鍵を使う予定です。日課の説明を二文で引き継ぎます。",
@@ -556,6 +639,24 @@
         "L01-U03.svo",
         "L01-U03.sound.object"
       ]
+    },
+    {
+      "id": "L01-U03.hear.transfer",
+      "stage": "transfer",
+      "prompt": "資料室で二つの班が共用の備品について相談しています。聞こえた品名と、それぞれの班がその品をどうするのかを答えてください。",
+      "answer": "品物は箱。相手側が必要とし、私たちの側が使っています。　They need the box. We use it.",
+      "reason": "They の後が need、We の後が use です。二文目の it は最初の箱を指します。",
+      "objectiveRefs": [
+        "L01-U03.goal.listening"
+      ],
+      "targets": [
+        "L01-U03.svo",
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.it.object",
+        "L01-U03.sound.object"
+      ],
+      "sentenceRef": "L01-U03.listeningExtension"
     }
   ],
   "columns": [

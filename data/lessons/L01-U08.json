@@ -345,6 +345,85 @@
         "variant": "米語",
         "sha256": "534a2deb47fe7a211dcbd3b763b7134bf3af178e754c63243d1ef4bd59901846"
       }
+    },
+    {
+      "id": "L01-U08.listeningExtension",
+      "en": "No, we do not have a pen. We have a motor. It is not available.",
+      "ja": "いいえ、私たちはペンを持っていません。モーターはありますが、使えません。",
+      "analysis": "前半では not の後ろが have、後半では not の後ろが available です。it は直前のモーターを指します。",
+      "tokens": [
+        {
+          "surface": "No",
+          "senseRef": "L01-U08.no.reply"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "do",
+          "gloss": "否定を作る助動詞"
+        },
+        {
+          "surface": "not",
+          "senseRef": "L01-U08.not.negative"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L01-U08.have.possess"
+        },
+        {
+          "surface": "a",
+          "gloss": "一本の"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L01-U08.have.possess"
+        },
+        {
+          "surface": "a",
+          "gloss": "一台の"
+        },
+        {
+          "surface": "motor",
+          "gloss": "モーター"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜です"
+        },
+        {
+          "surface": "not",
+          "senseRef": "L01-U08.not.negative"
+        },
+        {
+          "surface": "available",
+          "senseRef": "L01-U08.available.free"
+        }
+      ],
+      "audio": {
+        "id": "L01-U08-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b19b47f98f524c4145b6afca0f2f1644886087594ba9c9aa6513a72f990f0706"
+      },
+      "constructionRefs": [
+        "L01-U08.negation"
+      ]
     }
   ],
   "activities": [
@@ -432,6 +511,23 @@
         "L01-U08.negation",
         "L01-U08.sound.negative"
       ]
+    },
+    {
+      "id": "L01-U08.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "音声を聞いて、どの品の何を否定しているのか答えます。手元にないとまで言っていますか。",
+      "answer": "鍵を利用できないと伝えています。所持の有無は不明です。　The key is not available.",
+      "reason": "is と available の間に not があり、使える状態を否定しています。have は出てきません。",
+      "objectiveRefs": [
+        "L01-U08.goal.listening"
+      ],
+      "targets": [
+        "L01-U08.negation",
+        "L01-U08.not.negative",
+        "L01-U08.available.free",
+        "L01-U08.sound.negative"
+      ],
+      "sentenceRef": "L01-U08.s1"
     },
     {
       "id": "L01-U08.processing",
@@ -535,6 +631,23 @@
       ]
     },
     {
+      "id": "L01-U08.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で聞き、誰が何を持っていないか、否定の手掛かりとともに答えます。",
+      "answer": "ジョーが鍵を持っていません。　Jo does not have a key.",
+      "reason": "Jo の後に does not があり、その後ろの have に否定がかかります。鍵の使い勝手の話ではありません。",
+      "objectiveRefs": [
+        "L01-U08.goal.listening"
+      ],
+      "targets": [
+        "L01-U08.negation",
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.sound.negative"
+      ],
+      "sentenceRef": "L01-U08.s3"
+    },
+    {
       "id": "L01-U08.transfer",
       "stage": "transfer",
       "prompt": "予約先で扇風機があるか聞かれました。手元には無いと伝え、相手も知っている別室の担当者にはあるものの使用できないと口頭とメールで説明します。",
@@ -553,6 +666,25 @@
         "L01-U08.negation",
         "L01-U08.sound.negative"
       ]
+    },
+    {
+      "id": "L01-U08.hear.transfer",
+      "stage": "transfer",
+      "prompt": "備品を借りに来た人への回答です。話し手の班が持っていない物と、持っているのに使えない物を分けてください。",
+      "answer": "ペンは持っていません。モーターは持っていますが、使えません。　No, we do not have a pen. We have a motor. It is not available.",
+      "reason": "前半は do not have で所持を否定。次の have は肯定で、it is not available がモーターの状態を示します。",
+      "objectiveRefs": [
+        "L01-U08.goal.listening"
+      ],
+      "targets": [
+        "L01-U08.negation",
+        "L01-U08.no.reply",
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.sound.negative"
+      ],
+      "sentenceRef": "L01-U08.listeningExtension"
     }
   ],
   "columns": [

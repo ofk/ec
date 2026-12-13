@@ -353,6 +353,81 @@
         "variant": "米語",
         "sha256": "7373681c0a8bcf218b5af07e7429b40e0521efd994ac16f22e6f0957277212ed"
       }
+    },
+    {
+      "id": "L01-U11.listeningExtension",
+      "en": "There are two chairs in the room. There are some books on the shelf.",
+      "ja": "部屋には椅子が二脚あります。棚には本が何冊かあります。",
+      "analysis": "どちらも There are で複数の物を紹介します。two は数を明示し、some はここでは数を特定しません。",
+      "tokens": [
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜がある"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "chairs",
+          "senseRef": "L01-U11.chair.seat"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L01-U11.room.space"
+        },
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜がある"
+        },
+        {
+          "surface": "some",
+          "senseRef": "L01-U11.some.unspecified"
+        },
+        {
+          "surface": "books",
+          "gloss": "本の複数"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "shelf",
+          "gloss": "棚"
+        }
+      ],
+      "audio": {
+        "id": "L01-U11-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0d603635b245ea3c060e4878fb78dfd40e3e832837562149e52f2ad5d1848065"
+      },
+      "constructionRefs": [
+        "L01-U11.existential"
+      ]
     }
   ],
   "activities": [
@@ -443,6 +518,25 @@
         "L01-U11.existential",
         "L01-U11.sound.weakSome"
       ]
+    },
+    {
+      "id": "L01-U11.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "会場の音声メモを聞き、品物と場所を答えます。担当者に正確な個数を伝えられますか。",
+      "answer": "部屋の中に椅子が何脚かありますが、正確な数は不明です。　There are some chairs in the room.",
+      "reason": "There are の後ろが some chairs です。複数でも、具体的な数を言ったわけではありません。",
+      "objectiveRefs": [
+        "L01-U11.goal.listening"
+      ],
+      "targets": [
+        "L01-U11.existential",
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.sound.weakSome"
+      ],
+      "sentenceRef": "L01-U11.s2"
     },
     {
       "id": "L01-U11.processing",
@@ -551,6 +645,23 @@
       ]
     },
     {
+      "id": "L01-U11.hear.revisit",
+      "stage": "revisit",
+      "prompt": "聞き直して、前に数がはっきりしなかった備品が今回は何脚と言われたか、どこにあるかを答えます。",
+      "answer": "部屋に椅子が一脚あります。　There's a chair in the room.",
+      "reason": "短くなった There's の後が a chair。一脚を紹介する表現です。部屋全体に一脚しかないという保証まではありません。",
+      "objectiveRefs": [
+        "L01-U11.goal.listening"
+      ],
+      "targets": [
+        "L01-U11.existential",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.sound.weakSome"
+      ],
+      "sentenceRef": "L01-U11.s5"
+    },
+    {
       "id": "L01-U11.transfer",
       "stage": "transfer",
       "prompt": "イベント会場の在庫票を見ず、部屋に扇風機が一台と椅子が何脚かあることを受付に書いて伝え、続けて読み上げます。",
@@ -569,6 +680,25 @@
         "L01-U11.existential",
         "L01-U11.sound.weakSome"
       ]
+    },
+    {
+      "id": "L01-U11.hear.transfer",
+      "stage": "transfer",
+      "prompt": "展示室を見回った人の伝言を聞きます。何がいくつあるか、数が指定された物とそうでない物に分け、置き場所も記録します。",
+      "answer": "部屋に椅子が二脚。棚には本が何冊かあり、冊数は不明です。　There are two chairs in the room. There are some books on the shelf.",
+      "reason": "two の後は chairs、some の後は books です。in the room と on the shelf を直前の備品に対応させます。",
+      "objectiveRefs": [
+        "L01-U11.goal.listening"
+      ],
+      "targets": [
+        "L01-U11.existential",
+        "L01-U11.there.existential",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.some.unspecified",
+        "L01-U11.sound.weakSome"
+      ],
+      "sentenceRef": "L01-U11.listeningExtension"
     }
   ],
   "columns": [

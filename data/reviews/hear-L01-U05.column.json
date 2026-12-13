@@ -1,0 +1,34 @@
+{
+  "id": "hear-L01-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U05.column",
+  "contentHash": "38e6cb1cc901d54386c903783c64474f99c84173ffa5f6b04ff0da75ff8c6925",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance",
+      "check": "前版（codex-daily）での出典照合を継承。場所表現に前置詞句と一語の副詞があり、here が表と例に含まれる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "前版（codex-daily）での出典照合を継承。花を容器に入れる文で put の後ろに物と場所が続く。削除診断は自作の比較と読める。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 17,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の dfb8b7bb82810ca3ed03b1e3b62620723dc60bedaa39aae9c447c4d886fade0b と一致。 旧版の採点根拠と配点を継承。停止と配置で同じ棚の表現を外し、付加的な場面説明と結果の指定を比べた。here への代替により前置詞必須説も排除し、語用上の情報不足と構造の不備を区別。資料は分類の実例を支える。 今回はコラム本体・必要目標の同一性と追加聴解の影響を確認。追加二文はどちらも場所を明示し、put と場所句の結び付きを観察する基礎になる。省略可否の条件を先取りしない。"
+}

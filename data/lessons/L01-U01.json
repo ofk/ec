@@ -302,6 +302,49 @@
         "variant": "米語",
         "sha256": "44abae496b695eeefdfdca699621400ba8818d24abb3f0ca60a7a84fd3bcfb1b"
       }
+    },
+    {
+      "id": "L01-U01.listeningExtension",
+      "en": "One motor stops. Two fans start.",
+      "ja": "一台のモーターが止まります。二台の送風機が動き出します。",
+      "analysis": "一台の motor を受ける動詞は stops、二台の fans を受ける動詞は start。各文で装置の変化を述べます。",
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "motor",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "Two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "fans",
+          "senseRef": "L01-U01.fan.machine"
+        },
+        {
+          "surface": "start",
+          "senseRef": "L01-U01.start.run"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2fbe660f8f9ba71f21d7ca0124c1905612a08d8946964dec4a97780edbe37fd0"
+      },
+      "constructionRefs": [
+        "L01-U01.sv"
+      ]
     }
   ],
   "activities": [
@@ -390,6 +433,23 @@
         "L01-U01.sv",
         "L01-U01.sound.cluster"
       ]
+    },
+    {
+      "id": "L01-U01.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "文字を隠して聞き、記録票の「機器」と「起きた変化」を埋めます。一台の話ですか。",
+      "answer": "一台の扇風機が動き出します。　The fan starts.",
+      "reason": "fan の後に複数の音がなく、starts の方に語尾があります。停止と聞き違えないよう動詞の母音も確認します。",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.sv",
+        "L01-U01.fan.machine",
+        "L01-U01.start.run",
+        "L01-U01.sound.cluster"
+      ],
+      "sentenceRef": "L01-U01.s1"
     },
     {
       "id": "L01-U01.processing",
@@ -498,6 +558,23 @@
       ]
     },
     {
+      "id": "L01-U01.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に再生し、モーターの欄で「一台」「複数」のどちらに印を付けるか、変化とともに答えます。",
+      "answer": "複数のモーターが動き始めます。　The motors start.",
+      "reason": "motors の末尾に数の印があり、後ろは start。複数の音を動詞に移さないようにします。",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.sv",
+        "L01-U01.motor.device",
+        "L01-U01.start.run",
+        "L01-U01.sound.cluster"
+      ],
+      "sentenceRef": "L01-U01.s3"
+    },
+    {
       "id": "L01-U01.transfer",
       "stage": "transfer",
       "prompt": "換気制御の説明で、先にモーター数台が起動、その後に扇風機一台が起動する仕様を二文で書き、口頭でも伝えます。",
@@ -516,6 +593,25 @@
         "L01-U01.sv",
         "L01-U01.sound.cluster"
       ]
+    },
+    {
+      "id": "L01-U01.hear.transfer",
+      "stage": "transfer",
+      "prompt": "冷蔵庫の点検です。音声で報告された変化を順番に、機器の名前と台数を添えて記録してください。",
+      "answer": "最初にモーター一台が止まり、次に送風機二台が動き始めます。　One motor stops. Two fans start.",
+      "reason": "one と two は台数です。動詞の初めは似ていますが、最初は stops、次は start と聞き分けます。",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.sv",
+        "L01-U01.motor.device",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.start.run",
+        "L01-U01.sound.cluster"
+      ],
+      "sentenceRef": "L01-U01.listeningExtension"
     }
   ],
   "columns": [

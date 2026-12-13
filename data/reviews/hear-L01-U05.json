@@ -1,0 +1,51 @@
+{
+  "id": "hear-L01-U05",
+  "schemaVersion": 1,
+  "entityId": "L01-U05",
+  "contentHash": "565b4457b4464b8b9943f467ab8b8858a9de3cae2f55f333bc4f54daf1e0522d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance",
+      "check": "前版（codex-daily）での出典照合を継承。場所表現に前置詞句と一語の副詞があり、here が表と例に含まれる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "前版（codex-daily）での出典照合を継承。花を容器に入れる文で put の後ろに物と場所が続く。削除診断は自作の比較と読める。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。put 139、on 17、in 7、shelf 2538。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。簡単な指示を伝えることを実際の棚と箱に置き換えられる設計。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。中学校の前置詞に対応し、物理的位置による使い分けが書く活動に現れる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聞く説明が原稿にない put it on を比較していた。",
+      "resolution": "二つの置き先を区別する on と in に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。put の後に物と最終位置がそろい、here と前置詞句が同じ場所の役割を担う。 追加文の確認。Put を二度用い、初めの指示の前置詞句にあった the bag を次の目的語に据える連続指示が自然。",
+  "translation": "前版（codex-daily）の確認。棚板・箱の上・箱の内部が区別され、it は既知の物として扱われている。 追加訳の確認。本はかばんの中、かばんは棚の上と、入れ物・置き面および処理順が一致する。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 6a5e116705f63525348047eb5827d7a90332b412dc12b3f00f7d7370c642f968 と一致。 定型的な連語と空間の前置詞を、配置変更を口頭で頼む活動と指示を書く活動で分けている。 物と場所を伴う命令を連結し、位置を示す in と on の範囲で作業できる。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Put the book in the bag. Put the bag on the shelf.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。同じ箱に対し on と in を使い分ける。初見の組合せでの配置と相手の誤解の修正も評価する。 追加三活動の評価。カードを載せる面、箱を開けずに載せる指示と it の品名の不明さを確認し、最後は二番目に何を動かすかまで聞かせる。解答は二指示に一致。"
+}

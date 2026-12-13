@@ -353,6 +353,65 @@
         "variant": "米語",
         "sha256": "69444952255d46d0767466dc03de13ca571a97e6b8a7f1aab1ac05084fb9755d"
       }
+    },
+    {
+      "id": "L01-U04.listeningExtension",
+      "en": "I send Sam a book. I show Sam a card.",
+      "ja": "私はサムに本を送ります。私はサムにカードを見せます。",
+      "analysis": "動詞の後の Sam が受け手で、さらに後ろの a book と a card が対象です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "send",
+          "senseRef": "L01-U04.send.dispatch"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "a",
+          "gloss": "一冊の"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "show",
+          "senseRef": "L01-U04.show.display"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "a",
+          "gloss": "一枚の"
+        },
+        {
+          "surface": "card",
+          "senseRef": "L01-U04.card.pass"
+        }
+      ],
+      "audio": {
+        "id": "L01-U04-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0caa4e373e71f52b1f70671cfcdcde8ccf745615bb9231d2fd796f465b13b424"
+      },
+      "constructionRefs": [
+        "L01-U04.recipient"
+      ]
     }
   ],
   "activities": [
@@ -441,6 +500,22 @@
         "L01-U04.recipient",
         "L01-U04.sound.giveStress"
       ]
+    },
+    {
+      "id": "L01-U04.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "窓口の伝言を聞き、相手と品名を答えます。品物が相手の手に渡ったと記録できますか。",
+      "answer": "相手はリー、品物は鍵です。見せるだけで、手渡しは確認できません。　I show Lee a key.",
+      "reason": "show に続く Lee が見る側です。give と違い、相手が鍵を受け取るとは言っていません。",
+      "objectiveRefs": [
+        "L01-U04.goal.listening"
+      ],
+      "targets": [
+        "L01-U04.recipient",
+        "L01-U04.show.display",
+        "L01-U04.sound.giveStress"
+      ],
+      "sentenceRef": "L01-U04.s2"
     },
     {
       "id": "L01-U04.processing",
@@ -547,6 +622,23 @@
       ]
     },
     {
+      "id": "L01-U04.hear.revisit",
+      "stage": "revisit",
+      "prompt": "後でもう一度聞き、発送票に書く「送る側」「宛先」「品物」を順に答えます。",
+      "answer": "送るのは私たち、宛先はジョー、品物はカードです。　We send Jo a card.",
+      "reason": "We で始まり、send のすぐ後に Jo、その後に a card が来ます。到着したかまでは不明です。",
+      "objectiveRefs": [
+        "L01-U04.goal.listening"
+      ],
+      "targets": [
+        "L01-U04.recipient",
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.sound.giveStress"
+      ],
+      "sentenceRef": "L01-U04.s3"
+    },
+    {
       "id": "L01-U04.transfer",
       "stage": "transfer",
       "prompt": "展示会ではカードをケンに送り、当日はケンに鍵を見せ、メイにその鍵を渡します。口頭とメモの両方で引き継ぎます。",
@@ -565,6 +657,24 @@
         "L01-U04.recipient",
         "L01-U04.sound.giveStress"
       ]
+    },
+    {
+      "id": "L01-U04.hear.transfer",
+      "stage": "transfer",
+      "prompt": "展示の受付で同じ人に二つの対応をします。相手の名前と、送る物、見せる物を分けて答えてください。",
+      "answer": "サムに本を送り、サムにカードを見せます。　I send Sam a book. I show Sam a card.",
+      "reason": "どちらも相手は Sam。send と show の聞き分けで book と card の扱いが分かります。",
+      "objectiveRefs": [
+        "L01-U04.goal.listening"
+      ],
+      "targets": [
+        "L01-U04.recipient",
+        "L01-U04.send.dispatch",
+        "L01-U04.show.display",
+        "L01-U04.card.pass",
+        "L01-U04.sound.giveStress"
+      ],
+      "sentenceRef": "L01-U04.listeningExtension"
     }
   ],
   "columns": [

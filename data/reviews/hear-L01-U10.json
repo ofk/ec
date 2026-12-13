@@ -1,0 +1,45 @@
+{
+  "id": "hear-L01-U10",
+  "schemaVersion": 1,
+  "entityId": "L01-U10",
+  "contentHash": "c60d02a5853fc40c2ee48347ff1e4cbc747e302462a2d1c78f85d91794c3e824",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "前版（codex-daily）での出典照合を継承。who などを用いて対象を問うときと動作主を問うときの差が該当節で明示されている。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "前版（codex-daily）での出典照合を継承。who を主語にして do や does を用いない肯定の疑問文と通常の do の用法を照合。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。where 86、who 44、what 51、when 46、why 154、how 93。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。指示を出す側、受けた側の双方に発話機会がある。日本語の動作説明と英語での了承を区別。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。対照表の疑問詞六つと、肯定・否定の命令文に対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。六つの疑問詞について、主語になる who と一般動詞で do の後に主語を置く問いの区別が正確。 追加文の確認。Who is the driver?、When do we go? と異なる疑問文を続け、Call Ben. で動作を指示する出発前のやり取りが通る。",
+  "translation": "前版（codex-daily）の確認。質問が求める情報をそれぞれ人・物・時・場所・理由・方法と訳し、指示の極性を保持する。 追加訳の確認。人・時を尋ねる二問と電話するよう求める発話を区別する。ベンを運転手と決め付けない。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 570e9fe5b600a016475f822694ff31c93c05f37ca5096c253bf78f1904dba47b と一致。 processing で六種類の問いを分類、speaking では禁止と実行を区別して役を交替する。 疑問詞付きの問いと原形から始まる指示を短く組み合わせ、主語と目的語の抽象的な分析を要求しない。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Who is the driver? When do we go? Call Ben.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。アンカーは会場での時刻と方法の対照やカード提示に絞る。全五問で指示と疑問詞の使い分けを測る仕様。 追加三活動の評価。場所と人、理由と方法を順に聞き分けてから、運転手と出発時の情報を尋ねる声と電話の指示を分ける。原稿にない日時を答えさせない。"
+}

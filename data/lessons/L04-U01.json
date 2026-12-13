@@ -341,6 +341,77 @@
         "variant": "米語",
         "sha256": "6deb20cdf70b3d468535b4b469e676da7d8fc1143b07b2b1ccda6f65c3cc9f88"
       }
+    },
+    {
+      "id": "L04-U01.listeningExtension",
+      "en": "I think we can take the six o'clock train if we leave early.",
+      "ja": "早く出れば六時の電車に乗れると思います。",
+      "analysis": "I think の中に we can take … を置き、その見込みの条件を if we leave early で示します。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "think",
+          "senseRef": "L04-U01.think.opinion"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "take",
+          "gloss": "乗る"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "o'clock",
+          "gloss": "〜時の"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "if",
+          "senseRef": "L04-U01.if.condition"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "leave",
+          "gloss": "出発する"
+        },
+        {
+          "surface": "early",
+          "gloss": "早く"
+        }
+      ],
+      "audio": {
+        "id": "L04-U01-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0cbfb5ba735e95443c54594a2218fffed902102944179c73a372443bc55f72a6"
+      },
+      "constructionRefs": [
+        "L04-U01.embedding"
+      ]
     }
   ],
   "activities": [
@@ -422,6 +493,24 @@
         "L04-U01.embedding",
         "L04-U01.sound.clause"
       ]
+    },
+    {
+      "id": "L04-U01.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "出席を調整中の提案です。最初に付けた条件と、話し手がその案をどう評価したかを思い出します。決定済みと記録してよいですか。",
+      "answer": "全員が来るなら実現可能だと考えています。決定済みとは言えません。 確認用の英文は「If everyone comes, I think it is possible.」です。",
+      "reason": "If everyone comes が条件。主節の I think に続く it is possible は提案についての判断で、決定の報告ではありません。",
+      "objectiveRefs": [
+        "L04-U01-goal-listening"
+      ],
+      "targets": [
+        "L04-U01.embedding",
+        "L04-U01.if.condition",
+        "L04-U01.think.opinion",
+        "L04-U01.possible.feasible",
+        "L04-U01.sound.clause"
+      ],
+      "sentenceRef": "L04-U01.line1"
     },
     {
       "id": "L04-U01-processing",
@@ -514,6 +603,23 @@
       ]
     },
     {
+      "id": "L04-U01.hear.revisit",
+      "stage": "revisit",
+      "prompt": "集合の伝言を聞き直し、天気がどうなる場合に、どこで会える見込みなのか答えます。話し手の判断が始まる箇所も言ってください。",
+      "answer": "雨が降れば駅で会える見込みです。判断は I think からです。 確認用の英文は「If it rains, I think we can meet at the station.」です。",
+      "reason": "If it rains が先行する条件です。can meet の後に駅が続き、そこを集合場所にできるという見込みが分かります。",
+      "objectiveRefs": [
+        "L04-U01-goal-listening"
+      ],
+      "targets": [
+        "L04-U01.embedding",
+        "L04-U01.if.condition",
+        "L04-U01.think.opinion",
+        "L04-U01.sound.clause"
+      ],
+      "sentenceRef": "L04-U01.line3"
+    },
+    {
       "id": "L04-U01-transfer",
       "stage": "transfer",
       "prompt": "会議の代案を考えます。全員が駅にいればそこで会えると思う、と発話。「可能か」と聞き返されたら、同じ条件を文頭に出して言い直す。",
@@ -532,6 +638,23 @@
         "L04-U01.embedding",
         "L04-U01.sound.clause"
       ]
+    },
+    {
+      "id": "L04-U01.hear.transfer",
+      "stage": "transfer",
+      "prompt": "会場の片付けを早く終えて電車に乗れるか相談中です。何が間に合う条件か、乗りたいのは何時の便か、乗車が保証されているかを聞き取ります。",
+      "answer": "早く出発することが条件で、六時の電車です。乗れると見込んでいますが、保証はしていません。 確認用の英文は「I think we can take the six o'clock train if we leave early.」です。",
+      "reason": "I think の後で乗れると述べ、if の後で出発の条件を付けます。six は電車を指定し、出発すべき時刻ではありません。",
+      "objectiveRefs": [
+        "L04-U01-goal-listening"
+      ],
+      "targets": [
+        "L04-U01.embedding",
+        "L04-U01.think.opinion",
+        "L04-U01.if.condition",
+        "L04-U01.sound.clause"
+      ],
+      "sentenceRef": "L04-U01.listeningExtension"
     }
   ],
   "columns": [

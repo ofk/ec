@@ -354,6 +354,77 @@
         "variant": "米語",
         "sha256": "4ae099cad75695ec1fa513eb3dbe9a576eb55e290c5242b234cc33162843c4be"
       }
+    },
+    {
+      "id": "L01-U07.listeningExtension",
+      "en": "Ben and Sue usually go there by train. They take the bus home.",
+      "ja": "ベンとスーは普段そこへ電車で行きます。帰りはバスに乗ります。",
+      "analysis": "二人の習慣なので usually go。続く They は同じ二人で、take の後に乗る車両、home で帰る先を示します。",
+      "tokens": [
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "Sue",
+          "gloss": "人名スー"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "there",
+          "gloss": "そこへ"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "They",
+          "gloss": "彼らは"
+        },
+        {
+          "surface": "take",
+          "senseRef": "L01-U07.take.ride"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bus",
+          "senseRef": "L01-U07.bus.transport"
+        },
+        {
+          "surface": "home",
+          "gloss": "家へ"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a186ae6556723773c91e7c62836a7fbf83df30eb8f7103385a177d592b3f61e8"
+      },
+      "constructionRefs": [
+        "L01-U07.habit"
+      ]
     }
   ],
   "activities": [
@@ -445,6 +516,24 @@
         "L01-U07.habit",
         "L01-U07.sound.third"
       ]
+    },
+    {
+      "id": "L01-U07.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "通う人の名前と交通手段を聞き取ります。毎回例外なく同じ手段だと記録してよいですか。",
+      "answer": "ジョーがたいていバスに乗ります。毎回とは断定できません。　Jo usually takes the bus.",
+      "reason": "人名の後の usually が習慣を示します。takes の最後に短い摩擦があり、the bus が続きます。",
+      "objectiveRefs": [
+        "L01-U07.goal.listening"
+      ],
+      "targets": [
+        "L01-U07.habit",
+        "L01-U07.usually.frequency",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.sound.third"
+      ],
+      "sentenceRef": "L01-U07.s2"
     },
     {
       "id": "L01-U07.processing",
@@ -557,6 +646,23 @@
       ]
     },
     {
+      "id": "L01-U07.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を空けて聞きます。話し手自身の習慣ですか、別の人の習慣ですか。移動手段も答えます。",
+      "answer": "話し手自身が普段、電車で通う習慣です。　I usually go by train.",
+      "reason": "最初が I で、go の末尾には音を足しません。by の後ろの train まで聞いて手段を決めます。",
+      "objectiveRefs": [
+        "L01-U07.goal.listening"
+      ],
+      "targets": [
+        "L01-U07.habit",
+        "L01-U07.usually.frequency",
+        "L01-U07.go.travel",
+        "L01-U07.sound.third"
+      ],
+      "sentenceRef": "L01-U07.s3"
+    },
+    {
       "id": "L01-U07.transfer",
       "stage": "transfer",
       "prompt": "旅行の習慣調査です。二人組を代表してバスがふだんの手段だと報告し、単独の同行者は電車だと紹介します。",
@@ -575,6 +681,25 @@
         "L01-U07.habit",
         "L01-U07.sound.third"
       ]
+    },
+    {
+      "id": "L01-U07.hear.transfer",
+      "stage": "transfer",
+      "prompt": "見学の案内で、同じ二人がどのように行き来するかを聞きます。いつもの行き方と、帰りの乗り物を分けて答えてください。",
+      "answer": "二人は普段そこへ電車で行き、帰りはバスに乗ります。　Ben and Sue usually go there by train. They take the bus home.",
+      "reason": "go there の後に行きの by train、home の前に帰りの the bus が聞こえます。二文とも主語は同じ二人です。",
+      "objectiveRefs": [
+        "L01-U07.goal.listening"
+      ],
+      "targets": [
+        "L01-U07.habit",
+        "L01-U07.usually.frequency",
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.sound.third"
+      ],
+      "sentenceRef": "L01-U07.listeningExtension"
     }
   ],
   "columns": [

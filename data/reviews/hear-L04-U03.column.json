@@ -1,0 +1,29 @@
+{
+  "id": "hear-L04-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U03.column",
+  "contentHash": "da9365092125e11e8ef7095573f4996a4eb9cdb33744bf3b60fe8feb27ea7106",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun",
+      "check": "人と物を受ける関係代名詞の説明および省略可能な目的格と省略できない主格の対照を確認。本文表示23〜69行の SHA-256 一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ box と that に固定した比較で、関係詞の種類だけの説明を退け、埋め込まれた動詞の主語と対象を復元する。副詞が介入した場合と非制限用法への適用限界も示している。 旧審査 review-basic-L04-U03.column との照合でコラムと依存資料に変更がなく、出典確認・配点を継承。発見対象と手助けの主体を別々に復元するので、関係節内の役割から省略可否を考える準備として適切。"
+}

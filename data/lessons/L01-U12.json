@@ -350,6 +350,81 @@
         "variant": "米語",
         "sha256": "3620e5e6177f91358c05500257c2b523d80c1edeee44bcc96d4108b70f9c2232"
       }
+    },
+    {
+      "id": "L01-U12.listeningExtension",
+      "en": "This is a tool. We use it for paper. We do not cut tape.",
+      "ja": "これは道具です。私たちは紙に使います。テープは切りません。",
+      "analysis": "This is で道具を紹介し、We use it の it でもう一度その道具を指します。for paper は用途、do not cut は作業の否定です。",
+      "tokens": [
+        {
+          "surface": "This",
+          "senseRef": "L01-U12.this.near"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜です"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "tool",
+          "senseRef": "L01-U12.tool.implement"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "do",
+          "gloss": "否定を作る助動詞"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "cut",
+          "senseRef": "L01-U12.cut.slice"
+        },
+        {
+          "surface": "tape",
+          "senseRef": "L01-U12.tape.adhesive"
+        }
+      ],
+      "audio": {
+        "id": "L01-U12-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "efeee30b95b1506f04be0ed5403af335ed280daf4e665e58189b8c9ad7538352"
+      },
+      "constructionRefs": [
+        "L01-U12.demo"
+      ]
     }
   ],
   "activities": [
@@ -442,6 +517,25 @@
         "L01-U12.demo",
         "L01-U12.sound.demoBeat"
       ]
+    },
+    {
+      "id": "L01-U12.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "道具を指した人の説明を聞き、その物ができることを、何に対する作業かも含めて復元します。",
+      "answer": "この道具はテープを切れます。　This tool cuts tape.",
+      "reason": "This tool の後に cuts が続き、最後の tape が切る対象です。道具そのものを切る指示ではありません。",
+      "objectiveRefs": [
+        "L01-U12.goal.listening"
+      ],
+      "targets": [
+        "L01-U12.demo",
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.sound.demoBeat"
+      ],
+      "sentenceRef": "L01-U12.s2"
     },
     {
       "id": "L01-U12.processing",
@@ -553,6 +647,23 @@
       ]
     },
     {
+      "id": "L01-U12.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を空けて会話を聞きます。相手の返事から、近くにある品を必要としていると言えますか。すでに受け取ったとも言えますか。",
+      "answer": "その道具が必要だという返事です。受け取ったかは不明です。　Do you need this tool? Yes, I do.",
+      "reason": "Do you need の問いに Yes, I do. と答えています。品物を渡す動作の報告はありません。",
+      "objectiveRefs": [
+        "L01-U12.goal.listening"
+      ],
+      "targets": [
+        "L01-U12.demo",
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.sound.demoBeat"
+      ],
+      "sentenceRef": "L01-U12.s5"
+    },
+    {
       "id": "L01-U12.transfer",
       "stage": "transfer",
       "prompt": "受付で同僚が間違った道具を手にしています。正しい道具を示して用途を説明し、テープを棚に置くよう指示し、貸出を了承します。",
@@ -571,6 +682,25 @@
         "L01-U12.demo",
         "L01-U12.sound.demoBeat"
       ]
+    },
+    {
+      "id": "L01-U12.hear.transfer",
+      "stage": "transfer",
+      "prompt": "紙工作の説明を聞き、道具を使う材料と、切らないと明言した材料を区別します。道具の性能について何が分からないかも答えます。",
+      "answer": "この道具は紙に使います。テープは切りません。テープを切る能力があるかは不明です。　This is a tool. We use it for paper. We do not cut tape.",
+      "reason": "We が作業をする人です。do not cut はその人たちの行動の否定で、道具が使えないという説明ではありません。",
+      "objectiveRefs": [
+        "L01-U12.goal.listening"
+      ],
+      "targets": [
+        "L01-U12.demo",
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.sound.demoBeat"
+      ],
+      "sentenceRef": "L01-U12.listeningExtension"
     }
   ],
   "columns": [

@@ -1,0 +1,46 @@
+{
+  "id": "hear-L04-U06",
+  "schemaVersion": 1,
+  "entityId": "L04-U06",
+  "contentHash": "e1b339a4c67f819148cf3e67f0ec0b1d28eb9ff8dd35c8ecfad86d182b9391b8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。enjoy 504、avoid 851、reading 独立見出し外。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "身近な活動を伝える基礎的な動名詞の使用と照合した。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の動名詞とその目的語用法。英作文で Making a list を主語にし、planning と rushing を楽しむ活動と避ける対象として書き分けている。"
+    },
+    {
+      "sourceRef": "finaleGerund",
+      "locator": "-ing forms as nouns、主語と目的語の例",
+      "check": "原資料の -ing 形の名詞的使用で、同じ活動を主語・目的語にする例および enjoy と avoid の一覧を確認。本文表示8〜38行で SHA-256 一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "「動作を続けるとき」は動作の継続と誤解され得る。",
+      "resolution": "enjoy の語の説明と構文条件の両方で「後ろで対象となる動作を述べるとき」に修正されたことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "主語になる活動全体と enjoy、avoid の後の動名詞、進行形の reading を区別。plan の最後の子音字を重ねる指示も適切。 聴解追加分ではReading maps before I leave home 全体に is が続き、後半では avoid の後の reading them が読む行為を指す。",
+  "translation": "仕事前後と夜間の条件を区別。楽しむ対象と避ける対象の訳は原文と一致し、後者に前半の時間指定を過剰に付けていない。 前半の出発前という条件と後半の車内という場所、役立つという評価と避ける行動が訳し分けられる。",
+  "scope": "中学の動名詞とその目的語用法。英作文で Making a list を主語にし、planning と rushing を楽しむ活動と避ける対象として書き分けている。 仕事前のメッセージから旅行の地図へ移り、行為を主語とする評価と目的語として扱う習慣を区別する。",
+  "audio": "Reading を単独で発音して切らず、複数の目的語と時間を含む主語を評価部から分ける練習を確認。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 前半の主語が長くなっても is useful が聞き所となり、後半の avoid と them が対比を支える。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "散歩の即興対話と読書会での説明に続き、試験では調理などの動作に替える。主語と目的語の両方、進行形との違いが指定されている。 短い連絡を読むことと、それを控えることは別報告で、役に立つかを後者だけから推定していない。転移も二つの条件から判断できる。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L04-U06 と一致。旧版の出典確認・指摘を継承した。"
+}

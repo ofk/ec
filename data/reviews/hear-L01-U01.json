@@ -1,0 +1,56 @@
+{
+  "id": "hear-L01-U01",
+  "schemaVersion": 1,
+  "entityId": "L01-U01",
+  "contentHash": "f0b12005308124b1bbc59d0e40cbe2d870e4294e6891f808cd9682e728aaf8ae",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "冒頭と Common ergative verbs（start, stop）",
+      "check": "前版（codex-daily）での出典照合を継承。自動詞の主語と他動詞の目的語が対応するという冒頭記述、start・stop の列挙、閉める・沸かす例を確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "前版（codex-daily）での出典照合を継承。動詞ごとの型を比較し、歌唱の例で主語を保つ用法と交替を区別できることを確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。start 136、stop 347、fan 1306、motor 2410。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。装置を指して短く説明する課題を、身の回りの事物の発話目標と比較。実物を見せることの評価にはならない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。対照表の単文、肯定の平叙文、主語＋動詞に対応。日本語から語順を変える練習あり。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "転移課題の解答と試験の読解英文が同一だった。",
+      "resolution": "転移の台数と動詞が変更され解消。",
+      "blocking": false
+    },
+    {
+      "problem": "点検票の台数指定が第一解答に表れなかった。",
+      "resolution": "Two motors stop. に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。fan と motor の単複に応じて、数を標示する s が主語名詞か動詞か変わる。変化を描く自動詞文として成立する。 追加文の確認。One motor stops と Two fans start は数に応じて名詞と自動詞の語尾が適合する。点検中の実況として意味が通る。",
+  "translation": "前版（codex-daily）の確認。停止を命令に読み替えず、複数のモーターと一台の送風機を聞き分ける訳になっている。 追加訳の確認。冷蔵庫の文脈で fan を「送風機」とし、機器ごとの台数と変化の向きを正しく訳している。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 2b19ea1d8f02a6d5c97df57ff6454f4902884f0bfb13cd9ad422922108cf7bcd と一致。 processing で二つの SV を分解、writing で肯定単文を産出する。各文が命題一つに収まる。 機器＋変化の二組を続ける範囲で、仕組みを説明する追加語彙は求めない。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「One motor stops. Two fans start.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。起動と停止、機器の種類、単複を交差させる設計。読解アンカーと転移の解答が異なることを再確認。 追加三活動の評価。扇風機一台の起動、複数のモーターの起動を経て、転移では数詞と停止・起動の順を両方聞く必要がある。解答の台数と順は原稿どおり。"
+}

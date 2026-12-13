@@ -304,6 +304,93 @@
         "variant": "米語",
         "sha256": "40cabb12dfc5fb93ebcf6ea4ba6202185dee491283edca845c8d10f51e8d9191"
       }
+    },
+    {
+      "id": "L04-U04.listeningExtension",
+      "en": "I asked Ben when the meeting started. I told Mia that I was sure it was today.",
+      "ja": "私はベンに会議の開始がいつか尋ねました。ミアには、会議は今日で間違いないと思っていると伝えました。",
+      "analysis": "asked の後には質問相手と when 節。told の後には受け手と that 節が続き、その中の sure が話し手の確信を表します。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "asked",
+          "senseRef": "L04-U04.ask.inquire"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "when",
+          "gloss": "いつ"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議"
+        },
+        {
+          "surface": "started",
+          "gloss": "始まった"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "told",
+          "senseRef": "L04-U04.tell.report"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名ミア"
+        },
+        {
+          "surface": "that",
+          "gloss": "〜ということ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "sure",
+          "senseRef": "L04-U04.sure.certain"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        }
+      ],
+      "audio": {
+        "id": "L04-U04-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b83aca7b2b83a4abb8c4da14b9e1dc29115b50e464b702701c06b5444542e2bc"
+      },
+      "constructionRefs": [
+        "L04-U04.indirect"
+      ]
     }
   ],
   "activities": [
@@ -385,6 +472,22 @@
         "L04-U04.indirect",
         "L04-U04.sound.embedTune"
       ]
+    },
+    {
+      "id": "L04-U04.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "相談の記録です。質問した人と相手、質問の対象を聞き分けます。授業の具体的な時刻は分かりますか。問いの内容を導く語から四語を復唱します。",
+      "answer": "ジョーが私に授業がいつ始まったかを尋ねました。時刻の答えはありません。四語は when the class started です。 確認用の英文は「Jo asked me when the class started.」です。",
+      "reason": "asked の直後が me です。when に続く the class が started の主語で、始まった時刻は質問の中身です。",
+      "objectiveRefs": [
+        "L04-U04-goal-listening"
+      ],
+      "targets": [
+        "L04-U04.indirect",
+        "L04-U04.ask.inquire",
+        "L04-U04.sound.embedTune"
+      ],
+      "sentenceRef": "L04-U04.line0"
     },
     {
       "id": "L04-U04-processing",
@@ -477,6 +580,22 @@
       ]
     },
     {
+      "id": "L04-U04.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で聞いた発言です。話し手が何を確信しているか、誰かに知らせたという報告もあったかを答え、根拠を言います。",
+      "answer": "ドアが開いていることを確信しています。特定の誰かへの伝達を報告してはいません。 確認用の英文は「I am sure that the door is open.」です。",
+      "reason": "I am sure で自分の確信を示し、that の後でその内容を述べます。伝えた相手を示す told と人名はありません。",
+      "objectiveRefs": [
+        "L04-U04-goal-listening"
+      ],
+      "targets": [
+        "L04-U04.indirect",
+        "L04-U04.sure.certain",
+        "L04-U04.sound.embedTune"
+      ],
+      "sentenceRef": "L04-U04.line1"
+    },
+    {
       "id": "L04-U04-transfer",
       "stage": "transfer",
       "prompt": "会議で「ベンにいつ投票が始まるか聞いて。私は今日だと確信している」と伝える。皆に知らせるか聞かれたら、今日だと伝えてほしいと頼む。投票は the vote。",
@@ -495,6 +614,24 @@
         "L04-U04.indirect",
         "L04-U04.sound.embedTune"
       ]
+    },
+    {
+      "id": "L04-U04.hear.transfer",
+      "stage": "transfer",
+      "prompt": "会議の受付で、開始について二人に相談した人の報告です。質問した相手と伝えた相手を分けます。確信したことと、具体的な開始時刻が分かったかも説明します。",
+      "answer": "ベンに開始時刻を尋ね、ミアには会議が今日だと確信していることを伝えました。何時かは述べていません。 確認用の英文は「I asked Ben when the meeting started. I told Mia that I was sure it was today.」です。",
+      "reason": "asked Ben と told Mia が役割を分けます。when 以下は質問、sure の後にある today は日だけを指定しています。",
+      "objectiveRefs": [
+        "L04-U04-goal-listening"
+      ],
+      "targets": [
+        "L04-U04.indirect",
+        "L04-U04.ask.inquire",
+        "L04-U04.tell.report",
+        "L04-U04.sure.certain",
+        "L04-U04.sound.embedTune"
+      ],
+      "sentenceRef": "L04-U04.listeningExtension"
     }
   ],
   "columns": [

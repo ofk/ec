@@ -1,0 +1,51 @@
+{
+  "id": "hear-L01-U06",
+  "schemaVersion": 1,
+  "entityId": "L01-U06",
+  "contentHash": "e50c0f280e874ef9f8f87d8d5d82ceabd3232177d131f49583592120c60968aa",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDef",
+      "locator": "聞き手の同定、初出と再言及、総称用法",
+      "check": "前版（codex-daily）での出典照合を継承。家族の車、指し示された少年、再登場する人、動物の総称の例が確認できる。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "前版（codex-daily）での出典照合を継承。we/us と they/them の表で役割に対応した形を確認。どの班を指すかは場面依存。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。we 16、they 13、team 407、the 1。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。簡単な役割交代で、自分や身近な人について説明する目標に結び付く。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。基礎代名詞の読みと人称代名詞の運用を対照表で照合。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "筆記で想起課題の二文と同じ回答になった。",
+      "resolution": "支援に続いて鍵を渡す手順に変更し、視点が移ることを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。we/us と they/them の形と役割が一致し、a team と the team の使い分けが状況に合う。 追加文の確認。We help the team と They show the team a list は異なる二組を主語に、共通のチームを手助けの対象と一覧を見る側に置く。",
+  "translation": "前版（codex-daily）の確認。発言者が交代する設問では、引用された they が回答者の側を指すことを和文の理由で確認できる。 追加訳の確認。二組の担当という設定で「あの人たち」をもう一組に対応させ、チームと一覧の関係も正しい。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 1d962266130464c31075b7b860df34c11409eedc66fd7d80915df657586029ac と一致。 we と they を対比させる口頭説明と、視点を移す読みで人称を扱う。 集団を指す代名詞・冠詞付きの名詞句を既習の show の語順に載せている。二組に対する一チームという設定が解釈を支える。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「We help the team. They show the team a list.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。話者・聞き手と支援の方向を変えて対象の同定を評価する。書く課題の独立性も確認した。 追加三活動の評価。想起のカードは一枚、再訪の助け合いは主語と目的語が交替し、転移では対象を変えず担当を聞き分ける。三つとも発話の情報に合う。"
+}

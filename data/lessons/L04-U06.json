@@ -300,6 +300,89 @@
         "variant": "米語",
         "sha256": "504e1914299c558dfa4cd3998c5e8bca653bf75c174c8fc9773744fa53705770"
       }
+    },
+    {
+      "id": "L04-U06.listeningExtension",
+      "en": "Reading maps before I leave home is useful, but I avoid reading them on the bus.",
+      "ja": "家を出る前に地図を読むと役立ちますが、バスの中で読むのは避けます。",
+      "analysis": "最初の Reading maps に出発前という時の条件を付けて主語にします。後の reading them は avoid の目的語の一部です。",
+      "tokens": [
+        {
+          "surface": "Reading",
+          "senseRef": "L04-U06.reading.activity"
+        },
+        {
+          "surface": "maps",
+          "gloss": "地図の複数形"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "leave",
+          "gloss": "出発する"
+        },
+        {
+          "surface": "home",
+          "gloss": "家"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "useful",
+          "gloss": "役立つ"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "avoid",
+          "senseRef": "L04-U06.avoid.prevent"
+        },
+        {
+          "surface": "reading",
+          "senseRef": "L04-U06.reading.activity"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        }
+      ],
+      "audio": {
+        "id": "L04-U06-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "41b5f524f3e43bf9e15c3a70a69bf1595989bb5c344fb0dbe35d9bd2eef63f08"
+      },
+      "constructionRefs": [
+        "L04-U06.gerund"
+      ]
     }
   ],
   "activities": [
@@ -381,6 +464,22 @@
         "L04-U06.gerund",
         "L04-U06.sound.gerundStress"
       ]
+    },
+    {
+      "id": "L04-U06.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "仕事前の習慣について何が役立つと言っていますか。何をいつするかまで答え、その活動全体を一つと扱う動詞を言ってください。",
+      "answer": "仕事前に短いメッセージを読むことが役立ちます。動詞は is です。 確認用の英文は「Reading short messages before work is useful.」です。",
+      "reason": "Reading から work までが主語です。中にある messages は読む対象が複数だというだけで、主語の数を決めません。",
+      "objectiveRefs": [
+        "L04-U06-goal-listening"
+      ],
+      "targets": [
+        "L04-U06.gerund",
+        "L04-U06.reading.activity",
+        "L04-U06.sound.gerundStress"
+      ],
+      "sentenceRef": "L04-U06.line0"
     },
     {
       "id": "L04-U06-processing",
@@ -473,6 +572,23 @@
       ]
     },
     {
+      "id": "L04-U06.hear.revisit",
+      "stage": "revisit",
+      "prompt": "後で同じ時間帯の話を聞きます。話し手は何をいつするのを控えていますか。控えると分かる動詞も再現してください。",
+      "answer": "仕事の前にメッセージを読むことを控えています。動詞は avoid です。 確認用の英文は「I avoid reading messages before work.」です。",
+      "reason": "I の後が avoid で、その目的語が reading messages before work 全体です。読むことが役立つかどうかの評価は含みません。",
+      "objectiveRefs": [
+        "L04-U06-goal-listening"
+      ],
+      "targets": [
+        "L04-U06.gerund",
+        "L04-U06.avoid.prevent",
+        "L04-U06.reading.activity",
+        "L04-U06.sound.gerundStress"
+      ],
+      "sentenceRef": "L04-U06.line3"
+    },
+    {
       "id": "L04-U06-transfer",
       "stage": "transfer",
       "prompt": "読書会で、続けている読書習慣とその利点、避けていることを話す。理由を問われたら説明する。",
@@ -491,6 +607,23 @@
         "L04-U06.gerund",
         "L04-U06.sound.gerundStress"
       ]
+    },
+    {
+      "id": "L04-U06.hear.transfer",
+      "stage": "transfer",
+      "prompt": "旅行の準備をする人の工夫です。役立つと評価した活動と、移動中には控えている活動を聞き分けます。避けているのは何をどこですることですか。",
+      "answer": "出発前に地図を読むことが役に立ちます。バスの中で地図を読むのは避けています。 確認用の英文は「Reading maps before I leave home is useful, but I avoid reading them on the bus.」です。",
+      "reason": "最初は Reading から home までが is useful の主語です。後半は avoid が控える方を導き、them は地図を指します。",
+      "objectiveRefs": [
+        "L04-U06-goal-listening"
+      ],
+      "targets": [
+        "L04-U06.gerund",
+        "L04-U06.reading.activity",
+        "L04-U06.avoid.prevent",
+        "L04-U06.sound.gerundStress"
+      ],
+      "sentenceRef": "L04-U06.listeningExtension"
     }
   ],
   "columns": [

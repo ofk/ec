@@ -1,0 +1,34 @@
+{
+  "id": "hear-L01-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U03.column",
+  "contentHash": "2d1324e23f1c0072ed37db4607f14278ba919222e59965e83b9b6886f61eb545",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "前版（codex-daily）での出典照合を継承。主語と目的語の欄で you と it が同形、I と we は異形の組になることを確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "前版（codex-daily）での出典照合を継承。自動詞と他動詞について名詞句の位置や数が異なるという記述を確認。文脈による特定とは別の問題。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の f4fecae23e70b6158cfc15cb40d24521bd04959c54c0e1be01800ec0279ef4db と一致。 旧版の採点根拠と配点を継承。指示対象と文中の役割を別々の手掛かりで捉える。形が変わらない理由を物か人かに求める仮説を you で検査し、候補の多い机上の場面で推定の限界も説明している。 今回はコラム本体・必要目標の同一性と追加聴解の影響を確認。use の直後の it が目的語として現れ、文頭の It との比較に使える。主語の役割を先に説明する活動にはなっていない。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "hear-L04-U05",
+  "schemaVersion": 1,
+  "entityId": "L04-U05",
+  "contentHash": "5dcd28daacefdf9df1544bbe41d1559e1b87be954a58ccb0846117ec1d5d68ce",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。how 93、learn 261、teach 539。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の to 不定詞、疑問詞と不定詞、二重目的語、形式主語の構文。プールの読解で方法と目的を分け、編み物の作文で希望、教わる相手、難易度を言い分ける。"
+    },
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Verbs with to-infinitives から Adjectives with to-infinitives の for と of の対比まで",
+      "check": "British Council の動詞一覧の want、目的と why の対応、および hard 等での for の記述を確認。本文表示7〜153行で SHA-256 一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "想起で来訪の目的から「実際に練習する人」まで問うていた。",
+      "resolution": "正本で乗れるようになりたい人を尋ね、話し手が学びに来たことを答える形になったと再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "want to、目的の to、方法を表す how to と教わる側の人を置く位置を確認。It is hard for Sam では評価する活動を後置する。 聴解追加分ではcame to learn の後の how to use は学びたい方法。taught me の me は写真を撮る側。",
+  "translation": "自転車に乗る人、止まり方を教える人、泳ぎ方を学ぶ側が原文と訳で対応。習得できたかは別に扱う。 来訪目的、使用する機器、実際に教えた人と教わった内容を「使い方」と「撮り方」で区別する。",
+  "scope": "中学の to 不定詞、疑問詞と不定詞、二重目的語、形式主語の構文。プールの読解で方法と目的を分け、編み物の作文で希望、教わる相手、難易度を言い分ける。 自転車から機器講習に場面を替え、目的・方法・想定される行為者を追う課題。",
+  "audio": "how to ride の短い to を強調する単独形と区別。転移の cut や hold の前でも同じ弱形を試せる。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 to learn と how to ride のまとまり、for Sam の短い前置詞を確認できる原稿。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "試験では操作対象を地図印刷や画像保存に替え、希望と手順の表現、目的、習う人の指定を再利用できる。 来訪理由と難しさの評価を別々に解釈してから、カメラを使う人と講師が誰かを復元できる。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L04-U05 と一致。旧版の出典確認・指摘を継承した。"
+}

@@ -430,6 +430,65 @@
         "variant": "米語",
         "sha256": "dd202375041e48fcd5a9d6e39354764617586261b6df2dbfe975c209ffa8e131"
       }
+    },
+    {
+      "id": "L01-U10.listeningExtension",
+      "en": "Who is the driver? When do we go? Call Ben.",
+      "ja": "運転手は誰ですか。私たちはいつ出発しますか。ベンに電話してください。",
+      "analysis": "人の情報を求める Who、時を求める When の質問の後に、動詞の原形から始める指示を続けます。",
+      "tokens": [
+        {
+          "surface": "Who",
+          "senseRef": "L01-U10.who.person"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜ですか"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "When",
+          "senseRef": "L01-U10.when.time"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問を作る助動詞"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "go",
+          "gloss": "行く"
+        },
+        {
+          "surface": "Call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        }
+      ],
+      "audio": {
+        "id": "L01-U10-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "dde496f98d24585e98e70a7ecb9c3d794428e1dcee60214cad038c11e6017ccd"
+      },
+      "constructionRefs": [
+        "L01-U10.wh"
+      ]
     }
   ],
   "activities": [
@@ -521,6 +580,23 @@
         "L01-U10.wh",
         "L01-U10.sound.fall"
       ]
+    },
+    {
+      "id": "L01-U10.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "質問は二つです。一つ目にはどんな情報を、二つ目にはどんな情報を答えればよいか、聞こえた順に挙げます。",
+      "answer": "ジョーがいる場所、次に鍵を持っている人の名前です。　Where is Jo? Who has the key?",
+      "reason": "Where は場所、Who は人を求めます。ジョーが鍵の持ち主だとはまだ分かりません。",
+      "objectiveRefs": [
+        "L01-U10.goal.listening"
+      ],
+      "targets": [
+        "L01-U10.wh",
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.sound.fall"
+      ],
+      "sentenceRef": "L01-U10.s1"
     },
     {
       "id": "L01-U10.processing",
@@ -623,6 +699,23 @@
       ]
     },
     {
+      "id": "L01-U10.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に聞き直し、二つの問いのうち、操作の説明を求めているのはどちらですか。もう一方は何を聞いていますか。",
+      "answer": "操作方法を求めるのは二つ目で、開け方の質問です。一つ目はなぜ必要かを聞いています。　Why do you need it? How do I open it?",
+      "reason": "Why に続く need では理由、How に続く open では方法が必要です。どの物かの情報は it だけです。",
+      "objectiveRefs": [
+        "L01-U10.goal.listening"
+      ],
+      "targets": [
+        "L01-U10.wh",
+        "L01-U10.why.reason",
+        "L01-U10.how.method",
+        "L01-U10.sound.fall"
+      ],
+      "sentenceRef": "L01-U10.s3"
+    },
+    {
       "id": "L01-U10.transfer",
       "stage": "transfer",
       "prompt": "別会場で誰が鍵を持つか、何が必要か、いつ・どこで始めるか、なぜここでどう始めるかを聞きます。最後に開けないよう指示します。",
@@ -643,6 +736,23 @@
         "L01-U10.wh",
         "L01-U10.sound.fall"
       ]
+    },
+    {
+      "id": "L01-U10.hear.transfer",
+      "stage": "transfer",
+      "prompt": "出発準備の声を聞き、求められた情報を二点と、その後に頼まれた行動を一つ答えます。行動と質問を区別します。",
+      "answer": "運転手は誰か、出発はいつかを聞かれ、ベンに電話するよう頼まれています。　Who is the driver? When do we go? Call Ben.",
+      "reason": "初めの Who と次の When は答えを求める語です。最後は Call という動作から始まる指示で、運転手がベンとは断定できません。",
+      "objectiveRefs": [
+        "L01-U10.goal.listening"
+      ],
+      "targets": [
+        "L01-U10.wh",
+        "L01-U10.who.person",
+        "L01-U10.when.time",
+        "L01-U10.sound.fall"
+      ],
+      "sentenceRef": "L01-U10.listeningExtension"
     }
   ],
   "columns": [

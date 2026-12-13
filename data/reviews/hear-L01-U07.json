@@ -1,0 +1,46 @@
+{
+  "id": "hear-L01-U07",
+  "schemaVersion": 1,
+  "entityId": "L01-U07",
+  "contentHash": "0d04df80d91fa91fb13cd2e0376dd1ef1b247bc29a33c407e055bad4ce693de7",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "前版（codex-daily）での出典照合を継承。現在に規則的に起こること、一般性のある事実、頻度副詞の使い方を原資料に確認。take の例は本章の応用。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。go 31、take 59、bus 810、usually 555。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。身近な日課を取り上げ、短い情報を伝える活動に対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。時制の現在形を通勤習慣として書く活動。定期性を分ける副詞を伴う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聞く原稿の take は三単現でない。",
+      "resolution": "goes と take の語末に合わせた説明に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。go by bus と take the bus の冠詞の差、単数主語での goes と takes、通常の頻度副詞の位置を確認。 追加文の確認。Ben and Sue の後は usually go、二人を受ける They の後は take。by train と take the bus home は往路・復路の自然な言い方。",
+  "translation": "前版（codex-daily）の確認。usually のある文だけに「たいてい」等を対応させ、例外なしの断言を避けている。 追加訳の確認。「普段」を行きの習慣に対応させ、帰りのバスと行きの電車を正しく区別する。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の ce12af1abc56d78bc48f67dda413660ff3d73d019aeae778592cce37204b0bb9 と一致。 面接の回答と通勤方法の記録で一人の人物と複数の習慣を対比する。 usually の位置、主語による語尾の違い、手段が焦点。帰路を示す home を加えても現在形で対応できる。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Ben and Sue usually go there by train. They take the bus home.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。読解と聴解で立場と手段を替え、筆記と発話では本人や第三者の手段を表現する。 追加三活動の評価。ジョーの頻度から毎回とまでは言えず、話し手の通い方は電車。転移では二人について there と home で往復を分ける。設問と解答で手段が一致。"
+}

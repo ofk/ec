@@ -308,6 +308,93 @@
         "variant": "米語",
         "sha256": "1b55fa3bc23c170bf113fa128540e6863f2d5d9410d4a0274c5dda44ef6d64ce"
       }
+    },
+    {
+      "id": "L04-U02.listeningExtension",
+      "en": "The woman repairing the bike found a broken chair on Monday. The chair was repaired on Tuesday.",
+      "ja": "月曜日、自転車を修理していた女性が壊れた椅子を見つけました。椅子は火曜日に修理されました。",
+      "analysis": "repairing the bike は woman を、broken は chair を説明します。二文目の was repaired は、椅子を主語にした出来事の報告です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "woman",
+          "gloss": "女性"
+        },
+        {
+          "surface": "repairing",
+          "senseRef": "L04-U02.repair.fix"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一脚の"
+        },
+        {
+          "surface": "broken",
+          "senseRef": "L04-U02.break.damage"
+        },
+        {
+          "surface": "chair",
+          "gloss": "椅子"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Monday",
+          "gloss": "月曜日"
+        },
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "chair",
+          "gloss": "椅子"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜された"
+        },
+        {
+          "surface": "repaired",
+          "senseRef": "L04-U02.repair.fix"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Tuesday",
+          "gloss": "火曜日"
+        }
+      ],
+      "audio": {
+        "id": "L04-U02-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6988b6c86a0c677bd50d76d4d32dec7cd04873f8d340d49e56c804b25309c53a"
+      },
+      "constructionRefs": [
+        "L04-U02.passive"
+      ]
     }
   ],
   "activities": [
@@ -389,6 +476,23 @@
         "L04-U02.passive",
         "L04-U02.sound.participle"
       ]
+    },
+    {
+      "id": "L04-U02.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "作業日誌で、作業中の人が造っていた物と、見つけた物を分けます。どちらが壊れていましたか。発見を表す動詞も言ってください。",
+      "answer": "店を建てていた人たちが壊れた窓を見つけました。発見は found です。 確認用の英文は「The people building the shop found a broken window.」です。",
+      "reason": "building the shop は人たちの説明です。found の後ろの broken は窓の状態を示し、店が壊れたとは言っていません。",
+      "objectiveRefs": [
+        "L04-U02-goal-listening"
+      ],
+      "targets": [
+        "L04-U02.passive",
+        "L04-U02.build.construct",
+        "L04-U02.break.damage",
+        "L04-U02.sound.participle"
+      ],
+      "sentenceRef": "L04-U02.line1"
     },
     {
       "id": "L04-U02-processing",
@@ -481,6 +585,22 @@
       ]
     },
     {
+      "id": "L04-U02.hear.revisit",
+      "stage": "revisit",
+      "prompt": "あとで工事の記録を聞きます。何が造られ、どの班が担当しましたか。聞き取れた順に、出来事と担当を示す箇所を再現します。",
+      "answer": "橋が造られ、担当は話し手の班です。was built、by our team の順です。 確認用の英文は「The bridge was built by our team.」です。",
+      "reason": "主語は造られた橋です。was の後の built が出来事を、by の後ろが担当を表します。",
+      "objectiveRefs": [
+        "L04-U02-goal-listening"
+      ],
+      "targets": [
+        "L04-U02.passive",
+        "L04-U02.build.construct",
+        "L04-U02.sound.participle"
+      ],
+      "sentenceRef": "L04-U02.line0"
+    },
+    {
       "id": "L04-U02-transfer",
       "stage": "transfer",
       "prompt": "公園で橋を造る人が壊れた窓を見つけました。月曜に窓が修理され、橋は昨年造られたと伝える二つの別の記録も示し、built と repaired の音を比較する。",
@@ -499,6 +619,23 @@
         "L04-U02.passive",
         "L04-U02.sound.participle"
       ]
+    },
+    {
+      "id": "L04-U02.hear.transfer",
+      "stage": "transfer",
+      "prompt": "店の備品の点検報告です。何をしていた人が何を見つけ、その後何が修理されたのでしょう。発見と修理がそれぞれ何曜日かも答えます。",
+      "answer": "月曜に自転車を修理中の女性が壊れた椅子を見つけました。翌日の火曜に直ったと明示されたのは椅子です。 確認用の英文は「The woman repairing the bike found a broken chair on Monday. The chair was repaired on Tuesday.」です。",
+      "reason": "repairing の後の bike が作業中の対象、found の後の broken chair が発見物です。次の文で chair を繰り返して修理を報告します。",
+      "objectiveRefs": [
+        "L04-U02-goal-listening"
+      ],
+      "targets": [
+        "L04-U02.passive",
+        "L04-U02.repair.fix",
+        "L04-U02.break.damage",
+        "L04-U02.sound.participle"
+      ],
+      "sentenceRef": "L04-U02.listeningExtension"
     }
   ],
   "columns": [

@@ -1,0 +1,46 @@
+{
+  "id": "hear-L04-U03",
+  "schemaVersion": 1,
+  "entityId": "L04-U03",
+  "contentHash": "72801849c10a16e47362337f708c6e04caa98566aad15bb80cd07fa673ccfe52",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。that 15、find 81、who 44。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の制限関係節。主格 that、which、who が読解の三例に現れ、目的格 that と which は赤と青の本を区別する英作文で直接使用する。"
+    },
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun",
+      "check": "人と物を受ける関係代名詞の説明および省略可能な目的格と省略できない主格の対照を確認。本文表示23〜69行の SHA-256 一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解の「電話を受けた」は応答したことまで含み得る。会話の例では駅の情報が落ちていた。",
+      "resolution": "電話をかけた相手だけを問う修正、会話例に at the station を足した修正を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "主格では行為者や変化の主体、目的格では対象が先行詞に対応する。it を重複させない練習を確認。診断の目的格 who の比較は発展的で、試験では学校指定の五形式に絞る。 聴解追加分ではthat I found では bag が発見の対象、who helped Kim では man が手助けした人。called の目的語は me。",
+  "translation": "地図を見つけた側と見つかった対象を区別。女性が鍵を見つけ、キムは電話の相手であるという関係を照合。 かばんの所有者をキムとし、連絡した男性、電話を受けた話し手も取り違えていない。",
+  "scope": "中学の制限関係節。主格 that、which、who が読解の三例に現れ、目的格 that と which は赤と青の本を区別する英作文で直接使用する。 古い地図や鍵の発見から、二つの関係節を用いる忘れ物の報告に移った。",
+  "audio": "名詞と絞り込みの関係節をつなぎ、区切りだけに頼らずに判断する指示を確認。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 that の後の I と、who に直接続く helped の対照を原稿で確認できる。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "学習では人の特定と物の区別を別々に練習し、読解試験では二つの関係節をまとめて処理する。どちらが主語でどちらが対象かを明示できる。 地図を見つけた we と鍵を発見して電話した男性をそれぞれ確認し、新しい報告では発見者、所有者、発信者、着信者の役割を復元できる。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L04-U03 と一致。旧版の出典確認・指摘を継承した。"
+}

@@ -298,6 +298,57 @@
         "variant": "米語",
         "sha256": "8124047487a08c649e792226f58d8318ab25f4e3255579b7bb3a793a1c606b7b"
       }
+    },
+    {
+      "id": "L01-U02.listeningExtension",
+      "en": "Kim and Ben are drivers. Ben is ready.",
+      "ja": "キムとベンは運転手です。ベンは準備ができています。",
+      "analysis": "二人の職業は are drivers、一人の状態は is ready と組みます。キムの準備は未確認です。",
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "are",
+          "senseRef": "L01-U02.be.link"
+        },
+        {
+          "surface": "drivers",
+          "senseRef": "L01-U02.driver.person"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "is",
+          "senseRef": "L01-U02.be.link"
+        },
+        {
+          "surface": "ready",
+          "senseRef": "L01-U02.ready.prepared"
+        }
+      ],
+      "audio": {
+        "id": "L01-U02-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "33c7a05e813c98b03bc7d754976ef91b49da5fc64ea30e2d2a792bd699a24a93"
+      },
+      "constructionRefs": [
+        "L01-U02.copula"
+      ]
     }
   ],
   "activities": [
@@ -387,6 +438,23 @@
         "L01-U02.copula",
         "L01-U02.sound.weakBe"
       ]
+    },
+    {
+      "id": "L01-U02.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "映像なしで自己紹介を聞きます。話し手が伝えたのは職業ですか、準備の状態ですか。具体的に答えます。",
+      "answer": "職業。自分は運転手だと名乗っています。　I am a driver.",
+      "reason": "冒頭の I am に a driver が続きます。誰か別の人を指してはいません。",
+      "objectiveRefs": [
+        "L01-U02.goal.listening"
+      ],
+      "targets": [
+        "L01-U02.copula",
+        "L01-U02.be.link",
+        "L01-U02.driver.person",
+        "L01-U02.sound.weakBe"
+      ],
+      "sentenceRef": "L01-U02.s1"
     },
     {
       "id": "L01-U02.processing",
@@ -495,6 +563,24 @@
       ]
     },
     {
+      "id": "L01-U02.hear.revisit",
+      "stage": "revisit",
+      "prompt": "改めて聞き、どんな人がどんな状態かを答えます。その人が話し手自身だと確定しますか。",
+      "answer": "運転手の準備ができています。話し手自身かは不明です。　The driver is ready.",
+      "reason": "主語は The driver。is の後の ready が状態を示します。自分と名乗る語はありません。",
+      "objectiveRefs": [
+        "L01-U02.goal.listening"
+      ],
+      "targets": [
+        "L01-U02.copula",
+        "L01-U02.driver.person",
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.sound.weakBe"
+      ],
+      "sentenceRef": "L01-U02.s5"
+    },
+    {
       "id": "L01-U02.transfer",
       "stage": "transfer",
       "prompt": "無線の声に「私です」と答え、自分が担当の運転手だが準備済みなのは相手だと伝えます。",
@@ -513,6 +599,24 @@
         "L01-U02.copula",
         "L01-U02.sound.weakBe"
       ]
+    },
+    {
+      "id": "L01-U02.hear.transfer",
+      "stage": "transfer",
+      "prompt": "交代の連絡を聞きます。運転手を二人の名前で記録し、そのうち準備が整ったと明示された人だけに印を付けます。",
+      "answer": "運転手はキムとベン。準備完了と言われたのはベンです。　Kim and Ben are drivers. Ben is ready.",
+      "reason": "最初は二人を and でつないで drivers と紹介し、後半で Ben だけを名指ししています。",
+      "objectiveRefs": [
+        "L01-U02.goal.listening"
+      ],
+      "targets": [
+        "L01-U02.copula",
+        "L01-U02.be.link",
+        "L01-U02.driver.person",
+        "L01-U02.ready.prepared",
+        "L01-U02.sound.weakBe"
+      ],
+      "sentenceRef": "L01-U02.listeningExtension"
     }
   ],
   "columns": [

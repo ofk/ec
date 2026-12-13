@@ -1,0 +1,51 @@
+{
+  "id": "hear-L01-U09",
+  "schemaVersion": 1,
+  "entityId": "L01-U09",
+  "contentHash": "f094206279882d49faf84e9d3d04d808ff0adadc96ab3f2e288a0381acfe164e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "前版（codex-daily）での出典照合を継承。be の肯否疑問と do を使った一般動詞の質問を確認。所持 have の別形もある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "前版（codex-daily）での出典照合を継承。三単現の does とその他の do を確認した。省略の分析は講義独自の適用である。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。do 21、you 10、yes 228、free 395。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。簡単な語句で質問と回答を交替する支援付きのやり取りに合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。小中の文構造対照で be・do による疑問文を確認。質問と返答の符号は筆記で扱う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聞き取りと口頭の役割や所持品、筆記の問いが練習と重なっていた。",
+      "resolution": "試験では運転手と鍵、空き時間と鍵の使用、空き時間とペンの所持に変更済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。一般動詞の問いに do、状態の問いに be を用い、返答では you から I へ視点が移る。肯定の文末で am を省かない。 追加文の確認。Are you free now? への Yes, I am. と Do you have the list? への No, I do not. がそれぞれ質問の動詞に対応。完全な否定形も成立する。",
+  "translation": "前版（codex-daily）の確認。free が空き時間についての問いであることを和訳し、準備・所持・必要を別々に判断できる。 追加訳の確認。free は今の手の空き具合、have は一覧の所持に対応している。肯定と否定の取り違えがない。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の b6201b76bb4d1d335b62bad571eaa69fa865aebeb1b44ddd10b82e492b7c90ec と一致。 役割メモ、上昇調、応答の句読点という三種の条件が実際の練習に入っている。 be と do による二種類の疑問文と短答を作業所の場面に移し、点検そのものの専門語を聞かずに解ける。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「Are you free now? Yes, I am. Do you have the list? No, I do not.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。聞き取りで二つの返答を判別し、発話では役割メモで確認と応答を行う。 追加三活動の評価。鍵の必要性への肯定、空き時間への否定、転移で状態への肯定と所持への否定を組ごとに判定できる。頼みを受けたかまでは要求していない。"
+}

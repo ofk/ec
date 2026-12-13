@@ -1,0 +1,46 @@
+{
+  "id": "hear-L04-U04",
+  "schemaVersion": 1,
+  "entityId": "L04-U04",
+  "contentHash": "e9777fa39b2ff92b9034e78cc39a31b382a328be979709b12c4a13b33bd36ef5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。ask 134、sure 279、tell 103。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の目的語の that 節と疑問詞節を読む・話す活動で扱う。作文では told Tom that、asked me when、am sure that の三型を区別。"
+    },
+    {
+      "sourceRef": "finaleReport",
+      "locator": "Indirect speech: reporting questions と typical errors",
+      "check": "検索で Cambridge の間接疑問の節と typical errors を確認。wh 語が主語の例、when と where に続く平叙文語順の例がある。確認したのは誌面の該当内容で、抜粋ハッシュの独立再現まではできていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "受付の場面に対し転移訳が「いつ始まった」「今日だった」と過去に限定していた。",
+      "resolution": "正本で開始の時点と今日という判断を示す訳に直り、時制の一致による過去形を既に開始済みと断定しないことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "know、tell、ask の後の内容と相手を区別。when や where に続く語順と be sure that の用法が整合する。would arrive には過去から見た後の出来事との注記がある。 聴解追加分ではasked Ben の後は when the meeting started。told Mia の後は that 節の中に sure とその内容がある。",
+  "translation": "聞き手、質問者、知りたい場所を分けて訳出。答え自体は尋ねたという記録からは分からないことを明示。 会議の開始時点を問うことと、日付への確信の伝達を区別し、会議が既に始まったかを決め付けていない。",
+  "scope": "中学の目的語の that 節と疑問詞節を読む・話す活動で扱う。作文では told Tom that、asked me when、am sure that の三型を区別。 相談の記録を変え、質問の相手、伝えた相手、確信と時刻の不明点を分けられる。",
+  "audio": "報告の終わりを下げる例と直接質問の読みを比較し、音調だけで語順を決めないようにしている。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 授業の when から始まる四語、次いで sure の後に聞こえる内容を手掛かりにできる。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "試験の五形式と授業・受付・バスを扱う練習が対応し、試験では人物や伝達内容を入れ替えている。 再訪では自分の確信を述べただけで伝達相手までは示さない。転移の today は開始時刻の答えにならず、二人の役割は明示されている。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L04-U04 と一致。旧版の出典確認・指摘を継承した。"
+}

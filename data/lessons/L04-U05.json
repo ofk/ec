@@ -312,6 +312,93 @@
         "variant": "米語",
         "sha256": "ba8a28dc30c058fda9e13ecb1c33f84ecf296aae08226fc34dbb0c3951bf579b"
       }
+    },
+    {
+      "id": "L04-U05.listeningExtension",
+      "en": "I came to learn how to use the camera. Jo taught me how to take a photo.",
+      "ja": "私はカメラの使い方を学びに来ました。ジョーが私に写真の撮り方を教えてくれました。",
+      "analysis": "came to learn は来た目的を示します。taught の直後の me が、後の how to take a photo の行為者です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "came",
+          "gloss": "来た"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "learn",
+          "senseRef": "L04-U05.learn.acquire"
+        },
+        {
+          "surface": "how",
+          "senseRef": "L04-U05.how.method"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作の前の印"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "taught",
+          "senseRef": "L04-U05.teach.instruct"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "how",
+          "senseRef": "L04-U05.how.method"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作の前の印"
+        },
+        {
+          "surface": "take",
+          "gloss": "撮る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一枚の"
+        },
+        {
+          "surface": "photo",
+          "gloss": "写真"
+        }
+      ],
+      "audio": {
+        "id": "L04-U05-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d9114f661fdd677d43b867ca3c3cd3a5797060a442906384ef7d223171f60151"
+      },
+      "constructionRefs": [
+        "L04-U05.infinitive"
+      ]
     }
   ],
   "activities": [
@@ -393,6 +480,23 @@
         "L04-U05.infinitive",
         "L04-U05.sound.infWeak"
       ]
+    },
+    {
+      "id": "L04-U05.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "講座の申込みです。来た目的と身につけたい方法を、二つのまとまりに分けて言います。自転車に乗れるようになりたいのは誰でしょう。",
+      "answer": "話し手が自転車の乗り方を学びに来ました。 確認用の英文は「I came to learn how to ride a bike.」です。",
+      "reason": "came の直後の to learn が目的です。how to ride a bike は学ぶ内容で、乗る人は主語の I と同じです。",
+      "objectiveRefs": [
+        "L04-U05-goal-listening"
+      ],
+      "targets": [
+        "L04-U05.infinitive",
+        "L04-U05.learn.acquire",
+        "L04-U05.how.method",
+        "L04-U05.sound.infWeak"
+      ],
+      "sentenceRef": "L04-U05.line0"
     },
     {
       "id": "L04-U05-processing",
@@ -485,6 +589,21 @@
       ]
     },
     {
+      "id": "L04-U05.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を置いて、練習後の感想を聞きます。何が難しく、誰にとって難しいのか答え、名前の前の短い語を思い出してください。",
+      "answer": "自転車に乗るのがサムには難しい。名前の前は for です。 確認用の英文は「It is hard for Sam to ride a bike.」です。",
+      "reason": "for Sam が to ride a bike の動作をする人を指定します。誰かが教えたとは述べていません。",
+      "objectiveRefs": [
+        "L04-U05-goal-listening"
+      ],
+      "targets": [
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ],
+      "sentenceRef": "L04-U05.line3"
+    },
+    {
       "id": "L04-U05-transfer",
       "stage": "transfer",
       "prompt": "工房で木を切る方法を習いに来たと説明する。何を手伝えばいいか聞かれたら、道具の持ち方を教えてほしいと頼む。木材は wood、道具は tool。",
@@ -503,6 +622,24 @@
         "L04-U05.infinitive",
         "L04-U05.sound.infWeak"
       ]
+    },
+    {
+      "id": "L04-U05.hear.transfer",
+      "stage": "transfer",
+      "prompt": "新しい職場で使う機器の講習です。参加者は何を習いに来て、実際に誰が何を教えてくれましたか。機器を使う側と教える側を分けてください。",
+      "answer": "話し手はカメラの使い方を学びに来て、ジョーが話し手に写真の撮り方を教えました。 確認用の英文は「I came to learn how to use the camera. Jo taught me how to take a photo.」です。",
+      "reason": "to learn で参加目的を、how to use で学ぶ内容を示します。二文目の taught me で、ジョーが教え、話し手が習ったと分かります。",
+      "objectiveRefs": [
+        "L04-U05-goal-listening"
+      ],
+      "targets": [
+        "L04-U05.infinitive",
+        "L04-U05.learn.acquire",
+        "L04-U05.how.method",
+        "L04-U05.teach.instruct",
+        "L04-U05.sound.infWeak"
+      ],
+      "sentenceRef": "L04-U05.listeningExtension"
     }
   ],
   "columns": [

@@ -1,0 +1,34 @@
+{
+  "id": "hear-L01-U09.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U09.column",
+  "contentHash": "36a9ef351fe33549cdbbdb242ae97b2569cc1824fa84955582566dc80d808879",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "前版（codex-daily）での出典照合を継承。be の肯否疑問と do を使った一般動詞の質問を確認。所持 have の別形もある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "前版（codex-daily）での出典照合を継承。三単現の does とその他の do を確認した。省略の分析は講義独自の適用である。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の c99978641907190822d00149dad34e1ce636846f6c0c8ae16b81c58e4b0d30a9 と一致。 旧版の採点根拠と配点を継承。述語を文脈から復元する手順を、意味の異なる二質問を同じ短答に対応させて示す。質問冒頭の機械的コピーを are と am の対比で検査し、実際の心的処理の仕方までは主張しない。 今回はコラム本体・必要目標の同一性と追加聴解の影響を確認。短答から need the key や have the list を先行の問いに応じて復元する例になる。do だけに特定の動作義を付けていない。"
+}

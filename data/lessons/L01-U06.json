@@ -341,6 +341,65 @@
         "variant": "米語",
         "sha256": "458a6f59df439e3266fb92d64f4e065a40f15a4e0d648f788b8466162628976c"
       }
+    },
+    {
+      "id": "L01-U06.listeningExtension",
+      "en": "We help the team. They show the team a list.",
+      "ja": "私たちはそのチームを手伝います。あの人たちはそのチームに一覧を見せます。",
+      "analysis": "主語が we から they に替わっても、the team は共通です。二文目では the team が一覧を見る側です。",
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "L01-U06.we.group"
+        },
+        {
+          "surface": "help",
+          "gloss": "手伝う"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L01-U06.the.identified"
+        },
+        {
+          "surface": "team",
+          "senseRef": "L01-U06.team.group"
+        },
+        {
+          "surface": "They",
+          "senseRef": "L01-U06.they.other"
+        },
+        {
+          "surface": "show",
+          "gloss": "見せる"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L01-U06.the.identified"
+        },
+        {
+          "surface": "team",
+          "senseRef": "L01-U06.team.group"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        }
+      ],
+      "audio": {
+        "id": "L01-U06-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cd32ba56717e303697ed1ab0163f467377c47fba3cf150c7349924b6ef9d2b93"
+      },
+      "constructionRefs": [
+        "L01-U06.reference"
+      ]
     }
   ],
   "activities": [
@@ -431,6 +490,24 @@
         "L01-U06.reference",
         "L01-U06.sound.pronoun"
       ]
+    },
+    {
+      "id": "L01-U06.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "誰の手元に何があり、誰がそれを必要としているかを音声から答えます。二つ別々の品が登場しましたか。",
+      "answer": "私たちの手元にカードがあり、相手側がそのカードを必要としています。一枚を話題にしています。　We have a card. They need the card.",
+      "reason": "We と They が入れ替わります。a card で紹介した物を次に the card として受けています。",
+      "objectiveRefs": [
+        "L01-U06.goal.listening"
+      ],
+      "targets": [
+        "L01-U06.reference",
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.the.identified",
+        "L01-U06.sound.pronoun"
+      ],
+      "sentenceRef": "L01-U06.s3"
     },
     {
       "id": "L01-U06.processing",
@@ -539,6 +616,23 @@
       ]
     },
     {
+      "id": "L01-U06.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に聞き直し、片方だけが助けるのか、両方が助け合うのかを、順序が分かるように答えます。",
+      "answer": "互いに助け合います。一文目で私たちが相手側を、二文目で相手側が私たちを助けると説明します。　We help them. They help us.",
+      "reason": "文頭の We と They が行動する側。them と us はそれぞれ助けられる側を指します。",
+      "objectiveRefs": [
+        "L01-U06.goal.listening"
+      ],
+      "targets": [
+        "L01-U06.reference",
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.sound.pronoun"
+      ],
+      "sentenceRef": "L01-U06.s5"
+    },
+    {
       "id": "L01-U06.transfer",
       "stage": "transfer",
       "prompt": "防災訓練で、自分の班が一つのチームを支援し、別の班はそのチームにカードを渡すと説明します。",
@@ -557,6 +651,25 @@
         "L01-U06.reference",
         "L01-U06.sound.pronoun"
       ]
+    },
+    {
+      "id": "L01-U06.hear.transfer",
+      "stage": "transfer",
+      "prompt": "大会の案内係に二組の担当が伝えられます。一つのチームに対し、私たちの仕事と相手側の仕事は何ですか。",
+      "answer": "私たちはそのチームを手伝い、相手側はそのチームに一覧を見せます。　We help the team. They show the team a list.",
+      "reason": "最初は We help、次は They show。二度の the team はどちらも話題の同じチームです。",
+      "objectiveRefs": [
+        "L01-U06.goal.listening"
+      ],
+      "targets": [
+        "L01-U06.reference",
+        "L01-U06.we.group",
+        "L01-U06.the.identified",
+        "L01-U06.team.group",
+        "L01-U06.they.other",
+        "L01-U06.sound.pronoun"
+      ],
+      "sentenceRef": "L01-U06.listeningExtension"
     }
   ],
   "columns": [

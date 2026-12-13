@@ -1,0 +1,56 @@
+{
+  "id": "hear-L01-U11",
+  "schemaVersion": 1,
+  "entityId": "L01-U11",
+  "contentHash": "eac18056868c3b6aa8a8100077c75ab3029704076475ef7d2e66c781bed39bc2",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThere",
+      "locator": "Grammar explanation, Affirmative",
+      "check": "前版（codex-daily）での出典照合を継承。存在文の単複と口語で列挙するときの例外を確認した。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "前版（codex-daily）での出典照合を継承。通常の主語位置を埋める there の説明がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance",
+      "check": "前版（codex-daily）での出典照合を継承。場所の副詞の一覧に here と there がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。there 40、some 53、chair 1060、room 254。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。聞いて身近な物の基本的表現を理解する目標を、備品の種類と数で実現。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。中学校の There ＋ be 動詞の型を、単複の異なる名詞で扱う。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "原稿にない some の聞き分けを求める説明があり、筆記が転移に近かった。",
+      "resolution": "三脚と一台を区別する説明に変更。筆記もペンと鍵に切り替えた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。a chair と some chairs に応じて is と are を切り替え、場所を加える文でも一致を保つ。 追加文の確認。複数の two chairs と some books をどちらも There are で導入。部屋と棚にそれぞれ in と on を用いている。",
+  "translation": "前版（codex-daily）の確認。some の具体的な数を補わず、three に置いたときだけ三脚と訳す。存在文の there を指示語と混同していない。 追加訳の確認。数詞の二脚に対し some は何冊かとし、物に応じた日本語の数え方が適切。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の 6ed9d1d40c3e2ad035a4635aada151a2b94e53e022330e0f4ba290e798fb376f と一致。 室内の備品を聞き分ける課題と、数や種類が異なる品物を二文で報告する筆記がある。 場所を添えた存在文を二度使い、具体数の有無を聞き取らせる。追加の数量規則は要らない。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「There are two chairs in the room. There are some books on the shelf.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。読解と聴解では二部屋の情報を整理し、発話では個数の追質問を別に扱う。 追加三活動の評価。some の個数は不明、a chair は一脚の紹介で室内の総数とは限らないと確認した上で、二脚の椅子と数不明の本を置き場所と結び付ける。答えは各音声で得られる。"
+}

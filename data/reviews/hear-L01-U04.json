@@ -1,0 +1,46 @@
+{
+  "id": "hear-L01-U04",
+  "schemaVersion": 1,
+  "entityId": "L01-U04",
+  "contentHash": "b0e9acd23e395c224b71f7f961ebcbe238f47cd8501abf9b2b41ce871ae9adbd",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-advanced",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDouble",
+      "locator": "冒頭の二重目的語表と to/for の対照表",
+      "check": "前版（codex-daily）での出典照合を継承。間接目的語を置く型、物を先にする型、to に対応する三動詞、for の別例を本文で確認した。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版（codex-daily）での出典照合を継承。SFI Rank を照合。give 77、show 110、send 323、card 781。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。物を渡す相手、見せる相手に注目した説明を身近な事物の発話と比較した。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版（codex-daily）での出典照合を継承。対照表の間接目的語＋名詞に対応。代名詞の型はこの課題の範囲外。 今回は出典の変更なく、聴解追加による主張の拡張なし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "復唱の語は key だったが、強勢の説明は別例の card だった。",
+      "resolution": "原稿の key に合わせた修正を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版（codex-daily）の確認。show・send・give の後に人名と物の名詞句が続き、to を使う別形と区別できている。 追加文の確認。send Sam a book と show Sam a card はいずれも人を先に置き、送る物と提示物を異なる動詞で表す。",
+  "translation": "前版（codex-daily）の確認。カードの提示と鍵の引渡しを区別。送信を受領済みと訳していない。 追加訳の確認。二文ともサムを「に」で受け、送付と提示を訳し分けている。到着や譲渡までは含めない。",
+  "scope": "旧版の確認者は codex-daily。今回、追加の音声例文一件と聴解三活動を取り除いた教材の指紋が旧承認の b1d184a12ee5b943a8be8ad5f21ae7f0a963b2af9436b150a0828b57a7aba1db と一致。 二重目的語のうち物が名詞句の場合を、相手を替える書く練習で確認する。 展示受付に変えても動詞＋人＋物を反復し、固有名・物品名の聞き取りに絞れる。",
+  "audio": "今回の想起と再訪は別の既存原稿を参照し、転移用には「I send Sam a book. I show Sam a card.」を追加。三課題の原稿・TTS識別情報（meSpeak 2.0.2 en-us、米語）を照合。WAVは利用制約により実聴なし。",
+  "assessment": "前版（codex-daily）の評価。試験では給付・提示の順や相手を変え、視覚情報に依存しない聞き取り材料を求めている。 追加三活動の評価。想起の鍵は提示だけ、再訪のカードはジョー宛てに発送、転移はサムに本を送ってカードを提示。どの答えも受け手と扱いの組が正確。"
+}
