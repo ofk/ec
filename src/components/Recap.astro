@@ -94,5 +94,5 @@ const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
     ? "課程一覧へ"
     : group
       ? group.name + "のまとめと段階試験へ"
-      : "振り返りへ"}
+      : (end ? "最終章" : at) + " の振り返りへ"}
 </a>
