@@ -699,3 +699,53 @@ if (routes.includes("units/L08-U12/index.html")) {
     }
   });
 }
+test("course group feedback links only assessed weak skills and clears on retry", async ({
+  page,
+}) => {
+  const data = await result(page, "written");
+  data.items[0].earned = 3;
+  await submit(page, data);
+  const link = page.locator("#skill-links a:visible");
+  await expect(link).toHaveCount(1);
+  await expect(link).toHaveText("読解の練習に戻る");
+  const href = await link.getAttribute("href");
+  await page.locator("#retry").click();
+  await expect(page.locator("#skill-links")).toBeHidden();
+  const retry = await result(page, "written");
+  retry.items[0].earned = 3;
+  await submit(page, retry);
+  await link.click();
+  await expect(page).toHaveURL(href!);
+  await expect(page.locator("[data-block]:target")).toBeInViewport();
+});
+if (editionLevels > 0)
+  test("course group examiner feedback opens practice inside the right level", async ({ page }) => {
+    const level = "L0" + (editionLevels - 1);
+    const sheet = JSON.parse(
+      readFileSync("generated/finals-" + outputKey + "/final-" + level + "/marks.json", "utf8"),
+    );
+    await page.goto("/progress/");
+    await page.locator("#record-final summary").click();
+    await page.fill(
+      "#exam-sheet",
+      JSON.stringify({
+        ...sheet,
+        reading: [5, 5, 5, 5, 5],
+        listening: [5, 5, 0, 0, 0],
+        writing: [5, 5, 5, 5, 5],
+        speaking: [5, 5, 5, 5, 5],
+      }),
+    );
+    await page.click("#check-sheet");
+    await page.click("#save-sheet");
+    await page
+      .locator("#result-" + level)
+      .getByRole("link", { name: /聴解の練習/ })
+      .click();
+    await expect(page.locator("#practice-" + level)).toBeInViewport();
+    await page
+      .locator('[data-chapter="' + level + '-U01"]')
+      .getByText("聞く", { exact: true })
+      .click();
+    await expect(page.locator(":target audio")).toBeVisible();
+  });

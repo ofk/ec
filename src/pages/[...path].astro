@@ -177,7 +177,9 @@ const position = lessons.findIndex((l) => l.id === unit);
       </p>
     </>
   )}
-  {plan && lesson && prompt && <Exam plan={plan} prompt={prompt} />}
+  {plan && lesson && prompt && (
+    <Exam plan={plan} prompt={prompt} lesson={lesson} />
+  )}
   {lesson && plan && !prompt && !word && (
     <>
       <Unit

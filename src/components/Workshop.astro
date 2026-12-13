@@ -1,4 +1,5 @@
 ---
+import { skillLabels as labels } from "../lib/practice.ts";
 import { skills } from "../../schemas/model.ts";
 import type { Workshop } from "../../schemas/workshop.ts";
 import { readCourse } from "../../tools/site.ts";
@@ -11,12 +12,7 @@ const { workshop: w, index } = Astro.props;
 const group = groupOf(w.id);
 const home = "/groups/" + group.key + "/";
 const c = w.cases[index];
-const labels = {
-  reading: "読解",
-  listening: "聴解",
-  writing: "作文",
-  speaking: "発話",
-};
+
 const { lessons } = readCourse();
 ---
 

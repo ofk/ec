@@ -25,6 +25,7 @@ import {
   type Session,
   type Attempt,
 } from "./progress.ts";
+import { skillLabels } from "./practice.ts";
 import { grade, type Sitting } from "./level-score.ts";
 const catalogs = import.meta.glob<Catalog>("../../generated/progress-catalog.json", {
   eager: true,
@@ -258,6 +259,7 @@ function drawLevels() {
     add(section, "h3", level.id + "　" + level.cefr);
     add(section, "p", label(level));
     if (level.complete) add(section, "p", level.hints + "（参考）");
+    const group = groups.find((g) => g.levels.includes(level.id));
     level.attempts.forEach((a, i) => {
       const p = add(
         section,
@@ -278,6 +280,16 @@ function drawLevels() {
               "/25）"
             : ""),
       );
+      if (!a.pass && group) {
+        const low = Math.min(...a.parts.map((part) => part.score));
+        const names = a.parts
+          .filter((part) => part.score === low)
+          .map((part) => skillLabels[part.skill]);
+        const link = document.createElement("a");
+        link.textContent = level.id + " で" + names.join("・") + "の練習を選ぶ";
+        link.href = "/groups/" + group.key + "/#practice-" + level.id;
+        p.append("　", link, "　");
+      }
       const cancel = add(p, "button", "記録を取り消す");
       cancel.onclick = () => {
         if (
@@ -289,7 +301,6 @@ function drawLevels() {
           draw();
       };
     });
-    const group = groups.find((g) => g.levels.includes(level.id));
     if (group) {
       const back = document.createElement("a");
       back.textContent = group.name + "のまとめで修了状況を確認";
@@ -603,6 +614,7 @@ if (exam) {
     pending = undefined;
     find("save").hidden = true;
     find("score").textContent = "";
+    find("skill-links").hidden = true;
   }
   function begin() {
     clear();
@@ -665,6 +677,9 @@ if (exam) {
       back.href = "/units/" + rule.unit + "/" + (passed ? "#review" : "");
       back.textContent = passed ? "章に戻る・コラムを読む" : "章を復習する";
       find("score").append(" ", back);
+      const { weak } = summarize(pending, rule);
+      for (const link of all("[data-weak]")) link.hidden = !weak.includes(link.dataset.weak!);
+      find("skill-links").hidden = !weak.length;
       find("save").hidden = true;
       pending = undefined;
     }

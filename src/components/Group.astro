@@ -1,4 +1,5 @@
 ---
+import { practiceLinks } from "../lib/practice.ts";
 import { readCourse } from "../../tools/site.ts";
 import { reviewSets } from "../../tools/spiral.ts";
 import type { Group } from "../lib/groups.ts";
@@ -17,12 +18,6 @@ const questions = course.recaps
   .filter((b) => g.levels.includes(b.id.slice(0, 3)))
   .flatMap((b) => b.entries).length;
 const end = sets.get(g.id);
-const stages = [
-  ["processing", "読む"],
-  ["listening", "聞く"],
-  ["writing", "書く"],
-  ["speaking", "話す"],
-];
 ---
 
 <a href="/course/">← 課程一覧</a>
@@ -63,6 +58,7 @@ const stages = [
     </p>
     <details>
       <summary>12章の合格状況と技能別練習</summary>
+      <p id={"practice-" + level}>{level} で練習する技能を選んでください。</p>
       {lessons
         .filter((l) => l.id.startsWith(level))
         .map((l) => (
@@ -74,17 +70,11 @@ const stages = [
               　<span data-status={l.id}>未合格</span>
             </p>
             <nav aria-label={l.id + " の復習"}>
-              {stages.map(([stage, label]) => (
-                <a
-                  href={
-                    "/units/" +
-                    l.id +
-                    "/#" +
-                    l.activities.find((a) => a.stage === stage)!.id
-                  }
-                >
-                  {label}
-                </a>
+              {practiceLinks(
+                course.plans.find((p) => p.id === l.id)!,
+                l,
+              ).map((link) => (
+                <a href={link.href}>{link.label}</a>
               ))}
               {sets.has(l.id) && (
                 <a href={"/recap/" + l.id + "/"}>

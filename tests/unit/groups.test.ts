@@ -2,7 +2,8 @@ import { expect, test } from "vitest";
 import { readFileSync } from "node:fs";
 import { attainment, empty, ruleOf, type Catalog } from "../../src/lib/progress.ts";
 import { availableGroups, cardScope } from "../../src/lib/groups.ts";
-import { plan } from "../../schemas/model.ts";
+import { practiceLinks } from "../../src/lib/practice.ts";
+import { lesson, plan } from "../../schemas/model.ts";
 import { expectedUnits } from "../../tools/validate.ts";
 import { finalExam } from "../../schemas/final.ts";
 import { identity } from "../../tools/finals.ts";
@@ -81,4 +82,20 @@ test("each group selects precisely its own cards and requires complete delivery"
       (g) => g.key,
     ),
   ).toEqual(["school", "b2", "c1"]);
+});
+test("all 480 exam objectives return to exercises of the same skill", () => {
+  let total = 0;
+  for (const unit of expectedUnits) {
+    const l = lesson.parse(JSON.parse(readFileSync("data/lessons/" + unit + ".json", "utf8")));
+    const p = plan.parse(read("units/" + unit));
+    const links = practiceLinks(p, l);
+    expect(new Set(links.map((link) => link.skill)).size).toBe(4);
+    for (const link of links) {
+      const activity = l.activities.find((a) => link.href === "/units/" + unit + "/#" + a.id)!;
+      expect(activity.objectiveRefs).toContain(link.objectiveRef);
+      expect(activity.stage).toBe(link.skill === "reading" ? "processing" : link.skill);
+      total++;
+    }
+  }
+  expect(total).toBe(480);
 });
