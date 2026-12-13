@@ -17,11 +17,14 @@ type Course = Pick<BuildSettings, "profile" | "edition"> & {
   sources: ReturnType<typeof citationOf>[];
   school: { primary: number; junior: number; assessed: number };
 };
+let buildCourse: Course | undefined;
 export function readCourse() {
   const { profile, edition } = settingsFromEnv();
+  if (buildCourse?.profile === profile && buildCourse.edition === edition) return buildCourse;
   const course: Course = JSON.parse(readFileSync("generated/course.json", "utf8"));
   if (course.profile !== profile || course.edition !== edition)
     throw Error("compile this profile before rendering");
+  buildCourse = course;
   return course;
 }
 export function routes(course: Course) {

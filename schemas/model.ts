@@ -146,6 +146,7 @@ const sentence = z.strictObject({
 });
 const construction = z.strictObject({
   id,
+  lexicalRefs: refs.optional(),
   form: text,
   meaning: text,
   conditions: text,

@@ -16,6 +16,10 @@ const confidence = {
   pedagogical_analogy: "学習用の比喩",
 };
 const { lesson: l, plan: p } = Astro.props;
+const contexts = l.constructions.filter((g) => g.lexicalRefs);
+const contextual = new Set(contexts.flatMap((g) => g.lexicalRefs!));
+const core = l.words.filter((w) => !contextual.has(w.id));
+const firstRetrieval = l.activities.find((a) => a.stage === "retrieval");
 const labels = {
   diagnosis: "初見の診断",
   explanation: "仕組み",
@@ -51,7 +55,7 @@ const labels = {
   </p>
   {l.activities.map((a, i) => (
     <section data-block={a.id} id={a.id}>
-      {(i === 0 || a.stage === "retrieval") && (
+      {(i === 0 || a === firstRetrieval) && (
         <p class="eyebrow">
           {i === 0 ? "01　理解する" : "02　使ってみる"}　約10分
         </p>
@@ -59,7 +63,7 @@ const labels = {
       <h2>{labels[a.stage]}</h2>
       {a.stage === "explanation" && (
         <>
-          {l.words.map((w) => (
+          {core.map((w) => (
             <div class="panel">
               <a lang="en" href={"/words/" + w.id + "/"}>
                 {w.lemma}
@@ -81,17 +85,19 @@ const labels = {
               {h.rule} {h.contrast}
             </p>
           ))}
-          {l.constructions.map((g) => (
-            <div class="callout">
-              <strong>{g.form}</strong>
-              <p>
-                {g.meaning} {g.conditions}
-              </p>
-              {g.contrast}
-            </div>
-          ))}
+          {l.constructions
+            .filter((g) => !g.lexicalRefs)
+            .map((g) => (
+              <div class="callout">
+                <strong>{g.form}</strong>
+                <p>
+                  {g.meaning} {g.conditions}
+                </p>
+                {g.contrast}
+              </div>
+            ))}
           {l.sentences
-            .filter((s) => l.words.some((w) => w.exampleRef === s.id))
+            .filter((s) => core.some((w) => w.exampleRef === s.id))
             .map((s) => (
               <div class="example">
                 <b lang="en">{s.en}</b>
@@ -133,6 +139,53 @@ const labels = {
           <p>{a.reason}</p>
         </details>
       )}
+      {a.stage === "explanation" &&
+        contexts.map((g, index) => {
+          const example = l.sentences.find((s) => s.id === g.exampleRef)!;
+          const words = l.words.filter((w) => g.lexicalRefs!.includes(w.id));
+          return (
+            <section id={g.id} class="panel">
+              <p class="eyebrow">
+                場面で覚える　{index + 1} / {contexts.length}
+              </p>
+              <h3 lang="en">{example.en}</h3>
+              <audio
+                controls
+                preload="none"
+                aria-label={example.en}
+                src={"/audio/" + example.audio.id + ".wav"}
+              ></audio>
+              <p>{example.ja}</p>
+              {words.map((w) => (
+                <div>
+                  <p>
+                    <a lang="en" href={"/words/" + w.id + "/"}>
+                      {w.lemma}
+                    </a>
+                    　{w.ipa}　{w.pos}　{w.meaning}
+                  </p>
+                  <audio
+                    controls
+                    preload="none"
+                    aria-label={w.lemma}
+                    src={"/audio/" + w.audio.id + ".wav"}
+                  ></audio>
+                </div>
+              ))}
+              <p class="callout">{example.analysis}</p>
+              <details>
+                <summary>語注と別の例</summary>
+                <p>
+                  {example.tokens
+                    .filter((t) => t.gloss)
+                    .map((t) => t.surface + " " + t.gloss)
+                    .join(" ／ ")}
+                </p>
+                <p>{g.contrast}</p>
+              </details>
+            </section>
+          );
+        })}
     </section>
   ))}
   <h2 id="review" tabindex="-1">

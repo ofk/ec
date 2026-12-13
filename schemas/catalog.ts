@@ -84,3 +84,12 @@ export const sequence = z.strictObject({
 export type Sequence = z.infer<typeof sequence>;
 export type School = z.infer<typeof school>;
 export type Lexicon = z.infer<typeof lexicon>;
+export const schoolVocabulary = z.strictObject({
+  ...base,
+  sourceRef: id,
+  attribution: text,
+  units: z
+    .array(z.strictObject({ unitRef: unitId, lemmas: distinct(z.string().regex(/^[A-Za-z]+$/)) }))
+    .length(48),
+});
+export type SchoolVocabulary = z.infer<typeof schoolVocabulary>;

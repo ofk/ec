@@ -217,16 +217,18 @@ const position = lessons.findIndex((l) => l.id === unit);
     <>
       <h1>{title}</h1>
       {lessons.flatMap((l) =>
-        l.constructions.map((g) => (
-          <section class="panel">
-            <h2>{g.form}</h2>
-            <p>
-              {g.meaning} {g.conditions}
-            </p>
-            <p>{g.contrast}</p>
-            <a href={"/units/" + l.id + "/"}>例と練習へ</a>
-          </section>
-        )),
+        l.constructions
+          .filter((g) => !g.lexicalRefs)
+          .map((g) => (
+            <section class="panel">
+              <h2>{g.form}</h2>
+              <p>
+                {g.meaning} {g.conditions}
+              </p>
+              <p>{g.contrast}</p>
+              <a href={"/units/" + l.id + "/"}>例と練習へ</a>
+            </section>
+          )),
       )}
     </>
   )}
