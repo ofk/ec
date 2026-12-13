@@ -579,3 +579,29 @@ if (edition === "school") {
     await expect(page.locator("[data-required] details[open]")).toHaveCount(0);
   });
 }
+if (edition !== "school") {
+  test("upper course mobile repair opens the earlier explanation and returns for a fresh task", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    await page.goto("/units/L05-U01/#review");
+    await expect(page.locator("#review")).toBeInViewport();
+    await page.getByRole("link", { name: "L04-U08 の解説を復習" }).click();
+    await expect(page.locator("#L04-U08-explanation")).toBeInViewport();
+    await page.goBack();
+    await page.getByRole("link", { name: "別の場面で試す" }).click();
+    await expect(page.locator("#L05-U01-transfer")).toBeInViewport();
+    const col = page.locator('[id="L05-U01.column.1"]');
+    await expect(col.locator("[data-lock]")).toBeVisible();
+    page.once("dialog", (d) => d.accept());
+    await page.click("#skip");
+    await col.locator("summary").click();
+    await expect(col.getByText("根拠と限界")).toBeVisible();
+    await page.reload();
+    await expect(col.getByText("根拠と限界")).toBeHidden();
+    await expect(page.locator("article")).toHaveJSProperty(
+      "scrollWidth",
+      await page.locator("article").evaluate((el) => el.clientWidth),
+    );
+  });
+}

@@ -97,7 +97,7 @@ export function routes(course: Course) {
     pages.push({ slug: "levels/" + level.id, title: level.id + " の目標", level: level.id });
   const sets = reviewSets(course.recaps);
   for (const [id, entries] of sets) {
-    if (terminalReview(id) || plans.some((p) => p.id === id))
+    if (course.edition === "preview" || terminalReview(id) || plans.some((p) => p.id === id))
       pages.push({
         slug: "recap/" + id,
         title: terminalReview(id)?.title ?? "前の章の語彙を使う",

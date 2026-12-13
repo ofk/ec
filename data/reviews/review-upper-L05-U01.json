@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L05-U01",
+  "schemaVersion": 1,
+  "entityId": "L05-U01",
+  "contentHash": "a55365cbc5e2666253a52629f1daf9c70bc78e6aa4291e4204edc84b0ab67faa",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "unlessEntry",
+      "locator": "Cambridge Dictionary 米国向け unless、冒頭の接続詞定義と米英発音欄",
+      "check": "原ページの直接表示ができなかったため、検索サービスが表示した同辞書項目本文の米英二欄と品詞・難度・定義の計五行から指紋を再現した。両方とも後半に強勢があり、例外条件の説明と一致する。録音は対象外。"
+    },
+    {
+      "sourceRef": "basicTime",
+      "locator": "British Council, Verbs in time clauses and 'if' clauses、Talking about the future と Making hypotheses",
+      "check": "条件節で未来を表す現在時制の説明と unless の例を確認し、書誌の範囲で指紋を再現した。意志を表す will の但し書きがあり、章は条件節の全用法に一般化していない。"
+    },
+    {
+      "sourceRef": "unlessPaper",
+      "locator": "Nadathur & Lassiter、著者公開PDFの§3.1〜3.4、本文12頁の図3・表1、§6.2の式58",
+      "check": "実験1は160人から5人を除いた155人。表1の全54セルで指紋を再現し、no 条件の点の比率0と0.4での四組の人数と肯定率を照合した。例外なしの発言を避ける理由という説明は著者の理論案として明示されている。"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "Essentials of Linguistics 第2版ウェブ本文、§3.3の歯茎、§3.6の英語子音表、§3.11 The phonetics of stressed syllables",
+      "check": "英語の [l] の調音位置と主強勢記号、音節の目立ちに音の大きさ・長さ・高さが関わるという記述を確認した。書籍のPDFは取得できず、既存のPDF指紋を再測定したものではない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV の Lemma と SFI Rank",
+      "check": "unless の1005位、stem の2202位、pose の2207位、alcohol の2214位など全10見出しの掲載順位を照合した。個別の語義の順位は主張していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "禁止命令の Do に疑問の訳、Keep に保管、meeting に落ち合うという不整合があり、原因・危険・出来事の後を示す前置詞などにも別用法の語注が残っていた。",
+      "resolution": "否定命令と状態維持、会議の名詞用法、stem from と risk to、出来事の後を表す after の注を更新した版を照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "章をまたぐ雨の日の復習例が語彙の用例と一致し、語域の説明にも復習内容が露出していた。",
+      "resolution": "本編の用例を再起動の場面に統一し、語域の説明を必要条件に変更した。雨の日の英文は復習のみに残る。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Do not に続く禁止の例と、冒頭に unless が来る予定の例で条件と主節が分離できる。補助語の stem from と pose は原因と結果、adjust と reverse は程度と方向を区別しており、役割を保って別の場面へ移している。",
+  "translation": "両班の合意と意思決定時点、10分未満とちょうど10分、題名と本文の扱いが一貫する。否定命令の Do、状態を保つ Keep、会議の meeting を改訂後の語注で再確認した。",
+  "scope": "固定配当の重点語と9つの補助語を照合した。再起動の必要条件と、満たした場合に残る判断を分けており、条件を逆に読んだ場合は既習の L04-U08 で検討し直して転移課題に戻れる。",
+  "audio": "語の強勢、音節数、例文・聴解四本・復習原稿の音声割り当てを確認した。unless と less の聞き分けを前後の語で点検できる。合成音の実聴や実際の強勢位置の測定はしていない。",
+  "assessment": "写真配布、荷物の表示、署名付き申込用紙、展示物への接触という各技能の場面は練習の再起動や地図印刷、校正と異なる。例外で禁止が適用されない場合にも行動を強制しないという採点上の要点を確認した。"
+}

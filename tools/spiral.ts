@@ -65,6 +65,7 @@ export function checkSpiral(
         const key = form.toLowerCase();
         if ((known.get(key) ?? "Z") > l.id) known.set(key, l.id);
       }
+    for (const w of l.words) if (l.id >= "L05-U01") texts.add(phrase(w.pattern.split("　")[0]));
     for (const s of l.sentences) texts.add(phrase(s.en));
     for (const a of l.activities) texts.add(phrase(a.answer));
   }

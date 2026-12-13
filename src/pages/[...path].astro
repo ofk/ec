@@ -4,6 +4,7 @@ import Recap from "../components/Recap.astro";
 import Unit from "../components/Unit.astro";
 import Exam from "../components/Exam.astro";
 import History from "../components/History.astro";
+import { reviewSets, terminalReview } from "../../tools/spiral.ts";
 import { routes, readCourse } from "../../tools/site.ts";
 export function getStaticPaths() {
   return routes(readCourse());
@@ -89,6 +90,20 @@ const position = lessons.findIndex((l) => l.id === unit);
         を軸にした内部の学習目標です。学校の履修範囲、英検の受験目安、実際の資格は別々に扱います。英検5・4級は公式の
         CEFR 算出範囲外です。
       </p>
+      {slug === "course" &&
+        edition === "preview" &&
+        [...reviewSets(readCourse().recaps).keys()]
+          .filter(
+            (at) =>
+              !plans.some((p) => p.id === (terminalReview(at)?.last ?? at)),
+          )
+          .map((at) => (
+            <p>
+              <a href={"/recap/" + at + "/"}>
+                {at} に配当した復習（章は制作中）
+              </a>
+            </p>
+          ))}
       {(levelPlan ? [levelPlan] : outline.levels).map((l) => (
         <section class="panel">
           <h2>

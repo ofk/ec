@@ -1,0 +1,1495 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "unlessEntry",
+    "basicTime",
+    "unlessPaper",
+    "linguistics2",
+    "ngsl"
+  ],
+  "introduction": "更新作業を引き継ぎます。画面には「完了」と出ましたが、何が完了したのでしょう。長い注意書きの中で、まず操作と禁止を探し、次に例外の範囲を確かめます。迷ったら、行動を決められなかった語に印を付けてください。",
+  "summary": "例外に当たらない場合の行動を先に言い、当たる場合はほかにどんな指示が要るか質問できましたか。明日は別の案内を音で聞いて、条件が始まる場所で一度止め、続きを聞かずに決めてしまったことがないか振り返りましょう。",
+  "words": [
+    {
+      "id": "L05-U01.focus.unless",
+      "lemma": "unless",
+      "pos": "接続詞",
+      "forms": [
+        "unless"
+      ],
+      "ipa": "/ənˈlɛs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U01-term-unless",
+        "rightsRef": "formant",
+        "sha256": "b0822da180894940a1689853e644b0577cafcc60dcdd528a4ed752209adae2c6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜でない限り、〜の場合を除いて",
+      "register": "会話にも書面にも使う接続詞です。操作が許されるための必要条件を表せます。条件を満たせば必ず操作するという指示にはなりません。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1005。語義別の順位ではありません。",
+      "pattern": "Do not restart the computer unless the backup is complete.　バックアップが完了していない限り、コンピューターを再起動しないでください。",
+      "exampleRef": "L05-U01.worked"
+    },
+    {
+      "id": "L05-U01.scene.stem",
+      "lemma": "stem",
+      "pos": "動詞",
+      "forms": [
+        "stem",
+        "stems"
+      ],
+      "ipa": "/stɛm/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U01-term-stem",
+        "rightsRef": "formant",
+        "sha256": "8dacb9668d3def7fd294654de541aac1db14318436c2d903ad23cf365ad58ad9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "生じる",
+      "register": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "selection": "NGSL 1.2 見出し順位 2202。語義別の順位ではありません。",
+      "pattern": "The noise stems from the fan and poses no danger.　その音は送風機から出ていて、危険はありません。",
+      "exampleRef": "L05-U01.usage.stem.example"
+    },
+    {
+      "id": "L05-U01.scene.pose",
+      "lemma": "pose",
+      "pos": "動詞",
+      "forms": [
+        "pose",
+        "poses"
+      ],
+      "ipa": "/poʊz/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U01-term-pose",
+        "rightsRef": "formant",
+        "sha256": "a3be35e108bafd8f2fe19bfe1d281c996e2c25367108414e4607a8b7ebec092a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "問題などをもたらす",
+      "register": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "selection": "NGSL 1.2 見出し順位 2207。語義別の順位ではありません。",
+      "pattern": "The noise stems from the fan and poses no danger.　その音は送風機から出ていて、危険はありません。",
+      "exampleRef": "L05-U01.usage.stem.example"
+    },
+    {
+      "id": "L05-U01.scene.adjust",
+      "lemma": "adjust",
+      "pos": "動詞",
+      "forms": [
+        "adjust",
+        "adjusted"
+      ],
+      "ipa": "/əˈdʒʌst/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U01-term-adjust",
+        "rightsRef": "formant",
+        "sha256": "2c60c3766e62c009763908bddbf128c809da4d4925a2be3afa1209657f78d7a4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "調節する",
+      "register": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "selection": "NGSL 1.2 見出し順位 2208。語義別の順位ではありません。",
+      "pattern": "We reversed the order and adjusted the start times.　順番を逆にして開始時刻を調整しました。",
+      "exampleRef": "L05-U01.usage.adjust.example"
+    },
+    {
+      "id": "L05-U01.scene.reverse",
+      "lemma": "reverse",
+      "pos": "動詞",
+      "forms": [
+        "reverse",
+        "reversed",
+        "reversing"
+      ],
+      "ipa": "/rɪˈvɝs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U01-term-reverse",
+        "rightsRef": "formant",
+        "sha256": "e5c4621170b33b8f5838fe9c2a900563193483cce78770a9a86f3b11bed20bc9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "逆にする",
+      "register": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "selection": "NGSL 1.2 見出し順位 2203。語義別の順位ではありません。",
+      "pattern": "We reversed the order and adjusted the start times.　順番を逆にして開始時刻を調整しました。",
+      "exampleRef": "L05-U01.usage.adjust.example"
+    },
+    {
+      "id": "L05-U01.scene.awful",
+      "lemma": "awful",
+      "pos": "形容詞",
+      "forms": [
+        "awful"
+      ],
+      "ipa": "/ˈɔfəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U01-term-awful",
+        "rightsRef": "formant",
+        "sha256": "4d3096652f90d90008a8577fd395933da0c6799685bd9061be145ca0b08e767f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ひどい",
+      "register": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "selection": "NGSL 1.2 見出し順位 2206。語義別の順位ではありません。",
+      "pattern": "This drink tastes awful even without alcohol.　この飲み物はアルコール抜きでもひどい味です。",
+      "exampleRef": "L05-U01.usage.awful.example"
+    },
+    {
+      "id": "L05-U01.scene.alcohol",
+      "lemma": "alcohol",
+      "pos": "名詞",
+      "forms": [
+        "alcohol"
+      ],
+      "ipa": "/ˈælkəhɔl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U01-term-alcohol",
+        "rightsRef": "formant",
+        "sha256": "1c316c62dba7a212c2cf79afab18e0be49b7fe5c346801ee7757a33460874364",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "アルコール",
+      "register": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "selection": "NGSL 1.2 見出し順位 2214。語義別の順位ではありません。",
+      "pattern": "This drink tastes awful even without alcohol.　この飲み物はアルコール抜きでもひどい味です。",
+      "exampleRef": "L05-U01.usage.awful.example"
+    },
+    {
+      "id": "L05-U01.scene.agricultural",
+      "lemma": "agricultural",
+      "pos": "形容詞",
+      "forms": [
+        "agricultural"
+      ],
+      "ipa": "/ˌæɡrɪˈkʌltʃərəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L05-U01-term-agricultural",
+        "rightsRef": "formant",
+        "sha256": "fceafbd1ac17f6d3f16cb89cd9a1d3d5ee175f4162c784663c0c335ecb9958b4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "農業の",
+      "register": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "selection": "NGSL 1.2 見出し順位 2212。語義別の順位ではありません。",
+      "pattern": "Our main competitor makes agricultural equipment nowadays.　主な競合相手は今では農業用の機器を製造しています。",
+      "exampleRef": "L05-U01.usage.agricultural.example"
+    },
+    {
+      "id": "L05-U01.scene.competitor",
+      "lemma": "competitor",
+      "pos": "名詞",
+      "forms": [
+        "competitor",
+        "competitors"
+      ],
+      "ipa": "/kəmˈpɛtɪtɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U01-term-competitor",
+        "rightsRef": "formant",
+        "sha256": "9f72353c1b182bd5ecd76600baf48eda7a6100cd5856e4a27127fc7935e77b4d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "競合相手",
+      "register": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "selection": "NGSL 1.2 見出し順位 2213。語義別の順位ではありません。",
+      "pattern": "Our main competitor makes agricultural equipment nowadays.　主な競合相手は今では農業用の機器を製造しています。",
+      "exampleRef": "L05-U01.usage.agricultural.example"
+    },
+    {
+      "id": "L05-U01.scene.nowadays",
+      "lemma": "nowadays",
+      "pos": "副詞",
+      "forms": [
+        "nowadays"
+      ],
+      "ipa": "/ˈnaʊədeɪz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U01-term-nowadays",
+        "rightsRef": "formant",
+        "sha256": "0676376a242e46927ed592463065c5a8c21d92c0e705e27293d2be700c2f6550",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "最近では",
+      "register": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "selection": "NGSL 1.2 見出し順位 2210。語義別の順位ではありません。",
+      "pattern": "Our main competitor makes agricultural equipment nowadays.　主な競合相手は今では農業用の機器を製造しています。",
+      "exampleRef": "L05-U01.usage.agricultural.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U01.condition",
+      "form": "Do not ＋ 動詞の原形 ＋ unless ＋ 主語 ＋ 動詞",
+      "meaning": "主節は「〜してはいけない」という指示です。unless に続く節が、その指示を適用する範囲からいったん外しておく場合を示します。",
+      "conditions": "まず unless の前までを読み、してはいけない操作を一つ挙げます。次に後ろの条件を肯定のまま抜き出し、当てはまらない場合にその禁止を適用します。未来の出来事でも、ここでは条件節に現在形を使います。",
+      "contrast": "Do not start unless Jo is here. はジョーがいない間の開始を禁じます。Start when Jo is here. はジョーがいる時に始める指示です。前の文だけから開始の義務は出てきません。",
+      "exampleRef": "L05-U01.worked"
+    },
+    {
+      "id": "L05-U01.usage.stem",
+      "lexicalRefs": [
+        "L05-U01.scene.stem",
+        "L05-U01.scene.pose"
+      ],
+      "form": "The delays stem from a staff shortage and pose a risk to the project.",
+      "meaning": "人手不足で遅れが生じ、計画が危うくなっています。",
+      "conditions": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "contrast": "The noise stems from the fan and poses no danger.　その音は送風機から出ていて、危険はありません。",
+      "exampleRef": "L05-U01.usage.stem.example"
+    },
+    {
+      "id": "L05-U01.usage.adjust",
+      "lexicalRefs": [
+        "L05-U01.scene.adjust",
+        "L05-U01.scene.reverse"
+      ],
+      "form": "Adjust the speed before you reverse the direction.",
+      "meaning": "向きを逆にする前に速度を調節してください。",
+      "conditions": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "contrast": "We reversed the order and adjusted the start times.　順番を逆にして開始時刻を調整しました。",
+      "exampleRef": "L05-U01.usage.adjust.example"
+    },
+    {
+      "id": "L05-U01.usage.awful",
+      "lexicalRefs": [
+        "L05-U01.scene.awful",
+        "L05-U01.scene.alcohol"
+      ],
+      "form": "The room smelled awful after I spilled the alcohol.",
+      "meaning": "アルコールをこぼした後、部屋はひどいにおいがしました。",
+      "conditions": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "contrast": "This drink tastes awful even without alcohol.　この飲み物はアルコール抜きでもひどい味です。",
+      "exampleRef": "L05-U01.usage.awful.example"
+    },
+    {
+      "id": "L05-U01.usage.agricultural",
+      "lexicalRefs": [
+        "L05-U01.scene.agricultural",
+        "L05-U01.scene.competitor",
+        "L05-U01.scene.nowadays"
+      ],
+      "form": "Nowadays our competitors sell agricultural tools online.",
+      "meaning": "最近では競合他社は農具をオンラインで売っています。",
+      "conditions": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "contrast": "Our main competitor makes agricultural equipment nowadays.　主な競合相手は今では農業用の機器を製造しています。",
+      "exampleRef": "L05-U01.usage.agricultural.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U01.sound.unless",
+      "rule": "unless は二音節で、後半の /lɛs/ に強勢があります。冒頭の /ə/ は軽く、舌先を上の歯の少し後ろに当てる /l/ から二つ目の母音につなぎます。",
+      "contrast": "聞こえた /lɛs/ だけで量を表す less と決めないでください。前の弱い音節と、後ろで主語と動詞が続くかを手掛かりにします。文全体で一番目立つ語が別にあっても構いません。",
+      "exampleRef": "L05-U01.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U01.worked",
+      "en": "Do not restart the computer unless the backup is complete.",
+      "ja": "バックアップが完了していない限り、コンピューターを再起動しないでください。",
+      "analysis": "禁止される操作は restart the computer です。軽く始まり後半が強い unless の直後で、完了を確かめる対象が the backup だと分かります。完了前の再起動は不可。完了しただけで、今すぐ再起動するようにとは言っていません。",
+      "audio": {
+        "id": "L05-U01-line-0",
+        "rightsRef": "formant",
+        "sha256": "ab31e5d4a99af7677ff0af3f8c4c05e05e1ec23bfd0e58dba913941d583295b4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.condition"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて〜しないでください"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "restart",
+          "gloss": "再起動する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "computer",
+          "gloss": "コンピューター"
+        },
+        {
+          "surface": "unless",
+          "senseRef": "L05-U01.focus.unless"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "backup",
+          "gloss": "バックアップ、保存用の複製"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "complete",
+          "gloss": "完了した"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.listening.1",
+      "en": "Keep the window closed unless the room gets hot.",
+      "ja": "部屋が暑くならない限り、窓を閉めたままにしてください。",
+      "analysis": "後半に強勢のある接続詞の後に、部屋の状態の変化が続きます。",
+      "audio": {
+        "id": "L05-U01-line-1",
+        "rightsRef": "formant",
+        "sha256": "775c6a9e4f59bd8566daeefca9a4232d31249de681606cba50086244a6192b73",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.condition"
+      ],
+      "tokens": [
+        {
+          "surface": "Keep",
+          "gloss": "〜のままに保つ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "window",
+          "gloss": "窓"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉まった"
+        },
+        {
+          "surface": "unless",
+          "gloss": "〜でない限り、〜の場合を除いて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "gets",
+          "gloss": "〜になる"
+        },
+        {
+          "surface": "hot",
+          "gloss": "暑い"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.listening.2",
+      "en": "Do not skip the last exercise unless we have less than ten minutes left.",
+      "ja": "残り時間が10分未満の場合を除き、最後の練習を飛ばさないでください。",
+      "analysis": "最初の unless は条件を導き、次の less は than と一緒に時間の比較を作ります。音が似ていても仕事は別です。",
+      "audio": {
+        "id": "L05-U01-line-2",
+        "rightsRef": "formant",
+        "sha256": "6e195597d28d00b8e6c61a6f0a7607ff05a106e99caf7d4b26807aa078c9d04a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.condition"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて〜しないでください"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "skip",
+          "gloss": "飛ばす"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "exercise",
+          "gloss": "練習"
+        },
+        {
+          "surface": "unless",
+          "gloss": "〜でない限り、〜の場合を除いて"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている。"
+        },
+        {
+          "surface": "less",
+          "gloss": "than と合わせて「〜未満」"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜より。"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十、十個の"
+        },
+        {
+          "surface": "minutes",
+          "gloss": "分"
+        },
+        {
+          "surface": "left",
+          "gloss": "残っている"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.listening.3",
+      "en": "Unless the meeting ends early, I'll send the notes tomorrow.",
+      "ja": "会議が早く終わらない限り、メモは明日送ります。",
+      "analysis": "条件を先に言っても、そこから外れた場合の予定を後で述べる点は同じです。冒頭の Unless の後半を意識して、条件の終わりで短く区切って復唱します。",
+      "audio": {
+        "id": "L05-U01-line-3",
+        "rightsRef": "formant",
+        "sha256": "d5e48a8602ce36cd35cea4521014e3b8921e2ba8dd427abbdd3f5ea78dea9e4f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.condition"
+      ],
+      "tokens": [
+        {
+          "surface": "Unless",
+          "gloss": "〜でない限り、〜の場合を除いて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議"
+        },
+        {
+          "surface": "ends",
+          "gloss": "終わる"
+        },
+        {
+          "surface": "early",
+          "gloss": "早く"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "私は〜するつもりです"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "notes",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "tomorrow",
+          "gloss": "明日"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.listening.4",
+      "en": "Do not play the video unless everyone can hear it. Ask the people in the back row first.",
+      "ja": "全員に音が届く状態になるまでは、動画を再生しないでください。最初に後ろの列の人たちに尋ねてください。",
+      "analysis": "後列に先に聞く指示は、後列だけ聞こえればよいという意味ではありません。条件にある全員のうち一人でも聞こえなければ、再生を控えます。",
+      "audio": {
+        "id": "L05-U01-line-4",
+        "rightsRef": "formant",
+        "sha256": "882272742403632f4c51e42a2dc96fdafe32bbdc741a4129026ba519c99df53c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.condition"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "not と合わせて〜しないでください"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "play",
+          "gloss": "再生する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "video",
+          "gloss": "動画"
+        },
+        {
+          "surface": "unless",
+          "gloss": "〜でない限り、〜の場合を除いて"
+        },
+        {
+          "surface": "everyone",
+          "gloss": "全員"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる。"
+        },
+        {
+          "surface": "hear",
+          "gloss": "聞こえる"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ。"
+        },
+        {
+          "surface": "Ask",
+          "gloss": "尋ねる、求める"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々、複数の人。"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "back",
+          "gloss": "後ろの"
+        },
+        {
+          "surface": "row",
+          "gloss": "列"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初に"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.usage.stem.example",
+      "en": "The delays stem from a staff shortage and pose a risk to the project.",
+      "ja": "人手不足で遅れが生じ、計画が危うくなっています。",
+      "analysis": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "audio": {
+        "id": "L05-U01-line-5",
+        "rightsRef": "formant",
+        "sha256": "46235244f3093df555323f5db8caace2c42383f69f21fe741d57441d1330ff89",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.usage.stem"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delays",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "stem",
+          "senseRef": "L05-U01.scene.stem"
+        },
+        {
+          "surface": "from",
+          "gloss": "stem from で〜から生じる"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "staff",
+          "gloss": "職員"
+        },
+        {
+          "surface": "shortage",
+          "gloss": "不足"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "pose",
+          "senseRef": "L05-U01.scene.pose"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "risk",
+          "gloss": "危険"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に対する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "project",
+          "gloss": "計画"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.usage.adjust.example",
+      "en": "Adjust the speed before you reverse the direction.",
+      "ja": "向きを逆にする前に速度を調節してください。",
+      "analysis": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "audio": {
+        "id": "L05-U01-line-6",
+        "rightsRef": "formant",
+        "sha256": "225895aa48bbc799be9dfdd1748958a1db3924db0b51ac47a41ab90f9c91c478",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.usage.adjust"
+      ],
+      "tokens": [
+        {
+          "surface": "Adjust",
+          "senseRef": "L05-U01.scene.adjust"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "speed",
+          "gloss": "速さ"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "reverse",
+          "senseRef": "L05-U01.scene.reverse"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "direction",
+          "gloss": "向き"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.usage.awful.example",
+      "en": "The room smelled awful after I spilled the alcohol.",
+      "ja": "アルコールをこぼした後、部屋はひどいにおいがしました。",
+      "analysis": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "audio": {
+        "id": "L05-U01-line-7",
+        "rightsRef": "formant",
+        "sha256": "d48626209f4e6060abfccfcd6880cb418fd17d9f5fd1647be3dcc4aab8c7f1ff",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.usage.awful"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "smelled",
+          "gloss": "においがした"
+        },
+        {
+          "surface": "awful",
+          "senseRef": "L05-U01.scene.awful"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "spilled",
+          "gloss": "こぼした"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "alcohol",
+          "senseRef": "L05-U01.scene.alcohol"
+        }
+      ]
+    },
+    {
+      "id": "L05-U01.usage.agricultural.example",
+      "en": "Nowadays our competitors sell agricultural tools online.",
+      "ja": "最近では競合他社は農具をオンラインで売っています。",
+      "analysis": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "audio": {
+        "id": "L05-U01-line-8",
+        "rightsRef": "formant",
+        "sha256": "b3fb3de2b32ff27de630a4f8ddb1a96f7eee5328f78b4842317e95567ece2f42",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U01.usage.agricultural"
+      ],
+      "tokens": [
+        {
+          "surface": "Nowadays",
+          "senseRef": "L05-U01.scene.nowadays"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "competitors",
+          "senseRef": "L05-U01.scene.competitor"
+        },
+        {
+          "surface": "sell",
+          "gloss": "売る"
+        },
+        {
+          "surface": "agricultural",
+          "senseRef": "L05-U01.scene.agricultural"
+        },
+        {
+          "surface": "tools",
+          "gloss": "道具"
+        },
+        {
+          "surface": "online",
+          "gloss": "オンラインで"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Do not open the box unless Kim is here. キムはまだ来ていません。今、箱を開けますか。",
+      "answer": "開けません。",
+      "reason": "キムがここにいる場合を除き、開けないという指示が有効です。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「複文の精読・処理方略」の手掛かりを探します。",
+      "answer": "Do not ＋ 動詞の原形 ＋ unless ＋ 主語 ＋ 動詞",
+      "reason": "会話にも書面にも使う接続詞です。操作が許されるための必要条件を表せます。条件を満たせば必ず操作するという指示にはなりません。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading",
+        "L05-U01-goal-listening",
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.scene.stem",
+        "L05-U01.scene.pose",
+        "L05-U01.scene.adjust",
+        "L05-U01.scene.reverse",
+        "L05-U01.scene.awful",
+        "L05-U01.scene.alcohol",
+        "L05-U01.scene.agricultural",
+        "L05-U01.scene.competitor",
+        "L05-U01.scene.nowadays",
+        "L05-U01.condition",
+        "L05-U01.usage.stem",
+        "L05-U01.usage.adjust",
+        "L05-U01.usage.awful",
+        "L05-U01.usage.agricultural",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。バックアップが完了していない限り、コンピューターを再起動しないでください。",
+      "answer": "Do not restart the computer unless the backup is complete.",
+      "reason": "禁止される操作は restart the computer です。軽く始まり後半が強い unless の直後で、完了を確かめる対象が the backup だと分かります。完了前の再起動は不可。完了しただけで、今すぐ再起動するようにとは言っていません。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading",
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01-completion",
+      "stage": "completion",
+      "prompt": "「小切手に日付がなければ受け取らないで」を表すように、Do not accept the check ___ it has a date. の空所に if か unless を入れます。",
+      "answer": "unless",
+      "reason": "日付があることを例外にします。if では日付がある時に受け取るなと、条件が逆になります。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading",
+        "L05-U01-goal-writing"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "例外の合図になる語を聞き取り、見本を隠したままその語と後ろの条件を英語で再現します。",
+      "answer": "unless the room gets hot",
+      "reason": "後半に強勢のある接続詞の後に、部屋の状態の変化が続きます。　音声を確認　Keep the window closed unless the room gets hot.　部屋が暑くならない限り、窓を閉めたままにしてください。",
+      "objectiveRefs": [
+        "L05-U01-goal-listening",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ],
+      "sentenceRef": "L05-U01.listening.1"
+    },
+    {
+      "id": "L05-U01.usage.stem.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。人手不足で遅れが生じ、計画が危うくなっています。",
+      "answer": "The delays stem from a staff shortage and pose a risk to the project.",
+      "reason": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.stem",
+        "L05-U01.scene.stem",
+        "L05-U01.scene.pose"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.adjust.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。向きを逆にする前に速度を調節してください。",
+      "answer": "Adjust the speed before you reverse the direction.",
+      "reason": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.adjust",
+        "L05-U01.scene.adjust",
+        "L05-U01.scene.reverse"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.awful.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。アルコールをこぼした後、部屋はひどいにおいがしました。",
+      "answer": "The room smelled awful after I spilled the alcohol.",
+      "reason": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.awful",
+        "L05-U01.scene.awful",
+        "L05-U01.scene.alcohol"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.agricultural.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。最近では競合他社は農具をオンラインで売っています。",
+      "answer": "Nowadays our competitors sell agricultural tools online.",
+      "reason": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.agricultural",
+        "L05-U01.scene.agricultural",
+        "L05-U01.scene.competitor",
+        "L05-U01.scene.nowadays"
+      ]
+    },
+    {
+      "id": "L05-U01-processing",
+      "stage": "processing",
+      "prompt": "Do not print the maps unless both teams agree on the route. The first team wants to use the old road. The second team will decide at noon. 正午に印刷を始める予定を立ててよいですか。根拠と、印刷の前に確かめる点を一つ書きます。",
+      "answer": "正午の印刷を確定するのは早いです。二つ目の班が正午に決めるのは経路です。両班が同じ経路に合意したかを確かめます。",
+      "reason": "unless の後ろの主語は両方の班です。決める時刻と、合意が成立する時刻は同じとは限りません。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01-audio-task-1",
+      "stage": "listening",
+      "prompt": "残り時間がちょうど10分あります。今は何を控えますか。時間の境目も答えます。",
+      "answer": "最後の練習を飛ばすのを控えます。10分ちょうどは10分未満に含まれません。",
+      "reason": "最初の unless は条件を導き、次の less は than と一緒に時間の比較を作ります。音が似ていても仕事は別です。　音声を確認　Do not skip the last exercise unless we have less than ten minutes left.　残り時間が10分未満の場合を除き、最後の練習を飛ばさないでください。",
+      "objectiveRefs": [
+        "L05-U01-goal-listening"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ],
+      "sentenceRef": "L05-U01.listening.2"
+    },
+    {
+      "id": "L05-U01-writing",
+      "stage": "writing",
+      "prompt": "事務担当者に「合計額が一致しない限り支払わないでください。合わなければ私に電話してください」と二文で書きます。最初の文に unless を使います。",
+      "answer": "Do not pay unless the totals match. If they do not match, call me.",
+      "reason": "最初の文は金額が一致する場合を例外にします。次は一致しない場合に連絡を求めるため、if の中に否定を置きます。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition"
+      ]
+    },
+    {
+      "id": "L05-U01-speaking",
+      "stage": "speaking",
+      "prompt": "あなたは録音係です。「発表者が準備できないうちは録音を始めないで」と伝えます。同僚の「準備はできたけど開始時刻は決まったの」に、開始時刻を一緒に確認しようと返します。",
+      "answer": "Do not start recording unless the speaker is ready. Let's check the start time together.",
+      "reason": "発表者の状態と開始時刻を別々に扱います。unless の弱い出だしから後半へ滑らかにつなげ、条件の最後の ready まで言い切りましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。バックアップが完了していない限り、コンピューターを再起動しないでください。",
+      "answer": "Do not restart the computer unless the backup is complete.",
+      "reason": "unless は二音節で、後半の /lɛs/ に強勢があります。冒頭の /ə/ は軽く、舌先を上の歯の少し後ろに当てる /l/ から二つ目の母音につなぎます。",
+      "objectiveRefs": [
+        "L05-U01-goal-listening",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ],
+      "sentenceRef": "L05-U01.worked"
+    },
+    {
+      "id": "L05-U01-audio-task-2",
+      "stage": "revisit",
+      "prompt": "今回は条件がどの位置に出ましたか。早く終われば今夜送ってもらえると約束されたでしょうか。",
+      "answer": "条件は冒頭にありました。早く終わる場合の送信時刻については約束されていません。",
+      "reason": "条件を先に言っても、そこから外れた場合の予定を後で述べる点は同じです。冒頭の Unless の後半を意識して、条件の終わりで短く区切って復唱します。　音声を確認　Unless the meeting ends early, I'll send the notes tomorrow.　会議が早く終わらない限り、メモは明日送ります。",
+      "objectiveRefs": [
+        "L05-U01-goal-listening",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ],
+      "sentenceRef": "L05-U01.listening.3"
+    },
+    {
+      "id": "L05-U01.usage.stem.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その音は送風機から出ていて、危険はありません。",
+      "answer": "The noise stems from the fan and poses no danger.",
+      "reason": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing"
+      ],
+      "targets": [
+        "L05-U01.usage.stem",
+        "L05-U01.scene.stem",
+        "L05-U01.scene.pose"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.adjust.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。順番を逆にして開始時刻を調整しました。",
+      "answer": "We reversed the order and adjusted the start times.",
+      "reason": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing"
+      ],
+      "targets": [
+        "L05-U01.usage.adjust",
+        "L05-U01.scene.adjust",
+        "L05-U01.scene.reverse"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.awful.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この飲み物はアルコール抜きでもひどい味です。",
+      "answer": "This drink tastes awful even without alcohol.",
+      "reason": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing"
+      ],
+      "targets": [
+        "L05-U01.usage.awful",
+        "L05-U01.scene.awful",
+        "L05-U01.scene.alcohol"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.agricultural.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。主な競合相手は今では農業用の機器を製造しています。",
+      "answer": "Our main competitor makes agricultural equipment nowadays.",
+      "reason": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "objectiveRefs": [
+        "L05-U01-goal-writing"
+      ],
+      "targets": [
+        "L05-U01.usage.agricultural",
+        "L05-U01.scene.agricultural",
+        "L05-U01.scene.competitor",
+        "L05-U01.scene.nowadays"
+      ]
+    },
+    {
+      "id": "L05-U01-audio-task-3",
+      "stage": "transfer",
+      "prompt": "説明会で後列の一人が聞こえないと言っています。係に向けて、今の判断とその根拠を一文で書き、その人に確認する質問を声に出します。",
+      "answer": "We should wait because one person cannot hear the sound. Can you hear it now?",
+      "reason": "後列に先に聞く指示は、後列だけ聞こえればよいという意味ではありません。条件にある全員のうち一人でも聞こえなければ、再生を控えます。　音声を確認　Do not play the video unless everyone can hear it. Ask the people in the back row first.　全員に音が届く状態になるまでは、動画を再生しないでください。最初に後ろの列の人たちに尋ねてください。",
+      "objectiveRefs": [
+        "L05-U01-goal-listening",
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ],
+      "sentenceRef": "L05-U01.listening.4"
+    },
+    {
+      "id": "L05-U01-transfer",
+      "stage": "transfer",
+      "prompt": "校正担当です。Do not change a title unless the writer asks you to. Fix spelling errors today. 題名は正しく書かれています。本文に誤字があります。著者からの依頼はまだありません。今日直す部分を短い英語でメモし、題名を変えない理由を同僚に口頭で補ってください。",
+      "answer": "I will fix the spelling errors today. I will keep the title because the writer has not asked for a change.",
+      "reason": "例外を示す節は題名の変更だけに掛かります。文をまたいで誤字の修正まで止めてしまわないようにします。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading",
+        "L05-U01-goal-writing",
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.focus.unless",
+        "L05-U01.condition",
+        "L05-U01.sound.unless"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.stem.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。これらの誤りは研修不足が原因です。そちらの班にとって問題になりますか。",
+      "answer": "These errors stem from poor training. Do they pose a problem for your team?",
+      "reason": "stem from の直後には原因、pose の直後には新たに生じる危険や問題を置きます。原因と影響が逆になっていないか確かめましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.stem",
+        "L05-U01.scene.stem",
+        "L05-U01.scene.pose"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.adjust.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。画像を反転させずに色を調節できますか。",
+      "answer": "Can you adjust the colors without reversing the image?",
+      "reason": "adjust で程度や細部を変えます。reverse は前後や左右を入れ替えることです。逆にするものが何か、動詞の後ろを見ましょう。",
+      "objectiveRefs": [
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.adjust",
+        "L05-U01.scene.adjust",
+        "L05-U01.scene.reverse"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.awful.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。そのひどいにおいはアルコールの瓶から出ています。閉めてくれますか。",
+      "answer": "That awful smell is coming from the bottle of alcohol. Could you close it?",
+      "reason": "smell や taste の後ろの awful は、においや味の印象を強く批判する形容詞です。物質としての alcohol にはここでは a を付けません。",
+      "objectiveRefs": [
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.awful",
+        "L05-U01.scene.awful",
+        "L05-U01.scene.alcohol"
+      ]
+    },
+    {
+      "id": "L05-U01.usage.agricultural.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。今の農業市場で、どこが我が社の競合相手ですか。",
+      "answer": "Who are our competitors in the agricultural market nowadays?",
+      "reason": "nowadays は以前との違いを意識して現在の傾向を述べるときに使います。agricultural は後ろの名詞の用途や分野を絞り、competitor は人にも企業にも使えます。",
+      "objectiveRefs": [
+        "L05-U01-goal-speaking"
+      ],
+      "targets": [
+        "L05-U01.usage.agricultural",
+        "L05-U01.scene.agricultural",
+        "L05-U01.scene.competitor",
+        "L05-U01.scene.nowadays"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U01.column.1",
+      "title": "例外は本当に例外か",
+      "category": "意味論と語用論",
+      "depth": "synthesis",
+      "summaryQuestion": "unless の条件に当たる物にも同じ印があったら、説明を間違いと判定するか。",
+      "requiredUnitRefs": [
+        "L05-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U01-goal-reading",
+        "L05-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "unless の条件に当たる物にも同じ印があったら、説明を間違いと判定するか。",
+          "answerRefs": [
+            "L05-U01.column.1.p2",
+            "L05-U01.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U01.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U01.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U01.column.1.p1",
+          "type": "connection",
+          "body": "十冊の本を白い帯と青い帯の二組に分けます。白い方だけに星の印を付けて、Every book has a star unless it has a blue band.（青い帯が付いている場合を除き、どの本にも星があります）と案内します。次に、青い帯の一冊にも星を付けます。さらに残りの本にも全部付けます。いつ、案内を直したくなったでしょう。今度は最初からどの本にも星がない棚を見てください。「青い帯が付いている場合を除き、星の付いた本はありません」という案内を付けてよいでしょうか。"
+        },
+        {
+          "id": "L05-U01.column.1.p2",
+          "type": "mechanism",
+          "body": "本編の手順で、青い帯が付いていない本だけをまず点検します。最初の棚で青い帯の本に星を付け足しても、白い帯の本は一冊も変わりません。検査に合格し続けるはずです。ところが聞き手は、なぜ案内人が青い帯にわざわざ触れたのかも考えられます。全冊に星があるのなら、そう言えば済みます。青い帯の本には星がないものもあるだろうという期待は、ここから生まれ得ます。ただし一冊はないという予想と、一冊もないという予想には大きな開きがあります。"
+        },
+        {
+          "id": "L05-U01.column.1.p3",
+          "type": "evidence",
+          "body": "Nadathur と Lassiterの著者公開原稿の第１実験では、色の違うビー玉二十個の図に文が合っているかを二択で尋ね、155人分を分析しました。「例外の色でない玉には点が一つもない」という条件を保ち、例外色の玉にも点が一つもない図を見せた場合です。no を使う文を正しいとした割合は、if と否定を使った型で80人中60.0％、unless の型で109人中5.5％でした。例外色の玉の四割に点を付けた場合は、同じ順に85人中81.2％と109人中75.2％です。いずれもその条件での回答の割合で、一人の気持ちの変化を追った値ではありません。"
+        },
+        {
+          "id": "L05-U01.column.1.p4",
+          "type": "alternative",
+          "body": "「unless は、例外に入ったものが全部反対の性質を持つと断言する語だ」という説明なら、点の付いた玉が四割しかない場合にも、ほとんどの人が文を退けそうです。実際の75.2％はそれと合いません。逆に、白い帯の側だけ検査すれば聞き手の反応まで全て説明できるとすれば、点のない図で二つの型の差がこれほど開く理由が残ります。著者たちは、例外を設けず全部に当てはめる言い方を避ける理由があるという前提を、unless の使い方に組み込む案を出しています。"
+        },
+        {
+          "id": "L05-U01.column.1.p5",
+          "type": "limitations",
+          "body": "星を全部に付けたら案内が不自然になる、という予想はできます。ただし、研究で示した数値は「どれにもない」という向きの文の値です。「どれにもある」という向きでも同じ割合になるとは言えません。図を見て正誤を選ぶ実験は、作業指示の受け手が次に何をするかの調査でもありません。例外をわざわざ言った理由を想像することと、例外に当たるときの操作を指示として受け取ることは、ここでも分けておく必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U01.column.1.c1",
+          "statement": "第１実験の分析対象は155人。例外色以外に点がない no 条件で、例外色のうち点のある比率を変えると、unless と if not に対する肯定割合の差も変化した。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "unlessPaper",
+              "locator": "§3.1 Design、§3.3 Results の Figure 3 と Table 1、no の列の割合 0.0 と 0.4",
+              "relation": "自作した二つの棚のうち、どの本にも星がない棚の判断に対応する実験の数値を紹介した。"
+            }
+          ],
+          "limitations": "試行ごとに標本数が異なる。全ての量化表現や命令文に同じ比率を外挿できない。",
+          "blockRef": "L05-U01.column.1.p3"
+        },
+        {
+          "id": "L05-U01.column.1.c2",
+          "statement": "著者らは例外を設けない表現を避ける理由があることを unless に伴う前提として説明する。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "unlessPaper",
+              "locator": "要旨、§4 の議論と第２実験後の (49b) の再検討",
+              "relation": "例外の全てが必ず反対の性質を持つという仮説と、例外への期待が生じるという分析を比較した。"
+            }
+          ],
+          "limitations": "実験から唯一の語の意味や処理過程を直接読み取ったものではない。",
+          "blockRef": "L05-U01.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "unlessPaper"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U01.column.2",
+      "title": "小声の合図に強勢は残るか",
+      "category": "英語音声学",
+      "depth": "synthesis",
+      "summaryQuestion": "unless の後半が強いというのは、録音中でそこが一番大きな音になるという意味か。",
+      "requiredUnitRefs": [
+        "L05-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U01-goal-reading",
+        "L05-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "unless の後半が強いというのは、録音中でそこが一番大きな音になるという意味か。",
+          "answerRefs": [
+            "L05-U01.column.2.p2",
+            "L05-U01.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U01.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U01.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U01.column.2.p1",
+          "type": "connection",
+          "body": "本編では、最後の練習を飛ばす例外を聞きました。今度は一人が同じ注意を二度伝え、一度目は近くの人に小さな声で、二度目は部屋の奥に届く声で話したとします。録音の中で最も音が大きな一瞬だけを切り出せる機械があれば、そこで unless の後半を拾えるでしょうか。さらに、一度目だけを再生して音量を下げ続けたら、後半の強勢はいつ消えるはずでしょうか。"
+        },
+        {
+          "id": "L05-U01.column.2.p2",
+          "type": "mechanism",
+          "body": "強勢を知るには、まず何と何を比べるかを決めます。発音記号 /ənˈlɛs/ の小さな縦の印は、直後の /l/ だけを強くする合図ではありません。後半の音節が、この語の中で目立つ位置だという目印です。試しに、録音の前半の母音の振幅を一、後半を二とします。振幅は波が中心からどれだけ振れるかです。全体を半分にしても、二つの比は一対二のままです。音が十分に聞き取れる範囲なら、ある大きさを超えた箇所だけを探す仕組みと、語の中の比を見る仕組みは違った答えを出せます。"
+        },
+        {
+          "id": "L05-U01.column.2.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの辞書の unless では、米英のどちらの発音表記も二番目の音節に印を置きます。これに対して『Essentials of Linguistics』第２版の強勢の節は、話し言葉で音節が目立つ手掛かりに、音の大きさのほか、長さや声の高さがあり、いくつかが組み合わさり得ると説明しています。辞書が示す強勢の位置と、ある発話を録音して得られる測定値は別です。この二資料のどちらにも、本教材の録音で後半の振幅が二倍という測定結果はありません。"
+        },
+        {
+          "id": "L05-U01.column.2.p4",
+          "type": "alternative",
+          "body": "では二つの音節の大きさの比だけが必要でしょうか。検査を設計してみます。一人の同じ発音から、二つの母音の大きさをそろえた版を作り、さらに後半の長さだけを変えた二つの版を作ります。高さの動きと母音の響きはできるだけ保ちます。大きさだけで決める説なら、どの版も後半を強いとする人の割合は変わらないはずです。長さによってその割合が動けば、少なくとも大きさだけで判断したとは言えません。動かなくても、高さや響きが残ったために長さの効果が見えなかった可能性があります。"
+        },
+        {
+          "id": "L05-U01.column.2.p5",
+          "type": "limitations",
+          "body": "この手順は想定した検査です。特に、母音の種類や周囲の子音によっても長さは変わり、加工そのものが不自然さを生むこともあります。音量を下げると、強勢の位置が入れ替わる前に、最初の弱い母音だけ聞き取れなくなるかもしれません。文の音量の山を一つ拾う方法では、別の重要語を拾うことさえあります。作業の注意を聞くときは、後半の響きに気づいたところで前の弱い音と後続の節まで確かめ、単独の less（より少ない）との取り違えを防ぎましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U01.column.2.c1",
+          "statement": "米英の表記で unless は後半の音節に強勢が置かれる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "unlessEntry",
+              "locator": "unless の接続詞項目、米英の発音欄",
+              "relation": "比べる位置を辞書で決める。教材では英語の短い e の母音を /ɛ/ と表す。"
+            }
+          ],
+          "limitations": "個々の発話で音量が最大になる時点や学習者の知覚実験は含まない。",
+          "blockRef": "L05-U01.column.2.p3"
+        },
+        {
+          "id": "L05-U01.column.2.c2",
+          "statement": "話し言葉では強勢のある音節で音の大きさ、持続時間、高さなど複数の手掛かりが組み合わさり得る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§3.11 Stress、The phonetics of stressed syllables",
+              "relation": "振幅と長さの手掛かりを分ける自作の比較条件を考える根拠とした。"
+            }
+          ],
+          "limitations": "言語によって実現が異なる。ここで提案した音量と長さを変える検査は原典で実施された実験ではない。",
+          "blockRef": "L05-U01.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "unlessEntry",
+        "linguistics2"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

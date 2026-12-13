@@ -1,7 +1,9 @@
 import { readFileSync } from "node:fs";
 import { test, expect } from "vitest";
 import { upperVocabulary, sequence } from "../../schemas/catalog.ts";
-import { plan } from "../../schemas/model.ts";
+import { spiral } from "../../schemas/spiral.ts";
+import { destination, checkSpiral } from "../../tools/spiral.ts";
+import { plan, lesson } from "../../schemas/model.ts";
 import { prompt } from "../../tools/prompt.ts";
 import { checkUpper } from "../../tools/contexts.ts";
 import { expectedUnits, validate } from "../../tools/validate.ts";
@@ -41,4 +43,32 @@ test("a missing skill context, a leaked listening sample and future remediation 
       (i) => i.field === "coaching" && i.entityId === first.id,
     ),
   ).toBe(true);
+});
+test("the opening B1 unit reserves distinct retrieval, later use and review in the next three chapters", () => {
+  const id = "L05-U01";
+  const l = lesson.parse(json("data/lessons/" + id));
+  const b = spiral.parse(json("data/spiral/" + id));
+  expect(l.words.map((w) => w.id)).toEqual(plans[60].senseRefs);
+  expect(l.columns).toHaveLength(2);
+  expect(b.entries.flatMap((e) => e.targets).toSorted()).toEqual(plans[60].senseRefs.toSorted());
+  expect(new Set(b.entries.map((_, i) => destination(id, i)))).toEqual(
+    new Set(["L05-U02", "L05-U03", "L05-U04"]),
+  );
+  const repeated = structuredClone(b);
+  repeated.entries[0].en = l.words[0].pattern.split("　")[0];
+  const issues = checkSpiral(
+    [repeated],
+    [],
+    [plans[60]],
+    [l],
+    [],
+    [],
+    "personal",
+    () => undefined,
+    false,
+    "course",
+  ).issues;
+  expect(issues.some((i) => i.code === "PED-01" && i.entityId === repeated.entries[0].id)).toBe(
+    true,
+  );
 });
