@@ -111,7 +111,7 @@ const pins = {
   "data/curriculum/outline.json":
     "92ddf74e64919d79d85a659dd01be1b56417674c8accccb63b521204ae208fec",
   "data/curriculum/units/L00-U01.json":
-    "e3a9c8198961940bc8c144de4fe47c78894057f13201869e8f2b30d253793c87",
+    "6a97a23b6fd825c3b0624f936e091dca43d0b02def08dd8f0863939a3ec458f3",
   "reference-data/lexicon.json": "44d8c094bf5f1b1ab9773733a241d9d646dba1336df8abaa2f791831260b71ff",
 };
 for (const [path, hash] of Object.entries(pins))
@@ -119,7 +119,7 @@ for (const [path, hash] of Object.entries(pins))
     issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
 // The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
 for (const [start, end, hash] of [
-  [0, 36, "c152f187df3590cb018b74673635db03f982d0bfa868830991543a1bc6feea5c"],
+  [0, 36, "42f495388a2869cf691f0061d692f6302cd0d3318658a192f8920a6a33a93ad1"],
   [36, 60, "53b036391b19b847ebd7728069bf6e001b39fab3791b8c28c450b8b534ab124d"],
 ] as const) {
   const ids = expectedUnits.slice(start, end);

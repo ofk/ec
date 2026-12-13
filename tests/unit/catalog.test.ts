@@ -65,9 +65,7 @@ test("school alignment keeps all missing teaching and word-count requirements vi
   expect(plans).toHaveLength(60);
   const items = plans.flatMap((p) => p.schoolMappings.map((m) => m.itemRef));
   expect(new Set(items).size).toBe(items.length);
-  for (const item of baseline.items.filter(
-    (x) => !["activity-015", "primary-022", "junior-023"].includes(x.id),
-  )) {
+  for (const item of baseline.items.filter((x) => !["primary-022", "junior-023"].includes(x.id))) {
     expect(
       plans.find((p) => p.id === item.unitRef)?.schoolMappings.some((m) => m.itemRef === item.id),
     ).toBe(true);

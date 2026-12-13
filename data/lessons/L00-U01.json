@@ -390,6 +390,21 @@
       "sentenceRef": "line-3"
     },
     {
+      "id": "greet-open-dialogue",
+      "stage": "speaking",
+      "prompt": "受付でミアとサムのうちサムに振り向いてもらい、会話を始めます。相手役に、呼ばれた時だけ返事をするよう頼み、英語で声をかけてください。今度はミアが合流したつもりで、ミアに応じてもらいます。一人なら名札を二枚置き、役を交替して返事まで言います。",
+      "answer": "自分がベンなら、Hello, Sam! → Hi, Ben! 続いて Hello, Mia! → Hi, Ben! など。",
+      "reason": "挨拶で会話を始め、名前で宛先を選びます。意図した人だけが返事をしたかで伝わり方を確認しましょう。相手が迷ったら視線も向けてもう一度名前を呼びます。",
+      "objectiveRefs": [
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after"
+      ]
+    },
+    {
       "id": "greet-repeat",
       "stage": "repetition",
       "prompt": "聞いてすぐ相手を指さし、少し遅れて同じ調子で言います。次に挨拶だけを短い語に換えましょう。",
