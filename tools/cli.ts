@@ -120,6 +120,10 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/grades.json": "0b82803e3a852ad36df6f4f32c25101a1cbc70c951f472cf51142b824aa02cf9",
+  "data/sources/criteria.json": "5aaef1f33c72f3dbece5930714d9a0000329fc88e07e6847f1d8daad2ffcc6ae",
+  "data/sources/eiken.json": "66f6679cc9d7a2d5b30471f75685798ed13ed5c755d8a39662ae242a79517395",
+  "data/sources/policy.json": "431011e7e56a7266ea46058e07e534f2b9cb6db89ca327c198d3d90009544b10",
   "reference-data/school-vocabulary.json":
     "5d5f269e907cc03aeb86b11fd7971e7bb5ccba685f7ab2e8f7ff75337d109b1f",
   "reference-data/sequence.json":

@@ -57,6 +57,25 @@ test("school scope and readiness cannot award a qualification", () => {
   expect(checkOutline(c, sources, [])[0].code).toBe("MS-01");
 });
 
+test("school policy and exam level claims depend on different verified references", () => {
+  const c = outline.parse(json("data/curriculum/outline.json"));
+  const sources = readdirSync("data/sources").map((f) => source.parse(json("data/sources/" + f)));
+  for (const id of ["policy", "criteria", "grades", "eiken"]) {
+    const record = sources.find((s) => s.id === id)!;
+    expect(record.reviewStatus).toBe("checked");
+    expect(record.hashScope).toBe("file");
+    expect(new URL(record.url).hostname).toBe(
+      id === "policy" ? "www.mext.go.jp" : "www.eiken.or.jp",
+    );
+    const issues = checkOutline(
+      c,
+      sources.filter((s) => s.id !== id),
+      [],
+    );
+    expect(issues.some((e) => e.code === "MS-01")).toBe(true);
+  }
+});
+
 test("school alignment keeps all missing teaching and word-count requirements visible", () => {
   const baseline = school.parse(json("reference-data/school.json"));
   const plans = readdirSync("data/curriculum/units")
