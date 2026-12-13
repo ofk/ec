@@ -1,0 +1,46 @@
+{
+  "id": "hear-L00-U11",
+  "schemaVersion": 1,
+  "entityId": "L00-U11",
+  "contentHash": "6ecd2c1df0426918541c81cf6fffea907fb45bd36131d480af8e1e5b429b1978",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（イ）、読むことイ",
+      "check": "前版 codex-daily の照合を継承。付録の音声のつながりと短い指示の理解に対応。実際に動作を示してから文字を確認する順は維持されている。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。open 214、it 9、use 68、than 69、now 70、then 71、also 72、into 73。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech, Example の Linking",
+      "check": "前版 codex-daily の照合を継承。TeachingEnglish の冒頭と Example の Linking を照合。語末子音と後続の語頭母音がつながる傾向を示し、全発話の絶対的な義務ではない。抽出指紋も再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "than と then の母音がいつも明確に違うように読めた。",
+      "resolution": "この例に限った対比とし、聞き分けにくい場合は比較か手順かを判断する説明が入った。",
+      "blocking": false
+    },
+    {
+      "problem": "転移の分析が「二つ目の it」と書かれ、一つしかない代名詞を二度目と誤読できた。",
+      "resolution": "「二つ目の指示にある it」となり、指示の数と代名詞の数が明確になった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版 phrases-L00-U11（codex-daily）の出典照合・審査を継承。Open it. の it を共有した対象に使い、新たな Then use it. では同じアプリを受ける。faster than の比較と Then による操作の追加を区別できる。 今回の聴解追加を照合。先に対象の袋を指定し、続く Check it. で同じ袋を指す。",
+  "translation": "比較されるアプリ、再訪で次に開くファイル、転移で使う券売機としまう切符が、代名詞や持ち物の名称に対応する。into はかばんの中への移動。 今回の聴解追加を照合。開ける、次に点検するという順で、一度だけ出る it が袋を受ける。",
+  "scope": "now、then、also で急ぎの操作、次の操作、追加を区別。比較は faster than … のまとまりを利用し、未習の比較級を作らせない。 今回の聴解追加を照合。check は U09 の構文例で確認する動作として導入済み。追加の確認用英文にも語注を伴う。",
+  "audio": "前版の所見。「Open it. の /n/ に加え、use it の語末の /z/ と続く母音を照合。then と than は指定した発音例と文中の手掛かりを併用する。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 15件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s1 を Open、s4 の後半を Send、転移の後半を Check と聞く。語末子音が三種類に変わる。",
+  "assessment": "操作を選ぶ聴解と動作を二つ続ける筆記の目的を保持。新しい券売機の例では、速さの比較と何をいつかばんに入れるかを再構成する。 今回の聴解追加を照合。再訪で本、転移で袋を it の指示対象として追える。転移は送付と点検を聞き分ける。"
+}

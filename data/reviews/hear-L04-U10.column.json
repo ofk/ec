@@ -1,0 +1,39 @@
+{
+  "id": "hear-L04-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U10.column",
+  "contentHash": "4d3e877370ff7a8d32cf24422db0f5b56754b3285816ea4caee715eb9f7bb480",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising の直接話法と要約",
+      "check": "前版 codex-daily の照合を継承。会話の報告で引用と要約を並べた例を確認した。"
+    },
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Using Quotation Marks、Direct Quotations、米国式",
+      "check": "前版 codex-daily の照合を継承。直接引用の正確性と記号の対、米国式のコンマ等の位置を照合。"
+    },
+    {
+      "sourceRef": "basicOne",
+      "locator": "one と ones の単数・複数、修飾語と組み合わせる例",
+      "check": "前版 codex-daily の照合を継承。色の異なる車を選ぶ例など、修飾語と one の組で種類を指定する用法がある。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "前版 daily-L04-U10.column（codex-daily）の出典照合・審査を継承。引用内の発話者を更新しながら共有対象を保つ必要性を、バッグ再発見の場面で説明。one の代入が別個体を保証しないことや、候補が二つあれば it でも解けない場合を検討している。 今回の聴解追加を照合。発話ごとに I の指示対象を更新する。it と異なり、転移の one は切符という種類と数を受けるため同じ現物の受領を要求しない。"
+}

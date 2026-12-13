@@ -549,6 +549,49 @@
         "variant": "米語",
         "sha256": "80f9bc1c37ddbc9c08b13690e0ae0a95a0e4d60bdb992a42d4574553401a563d"
       }
+    },
+    {
+      "id": "L00-U07.listeningExtension",
+      "en": "We call Lee. They help Lee.",
+      "ja": "私たちがリーに電話します。その人たちがリーを手伝います。",
+      "analysis": "どちらも主語、動詞、相手の順。主語と動詞が替わっても、目的語は同じ人です。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "call",
+          "senseRef": "call.phone"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "リー"
+        },
+        {
+          "surface": "They",
+          "senseRef": "they.group"
+        },
+        {
+          "surface": "help",
+          "senseRef": "help.assist"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "リー"
+        }
+      ],
+      "audio": {
+        "id": "L00-U07-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8d18f856f82d9d2435817aa0283ecff9ae5df7136467f5136755bf27ed1c46f9"
+      },
+      "constructionRefs": [
+        "L00-U07.roles"
+      ]
     }
   ],
   "activities": [
@@ -672,6 +715,22 @@
         "L00-U07.who.person",
         "L00-U07.phrase"
       ]
+    },
+    {
+      "id": "L00-U07.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "登場する三人のうち、手を貸す側は何人で誰ですか。手を貸してもらう人の名前を訂正するならどこを強めますか。",
+      "answer": "キムとジョーの二人が手伝います。最後のリーを強めます。　Kim and Jo help Lee.",
+      "reason": "help より前の Kim and Jo が一組の主語、後ろの Lee は手伝う相手です。",
+      "objectiveRefs": [
+        "L00-U07.goal.listening"
+      ],
+      "targets": [
+        "L00-U07.roles",
+        "help.assist",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.s3"
     },
     {
       "id": "L00-U07.processing",
@@ -804,6 +863,23 @@
       ]
     },
     {
+      "id": "L00-U07.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に電話の記録を聞きます。名前で呼ばれた人は電話をかける側ですか、受ける側ですか。別の人名に直す位置を示します。",
+      "answer": "パットは受ける側。最後の名前を直します。　They call Pat.",
+      "reason": "They が電話をかける側です。call の後の Pat を強めて言い直しても発信者は変わりません。",
+      "objectiveRefs": [
+        "L00-U07.goal.listening"
+      ],
+      "targets": [
+        "L00-U07.roles",
+        "they.group",
+        "call.phone",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.s2"
+    },
+    {
       "id": "L00-U07.transfer",
       "stage": "transfer",
       "prompt": "受付担当を交代します。聞いた二件の相手を入れ替え、動作と担当は変えずに伝票を書き、変更箇所を強く読みます。",
@@ -845,6 +921,24 @@
         "L00-U07.who.person",
         "L00-U07.phrase"
       ]
+    },
+    {
+      "id": "L00-U07.hear.transfer",
+      "stage": "transfer",
+      "prompt": "交流会の受付で二件の連絡を受けます。電話を受ける人と支援を受ける人は同じですか。各作業の担当と、二件目の相手を訂正するときに強める位置も答えます。",
+      "answer": "同じリーです。電話は私たち、手伝いはその人たちの担当です。二件目の最後の名前を強めます。　We call Lee. They help Lee.",
+      "reason": "call と help の直後がどちらも Lee です。先頭は We から They に替わり、担当は別です。",
+      "objectiveRefs": [
+        "L00-U07.goal.listening"
+      ],
+      "targets": [
+        "L00-U07.roles",
+        "call.phone",
+        "they.group",
+        "help.assist",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.listeningExtension"
     }
   ],
   "columns": [

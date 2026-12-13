@@ -1,0 +1,29 @@
+{
+  "id": "hear-L04-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U11.column",
+  "contentHash": "dae710832710871385888246aad5dc2b689304ae3f19c37bc70e2081d7c1c10f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSteps",
+      "locator": "Transitions within paragraphs の順序と因果の分類",
+      "check": "前版 codex-daily の照合を継承。ユタ大学の段落内の接続表で first、then、finally を順序、so を因果に分類していることを確認。思考実験に登場する事例と区別した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "前版 daily-L04-U11.column（codex-daily）の出典照合・審査を継承。印刷・発見・誤り発生の三時点を切り分け、資料の順序と因果の分類を用いて語られていない時点を指摘。追加参加者による再印刷という競合説明が、順序だけから原因を断定できないことを示す。 今回の聴解追加を照合。Then と Finally の順だけから帰った理由を確定しない解答に修正され、順序と因果を分ける説明と一致する。"
+}

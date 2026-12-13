@@ -499,6 +499,45 @@
         "variant": "米語",
         "sha256": "d173020411a5d51d84091093650fcfbe509dd62e9df25e17d2b895c6fa3117d7"
       }
+    },
+    {
+      "id": "L00-U11.listeningExtension",
+      "en": "Open the bag. Check it.",
+      "ja": "袋を開いて、それを確認してください。",
+      "analysis": "二つ目の指示にある it は袋を指し、check の末尾は /k/ です。",
+      "tokens": [
+        {
+          "surface": "Open",
+          "senseRef": "open.access"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bag",
+          "gloss": "袋"
+        },
+        {
+          "surface": "Check",
+          "gloss": "確かめて"
+        },
+        {
+          "surface": "it",
+          "senseRef": "it.object"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a2bafe8ffdc4c93389cee4e6714be957f6c4abbc0337c7f492e8d0c541b00aa3"
+      },
+      "constructionRefs": [
+        "L00-U11.command"
+      ]
     }
   ],
   "activities": [
@@ -616,6 +655,23 @@
         "L00-U11.into.interior",
         "L00-U11.phrase"
       ]
+    },
+    {
+      "id": "L00-U11.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "短い指示に従い、ファイルを表示する操作と、送信する操作から一つを選びます。",
+      "answer": "表示する操作です。　Open it.",
+      "reason": "open の最後の /n/ が次の it と続いても、動作を一つ取り出します。",
+      "objectiveRefs": [
+        "L00-U11.goal.listening"
+      ],
+      "targets": [
+        "L00-U11.command",
+        "open.access",
+        "it.object",
+        "L00-U11.sound.link"
+      ],
+      "sentenceRef": "L00-U11.s1"
     },
     {
       "id": "L00-U11.processing",
@@ -740,6 +796,23 @@
       ]
     },
     {
+      "id": "L00-U11.hear.revisit",
+      "stage": "revisit",
+      "prompt": "作業を終えてからもう一度聞き、二番目の動作を受ける物の名前を答えます。",
+      "answer": "本です。　Open the book. Send it.",
+      "reason": "指示に出た it は最初の book を指します。",
+      "objectiveRefs": [
+        "L00-U11.goal.listening"
+      ],
+      "targets": [
+        "L00-U11.command",
+        "open.access",
+        "it.object",
+        "L00-U11.sound.link"
+      ],
+      "sentenceRef": "L00-U11.s4"
+    },
+    {
       "id": "L00-U11.transfer",
       "stage": "transfer",
       "prompt": "荷物の受け取り口で、特定の袋を指差して開けるよう伝えます。指が見えない電話ならどう変えますか。",
@@ -778,6 +851,23 @@
         "L00-U11.into.interior",
         "L00-U11.phrase"
       ]
+    },
+    {
+      "id": "L00-U11.hear.transfer",
+      "stage": "transfer",
+      "prompt": "受け取り窓口の指示です。二番目の操作は点検と送付のどちらでしょう。作業の対象も記します。",
+      "answer": "袋を点検します。　Open the bag. Check it.",
+      "reason": "check は「確かめる」。/k/ から母音へ続く短い it が、先に開いた物を受けます。",
+      "objectiveRefs": [
+        "L00-U11.goal.listening"
+      ],
+      "targets": [
+        "L00-U11.command",
+        "open.access",
+        "it.object",
+        "L00-U11.sound.link"
+      ],
+      "sentenceRef": "L00-U11.listeningExtension"
     }
   ],
   "columns": [

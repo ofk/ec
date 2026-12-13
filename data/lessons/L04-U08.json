@@ -472,6 +472,101 @@
         "variant": "米語",
         "sha256": "1d5a3e7c9c15d8234eba1b74e4df9be90e90dfba84e7d3350961611ab195ce14"
       }
+    },
+    {
+      "id": "L04-U08.listeningExtension",
+      "en": "Our kitchen is too small. If we had a bigger one, we could cook together. I would make soup.",
+      "ja": "私たちの台所は狭すぎます。もっと広ければ一緒に料理できるのに。私ならスープを作ります。",
+      "analysis": "one は台所を受けます。had は今と異なる条件を置き、could cook と would make はその想定の中にあります。",
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "kitchen",
+          "gloss": "台所"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "small",
+          "gloss": "狭い"
+        },
+        {
+          "surface": "If",
+          "senseRef": "L04-U08.if.unreal"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちが"
+        },
+        {
+          "surface": "had",
+          "gloss": "持っていれば"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "bigger",
+          "gloss": "より広い"
+        },
+        {
+          "surface": "one",
+          "gloss": "同じ種類の物"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "could",
+          "senseRef": "L04-U08.could.potential"
+        },
+        {
+          "surface": "cook",
+          "gloss": "料理する"
+        },
+        {
+          "surface": "together",
+          "gloss": "一緒に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would",
+          "senseRef": "L04-U08.would.hypothetical"
+        },
+        {
+          "surface": "make",
+          "gloss": "作る"
+        },
+        {
+          "surface": "soup",
+          "gloss": "スープ"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8533f0a395c0415f0ebcc550e5e1d40ded6df2d37496bff6627765222f36d54a"
+      },
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ]
     }
   ],
   "activities": [
@@ -558,6 +653,22 @@
         "L04-U08.conditional",
         "L04-U08.sound.conditionalBeat"
       ]
+    },
+    {
+      "id": "L04-U08.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "音声の約束を予定表に記録します。次に起こることとして何を挙げていますか。今すぐ実行すると断定できますか。",
+      "answer": "相手の番号が分かればその人に電話します。今すぐとは断定できません。　If I find his number, I will call him.",
+      "reason": "If I find が未定の条件。I will call はその条件が満たされた時に取る行動です。",
+      "objectiveRefs": [
+        "L04-U08-goal-listening"
+      ],
+      "targets": [
+        "L04-U08.conditional",
+        "L04-U08.if.unreal",
+        "L04-U08.sound.conditionalBeat"
+      ],
+      "sentenceRef": "L04-U08.s2"
     },
     {
       "id": "L04-U08-processing",
@@ -659,6 +770,23 @@
       ]
     },
     {
+      "id": "L04-U08.hear.revisit",
+      "stage": "revisit",
+      "prompt": "改めて録音を聞き、相手にどう行動するよう勧めているか答えます。話し手自身がすでに実行した報告ですか。",
+      "answer": "責任者に尋ねることを勧めています。実行報告ではありません。　If I were you, I would ask the manager.",
+      "reason": "If I were you の区切りで、聞き手の立場を想像していると分かります。would ask はその場合の選択です。",
+      "objectiveRefs": [
+        "L04-U08-goal-listening"
+      ],
+      "targets": [
+        "L04-U08.conditional",
+        "L04-U08.if.unreal",
+        "L04-U08.would.hypothetical",
+        "L04-U08.sound.conditionalBeat"
+      ],
+      "sentenceRef": "L04-U08.s5"
+    },
+    {
       "id": "L04-U08-transfer",
       "stage": "transfer",
       "prompt": "道案内で、地図がない現状、あればできること、手に入れたらすることを相手に伝えます。What would you do with a phone? と聞かれたら、電話もない想定で補います。",
@@ -676,6 +804,24 @@
         "L04-U08.conditional",
         "L04-U08.sound.conditionalBeat"
       ]
+    },
+    {
+      "id": "L04-U08.hear.transfer",
+      "stage": "transfer",
+      "prompt": "料理会の計画を聞き、今の状況、条件を変えると可能になること、その場合に話し手が作る物を区別してください。",
+      "answer": "今の台所は狭すぎます。もっと広ければ皆で料理でき、話し手はスープを作るつもりだという想像です。　Our kitchen is too small. If we had a bigger one, we could cook together. I would make soup.",
+      "reason": "too small が現状です。If we had a bigger one の後、could が可能性を、would がその場合の自分の行動を示します。",
+      "objectiveRefs": [
+        "L04-U08-goal-listening"
+      ],
+      "targets": [
+        "L04-U08.conditional",
+        "L04-U08.if.unreal",
+        "L04-U08.could.potential",
+        "L04-U08.would.hypothetical",
+        "L04-U08.sound.conditionalBeat"
+      ],
+      "sentenceRef": "L04-U08.listeningExtension"
     }
   ],
   "columns": [

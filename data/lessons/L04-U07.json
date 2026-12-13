@@ -412,6 +412,97 @@
         "variant": "米語",
         "sha256": "493af42ff4246af7840977e7c703dfe25976e3537b5e1c8e67e4b6dbccd76eec"
       }
+    },
+    {
+      "id": "L04-U07.listeningExtension",
+      "en": "We let Sue choose a song. We told Ben to sing it. I want Kim to sing too.",
+      "ja": "私たちはスーに曲を選ばせ、ベンにはそれを歌うように言いました。私はキムにも歌ってほしいと思っています。",
+      "analysis": "許可では let に人と原形を、指示と希望では told と want に人と to 不定詞を続けます。it は選んだ曲を指します。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "let",
+          "senseRef": "L04-U07.let.permit"
+        },
+        {
+          "surface": "Sue",
+          "gloss": "人名スー"
+        },
+        {
+          "surface": "choose",
+          "gloss": "選ぶ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "song",
+          "gloss": "曲"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "told",
+          "senseRef": "L04-U07.tell.direct"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "to",
+          "gloss": "不定詞の印"
+        },
+        {
+          "surface": "sing",
+          "gloss": "歌う"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "want",
+          "senseRef": "L04-U07.want.desire"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "to",
+          "gloss": "不定詞の印"
+        },
+        {
+          "surface": "sing",
+          "gloss": "歌う"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜も"
+        }
+      ],
+      "audio": {
+        "id": "L04-U07-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a2ff326d17a4dbb025d35b2b5c0d73a5047fccb3cd1f85e7fd3728cbdca21310"
+      },
+      "constructionRefs": [
+        "L04-U07.control"
+      ]
     }
   ],
   "activities": [
@@ -495,6 +586,22 @@
         "L04-U07.control",
         "L04-U07.sound.bare"
       ]
+    },
+    {
+      "id": "L04-U07.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "機材の担当者に向けた声を聞き、話し手は相手に点検を任せたいのか、自分で行いたいのか、対象も含めて答えます。",
+      "answer": "自分でカメラを点検したいので、相手の許可を求めています。　Will you let me check the camera?",
+      "reason": "let の後に me が来ます。check の直前が me なので実際に点検したいのは話し手です。",
+      "objectiveRefs": [
+        "L04-U07-goal-listening"
+      ],
+      "targets": [
+        "L04-U07.control",
+        "L04-U07.let.permit",
+        "L04-U07.sound.bare"
+      ],
+      "sentenceRef": "L04-U07.s1"
     },
     {
       "id": "L04-U07-processing",
@@ -596,6 +703,22 @@
       ]
     },
     {
+      "id": "L04-U07.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を空けて録音を聞きます。使う許可を得た人と、返すよう頼まれた人を区別し、返す時刻も答えます。",
+      "answer": "カメラを使ってよいのはキム。ベンが五時に返しに来るよう頼まれています。　I let Kim use the camera. I asked Ben to bring it back at five.",
+      "reason": "let Kim use と asked Ben to bring のうち、後者が依頼です。at five は返却の時刻で、借り始めた時刻ではありません。",
+      "objectiveRefs": [
+        "L04-U07-goal-listening"
+      ],
+      "targets": [
+        "L04-U07.control",
+        "L04-U07.let.permit",
+        "L04-U07.sound.bare"
+      ],
+      "sentenceRef": "L04-U07.s3"
+    },
+    {
       "id": "L04-U07-transfer",
       "stage": "transfer",
       "prompt": "調理の場に移り、彼に包丁を使う許可を出し、彼に何を切ってほしいか、助手に何を運ぶよう言ったかを報告します。",
@@ -613,6 +736,24 @@
         "L04-U07.control",
         "L04-U07.sound.bare"
       ]
+    },
+    {
+      "id": "L04-U07.hear.transfer",
+      "stage": "transfer",
+      "prompt": "音楽会の打ち合わせです。許可されたこと、指示されたこと、話し手が望むことを、それぞれの担当者と組にして復元します。",
+      "answer": "スーが曲を選んでよい。ベンはその曲を歌うよう言われた。話し手はキムにも歌ってほしいと思っています。　We let Sue choose a song. We told Ben to sing it. I want Kim to sing too.",
+      "reason": "let の後ろは Sue とすぐに続く choose。told Ben と want Kim の後には to sing が来ます。キムが引き受けたかは分かりません。",
+      "objectiveRefs": [
+        "L04-U07-goal-listening"
+      ],
+      "targets": [
+        "L04-U07.control",
+        "L04-U07.let.permit",
+        "L04-U07.tell.direct",
+        "L04-U07.want.desire",
+        "L04-U07.sound.bare"
+      ],
+      "sentenceRef": "L04-U07.listeningExtension"
     }
   ],
   "columns": [

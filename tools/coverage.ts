@@ -228,12 +228,19 @@ export function coverage(
               : l.phonology
           ).map((a) => a.id),
     );
+    const hearing = new Set(
+      plans.flatMap((p) => p.objectives.filter((o) => o.skill === "listening").map((o) => o.id)),
+    );
     const stage = (name: string) =>
       listed.filter((id) =>
         lessons.some((l) =>
           l.activities.some(
             (a) =>
-              a.stage === name && (kind === "skills" ? a.objectiveRefs : a.targets).includes(id),
+              a.stage === name &&
+              (kind === "skills" ? a.objectiveRefs : a.targets).includes(id) &&
+              (name === "explanation" ||
+                !hearing.has(id) ||
+                l.sentences.some((s) => s.id === a.sentenceRef)),
           ),
         ),
       );

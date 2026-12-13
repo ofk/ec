@@ -425,6 +425,105 @@
         "variant": "米語",
         "sha256": "602590ae95a9654cc592ac60f4b8945b8630e9239a8cb330ddfcf332def1e5b9"
       }
+    },
+    {
+      "id": "L04-U09.listeningExtension",
+      "en": "It is ten thirty now. Mia has been waiting since ten. I have been waiting ten minutes longer than Mia.",
+      "ja": "今は十時半です。ミアは十時から待っています。私はミアより10分長く待っています。",
+      "analysis": "Mia has been waiting と I have been waiting は同じ現在まで続く動作です。ten minutes は longer の前で差を示します。",
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": "時刻の主語"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜です"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "thirty",
+          "gloss": "三十"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名ミア"
+        },
+        {
+          "surface": "has",
+          "gloss": "完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L04-U09.wait.await"
+        },
+        {
+          "surface": "since",
+          "senseRef": "L04-U09.since.start"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十時"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L04-U09.wait.await"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "minutes",
+          "gloss": "分"
+        },
+        {
+          "surface": "longer",
+          "senseRef": "L04-U09.long.duration"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜より"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名ミア"
+        }
+      ],
+      "audio": {
+        "id": "L04-U09-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "828809e3c32b5fdb0424087400b27083a0a316a801c4ad8802bf6feef76728e1"
+      },
+      "constructionRefs": [
+        "L04-U09.duration"
+      ]
     }
   ],
   "activities": [
@@ -509,6 +608,23 @@
         "L04-U09.duration",
         "L04-U09.sound.beenWeak"
       ]
+    },
+    {
+      "id": "L04-U09.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "同じ日の午後の連絡です。英字を見ずに聞き、待ち始めた時刻、報告時刻、経過時間を順に答えます。",
+      "answer": "正午から午後三時までで、三時間です。　It is three now. I have been waiting since noon.",
+      "reason": "短い have been に続く waiting が動作、since noon が起点です。冒頭の three を報告時刻として差を取ります。",
+      "objectiveRefs": [
+        "L04-U09-goal-listening"
+      ],
+      "targets": [
+        "L04-U09.duration",
+        "L04-U09.wait.await",
+        "L04-U09.since.start",
+        "L04-U09.sound.beenWeak"
+      ],
+      "sentenceRef": "L04-U09.s2"
     },
     {
       "id": "L04-U09-processing",
@@ -611,6 +727,23 @@
       ]
     },
     {
+      "id": "L04-U09.hear.revisit",
+      "stage": "revisit",
+      "prompt": "しばらく後に聞きます。長く待ったのはどちらですか。音声中の時間はその人の待ち時間全体でしょうか。",
+      "answer": "話し手の方が一時間長く待ちました。一時間は差で、実際の待ち時間全体は分かりません。　I have been waiting an hour longer than you.",
+      "reason": "an hour のすぐ後の longer than you が比較の合図です。数字だけで待ち時間を記録しないようにします。",
+      "objectiveRefs": [
+        "L04-U09-goal-listening"
+      ],
+      "targets": [
+        "L04-U09.duration",
+        "L04-U09.wait.await",
+        "L04-U09.long.duration",
+        "L04-U09.sound.beenWeak"
+      ],
+      "sentenceRef": "L04-U09.s5"
+    },
+    {
       "id": "L04-U09-transfer",
       "stage": "transfer",
       "prompt": "六時から走るあなたと、三十分待つ私。現在は朝七時です。wait と run を使って伝え、どちらが長いか比べます。",
@@ -628,6 +761,24 @@
         "L04-U09.duration",
         "L04-U09.sound.beenWeak"
       ]
+    },
+    {
+      "id": "L04-U09.hear.transfer",
+      "stage": "transfer",
+      "prompt": "朝の受付で二人がまだ待っています。現在時刻と一人の開始時刻、二人の差を聞き取り、話し手は何分待っていると分かるか説明します。",
+      "answer": "今は十時半、ミアは十時から三十分。話し手はミアより10分長く、四十分待っています。　It is ten thirty now. Mia has been waiting since ten. I have been waiting ten minutes longer than Mia.",
+      "reason": "since ten は十時が起点。ten minutes は差で、longer than Mia なのでミアの三十分に加えます。",
+      "objectiveRefs": [
+        "L04-U09-goal-listening"
+      ],
+      "targets": [
+        "L04-U09.duration",
+        "L04-U09.wait.await",
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.sound.beenWeak"
+      ],
+      "sentenceRef": "L04-U09.listeningExtension"
     }
   ],
   "columns": [

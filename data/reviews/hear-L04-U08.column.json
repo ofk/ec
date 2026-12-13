@@ -1,0 +1,34 @@
+{
+  "id": "hear-L04-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U08.column",
+  "contentHash": "e65d0623014d41fcfba771e78cdc27f9585d12a6c8392f39da348b9bbc79b1f1",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicTime",
+      "locator": "Talking about the future と Making hypotheses",
+      "check": "前版 codex-daily の照合を継承。未来の時と条件で現在形を使い、仮定で過去形を使う区別を照合。意志の will の例外があるため「通常」とするのが妥当。"
+    },
+    {
+      "sourceRef": "basicWish",
+      "locator": "Wishes と Hypotheses の現在・未来の用法",
+      "check": "前版 codex-daily の照合を継承。wish の現在の願いと過去形、現在・未来の仮定と would/could、were の用例を確認した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "前版 daily-L04-U08.column（codex-daily）の出典照合・審査を継承。昨日の所持と今の仮定を分け、今を表す副詞と過去形の共存を説明する。if があっても現在形を取り、なくても願いで過去形を取れることが機能の対比に効く。心理的な距離は整理の見方に限定。 今回の聴解追加を照合。現状を先に明示した新しい例で、had から昨日のこととは限らない根拠を拾える。"
+}

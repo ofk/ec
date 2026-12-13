@@ -225,6 +225,41 @@
           "gloss": "人名・キム"
         }
       ]
+    },
+    {
+      "id": "L00-U01.listeningExtension",
+      "en": "Hello, Lisa. Hi, Dan!",
+      "ja": "こんにちは、リサ。やあ、ダン！",
+      "analysis": "二人が来た順に別々の名前を添えて迎えます。",
+      "tokens": [
+        {
+          "surface": "Hello",
+          "senseRef": "hello.arrival"
+        },
+        {
+          "surface": "Lisa",
+          "gloss": "人名リサ"
+        },
+        {
+          "surface": "Hi",
+          "senseRef": "hi.arrival"
+        },
+        {
+          "surface": "Dan",
+          "gloss": "人名ダン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U01-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4e1a36b9e73c912e11a8d2b0d22e57d21cbc610cfe928ff26a997124ba91d0a4"
+      },
+      "constructionRefs": [
+        "address.after"
+      ]
     }
   ],
   "constructions": [
@@ -327,6 +362,22 @@
         "address.after",
         "greeting.beats"
       ]
+    },
+    {
+      "id": "L00-U01.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "駅の待ち合わせです。最初の言葉と、そのあとで呼ばれた人を記憶から答えます。",
+      "answer": "聞こえたのはハロー、次はサムです。　Hello, Sam.",
+      "reason": "挨拶の部分は二音節。続く短い音が名前です。",
+      "objectiveRefs": [
+        "greet-listening"
+      ],
+      "targets": [
+        "address.after",
+        "hello.arrival",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-1"
     },
     {
       "id": "greet-roles",
@@ -443,6 +494,22 @@
       "sentenceRef": "line-6"
     },
     {
+      "id": "L00-U01.hear.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、受付で短いほうの挨拶が聞こえたら手を上げ、呼ばれた名前を言います。",
+      "answer": "手を上げます。名前はミア。　Hi, Mia!",
+      "reason": "名前の前には一音節の Hi が聞こえます。",
+      "objectiveRefs": [
+        "greet-listening"
+      ],
+      "targets": [
+        "address.after",
+        "hi.arrival",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-2"
+    },
+    {
       "id": "greet-apply",
       "stage": "transfer",
       "prompt": "あなたは受付係です。案内係の声を聞き、名札 Ben（ベン）と Kim（キム）から呼ばれた人を選びます。その人に、今聞こえた挨拶と音節数が違う語で声をかけ、もう一人には元の語でチャットを送ってください。",
@@ -461,6 +528,23 @@
         "greeting.beats"
       ],
       "sentenceRef": "line-5"
+    },
+    {
+      "id": "L00-U01.hear.transfer",
+      "stage": "transfer",
+      "prompt": "交流会で二人が続けて入ってきました。どちらの人に短い挨拶を使いましたか。二人の名前を順に答えます。",
+      "answer": "リサ、ダンの順。二番目のダンに短い挨拶です。　Hello, Lisa. Hi, Dan!",
+      "reason": "最初の二音節と、二人目を呼ぶ前の一音節を比べます。",
+      "objectiveRefs": [
+        "greet-listening"
+      ],
+      "targets": [
+        "address.after",
+        "hello.arrival",
+        "hi.arrival",
+        "greeting.beats"
+      ],
+      "sentenceRef": "L00-U01.listeningExtension"
     }
   ],
   "columns": [

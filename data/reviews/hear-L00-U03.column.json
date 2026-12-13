@@ -1,0 +1,29 @@
+{
+  "id": "hear-L00-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U03.column",
+  "contentHash": "3b55d69d54089fa5b472dbcd8a11148a321a5c65fca1e650b3b7b8c5e21a3d57",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.4 図3.10、Affricates",
+      "check": "前版 codex-daily の照合を継承。§3.4 図3.10 の閉鎖と狭め、破擦音と破裂音に摩擦音が続く場合の区別、§3.10 の音節内の単位を確認。PDF の複数節を結ぶ抽出指紋は再現未確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "前版 phrases-L00-U03.column（codex-daily）の出典照合・審査を継承。閉鎖と摩擦の二段階と、語頭に一単位を認める分析の違いが分かる。stop の反例と分布を比べる追加の検査案がある。新しい文の中でも模型と電子部品の対比は変わらず、合成音声のみで音素分析を証明した扱いはしていない。 今回の聴解追加を照合。閉鎖から摩擦へ移る例を追加しても、二動作と一単位という分析を区別する説明は変わらない。"
+}

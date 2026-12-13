@@ -590,6 +590,37 @@
         "variant": "米語",
         "sha256": "512b7409faf6b3bb7611037a4d2ec11aab82cae9540b17d5ca8aa8113eb6ae95"
       }
+    },
+    {
+      "id": "L00-U02.listeningExtension",
+      "en": "Pin. Pin. Pen.",
+      "ja": "留め針、留め針、ペン。",
+      "analysis": "一語ずつの品名です。最初の二つは pin、最後だけ pen です。",
+      "tokens": [
+        {
+          "surface": "Pin",
+          "senseRef": "pin.fastener"
+        },
+        {
+          "surface": "Pin",
+          "senseRef": "pin.fastener"
+        },
+        {
+          "surface": "Pen",
+          "senseRef": "pen.ink"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2932b5bef2a0b07071a3683dd012a66a63339f379fe6052e1230051b209aa695"
+      },
+      "constructionRefs": [
+        "L00-U02.label"
+      ]
     }
   ],
   "activities": [
@@ -710,6 +741,22 @@
         "L00-U02.have.possess",
         "L00-U02.phrase"
       ]
+    },
+    {
+      "id": "L00-U02.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "文字を見ずに聞きます。紙に線を引く道具と布を留める道具のどちらですか。真ん中の字を大小で書いてください。",
+      "answer": "線を引くペン。中央は E と e です。　Pen.",
+      "reason": "一音節の中央に /ɛ/ があります。文字の名前 /iː/ とは分けて覚えます。",
+      "objectiveRefs": [
+        "L00-U02.goal.listening"
+      ],
+      "targets": [
+        "L00-U02.label",
+        "pen.ink",
+        "L00-U02.sound.vowelPair"
+      ],
+      "sentenceRef": "L00-U02.s1"
     },
     {
       "id": "L00-U02.processing",
@@ -837,6 +884,23 @@
       ]
     },
     {
+      "id": "L00-U02.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で二品を聞きます。先の品の中央の字名を言い、後の品とはどこの音が違うか答えます。",
+      "answer": "最初は留め針で、中央の字名は I（アイ）。次はペンです。　Pin. Pen.",
+      "reason": "最初は /ɪ/、次は /ɛ/。前後の /p/ と /n/ は同じです。",
+      "objectiveRefs": [
+        "L00-U02.goal.listening"
+      ],
+      "targets": [
+        "L00-U02.label",
+        "pin.fastener",
+        "pen.ink",
+        "L00-U02.sound.vowelPair"
+      ],
+      "sentenceRef": "L00-U02.s4"
+    },
+    {
       "id": "L00-U02.transfer",
       "stage": "transfer",
       "prompt": "電話で「一番目と三番目が書く道具、真ん中が留め具」と伝え、文字の違いを聞き返されたら小文字で返信してください。",
@@ -877,6 +941,23 @@
         "L00-U02.have.possess",
         "L00-U02.phrase"
       ]
+    },
+    {
+      "id": "L00-U02.hear.transfer",
+      "stage": "transfer",
+      "prompt": "展示準備で道具を三つ配ります。左から順に品名が聞こえます。布を留められるのはどの二か所ですか。最後の品の中央の一字も書きます。",
+      "answer": "左と中央が留め針。最後はペンなので e です。　Pin. Pin. Pen.",
+      "reason": "二度続く /ɪ/ の後で /ɛ/ に替わります。三つの音節を一つずつ棚の位置に対応させます。",
+      "objectiveRefs": [
+        "L00-U02.goal.listening"
+      ],
+      "targets": [
+        "L00-U02.label",
+        "pin.fastener",
+        "pen.ink",
+        "L00-U02.sound.vowelPair"
+      ],
+      "sentenceRef": "L00-U02.listeningExtension"
     }
   ],
   "columns": [

@@ -632,6 +632,53 @@
         "variant": "米語",
         "sha256": "ca0be258aa4dc5c3b2827e9b4359f3d70d4f9b263bb19d404dfa3ceb10e56d1e"
       }
+    },
+    {
+      "id": "L00-U09.listeningExtension",
+      "en": "The new bag. The book. The file.",
+      "ja": "例の新しい袋。例の本。例のファイル。",
+      "analysis": "new は一番目の品だけを修飾します。",
+      "tokens": [
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "new",
+          "senseRef": "new.recent"
+        },
+        {
+          "surface": "bag",
+          "gloss": "袋"
+        },
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "file",
+          "senseRef": "file.document"
+        }
+      ],
+      "audio": {
+        "id": "L00-U09-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "be5d15e4d3f770c2c6b0afc2e6ce55d98ecc370830169b84ef09333dd6743e4c"
+      },
+      "constructionRefs": [
+        "L00-U09.phrases"
+      ]
     }
   ],
   "activities": [
@@ -757,6 +804,24 @@
         "L00-U09.take.carry",
         "L00-U09.phrase"
       ]
+    },
+    {
+      "id": "L00-U09.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "版の違いを聞きます。相手はどんな物を、もう特定できるとして話しましたか。",
+      "answer": "例の新しいファイルです。　The new file.",
+      "reason": "最初の短い the は、聞き手がどれか分かるという前提を置きます。",
+      "objectiveRefs": [
+        "L00-U09.goal.listening"
+      ],
+      "targets": [
+        "L00-U09.phrases",
+        "the.known",
+        "new.recent",
+        "file.document",
+        "L00-U09.sound.grouping"
+      ],
+      "sentenceRef": "L00-U09.s1"
     },
     {
       "id": "L00-U09.processing",
@@ -889,6 +954,24 @@
       ]
     },
     {
+      "id": "L00-U09.hear.revisit",
+      "stage": "revisit",
+      "prompt": "音声を聞き直し、本とファイルを表す二つのまとまりを区切って書きます。新しいのはどちらですか。",
+      "answer": "本で一旦切れ、新しいのはファイルです。　The book. The new file.",
+      "reason": "二度目の the の後に new が聞こえます。",
+      "objectiveRefs": [
+        "L00-U09.goal.listening"
+      ],
+      "targets": [
+        "L00-U09.phrases",
+        "the.known",
+        "new.recent",
+        "file.document",
+        "L00-U09.sound.grouping"
+      ],
+      "sentenceRef": "L00-U09.s4"
+    },
+    {
       "id": "L00-U09.transfer",
       "stage": "transfer",
       "prompt": "入荷したばかりの袋と、既に話題の新しいファイルを二つの札に分けます。袋は初めて紹介します。",
@@ -930,6 +1013,24 @@
         "L00-U09.take.carry",
         "L00-U09.phrase"
       ]
+    },
+    {
+      "id": "L00-U09.hear.transfer",
+      "stage": "transfer",
+      "prompt": "棚卸しで三つの品名が流れます。読み上げ順に並べ、新しいと明示された一つに丸を付けます。",
+      "answer": "袋、本、ファイルの順。丸は袋です。　The new bag. The book. The file.",
+      "reason": "最初の名詞の前だけに条件が加わります。英語のまとまりを聞いてから日本語の品名に戻します。",
+      "objectiveRefs": [
+        "L00-U09.goal.listening"
+      ],
+      "targets": [
+        "L00-U09.phrases",
+        "the.known",
+        "new.recent",
+        "file.document",
+        "L00-U09.sound.grouping"
+      ],
+      "sentenceRef": "L00-U09.listeningExtension"
     }
   ],
   "columns": [

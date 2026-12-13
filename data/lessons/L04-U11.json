@@ -511,6 +511,121 @@
         "variant": "米語",
         "sha256": "25b84d4ed471e6d7453e0ac38751f8a53c6400e44d9c0441ba7eeb308dcde7d8"
       }
+    },
+    {
+      "id": "L04-U11.listeningExtension",
+      "en": "First, I went to the hall. Then I saw it was closed. Finally, I went home. Next time, I will call before I go.",
+      "ja": "まず会館に行きました。次に閉まっていると気づきました。最後に家に帰りました。次回は行く前に電話します。",
+      "analysis": "it は会館です。三つの順序語と過去形の後、will call で予定に切り替え、before 以下で出発より先だと示します。",
+      "tokens": [
+        {
+          "surface": "First",
+          "senseRef": "L04-U11.first.sequence"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "went",
+          "gloss": "行った"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "hall",
+          "gloss": "会館"
+        },
+        {
+          "surface": "Then",
+          "senseRef": "L04-U11.then.next"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "saw",
+          "gloss": "気づいた"
+        },
+        {
+          "surface": "it",
+          "gloss": "それが"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉まっている"
+        },
+        {
+          "surface": "Finally",
+          "senseRef": "L04-U11.finally.last"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "went",
+          "gloss": "行った"
+        },
+        {
+          "surface": "home",
+          "gloss": "家へ"
+        },
+        {
+          "surface": "Next",
+          "gloss": "次の"
+        },
+        {
+          "surface": "time",
+          "gloss": "回"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "go",
+          "gloss": "行く"
+        }
+      ],
+      "audio": {
+        "id": "L04-U11-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f84a2c88368c01878ed38e7e511d64a61bfd64c67719bae6c3ac0cd7cf402b3a"
+      },
+      "constructionRefs": [
+        "L04-U11.procedure"
+      ]
     }
   ],
   "activities": [
@@ -596,6 +711,22 @@
         "L04-U11.procedure",
         "L04-U11.sound.steps"
       ]
+    },
+    {
+      "id": "L04-U11.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "音声を聞き、最後に行った作業と理由を分けて答えます。問題がいつからあったかも分かりますか。",
+      "answer": "最後に新しいものを一部印刷しました。名簿が古かったからです。古くなった時点は分かりません。　Finally, I printed a new copy because the list was old.",
+      "reason": "Finally が最後の行動、because の後ろが理由です。この組だけで日付やそれまでの作業時間は指定されません。",
+      "objectiveRefs": [
+        "L04-U11-goal-listening"
+      ],
+      "targets": [
+        "L04-U11.procedure",
+        "L04-U11.finally.last",
+        "L04-U11.sound.steps"
+      ],
+      "sentenceRef": "L04-U11.s3"
     },
     {
       "id": "L04-U11-processing",
@@ -703,6 +834,21 @@
       ]
     },
     {
+      "id": "L04-U11.hear.revisit",
+      "stage": "revisit",
+      "prompt": "後で再生します。次回どの順で作業するかを、先に行うことから答えます。すでに実行済みですか。",
+      "answer": "まず日付を確認し、次に名簿を印刷する予定です。実行済みとは言っていません。　Next time, I will check the date before I print the list.",
+      "reason": "Next time と will が予定の合図。before I print から、確認は印刷の前だと分かります。",
+      "objectiveRefs": [
+        "L04-U11-goal-listening"
+      ],
+      "targets": [
+        "L04-U11.procedure",
+        "L04-U11.sound.steps"
+      ],
+      "sentenceRef": "L04-U11.s6"
+    },
+    {
       "id": "L04-U11-transfer",
       "stage": "transfer",
       "prompt": "店でサイズを確認せず箱を買い、小さすぎて交換しました。経緯と改善案を四文でまとめ、なぜ交換したかに口頭で答えます。交換するは exchange。",
@@ -720,6 +866,24 @@
         "L04-U11.procedure",
         "L04-U11.sound.steps"
       ]
+    },
+    {
+      "id": "L04-U11.hear.transfer",
+      "stage": "transfer",
+      "prompt": "展示会へ行った人の失敗談です。最初の行き先、そこで分かった問題、最後にしたことを復元し、次回の対策も挙げます。",
+      "answer": "最初に会館へ行き、閉まっていると気づき、最後に帰宅。次回は出かける前に電話します。　First, I went to the hall. Then I saw it was closed. Finally, I went home. Next time, I will call before I go.",
+      "reason": "First、Then、Finally が過去の三段階を区切ります。Next time からはこれから行う対策です。",
+      "objectiveRefs": [
+        "L04-U11-goal-listening"
+      ],
+      "targets": [
+        "L04-U11.procedure",
+        "L04-U11.first.sequence",
+        "L04-U11.then.next",
+        "L04-U11.finally.last",
+        "L04-U11.sound.steps"
+      ],
+      "sentenceRef": "L04-U11.listeningExtension"
     }
   ],
   "columns": [

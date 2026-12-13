@@ -1,0 +1,41 @@
+{
+  "id": "hear-L00-U05",
+  "schemaVersion": 1,
+  "entityId": "L00-U05",
+  "contentHash": "83844a9b464b035f80b8e955179df42bf3a337de57d0bf40f0f7f7b68b79de41",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root / codex-basic / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 音声やリズム、英語と日本語の違い",
+      "check": "前版 codex-daily の照合を継承。日本語と英語のリズムの違いを身近な語で確かめる第2章と対応。手拍子をとってから別の持ち物を聞き直す活動へつながる。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。paper 425、pencil 見出し外、and 3、at 23、she 24、but 25、from 26、by 27、will 28、or 29、say 30。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§§3.10、3.11 Stress 冒頭と囲み",
+      "check": "前版 codex-daily の照合を継承。§3.10 の音節核と周辺部、§3.11 冒頭の強さ・長さ・高さと一定間隔に基づく言語分類への疑問を確認。PDF の複数節の抽出指紋は再現未確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "読解の目標に二重の「を」があり、筆記では二品とも必要か一品で足りるかが同じ予定に見えた。",
+      "resolution": "読解では二つの物を結ぶ and を手掛かりにし、筆記は一日目と二日目で必要な物の条件を分けた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版 phrases-L00-U05（codex-daily）の出典照合・審査を継承。紙を材料として示す paper と一本の a pencil に、両方なら and、選択肢なら or、後者を除くなら but not を使う。Did she say と She will bring は動詞の原形で続く。 今回の聴解追加を照合。二つの名詞句がそれぞれ a を伴い、材料を示す paper の例との違いも確認できる。",
+  "translation": "at the desk と by the door が人と机の位置をそれぞれ示し、from Kim はメモの送り手。窓際のスーの例は候補の二番目の鉛筆を持参する訳に一致。 今回の聴解追加を照合。先に鉛筆一本、次に留め針一本で洋裁の二品に合う。",
+  "scope": "紙と鉛筆の音節と強勢を土台に、持参する物を聞き直す。飲み物への転移では量を指定せず water と tea のどちらかを確認する。 今回の聴解追加を照合。pin は既習で、二音節の pencil の強勢を新しい品の組合せでも試せる。",
+  "audio": "前版の所見。「pen と pencil の後半の違いに加え、選択を求める or の前後にある二つの候補を確認。and の弱形は例示として扱う。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 19件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s1 と s2 の順を反転しても a が付くのは鉛筆。転移は二品とも a を伴う。",
+  "assessment": "筆記は一日目の両方と二日目のどちらか一方を区別し、両日に矛盾する指示が残らない。発話で日英のリズムの違いを確認できる。 今回の聴解追加を照合。再訪は pen との識別に必要な後半を問い、転移は強く聞こえる位置を問う。通常の一音節語が先の組合せとは異なる。"
+}

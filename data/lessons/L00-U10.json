@@ -590,6 +590,57 @@
         "variant": "米語",
         "sha256": "38033a42dc56cb2104ee7228cbfaf6001a7a1d16c01af1b048ec2f816e289c82"
       }
+    },
+    {
+      "id": "L00-U10.listeningExtension",
+      "en": "You send two bags. We get the bags.",
+      "ja": "あなたが袋を二つ送り、私たちがその袋を受け取ります。",
+      "analysis": "送る対象を個数で示し、受け取るときは同じ袋を the で指定します。",
+      "tokens": [
+        {
+          "surface": "You",
+          "senseRef": "you.addressee"
+        },
+        {
+          "surface": "send",
+          "senseRef": "send.transmit"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "bags",
+          "gloss": "袋の複数"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちが"
+        },
+        {
+          "surface": "get",
+          "senseRef": "get.receive"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bags",
+          "gloss": "袋の複数"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "26ad15c57eb7f38b85eb0d4557e2a393879e38f5f29fe3e6c422867f6fc9aa89"
+      },
+      "constructionRefs": [
+        "L00-U10.direction"
+      ]
     }
   ],
   "activities": [
@@ -713,6 +764,23 @@
         "L00-U10.could.request",
         "L00-U10.phrase"
       ]
+    },
+    {
+      "id": "L00-U10.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "同僚同士で担当を決めます。聞いたとおりなら、相手が送るのですか、受け取るのですか。",
+      "answer": "相手が受け取ります。　You get the file.",
+      "reason": "You が主語で、続く /ɡ/ が受領の動詞の手掛かりです。",
+      "objectiveRefs": [
+        "L00-U10.goal.listening"
+      ],
+      "targets": [
+        "L00-U10.direction",
+        "you.addressee",
+        "get.receive",
+        "L00-U10.sound.onset"
+      ],
+      "sentenceRef": "L00-U10.s2"
     },
     {
       "id": "L00-U10.processing",
@@ -844,6 +912,22 @@
       ]
     },
     {
+      "id": "L00-U10.hear.revisit",
+      "stage": "revisit",
+      "prompt": "もう一度聞き、ファイルの進む矢印の始点は相手側か、こちら側かを判断します。",
+      "answer": "こちら側です。　We send the file.",
+      "reason": "We が /s/ から始まる動詞の前にあります。",
+      "objectiveRefs": [
+        "L00-U10.goal.listening"
+      ],
+      "targets": [
+        "L00-U10.direction",
+        "send.transmit",
+        "L00-U10.sound.onset"
+      ],
+      "sentenceRef": "L00-U10.s1"
+    },
+    {
       "id": "L00-U10.transfer",
       "stage": "transfer",
       "prompt": "遠くの担当者へ本を送る手順です。受け手を先に述べ、次に自分たちの作業を伝えます。",
@@ -884,6 +968,24 @@
         "L00-U10.could.request",
         "L00-U10.phrase"
       ]
+    },
+    {
+      "id": "L00-U10.hear.transfer",
+      "stage": "transfer",
+      "prompt": "宅配の引き継ぎを聞きます。荷物の種類と個数、送り手と受け手を配送票に記してください。",
+      "answer": "袋二つ。相手からこちらへ届きます。　You send two bags. We get the bags.",
+      "reason": "前半の send、後半の get をそれぞれの主語と組にして確認します。",
+      "objectiveRefs": [
+        "L00-U10.goal.listening"
+      ],
+      "targets": [
+        "L00-U10.direction",
+        "you.addressee",
+        "send.transmit",
+        "get.receive",
+        "L00-U10.sound.onset"
+      ],
+      "sentenceRef": "L00-U10.listeningExtension"
     }
   ],
   "columns": [

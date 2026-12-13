@@ -599,6 +599,49 @@
         "variant": "米語",
         "sha256": "d86a692e2e19a429c288e494f9d5bed7dba61a2bd7de8e0e66ec5c6b4ef497a8"
       }
+    },
+    {
+      "id": "L00-U03.listeningExtension",
+      "en": "A ship. A chip. A pen.",
+      "ja": "船一隻、チップ一個、ペン一本。",
+      "analysis": "三つの品名の前に一つずつ a が付きます。最初の二つは品名の頭だけで区別します。",
+      "tokens": [
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "ship",
+          "senseRef": "ship.vessel"
+        },
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "chip",
+          "senseRef": "chip.component"
+        },
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U03-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a0f883f56b04c01efb2ce7116342526ace830101cfa4ad40acc1de75274d119e"
+      },
+      "constructionRefs": [
+        "L00-U03.noun-label"
+      ]
     }
   ],
   "activities": [
@@ -722,6 +765,23 @@
         "L00-U03.that.distant",
         "L00-U03.phrase"
       ]
+    },
+    {
+      "id": "L00-U03.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "箱の札を読み上げます。船の模型と電子部品のどちらが一つ入っていますか。品名の最初に息を一度止めますか。",
+      "answer": "電子部品が一個。品名の初めに息を止めます。　A chip.",
+      "reason": "弱い a に続く /tʃ/ は閉鎖を摩擦とともに解きます。後半の /ɪp/ だけでは決まりません。",
+      "objectiveRefs": [
+        "L00-U03.goal.listening"
+      ],
+      "targets": [
+        "L00-U03.noun-label",
+        "a.indefinite",
+        "chip.component",
+        "L00-U03.sound.digraph"
+      ],
+      "sentenceRef": "L00-U03.s2"
     },
     {
       "id": "L00-U03.processing",
@@ -853,6 +913,23 @@
       ]
     },
     {
+      "id": "L00-U03.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を置いて二品を聞きます。港の展示に使う模型は何番目ですか。部品と取り違えないための音も挙げます。",
+      "answer": "一番目が船です。出だしに /ʃ/ の摩擦があります。次はペンです。　A ship. A pen.",
+      "reason": "一番目は a の直後から息を通せます。二番目は /p/ で唇を閉じて始まります。",
+      "objectiveRefs": [
+        "L00-U03.goal.listening"
+      ],
+      "targets": [
+        "L00-U03.noun-label",
+        "a.indefinite",
+        "ship.vessel",
+        "L00-U03.sound.digraph"
+      ],
+      "sentenceRef": "L00-U03.s4"
+    },
+    {
       "id": "L00-U03.transfer",
       "stage": "transfer",
       "prompt": "展示担当が最初に読み上げる品物だけを部品一個に交換します。交換後の両方をメモし、口頭でも知らせてください。",
@@ -894,6 +971,24 @@
         "L00-U03.that.distant",
         "L00-U03.phrase"
       ]
+    },
+    {
+      "id": "L00-U03.hear.transfer",
+      "stage": "transfer",
+      "prompt": "修理会場で三つの箱の中身を順に聞きます。電子部品の箱だけ技師に渡します。何番ですか。前後の箱には何がありますか。",
+      "answer": "二番目を渡します。一番目が船、三番目がペンです。　A ship. A chip. A pen.",
+      "reason": "最初の品名は /ʃ/、次は /tʃ/。二つ目で舌が一度通路をふさぐ点に注意します。",
+      "objectiveRefs": [
+        "L00-U03.goal.listening"
+      ],
+      "targets": [
+        "L00-U03.noun-label",
+        "a.indefinite",
+        "ship.vessel",
+        "chip.component",
+        "L00-U03.sound.digraph"
+      ],
+      "sentenceRef": "L00-U03.listeningExtension"
     }
   ],
   "columns": [

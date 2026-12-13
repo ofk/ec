@@ -635,6 +635,45 @@
         "variant": "米語",
         "sha256": "b20fdfc68540e8ffa5980567e91c088885910f71a5d2d34bd7c91c828f04ad50"
       }
+    },
+    {
+      "id": "L00-U05.listeningExtension",
+      "en": "A pencil and a pin.",
+      "ja": "鉛筆一本と留め針一本。",
+      "analysis": "and の前後がそれぞれ a で始まる一品のまとまりです。",
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pencil",
+          "senseRef": "pencil.graphite"
+        },
+        {
+          "surface": "and",
+          "senseRef": "and.join"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pin",
+          "gloss": "留め針"
+        }
+      ],
+      "audio": {
+        "id": "L00-U05-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4a85508d68912857c3e1440125bc193981b86d19d8ca4ff5e5496a38a5d961af"
+      },
+      "constructionRefs": [
+        "L00-U05.paired-items"
+      ]
     }
   ],
   "activities": [
@@ -760,6 +799,24 @@
         "L00-U05.say.utter",
         "L00-U05.phrase"
       ]
+    },
+    {
+      "id": "L00-U05.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "持ち物を聞いて、枚数の指定がない品と一本と分かる品を順に挙げます。それぞれの目立つ音節は前と後のどちらですか。",
+      "answer": "紙、鉛筆一本の順。どちらの品名も前の音節です。　Paper and a pencil.",
+      "reason": "paper と pencil は前に強勢があります。and の後の軽い a は pencil の方に付きます。",
+      "objectiveRefs": [
+        "L00-U05.goal.listening"
+      ],
+      "targets": [
+        "L00-U05.paired-items",
+        "paper.material",
+        "and.join",
+        "pencil.graphite",
+        "L00-U05.sound.stress"
+      ],
+      "sentenceRef": "L00-U05.s1"
     },
     {
       "id": "L00-U05.processing",
@@ -892,6 +949,24 @@
       ]
     },
     {
+      "id": "L00-U05.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に再生します。一本と数えるのは先の品ですか、後の品ですか。短いペンという名と区別できる箇所も挙げます。",
+      "answer": "最初の鉛筆です。強い pen の後に弱い部分が続きます。次が紙です。　A pencil and paper.",
+      "reason": "a が最初の品に付きます。pencil の後半 /səl/ まで聞いてから、次の and で二品を分けます。",
+      "objectiveRefs": [
+        "L00-U05.goal.listening"
+      ],
+      "targets": [
+        "L00-U05.paired-items",
+        "pencil.graphite",
+        "and.join",
+        "paper.material",
+        "L00-U05.sound.stress"
+      ],
+      "sentenceRef": "L00-U05.s2"
+    },
+    {
       "id": "L00-U05.transfer",
       "stage": "transfer",
       "prompt": "梱包係に頼んだ二品を聞き、留め針を鉛筆に変更。変更した物を先にして、声と文字で伝えます。",
@@ -934,6 +1009,23 @@
         "L00-U05.say.utter",
         "L00-U05.phrase"
       ]
+    },
+    {
+      "id": "L00-U05.hear.transfer",
+      "stage": "transfer",
+      "prompt": "洋裁教室で布に印を付ける道具と留める道具を頼まれました。先に渡す品は何ですか。二音節の品名のどこを強く読むかも示します。",
+      "answer": "先が鉛筆、後が留め針。鉛筆の前半に強勢があります。　A pencil and a pin.",
+      "reason": "pencil は最初が強く後ろが弱い二音節です。and a の後に一音節の pin が来ます。",
+      "objectiveRefs": [
+        "L00-U05.goal.listening"
+      ],
+      "targets": [
+        "L00-U05.paired-items",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.sound.stress"
+      ],
+      "sentenceRef": "L00-U05.listeningExtension"
     }
   ],
   "columns": [

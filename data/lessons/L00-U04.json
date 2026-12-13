@@ -483,6 +483,33 @@
         "variant": "米語",
         "sha256": "25e0a63119756e54c72da13c9d62e7095a18b4db19be2ff79d158cec1dc461e1"
       }
+    },
+    {
+      "id": "L00-U04.listeningExtension",
+      "en": "Meet Ben.",
+      "ja": "ベンに会って。",
+      "analysis": "Meet が求める動作、Ben が会う相手。音の同じ meat ではこの指示が作れません。",
+      "tokens": [
+        {
+          "surface": "Meet",
+          "senseRef": "meet.encounter"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "ベン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U04-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c0018eab26114c7b8f7a99d8fb72248793f6e4ca4cc331b983c79b4daac8894c"
+      },
+      "constructionRefs": [
+        "L00-U04.sign"
+      ]
     }
   ],
   "activities": [
@@ -601,6 +628,22 @@
         "L00-U04.as.role",
         "L00-U04.phrase"
       ]
+    },
+    {
+      "id": "L00-U04.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を伏せて連絡を聞きます。必要なのは買い物と出迎えのどちらですか。決め手になった名前と、最初の語の綴りを答えます。",
+      "answer": "出迎えです。名前はケン、最初の語は meet。　Meet Ken.",
+      "reason": "後ろの Ken が出迎える相手です。最初の /miːt/ だけでは肉の meat と区別できません。",
+      "objectiveRefs": [
+        "L00-U04.goal.listening"
+      ],
+      "targets": [
+        "L00-U04.sign",
+        "meet.encounter",
+        "L00-U04.sound.vowelTeams"
+      ],
+      "sentenceRef": "L00-U04.s1"
     },
     {
       "id": "L00-U04.processing",
@@ -726,6 +769,22 @@
       ]
     },
     {
+      "id": "L00-U04.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で買い物係の二品のメモを聞きます。最初は何ですか。母音を表す二文字と、次の品も答えます。",
+      "answer": "最初は肉で ea、次はペン一本です。　Meat. A pen.",
+      "reason": "二品とも買い物メモの品名です。食材に当たる meat を選びます。二つ目の pen の母音は /ɛ/ です。",
+      "objectiveRefs": [
+        "L00-U04.goal.listening"
+      ],
+      "targets": [
+        "L00-U04.sign",
+        "meat.food",
+        "L00-U04.sound.vowelTeams"
+      ],
+      "sentenceRef": "L00-U04.s4"
+    },
+    {
       "id": "L00-U04.transfer",
       "stage": "transfer",
       "prompt": "二品を聞いて英語でメモします。その後、同音の動作に替えて「パットと会って」と別の連絡を作ります。",
@@ -766,6 +825,22 @@
         "L00-U04.as.role",
         "L00-U04.phrase"
       ]
+    },
+    {
+      "id": "L00-U04.hear.transfer",
+      "stage": "transfer",
+      "prompt": "催事場の係が一人の来客について伝えます。何を頼まれましたか。最初の語と名前の母音を聞き比べ、ペンの母音と同じ方を答えます。",
+      "answer": "ベンに会う指示です。後ろの名前の母音がペンと同じです。　Meet Ben.",
+      "reason": "最初は /iː/、Ben は /ɛ/ です。人名を伴う指示なので最初の語を meet と書けます。",
+      "objectiveRefs": [
+        "L00-U04.goal.listening"
+      ],
+      "targets": [
+        "L00-U04.sign",
+        "meet.encounter",
+        "L00-U04.sound.vowelTeams"
+      ],
+      "sentenceRef": "L00-U04.listeningExtension"
     }
   ],
   "columns": [

@@ -1,0 +1,41 @@
+{
+  "id": "hear-L04-U12",
+  "schemaVersion": 1,
+  "entityId": "L04-U12",
+  "contentHash": "c10b4fd2275f303a10e2d4592e2b3bdecc3351cc7b0452ee4425d371501d5c85",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicArg",
+      "locator": "Toulmin Argument の三要素と関連図",
+      "check": "前版 codex-daily の照合を継承。Purdue の議論モデルで主張、根拠、両者をつなぐ前提を区別し、前提が暗黙にもなり得ることを照合。図書配達は教材上の設定。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版 codex-daily の照合を継承。SFI Rank を照合。change 113、reason 256、service 223。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.140 社会的な話題での活動",
+      "check": "前版 codex-daily の照合を継承。社会的話題に関する要点を読む・聞く、資料に基づき意見と理由を交わす・発表する・書く活動が確認できた。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "読解の配達実績と能力が混ざり、that の語釈が二義を区別していなかった。",
+      "resolution": "can が加わり、that は節を導く用法と指示に分かれた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版 daily-L04-U12（codex-daily）の出典照合・審査を継承。自治体の配達について can が能力、may が見通し、should が提案を示す。二つの曜日を比較する理由の節も成立する。 今回の聴解追加を照合。受付時間と利用可能時間を対比し、should による提案と could と instead による代案を続ける。",
+  "translation": "本文の軒数と別の町の人数を切り分け、増便の費用を確定した支出にしていない。 今回の聴解追加を照合。終了は四時。二十人が来られるのは五時を過ぎてからで、時間変更と電話対応は別々の案。",
+  "scope": "資料の要約、提案の発表、反対案に対する理由の問い、別の手段と懸念を含む筆記を実際に課している。 今回の聴解追加を照合。配達曜日の変更で増便と曜日移動を区別し、別の架空の町で同じ提案の組み立てを使う。",
+  "audio": "前版の所見。「s4 の希望二十人と提供十人の差を照合。s5 では移動前後の曜日を対比させ、両日実施と区別する。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 8件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s2 の理由と s5 の from と to、転移の four、twenty people、after five が別の種類の情報として対応する。",
+  "assessment": "読解・聴解・筆記・口頭にそれぞれ開館時間、バス、公園、座席を割り当て、根拠がある異論を認める。 今回の聴解追加を照合。曜日を移すことを二日とも利用可とせず、転移では時間のずれを根拠にして二案を区別する。決定事項にしない。"
+}

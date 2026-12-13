@@ -64,7 +64,13 @@ test("deliberate mutations block the pilot", () => {
     ["VOC-03", (v) => (v.sentences[0].tokens[0].senseRef = "future")],
     ["COL-01", (v) => (v.columns[0].requiredUnitRefs = ["L00-U02"])],
     ["REF-01", (v) => (v.activities[2].objectiveRefs = [v.columns[0].id])],
-    ["VOC-02", (v) => v.activities.find((a) => a.stage === "revisit")!.targets.pop()],
+    [
+      "VOC-02",
+      (v) => {
+        for (const a of v.activities.filter((a) => a.stage === "revisit"))
+          a.targets = a.targets.filter((t) => t !== v.phonology[0].id);
+      },
+    ],
     ["PHO-01", (v) => (v.words[0].audio.sha256 = "0".repeat(64))],
     ["RGT-01", (v) => (v.words[0].audio.rightsRef = "restricted")],
     ["ASM-02", (v) => (v.activities[0].prompt = p.exam.sections[0].anchor)],
@@ -154,4 +160,29 @@ test("the reviewed pilot needs a distinct approval for each current target", () 
     expect(accepted(records, reviewTargets(pilot, changed, sources)[0])).toBe(false);
   }
   expect(codes(pilot)).toContain("COL-01");
+});
+
+test("listening requires different recordings for recall, review and unseen transfer", () => {
+  const check = (mutate: (activity: (typeof l.activities)[number]) => void) => {
+    const draft = structuredClone(l);
+    const transfer = draft.activities.find((a) => a.id === l.id + ".hear.transfer")!;
+    mutate(transfer);
+    expect(codes(draft)).toContain("PHO-01");
+  };
+  check((a) => {
+    delete a.sentenceRef;
+  });
+  check((a) => {
+    a.sentenceRef = l.activities.find((t) => t.stage === "listening")!.sentenceRef!;
+  });
+  check((a) => {
+    a.prompt += l.sentences.find((s) => s.id === a.sentenceRef)!.en;
+  });
+  const draft = structuredClone(l);
+  for (const revisit of draft.activities.filter((a) => a.stage === "revisit")) {
+    revisit.sentenceRef = draft.activities.find(
+      (a) => a.id === l.id + ".hear.retrieval",
+    )!.sentenceRef!;
+  }
+  expect(codes(draft)).toContain("PHO-01");
 });

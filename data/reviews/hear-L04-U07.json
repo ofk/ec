@@ -1,0 +1,41 @@
+{
+  "id": "hear-L04-U07",
+  "schemaVersion": 1,
+  "entityId": "L04-U07",
+  "contentHash": "aa57a11f23d907a9317458e36d7c4fec925792d9a42d4909ba1445fc8cf00e87",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicVerb",
+      "locator": "冒頭の二構文と verb + noun + to + infinitive",
+      "check": "前版 codex-daily の照合を継承。導入部の wanted と told の例、let と make の原形、want の直後に to 不定詞が来る例をそれぞれ確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版 codex-daily の照合を継承。SFI Rank を照合。let 174、want 76、tell 103。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "前版 codex-daily の照合を継承。対照表の目的語＋原形不定詞と tell、want 等の目的語＋to 不定詞に対応。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "再訪で use を「借りる」としており、持ち出しの許可まで得たと読めた。",
+      "resolution": "問いを「使う許可」に修正。返却を依頼された人は別で、使用できる人と区別される。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版 daily-L04-U07（codex-daily）の出典照合・審査を継承。let him try と tell him to try で代名詞の格を保ち、動詞に応じて不定詞の形を変えている。want に続く人の有無も説明する。 今回の聴解追加を照合。let Sue choose の原形と、told Ben、want Kim に続く to sing の対比が成立。",
+  "translation": "機材の使用許可と返却の依頼を分け、指示されたことと履行済みの行為を混同しない。 今回の聴解追加を照合。選曲するスー、歌う指示を受けたベン、参加を望まれたキムを取り違えていない。",
+  "scope": "機材引き継ぎの筆記では let と ask を併用し、目的語が後の動詞の動作主となることを練習する。 今回の聴解追加を照合。機材の使用許可と返却依頼から、歌う人を選ぶ相談へ移す。キムの同意までは仮定しない。",
+  "audio": "前版の所見。「s4 の told と let、s5 での me と不定詞の境界を照合。弱い to を聞き落とす可能性も考慮する。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 8件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s1 の me が点検者、s3 の Kim が使用者、Ben が返却を頼まれた人。転移では三人分の動詞を確認。",
+  "assessment": "机、早退、電話、車へと対象を替え、誰が許し誰が行動するか、という目標を保つ。 今回の聴解追加を照合。返却時刻と指示の種類を分け、転移で語順だけに頼らず let、told、want の使い分けを問える。"
+}

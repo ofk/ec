@@ -497,6 +497,129 @@
         "variant": "米語",
         "sha256": "edccf7a67c2fc53e4a056444c143f91b52ab37fd6f3761f7debde7149352f5a5"
       }
+    },
+    {
+      "id": "L04-U12.listeningExtension",
+      "en": "Our service ends at four. Twenty people can only come after five. I think we should change the hours. We could help them by phone instead.",
+      "ja": "窓口の対応は四時で終わります。二十人は五時を過ぎてからしか来られません。時間を変えるべきだと思います。代わりに電話で手助けする案もあります。",
+      "analysis": "最初の二文は設定上の事実。I think we should 以下に提案、could と instead を使った最後の文に代案が続きます。",
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "service",
+          "senseRef": "L04-U12.service.public"
+        },
+        {
+          "surface": "ends",
+          "gloss": "終了する"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜時に"
+        },
+        {
+          "surface": "four",
+          "gloss": "四"
+        },
+        {
+          "surface": "Twenty",
+          "gloss": "二十"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "come",
+          "gloss": "来る"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜を過ぎて"
+        },
+        {
+          "surface": "five",
+          "gloss": "五時"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "think",
+          "gloss": "思う"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜すべき"
+        },
+        {
+          "surface": "change",
+          "senseRef": "L04-U12.change.modify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "hours",
+          "gloss": "時間帯"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜する案もある"
+        },
+        {
+          "surface": "help",
+          "gloss": "手助けする"
+        },
+        {
+          "surface": "them",
+          "gloss": "その人たちを"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "phone",
+          "gloss": "電話"
+        },
+        {
+          "surface": "instead",
+          "gloss": "代わりに"
+        }
+      ],
+      "audio": {
+        "id": "L04-U12-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7f64ef48f5278b1ee79f9c4b46c3323d4d805e84535cefe46aa69ef06ebe3a12"
+      },
+      "constructionRefs": [
+        "L04-U12.argument"
+      ]
     }
   ],
   "activities": [
@@ -581,6 +704,23 @@
         "L04-U12.argument",
         "L04-U12.sound.emphasis"
       ]
+    },
+    {
+      "id": "L04-U12.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "音声のうち話し手の提案と根拠を分けます。サービスをどう変えるかまで決定しましたか。",
+      "answer": "土曜の希望者の方が多いので、サービスを変更すべきだという提案です。具体的な方法は未定です。　I think we should change the service because more people want it on Saturday.",
+      "reason": "I think we should が提案、because 以下が理由です。Saturday は希望者の多い曜日で、決定した日ではありません。",
+      "objectiveRefs": [
+        "L04-U12-goal-listening"
+      ],
+      "targets": [
+        "L04-U12.argument",
+        "L04-U12.change.modify",
+        "L04-U12.service.public",
+        "L04-U12.sound.emphasis"
+      ],
+      "sentenceRef": "L04-U12.s2"
     },
     {
       "id": "L04-U12-processing",
@@ -676,6 +816,22 @@
       ]
     },
     {
+      "id": "L04-U12.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後に聞きます。元の曜日と移動先を区別してください。両方の曜日とも利用できることになりましたか。",
+      "answer": "月曜から土曜へ移す案です。両日利用できると決まってはいません。　We could move the service from Monday to Saturday.",
+      "reason": "from が元の曜日、to が移動先です。could move は変更の候補で、増便の決定ではありません。",
+      "objectiveRefs": [
+        "L04-U12-goal-listening"
+      ],
+      "targets": [
+        "L04-U12.argument",
+        "L04-U12.service.public",
+        "L04-U12.sound.emphasis"
+      ],
+      "sentenceRef": "L04-U12.s5"
+    },
+    {
       "id": "L04-U12-transfer",
       "stage": "transfer",
       "prompt": "公共相談窓口の案内です。The service has ten places in the morning and ten in the afternoon. Five people want the morning and fifteen want the afternoon. We could change the hours or add staff. 定員（places）の再配分か増員（add staff）か。二文で問題と提案を書き、理由と反論への答えを口頭で加えます。",
@@ -693,6 +849,23 @@
         "L04-U12.argument",
         "L04-U12.sound.emphasis"
       ]
+    },
+    {
+      "id": "L04-U12.hear.transfer",
+      "stage": "transfer",
+      "prompt": "別の町の架空の相談窓口についての説明です。受付終了時刻と利用者の事情を聞き、提案の理由と別案を整理します。",
+      "answer": "受付は四時までで、二十人は五時までに来られません。時間を変更する案と、代わりに電話で対応する案があります。　Our service ends at four. Twenty people can only come after five. I think we should change the hours. We could help them by phone instead.",
+      "reason": "four が現在の締め切りです。Twenty people と after five が変更を求める理由です。instead が電話による別案を示します。",
+      "objectiveRefs": [
+        "L04-U12-goal-listening"
+      ],
+      "targets": [
+        "L04-U12.argument",
+        "L04-U12.service.public",
+        "L04-U12.change.modify",
+        "L04-U12.sound.emphasis"
+      ],
+      "sentenceRef": "L04-U12.listeningExtension"
     }
   ],
   "columns": [

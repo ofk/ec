@@ -318,3 +318,75 @@ test("storage unavailable keeps the text readable and the gate closed", async ({
   await expect(page.locator("[data-required] details")).toHaveCount(0);
   await expect(page.locator("article h1")).toBeVisible();
 });
+
+test("the plural history stays closed until chapter credit and closes on reload", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 780 });
+  await page.goto("/units/L00-U08/");
+  const history = page.locator('[id="L00-U08.history"] details');
+  await expect(history).toHaveCount(0);
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.click("#skip");
+  await expect(history).toHaveCount(1);
+  await expect(history).not.toHaveAttribute("open", "");
+  // Scrolling through lessons can update the last practice block. Isolate column actions.
+  await page.evaluate(() => {
+    document.documentElement.style.fontSize = "150%";
+  });
+  await history.evaluate((el) => el.scrollIntoView({ behavior: "instant", block: "center" }));
+  await expect(history.locator("summary")).toBeInViewport();
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+      ),
+  );
+  const before = await snapshot(page);
+  await history.locator("summary").click();
+  await expect(history).toContainText("footes");
+  await expect(history).toContainText("bēc");
+  await expect(history).toContainText("stānas");
+  await expect(history).toContainText("fōtiz");
+  await history.locator("h4").scrollIntoViewIfNeeded();
+  expect(
+    await page.evaluate(() => document.documentElement.scrollWidth - innerWidth),
+  ).toBeLessThanOrEqual(0);
+  expect(await snapshot(page)).toEqual(before);
+  await page.reload();
+  await expect(history).not.toHaveAttribute("open", "");
+});
+
+const recordings = Object.keys(manifest.files).filter((f) => f.endsWith(".wav"));
+for (let start = 0; start < recordings.length; start += 150) {
+  const group = recordings.slice(start, start + 150);
+  test(
+    "browser decodes non-silent local recordings " + (start + 1) + "–" + (start + group.length),
+    async ({ page }) => {
+      await page.goto("/");
+      const failed = await page.evaluate(async (names) => {
+        const ctx = new OfflineAudioContext(1, 1, 22050);
+        const errors: string[] = [];
+        async function decode(name: string) {
+          try {
+            const res = await fetch("/" + name);
+            const audio = await ctx.decodeAudioData(await res.arrayBuffer());
+            if (
+              !res.ok ||
+              !Number.isFinite(audio.duration) ||
+              audio.duration <= 0 ||
+              !audio.getChannelData(0).some((v) => Math.abs(v) > 0.001)
+            )
+              errors.push(name);
+          } catch {
+            errors.push(name);
+          }
+        }
+        for (let i = 0; i < names.length; i += 6)
+          await Promise.all(names.slice(i, i + 6).map(decode));
+        return errors;
+      }, group);
+      expect(failed).toEqual([]);
+    },
+  );
+}

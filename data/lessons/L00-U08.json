@@ -638,6 +638,45 @@
         "variant": "米語",
         "sha256": "f6b8e18c0149678001f402d6c900fcbd40e29a0dc6f7db881c0f1143e2e45c3d"
       }
+    },
+    {
+      "id": "L00-U08.listeningExtension",
+      "en": "Two books and two bags.",
+      "ja": "本二冊と袋二つ。",
+      "analysis": "二つの名詞がそれぞれ two を伴います。",
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "books",
+          "senseRef": "book.volume"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "bags",
+          "senseRef": "bag.container"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "049611705507222aa23116ad85d085a8bdc2f1f96c7172e716868a7b72186955"
+      },
+      "constructionRefs": [
+        "L00-U08.plural"
+      ]
     }
   ],
   "activities": [
@@ -761,6 +800,23 @@
         "L00-U08.what.thing",
         "L00-U08.phrase"
       ]
+    },
+    {
+      "id": "L00-U08.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "聞こえた物を貸出票に描きます。何をいくつ描けばよいですか。",
+      "answer": "袋を二つ。　Two bags.",
+      "reason": "品名の最後は声を伴う /z/。数字の音とも照合します。",
+      "objectiveRefs": [
+        "L00-U08.goal.listening"
+      ],
+      "targets": [
+        "L00-U08.plural",
+        "two.count",
+        "bag.container",
+        "L00-U08.sound.endings"
+      ],
+      "sentenceRef": "L00-U08.s2"
     },
     {
       "id": "L00-U08.processing",
@@ -892,6 +948,22 @@
       ]
     },
     {
+      "id": "L00-U08.hear.revisit",
+      "stage": "revisit",
+      "prompt": "昨日と別の予約です。名前の最後にもう一音節加わる乗り物なら何台でしょう。",
+      "answer": "バス二台です。　Two buses.",
+      "reason": "語幹末が /s/ なので複数では音節が増えます。",
+      "objectiveRefs": [
+        "L00-U08.goal.listening"
+      ],
+      "targets": [
+        "L00-U08.plural",
+        "two.count",
+        "L00-U08.sound.endings"
+      ],
+      "sentenceRef": "L00-U08.s5"
+    },
+    {
       "id": "L00-U08.transfer",
       "stage": "transfer",
       "prompt": "備品を確認し、音声で聞いた個数を入れ替えて別の支店用に記入します。さらに二台のバスも手配するつもりで読み上げてください。",
@@ -933,6 +1005,24 @@
         "L00-U08.what.thing",
         "L00-U08.phrase"
       ]
+    },
+    {
+      "id": "L00-U08.hear.transfer",
+      "stage": "transfer",
+      "prompt": "図書の配送所で注文を聞きます。本一冊を袋一つに入れるとしたら、どちらかが余りますか。",
+      "answer": "本が二冊、袋が二つ。どちらも余りません。　Two books and two bags.",
+      "reason": "最初の /ks/ で本、次の /ɡz/ で袋。両方の前で同じ数を聞き取れます。",
+      "objectiveRefs": [
+        "L00-U08.goal.listening"
+      ],
+      "targets": [
+        "L00-U08.plural",
+        "two.count",
+        "book.volume",
+        "bag.container",
+        "L00-U08.sound.endings"
+      ],
+      "sentenceRef": "L00-U08.listeningExtension"
     }
   ],
   "columns": [

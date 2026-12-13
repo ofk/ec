@@ -264,6 +264,34 @@ export function validate(
         .flatMap((a) => a.objectiveRefs),
       "PED-01",
     );
+    for (const goal of p.objectives.filter((o) => o.skill === "listening")) {
+      const samples = (stage: string) =>
+        l.activities
+          .filter((a) => a.stage === stage && a.objectiveRefs.includes(goal.id))
+          .flatMap((a) => {
+            const s = l.sentences.find((row) => row.id === a.sentenceRef);
+            return s && !a.prompt.toLowerCase().includes(s.en.toLowerCase()) ? [s] : [];
+          });
+      const first = samples("retrieval");
+      const later = samples("revisit");
+      const earlier = new Set([
+        ...first,
+        ...later,
+        ...samples("listening"),
+        ...samples("repetition"),
+      ]);
+      const independent = samples("transfer").some(
+        (s) =>
+          !l.words.some((w) => w.exampleRef === s.id) &&
+          [...earlier].every((row) => row.en !== s.en && row.audio.sha256 !== s.audio.sha256) &&
+          l.activities.every((a) => a.stage === "transfer" || a.sentenceRef !== s.id),
+      );
+      if (
+        !first.some((a) => later.some((b) => a.en !== b.en && a.audio.sha256 !== b.audio.sha256)) ||
+        !independent
+      )
+        error("PHO-01", l.id, goal.id, "想起・再訪の異なる音声と新しい転移用音声を確認");
+    }
     const evidence = reviewTargets(l, p, sources);
     for (const c of l.columns) {
       register(c.id);

@@ -1,0 +1,46 @@
+{
+  "id": "hear-L04-U09",
+  "schemaVersion": 1,
+  "entityId": "L04-U09",
+  "contentHash": "bc96e07439fccc20539255b2730358031027b6edb44ddbca07a73d894abe8248",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPerf",
+      "locator": "Present perfect continuous",
+      "check": "前版 codex-daily の照合を継承。have または has と been および -ing の組、継続を強調する使い方、状態動詞での制限の三点を確認した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "前版 codex-daily の照合を継承。SFI Rank を照合。since 191、long 115、wait 403。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.50 現在完了進行形",
+      "check": "前版 codex-daily の照合を継承。解説の動作の継続を示す用法と、仕分けの経過・差を述べる筆記を照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "時刻を記す It と数詞に一般的な語釈が付き、試験の午前午後が明示されていなかった。",
+      "resolution": "時刻の語釈と同日の午後という条件を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "時間差の表記「十分」が「じゅうぶん」にも読める。",
+      "resolution": "新作和訳と解答は「10分」に改訂され、起点の説明も時刻のみを示す。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版 daily-L04-U09（codex-daily）の出典照合・審査を継承。疑問文の have と主語の位置、三単現での has、比較対象での I have 以下の省略が正確。時点と長さを選び分けている。 今回の聴解追加を照合。Mia has been waiting と I have been waiting が主語の違いに応じて切り替わり、longer than に差の長さが付く。",
+  "translation": "an hour longer の一時間は待ち時間の差であると訳し、正午から同日午後の時間差を正しく復元している。 今回の聴解追加を照合。十時開始、十時半現在でミアは30分。話し手の待ち時間はそこに10分加えて40分で整合。",
+  "scope": "現在完了進行形で仕分けの開始時刻・長さ・差を一つの業務メモにする。転移では異なる動作を比較。 今回の聴解追加を照合。同じ日の午後や朝といった場面の条件を和文で与え、時刻・差・継続時間を区別する。",
+  "audio": "前版の所見。「s4 では四時からの仕分けと五時からの待機、s5 で差に焦点を置く。been の母音差を許容。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 8件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s2 では noon を起点とし、s5 は差の一時間。新作は ten が時刻と分数の別々の位置に出る。",
+  "assessment": "読解を同日の午後に固定し、六十分と二十分から四十分差を計算できる。試験の筆記と口頭は人物や起点を変更する。 今回の聴解追加を照合。最初の経過時間、差だけしか聞こえない場合、経過時間と差を合わせた計算の三つを区別できる。"
+}

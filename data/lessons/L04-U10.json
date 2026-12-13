@@ -413,6 +413,69 @@
         "variant": "米語",
         "sha256": "f6bbd673fe9b7175e4cf1894e8f3da4085fcebdfe79fce2769e62a791c910c61"
       }
+    },
+    {
+      "id": "L04-U10.listeningExtension",
+      "en": "Lee said, “I have two tickets.” “I need one,” Ben replied.",
+      "ja": "リーは「私は切符を二枚持っています」と言い、ベンは「一枚必要です」と返しました。",
+      "analysis": "発言者の表示が最初の引用では前、次の引用では後ろにあります。I を発言ごとに割り当て、one は tickets と同じ種類の物一つとして読みます。",
+      "tokens": [
+        {
+          "surface": "Lee",
+          "gloss": "人名リー"
+        },
+        {
+          "surface": "said",
+          "senseRef": "L04-U10.say.speak"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "two",
+          "gloss": "二枚の"
+        },
+        {
+          "surface": "tickets",
+          "gloss": "切符の複数"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "one",
+          "gloss": "同じ種類の物一つ"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "replied",
+          "senseRef": "L04-U10.reply.respond"
+        }
+      ],
+      "audio": {
+        "id": "L04-U10-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a1a3de03771d137d724396f0d0bdb9a7bd1809c3801b85628b53923442a3dfa6"
+      },
+      "constructionRefs": [
+        "L04-U10.quote"
+      ]
     }
   ],
   "activities": [
@@ -496,6 +559,22 @@
         "L04-U10.quote",
         "L04-U10.sound.quoteTone"
       ]
+    },
+    {
+      "id": "L04-U10.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "話者名の付いた短い引用を聞き、誰が何について所有を主張したかを、見分ける特徴も含めて答えます。",
+      "answer": "ミアが青いバッグを自分の物だと言いました。　Mia said, “This blue bag is mine.”",
+      "reason": "said の前の Mia が発言者です。引用の最後の mine は記録を読んだ人ではなくミアの持ち物だと示します。",
+      "objectiveRefs": [
+        "L04-U10-goal-listening"
+      ],
+      "targets": [
+        "L04-U10.quote",
+        "L04-U10.say.speak",
+        "L04-U10.sound.quoteTone"
+      ],
+      "sentenceRef": "L04-U10.s1"
     },
     {
       "id": "L04-U10-processing",
@@ -598,6 +677,23 @@
       ]
     },
     {
+      "id": "L04-U10.hear.revisit",
+      "stage": "revisit",
+      "prompt": "前に聞いた会話から、何を持っていると述べたのは誰か、次の人が何を求めているかを復元します。貸す許可は出ましたか。",
+      "answer": "サムがペンを持っています。ミアが借りてよいか尋ねました。許可の返事はありません。　Sam said, “I have a pen.” Mia replied, “May I borrow it?”",
+      "reason": "Sam said と Mia replied で声の主が替わります。二つ目の I はミアで、it はサムのペンを指します。",
+      "objectiveRefs": [
+        "L04-U10-goal-listening"
+      ],
+      "targets": [
+        "L04-U10.quote",
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.sound.quoteTone"
+      ],
+      "sentenceRef": "L04-U10.s5"
+    },
+    {
       "id": "L04-U10-transfer",
       "stage": "transfer",
       "prompt": "鍵を巡る会話を記録します。キムの I need a key. にリーが I have one. と答えたときの引用を書き、続けてキムに「それを借りてもいい？」と言わせます。",
@@ -615,6 +711,23 @@
         "L04-U10.quote",
         "L04-U10.sound.quoteTone"
       ]
+    },
+    {
+      "id": "L04-U10.hear.transfer",
+      "stage": "transfer",
+      "prompt": "劇場での会話を後から聞きます。切符を何枚持つ人が誰で、どちらが何枚必要としているのか、受け渡しまで確認できるかを答えます。",
+      "answer": "リーが二枚持ち、ベンが一枚必要としています。渡したとは言っていません。　Lee said, “I have two tickets.” “I need one,” Ben replied.",
+      "reason": "最初の I の話者は Lee。後半は発言者の名前が最後にあり、Ben と分かります。one は切符一枚を指します。",
+      "objectiveRefs": [
+        "L04-U10-goal-listening"
+      ],
+      "targets": [
+        "L04-U10.quote",
+        "L04-U10.say.speak",
+        "L04-U10.reply.respond",
+        "L04-U10.sound.quoteTone"
+      ],
+      "sentenceRef": "L04-U10.listeningExtension"
     }
   ],
   "columns": [

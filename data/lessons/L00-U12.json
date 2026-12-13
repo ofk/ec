@@ -615,6 +615,53 @@
         "variant": "米語",
         "sha256": "10b8e5234cf1aada173ba1d3447cec35520175f56b114b81fc1bfe87a15ef3cd"
       }
+    },
+    {
+      "id": "L00-U12.listeningExtension",
+      "en": "Check the bag. Open the new list.",
+      "ja": "袋を点検して、新しい一覧を開いてください。",
+      "analysis": "前半で点検、後半で表示へと操作と対象の両方が変わります。",
+      "tokens": [
+        {
+          "surface": "Check",
+          "senseRef": "check.verify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bag",
+          "gloss": "袋"
+        },
+        {
+          "surface": "Open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "list",
+          "senseRef": "list.record"
+        }
+      ],
+      "audio": {
+        "id": "L00-U12-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8b83b20b42e2063dd93fbd8d5711b115072ab3a96f0c1ae9e5e71cd7d0fb63da"
+      },
+      "constructionRefs": [
+        "L00-U12.sequence"
+      ]
     }
   ],
   "activities": [
@@ -753,6 +800,23 @@
       ]
     },
     {
+      "id": "L00-U12.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "出発係の声を聞きます。聞き手に点検を頼んでいますか。自分たちの作業を述べていますか。",
+      "answer": "自分たちが一覧を点検すると述べています。　We check the list.",
+      "reason": "We は話し手の側を含みます。動作だけで始まる指示とは異なります。",
+      "objectiveRefs": [
+        "L00-U12.goal.listening"
+      ],
+      "targets": [
+        "L00-U12.sequence",
+        "check.verify",
+        "list.record",
+        "L00-U12.sound.chunk"
+      ],
+      "sentenceRef": "L00-U12.s2"
+    },
+    {
       "id": "L00-U12.processing",
       "stage": "processing",
       "prompt": "Open the list. Check the file. を読み、点検する物と開く物を実行順に言います。",
@@ -875,6 +939,23 @@
       ]
     },
     {
+      "id": "L00-U12.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し時間を置いて連絡を再生し、二つ目の操作と、最初から変わらない対象を答えます。",
+      "answer": "送る操作です。対象は一覧。　Check the list. Send it.",
+      "reason": "Send の後の it は直前の list を指します。",
+      "objectiveRefs": [
+        "L00-U12.goal.listening"
+      ],
+      "targets": [
+        "L00-U12.sequence",
+        "check.verify",
+        "list.record",
+        "L00-U12.sound.chunk"
+      ],
+      "sentenceRef": "L00-U12.s4"
+    },
+    {
       "id": "L00-U12.handover",
       "stage": "transfer",
       "prompt": "新しい担当者の Mia に話し掛けます。あなたは Sam です。名乗った後、新しい一覧を開いてから確認するよう頼み、別れを告げます。次は二人の役を交代します。",
@@ -932,6 +1013,23 @@
         "L00-U12.way.route",
         "L00-U12.phrase"
       ]
+    },
+    {
+      "id": "L00-U12.hear.transfer",
+      "stage": "transfer",
+      "prompt": "荷物検査の係から二つの依頼が来ました。新人が一覧を点検しようとしています。正しい作業を順に教えてください。",
+      "answer": "先に袋の点検、それから新しい一覧を開きます。　Check the bag. Open the new list.",
+      "reason": "最初の動詞ではなく最後の動詞が list に対応します。",
+      "objectiveRefs": [
+        "L00-U12.goal.listening"
+      ],
+      "targets": [
+        "L00-U12.sequence",
+        "check.verify",
+        "list.record",
+        "L00-U12.sound.chunk"
+      ],
+      "sentenceRef": "L00-U12.listeningExtension"
     }
   ],
   "columns": [

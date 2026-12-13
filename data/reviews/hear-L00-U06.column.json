@@ -1,0 +1,29 @@
+{
+  "id": "hear-L00-U06.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U06.column",
+  "contentHash": "9e69d939659075f6b82879e305463cf55a6bef5758cf27c89080cd62b865ad98",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes、Typical word-class suffixes の検索本文",
+      "check": "前版 codex-daily の照合を継承。Cambridge の検索表示で book が複数の品詞にまたがる例、接尾辞による判別の限界、主要部を説明する段落を確認。3段落の抽出指紋も再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "前版 phrases-L00-U06.column（codex-daily）の出典照合・審査を継承。分布を調べる二つの枠で plan の用法を切り分ける。work に a を付ける場合には数えられる解釈への変化も伴うと指摘し、検査失敗を品詞の不在としない。追加の about the plan は名詞の解釈を独立に支える。 今回の聴解追加を照合。plan の分布を音から確かめ、名詞の環境から動詞の環境への対比を保っている。"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hear-L00-U07",
+  "schemaVersion": 1,
+  "entityId": "L00-U07",
+  "contentHash": "59d236cca275e5a66405a66f2fd8a0050d909e02e2c0207c974e464ea5d85f73",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 書くことア、語順への気付き",
+      "check": "前版 codex-daily の照合を継承。英語と日本語の語順を比較し、聞き慣れた型の英文を写して一箇所を置き換える。付録の言語材料と書く活動に関する記述に対応。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。help 133、call 105、they 13、can 38、which 39、there 40、know 41、more 42、get 43、who 44。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Transitive and intransitive verbs",
+      "check": "前版 codex-daily の照合を継承。British Council で節の主語を名詞句とする説明、他動詞と目的語、命令文の例外と help の両用を確認。練習リンクを除く指定区間の指紋も再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "前版 phrases-L00-U07（codex-daily）の出典照合・審査を継承。We call Jo. の発信者と We get more calls の受信者を区別。Which team は help の主語、Who do you know there? の Who は知っている相手を尋ねる。 今回の聴解追加を照合。call と help の目的語に同じ人名を置いて、主語で担当を変える構造。",
+  "translation": "曜日ごとの着信が増える側と応援を受ける側が英語と日本語で一致。金曜への転移で They と Ken の変更が保たれる。 今回の聴解追加を照合。電話先と助けられる人はともにリー。電話係と支援係は別で訳も対応する。",
+  "scope": "既習の help の相手は後置し、班を問うまとまりを主語に置く。目的語を問う who の例を主語と決め付けない。some など後続語彙を必要としない。 今回の聴解追加を照合。一組の語が作る主語、短い代名詞、相手を表す文末の人名を既習の動詞で扱う。",
+  "audio": "前版の所見。「s3 で二人の名前を一まとまりとして追い、追加の which team と who の行為者を確認。know の語頭と who の w の扱いも整合。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 17件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s3 は三人のうち二人が主語で、s2 は目的語だけが人名。転移の二つの Lee を確認。",
+  "assessment": "書き写しは Sue と Tim を入れ替え、音声での訂正は別人名を使う。新作は班と人を尋ねる範囲に限るため、発信者・受信者を問う目的を保持できる。 今回の聴解追加を照合。二件で相手が共通することを確かめてから最後の相手だけを訂正する。先頭の二語の変化と文末の強調を区別できる。"
+}
