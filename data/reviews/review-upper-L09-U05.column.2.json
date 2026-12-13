@@ -1,0 +1,34 @@
+{
+  "id": "review-upper-L09-U05.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U05.column.2",
+  "contentHash": "19787cca929f3f3c9739228433eb5c9d39f063dc08c314252fdad359d804c7df",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bFAQ",
+      "locator": "FAQ の定義、英米の発音",
+      "check": "frequently asked question という形と、F を母音から始め Q に主強勢を置く読みを確認。"
+    },
+    {
+      "sourceRef": "bIndefinite",
+      "locator": "How do you know when to use the indefinite articles? と Exceptions",
+      "check": "綴りにかかわらず直後の音で選び、you の出だしのような u の前では a になる。F の文字名と frequently、U.S. の対照が妥当。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "文字名と展開形で先頭の音を比較し、発音による冠詞の予測を検査。大文字という競合説に U.S.、中心語で決める説に short FAQ の反例を与え、逆向きの推定にも留保。"
+}

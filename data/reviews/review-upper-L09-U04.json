@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L09-U04",
+  "schemaVersion": 1,
+  "entityId": "L09-U04",
+  "contentHash": "5acaf7ecda5c67f39af51566299bfc1cdeee5e3635d5d9045bae008b73ad500b",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aDerive",
+      "locator": "他動詞の語義・発音と方程式を含む文献の用例",
+      "check": "from で元を示し、導かれたものを目的語に取る。計算操作を別に述べさせるのは用例と矛盾せず、受け身と能動での位置も正しい。"
+    },
+    {
+      "sourceRef": "aCalculate",
+      "locator": "American Dictionary の動詞・名詞発音と Business English の語義",
+      "check": "calculate では第一、calculation では第三音節に主強勢が置かれ、副強勢と入れ替わる。名詞化に伴う差の観察ができる。"
+    },
+    {
+      "sourceRef": "aSuffix",
+      "locator": "ELI 538 Rules 6-1・6-3 の派生比較と例外",
+      "check": "estimate と estimated は主強勢が同位置。estimator と estimation、indicator と indication の対照および television の留保を照合した。"
+    },
+    {
+      "sourceRef": "aWeighted",
+      "locator": "NIST WEIGMEAN, Description 式2-19・2-20",
+      "check": "値の重み付きの合計を重みの合計で割る式。室別人数を頻度として総時間を復元する説明と、二室を同じ重みで扱う計算を区別できている。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 basic statistics の Lemma・SFI Rank",
+      "check": "derive 1982 位を確認。replicate、protocol、sampling、cohort は追加専門語であり、この順位の対象と区別した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "旧聴解転移の待ち時間・途中で離れた人の除外は L09-U12 試験と場面が重なった。",
+      "resolution": "読者の開閉時刻と飛ばした章を扱う対話に替わり、時刻の補足と分母を変更する条件、訳、語注を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "-ion の手前を強めると一般化すると例外の扱いが曖昧になる。",
+      "resolution": "本編はここで扱う calculation などに限定し、コラムで例外を扱う構成に修正された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "derived an estimate of the distance from the positions と by dividing ... の使い分けによって、出所を示す操作と計算を再現させる操作を分離している。",
+  "translation": "傾きや曲線の情報を欠く地図の各点、券を購入して欠席した人、読者が飛ばした章の扱いまで、対象の選び方と情報の不足が区別できる。",
+  "scope": "元資料、推定、一般化のための条件を読み分ける設計。日別件数の指数と沿岸データの二短問から、再訪一回を人数と混同しない博物館の読解まで発展している。",
+  "audio": "動詞の語尾が変わる場合と名詞の主強勢の位置を分けた説明を確認。観客・読書時間の各台本では、質問により回答が限定される。台本と割当のみを確認した。",
+  "assessment": "位置記録・訪問数・読書時間・注水の推定から、試験での通勤記録、実働時間、教室の集計、分類者の一致へと題材を変える。新聴解は読まなかった章を分母に戻す手続きの追問があり、他章の試験とも重ならない。"
+}

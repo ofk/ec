@@ -1,0 +1,1572 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aDerive",
+    "aCalculate",
+    "aSuffix",
+    "aWeighted",
+    "ngsl"
+  ],
+  "introduction": "論文の要旨には「移動距離を推定した」とあります。研究者が実際に記録したのは、道の数か、出発時刻か、あるいは地図上の点でしょうか。方法の節から出発点となる資料、操作、得られた量を組み立て直し、読者が同じ計算を試せるように説明します。",
+  "summary": "自分の説明だけを読み、同じ資料から別の値を求める手順が残っていないか探します。除いた例や割り算の分母が足りなければ補います。次に、数値が正しく再現できても、結論を別の場所や時期に広げるには何が要るか英語で記します。",
+  "words": [
+    {
+      "id": "L09-U04.focus.derive",
+      "lemma": "derive",
+      "pos": "動詞",
+      "forms": [
+        "derive",
+        "derives",
+        "derived",
+        "deriving"
+      ],
+      "ipa": "/dɪˈraɪv/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U04-term-derive",
+        "rightsRef": "formant",
+        "sha256": "d44b9a78f302b1b8757332ef600cbbd9b0fe87f8496eba1a85be95c55f4da41a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を導き出す",
+      "register": "研究や技術の説明で、derive a formula from … や derive an estimate from … のように、得たものとその根拠をつなぎます。この動詞だけで、計算の具体的な手順や妥当性が分かるわけではありません。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1982。語義別の順位ではありません。",
+      "pattern": "We derived an estimate of the distance from the positions marked on the map. To calculate it, we joined the points with straight lines. Our calculation ignored any bends between the points.　地図上に印を付けた位置から距離の推定値を求めました。計算するに当たって各点を直線で結びました。点と点の間の曲がりは計算に入れていません。",
+      "exampleRef": "L09-U04.worked"
+    },
+    {
+      "id": "L09-U04.scene.replicate",
+      "lemma": "replicate",
+      "pos": "動詞",
+      "forms": [
+        "replicate",
+        "replicated"
+      ],
+      "ipa": "/ˈrɛpləkeɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U04-term-replicate",
+        "rightsRef": "formant",
+        "sha256": "3c42bedbbf8b8ecc59ecb1efc0a0f35daa93306ec1357d9020f4eaa1eb4f5203",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "再現する",
+      "register": "replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Could another team replicate the study with this protocol alone?　別の班がこの手順だけで研究を再現できますか。",
+      "exampleRef": "L09-U04.usage.replicate.example"
+    },
+    {
+      "id": "L09-U04.scene.protocol",
+      "lemma": "protocol",
+      "pos": "名詞",
+      "forms": [
+        "protocol"
+      ],
+      "ipa": "/ˈproʊtəkɑl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U04-term-protocol",
+        "rightsRef": "formant",
+        "sha256": "a6afdd2065c62096402690132de586a82775d1ce42ced913573cfe365b5e81f3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "実施手順",
+      "register": "replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Could another team replicate the study with this protocol alone?　別の班がこの手順だけで研究を再現できますか。",
+      "exampleRef": "L09-U04.usage.replicate.example"
+    },
+    {
+      "id": "L09-U04.scene.sampling",
+      "lemma": "sampling",
+      "pos": "名詞",
+      "forms": [
+        "sampling"
+      ],
+      "ipa": "/ˈsæmplɪŋ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U04-term-sampling",
+        "rightsRef": "formant",
+        "sha256": "c7148e241d15458ccf3d9a911d15c31d51cc846c3f9d05919daffc7763a60f65",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "標本抽出",
+      "register": "cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Did the sampling method change between the first cohort and the second?　最初の集団と二つ目の集団で標本の抽出方法は変わりましたか。",
+      "exampleRef": "L09-U04.usage.sampling.example"
+    },
+    {
+      "id": "L09-U04.scene.cohort",
+      "lemma": "cohort",
+      "pos": "名詞",
+      "forms": [
+        "cohort"
+      ],
+      "ipa": "/ˈkoʊhɔrt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U04-term-cohort",
+        "rightsRef": "formant",
+        "sha256": "151b5d8c54af9a11d490b092de4647fe158f95debe764f31a7d219b4759306ae",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "共通の条件を持つ集団",
+      "register": "cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Did the sampling method change between the first cohort and the second?　最初の集団と二つ目の集団で標本の抽出方法は変わりましたか。",
+      "exampleRef": "L09-U04.usage.sampling.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U04.academic",
+      "form": "We derived ＋ 推定値・式など ＋ from ＋ 資料・前提 … ／ 値 ＋ was derived from …",
+      "meaning": "derive と結び付く語の組み合わせに注目します。現地で観測をする場合は record a time（時刻を記録する）、その記録から値を求める場合は derive an estimate とすると二段階を区別できます。",
+      "conditions": "まず from 以下に元の情報、derive の直後に得られたものを入れます。受け身で結果を先に出すときは、それが主語に移ります。具体的な計算方法を示すには by と動詞の -ing 形で操作を補うか、次の文に計算を書きます。",
+      "contrast": "We derived a rate from the counts. は件数から率を得たという関係だけを述べています。We divided the total count by the number of hours. を足すと、一時間当たりの件数を求めたと分かります。",
+      "exampleRef": "L09-U04.worked"
+    },
+    {
+      "id": "L09-U04.usage.replicate",
+      "lexicalRefs": [
+        "L09-U04.scene.replicate",
+        "L09-U04.scene.protocol"
+      ],
+      "form": "We followed the published protocol but could not replicate the result.",
+      "meaning": "公表された手順に従いましたが結果を再現できませんでした。",
+      "conditions": "replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "contrast": "Could another team replicate the study with this protocol alone?　別の班がこの手順だけで研究を再現できますか。",
+      "exampleRef": "L09-U04.usage.replicate.example"
+    },
+    {
+      "id": "L09-U04.usage.sampling",
+      "lexicalRefs": [
+        "L09-U04.scene.sampling",
+        "L09-U04.scene.cohort"
+      ],
+      "form": "The sampling method excluded half the original cohort.",
+      "meaning": "その抽出方法では元の集団の半数が対象外になりました。",
+      "conditions": "cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "contrast": "Did the sampling method change between the first cohort and the second?　最初の集団と二つ目の集団で標本の抽出方法は変わりましたか。",
+      "exampleRef": "L09-U04.usage.sampling.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U04.sound.academic",
+      "rule": "米語で動詞 calculate は最初の音節、名詞 calculation は後ろから二つ目の /leɪ/ に主強勢があります。ここで扱う calculation など、-ion の付いた名詞では、その手前を目立たせます。",
+      "contrast": "calculated では語尾が伸びても主強勢は最初です。耳に残る /eɪ/ だけを目印にせず、後ろに続く音と、文中で主語や動詞が必要な位置かを確かめます。",
+      "exampleRef": "L09-U04.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U04.worked",
+      "en": "We derived an estimate of the distance from the positions marked on the map. To calculate it, we joined the points with straight lines. Our calculation ignored any bends between the points.",
+      "ja": "地図上に印を付けた位置から距離の推定値を求めました。計算するに当たって各点を直線で結びました。点と点の間の曲がりは計算に入れていません。",
+      "analysis": "derived の後が推定値、from の後が位置です。calculate と calculation の主強勢を移して読むと、前者では操作に、後者では計算の限界に話が進みます。実際に歩いた距離の測定とは異なります。",
+      "audio": {
+        "id": "L09-U04-line-0",
+        "rightsRef": "formant",
+        "sha256": "5ef5b420253bf7c02beaa716ef6a7196a72a16fb45492062a87ce97feb70156c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.academic"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "derived",
+          "senseRef": "L09-U04.focus.derive"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "estimate",
+          "gloss": "推定値、推定する"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、〜に関する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "distance",
+          "gloss": "距離"
+        },
+        {
+          "surface": "from",
+          "gloss": "基にした情報を示す、〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "positions",
+          "gloss": "位置"
+        },
+        {
+          "surface": "marked",
+          "gloss": "印を付けた"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "To",
+          "gloss": "目的や不定詞を導く"
+        },
+        {
+          "surface": "calculate",
+          "gloss": "計算する"
+        },
+        {
+          "surface": "it",
+          "gloss": "推定値を指す"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "joined",
+          "gloss": "結んだ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "points",
+          "gloss": "点"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜を使って"
+        },
+        {
+          "surface": "straight",
+          "gloss": "直線の"
+        },
+        {
+          "surface": "lines",
+          "gloss": "線"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "calculation",
+          "gloss": "計算"
+        },
+        {
+          "surface": "ignored",
+          "gloss": "考慮に入れなかった"
+        },
+        {
+          "surface": "any",
+          "gloss": "どのような〜も"
+        },
+        {
+          "surface": "bends",
+          "gloss": "曲がり"
+        },
+        {
+          "surface": "between",
+          "gloss": "〜の間の"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "points",
+          "gloss": "点"
+        }
+      ]
+    },
+    {
+      "id": "L09-U04.listening.1",
+      "en": "To calculate the cost per trip, we divided the total fare by the number of trips. Our calculation included return trips but excluded the cost of meals.",
+      "ja": "一回当たりの移動費を求めるため、運賃の合計を移動回数で割りました。帰りの移動も計算に入れましたが、食事代は含めませんでした。",
+      "analysis": "per trip と by the number of trips が対応します。名詞を置いた文で範囲が補われます。",
+      "audio": {
+        "id": "L09-U04-line-1",
+        "rightsRef": "formant",
+        "sha256": "4d20d8c246f14ffb60cf1fd9ac3a5d5ea1b2b1d72c3e3a1a4cd52a5222bb6949",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.academic"
+      ],
+      "tokens": [
+        {
+          "surface": "To",
+          "gloss": "目的や不定詞を導く"
+        },
+        {
+          "surface": "calculate",
+          "gloss": "計算する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "per",
+          "gloss": "〜当たりの"
+        },
+        {
+          "surface": "trip",
+          "gloss": "一回の移動"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "divided",
+          "gloss": "割った"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "total",
+          "gloss": "合計の"
+        },
+        {
+          "surface": "fare",
+          "gloss": "運賃"
+        },
+        {
+          "surface": "by",
+          "gloss": "割る数を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "number",
+          "gloss": "数"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、〜に関する"
+        },
+        {
+          "surface": "trips",
+          "gloss": "複数回の移動"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "calculation",
+          "gloss": "計算"
+        },
+        {
+          "surface": "included",
+          "gloss": "含めた"
+        },
+        {
+          "surface": "return",
+          "gloss": "帰りの"
+        },
+        {
+          "surface": "trips",
+          "gloss": "複数回の移動"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし、〜だが"
+        },
+        {
+          "surface": "excluded",
+          "gloss": "除いた"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、〜に関する"
+        },
+        {
+          "surface": "meals",
+          "gloss": "食事"
+        }
+      ]
+    },
+    {
+      "id": "L09-U04.listening.2",
+      "en": "How did you estimate the size of the audience? // We derived the figure from ticket sales. // Did you include guests who paid nothing? // No. And we couldn't tell how many people bought tickets but stayed home.",
+      "ja": "一人目「観客の人数はどう推定しましたか」。二人目「券の販売実績から数を出しました」。一人目「無料の招待客も含めましたか」。二人目「いいえ。それに券を買って来なかった人の数も分かりませんでした」。",
+      "analysis": "購入と来場は別です。最後の返答で逆方向のずれも起こり得ると分かります。",
+      "audio": {
+        "id": "L09-U04-line-2",
+        "rightsRef": "formant",
+        "sha256": "e2024d8cce8471214846a74ce3cf8ca3c7d27423cf316fb480456e3743f08c5e",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.academic"
+      ],
+      "tokens": [
+        {
+          "surface": "How",
+          "gloss": "どのように、どれだけ"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問に使う"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたたちは"
+        },
+        {
+          "surface": "estimate",
+          "gloss": "推定値、推定する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "size",
+          "gloss": "規模、人数"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、〜に関する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "audience",
+          "gloss": "観客"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "derived",
+          "gloss": "〜を導き出す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "figure",
+          "gloss": "数値"
+        },
+        {
+          "surface": "from",
+          "gloss": "基にした情報を示す、〜から"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "券、整理券"
+        },
+        {
+          "surface": "sales",
+          "gloss": "販売実績"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問に使う"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたたちは"
+        },
+        {
+          "surface": "include",
+          "gloss": "含める"
+        },
+        {
+          "surface": "guests",
+          "gloss": "招待客"
+        },
+        {
+          "surface": "who",
+          "gloss": "人について説明を続ける"
+        },
+        {
+          "surface": "paid",
+          "gloss": "支払った"
+        },
+        {
+          "surface": "nothing",
+          "gloss": "何も〜ない"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ、全くない"
+        },
+        {
+          "surface": "And",
+          "gloss": "そして、〜と"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "couldn't",
+          "gloss": "〜できなかった"
+        },
+        {
+          "surface": "tell",
+          "gloss": "見分ける"
+        },
+        {
+          "surface": "how",
+          "gloss": "どのように、どれだけ"
+        },
+        {
+          "surface": "many",
+          "gloss": "多数の"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "bought",
+          "gloss": "買った"
+        },
+        {
+          "surface": "tickets",
+          "gloss": "券、整理券"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし、〜だが"
+        },
+        {
+          "surface": "stayed",
+          "gloss": "とどまった"
+        },
+        {
+          "surface": "home",
+          "gloss": "家に"
+        }
+      ]
+    },
+    {
+      "id": "L09-U04.listening.3",
+      "en": "The estimate was derived from photographs taken at noon. We calculated the area in shade on each day. We made no estimate for days when the camera failed.",
+      "ja": "推定の基になったのは正午に撮った写真です。各日の日陰の面積を計算しました。カメラが故障した日の推定は行いませんでした。",
+      "analysis": "no が否定するのは estimate を作ったことです。写真で一日中の状態が分かるとも限りません。",
+      "audio": {
+        "id": "L09-U04-line-3",
+        "rightsRef": "formant",
+        "sha256": "89a860472ba8a465a9390d9a61116a3c3926c236c153933a2ddacc1d8ae394d1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.academic"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "estimate",
+          "gloss": "推定値、推定する"
+        },
+        {
+          "surface": "was",
+          "gloss": "受け身を作る"
+        },
+        {
+          "surface": "derived",
+          "gloss": "〜を導き出す"
+        },
+        {
+          "surface": "from",
+          "gloss": "基にした情報を示す、〜から"
+        },
+        {
+          "surface": "photographs",
+          "gloss": "写真"
+        },
+        {
+          "surface": "taken",
+          "gloss": "撮られた"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "calculated",
+          "gloss": "計算した"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "area",
+          "gloss": "面積"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に入った、〜の状態の"
+        },
+        {
+          "surface": "shade",
+          "gloss": "日陰"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜に"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "made",
+          "gloss": "作った、行った"
+        },
+        {
+          "surface": "no",
+          "gloss": "いいえ、全くない"
+        },
+        {
+          "surface": "estimate",
+          "gloss": "推定値、推定する"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "days",
+          "gloss": "複数の日"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜したとき、いつ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "failed",
+          "gloss": "故障した"
+        }
+      ]
+    },
+    {
+      "id": "L09-U04.listening.4",
+      "en": "We derived the average reading time per chapter from chapter numbers and the times when readers closed each chapter. // When did you start the clock? // Sorry, I left that out. We also recorded when each reader opened each chapter. We excluded chapters that readers skipped.",
+      "ja": "一人目「章番号と読者が各章を閉じた時刻から、一章当たりの平均読書時間を出しました」。二人目「いつから時間を計りましたか」。一人目「すみません、説明が抜けました。読者ごとに各章を開いた時刻も記録しました。読者が飛ばした章は除きました」。",
+      "analysis": "章番号は照合用です。読むのに使った合計時間を同じままにして、分母に読者ごとの飛ばした章の数も加えると別の平均になります。",
+      "audio": {
+        "id": "L09-U04-line-4",
+        "rightsRef": "formant",
+        "sha256": "57f412a47774ef127383cc615e2e292965c4a1a0e502fda97329117cbf213925",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.academic"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "derived",
+          "gloss": "〜を導き出す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "average",
+          "gloss": "平均の"
+        },
+        {
+          "surface": "reading",
+          "gloss": "読書"
+        },
+        {
+          "surface": "time",
+          "gloss": "時刻、時間"
+        },
+        {
+          "surface": "per",
+          "gloss": "〜当たりの"
+        },
+        {
+          "surface": "chapter",
+          "gloss": "章"
+        },
+        {
+          "surface": "from",
+          "gloss": "基にした情報を示す、〜から"
+        },
+        {
+          "surface": "chapter",
+          "gloss": "章"
+        },
+        {
+          "surface": "numbers",
+          "gloss": "番号"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして、〜と"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "times",
+          "gloss": "時刻、複数"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜したとき、いつ"
+        },
+        {
+          "surface": "readers",
+          "gloss": "読者たち"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉じた"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "chapter",
+          "gloss": "章"
+        },
+        {
+          "surface": "When",
+          "gloss": "〜したとき、いつ"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問に使う"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたたちは"
+        },
+        {
+          "surface": "start",
+          "gloss": "始める"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "clock",
+          "gloss": "時計、計時"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "ごめんなさい"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "left",
+          "gloss": "去った、または out と合わせて説明から漏らした"
+        },
+        {
+          "surface": "that",
+          "gloss": "そのことを、前の名詞を説明する節を導く"
+        },
+        {
+          "surface": "out",
+          "gloss": "left と合わせて漏らした"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "also",
+          "gloss": "〜も"
+        },
+        {
+          "surface": "recorded",
+          "gloss": "記録した"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜したとき、いつ"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "reader",
+          "gloss": "読者"
+        },
+        {
+          "surface": "opened",
+          "gloss": "開いた"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "chapter",
+          "gloss": "章"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "excluded",
+          "gloss": "除いた"
+        },
+        {
+          "surface": "chapters",
+          "gloss": "章の複数形"
+        },
+        {
+          "surface": "that",
+          "gloss": "そのことを、前の名詞を説明する節を導く"
+        },
+        {
+          "surface": "readers",
+          "gloss": "読者たち"
+        },
+        {
+          "surface": "skipped",
+          "gloss": "飛ばした"
+        }
+      ]
+    },
+    {
+      "id": "L09-U04.usage.replicate.example",
+      "en": "We followed the published protocol but could not replicate the result.",
+      "ja": "公表された手順に従いましたが結果を再現できませんでした。",
+      "analysis": "replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "audio": {
+        "id": "L09-U04-line-5",
+        "rightsRef": "formant",
+        "sha256": "b05c855e0cc9c77c7578e5dcd15404c379470f48defb281e4f89f1bb5447f6a6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.usage.replicate"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "followed",
+          "gloss": "従った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "published",
+          "gloss": "公表された"
+        },
+        {
+          "surface": "protocol",
+          "senseRef": "L09-U04.scene.protocol"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できた"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "replicate",
+          "senseRef": "L09-U04.scene.replicate"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "result",
+          "gloss": "結果"
+        }
+      ]
+    },
+    {
+      "id": "L09-U04.usage.sampling.example",
+      "en": "The sampling method excluded half the original cohort.",
+      "ja": "その抽出方法では元の集団の半数が対象外になりました。",
+      "analysis": "cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "audio": {
+        "id": "L09-U04-line-6",
+        "rightsRef": "formant",
+        "sha256": "8184a09dac10b98461e738a7905d12c7b71eabb5a9af80860b49d4062af9c95e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U04.usage.sampling"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sampling",
+          "senseRef": "L09-U04.scene.sampling"
+        },
+        {
+          "surface": "method",
+          "gloss": "方法"
+        },
+        {
+          "surface": "excluded",
+          "gloss": "対象外にした"
+        },
+        {
+          "surface": "half",
+          "gloss": "半数"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "original",
+          "gloss": "元の"
+        },
+        {
+          "surface": "cohort",
+          "senseRef": "L09-U04.scene.cohort"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "A weekly total was derived from the daily counts. 記録した量と新たに得た量を区別し、毎日観測できたか確認する一文を英語で添えてください。",
+      "answer": "The daily counts were the input. The weekly total was the result. Were counts available for all seven days?",
+      "reason": "受け身では得た量を先に置けます。weekly は集計の単位を示しますが、記録に抜けがなかったかまでは示しません。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「高度な学術・技術語彙とコロケーション」の手掛かりを探します。",
+      "answer": "We derived ＋ 推定値・式など ＋ from ＋ 資料・前提 … ／ 値 ＋ was derived from …",
+      "reason": "研究や技術の説明で、derive a formula from … や derive an estimate from … のように、得たものとその根拠をつなぎます。この動詞だけで、計算の具体的な手順や妥当性が分かるわけではありません。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading",
+        "L09-U04-goal-listening",
+        "L09-U04-goal-writing",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.scene.replicate",
+        "L09-U04.scene.protocol",
+        "L09-U04.scene.sampling",
+        "L09-U04.scene.cohort",
+        "L09-U04.academic",
+        "L09-U04.usage.replicate",
+        "L09-U04.usage.sampling",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。地図上に印を付けた位置から距離の推定値を求めました。計算するに当たって各点を直線で結びました。点と点の間の曲がりは計算に入れていません。",
+      "answer": "We derived an estimate of the distance from the positions marked on the map. To calculate it, we joined the points with straight lines. Our calculation ignored any bends between the points.",
+      "reason": "derived の後が推定値、from の後が位置です。calculate と calculation の主強勢を移して読むと、前者では操作に、後者では計算の限界に話が進みます。実際に歩いた距離の測定とは異なります。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading",
+        "L09-U04-goal-writing",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-completion",
+      "stage": "completion",
+      "prompt": "観測した影の長さを基に建物の高さの推定値を得ました。We derived ___ from ___. に an estimate of the building's height と the length of its shadow を入れます。さらに再現に必要な情報を一つ挙げます。",
+      "answer": "We derived an estimate of the building's height from the length of its shadow. What angle did you use for the sun's rays?",
+      "reason": "得たい高さと元にした長さの順です。同じ長さの影でも光の角度によって対応する高さは変わり得ます。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading",
+        "L09-U04-goal-writing"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "動詞とそれに対応する名詞を主強勢を変えて復唱します。分母と、計算に含めなかった費用も答えてください。",
+      "answer": "calculate は最初、calculation は後ろから二つ目を目立たせます。分母は帰りも含む移動の回数で、食事代は対象外です。",
+      "reason": "per trip と by the number of trips が対応します。名詞を置いた文で範囲が補われます。　音声を確認　To calculate the cost per trip, we divided the total fare by the number of trips. Our calculation included return trips but excluded the cost of meals.　一回当たりの移動費を求めるため、運賃の合計を移動回数で割りました。帰りの移動も計算に入れましたが、食事代は含めませんでした。",
+      "objectiveRefs": [
+        "L09-U04-goal-listening",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ],
+      "sentenceRef": "L09-U04.listening.1"
+    },
+    {
+      "id": "L09-U04.usage.replicate.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。公表された手順に従いましたが結果を再現できませんでした。",
+      "answer": "We followed the published protocol but could not replicate the result.",
+      "reason": "replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "objectiveRefs": [
+        "L09-U04-goal-writing",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.usage.replicate",
+        "L09-U04.scene.replicate",
+        "L09-U04.scene.protocol"
+      ]
+    },
+    {
+      "id": "L09-U04.usage.sampling.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その抽出方法では元の集団の半数が対象外になりました。",
+      "answer": "The sampling method excluded half the original cohort.",
+      "reason": "cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "objectiveRefs": [
+        "L09-U04-goal-writing",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.usage.sampling",
+        "L09-U04.scene.sampling",
+        "L09-U04.scene.cohort"
+      ]
+    },
+    {
+      "id": "L09-U04-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We derived the index from daily counts, excluding holidays. 直接数えたものと算出したものを挙げます。",
+      "answer": "日々の件数が元の数、祝日を除いて算出したのが指数です。",
+      "reason": "derive A from B の B が元になる量です。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading"
+      ],
+      "targets": [
+        "L09-U04.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-processing",
+      "stage": "processing",
+      "prompt": "In a study of a museum display, we recorded the time each visitor entered and left a room. We derived a measure of interest from the length of each visit. If someone left and came back, we counted the return as a separate visit. We included only visits with both times on record.\n\nThe average visit lasted four minutes before we added a video and six minutes afterwards. On the second weekend, when the video was running, a queue formed inside the room at the exit. As the room had only one exit, some visitors had to wait.\n\nThe abstract concludes that the average visitor spent two more minutes looking at the display because the video caught their attention. どこまでは手法から再現できますか。元資料、選んだ単位、結果、主張を限定する別の説明を英語で示します。追加で測りたいものも提案します。",
+      "answer": "We can derive the length of each complete visit by subtracting the entry time from the exit time. The mean rose from four to six minutes per visit. A visitor could contribute more than once. Time in the room included any wait at the exit, so the increase need not reflect greater interest. I'd record time spent looking at the display separately.",
+      "reason": "滞在が長いほど関心が高いという見方には出口での待ち時間という別の説明があります。全記録を示していないため平均の数値自体を検算はできません。二分の差は一回当たりで、一人当たりとは限りません。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-audio-task-1",
+      "stage": "listening",
+      "prompt": "実際より少なく数える可能性と多く数える可能性をそれぞれ挙げ、差の方向が決まるか説明してください。",
+      "answer": "来場した無料客は漏れ、購入後の欠席者は含まれる可能性があります。両方の人数が分からず、全体でどちらにずれるかは決まりません。",
+      "reason": "購入と来場は別です。最後の返答で逆方向のずれも起こり得ると分かります。　音声を確認　How did you estimate the size of the audience? // We derived the figure from ticket sales. // Did you include guests who paid nothing? // No. And we couldn't tell how many people bought tickets but stayed home.　一人目「観客の人数はどう推定しましたか」。二人目「券の販売実績から数を出しました」。一人目「無料の招待客も含めましたか」。二人目「いいえ。それに券を買って来なかった人の数も分かりませんでした」。",
+      "objectiveRefs": [
+        "L09-U04-goal-listening"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ],
+      "sentenceRef": "L09-U04.listening.2"
+    },
+    {
+      "id": "L09-U04-writing",
+      "stage": "writing",
+      "prompt": "架空の実験です。文字列を打つ作業で各試行の開始から終了までを計り、正しく入力できた試行だけで一文字当たりの所要時間を出しました。試行ごとに文字数は異なります。全採用試行の合計時間を合計文字数で割ると決め、資料と操作を英語で示し、誤入力が多い場合の解釈に注意を添えます。",
+      "answer": "We recorded the start and end times of each attempt. We derived a time per character by dividing the total duration of successful attempts by the total number of characters in those attempts. This measure misses time lost to errors, which may account for much of a user's work.",
+      "reason": "各試行の平均をさらに単純平均する計算と区別できます。失敗に要した時間が無視できるとは仮定しません。",
+      "objectiveRefs": [
+        "L09-U04-goal-writing"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-speaking",
+      "stage": "speaking",
+      "prompt": "水槽一杯分を量るのに、等しい間隔で三度だけ流量を読み、その平均に注水時間を掛けたと英語で説明します。calculate と calculation をそれぞれ使います。「途中で止まった時間も分かりますか」と聞かれたら、必要な追加記録を答えます。",
+      "answer": "We used three readings taken at equal intervals to calculate the mean flow rate. We multiplied that rate by the time from start to finish. Our calculation could miss a pause between readings. We'd need a continuous record to tell when the flow stopped and for how long.",
+      "reason": "三時点の値を注水中全体に当てはめています。間隔が等しくても、記録の間の状態まで連続的に測れたことにはなりません。",
+      "objectiveRefs": [
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。地図上に印を付けた位置から距離の推定値を求めました。計算するに当たって各点を直線で結びました。点と点の間の曲がりは計算に入れていません。",
+      "answer": "We derived an estimate of the distance from the positions marked on the map. To calculate it, we joined the points with straight lines. Our calculation ignored any bends between the points.",
+      "reason": "米語で動詞 calculate は最初の音節、名詞 calculation は後ろから二つ目の /leɪ/ に主強勢があります。ここで扱う calculation など、-ion の付いた名詞では、その手前を目立たせます。",
+      "objectiveRefs": [
+        "L09-U04-goal-listening",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ],
+      "sentenceRef": "L09-U04.worked"
+    },
+    {
+      "id": "L09-U04-audio-task-2",
+      "stage": "revisit",
+      "prompt": "推定の時刻と対象を挙げ、機器不調の日は日陰がなかったという説明を訂正してください。",
+      "answer": "正午の写真を基に日陰の面積を求めました。故障した日の値は不明で、面積がゼロと判明したわけではありません。",
+      "reason": "no が否定するのは estimate を作ったことです。写真で一日中の状態が分かるとも限りません。　音声を確認　The estimate was derived from photographs taken at noon. We calculated the area in shade on each day. We made no estimate for days when the camera failed.　推定の基になったのは正午に撮った写真です。各日の日陰の面積を計算しました。カメラが故障した日の推定は行いませんでした。",
+      "objectiveRefs": [
+        "L09-U04-goal-listening",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ],
+      "sentenceRef": "L09-U04.listening.3"
+    },
+    {
+      "id": "L09-U04.usage.replicate.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。別の班がこの手順だけで研究を再現できますか。",
+      "answer": "Could another team replicate the study with this protocol alone?",
+      "reason": "最初の用例と比べましょう。We followed the published protocol but could not replicate the result.　replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "objectiveRefs": [
+        "L09-U04-goal-writing"
+      ],
+      "targets": [
+        "L09-U04.usage.replicate",
+        "L09-U04.scene.replicate",
+        "L09-U04.scene.protocol"
+      ]
+    },
+    {
+      "id": "L09-U04.usage.sampling.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。最初の集団と二つ目の集団で標本の抽出方法は変わりましたか。",
+      "answer": "Did the sampling method change between the first cohort and the second?",
+      "reason": "最初の用例と比べましょう。The sampling method excluded half the original cohort.　cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "objectiveRefs": [
+        "L09-U04-goal-writing"
+      ],
+      "targets": [
+        "L09-U04.usage.sampling",
+        "L09-U04.scene.sampling",
+        "L09-U04.scene.cohort"
+      ]
+    },
+    {
+      "id": "L09-U04-read-revisit",
+      "stage": "revisit",
+      "prompt": "The estimate was derived from coastal readings alone. Do the authors claim it holds inland? 内陸への適用は確認済みですか。",
+      "answer": "いいえ。沿岸のみを基にした推定で、内陸への主張は問いにとどまります。",
+      "reason": "受け身でも from の後ろが由来です。alone が資料の範囲を限定します。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading"
+      ],
+      "targets": [
+        "L09-U04.academic"
+      ]
+    },
+    {
+      "id": "L09-U04-audio-task-3",
+      "stage": "transfer",
+      "prompt": "開いた各章を一回ずつ読んだとします。最初の説明を補う英語の方法欄を書き、飛ばした章をゼロ分として含めるには何が必要か答えます。",
+      "answer": "For each reader, we matched opening and closing times by chapter number. We averaged the differences across all chapters read. To include skipped chapters as zero minutes, we would need the total number of skips as well.",
+      "reason": "章番号は照合用です。読むのに使った合計時間を同じままにして、分母に読者ごとの飛ばした章の数も加えると別の平均になります。　音声を確認　We derived the average reading time per chapter from chapter numbers and the times when readers closed each chapter. // When did you start the clock? // Sorry, I left that out. We also recorded when each reader opened each chapter. We excluded chapters that readers skipped.　一人目「章番号と読者が各章を閉じた時刻から、一章当たりの平均読書時間を出しました」。二人目「いつから時間を計りましたか」。一人目「すみません、説明が抜けました。読者ごとに各章を開いた時刻も記録しました。読者が飛ばした章は除きました」。",
+      "objectiveRefs": [
+        "L09-U04-goal-listening",
+        "L09-U04-goal-writing",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ],
+      "sentenceRef": "L09-U04.listening.4"
+    },
+    {
+      "id": "L09-U04-transfer",
+      "stage": "transfer",
+      "prompt": "研究紹介を読みます。We measured reading speed by counting pages turned in ten minutes. The two texts contained the same number of pages. The first had twice as many words per page as the second. 語数に基づく速さを比較できるよう、方法の変更を英文にし、「速い方が理解も深いのか」に備えて次の確認を提案してください。",
+      "answer": "I would record where each reader started and stopped and derive a rate from the number of words covered in ten minutes. Page counts alone are hard to compare when the pages differ in length. I'd also ask questions about each text to check understanding.",
+      "reason": "一ページの情報量が違います。語数でそろえても、理解や文章自体の難しさが同じとは決まりません。",
+      "objectiveRefs": [
+        "L09-U04-goal-reading",
+        "L09-U04-goal-writing",
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.focus.derive",
+        "L09-U04.academic",
+        "L09-U04.sound.academic"
+      ]
+    },
+    {
+      "id": "L09-U04.usage.replicate.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。著者らは改訂した手順で結果を再現しました。まだどの比較が足りませんか。",
+      "answer": "The authors replicated the result using a revised protocol. What comparison is still missing?",
+      "reason": "最初の用例と比べましょう。We followed the published protocol but could not replicate the result.　replicate の対象が手続きとしての研究か、得られた結果かで論点が変わります。手順をそろえても同じ数値が出るとは限りません。",
+      "objectiveRefs": [
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.usage.replicate",
+        "L09-U04.scene.replicate",
+        "L09-U04.scene.protocol"
+      ]
+    },
+    {
+      "id": "L09-U04.usage.sampling.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。報告書には一つの集団の説明がありますが抽出方法の詳細がありません。どの結論に留保を付けますか。",
+      "answer": "The report describes one cohort but gives no sampling details. Which conclusion would you qualify?",
+      "reason": "最初の用例と比べましょう。The sampling method excluded half the original cohort.　cohort は例えば同じ年に入学した集団です。全員の結果か、sampling で選ばれた一部の結果かを確かめます。",
+      "objectiveRefs": [
+        "L09-U04-goal-speaking"
+      ],
+      "targets": [
+        "L09-U04.usage.sampling",
+        "L09-U04.scene.sampling",
+        "L09-U04.scene.cohort"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U04.column.1",
+      "title": "長くなれば強勢も後ろへ移るか",
+      "category": "語形成と音韻",
+      "depth": "phenomenon",
+      "summaryQuestion": "calculate と calculation の対照から、長くなった語の主強勢の位置をどこまで予測できるか。",
+      "requiredUnitRefs": [
+        "L09-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U04-goal-reading",
+        "L09-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "calculate と calculation の対照から、長くなった語の主強勢の位置をどこまで予測できるか。",
+          "answerRefs": [
+            "L09-U04.column.1.p2",
+            "L09-U04.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U04.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U04.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U04.column.1.p1",
+          "type": "connection",
+          "body": "実験の方法を説明する発表原稿で、We calculated the rate.（率を計算した）に We checked the calculation.（計算を確かめた）という文を続けるつもりです。どちらの語も元の動詞 calculate に比べて一音節長くなります。本編では calculation の主強勢が後ろに寄りました。calculated も同じ位置を強めると聞き取りやすいでしょうか。"
+        },
+        {
+          "id": "L09-U04.column.1.p2",
+          "type": "mechanism",
+          "body": "まず三音節の calculate の最初に印を付けます。calculated は最後の /t/ に続いてもう一音節でき、計四音節です。ところが四音節の calculation とは、動詞の形を変えたか、計算という別の名詞を作ったかが違います。主強勢を全体の長さに合わせる考えに加え、「どの語尾を付けたかに注目する」という考えが試せます。"
+        },
+        {
+          "id": "L09-U04.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの米語欄では calculate の初めに大きな強勢、末尾にもう一つ小さな強勢が記されています。calculation では最初と三つ目の強弱が入れ替わります。ミシガン大学の発音教材には、似た形の動詞 estimate（推定する）を出発点にした比較があります。過去の estimated、進行形などの estimating では初めが強いままで、名詞 estimation になると主強勢が移ります。"
+        },
+        {
+          "id": "L09-U04.column.1.p4",
+          "type": "alternative",
+          "body": "すると「名詞になると変わる」と言い換えたくなります。推定に使うものを指す estimator で試しましょう。これも名詞で、estimation と同じ四音節です。ところが発音教材で示される主強勢は最初です。さらに、指標を表す indicator と、兆しを表す indication でも同じ分かれ方をします。長さや品詞だけでなく、最後が -or か -ion かで、この差を予測できます。"
+        },
+        {
+          "id": "L09-U04.column.1.p5",
+          "type": "limitations",
+          "body": "冒頭の calculated では最初の主強勢を保ち、calculation では -ion の手前を強めます。この調べ方は、同じ形から規則的に作られた語を比べるときに役立ちます。見た目の似た語尾なら何にでも使えるわけではありません。発音教材も television を例外に挙げています。初めて扱う専門語では、語尾から位置を予想してから辞書の発音表示で確かめましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U04.column.1.c1",
+          "statement": "動詞 calculate は最初、名詞 calculation は後ろから二つ目の音節に主強勢がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aCalculate",
+              "locator": "米語見出し calculate と calculation",
+              "relation": "同じ音節数を持つ過去形と名詞について異なる予測を立てる出発点にした。"
+            }
+          ],
+          "limitations": "主強勢の位置だけで文中の意味や文全体での強調まで分かるわけではない。",
+          "blockRef": "L09-U04.column.1.p3"
+        },
+        {
+          "id": "L09-U04.column.1.c2",
+          "statement": "estimate の語群では -ed、-ing、-or で最初の主強勢を保ち、estimation では主強勢が後ろに移る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aSuffix",
+              "locator": "Rule 6-3、estimate と indicate の語群および Rules 6-1〜2 の例外",
+              "relation": "語の長さと品詞をそろえたまま、二種類の名詞で強勢位置を比較した。"
+            }
+          ],
+          "limitations": "指定された語群の規則を全ての語末のつづりに機械的に当てはめられない。",
+          "blockRef": "L09-U04.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aCalculate",
+        "aSuffix"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U04.column.2",
+      "title": "見学者の平均か、展示室の平均か",
+      "category": "統計・重み付け",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ観察記録から、待ち時間の平均が五分にも三分にもなる。何を一つとして数えたのか。",
+      "requiredUnitRefs": [
+        "L09-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U04-goal-reading",
+        "L09-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ観察記録から、待ち時間の平均が五分にも三分にもなる。何を一つとして数えたのか。",
+          "answerRefs": [
+            "L09-U04.column.2.p2",
+            "L09-U04.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U04.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U04.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U04.column.2.p1",
+          "type": "connection",
+          "body": "企画展の待ち時間について、案内係は The average wait was five minutes. と発表し、調査員は三分だったと答えました。二人とも同じ二つの展示室の記録を読みました。東の室の平均が一分、西の室が九分という値についても合意しています。ひとまず丸めによるずれはないものとして、集計方法を復元してみます。"
+        },
+        {
+          "id": "L09-U04.column.2.p2",
+          "type": "mechanism",
+          "body": "東と西に一枚ずつ紙を配り、それぞれの平均を書いてから二枚を同じ重さでまとめると、一分と九分を足して二で割り、五分となります。では、三分はどうでしょう。一人につき一枚を配って、自分が待った時間を書くことにします。八人が一つずつどちらか一方の室だけを訪れたとします。平均が三分なら、全員の紙を合わせた待ち時間は二十四分です。"
+        },
+        {
+          "id": "L09-U04.column.2.p3",
+          "type": "evidence",
+          "body": "米国国立標準技術研究所の統計計算の資料には、通常の平均と重みを付ける平均の式が並んでいます。後者は、値ごとにその重みを掛けて足し、重みの合計で割ります。今度は各室で何人が待ったかを重みにすれば、室ごとの平均と人数の積が、その室で待った時間の合計に戻ります。全員の紙が手元になくても計算できます。"
+        },
+        {
+          "id": "L09-U04.column.2.p4",
+          "type": "alternative",
+          "body": "西で二人、東で六人ならどうでしょう。西が九分の二人分で十八分、東が一分の六人分で六分となり、合計はちょうど二十四分です。西の人数を一人増やして東を一人減らせば、室の平均が変わらないとして、合計は八分長くなります。三分という値には人数の偏りが効いています。ただし人数が同じなら、どちらの集計方法を選んでも五分です。値が同じことだけでは方法の一致も証明できません。"
+        },
+        {
+          "id": "L09-U04.column.2.p5",
+          "type": "limitations",
+          "body": "一つの展示室を同じ確率で選んだときの室別平均を知りたい人と、一人の見学者を同じ確率で選んだときの待ち時間を知りたい人では、使う数字が違います。同じ人が二室を回る場合には、もう一度分母を調べます。二回の待ち時間を二人分と数えたら、一人がその日に待った合計の平均にはならないからです。方法欄には何を一件としたかまで書き残します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U04.column.2.c1",
+          "statement": "各観測値に重みを掛けた合計を重みの合計で割ると加重平均が得られる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aWeighted",
+              "locator": "Description 式2-19と式2-20、頻度による重み付け",
+              "relation": "二室の平均が既知のとき、人数で重みを変えて二種類の平均を説明できるか計算した。"
+            }
+          ],
+          "limitations": "室への訪問や人数は仮定であり、人数以外にも研究目的に応じた重みがあり得る。",
+          "blockRef": "L09-U04.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aWeighted"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

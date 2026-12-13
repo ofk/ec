@@ -1,0 +1,55 @@
+{
+  "id": "review-upper-L09-U05",
+  "schemaVersion": 1,
+  "entityId": "L09-U05",
+  "contentHash": "5a13e43eef35c9467230aa5173444de21bcdf310ca5f38a736296834ad24298f",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bCriterion",
+      "locator": "criterion の単数・複数と C1 定義",
+      "check": "判断基準の名詞と criteria の形・米音を確認。本文は一つの基準、復習は三つを扱い語尾を区別する。"
+    },
+    {
+      "sourceRef": "bLetter",
+      "locator": "文字名で読み上げる略語の強勢、例外注記",
+      "check": "末尾を強める説明と、冒頭の強い DJ、OJ を照合。単独語での練習を全状況に広げていない。"
+    },
+    {
+      "sourceRef": "bFAQ",
+      "locator": "FAQ の定義、英米の発音",
+      "check": "frequently asked question という形と、F を母音から始め Q に主強勢を置く読みを確認。"
+    },
+    {
+      "sourceRef": "bIndefinite",
+      "locator": "How do you know when to use the indefinite articles? と Exceptions",
+      "check": "綴りにかかわらず直後の音で選び、you の出だしのような u の前では a になる。F の文字名と frequently、U.S. の対照が妥当。"
+    },
+    {
+      "sourceRef": "bNote",
+      "locator": "WCAG 2.2 §5.1",
+      "check": "注記・例などは非規定部分で、それ自体が適合のための要件を生じない記述を確認。本文・発展の架空規格には個別に根拠を置いた。"
+    },
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation、who/that と which/that",
+      "check": "後続の節で対象を特定できる。every の後ろに来る一般名詞にかかる節が、規定の適用範囲を示す例に整合。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "複数形 criteria は1953位で既に L04-U09 に登録。単数見出し criterion と mandatory、comply、advisory、exemption はこのリストの見出しとされず、課題に合わせた補充語としている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "must link と suggests adding、calls for と mentions の使い分けが基準と助言を分ける。Every exhibitor who … と対象を人にした発話も自然。",
+  "translation": "貸出用の道具を列挙するページだけが該当するという読みと、表・グラフの位置付け、看板の電話番号とリンクの区別が保たれる。",
+  "scope": "短問も道路に面しない面板が禁止とは言えないこと、移せる記録の範囲と移す義務を分けることを練習。録音の説明文と読み上げの調査は未実施の比較を残す。",
+  "audio": "criterion と criteria の母音、音声ID、FAQ の文字名と主強勢を点検。分けて合成した音声を強勢の手本にしないと明示。実音声は試聴していない。",
+  "assessment": "三映像を公開性と発話で絞り、調査人数と配置の必須性を切り分ける。別紙は記録日、識別子、内部図、旧注文を用い、任意の例と全体の要求の区別を測れる。"
+}

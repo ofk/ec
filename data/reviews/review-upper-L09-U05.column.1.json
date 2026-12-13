@@ -1,0 +1,29 @@
+{
+  "id": "review-upper-L09-U05.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U05.column.1",
+  "contentHash": "7dd6d0e4dadce25ff36d4fd682c2671a7f00987415020e9c693cdf54b2324448",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bNote",
+      "locator": "WCAG 2.2 §5.1",
+      "check": "注記・例などは非規定部分で、それ自体が適合のための要件を生じない記述を確認。本文・発展の架空規格には個別に根拠を置いた。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "注を消す前後で配置と日付の要件を別々に比べ、差し戻しが減った場合に運用の変化という説明も検討。他規定からの参照や指針の違いを留保し、実際の読みやすさの評価と区別する。"
+}

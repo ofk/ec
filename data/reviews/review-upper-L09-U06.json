@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L09-U06",
+  "schemaVersion": 1,
+  "entityId": "L09-U06",
+  "contentHash": "8e4b85383847f413d327cc4a1ed7a8690b0a24f3053d91207d0d98434ccbd506",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucArgue",
+      "locator": "Collins argue 名詞節を伴う用法、for と against",
+      "check": "人との口論とは別に、根拠を挙げて主張する語義と案を支持する用法を確認。長い休憩を支持し、机の移動を理由にする例に合う。"
+    },
+    {
+      "sourceRef": "ucWould",
+      "locator": "Cambridge would の英米発音欄",
+      "check": "いずれも強形 /wʊd/ と弱形 /wəd/、/əd/ が記載され、主張の適用範囲は音の弱さで決めない説明に沿う。"
+    },
+    {
+      "sourceRef": "ucCounter",
+      "locator": "Harvard College Writing Center, Counterargument と How to address counterarguments",
+      "check": "全体の主張と下位の根拠への反論、相手の正しい部分を認めた後に主張を残す場合と変更する場合の区別を照合。施錠を必須条件とするかで反論への応答を変える作例はこの区別を活用する。"
+    },
+    {
+      "sourceRef": "ucGroup",
+      "locator": "Cochrane Handbook 10.11.2、10.11.5.2–3、10.11.6",
+      "check": "分析する特徴の事前指定と数の制限、結果を見た後の区切りの選択が偶然の差を拾いうる点を照合。会場の確率は原典からの実測でなく独立な二択を置いた計算。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma と SFI Rank",
+      "check": "表の指紋と argue 740位を再照合。plausible、caveat、refute、assertion は同綴りの見出しがなく、論証向けの補充語として区別される。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "転移音声の even と with に譲歩と比較の用法が不足した。",
+      "resolution": "even with と compare it with の訳に使える説明が両語に入った。",
+      "blocking": false
+    },
+    {
+      "problem": "理科室についての問いが、断定を避けた発言を否定とした。",
+      "resolution": "断定を避けた点を問う文となり、後続の美術室への支持と整合した。",
+      "blocking": false
+    },
+    {
+      "problem": "a smaller roof の比較の意味が訳から落ちた。",
+      "resolution": "より小さな屋根と訳に明示された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "argue for の後の案と argue that の後の主張が分かれる。美術室での継続と全授業への適合の区別、通常の予約と返金に関する問い返しが会話としてつながる。",
+  "translation": "控えめな主張の would、全ての授業に合うとの断定を避ける否定、当初の案を撤回する take that back を区別。even と with は転移音声の働きも含め補正された。",
+  "scope": "譲歩、なお維持する主張、反論後に必要な新しい証拠を順に示す。短問の例外と普遍的主張、屋外での再検査が定型句を越えて対象の限定を試す。",
+  "audio": "argue の語頭の強勢、補充四語の表記、見本と音声のID及び台本の話者交替を確認。I would、短縮形と否定形に注意を促すが合成音声での弱化を断定しない。実音声の試聴はしていない。",
+  "assessment": "大学講座の時刻と会場、辞書の提示順、市の日の道路と印刷の代案は別々の反論に対応。試験で問う重複注文、再試行、通勤費、通知の選択とは資料と答えが異なる。"
+}

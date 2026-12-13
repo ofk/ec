@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L09-U04.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U04.column.1",
+  "contentHash": "4c065d5f223ab68c9beb5b4b3af370c8fde38c182fdd2d63e2ff3e4f4ad38f21",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aCalculate",
+      "locator": "American Dictionary の動詞・名詞発音と Business English の語義",
+      "check": "calculate では第一、calculation では第三音節に主強勢が置かれ、副強勢と入れ替わる。名詞化に伴う差の観察ができる。"
+    },
+    {
+      "sourceRef": "aSuffix",
+      "locator": "ELI 538 Rules 6-1・6-3 の派生比較と例外",
+      "check": "estimate と estimated は主強勢が同位置。estimator と estimation、indicator と indication の対照および television の留保を照合した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "旧聴解転移の待ち時間・途中で離れた人の除外は L09-U12 試験と場面が重なった。",
+      "resolution": "読者の開閉時刻と飛ばした章を扱う対話に替わり、時刻の補足と分母を変更する条件、訳、語注を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "-ion の手前を強めると一般化すると例外の扱いが曖昧になる。",
+      "resolution": "本編はここで扱う calculation などに限定し、コラムで例外を扱う構成に修正された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ四音節でも主強勢が異なる理由を、過去形と名詞の対照から同音節数の二つの名詞へ進めて調べる。複数語群で長さ説と品詞説を退け、例外を明示した。個々の語尾の生産性までは扱わない。"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L09-U06.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U06.column.2",
+  "contentHash": "ddddeb690997940f2a2beb74164609b8f8429db105e828de2b6f9b661e18b385",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucGroup",
+      "locator": "Cochrane Handbook 10.11.2、10.11.5.2–3、10.11.6",
+      "check": "分析する特徴の事前指定と数の制限、結果を見た後の区切りの選択が偶然の差を拾いうる点を照合。会場の確率は原典からの実測でなく独立な二択を置いた計算。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "転移音声の even と with に譲歩と比較の用法が不足した。",
+      "resolution": "even with と compare it with の訳に使える説明が両語に入った。",
+      "blocking": false
+    },
+    {
+      "problem": "理科室についての問いが、断定を避けた発言を否定とした。",
+      "resolution": "断定を避けた点を問う文となり、後続の美術室への支持と整合した。",
+      "blocking": false
+    },
+    {
+      "problem": "a smaller roof の比較の意味が訳から落ちた。",
+      "resolution": "より小さな屋根と訳に明示された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "指定した一組なら1/16、四組から選ぶなら1−(15/16)の四乗で約23％と検算できる。八会場の改善を条件にした値ではないと明記し、重なる分類での独立性の破れと、本物の差の可能性にも触れた。"
+}

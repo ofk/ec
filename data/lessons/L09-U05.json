@@ -1,0 +1,1468 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bCriterion",
+    "bLetter",
+    "bFAQ",
+    "bIndefinite",
+    "bNote",
+    "finaleRelative",
+    "ngsl"
+  ],
+  "introduction": "道具の利用案内の審査で、二人の編集者の判断が割れました。一方は「注にあった時刻が抜けている」、もう一方は「この案内はそもそも審査対象に入らない」と言います。架空の規格と調査記事を読み分け、手直しを求められる箇所を示しましょう。",
+  "summary": "対象を絞る節と、その対象に何を求めるかを別々に示せましたか。注を外したときにも不備と言える理由が残るか、例を一つ変えて調べてください。略語を含む見出しは、文字名で読む場合と元の語に戻した場合を録音し、どこが聞き取りにくいか比べてください。",
+  "words": [
+    {
+      "id": "L09-U05.focus.criterion",
+      "lemma": "criterion",
+      "pos": "名詞",
+      "forms": [
+        "criterion",
+        "criteria"
+      ],
+      "ipa": "/kraɪˈtɪriən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U05-term-criterion",
+        "rightsRef": "formant",
+        "sha256": "040969b1bc9150d866e0bf183ffc8170766d213db689a343047e48f1971dc012",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "合否などを判断するための基準",
+      "register": "一つなら a criterion、複数なら criteria となり、末尾に s を付けて数を変える語とは区別します。meet a criterion は基準を満たすという意味です。基準を課す場合は、何についての判断かを示します。",
+      "selection": "本章の重点語。課題の文脈で選んだ補充語です。",
+      "pattern": "Under this criterion, every page that lists tools for hire must link to the F A Q. The note suggests adding our opening hours there.　この基準では、貸出用の道具を列挙するページは全て、よくある質問へのリンクを載せる必要があります。注では、そこに営業時間を加えることを提案しています。",
+      "exampleRef": "L09-U05.worked"
+    },
+    {
+      "id": "L09-U05.scene.mandatory",
+      "lemma": "mandatory",
+      "pos": "形容詞",
+      "forms": [
+        "mandatory"
+      ],
+      "ipa": "/ˈmændəˌtɔri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U05-term-mandatory",
+        "rightsRef": "formant",
+        "sha256": "f8a5a2815a07bdc7fa117e602ad8b82f89de6caf1da3ccfe96416012cb153be3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "必須の",
+      "register": "comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "How did the team comply with the mandatory review procedure?　チームは必須の審査手順にどう従いましたか。",
+      "exampleRef": "L09-U05.usage.mandatory.example"
+    },
+    {
+      "id": "L09-U05.scene.comply",
+      "lemma": "comply",
+      "pos": "動詞",
+      "forms": [
+        "comply",
+        "complied"
+      ],
+      "ipa": "/kəmˈplaɪ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U05-term-comply",
+        "rightsRef": "formant",
+        "sha256": "0faa07c935cc2de5cd82dda30a835bb192f020e4c899503a64d41ac8c3c3de6a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "従う",
+      "register": "comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "How did the team comply with the mandatory review procedure?　チームは必須の審査手順にどう従いましたか。",
+      "exampleRef": "L09-U05.usage.mandatory.example"
+    },
+    {
+      "id": "L09-U05.scene.advisory",
+      "lemma": "advisory",
+      "pos": "形容詞",
+      "forms": [
+        "advisory"
+      ],
+      "ipa": "/ədˈvaɪzəri/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U05-term-advisory",
+        "rightsRef": "formant",
+        "sha256": "0b9728356ea30f7a1d3599ad02450f2a375d2085dc9aea8f649214cce57380b1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "助言にとどまる",
+      "register": "advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Why seek an exemption if the limit is only advisory?　上限が目安ならなぜ免除を求めるのでしょうか。",
+      "exampleRef": "L09-U05.usage.advisory.example"
+    },
+    {
+      "id": "L09-U05.scene.exemption",
+      "lemma": "exemption",
+      "pos": "名詞",
+      "forms": [
+        "exemption"
+      ],
+      "ipa": "/ɪɡˈzɛmpʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U05-term-exemption",
+        "rightsRef": "formant",
+        "sha256": "af7817d8e80f168763ab68e8e894b70339c11db3128e3704e809e43db7d107b0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "免除",
+      "register": "advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Why seek an exemption if the limit is only advisory?　上限が目安ならなぜ免除を求めるのでしょうか。",
+      "exampleRef": "L09-U05.usage.advisory.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U05.standard",
+      "form": "Every ＋ 名詞 ＋ that ＋ 動詞 … ＋ must ＋ 動詞の原形 …",
+      "meaning": "名詞だけで範囲を決めず、直後の that から始まる節で何を選ぶかを読みます。選ばれたものの一つ一つに must 以下の要求を当てます。",
+      "conditions": "Every seat that faces the stage must have a number. なら、まず各席が舞台に面するかを確かめます。面する席には全て番号が必要です。この規定だけでは、ほかの席に番号を付けるかどうかは決まりません。",
+      "contrast": "Every seat must have a number. と節を削ると全席が対象です。節があっても、全席が舞台に面する会場なら結果は同じです。二つの規定を区別するには横向きの席を調べます。",
+      "exampleRef": "L09-U05.worked"
+    },
+    {
+      "id": "L09-U05.usage.mandatory",
+      "lexicalRefs": [
+        "L09-U05.scene.mandatory",
+        "L09-U05.scene.comply"
+      ],
+      "form": "Every applicant must comply with the mandatory reporting rules.",
+      "meaning": "全ての応募者は報告に関する必須の規則に従わなければなりません。",
+      "conditions": "comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "contrast": "How did the team comply with the mandatory review procedure?　チームは必須の審査手順にどう従いましたか。",
+      "exampleRef": "L09-U05.usage.mandatory.example"
+    },
+    {
+      "id": "L09-U05.usage.advisory",
+      "lexicalRefs": [
+        "L09-U05.scene.advisory",
+        "L09-U05.scene.exemption"
+      ],
+      "form": "The limit is advisory, so no formal exemption is needed.",
+      "meaning": "上限は目安なので正式な免除は要りません。",
+      "conditions": "advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "contrast": "Why seek an exemption if the limit is only advisory?　上限が目安ならなぜ免除を求めるのでしょうか。",
+      "exampleRef": "L09-U05.usage.advisory.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U05.sound.standard",
+      "rule": "FAQ はよくある質問。ここでは F、A、Q と文字名を一つずつ読み、単独で言うときは最後の Q に主な強さを置きます。見本の F A Q を、間を空けすぎずつないでみましょう。",
+      "contrast": "文字名で読む略語の多くで末尾が強くなりますが、DJ のように最初が強い読みもあります。文字を別々に合成した音声は強さの手本にせず、各文字が何を指すか確認してから、最後の Q を目立たせて言ってみます。",
+      "exampleRef": "L09-U05.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U05.worked",
+      "en": "Under this criterion, every page that lists tools for hire must link to the F A Q. The note suggests adding our opening hours there.",
+      "ja": "この基準では、貸出用の道具を列挙するページは全て、よくある質問へのリンクを載せる必要があります。注では、そこに営業時間を加えることを提案しています。",
+      "analysis": "must より前で対象を貸出用の一覧があるページに絞れます。リンク先は三つの文字名で示された FAQ です。営業時間の追加は提案ですから、それがないことだけではこの基準に反したとは言えません。",
+      "audio": {
+        "id": "L09-U05-line-0",
+        "rightsRef": "formant",
+        "sha256": "1d85574577679d155ade8870f8c99a10d228cc58a0abb56656c7717cb77dcc00",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.standard"
+      ],
+      "tokens": [
+        {
+          "surface": "Under",
+          "gloss": "〜に基づいて"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "criterion",
+          "senseRef": "L09-U05.focus.criterion"
+        },
+        {
+          "surface": "every",
+          "gloss": "〜の一つ一つに"
+        },
+        {
+          "surface": "page",
+          "gloss": "ページ"
+        },
+        {
+          "surface": "that",
+          "gloss": "前の名詞の対象を絞る節を導く"
+        },
+        {
+          "surface": "lists",
+          "gloss": "一覧にする"
+        },
+        {
+          "surface": "tools",
+          "gloss": "道具"
+        },
+        {
+          "surface": "for",
+          "gloss": "用途を示す・call for で求める"
+        },
+        {
+          "surface": "hire",
+          "gloss": "貸し出し"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜する必要がある"
+        },
+        {
+          "surface": "link",
+          "gloss": "リンクを張る・リンク"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜への"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "F",
+          "gloss": "エフの文字名"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "Q",
+          "gloss": "キューの文字名"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "note",
+          "gloss": "注記"
+        },
+        {
+          "surface": "suggests",
+          "gloss": "提案する"
+        },
+        {
+          "surface": "adding",
+          "gloss": "加えること"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "opening",
+          "gloss": "営業の"
+        },
+        {
+          "surface": "hours",
+          "gloss": "時間"
+        },
+        {
+          "surface": "there",
+          "gloss": "そこに"
+        }
+      ]
+    },
+    {
+      "id": "L09-U05.listening.1",
+      "en": "Every ticket that offers a discount must link to the F A Q. A printed map is optional.",
+      "ja": "割引のある切符には、よくある質問へのリンクが必須です。紙の地図は任意です。",
+      "analysis": "that に続く offers a discount が対象を選び、must 以下がリンクを求めます。",
+      "audio": {
+        "id": "L09-U05-line-1",
+        "rightsRef": "formant",
+        "sha256": "dcc1345d72fb744598f9012323191cacbfdde7d1f9d8c66ec3ec36da0f3cf66e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.standard"
+      ],
+      "tokens": [
+        {
+          "surface": "Every",
+          "gloss": "〜の一つ一つに"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "切符"
+        },
+        {
+          "surface": "that",
+          "gloss": "前の名詞の対象を絞る節を導く"
+        },
+        {
+          "surface": "offers",
+          "gloss": "提供する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "discount",
+          "gloss": "割引"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜する必要がある"
+        },
+        {
+          "surface": "link",
+          "gloss": "リンクを張る・リンク"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜への"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "F",
+          "gloss": "エフの文字名"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "Q",
+          "gloss": "キューの文字名"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷された"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "optional",
+          "gloss": "任意の"
+        }
+      ]
+    },
+    {
+      "id": "L09-U05.listening.2",
+      "en": "The first criterion covers reports that cite a survey. They must state how many people replied. Our note gives a table as an example. Two readers preferred a chart.",
+      "ja": "最初の基準は調査を引用する報告書に適用されます。何人が回答したかを示す必要があります。注では例として表を挙げています。読者の二人はグラフを好みました。",
+      "analysis": "how many 以下は state の内容です。an example と preferred は、それぞれ形式の一例と好みを示します。",
+      "audio": {
+        "id": "L09-U05-line-2",
+        "rightsRef": "formant",
+        "sha256": "945cd7b1c79b511db105e4080f29d89cea10f3c0c883bdb7a82cddc5398a7dbd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.standard"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "criterion",
+          "gloss": "判断の基準"
+        },
+        {
+          "surface": "covers",
+          "gloss": "対象とする"
+        },
+        {
+          "surface": "reports",
+          "gloss": "報告書"
+        },
+        {
+          "surface": "that",
+          "gloss": "前の名詞の対象を絞る節を導く"
+        },
+        {
+          "surface": "cite",
+          "gloss": "引用する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "They",
+          "gloss": "それらの報告書は"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜する必要がある"
+        },
+        {
+          "surface": "state",
+          "gloss": "明記する"
+        },
+        {
+          "surface": "how",
+          "gloss": "どのくらい"
+        },
+        {
+          "surface": "many",
+          "gloss": "多くの・how many でいくつの"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "replied",
+          "gloss": "回答した"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "note",
+          "gloss": "注記"
+        },
+        {
+          "surface": "gives",
+          "gloss": "挙げる"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "table",
+          "gloss": "表"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "example",
+          "gloss": "例"
+        },
+        {
+          "surface": "Two",
+          "gloss": "二人の"
+        },
+        {
+          "surface": "readers",
+          "gloss": "読者"
+        },
+        {
+          "surface": "preferred",
+          "gloss": "〜を好んだ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "chart",
+          "gloss": "グラフ"
+        }
+      ]
+    },
+    {
+      "id": "L09-U05.listening.3",
+      "en": "The note mentions the F A Q, but the criterion itself calls for a phone number on every sign that advertises a tour. A link alone won't do.",
+      "ja": "注ではよくある質問に触れていますが、基準そのものはツアーを宣伝する看板全てに電話番号を求めています。リンクだけでは足りません。",
+      "analysis": "but の後で基準に戻ります。calls for が必要なものを導き、that 以下がどの看板かを絞ります。",
+      "audio": {
+        "id": "L09-U05-line-3",
+        "rightsRef": "formant",
+        "sha256": "6f8c4690664bd7a237457a265d5bd35139562ec1a23b3f04933f444a845b2823",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.standard"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "note",
+          "gloss": "注記"
+        },
+        {
+          "surface": "mentions",
+          "gloss": "触れている"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "F",
+          "gloss": "エフの文字名"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "Q",
+          "gloss": "キューの文字名"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "criterion",
+          "gloss": "判断の基準"
+        },
+        {
+          "surface": "itself",
+          "gloss": "それ自体"
+        },
+        {
+          "surface": "calls",
+          "gloss": "for と合わせて〜を求める"
+        },
+        {
+          "surface": "for",
+          "gloss": "用途を示す・call for で求める"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "phone",
+          "gloss": "電話"
+        },
+        {
+          "surface": "number",
+          "gloss": "番号"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に"
+        },
+        {
+          "surface": "every",
+          "gloss": "〜の一つ一つに"
+        },
+        {
+          "surface": "sign",
+          "gloss": "看板"
+        },
+        {
+          "surface": "that",
+          "gloss": "前の名詞の対象を絞る節を導く"
+        },
+        {
+          "surface": "advertises",
+          "gloss": "宣伝する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "tour",
+          "gloss": "ツアー"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "link",
+          "gloss": "リンクを張る・リンク"
+        },
+        {
+          "surface": "alone",
+          "gloss": "だけでは"
+        },
+        {
+          "surface": "won't",
+          "gloss": "will not の短縮形"
+        },
+        {
+          "surface": "do",
+          "gloss": "十分である"
+        }
+      ]
+    },
+    {
+      "id": "L09-U05.listening.4",
+      "en": "Under the new criterion, every recording that contains an interview must include the date. The note recommends a spoken date at the start. Our trial covered four interviews. Listeners found the dates in all four written descriptions. We didn't test spoken dates.",
+      "ja": "新しい基準では、インタビューを含む録音には全て日付を添える必要があります。注は冒頭で日付を読み上げることを勧めています。試行では四つのインタビューを扱いました。聞き手は四つの説明文全てで日付を見つけました。読み上げる方法は試していません。",
+      "analysis": "must と recommends を分けます。最後の文から、四件で見つけられたという情報を方式の優劣の根拠にできないと分かります。",
+      "audio": {
+        "id": "L09-U05-line-4",
+        "rightsRef": "formant",
+        "sha256": "09e7dd3a18e2090031129caa375e5f21b3cd5d4c8db331d0c7c82552827d2e14",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.standard"
+      ],
+      "tokens": [
+        {
+          "surface": "Under",
+          "gloss": "〜に基づいて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "criterion",
+          "gloss": "判断の基準"
+        },
+        {
+          "surface": "every",
+          "gloss": "〜の一つ一つに"
+        },
+        {
+          "surface": "recording",
+          "gloss": "録音"
+        },
+        {
+          "surface": "that",
+          "gloss": "前の名詞の対象を絞る節を導く"
+        },
+        {
+          "surface": "contains",
+          "gloss": "含む"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "interview",
+          "gloss": "インタビュー"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜する必要がある"
+        },
+        {
+          "surface": "include",
+          "gloss": "含める"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "note",
+          "gloss": "注記"
+        },
+        {
+          "surface": "recommends",
+          "gloss": "勧める"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの・文字名のエー"
+        },
+        {
+          "surface": "spoken",
+          "gloss": "声に出して読んだ"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "start",
+          "gloss": "始め"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "trial",
+          "gloss": "試行"
+        },
+        {
+          "surface": "covered",
+          "gloss": "対象にした"
+        },
+        {
+          "surface": "four",
+          "gloss": "四つの"
+        },
+        {
+          "surface": "interviews",
+          "gloss": "インタビュー"
+        },
+        {
+          "surface": "Listeners",
+          "gloss": "聞き手"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "dates",
+          "gloss": "日付"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "all",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "four",
+          "gloss": "四つの"
+        },
+        {
+          "surface": "written",
+          "gloss": "書かれた"
+        },
+        {
+          "surface": "descriptions",
+          "gloss": "説明文"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "didn't",
+          "gloss": "過去の否定"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "spoken",
+          "gloss": "声に出して読んだ"
+        },
+        {
+          "surface": "dates",
+          "gloss": "日付"
+        }
+      ]
+    },
+    {
+      "id": "L09-U05.usage.mandatory.example",
+      "en": "Every applicant must comply with the mandatory reporting rules.",
+      "ja": "全ての応募者は報告に関する必須の規則に従わなければなりません。",
+      "analysis": "comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "audio": {
+        "id": "L09-U05-line-5",
+        "rightsRef": "formant",
+        "sha256": "29b3f8039468fbd659deb2a4c4c54aed900b9a891c60ca13ec06a21b949efeae",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.usage.mandatory"
+      ],
+      "tokens": [
+        {
+          "surface": "Every",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "applicant",
+          "gloss": "応募者"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "comply",
+          "senseRef": "L09-U05.scene.comply"
+        },
+        {
+          "surface": "with",
+          "gloss": "従う対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mandatory",
+          "senseRef": "L09-U05.scene.mandatory"
+        },
+        {
+          "surface": "reporting",
+          "gloss": "報告に関する"
+        },
+        {
+          "surface": "rules",
+          "gloss": "規則"
+        }
+      ]
+    },
+    {
+      "id": "L09-U05.usage.advisory.example",
+      "en": "The limit is advisory, so no formal exemption is needed.",
+      "ja": "上限は目安なので正式な免除は要りません。",
+      "analysis": "advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "audio": {
+        "id": "L09-U05-line-6",
+        "rightsRef": "formant",
+        "sha256": "438be58ad3903c16450e99b6d4101e5492bb0495ec21fc9924405e761cf3a9f8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U05.usage.advisory"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "limit",
+          "gloss": "上限"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "advisory",
+          "senseRef": "L09-U05.scene.advisory"
+        },
+        {
+          "surface": "so",
+          "gloss": "そのため"
+        },
+        {
+          "surface": "no",
+          "gloss": "一切〜ない"
+        },
+        {
+          "surface": "formal",
+          "gloss": "正式な"
+        },
+        {
+          "surface": "exemption",
+          "senseRef": "L09-U05.scene.exemption"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "needed",
+          "gloss": "必要とされる"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Every locker that holds wet clothes must have a vent. 乾いた上着だけを入れるロッカーに通気口を付けたら、この文に反しますか。",
+      "answer": "反しません。",
+      "reason": "that holds wet clothes が対象を絞ります。対象外のロッカーへの取り付けは禁止されていません。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「論文・技術規格の批判的読解」の手掛かりを探します。",
+      "answer": "Every ＋ 名詞 ＋ that ＋ 動詞 … ＋ must ＋ 動詞の原形 …",
+      "reason": "一つなら a criterion、複数なら criteria となり、末尾に s を付けて数を変える語とは区別します。meet a criterion は基準を満たすという意味です。基準を課す場合は、何についての判断かを示します。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading",
+        "L09-U05-goal-listening",
+        "L09-U05-goal-writing",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.scene.mandatory",
+        "L09-U05.scene.comply",
+        "L09-U05.scene.advisory",
+        "L09-U05.scene.exemption",
+        "L09-U05.standard",
+        "L09-U05.usage.mandatory",
+        "L09-U05.usage.advisory",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。この基準では、貸出用の道具を列挙するページは全て、よくある質問へのリンクを載せる必要があります。注では、そこに営業時間を加えることを提案しています。",
+      "answer": "Under this criterion, every page that lists tools for hire must link to the F A Q. The note suggests adding our opening hours there.",
+      "reason": "must より前で対象を貸出用の一覧があるページに絞れます。リンク先は三つの文字名で示された FAQ です。営業時間の追加は提案ですから、それがないことだけではこの基準に反したとは言えません。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading",
+        "L09-U05-goal-writing",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-completion",
+      "stage": "completion",
+      "prompt": "配達用の箱で厨房を出る料理だけを保温の対象にします。Every dish ___ leaves the kitchen in a delivery box must stay warm. の空所に that と where のどちらを入れますか。",
+      "answer": "that",
+      "reason": "外へ出るのは dish です。leaves の主語に当たる関係代名詞を置きます。where では場所を示すだけで、誰が何が出るのかを補えません。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading",
+        "L09-U05-goal-writing"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "リンク先を示す三文字を、最後を強めて英語で復唱します。どの切符が対象ですか。",
+      "answer": "F A Q. 割引のある切符です。",
+      "reason": "that に続く offers a discount が対象を選び、must 以下がリンクを求めます。　音声を確認　Every ticket that offers a discount must link to the F A Q. A printed map is optional.　割引のある切符には、よくある質問へのリンクが必須です。紙の地図は任意です。",
+      "objectiveRefs": [
+        "L09-U05-goal-listening",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ],
+      "sentenceRef": "L09-U05.listening.1"
+    },
+    {
+      "id": "L09-U05.usage.mandatory.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。全ての応募者は報告に関する必須の規則に従わなければなりません。",
+      "answer": "Every applicant must comply with the mandatory reporting rules.",
+      "reason": "comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "objectiveRefs": [
+        "L09-U05-goal-writing",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.usage.mandatory",
+        "L09-U05.scene.mandatory",
+        "L09-U05.scene.comply"
+      ]
+    },
+    {
+      "id": "L09-U05.usage.advisory.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。上限は目安なので正式な免除は要りません。",
+      "answer": "The limit is advisory, so no formal exemption is needed.",
+      "reason": "advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "objectiveRefs": [
+        "L09-U05-goal-writing",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.usage.advisory",
+        "L09-U05.scene.advisory",
+        "L09-U05.scene.exemption"
+      ]
+    },
+    {
+      "id": "L09-U05-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Each panel that faces the road shall carry an identifier. 道に面しないパネルの表示は禁じられますか。",
+      "answer": "この文は禁じていません。",
+      "reason": "that 以下が義務の対象を限定し、対象外の行為には触れていません。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading"
+      ],
+      "targets": [
+        "L09-U05.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-processing",
+      "stage": "processing",
+      "prompt": "A draft standard for a theatre archive defines a public preview as a clip that anyone can play without a password. A preview may last up to five minutes. The editors have marked all notes as guidance.\n\nEvery public preview that includes speech must identify the speakers in writing. A note suggests placing the names under the picture, in the order in which the speakers first appear.\n\nThe archive offers three clips, each lasting two minutes. In A, two dancers perform in silence. In B, a singer discusses a tour. In C, two actors compare scripts. Only C requires a password. The singer's name appears on the opening screen of B. No other names are shown.\n\nAn observer reports that six of eight visitors at one rehearsal looked below the picture for names. The editor wants to reject B, require changes to C and impose the same layout on every theatre. 文書で話者の氏名を明示すれば要件を満たすものとします。各映像への規定の適用、編集者の三つの提案の妥当性、追加調査の案を英語で述べてください。",
+      "answer": "A has no speech. B meets the criterion because the opening screen identifies the singer. C falls outside the definition of a public preview. The note gives one possible layout. A small observation at one rehearsal cannot settle the question for every theatre. We could compare both layouts at several theatres and check whether viewers can identify each speaker.",
+      "reason": "公開かどうかと発話の有無の両方で絞ると対象は B だけです。名前を置く位置は注の案です。八人中六人が探した場所は分かりますが、そこに置いたときの効果も別の劇場での結果も分かりません。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-audio-task-1",
+      "stage": "listening",
+      "prompt": "必ず示す情報は何ですか。形式について聞いたことを二つ挙げ、どちらが必須か述べます。",
+      "answer": "回答者数が必要です。表は注の例で、グラフは二人の好みです。どちらの形式も必須とは述べていません。",
+      "reason": "how many 以下は state の内容です。an example と preferred は、それぞれ形式の一例と好みを示します。　音声を確認　The first criterion covers reports that cite a survey. They must state how many people replied. Our note gives a table as an example. Two readers preferred a chart.　最初の基準は調査を引用する報告書に適用されます。何人が回答したかを示す必要があります。注では例として表を挙げています。読者の二人はグラフを好みました。",
+      "objectiveRefs": [
+        "L09-U05-goal-listening"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ],
+      "sentenceRef": "L09-U05.listening.2"
+    },
+    {
+      "id": "L09-U05-writing",
+      "stage": "writing",
+      "prompt": "架空の市場規定です。輸入果物を売る屋台は全て産地を明示すること。注では地図を提案。試験した二店は地図を使ったものの、利用者には質問していません。規定、注、試験結果を英語で分けて書き、地図の効果を調べる方法を一つ加えます。",
+      "answer": "Every stall that sells imported fruit must identify its origin. The note suggests using a map. Both stalls in the trial used maps, but no customers were asked about them. I would compare how accurately customers can name the origin with and without a map.",
+      "reason": "輸入品を扱う条件が対象を決めます。地図を置いたという二店の観測と、客が産地を把握できたかを分けます。",
+      "objectiveRefs": [
+        "L09-U05-goal-writing"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-speaking",
+      "stage": "speaking",
+      "prompt": "展示会の審査役です。実演をする出展者は全員、よくある質問へのリンクを掲示する決まりです。FAQ を文字名で読み、規定を英語で説明します。「注にある赤い枠がないので失格ですね」と返されたら、枠は例だと説明し、何を確認するか伝えます。",
+      "answer": "Every exhibitor who gives a demonstration must display a link to the FAQ. The red border is just an example in the note. Does this exhibitor give demonstrations? If so, let's check the link.",
+      "reason": "人を選ぶ節には who も使えます。実演とリンクの有無が判定に関わります。赤い枠だけで失格とはしません。",
+      "objectiveRefs": [
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。この基準では、貸出用の道具を列挙するページは全て、よくある質問へのリンクを載せる必要があります。注では、そこに営業時間を加えることを提案しています。",
+      "answer": "Under this criterion, every page that lists tools for hire must link to the F A Q. The note suggests adding our opening hours there.",
+      "reason": "FAQ はよくある質問。ここでは F、A、Q と文字名を一つずつ読み、単独で言うときは最後の Q に主な強さを置きます。見本の F A Q を、間を空けすぎずつないでみましょう。",
+      "objectiveRefs": [
+        "L09-U05-goal-listening",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ],
+      "sentenceRef": "L09-U05.worked"
+    },
+    {
+      "id": "L09-U05-audio-task-2",
+      "stage": "revisit",
+      "prompt": "注で挙がったものと、必ず必要なものを英語で対比し、対象を明示します。",
+      "answer": "The note mentions the FAQ. Every sign that advertises a tour must show a phone number.",
+      "reason": "but の後で基準に戻ります。calls for が必要なものを導き、that 以下がどの看板かを絞ります。　音声を確認　The note mentions the F A Q, but the criterion itself calls for a phone number on every sign that advertises a tour. A link alone won't do.　注ではよくある質問に触れていますが、基準そのものはツアーを宣伝する看板全てに電話番号を求めています。リンクだけでは足りません。",
+      "objectiveRefs": [
+        "L09-U05-goal-listening",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ],
+      "sentenceRef": "L09-U05.listening.3"
+    },
+    {
+      "id": "L09-U05.usage.mandatory.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。チームは必須の審査手順にどう従いましたか。",
+      "answer": "How did the team comply with the mandatory review procedure?",
+      "reason": "最初の用例と比べましょう。Every applicant must comply with the mandatory reporting rules.　comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "objectiveRefs": [
+        "L09-U05-goal-writing"
+      ],
+      "targets": [
+        "L09-U05.usage.mandatory",
+        "L09-U05.scene.mandatory",
+        "L09-U05.scene.comply"
+      ]
+    },
+    {
+      "id": "L09-U05.usage.advisory.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。上限が目安ならなぜ免除を求めるのでしょうか。",
+      "answer": "Why seek an exemption if the limit is only advisory?",
+      "reason": "最初の用例と比べましょう。The limit is advisory, so no formal exemption is needed.　advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "objectiveRefs": [
+        "L09-U05-goal-writing"
+      ],
+      "targets": [
+        "L09-U05.usage.advisory",
+        "L09-U05.scene.advisory",
+        "L09-U05.scene.exemption"
+      ]
+    },
+    {
+      "id": "L09-U05-read-revisit",
+      "stage": "revisit",
+      "prompt": "Only records that meet the age criterion may be transferred. 基準に合う記録はすべて移す義務がありますか。",
+      "answer": "ありません。移せる対象を基準で絞っています。",
+      "reason": "Only と限定節が範囲を、may が許可を表します。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading"
+      ],
+      "targets": [
+        "L09-U05.standard"
+      ]
+    },
+    {
+      "id": "L09-U05-audio-task-3",
+      "stage": "transfer",
+      "prompt": "録音の審査役です。日付の要件と読み上げの位置づけを英語の短いメモにし、両方式を比べたい担当者に試行の限界を口頭で説明します。",
+      "answer": "Every recording that contains an interview must include the date. A spoken date is recommended in the note. Listeners found the written dates in all four cases, but we have no comparison with spoken dates.",
+      "reason": "must と recommends を分けます。最後の文から、四件で見つけられたという情報を方式の優劣の根拠にできないと分かります。　音声を確認　Under the new criterion, every recording that contains an interview must include the date. The note recommends a spoken date at the start. Our trial covered four interviews. Listeners found the dates in all four written descriptions. We didn't test spoken dates.　新しい基準では、インタビューを含む録音には全て日付を添える必要があります。注は冒頭で日付を読み上げることを勧めています。試行では四つのインタビューを扱いました。聞き手は四つの説明文全てで日付を見つけました。読み上げる方法は試していません。",
+      "objectiveRefs": [
+        "L09-U05-goal-listening",
+        "L09-U05-goal-writing",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ],
+      "sentenceRef": "L09-U05.listening.4"
+    },
+    {
+      "id": "L09-U05-transfer",
+      "stage": "transfer",
+      "prompt": "読書会の架空規約です。Every book that has more than one author must list all the authors on the cover. Note for guidance only. The names could appear in alphabetical order. A report states that three clubs use that order. 新刊には三人の著者のうち二人の名前が姓のアルファベット順で表紙に載っています。英語で修正点と理由を書き、「報告書の通りに並べ直せば十分ですか」に口頭で応じます。",
+      "answer": "All three authors must be listed on the cover. One name is missing. Changing the order alone won't help. The note suggests alphabetical order, and three clubs use it, but this criterion does not require it.",
+      "reason": "三人なら more than one に該当します。三団体の慣行は人数の不足を補わず、掲載順を規定にも変えません。",
+      "objectiveRefs": [
+        "L09-U05-goal-reading",
+        "L09-U05-goal-writing",
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.focus.criterion",
+        "L09-U05.standard",
+        "L09-U05.sound.standard"
+      ]
+    },
+    {
+      "id": "L09-U05.usage.mandatory.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。監査では必須の検査を全て規定どおり実施したとされています。それで設計どおり機能すると証明できますか。",
+      "answer": "The audit says we complied with all mandatory checks. Does that establish that the design works?",
+      "reason": "最初の用例と比べましょう。Every applicant must comply with the mandatory reporting rules.　comply with の後に従う規則を置きます。mandatory は義務を示します。規則があること、従ったこと、目的を達成したことを分けます。",
+      "objectiveRefs": [
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.usage.mandatory",
+        "L09-U05.scene.mandatory",
+        "L09-U05.scene.comply"
+      ]
+    },
+    {
+      "id": "L09-U05.usage.advisory.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。注記は参考情報ですが様式に免除の記載があります。どの規定が対象ですか。",
+      "answer": "The note is advisory, but the form mentions an exemption. Which provision does it refer to?",
+      "reason": "最初の用例と比べましょう。The limit is advisory, so no formal exemption is needed.　advisory はそれ自体の拘束力が弱いことを示します。exemption は本来適用される義務を外す扱いで、どの規定に対する免除か確かめます。",
+      "objectiveRefs": [
+        "L09-U05-goal-speaking"
+      ],
+      "targets": [
+        "L09-U05.usage.advisory",
+        "L09-U05.scene.advisory",
+        "L09-U05.scene.exemption"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U05.column.1",
+      "title": "注を一行消すと合格者は増えるか",
+      "category": "規格の読解",
+      "depth": "phenomenon",
+      "summaryQuestion": "規定と注に同じ条件が書かれているとき、注を削ればその条件もなくなるのでしょうか。",
+      "requiredUnitRefs": [
+        "L09-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U05-goal-reading",
+        "L09-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "規定と注に同じ条件が書かれているとき、注を削ればその条件もなくなるのでしょうか。",
+          "answerRefs": [
+            "L09-U05.column.1.p2",
+            "L09-U05.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U05.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U05.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U05.column.1.p1",
+          "type": "connection",
+          "body": "地域の催しの案内を点検します。架空の規格に Every notice that gives a starting time must name the day. とあります。開始時刻を示す案内には日を明記する決まりです。注には Give the day, for example, on a separate line.（例えば日を独立した行に示すこと）と書いてあります。編集会議でこの注を丸ごと削ることにしました。書き直しを免れる案内はありますか。"
+        },
+        {
+          "id": "L09-U05.column.1.p2",
+          "type": "mechanism",
+          "body": "二つの案内を並べます。案内甲は Starts at ten. とだけ書き、案内乙は Starts at ten on Sunday. と一行で示しました。注の中にある指定を二つに分けます。一つは日を示すこと。もう一つは別の行を使うことです。日を示す必要は規定だけでも読み取れます。別の行にする指定には、ほかに根拠が見つかりません。仮に注が参考情報なら、削る前から甲は不合格、乙は合格です。注を消しても、どちらの判定も変わりません。"
+        },
+        {
+          "id": "L09-U05.column.1.p3",
+          "type": "evidence",
+          "body": "参考情報かどうかは、文の調子から当てなくてもよい場合があります。実在するウェブのアクセシビリティ指針 WCAG 2.2 の第5.1節には、文書内のどこが適合のための要求を定めるかを説明した箇所があります。注や例は解釈を助けるための情報として扱われ、それ自体で適合に必要な条件を作りません。案内の規格も同じ方針を採用していたとして考えたのが、先ほどの判定です。"
+        },
+        {
+          "id": "L09-U05.column.1.p4",
+          "type": "alternative",
+          "body": "では注を消した後、乙のような案内の合格が増えたという観察があれば、この説明は崩れますか。たとえば従来の点検表に「日を別の行に書いたか」という欄があり、空欄の案内を担当者が全て差し戻していたのなら、判定の運用だけが変わっても説明できます。逆に、ほかの規定に「案内には注で指定する配置を用いる」とあれば、配置を要求する根拠がそちらにもあります。注の書き方が本当に一つの配置を指定しているか、参照先ごと確かめる必要が生じます。"
+        },
+        {
+          "id": "L09-U05.column.1.p5",
+          "type": "limitations",
+          "body": "同じ語句がどこから消えたかだけでは、要求が消えたか判断できません。甲の担当者には開始時刻と日の組合せを定めた規定を示せます。乙に別の行を求めるなら、独立した根拠を探すか、読みやすくする提案として伝えます。この手順で追えるのは示された規格内の判断です。指針が違えば注の扱いを確かめ直しますし、規格を満たした案内が実際に読みやすいかは別の調査を要します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U05.column.1.c1",
+          "statement": "WCAG 2.2 で注や例は解釈を助ける参考情報であり、それ自体で適合に影響する要求を作らない。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bNote",
+              "locator": "WCAG 2.2 §5.1 Interpreting Normative Requirements",
+              "relation": "同じ編集方針を仮定した架空規格で、明記した日と改行を別々に点検して、注の削除が既存の要求に及ぼす影響を調べた。"
+            }
+          ],
+          "limitations": "催しの案内に日を求める規格や実際の点検成績について、この指針が報告しているわけではない。",
+          "blockRef": "L09-U05.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bNote"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U05.column.2",
+      "title": "略語を元に戻すと消える一文字",
+      "category": "英語音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "一つの質問を言い換えただけで、なぜ直前の an が a に変わるのでしょうか。",
+      "requiredUnitRefs": [
+        "L09-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U05-goal-reading",
+        "L09-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "一つの質問を言い換えただけで、なぜ直前の an が a に変わるのでしょうか。",
+          "answerRefs": [
+            "L09-U05.column.2.p2",
+            "L09-U05.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U05.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U05.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U05.column.2.p1",
+          "type": "connection",
+          "body": "利用案内を作っています。We added an FAQ.（よくある質問を一つ加えました）を、略語になじみのない人のために書き換えます。FAQ を frequently asked question に置き換えさえすれば、そのまま読めるでしょうか。略語のままの文と、元に戻した文とを、最初から一度声に出してください。詰まるところがあったら、その前後で口からどんな音が出ているかに注意します。"
+        },
+        {
+          "id": "L09-U05.column.2.p2",
+          "type": "mechanism",
+          "body": "本編の読みでは最初の文字 F を「エフ」と呼びます。舌の位置を整えて母音を出し、それから上の歯と下唇を使って息をすらせます。ところが frequently の出だしでは、最初から上の歯と下唇で息の通り道を狭めます。綴りの先頭が同じでも、母音から始まる読みと、子音から始まる読みができました。英語で「一つの」を表す a と an の選択には、次に聞こえるこの出だしが関わります。書き換えるなら We added a frequently asked question. です。"
+        },
+        {
+          "id": "L09-U05.column.2.p3",
+          "type": "evidence",
+          "body": "Cambridge の辞書で FAQ の見出しを確かめると、元の三語に加え、英米とも最初が /e/、一番強い部分が最後の /kjuː/ となる文字名の読みを確認できます。パデュー大学の文章作成教材では、a と an の使い分けを後続の音から説明し、母音字の u が you の出だしと同様の音になる場合も扱っています。強く読む部分が最後でも、先頭の母音を飛び越えて Q の音で決めるわけではありません。"
+        },
+        {
+          "id": "L09-U05.column.2.p4",
+          "type": "alternative",
+          "body": "単に「大文字の略語には an を付ける」という説明も、最初の例だけなら成り立ちそうです。そこで一つの米国の港を a U.S. port と言ってみます。U の文字名は you と同じ子音で始まります。大文字を見て an と予測する方法では、この例を取りこぼします。反対に略語を残したままでも、an FAQ を a short FAQ にすれば、最初に聞こえるのは short の子音です。意味の中心が同じ FAQ であることにも頼れません。"
+        },
+        {
+          "id": "L09-U05.column.2.p5",
+          "type": "limitations",
+          "body": "足したり消したりするのは n 一文字ですが、判断には後ろの語の読みと順序が要ります。書き手が略語の直前に置いた冠詞から、想定した音の候補を絞ることもできます。ただし an から分かるのは、普通の読み方なら次に母音を見込めるという程度です。どんな文字名が来るか、どこを強く読むか、書き手が置き換えの際に冠詞も直したかまでは復元できません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U05.column.2.c1",
+          "statement": "頻繁に尋ねられる質問を表す FAQ には三つの文字名を順に読み、先頭を母音で始めて末尾の Q を最も強くする読み方がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bFAQ",
+              "locator": "Cambridge Dictionary, FAQ の発音表示と定義",
+              "relation": "略語の直前で必要な冠詞の判断を、展開した場合の子音始まりと比較した。"
+            }
+          ],
+          "limitations": "辞書に記載された読みを採ったときの比較であり、あらゆる話者がこの読みだけを用いるとは限らない。",
+          "blockRef": "L09-U05.column.2.p3"
+        },
+        {
+          "id": "L09-U05.column.2.c2",
+          "statement": "英語の不定冠詞の選択には直後の音が関わる。文字 u が you と同じ子音の出だしになる場合には a を使う。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bIndefinite",
+              "locator": "Articles: A versus An の選択原理と Exceptions の u",
+              "relation": "略語の展開、文字名 U、形容詞を挟む例で次の音が変わった場合の予測を比べた。"
+            }
+          ],
+          "limitations": "一つのものを不定冠詞付きで示す場合を対象とし、そもそも冠詞を付ける場面か、語の強勢位置などは別に確かめる必要がある。",
+          "blockRef": "L09-U05.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bFAQ",
+        "bIndefinite"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
