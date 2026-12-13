@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U08",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "pluralGuide",
+    "lexicalProductivity"
+  ],
+  "introduction": "本と袋を貸し出します。伝票で同じ s を書いても、聞こえる語尾は同じとは限りません。数えられる物を一個から二個に変え、直前の音を観察します。",
+  "words": [
+    {
+      "id": "book.volume",
+      "lemma": "book",
+      "pos": "名詞",
+      "ipa": "/bʊk/",
+      "forms": [
+        "book",
+        "books"
+      ],
+      "syllables": 1,
+      "stress": "一音節。最後の /k/ は無声。",
+      "meaning": "本、書籍。",
+      "register": "一冊ずつ数えられる。",
+      "pattern": "two books",
+      "exampleRef": "L00-U08.s1",
+      "selection": "NGSL 1.2 見出し順位 171。語義別の順位は不明。貸出品を数えて記録するために選んだ語。",
+      "audio": {
+        "id": "L00-U08-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "35b9066b5e215b3b26b5e35cea207b48a6930313ebc8a0f49aa5c9a0a3756d4a"
+      }
+    },
+    {
+      "id": "bag.container",
+      "lemma": "bag",
+      "pos": "名詞",
+      "ipa": "/bæɡ/",
+      "forms": [
+        "bag",
+        "bags"
+      ],
+      "syllables": 1,
+      "stress": "一音節。最後は有声の /ɡ/。",
+      "meaning": "袋、かばん。",
+      "register": "持ち運ぶ入れ物。",
+      "pattern": "two bags",
+      "exampleRef": "L00-U08.s2",
+      "selection": "NGSL 1.2 見出し順位 1252。語義別の順位は不明。貸出品を数えて記録するために選んだ語。",
+      "audio": {
+        "id": "L00-U08-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e9cce2c83c1cba7638deaf9eb1095b3b17d18000038a4717851840d6c6a68ec0"
+      }
+    },
+    {
+      "id": "two.count",
+      "lemma": "two",
+      "pos": "数詞",
+      "ipa": "/tuː/",
+      "forms": [
+        "two"
+      ],
+      "syllables": 1,
+      "stress": "一音節。w は発音しない。",
+      "meaning": "二、二つの。",
+      "register": "二つという数を指定する。",
+      "pattern": "two ＋ 複数名詞",
+      "exampleRef": "L00-U08.s1",
+      "selection": "NGSL 1.2 の独立見出し外。貸出品を数えて記録するために選んだ語。",
+      "audio": {
+        "id": "L00-U08-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "31d9b558553ff5bac88ff8511f1b637e3637b80a80fffed60b966821ed95330e"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U08.plural",
+      "form": "two ＋ 名詞の複数形",
+      "meaning": "数詞で二つと示し、数えられる物の名前にも複数の印を付けます。",
+      "conditions": "book のように基本の形に s を足す名詞が多く、bus（バス）は buses と書きます。",
+      "contrast": "a book と two books。一つを示す a は two に替えます。例外に child → children（子ども）があります。",
+      "exampleRef": "L00-U08.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U08.sound.endings",
+      "rule": "規則的な複数語尾は、シューと鋭い音 /s z ʃ ʒ tʃ dʒ/ の後なら母音を挟む /ɪz/（/əz/ などの変種もあります）。その他では直前の無声音の後が /s/、母音や有声子音の後が /z/ です。",
+      "contrast": "books は /ks/、bags は /ɡz/ でどちらも一音節。buses は二音節です。喉の振動は /s/ と /z/ を長めに単独で出すと比べやすくなります。",
+      "exampleRef": "L00-U08.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U08.s1",
+      "en": "Two books.",
+      "ja": "本二冊。",
+      "analysis": "語幹の末尾 /k/ の後に /s/ が付きます。",
+      "constructionRefs": [
+        "L00-U08.plural"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "books",
+          "senseRef": "book.volume"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a17f7839c03773e71fbd9dc8eaf2d7e4782ba4572fb32bd8b905866f1ef82936"
+      }
+    },
+    {
+      "id": "L00-U08.s2",
+      "en": "Two bags.",
+      "ja": "袋二つ。",
+      "analysis": "/ɡ/ に続く語尾は /z/。",
+      "constructionRefs": [
+        "L00-U08.plural"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "bags",
+          "senseRef": "bag.container"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8f916e3730942ac10b3807311ce7c2ec542b6be143adc66b7b0e33a459023971"
+      }
+    },
+    {
+      "id": "L00-U08.s3",
+      "en": "A bag and two books.",
+      "ja": "袋一つと本二冊。",
+      "analysis": "a と two をそれぞれの名詞に対応させます。",
+      "constructionRefs": [
+        "L00-U08.plural"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "bag",
+          "senseRef": "bag.container"
+        },
+        {
+          "surface": "and",
+          "gloss": "と"
+        },
+        {
+          "surface": "two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "books",
+          "senseRef": "book.volume"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d4e569cedeed67975da97ea21d9f97e7bfabdcbad20cb277e16a466d4ccf85b3"
+      }
+    },
+    {
+      "id": "L00-U08.s4",
+      "en": "Two bags and a book.",
+      "ja": "袋二つと本一冊。",
+      "analysis": "数量が逆です。",
+      "constructionRefs": [
+        "L00-U08.plural"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "bags",
+          "senseRef": "bag.container"
+        },
+        {
+          "surface": "and",
+          "gloss": "と"
+        },
+        {
+          "surface": "a",
+          "gloss": "一冊の"
+        },
+        {
+          "surface": "book",
+          "senseRef": "book.volume"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "eeca95f37c0c5a40befb55a0597fb65008bf73795987e78b32438be78333430a"
+      }
+    },
+    {
+      "id": "L00-U08.s5",
+      "en": "Two buses.",
+      "ja": "バス二台。",
+      "analysis": "語幹末が /s/ なので語尾で音節が増えます。",
+      "constructionRefs": [
+        "L00-U08.plural"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "two.count"
+        },
+        {
+          "surface": "buses",
+          "gloss": "バスの複数形"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "829b80b3687a95c0a0eed4fa46eed889e1b46ecf8544eb1c7ef90e83e9494eaf"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U08.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "二冊なら two の後に book と books のどちらを置きますか。",
+      "answer": "two books。",
+      "reason": "英語では数が既に分かっていても名詞の形が変わります。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.explanation",
+      "stage": "explanation",
+      "prompt": "books、bags、buses の s の直前にある語幹の音を抜き出します。",
+      "answer": "/k/、/ɡ/、/s/。結果は /s/、/z/、/ɪz/。",
+      "reason": "最初に鋭い摩擦音の組かを判定し、それ以外で有声かを見ます。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.listening",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.worked",
+      "stage": "worked",
+      "prompt": "a bag を二つに変更します。",
+      "answer": "two bags /tuː bæɡz/。",
+      "reason": "a を替え、bag の綴りに s、音に /z/ を足します。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.completion",
+      "stage": "completion",
+      "prompt": "Two book__ and a bag. に必要な文字を補います。",
+      "answer": "s。",
+      "reason": "語末 /k/ は無声です。s だけを加えます。",
+      "objectiveRefs": [
+        "L00-U08.goal.writing"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.retrieval",
+      "stage": "retrieval",
+      "prompt": "三種の語尾を思い出し、本、袋、バスを二つずつ書いて音読します。",
+      "answer": "two books、two bags、two buses。",
+      "reason": "/s/、/z/、/ɪz/。増えた音節は最後の一語だけです。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.listening",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.processing",
+      "stage": "processing",
+      "prompt": "A book and two bags. の伝票で、二つなのはどちらですか。",
+      "answer": "袋が二つ、本は一冊。",
+      "reason": "two はすぐ後の bags と一組です。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.listening",
+      "stage": "listening",
+      "prompt": "袋を一つ、本を二冊渡せばよいか、音だけで判断します。",
+      "answer": "はい。A bag and two books.",
+      "reason": "一つ目の a と二つ目の two を区別します。",
+      "objectiveRefs": [
+        "L00-U08.goal.listening"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ],
+      "sentenceRef": "L00-U08.s3"
+    },
+    {
+      "id": "L00-U08.writing",
+      "stage": "writing",
+      "prompt": "貸出伝票を、本一冊と袋二つの順で作ります。",
+      "answer": "A book and two bags.",
+      "reason": "book に s は付きません。",
+      "objectiveRefs": [
+        "L00-U08.goal.writing"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.speaking",
+      "stage": "speaking",
+      "prompt": "袋が二つ、本も二冊、と口頭で追加してください。",
+      "answer": "Two bags and two books.",
+      "reason": "最初は /z/、次は /s/。どちらも直前に母音を足しません。",
+      "objectiveRefs": [
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.repetition",
+      "stage": "repetition",
+      "prompt": "バス二台を復唱し、袋二つに置き換えます。名詞の音節数が変われば成功です。",
+      "answer": "Two buses. → Two bags.",
+      "reason": "bus は摩擦音で終わるため母音を挟みます。",
+      "objectiveRefs": [
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ],
+      "sentenceRef": "L00-U08.s5"
+    },
+    {
+      "id": "L00-U08.revisit",
+      "stage": "revisit",
+      "prompt": "本と袋を一つずつから二つずつへ変え、同じ字の語尾が別の音になる理由を説明します。",
+      "answer": "a book → two books、a bag → two bags。",
+      "reason": "語幹末の /k/ と /ɡ/ で声帯の働きが異なります。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.listening",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.transfer",
+      "stage": "transfer",
+      "prompt": "備品を確認し、音声で聞いた個数を入れ替えて別の支店用に記入します。さらに二台のバスも手配するつもりで読み上げてください。",
+      "answer": "A bag and two books. Two buses.",
+      "reason": "袋を一つ、本を二冊に変えます。バスは別枠で /ɪz/ を使います。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.listening",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "book.volume",
+        "bag.container",
+        "two.count",
+        "L00-U08.plural",
+        "L00-U08.sound.endings"
+      ],
+      "sentenceRef": "L00-U08.s4"
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U08.column",
+      "title": "知らない品名の複数形を予測する",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "辞書にない品名でも、語尾の音を選べるのはなぜか。",
+      "requiredUnitRefs": [
+        "L00-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "辞書にない品名でも、語尾の音を選べるのはなぜか。",
+          "answerRefs": [
+            "L00-U08.b1",
+            "L00-U08.b2",
+            "L00-U08.b3",
+            "L00-U08.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U08.b1"
+      ],
+      "connectionRefs": [
+        "L00-U08.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U08.b0",
+          "type": "connection",
+          "body": "架空の商品名を一つ作ろう。音は /nɛp/、意味は留め具の一種とする。これが一つなら a nep と書くとして、二つの注文はどう読むだろう。まだ誰の発音も聞いていないのに、最後を /s/ と予測できれば、少なくともこの課題では辞書に記録済みの複数形を一つ取り出すだけでは足りない。"
+        },
+        {
+          "id": "L00-U08.b1",
+          "type": "mechanism",
+          "body": "本章の book と bag を比べると、どちらも舌の奥で閉鎖を作る音で終わる。そこで作る閉鎖が同じでも、/k/ と /ɡ/ は無声と有声の対立を持つ。その直後の摩擦音が直前の音と声の有無をそろえる、と考えると /ks/ と /ɡz/ の差をまとめられる。この性質の一致を同化という。/p/ は唇を使うが無声だから、新商品にも /s/ を予測する。"
+        },
+        {
+          "id": "L00-U08.b2",
+          "type": "evidence",
+          "body": "ところが bus に同じ手続きだけを適用すると /s/ の直後にもう一つ /s/ が重なる。実際には母音を挟んだ語尾になる。UOC の用法資料はこの種の音を別の組として挙げている。先にその組を判定し、母音が入った場合はその有声の母音に続けて /z/ とすれば、三つの出力を一つの順序で整理できる。Anderson らも未経験の名称への適用を規則性の説明に用いている。"
+        },
+        {
+          "id": "L00-U08.b3",
+          "type": "alternative",
+          "body": "別の説明もある。新語への応答は、語末の音を抽象的な組に分類した結果かもしれないし、よく知る ship（船）の複数形 ships のような、音が似た語を手本にしたのかもしれない。この二説は /nɛp/ で同じ予測を出し得る。末尾の音を同じに保ち、似た既知語の多さだけを変えた新語をいくつも用意すれば、類似度が応答に影響するかを検討できる。これは比較の設計案であり、観測結果の報告ではない。"
+        },
+        {
+          "id": "L00-U08.b4",
+          "type": "limitations",
+          "body": "ここで説明したのは現代の規則的な語尾の発音選択に限られる。どの名詞が不規則かは別に覚える必要がある。歴史上なぜこの接尾辞が広まったかも、いま発音しやすいという観察からは導けない。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U08.evidence0",
+          "statement": "規則複数の語尾には直前の音に条件づけられた発音の違いがある。",
+          "limitations": "不規則複数の形成にはそのまま使えない。",
+          "status": "established",
+          "blockRef": "L00-U08.b2",
+          "evidence": [
+            {
+              "sourceRef": "pluralGuide",
+              "locator": "Morphology §1.3.1",
+              "relation": "本文の照合対象は「規則複数の語尾には直前の音に条件づけられた発音の違いがある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.evidence1",
+          "statement": "初めて出会う数えられる名詞にも規則的な複数語尾の発音を予測できる。",
+          "limitations": "説明例から心内の実装方法まで特定できない。",
+          "status": "established",
+          "blockRef": "L00-U08.b2",
+          "evidence": [
+            {
+              "sourceRef": "lexicalProductivity",
+              "locator": "§7.4 冒頭",
+              "relation": "本文の照合対象は「初めて出会う数えられる名詞にも規則的な複数語尾の発音を予測できる。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "pluralGuide",
+        "lexicalProductivity"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "数を変えたら冠詞と名詞の両方を確認し、語尾は綴りの最後の字ではなく、元の語の最後の音から予測します。"
+}

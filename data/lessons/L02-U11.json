@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U11",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyChoice"
+  ],
+  "introduction": "休憩の時刻と飲み物を二人で決めます。候補を並べて尋ね、相手の名案には短い感嘆文で反応しましょう。",
+  "summary": "候補を具体的に答え、相手の提案に感想を返し、必要なら相手の都合も聞きましょう。",
+  "words": [
+    {
+      "id": "L02-U11.or.option",
+      "lemma": "or",
+      "forms": [
+        "or"
+      ],
+      "ipa": "/ɔr/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "それとも、または",
+      "pos": "接続詞",
+      "register": "二つ以上の候補を示します。",
+      "pattern": "tea or coffee",
+      "selection": "NGSL 1.2 見出し順位 29。語義別の順位は不明。予定を選び相手の提案に反応するために選んだ語。",
+      "exampleRef": "L02-U11.line0",
+      "audio": {
+        "id": "L02-U11-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f2df8ffb419366ce52740a047eb7052ccaac1d191318b8003d9896294333e7a3"
+      }
+    },
+    {
+      "id": "L02-U11.what.exclaim",
+      "lemma": "what",
+      "forms": [
+        "what"
+      ],
+      "ipa": "/wʌt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "なんて〜だろう",
+      "pos": "感嘆を導く語",
+      "register": "名詞のまとまりを導いて感動を表します。",
+      "pattern": "What a day!",
+      "selection": "NGSL 1.2 見出し順位 51。語義別の順位は不明。予定を選び相手の提案に反応するために選んだ語。",
+      "exampleRef": "L02-U11.line1",
+      "audio": {
+        "id": "L02-U11-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c4d88c58ecd7c815e4807aed6d7f910e516180006bc75699be6415258461d50a"
+      }
+    },
+    {
+      "id": "L02-U11.idea.proposal",
+      "lemma": "idea",
+      "forms": [
+        "idea",
+        "ideas"
+      ],
+      "ipa": "/aɪˈdiːə/",
+      "syllables": 3,
+      "stress": "中央に強勢。",
+      "meaning": "案、考え",
+      "pos": "名詞",
+      "register": "一つの提案として数えられます。",
+      "pattern": "a good idea",
+      "selection": "NGSL 1.2 見出し順位 251。語義別の順位は不明。予定を選び相手の提案に反応するために選んだ語。",
+      "exampleRef": "L02-U11.line1",
+      "audio": {
+        "id": "L02-U11-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3fd9332e5cbe70ace2e73764abf9b82e6131cfe8d98796ad7998f521b6b9c552"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U11.choice",
+      "form": "A or B?／What a＋形容詞＋単数名詞!",
+      "meaning": "or で候補を並べ、選んだ方を答えます。What a good idea! は「なんていい案だろう」と気持ちを強く示す文です。",
+      "conditions": "休憩の習慣を I often have tea.（よくお茶を飲みます）と紹介し、Tea or coffee? と相手にも選んでもらいます。好みを述べ、And you? で聞き返せます。",
+      "contrast": "What is it? は答えを求める疑問文。What a great idea! は評価を伝えます。書くときは ? と ! を区別します。",
+      "exampleRef": "L02-U11.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U11.sound.choiceTune",
+      "rule": "二択を提示する練習では、最初の候補で音を上げ、最後を下げて選択肢がそろったと知らせます。",
+      "contrast": "どちらかが可能かだけを尋ねるとき、最後を上げることもあります。抑揚のほかに場面も使って判断します。",
+      "exampleRef": "L02-U11.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U11.line0",
+      "en": "Tea or coffee?",
+      "ja": "お茶にしますか、それともコーヒーですか。",
+      "analysis": "飲み物が決まっていない相手に、選べる候補を二つ示します。",
+      "tokens": [
+        {
+          "surface": "Tea",
+          "gloss": "お茶"
+        },
+        {
+          "surface": "or",
+          "senseRef": "L02-U11.or.option"
+        },
+        {
+          "surface": "coffee",
+          "gloss": "コーヒー"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U11.choice"
+      ],
+      "audio": {
+        "id": "L02-U11-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9845ed3c6c6ef19bde3fc0340930aa827509a54d5c5976e6df4d0c0013f5b7ed"
+      }
+    },
+    {
+      "id": "L02-U11.line1",
+      "en": "What a great idea!",
+      "ja": "なんてすばらしい案でしょう。",
+      "analysis": "What の後ろの a great idea は一つの名詞のまとまりです。",
+      "tokens": [
+        {
+          "surface": "What",
+          "senseRef": "L02-U11.what.exclaim"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "great",
+          "gloss": "すばらしい"
+        },
+        {
+          "surface": "idea",
+          "senseRef": "L02-U11.idea.proposal"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U11.choice"
+      ],
+      "audio": {
+        "id": "L02-U11-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "aa9ac5010b031b14b74d404d897e1b47ed7f8e9e6a6fec1ecf9c53034f453f96"
+      }
+    },
+    {
+      "id": "L02-U11.line2",
+      "en": "Can we meet at five or six? Six, please.",
+      "ja": "五時と六時、どちらに会いましょうか。六時でお願いします。",
+      "analysis": "時刻を二つ挙げ、後の候補を選びました。",
+      "tokens": [
+        {
+          "surface": "Can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        },
+        {
+          "surface": "or",
+          "senseRef": "L02-U11.or.option"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "Six",
+          "gloss": "六"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U11.choice"
+      ],
+      "audio": {
+        "id": "L02-U11-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b390a02073e260efe839f8b334e44d07f158f3d6c1006975fa07ffa2a9d26aa3"
+      }
+    },
+    {
+      "id": "L02-U11.line3",
+      "en": "I often have tea at six.",
+      "ja": "私は六時によくお茶を飲みます。",
+      "analysis": "have は飲み物を取ることにも使います。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "often",
+          "gloss": "よく"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ"
+        },
+        {
+          "surface": "tea",
+          "gloss": "お茶"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U11.choice"
+      ],
+      "audio": {
+        "id": "L02-U11-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "64eb38e0794ce456ba6d3d51fd54f308b8ff3ee7e346b654e42cb82c2d10cef2"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U11.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Tea or coffee? と注文を聞かれて Yes. だけで飲み物は決まりますか。",
+      "answer": "どちらかを選んでいないので決まりません。",
+      "reason": "候補が二つあり、店員には品名が必要です。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading"
+      ],
+      "targets": [
+        "L02-U11.choice"
+      ]
+    },
+    {
+      "id": "L02-U11.explanation",
+      "stage": "explanation",
+      "prompt": "予定を選び相手の提案に反応するとき、何に注目するか。",
+      "answer": "or で候補を並べ、選んだ方を答えます。What a good idea! は「なんていい案だろう」と気持ちを強く示す文です。 二択を提示する練習では、最初の候補で音を上げ、最後を下げて選択肢がそろったと知らせます。",
+      "reason": "休憩の習慣を I often have tea.（よくお茶を飲みます）と紹介し、Tea or coffee? と相手にも選んでもらいます。好みを述べ、And you? で聞き返せます。 どちらかが可能かだけを尋ねるとき、最後を上げることもあります。抑揚のほかに場面も使って判断します。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading",
+        "L02-U11.goal.listening",
+        "L02-U11.goal.writing",
+        "L02-U11.goal.speaking"
+      ],
+      "targets": [
+        "L02-U11.or.option",
+        "L02-U11.what.exclaim",
+        "L02-U11.idea.proposal",
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ]
+    },
+    {
+      "id": "L02-U11.worked",
+      "stage": "worked",
+      "prompt": "Tea or coffee? を区切って意味を取る。",
+      "answer": "お茶にしますか、それともコーヒーですか。",
+      "reason": "飲み物が決まっていない相手に、選べる候補を二つ示します。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading"
+      ],
+      "targets": [
+        "L02-U11.choice"
+      ]
+    },
+    {
+      "id": "L02-U11.completion",
+      "stage": "completion",
+      "prompt": "___ a good idea! 「なんていい案だろう」の最初の語は？",
+      "answer": "What",
+      "reason": "感嘆を導く What。後ろには a を含む名詞のまとまりがあります。",
+      "objectiveRefs": [
+        "L02-U11.goal.writing"
+      ],
+      "targets": [
+        "L02-U11.choice"
+      ]
+    },
+    {
+      "id": "L02-U11.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、それとも、または／なんて〜だろう／案、考え に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "or、what、idea。A or B?／What a＋形容詞＋単数名詞!。二択を提示する練習では、最初の候補で音を上げ、最後を下げて選択肢がそろったと知らせます。",
+      "reason": "What is it? は答えを求める疑問文。What a great idea! は評価を伝えます。書くときは ? と ! を区別します。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading",
+        "L02-U11.goal.listening",
+        "L02-U11.goal.writing",
+        "L02-U11.goal.speaking"
+      ],
+      "targets": [
+        "L02-U11.or.option",
+        "L02-U11.what.exclaim",
+        "L02-U11.idea.proposal",
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ]
+    },
+    {
+      "id": "L02-U11.processing",
+      "stage": "processing",
+      "prompt": "Five or six? — Five. — What a good idea! 何時を選び、相手は何をどう評価しましたか。",
+      "answer": "五時です。相手はその提案を良いと受け止めています。",
+      "reason": "or は候補の区切り。What a ...! は質問を重ねず気持ちを表します。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading"
+      ],
+      "targets": [
+        "L02-U11.choice"
+      ]
+    },
+    {
+      "id": "L02-U11.listening",
+      "stage": "listening",
+      "prompt": "候補の時刻を両方聞き取り、選んだ時刻を答える。",
+      "answer": "五時と六時で、六時を選びました。",
+      "reason": "or の両側に候補があり、最後の Six が選択を示します。",
+      "objectiveRefs": [
+        "L02-U11.goal.listening"
+      ],
+      "targets": [
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ],
+      "sentenceRef": "L02-U11.line2"
+    },
+    {
+      "id": "L02-U11.writing",
+      "stage": "writing",
+      "prompt": "お茶かコーヒーかを聞き、相手が休憩を提案したら名案だと感嘆する一言を書く。",
+      "answer": "Tea or coffee? — What a great idea!",
+      "reason": "最初は選択を求める疑問符、最後は強い賛同の感嘆符です。",
+      "objectiveRefs": [
+        "L02-U11.goal.writing"
+      ],
+      "targets": [
+        "L02-U11.choice"
+      ]
+    },
+    {
+      "id": "L02-U11.speaking",
+      "stage": "speaking",
+      "prompt": "普段飲む物と時刻を短く発表。相手の Tea or coffee? に希望を答え、相手の好みも聞き返す。",
+      "answer": "I often have coffee at five. Tea, please. And you?",
+      "reason": "日課と今日の希望が違ってもかまいません。相手に返答の番を渡します。",
+      "objectiveRefs": [
+        "L02-U11.goal.speaking"
+      ],
+      "targets": [
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ]
+    },
+    {
+      "id": "L02-U11.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「五時と六時、どちらに会いましょうか。六時でお願いします。」を文字を見ずに復唱する。",
+      "answer": "Can we meet at five or six? Six, please.",
+      "reason": "時刻を二つ挙げ、後の候補を選びました。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U11.goal.speaking"
+      ],
+      "targets": [
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ],
+      "sentenceRef": "L02-U11.line2"
+    },
+    {
+      "id": "L02-U11.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、or、what、idea の意味と使い方を思い出し、「なんてすばらしい案でしょう。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "tea or coffee（それとも、または）、What a day!（なんて〜だろう）、a good idea（案、考え）。What a great idea!",
+      "reason": "What の後ろの a great idea は一つの名詞のまとまりです。 どちらかが可能かだけを尋ねるとき、最後を上げることもあります。抑揚のほかに場面も使って判断します。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading",
+        "L02-U11.goal.listening",
+        "L02-U11.goal.writing",
+        "L02-U11.goal.speaking"
+      ],
+      "targets": [
+        "L02-U11.or.option",
+        "L02-U11.what.exclaim",
+        "L02-U11.idea.proposal",
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ]
+    },
+    {
+      "id": "L02-U11.transfer",
+      "stage": "transfer",
+      "prompt": "遠隔の仲間と明日の電話を調整する。七時か八時かを、最後を下げて尋ねる。八時と聞き、よい案だと感想を返す。",
+      "answer": "Can we talk at seven or eight tomorrow? — Eight. — What a good idea!",
+      "reason": "talk は「話す」。選択肢の境界を音で示し、最後は相手の案への評価だと分かるようにします。",
+      "objectiveRefs": [
+        "L02-U11.goal.reading",
+        "L02-U11.goal.listening",
+        "L02-U11.goal.writing",
+        "L02-U11.goal.speaking"
+      ],
+      "targets": [
+        "L02-U11.or.option",
+        "L02-U11.what.exclaim",
+        "L02-U11.idea.proposal",
+        "L02-U11.choice",
+        "L02-U11.sound.choiceTune"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U11.column",
+      "title": "「はい」だけで足りる場合",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "or が聞こえたとき、選択肢を一つ答えなければならないのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U11.goal.reading",
+        "L02-U11.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "or が聞こえたとき、選択肢を一つ答えなければならないのでしょうか。",
+          "answerRefs": [
+            "L02-U11.block0",
+            "L02-U11.block1",
+            "L02-U11.block2",
+            "L02-U11.block3",
+            "L02-U11.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U11.block1"
+      ],
+      "connectionRefs": [
+        "L02-U11.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U11.block0",
+          "type": "connection",
+          "body": "Tea or coffee?（お茶かコーヒーか）と尋ねる人が、カップを手にあなたの注文を待っています。「はい」だけではどちらを用意するか決まりません。では休憩室の設備を調べている人が Do you have tea or coffee?（お茶かコーヒーはありますか）と尋ねたらどうでしょう。温かい飲み物が何か一つでもあれば次の部屋に移動できる人なら、肯定の返事で用が済むかもしれません。"
+        },
+        {
+          "id": "L02-U11.block1",
+          "type": "mechanism",
+          "body": "問いが要求する情報を、答えの後に残る可能性で考えます。お茶だけ、コーヒーだけ、両方、どちらもなし。この四つの状況のうち、何かあるかを問う人にとって最初の三つは同じ側です。「はい」はその三つのどれかだと教え、最後の可能性を消します。一方で注文を取る人が必要とする区別は、その三つの内側に残ったままです。"
+        },
+        {
+          "id": "L02-U11.block2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、選択疑問では普通 yes だけで応じないと説明する一方、交通機関の有無を尋ねる例では、文脈次第で肯定・否定による応答ができるとしています。or を使う問いでも、有無を確定すれば十分な場合と、候補の区別まで必要な場合があります。"
+        },
+        {
+          "id": "L02-U11.block3",
+          "type": "alternative",
+          "body": "違いを単に文の長さで説明することはできるでしょうか。主語と動詞のある長い質問でも、例えば Do you want tea or coffee?（お茶かコーヒーがほしいですか）と相手がカップを手に尋ねてきたら、どちらがいいかまで答える方が役に立ちます。最後を下げる音調も選択の手掛かりになり得ますが、録音の高さだけから相手の必要を決めることはできません。"
+        },
+        {
+          "id": "L02-U11.block4",
+          "type": "limitations",
+          "body": "この四通りは飲み物の在庫についての分類です。注文する場面では、両方ほしい、今は不要、別の物がほしいという希望もあり得ます。用意された二者から必ず一つ選ぶという義務までは or から導けません。迷うときは「はい」の後に具体名を足すと、どちらの問いにも情報を補えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U11.claim",
+          "statement": "or のある質問でも、文脈に応じて有無だけを答えられる用例が記述されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyChoice",
+              "locator": "Different types of alternative question と Responding to alternative questions",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "文脈の効果と音調の効果を個別に測定した資料ではない。",
+          "blockRef": "L02-U11.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyChoice"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U12",
+  "sourceRefs": [
+    "basicThis",
+    "basicPron",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "展示台にある道具を一つ選び、初めて使う同僚に見せてください。紹介、用途の実演、質問への返事を短文でつなぎます。",
+  "summary": "実物から this、導入した物から it、使い手から動詞の形を選びます。最後にL01の五つの目標に照らし、初見の掲示・口頭指示・近況メモ・日課の問答・依頼への返事を点検してください。章試験と段階修了試験の判定は別です。",
+  "words": [
+    {
+      "id": "L01-U12.this.near",
+      "lemma": "this",
+      "pos": "指示語",
+      "ipa": "/ðɪs/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "this",
+        "these"
+      ],
+      "meaning": "手元のこれ、この。",
+      "pattern": "this tool",
+      "exampleRef": "L01-U12.s1",
+      "register": "複数なら these です。",
+      "selection": "NGSL 1.2 見出し順位 19。語義別の順位は不明。「道具を示して実演し質問を受ける」課題に使う。",
+      "audio": {
+        "id": "L01-U12-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "736a9bf93ad15b1b22de5f0b65aab48cfc0cbfbff07e072ba79e09a785323168"
+      }
+    },
+    {
+      "id": "L01-U12.tool.implement",
+      "lemma": "tool",
+      "pos": "名詞",
+      "ipa": "/tul/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "tool",
+        "tools"
+      ],
+      "meaning": "作業に使う道具。",
+      "pattern": "a tool",
+      "exampleRef": "L01-U12.s1",
+      "register": "ここでは手に取れる物を指します。",
+      "selection": "NGSL 1.2 見出し順位 1227。語義別の順位は不明。「道具を示して実演し質問を受ける」課題に使う。",
+      "audio": {
+        "id": "L01-U12-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e55e74086fce12d87267944415f5a17e8ce5c81402ca91747a47605c549dc0b5"
+      }
+    },
+    {
+      "id": "L01-U12.cut.slice",
+      "lemma": "cut",
+      "pos": "動詞",
+      "ipa": "/kʌt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "cut",
+        "cuts",
+        "cutting"
+      ],
+      "meaning": "切る。",
+      "pattern": "cut tape",
+      "exampleRef": "L01-U12.s2",
+      "register": "道具を主語にして性能も表せます。",
+      "selection": "NGSL 1.2 見出し順位 456。語義別の順位は不明。「道具を示して実演し質問を受ける」課題に使う。",
+      "audio": {
+        "id": "L01-U12-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e17f79af80acd366d7a1d565e3de604f12ac4bcb4f4e66cc9152f0330c684ae7"
+      }
+    },
+    {
+      "id": "L01-U12.tape.adhesive",
+      "lemma": "tape",
+      "pos": "名詞",
+      "ipa": "/teɪp/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "tape"
+      ],
+      "meaning": "ここでは粘着テープ。",
+      "pattern": "use tape",
+      "exampleRef": "L01-U12.s2",
+      "register": "材料として量を数えずに使います。",
+      "selection": "NGSL 1.2 見出し順位 1371。語義別の順位は不明。「道具を示して実演し質問を受ける」課題に使う。",
+      "audio": {
+        "id": "L01-U12-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5de05b5bb534816fa3737613066b7d998b87b21e0c82e227154e04c947090e9a"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U12.demo",
+      "form": "This is ... . ＋ 主語 ＋ use ... .",
+      "meaning": "手元の物を示し、何に使うかを次の文で述べます。",
+      "conditions": "最初は This is a tool. と紹介し、次に We use it. と受けます。This tool cuts tape. では this が tool を直接指定し、一つの物なので cuts を使います。",
+      "contrast": "This is a tool. は分類、This tool is available. は特定した道具が使えることを伝えます。許可には Yes.、断るときには No. と理由を添えられます。",
+      "exampleRef": "L01-U12.s2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U12.sound.demoBeat",
+      "rule": "どの道具かを直すなら THIS tool、何を切るかを直すなら cuts TAPE と、対比する部分を目立たせます。",
+      "contrast": "名詞句の中で常に同じ語が最も強いわけではありません。相手が何を知っているかで読み分けます。",
+      "exampleRef": "L01-U12.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U12.s1",
+      "en": "This is a tool.",
+      "ja": "これは道具です。",
+      "analysis": "指さした実物の種類を示します。",
+      "constructionRefs": [
+        "L01-U12.demo"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "senseRef": "L01-U12.this.near"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "tool",
+          "senseRef": "L01-U12.tool.implement"
+        }
+      ],
+      "audio": {
+        "id": "L01-U12-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b3a0392ee968a0c03927b3331ff3566a01dd612a7d574c9a6c0b5d02292da987"
+      }
+    },
+    {
+      "id": "L01-U12.s2",
+      "en": "This tool cuts tape.",
+      "ja": "この道具はテープを切ります。",
+      "analysis": "This tool が単数の主語。機能を現在形で言います。",
+      "constructionRefs": [
+        "L01-U12.demo"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "senseRef": "L01-U12.this.near"
+        },
+        {
+          "surface": "tool",
+          "senseRef": "L01-U12.tool.implement"
+        },
+        {
+          "surface": "cuts",
+          "senseRef": "L01-U12.cut.slice"
+        },
+        {
+          "surface": "tape",
+          "senseRef": "L01-U12.tape.adhesive"
+        }
+      ],
+      "audio": {
+        "id": "L01-U12-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2c5ef13965b99b114214fe4ce90de799b826e614a5fae30f6bdfa0640cba5933"
+      }
+    },
+    {
+      "id": "L01-U12.s3",
+      "en": "We use it every day.",
+      "ja": "私たちは毎日それを使います。",
+      "analysis": "前の文で紹介した道具を it で受けます。",
+      "constructionRefs": [
+        "L01-U12.demo"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "every",
+          "gloss": "毎〜"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        }
+      ],
+      "audio": {
+        "id": "L01-U12-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "adea3d680b7b58ea2b0aba38ac4846dd5a9666f4a79cdb27d485df2dfbc6a880"
+      }
+    },
+    {
+      "id": "L01-U12.s4",
+      "en": "Put the tape in the box. Don't use the tool.",
+      "ja": "テープを箱に入れて。その道具は使わないでください。",
+      "analysis": "命令と禁止で別々の物を指定しています。",
+      "constructionRefs": [
+        "L01-U12.demo"
+      ],
+      "tokens": [
+        {
+          "surface": "Put",
+          "gloss": "置く"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "tape",
+          "senseRef": "L01-U12.tape.adhesive"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "Don't",
+          "gloss": "〜しない"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "tool",
+          "senseRef": "L01-U12.tool.implement"
+        }
+      ],
+      "audio": {
+        "id": "L01-U12-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "074bb77107a4f53783a0bed7984a9c0fc70ce192f1437aa6333ed7da1a7a78b8"
+      }
+    },
+    {
+      "id": "L01-U12.s5",
+      "en": "Do you need this tool? Yes, I do.",
+      "ja": "この道具は必要ですか。はい。",
+      "analysis": "相手が示した物を this tool で特定し、do で受けます。",
+      "constructionRefs": [
+        "L01-U12.demo"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "this",
+          "senseRef": "L01-U12.this.near"
+        },
+        {
+          "surface": "tool",
+          "senseRef": "L01-U12.tool.implement"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問・否定を作る助動詞"
+        }
+      ],
+      "audio": {
+        "id": "L01-U12-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3620e5e6177f91358c05500257c2b523d80c1edeee44bcc96d4108b70f9c2232"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U12.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "This tool cuts tape. の切る側と切られる側を逆にすると何がおかしくなりますか。",
+      "answer": "材料のテープが道具を切る意味になります。",
+      "reason": "最初の名詞句が主語です。場面にも合うか確認します。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo"
+      ]
+    },
+    {
+      "id": "L01-U12.explanation",
+      "stage": "explanation",
+      "prompt": "道具を示して実演し質問を受けるときに、何を先に判断しますか。",
+      "answer": "最初は This is a tool. と紹介し、次に We use it. と受けます。This tool cuts tape. では this が tool を直接指定し、一つの物なので cuts を使います。",
+      "reason": "This is a tool. は分類、This tool is available. は特定した道具が使えることを伝えます。許可には Yes.、断るときには No. と理由を添えられます。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading",
+        "L01-U12.goal.listening",
+        "L01-U12.goal.writing",
+        "L01-U12.goal.speaking"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    },
+    {
+      "id": "L01-U12.worked",
+      "stage": "worked",
+      "prompt": "This tool cuts tape.　文を区切り、意味を追います。",
+      "answer": "この道具はテープを切ります。",
+      "reason": "This tool が単数の主語。機能を現在形で言います。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo"
+      ]
+    },
+    {
+      "id": "L01-U12.completion",
+      "stage": "completion",
+      "prompt": "This is a tool. We use ___ every day. に代名詞を入れます。",
+      "answer": "it",
+      "reason": "手元で示して一度導入した単数の道具です。",
+      "objectiveRefs": [
+        "L01-U12.goal.writing"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.demo"
+      ]
+    },
+    {
+      "id": "L01-U12.retrieval",
+      "stage": "retrieval",
+      "prompt": "この道具がテープを切ると述べ、どれを使うか示し直す気持ちで this に山を置きます。",
+      "answer": "This tool cuts tape.",
+      "reason": "単数なので cuts。材料の tape はここでは a なしです。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading",
+        "L01-U12.goal.writing",
+        "L01-U12.goal.speaking"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    },
+    {
+      "id": "L01-U12.processing",
+      "stage": "processing",
+      "prompt": "This is a tool. It cuts tape. We use it every day. という掲示で使う人、切る物、切られる物を答えます。",
+      "answer": "使うのは we の人々、切るのは道具、切られるのはテープです。",
+      "reason": "It と it はどちらも同じ道具を指します。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo"
+      ]
+    },
+    {
+      "id": "L01-U12.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「道具を示して実演し質問を受ける」場面の内容を日本語で復元してください。",
+      "answer": "Put the tape in the box. Don't use the tool.　テープを箱に入れて。その道具は使わないでください。",
+      "reason": "命令と禁止で別々の物を指定しています。 名詞句の中で常に同じ語が最も強いわけではありません。相手が何を知っているかで読み分けます。",
+      "sentenceRef": "L01-U12.s4",
+      "objectiveRefs": [
+        "L01-U12.goal.listening"
+      ],
+      "targets": [
+        "L01-U12.tool.implement",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    },
+    {
+      "id": "L01-U12.writing",
+      "stage": "writing",
+      "prompt": "道具がテープを切ること、私たちが毎日使うこと、今は貸出できないことを三文で書きます。",
+      "answer": "This tool cuts tape. We use it every day. It isn't available.",
+      "reason": "現在形の習慣と一時的な利用可否を分けます。",
+      "objectiveRefs": [
+        "L01-U12.goal.writing"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo"
+      ]
+    },
+    {
+      "id": "L01-U12.speaking",
+      "stage": "speaking",
+      "prompt": "手元の代用品を示し、テープを切る動作をまねて用途を発表します。毎日使うか尋ねられたら肯定し、貸出の依頼は断ります。",
+      "answer": "This is a tool. It cuts tape. Do you use it every day? Yes, I do. No, it isn't available.",
+      "reason": "質問者役と発表者役を分けます。最後の No は別途貸出を頼まれたときの返事です。",
+      "objectiveRefs": [
+        "L01-U12.goal.speaking"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    },
+    {
+      "id": "L01-U12.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、名詞句の焦点に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Do you need this tool? Yes, I do.　この道具は必要ですか。はい。",
+      "reason": "どの道具かを直すなら THIS tool、何を切るかを直すなら cuts TAPE と、対比する部分を目立たせます。",
+      "sentenceRef": "L01-U12.s5",
+      "objectiveRefs": [
+        "L01-U12.goal.listening",
+        "L01-U12.goal.speaking"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    },
+    {
+      "id": "L01-U12.revisit",
+      "stage": "revisit",
+      "prompt": "例を隠し、道具の紹介、切る材料の説明、必要かの質問をします。今度は材料の語を強めます。",
+      "answer": "This is a tool. It cuts tape. Do you need it?",
+      "reason": "導入後は it で受け、質問は do で開始。tape に焦点を置きます。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading",
+        "L01-U12.goal.writing",
+        "L01-U12.goal.speaking"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    },
+    {
+      "id": "L01-U12.transfer",
+      "stage": "transfer",
+      "prompt": "受付で同僚が間違った道具を手にしています。正しい道具を示して用途を説明し、テープを棚に置くよう指示し、貸出を了承します。",
+      "answer": "This tool cuts tape. Put the tape on the shelf. Yes, it's available.",
+      "reason": "this の強調で対象を選び直し、the tape で既出の材料を再指定します。最後は貸出依頼への応答です。",
+      "objectiveRefs": [
+        "L01-U12.goal.reading",
+        "L01-U12.goal.writing",
+        "L01-U12.goal.speaking"
+      ],
+      "targets": [
+        "L01-U12.this.near",
+        "L01-U12.tool.implement",
+        "L01-U12.cut.slice",
+        "L01-U12.tape.adhesive",
+        "L01-U12.demo",
+        "L01-U12.sound.demoBeat"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U12.column",
+      "title": "指で示した後に残る情報",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ道具を指す this と it は、なぜいつでも交換できるわけではないのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U12.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "同じ道具を指す this と it は、なぜいつでも交換できるわけではないのでしょうか。",
+          "answerRefs": [
+            "L01-U12.connection",
+            "L01-U12.mechanism",
+            "L01-U12.evidence",
+            "L01-U12.alternative",
+            "L01-U12.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U12.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U12.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U12.connection",
+          "type": "connection",
+          "body": "展示台に同じ形の道具を二本置きます。相手がまだどちらも見ていないうちに It cuts tape.（それはテープを切ります）とだけ言うと、どちらについて説明しているか迷うかもしれません。一本を持ち上げ This is a tool.（これは道具です）と示してからなら、続く It cuts tape. が指す物はずっと決めやすくなります。"
+        },
+        {
+          "id": "L01-U12.mechanism",
+          "type": "mechanism",
+          "body": "ここで変わったのは物の形ではなく、二人が同じ対象に注意を向けられる条件です。指示語を使うと、聞き手は話し手が示す対象を探せます。手を伸ばす動作や視線が候補を絞り、文で種類も伝わります。一度対象が共有されると、次の文では it によって今の対象を引き継ぐだけで済みます。話を続ける間に別の道具を示せば、その引継ぎ先は変わり得ます。"
+        },
+        {
+          "id": "L01-U12.evidence",
+          "type": "evidence",
+          "body": "British Council の Demonstratives で this は単独の代名詞にも名詞の前の語にも使われます。This tool cuts tape.（この道具はテープを切る）と It cuts tape. の違いを、単純に語の長さだけで説明することはできません。this を置いたまま tool で種類を補える一方、it は普通のこの用法で名詞を直接従えられず、it tool とは言えないからです。"
+        },
+        {
+          "id": "L01-U12.alternative",
+          "type": "alternative",
+          "body": "「手に持てる近い物なら this、遠い物なら it」という距離だけの説明も試しましょう。手に持ったままでも二文目では it が使えます。さらに資料の電話の例では、姿が見えない相手に話者が this で自分を紹介できます。Personal pronouns にも it で声の主を名乗る例があります。物理的距離だけから二つの語を排他的に選べるとは言えません。"
+        },
+        {
+          "id": "L01-U12.limitations",
+          "type": "limitations",
+          "body": "もっとも、初回は必ず this、二度目は必ず it という規則も強すぎます。紹介済みでも二本のうちどちらかをもう一度強く対比すれば this が有用です。これらは説明用の対照で、指さしや視線が実際の聞き手の判断を何秒早めるかまで測ったわけではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U12.claim",
+          "statement": "this は単独でも名詞の前でも使え、紹介や電話での名乗りにも現れる。it にも人を特定する用法がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicThis",
+              "locator": "this and these、that and those、With nouns",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicPron",
+              "locator": "人称代名詞の主格・目的格の表と it の節",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "指さしや会話の状況による自然さを実験的に比較したものではない。",
+          "blockRef": "L01-U12.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicThis",
+        "basicPron"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyRequest"
+  ],
+  "introduction": "新しい職場で初めて同僚を頼ります。短く名乗って用件を伝え、助けてもらったら相手の返事まで聞きましょう。",
+  "summary": "名前と担当、依頼、引き受けへの感謝の順を練習し、役を替えて感謝への返事も声に出します。",
+  "words": [
+    {
+      "id": "L02-U10.thank.gratitude",
+      "lemma": "thank",
+      "forms": [
+        "thank",
+        "thanks",
+        "thanked",
+        "thanking"
+      ],
+      "ipa": "/θæŋk/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "感謝する",
+      "pos": "動詞",
+      "register": "Thank you. の定型で直接礼を伝えられます。",
+      "pattern": "Thank you.",
+      "selection": "NGSL 1.2 見出し順位 244。語義別の順位は不明。自己紹介して助けを求め謝意を示すために選んだ語。",
+      "exampleRef": "L02-U10.line1",
+      "audio": {
+        "id": "L02-U10-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "55c12c444ae5d177b265832069e11b6d2b154ac3187f4fddaee36ee795057a41"
+      }
+    },
+    {
+      "id": "L02-U10.please.request",
+      "lemma": "please",
+      "forms": [
+        "please"
+      ],
+      "ipa": "/pliːz/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "どうか、お願いします",
+      "pos": "副詞",
+      "register": "頼み事をする際に添えます。",
+      "pattern": "Call me, please.",
+      "selection": "NGSL 1.2 見出し順位 471。語義別の順位は不明。自己紹介して助けを求め謝意を示すために選んだ語。",
+      "exampleRef": "L02-U10.line0",
+      "audio": {
+        "id": "L02-U10-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7c8a95730fe67b64f03e9edaef8a622898985a5c112ea5eb18b4da130040973a"
+      }
+    },
+    {
+      "id": "L02-U10.help.assist",
+      "lemma": "help",
+      "forms": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "ipa": "/hɛlp/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "手伝う、助ける",
+      "pos": "動詞",
+      "register": "頼みたい相手と助ける対象を区別します。",
+      "pattern": "help me",
+      "selection": "NGSL 1.2 見出し順位 133。語義別の順位は不明。自己紹介して助けを求め謝意を示すために選んだ語。",
+      "exampleRef": "L02-U10.line0",
+      "audio": {
+        "id": "L02-U10-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "37145e98ddcd34cf7009d6853a9a73f1337ca61139eed01b2dff5fd48ddba0cd"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U10.request",
+      "form": "I’m＋名前. I work＋場所. Can you＋原形 ..., please?",
+      "meaning": "自己紹介は相手が必要とする順に名前と担当を示します。相手の都合を聞きながら作業を頼み、快諾されたら Thank you. と感謝を示します。",
+      "conditions": "I’m は I am。I work here. は「ここで働いています」。Please help me. は直接頼む形です。頼む対象を手で示し、助かったら笑顔やうなずきとともに礼を言い、礼には You’re welcome.（どういたしまして）と応じられます。",
+      "contrast": "Can you ...? は相手が可否を答えられる尋ね方です。please を付けても、場面や声次第で強い要求に聞こえます。",
+      "exampleRef": "L02-U10.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U10.sound.polite",
+      "rule": "Can you help me, please? で help を明瞭にし、返事を待つように最後を軽く上げてみましょう。",
+      "contrast": "please を強く長く言うと切実さや催促を感じさせることもあります。音の高さだけで礼儀は決まりません。",
+      "exampleRef": "L02-U10.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U10.line0",
+      "en": "I'm Tom. I work here. Can you help me, please?",
+      "ja": "トムです。ここで働いています。手伝っていただけますか。",
+      "analysis": "先に名乗り、ここでの立場を示し、私を助けてほしいと頼みます。",
+      "tokens": [
+        {
+          "surface": "I'm",
+          "gloss": "私は"
+        },
+        {
+          "surface": "Tom",
+          "gloss": "人名"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここで"
+        },
+        {
+          "surface": "Can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "help",
+          "senseRef": "L02-U10.help.assist"
+        },
+        {
+          "surface": "me",
+          "gloss": "私を"
+        },
+        {
+          "surface": "please",
+          "senseRef": "L02-U10.please.request"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U10.request"
+      ],
+      "audio": {
+        "id": "L02-U10-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bbf4e0e51a1902f5364216d00117ae72e2ecf667247b353bf0e0bc6024ed27fe"
+      }
+    },
+    {
+      "id": "L02-U10.line1",
+      "en": "Thank you. You're welcome.",
+      "ja": "ありがとうございます。どういたしまして。",
+      "analysis": "最初は頼んだ人の礼、次は助けた人の応答です。",
+      "tokens": [
+        {
+          "surface": "Thank",
+          "senseRef": "L02-U10.thank.gratitude"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "You're",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "welcome",
+          "gloss": "歓迎される"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U10.request"
+      ],
+      "audio": {
+        "id": "L02-U10-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b30be161a782b38b0e53bdb9f1b8b3f8c8a9ea623b4fab29cf098e057cf7ea60"
+      }
+    },
+    {
+      "id": "L02-U10.line2",
+      "en": "Please help Lee. OK. Thank you.",
+      "ja": "リーを手伝ってください。わかりました。ありがとう。",
+      "analysis": "手伝いの対象はリー。頼んだ人は了承を聞いてから感謝します。",
+      "tokens": [
+        {
+          "surface": "Please",
+          "senseRef": "L02-U10.please.request"
+        },
+        {
+          "surface": "help",
+          "senseRef": "L02-U10.help.assist"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "OK",
+          "gloss": "了解"
+        },
+        {
+          "surface": "Thank",
+          "senseRef": "L02-U10.thank.gratitude"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U10.request"
+      ],
+      "audio": {
+        "id": "L02-U10-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "28ab11bffdea574275cf2c203b0ab6c1f23610a2b905e17da17f94b23fbfae8c"
+      }
+    },
+    {
+      "id": "L02-U10.line3",
+      "en": "I'm Sue. I work at the station.",
+      "ja": "スーです。駅で働いています。",
+      "analysis": "場所を替えて仕事の紹介を具体的にしました。",
+      "tokens": [
+        {
+          "surface": "I'm",
+          "gloss": "私は"
+        },
+        {
+          "surface": "Sue",
+          "gloss": "人名"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U10.request"
+      ],
+      "audio": {
+        "id": "L02-U10-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4f45fd2fdc0680ec16c220884e1149d58ecc311639395ccb19c6222035c5b1ef"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U10.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "You’re welcome. と返事がありました。直前に言われた可能性が高い言葉は？",
+      "answer": "Thank you.",
+      "reason": "歓迎の場面以外に、相手の感謝を受ける決まった使い方があります。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading"
+      ],
+      "targets": [
+        "L02-U10.request"
+      ]
+    },
+    {
+      "id": "L02-U10.explanation",
+      "stage": "explanation",
+      "prompt": "自己紹介して助けを求め謝意を示すとき、何に注目するか。",
+      "answer": "自己紹介は相手が必要とする順に名前と担当を示します。相手の都合を聞きながら作業を頼み、快諾されたら Thank you. と感謝を示します。 Can you help me, please? で help を明瞭にし、返事を待つように最後を軽く上げてみましょう。",
+      "reason": "I’m は I am。I work here. は「ここで働いています」。Please help me. は直接頼む形です。頼む対象を手で示し、助かったら笑顔やうなずきとともに礼を言い、礼には You’re welcome.（どういたしまして）と応じられます。 please を強く長く言うと切実さや催促を感じさせることもあります。音の高さだけで礼儀は決まりません。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading",
+        "L02-U10.goal.listening",
+        "L02-U10.goal.writing",
+        "L02-U10.goal.speaking"
+      ],
+      "targets": [
+        "L02-U10.thank.gratitude",
+        "L02-U10.please.request",
+        "L02-U10.help.assist",
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ]
+    },
+    {
+      "id": "L02-U10.worked",
+      "stage": "worked",
+      "prompt": "I'm Tom. I work here. Can you help me, please? を区切って意味を取る。",
+      "answer": "トムです。ここで働いています。手伝っていただけますか。",
+      "reason": "先に名乗り、ここでの立場を示し、私を助けてほしいと頼みます。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading"
+      ],
+      "targets": [
+        "L02-U10.request"
+      ]
+    },
+    {
+      "id": "L02-U10.completion",
+      "stage": "completion",
+      "prompt": "Can you ___ Kim, please? に「手伝う」を入れて依頼を完成する。",
+      "answer": "help",
+      "reason": "can の後では原形。Kim が手伝ってほしい対象です。",
+      "objectiveRefs": [
+        "L02-U10.goal.writing"
+      ],
+      "targets": [
+        "L02-U10.request"
+      ]
+    },
+    {
+      "id": "L02-U10.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、感謝する／どうか、お願いします／手伝う、助ける に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "thank、please、help。I’m＋名前. I work＋場所. Can you＋原形 ..., please?。Can you help me, please? で help を明瞭にし、返事を待つように最後を軽く上げてみましょう。",
+      "reason": "Can you ...? は相手が可否を答えられる尋ね方です。please を付けても、場面や声次第で強い要求に聞こえます。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading",
+        "L02-U10.goal.listening",
+        "L02-U10.goal.writing",
+        "L02-U10.goal.speaking"
+      ],
+      "targets": [
+        "L02-U10.thank.gratitude",
+        "L02-U10.please.request",
+        "L02-U10.help.assist",
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ]
+    },
+    {
+      "id": "L02-U10.processing",
+      "stage": "processing",
+      "prompt": "I’m Tom. I work here. Can you help Sam, please? この人自身を手伝えばよいですか。",
+      "answer": "いいえ。頼み手はトム、助ける相手はサムです。",
+      "reason": "help の直後の人に注目します。please は依頼の手掛かりです。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading"
+      ],
+      "targets": [
+        "L02-U10.request"
+      ]
+    },
+    {
+      "id": "L02-U10.listening",
+      "stage": "listening",
+      "prompt": "誰を手伝うよう頼みましたか。了承と感謝はどちらが先ですか。",
+      "answer": "リー。了承の OK が先です。",
+      "reason": "please の依頼に対して引き受けの返事があり、最後に謝意を述べています。",
+      "objectiveRefs": [
+        "L02-U10.goal.listening"
+      ],
+      "targets": [
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ],
+      "sentenceRef": "L02-U10.line2"
+    },
+    {
+      "id": "L02-U10.writing",
+      "stage": "writing",
+      "prompt": "I’m Tom. I work here. を参考に、駅で働くキムとして自己紹介し、同僚に手助けを頼む。",
+      "answer": "I’m Kim. I work at the station. Can you help me, please?",
+      "reason": "名前の次に場所を具体化してから用件を伝えます。",
+      "objectiveRefs": [
+        "L02-U10.goal.writing"
+      ],
+      "targets": [
+        "L02-U10.request"
+      ]
+    },
+    {
+      "id": "L02-U10.speaking",
+      "stage": "speaking",
+      "prompt": "新しい同僚に名前と職場を紹介。運ぶ物を指して頼み、了承にうなずいて感謝する。役を交替し、礼に応じる。",
+      "answer": "I’m Lin. I work here. Can you help me, please? — OK. — Thank you. — You’re welcome.",
+      "reason": "名前と立場を先に示し、指さしで対象を共有します。笑顔やうなずきで安心した気持ちも伝えられます。",
+      "objectiveRefs": [
+        "L02-U10.goal.speaking"
+      ],
+      "targets": [
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ]
+    },
+    {
+      "id": "L02-U10.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「リーを手伝ってください。わかりました。ありがとう。」を文字を見ずに復唱する。",
+      "answer": "Please help Lee. OK. Thank you.",
+      "reason": "手伝いの対象はリー。頼んだ人は了承を聞いてから感謝します。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U10.goal.speaking"
+      ],
+      "targets": [
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ],
+      "sentenceRef": "L02-U10.line2"
+    },
+    {
+      "id": "L02-U10.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、thank、please、help の意味と使い方を思い出し、「ありがとうございます。どういたしまして。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "Thank you.（感謝する）、Call me, please.（どうか、お願いします）、help me（手伝う、助ける）。Thank you. You're welcome.",
+      "reason": "最初は頼んだ人の礼、次は助けた人の応答です。 please を強く長く言うと切実さや催促を感じさせることもあります。音の高さだけで礼儀は決まりません。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading",
+        "L02-U10.goal.listening",
+        "L02-U10.goal.writing",
+        "L02-U10.goal.speaking"
+      ],
+      "targets": [
+        "L02-U10.thank.gratitude",
+        "L02-U10.please.request",
+        "L02-U10.help.assist",
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ]
+    },
+    {
+      "id": "L02-U10.transfer",
+      "stage": "transfer",
+      "prompt": "初めての電話で駅のジョーと名乗り、メグを手伝えるか尋ね、了承後に礼を言う。身振りなしで対象を明確にする。",
+      "answer": "I’m Jo. I work at the station. Can you help Meg, please? — OK. — Thank you.",
+      "reason": "電話では物や人を指せないので名前をはっきり言い、please だけを強くしないようにします。",
+      "objectiveRefs": [
+        "L02-U10.goal.reading",
+        "L02-U10.goal.listening",
+        "L02-U10.goal.writing",
+        "L02-U10.goal.speaking"
+      ],
+      "targets": [
+        "L02-U10.thank.gratitude",
+        "L02-U10.please.request",
+        "L02-U10.help.assist",
+        "L02-U10.request",
+        "L02-U10.sound.polite"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U10.column",
+      "title": "一語を足すと依頼は必ず柔らかくなるか",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "please が催促のように聞こえることがあるのはなぜでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U10.goal.reading",
+        "L02-U10.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "please が催促のように聞こえることがあるのはなぜでしょうか。",
+          "answerRefs": [
+            "L02-U10.block0",
+            "L02-U10.block1",
+            "L02-U10.block2",
+            "L02-U10.block3",
+            "L02-U10.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U10.block1"
+      ],
+      "connectionRefs": [
+        "L02-U10.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U10.block0",
+          "type": "connection",
+          "body": "初対面で Can you help me, please?（手伝っていただけますか）と頼む場面を思い出しましょう。次に、相手がもう二度も返事をせず、三度目に同じ動詞で Can you please help me? と言う場面を作ります。今度は please に特に強い声を載せます。二つとも please を一つ含み、期待する行動も同じですが、聞き手が感じる圧力は同じでしょうか。"
+        },
+        {
+          "id": "L02-U10.block1",
+          "type": "mechanism",
+          "body": "依頼には少なくとも二つの面があります。手伝ってほしいと意図を示すことと、相手の時間や決定を尊重すると示すことです。既に頼み事だと分かる場面で、依頼を示す語だけを際立たせたら、なぜそこに特別な強調が必要だったかを聞き手が推測します。先の依頼が届かなかったと話し手が考えているなら、もう一度聞いてほしいという合図にもなります。"
+        },
+        {
+          "id": "L02-U10.block2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、can などを使う依頼で please が末尾に来る一般的な並びと、途中に置いて依頼を強くする用法を比べています。途中の please は強く発音されることが多いとも述べます。また、書かれた依頼や掲示の命令文では、冒頭に please を置く用法を紹介します。文字だけを数えても、この使い分けは見えません。"
+        },
+        {
+          "id": "L02-U10.block3",
+          "type": "alternative",
+          "body": "ただし冒頭の比較は、単語の位置、声、過去のやり取りが三つとも変わっています。圧力の原因を位置と断言する実験にはなっていません。同じ話者で強調だけを替え、さらに初回と三度目という説明を先に聞き手へ与えて、催促だと判断する割合を比べる必要があります。緊急で切実な頼みを、相手への怒りと区別する質問も要るでしょう。"
+        },
+        {
+          "id": "L02-U10.block4",
+          "type": "limitations",
+          "body": "資料が示すのはこうした解釈の可能性であり、特定の音調が常に失礼だという規則ではありません。緊急のとき、まず相手に用件を伝える必要もあります。言葉の丁寧さを考える際には、一語を足したかに加え、頼む理由と相手が返事をする余地をどこで示したかを確かめてみてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U10.claim",
+          "statement": "依頼の途中にある please が強く発音され、依頼の強さを増す用法が記述されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyRequest",
+              "locator": "Please の Word order と Please with imperatives",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "文法解説は声と語順の独立した因果効果を測った実験ではない。",
+          "blockRef": "L02-U10.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyRequest"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

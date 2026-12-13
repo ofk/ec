@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyCulture"
+  ],
+  "introduction": "別の地域に住む人と初めて話します。地元の決まりだと早合点せず、まず二人の日課を比べ、無理のない約束を作りましょう。",
+  "summary": "予定変更を読み、依頼の場所と時を聞き、自己紹介と予定を書き、相手の都合を確認して約束できたか振り返ります。章試験の後には、L02 全体を別の初見課題で確かめる必要があります。",
+  "words": [
+    {
+      "id": "L02-U12.day.calendar",
+      "lemma": "day",
+      "forms": [
+        "day",
+        "days"
+      ],
+      "ipa": "/deɪ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "日、一日",
+      "pos": "名詞",
+      "register": "暦の日を一つずつ数えます。",
+      "pattern": "every day",
+      "selection": "NGSL 1.2 見出し順位 85。語義別の順位は不明。生活習慣を交換して共通点と意見を報告するために選んだ語。",
+      "exampleRef": "L02-U12.line0",
+      "audio": {
+        "id": "L02-U12-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "10103193c79e2bb982efc5d302bcf444dcf5d5c946df3accffc4db7c6de5788b"
+      }
+    },
+    {
+      "id": "L02-U12.different.unlike",
+      "lemma": "different",
+      "forms": [
+        "different"
+      ],
+      "ipa": "/ˈdɪfrənt/",
+      "syllables": 2,
+      "stress": "前半に強勢。三音節の発音もあります。",
+      "meaning": "異なる",
+      "pos": "形容詞",
+      "register": "比べたときの違いを述べます。",
+      "pattern": "different days",
+      "selection": "NGSL 1.2 見出し順位 149。語義別の順位は不明。生活習慣を交換して共通点と意見を報告するために選んだ語。",
+      "exampleRef": "L02-U12.line0",
+      "audio": {
+        "id": "L02-U12-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5af230467c9c71eb783363caddbd7bc367c2e3a66a0720009d3e43246df67129"
+      }
+    },
+    {
+      "id": "L02-U12.same.equal",
+      "lemma": "same",
+      "forms": [
+        "same"
+      ],
+      "ipa": "/seɪm/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "同じ",
+      "pos": "形容詞",
+      "register": "比べる対象が一致する場合に the とよく使います。",
+      "pattern": "the same day",
+      "selection": "NGSL 1.2 見出し順位 122。語義別の順位は不明。生活習慣を交換して共通点と意見を報告するために選んだ語。",
+      "exampleRef": "L02-U12.line0",
+      "audio": {
+        "id": "L02-U12-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ac19ea66bd08819fac0d38f69ce0e7892d9778c7de0485a5c176a40737e9d188"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U12.routine",
+      "form": "every＋単数名詞、the same＋名詞／different＋複数名詞",
+      "meaning": "二人に共通する点と異なる点を but でつなぎます。every day は「毎日」。the same day は「同じ日」、different days は「別々の日」です。",
+      "conditions": "先に We both ...（私たちは二人とも）で共通点、次に but で違い、最後に I think ...（私は…と思う）で意見を述べます。相手の日課は When do you ...? と確かめ、その返事を使って次の時刻を提案します。",
+      "contrast": "別の地域に住む人でも習慣が同じ場合があります。一人の話を地域全体に広げず、名前を残します。聴解では細かい時刻を拾う前に、話し手が比較したいものを探します。",
+      "exampleRef": "L02-U12.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U12.sound.contrast",
+      "rule": "二人の行動が同じなら、違う曜日や時刻の方をはっきり言います。",
+      "contrast": "同じ日に別の行動をするなら、対比して強めるのは動詞です。違う点が何かを先に決めます。",
+      "exampleRef": "L02-U12.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U12.line0",
+      "en": "We work on the same day but at different times.",
+      "ja": "私たちは同じ日に働きますが、時間帯は異なります。",
+      "analysis": "同じなのは日、違うのは時間です。on と at のまとまりを対照させます。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "same",
+          "senseRef": "L02-U12.same.equal"
+        },
+        {
+          "surface": "day",
+          "senseRef": "L02-U12.day.calendar"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "different",
+          "senseRef": "L02-U12.different.unlike"
+        },
+        {
+          "surface": "times",
+          "gloss": "時間帯"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U12.routine"
+      ],
+      "audio": {
+        "id": "L02-U12-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6825dfff946adcba0b43d08fa767a69919047bbde4692b43ae5e41ecd6e77b90"
+      }
+    },
+    {
+      "id": "L02-U12.line1",
+      "en": "I have tea every day.",
+      "ja": "私は毎日お茶を飲みます。",
+      "analysis": "every は一日ずつを見るため後ろの day は単数です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ"
+        },
+        {
+          "surface": "tea",
+          "gloss": "お茶"
+        },
+        {
+          "surface": "every",
+          "gloss": "毎〜"
+        },
+        {
+          "surface": "day",
+          "senseRef": "L02-U12.day.calendar"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U12.routine"
+      ],
+      "audio": {
+        "id": "L02-U12-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "10cc00ef6e574a1961ad10319311a76cb9939f546ca3a7773cc15c4be345d343"
+      }
+    },
+    {
+      "id": "L02-U12.line2",
+      "en": "I work on Fridays. Jo works on Sundays. We start at the same time but on different days.",
+      "ja": "私は金曜、ジョーは日曜に働きます。同じ時刻に始めますが、働く日は違います。",
+      "analysis": "最後に二人の日課の共通点と違いをまとめています。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Fridays",
+          "gloss": "毎週金曜"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "works",
+          "gloss": "働く"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Sundays",
+          "gloss": "日曜ごと"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "start",
+          "gloss": "始める"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "same",
+          "senseRef": "L02-U12.same.equal"
+        },
+        {
+          "surface": "time",
+          "gloss": "時刻"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "different",
+          "senseRef": "L02-U12.different.unlike"
+        },
+        {
+          "surface": "days",
+          "senseRef": "L02-U12.day.calendar"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U12.routine"
+      ],
+      "audio": {
+        "id": "L02-U12-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ed5edd27b32bbb629122b5fbcd14597e4155aad4e77afd662517d0b76ec21fd5"
+      }
+    },
+    {
+      "id": "L02-U12.line3",
+      "en": "We both work here.",
+      "ja": "二人ともここで働きます。",
+      "analysis": "both で二人に共通する事実を示します。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "both",
+          "gloss": "どちらも"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここで"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U12.routine"
+      ],
+      "audio": {
+        "id": "L02-U12-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3582a641cddd7017b2911ccb2680d0688783ab5bd71df1bbdd2ef848a6929f8c"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U12.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We work on different days. から「二人の仕事が違う」と判断できますか。",
+      "answer": "判断できません。",
+      "reason": "different が説明する名詞は days です。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading"
+      ],
+      "targets": [
+        "L02-U12.routine"
+      ]
+    },
+    {
+      "id": "L02-U12.explanation",
+      "stage": "explanation",
+      "prompt": "生活習慣を交換して共通点と意見を報告するとき、何に注目するか。",
+      "answer": "二人に共通する点と異なる点を but でつなぎます。every day は「毎日」。the same day は「同じ日」、different days は「別々の日」です。 二人の行動が同じなら、違う曜日や時刻の方をはっきり言います。",
+      "reason": "先に We both ...（私たちは二人とも）で共通点、次に but で違い、最後に I think ...（私は…と思う）で意見を述べます。相手の日課は When do you ...? と確かめ、その返事を使って次の時刻を提案します。 同じ日に別の行動をするなら、対比して強めるのは動詞です。違う点が何かを先に決めます。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading",
+        "L02-U12.goal.listening",
+        "L02-U12.goal.writing",
+        "L02-U12.goal.speaking"
+      ],
+      "targets": [
+        "L02-U12.day.calendar",
+        "L02-U12.different.unlike",
+        "L02-U12.same.equal",
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ]
+    },
+    {
+      "id": "L02-U12.worked",
+      "stage": "worked",
+      "prompt": "We work on the same day but at different times. を区切って意味を取る。",
+      "answer": "私たちは同じ日に働きますが、時間帯は異なります。",
+      "reason": "同じなのは日、違うのは時間です。on と at のまとまりを対照させます。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading"
+      ],
+      "targets": [
+        "L02-U12.routine"
+      ]
+    },
+    {
+      "id": "L02-U12.completion",
+      "stage": "completion",
+      "prompt": "We meet every ___. に「日」を入れると day と days のどちら？",
+      "answer": "day",
+      "reason": "every に続けるのは単数形です。",
+      "objectiveRefs": [
+        "L02-U12.goal.writing"
+      ],
+      "targets": [
+        "L02-U12.routine"
+      ]
+    },
+    {
+      "id": "L02-U12.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、日、一日／異なる／同じ に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "day、different、same。every＋単数名詞、the same＋名詞／different＋複数名詞。二人の行動が同じなら、違う曜日や時刻の方をはっきり言います。",
+      "reason": "別の地域に住む人でも習慣が同じ場合があります。一人の話を地域全体に広げず、名前を残します。聴解では細かい時刻を拾う前に、話し手が比較したいものを探します。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading",
+        "L02-U12.goal.listening",
+        "L02-U12.goal.writing",
+        "L02-U12.goal.speaking"
+      ],
+      "targets": [
+        "L02-U12.day.calendar",
+        "L02-U12.different.unlike",
+        "L02-U12.same.equal",
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ]
+    },
+    {
+      "id": "L02-U12.processing",
+      "stage": "processing",
+      "prompt": "Sam works on Mondays. Lee works on Fridays. They will meet on Tuesday, not Monday. 共通の行動、異なる点、変更後の約束は？",
+      "answer": "二人とも働きます。勤務の曜日が違い、約束は火曜です。",
+      "reason": "will の文はこれからの予定。not Monday が取り消された候補を示します。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading"
+      ],
+      "targets": [
+        "L02-U12.routine"
+      ]
+    },
+    {
+      "id": "L02-U12.listening",
+      "stage": "listening",
+      "prompt": "地域の違う二人についての紹介です。何を比べた話ですか。同じ点と異なる点を一つずつ挙げる。",
+      "answer": "働く日と開始時刻の比較。始める時刻は同じで、働く曜日が金曜と日曜で違います。",
+      "reason": "最後の same と different が、個々の曜日より大きな話のまとまりを示します。",
+      "objectiveRefs": [
+        "L02-U12.goal.listening"
+      ],
+      "targets": [
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ],
+      "sentenceRef": "L02-U12.line2"
+    },
+    {
+      "id": "L02-U12.writing",
+      "stage": "writing",
+      "prompt": "別の地域の人に名前、普段の始業時刻、明日駅で会える時刻を伝え、相手の都合を確認する。",
+      "answer": "I’m Jo. I start work at nine. I can meet at the station at six tomorrow. Can you meet then?",
+      "reason": "then はその時刻。自己紹介と予定を分け、最後に可否を尋ねます。",
+      "objectiveRefs": [
+        "L02-U12.goal.writing"
+      ],
+      "targets": [
+        "L02-U12.routine"
+      ]
+    },
+    {
+      "id": "L02-U12.speaking",
+      "stage": "speaking",
+      "prompt": "別の地域の人に仕事の日を尋ね、すぐに Friday と返ってきたら、月曜の自分と比べて紹介。希望する集合日と意見を伝え、都合を聞き返す。",
+      "answer": "When do you work? — On Friday. — I work on Monday. We both work, but on different days. I think Tuesday is good. Can we meet then?",
+      "reason": "一人の場合は相手の曜日を一つ無作為に替えて即答します。共通点、違い、提案の順なら、自分の推測と聞いた事実を区別できます。",
+      "objectiveRefs": [
+        "L02-U12.goal.speaking"
+      ],
+      "targets": [
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ]
+    },
+    {
+      "id": "L02-U12.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「私は金曜、ジョーは日曜に働きます。同じ時刻に始めますが、働く日は違います。」を文字を見ずに復唱する。",
+      "answer": "I work on Fridays. Jo works on Sundays. We start at the same time but on different days.",
+      "reason": "最後に二人の日課の共通点と違いをまとめています。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U12.goal.speaking"
+      ],
+      "targets": [
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ],
+      "sentenceRef": "L02-U12.line2"
+    },
+    {
+      "id": "L02-U12.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、day、different、same の意味と使い方を思い出し、「私は毎日お茶を飲みます。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "every day（日、一日）、different days（異なる）、the same day（同じ）。I have tea every day.",
+      "reason": "every は一日ずつを見るため後ろの day は単数です。 同じ日に別の行動をするなら、対比して強めるのは動詞です。違う点が何かを先に決めます。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading",
+        "L02-U12.goal.listening",
+        "L02-U12.goal.writing",
+        "L02-U12.goal.speaking"
+      ],
+      "targets": [
+        "L02-U12.day.calendar",
+        "L02-U12.different.unlike",
+        "L02-U12.same.equal",
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ]
+    },
+    {
+      "id": "L02-U12.transfer",
+      "stage": "transfer",
+      "prompt": "交流会で、毎日お茶を飲む点は同じ、時刻は別という二人を紹介。明日は七時に職場で会おうと初めて提案し、相手が八時を望んだらその場で応じる。",
+      "answer": "We both have tea every day at different times. Can we meet at the office at seven tomorrow? — At eight, please. — OK. Eight is good.",
+      "reason": "the same time は「同時刻」なのでここでは使いません。変更した時刻に強勢を置き、相手の都合を反映します。",
+      "objectiveRefs": [
+        "L02-U12.goal.reading",
+        "L02-U12.goal.listening",
+        "L02-U12.goal.writing",
+        "L02-U12.goal.speaking"
+      ],
+      "targets": [
+        "L02-U12.day.calendar",
+        "L02-U12.different.unlike",
+        "L02-U12.same.equal",
+        "L02-U12.routine",
+        "L02-U12.sound.contrast"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U12.column",
+      "title": "日課と文化の間にある推論",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "一人の生活を聞いて、その地域の習慣だと言えるでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U12.goal.reading",
+        "L02-U12.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "一人の生活を聞いて、その地域の習慣だと言えるでしょうか。",
+          "answerRefs": [
+            "L02-U12.block0",
+            "L02-U12.block1",
+            "L02-U12.block2",
+            "L02-U12.block3",
+            "L02-U12.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U12.block1"
+      ],
+      "connectionRefs": [
+        "L02-U12.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U12.block0",
+          "type": "connection",
+          "body": "同じ日に働く二人が、違う時刻に仕事を始めます。We start at different times.（私たちの開始時刻は異なります）には、誰の何が違うかが含まれています。ここで「私たち」を二つの国の名前に変えれば、地域差を英語で説明したことになるでしょうか。書き換えの前後で、主張が当てはまる必要のある人の数を意識してください。"
+        },
+        {
+          "id": "L02-U12.block1",
+          "type": "mechanism",
+          "body": "会話で確かめたのは二人の予定です。一方が朝、もう一方が夜に働く場合、地域、職種、勤務日、担当する相手の時差、個人の希望がまとめて異なる可能性があります。二人の差を生む説明候補が複数あるのに、一人ずつしか調べなければ、どの要因が効いたかを切り分けられません。たとえ地域の違いと開始時刻の違いが同時に観察できても、それだけでは説明になりません。"
+        },
+        {
+          "id": "L02-U12.block2",
+          "type": "evidence",
+          "body": "欧州評議会の複言語・複文化に関する解説は、複数の文化を別々の静的なものとして並べる見方と、一人の人がこれまでに身につけた多様な経験や知識を状況に応じて使う見方を区別します。後者では、一人の中に異なる生活様式に対応できる資源が共存します。同じ相手が家庭では早い食事を選び、仕事相手との会食では遅い時間に合わせるという状況も考えられます。"
+        },
+        {
+          "id": "L02-U12.block3",
+          "type": "alternative",
+          "body": "もちろん地域で共有される習慣が一切ないとは言えません。例えば営業時間が学校や交通の時刻表と結び付いていれば、多くの人の選択が似ることもあり得ます。一人の事情による説明と比べるなら、同じ地域で職種を変えた例、別の地域で同じ職種の例、同じ人の平日と休日を調べると、どこで違いが残るかを観察できます。"
+        },
+        {
+          "id": "L02-U12.block4",
+          "type": "limitations",
+          "body": "この解説は文化を捉える視点で、特定の国の始業時刻を調査した結果ではありません。会話に戻れば、まず When do you start?（あなたはいつ始めますか）と個人に尋ね、その答えを受けて約束を作ることができます。相手の事情を知るために、国全体を代表する説明を求める必要はありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U12.claim",
+          "statement": "欧州評議会は、個人が持つ複数の言語的・文化的資源の動的な活用に注目している。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyCulture",
+              "locator": "Plurilingualism and pluriculturalism、冒頭の概念対比",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "特定集団の時刻や行動に関する統計的な根拠ではない。",
+          "blockRef": "L02-U12.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyCulture"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

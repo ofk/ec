@@ -1,0 +1,591 @@
+{
+  "id": "L03-U09",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv9"
+  ],
+  "introduction": "トラブル報告で必要なのは手順だけとは限りません。ある時点に同時進行していたことを言い分けます。",
+  "summary": "出来事を一つの点、途中の動作を帯として紙に置きます。分からない始まりや終わりを勝手に補わずに説明しましょう。",
+  "words": [
+    {
+      "id": "L03-U09.when.time",
+      "lemma": "when",
+      "forms": [
+        "when"
+      ],
+      "ipa": "/wɛn/",
+      "pos": "接続詞",
+      "syllables": 1,
+      "stress": "一音節。冒頭は唇を丸めて。",
+      "meaning": "〜したときに",
+      "register": "ここでは疑問を作らず、時を示す節を導きます。",
+      "selection": "NGSL 1.2 見出し順位 46。語義別頻度は不明。過去進行・時間関係の対象。",
+      "pattern": "when I arrived",
+      "exampleRef": "L03-U09-line1",
+      "audio": {
+        "id": "L03-U09-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b90ab82a73d3f8b3896ec7777b80e794cef6976ea4fe2826c802072dd620e232"
+      }
+    },
+    {
+      "id": "L03-U09.arrive.reach",
+      "lemma": "arrive",
+      "forms": [
+        "arrive",
+        "arrives",
+        "arrived",
+        "arriving"
+      ],
+      "ipa": "/əˈraɪv/",
+      "pos": "動詞",
+      "syllables": 2,
+      "stress": "後ろの音節が強い。",
+      "meaning": "着く",
+      "register": "駅などの到着先は at、都市には in を使います。",
+      "selection": "NGSL 1.2 見出し順位 588。語義別頻度は不明。過去進行・時間関係の対象。",
+      "pattern": "arrive at the station",
+      "exampleRef": "L03-U09-line1",
+      "audio": {
+        "id": "L03-U09-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b4f5f722cd2992ca88379ec70149ed3597f4c3ddd08647658c0d5560c304d34e"
+      }
+    },
+    {
+      "id": "L03-U09.while.during",
+      "lemma": "while",
+      "forms": [
+        "while"
+      ],
+      "ipa": "/waɪl/",
+      "pos": "接続詞",
+      "syllables": 1,
+      "stress": "一つの二重母音。",
+      "meaning": "〜している間に",
+      "register": "ここでは時間の重なりを表します。",
+      "selection": "NGSL 1.2 見出し順位 155。語義別頻度は不明。過去進行・時間関係の対象。",
+      "pattern": "while we were waiting",
+      "exampleRef": "L03-U09-line2",
+      "audio": {
+        "id": "L03-U09-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4dcab7459b4119dfd93da235dfcdcb9fdba999d249e5934db636bf3f2eab7aa2"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U09-line1",
+      "en": "When I arrived, Sam was reading.",
+      "ja": "私が着いたとき、サムは読書中でした。",
+      "analysis": "到着が観察の基準、読書はそのとき進行中です。",
+      "tokens": [
+        {
+          "surface": "When",
+          "senseRef": "L03-U09.when.time"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "arrived",
+          "senseRef": "L03-U09.arrive.reach"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "reading",
+          "gloss": "読書中"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U09.pastProgressive"
+      ],
+      "audio": {
+        "id": "L03-U09-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cbcf11992cf10a842a880ae246e04ae9d8560ad1cf078ef4d1ac560cfb2ad5b0"
+      }
+    },
+    {
+      "id": "L03-U09-line2",
+      "en": "Jo arrived while we were waiting.",
+      "ja": "私たちが待っている間にジョーが着きました。",
+      "analysis": "while 以下が時間の幅を示します。",
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "arrived",
+          "senseRef": "L03-U09.arrive.reach"
+        },
+        {
+          "surface": "while",
+          "senseRef": "L03-U09.while.during"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった（複数など）"
+        },
+        {
+          "surface": "waiting",
+          "gloss": "待っている"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U09.pastProgressive"
+      ],
+      "audio": {
+        "id": "L03-U09-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d88fedbcc255307f9b085caf413330993215a03155ad4e3be1679138ad6f4c85"
+      }
+    },
+    {
+      "id": "L03-U09-line3",
+      "en": "The bus arrived while I was on the phone. Then I got on.",
+      "ja": "電話中にバスが着きました。それから私は乗り込みました。",
+      "analysis": "電話は到着と重なり、乗車は到着より後です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "arrived",
+          "senseRef": "L03-U09.arrive.reach"
+        },
+        {
+          "surface": "while",
+          "senseRef": "L03-U09.while.during"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に/〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "phone",
+          "gloss": "電話"
+        },
+        {
+          "surface": "Then",
+          "gloss": "その後"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "got",
+          "gloss": "乗ったの一部"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に/〜に"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U09.pastProgressive"
+      ],
+      "audio": {
+        "id": "L03-U09-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3a6ec138706166b04912d7fd18c35b5542c82e101f1766fcb4517d7afedaf9ef"
+      }
+    },
+    {
+      "id": "L03-U09-line4",
+      "en": "While Ana was writing, Ben arrived.",
+      "ja": "アナが書いている間にベンが着きました。",
+      "analysis": "長い背景を先に置いた文。主節は Ben からです。",
+      "tokens": [
+        {
+          "surface": "While",
+          "senseRef": "L03-U09.while.during"
+        },
+        {
+          "surface": "Ana",
+          "gloss": "人名アナ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "writing",
+          "gloss": "書いている"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        },
+        {
+          "surface": "arrived",
+          "senseRef": "L03-U09.arrive.reach"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U09.pastProgressive"
+      ],
+      "audio": {
+        "id": "L03-U09-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2c318717666170a1d5f7f6c59fc96b66cdd317b2bbab6fa56d213907111b63bf"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U09.pastProgressive",
+      "form": "when＋過去の出来事 ／ while＋主語＋was・were＋動詞の -ing 形",
+      "meaning": "過去進行形は過去のある時点で動作の途中を見る形です。when で着いた時点を示したり、while で重なる時間を表したりできます。",
+      "conditions": "単数の I や she は was、we や they は were。while の後には状態の表現も置けます。",
+      "contrast": "When I arrived, she started reading.（着いたとき彼女は読み始めた）なら、到着前から読んでいたとは言いません。",
+      "exampleRef": "L03-U09-line1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U09.sound.timeline",
+      "rule": "When I arrived のまとまりを保ち、後ろの主節に移る所で軽く区切ります。",
+      "contrast": "後半の節を先に読む場合も出来事の順は同じです。発話の順と時間順を分けます。",
+      "exampleRef": "L03-U09-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Tom was eating when I arrived. 私の到着までにトムは食べ終えていましたか。",
+      "answer": "まだ食事中でした。",
+      "reason": "was eating は途中の姿を示します。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive"
+      ]
+    },
+    {
+      "id": "L03-U09-explanation",
+      "stage": "explanation",
+      "prompt": "「when＋過去の出来事 ／ while＋主語＋was・were＋動詞の -ing 形」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "過去進行形は過去のある時点で動作の途中を見る形です。when で着いた時点を示したり、while で重なる時間を表したりできます。　when I arrived ／ arrive at the station ／ while we were waiting",
+      "reason": "When I arrived, she started reading.（着いたとき彼女は読み始めた）なら、到着前から読んでいたとは言いません。 後半の節を先に読む場合も出来事の順は同じです。発話の順と時間順を分けます。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-listening",
+        "L03-U09-goal-writing",
+        "L03-U09-goal-speaking"
+      ],
+      "targets": [
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.while.during",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ]
+    },
+    {
+      "id": "L03-U09-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。When I arrived, Sam was reading.",
+      "answer": "When I arrived, Sam was reading.　私が着いたとき、サムは読書中でした。",
+      "reason": "到着が観察の基準、読書はそのとき進行中です。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-writing"
+      ],
+      "targets": [
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ],
+      "sentenceRef": "L03-U09-line1"
+    },
+    {
+      "id": "L03-U09-completion",
+      "stage": "completion",
+      "prompt": "While we ___ talking, Ana arrived. 会話中に着きました。",
+      "answer": "were",
+      "reason": "主語が we なので were と talking を組にします。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-writing"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive"
+      ]
+    },
+    {
+      "id": "L03-U09-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「〜したときに、着く、〜している間に」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「When I arrived のまとまりを保ち、後ろの主節に移る所で軽く区切ります。」を意識します。",
+      "answer": "when /wɛn/ ／ arrive /əˈraɪv/ ／ while /waɪl/。例　when I arrived ／ arrive at the station ／ while we were waiting",
+      "reason": "単数の I や she は was、we や they は were。while の後には状態の表現も置けます。 後半の節を先に読む場合も出来事の順は同じです。発話の順と時間順を分けます。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-listening",
+        "L03-U09-goal-writing",
+        "L03-U09-goal-speaking"
+      ],
+      "targets": [
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.while.during",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ]
+    },
+    {
+      "id": "L03-U09-processing",
+      "stage": "processing",
+      "prompt": "I was cooking when the bus arrived. Then I called Jo. バス到着より前に電話をしたことは読み取れますか。",
+      "answer": "書かれた電話は到着の後です。",
+      "reason": "Then が示した順と、料理中という背景を区別します。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive"
+      ]
+    },
+    {
+      "id": "L03-U09-listening",
+      "stage": "listening",
+      "prompt": "バス到着時の行動と、その次にしたことを聞き取ります。",
+      "answer": "電話中。次にバスに乗った。　The bus arrived while I was on the phone. Then I got on.　電話中にバスが着きました。それから私は乗り込みました。",
+      "reason": "on the phone は通話中の意味です。",
+      "objectiveRefs": [
+        "L03-U09-goal-listening"
+      ],
+      "targets": [
+        "L03-U09.arrive.reach",
+        "L03-U09.while.during",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ],
+      "sentenceRef": "L03-U09-line3"
+    },
+    {
+      "id": "L03-U09-writing",
+      "stage": "writing",
+      "prompt": "客が来たとき私は掃除をしていた。その後お茶を入れた、と二文で記録します。",
+      "answer": "I was cleaning when the guests arrived. Then I made tea.",
+      "reason": "背景を進行形で、到着とお茶の準備を過去形で書きます。",
+      "objectiveRefs": [
+        "L03-U09-goal-writing"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive"
+      ]
+    },
+    {
+      "id": "L03-U09-speaking",
+      "stage": "speaking",
+      "prompt": "友人が来たとき何をしていたかを説明し、どこかと聞かれたら補足します。",
+      "answer": "I was reading when you arrived. I was in the kitchen.",
+      "reason": "場所を加えても読書中という関係は変わりません。",
+      "objectiveRefs": [
+        "L03-U09-goal-speaking"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ]
+    },
+    {
+      "id": "L03-U09-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。後半の節を先に読む場合も出来事の順は同じです。発話の順と時間順を分けます。",
+      "answer": "While Ana was writing, Ben arrived.　アナが書いている間にベンが着きました。",
+      "reason": "長い背景を先に置いた文。主節は Ben からです。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U09-goal-listening",
+        "L03-U09-goal-speaking"
+      ],
+      "targets": [
+        "L03-U09.while.during",
+        "L03-U09.arrive.reach",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ],
+      "sentenceRef": "L03-U09-line4"
+    },
+    {
+      "id": "L03-U09-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「when＋過去の出来事 ／ while＋主語＋was・were＋動詞の -ing 形」を口頭で再現します。さらに when・arrive・while を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "when I arrived ／ arrive at the station ／ while we were waiting。音の確認　when /wɛn/ ／ arrive /əˈraɪv/ ／ while /waɪl/",
+      "reason": "〜したときに、着く、〜している間に。When I arrived のまとまりを保ち、後ろの主節に移る所で軽く区切ります。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-listening",
+        "L03-U09-goal-writing",
+        "L03-U09-goal-speaking"
+      ],
+      "targets": [
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.while.during",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ]
+    },
+    {
+      "id": "L03-U09-transfer",
+      "stage": "transfer",
+      "prompt": "会議の記録係です。皆が待つ間に先生が到着、そのとき私は地図を書いていたと伝えます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "The teacher arrived while we were waiting. When she arrived, I was drawing a map.",
+      "reason": "一つの到着を基準に二つの背景を捉え直します。 When I arrived のまとまりを保ち、後ろの主節に移る所で軽く区切ります。",
+      "objectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-listening",
+        "L03-U09-goal-writing",
+        "L03-U09-goal-speaking"
+      ],
+      "targets": [
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.while.during",
+        "L03-U09.pastProgressive",
+        "L03-U09.sound.timeline"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U09-column",
+      "title": "途中を見せると結末が決まらない",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "地図を描いていたという記録だけから、なぜ地図の完成を報告できないのか。",
+      "requiredUnitRefs": [
+        "L03-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "地図を描いていたという記録だけから、なぜ地図の完成を報告できないのか。",
+          "answerRefs": [
+            "L03-U09-column-b1",
+            "L03-U09-column-b2",
+            "L03-U09-column-b3",
+            "L03-U09-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U09-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U09-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U09-column-b0",
+          "type": "connection",
+          "body": "担当者に I was drawing a map when Jo arrived.（ジョーが着いたとき地図を描いていた）と言われました。会場で配れる地図はあるのでしょうか。完成して渡せたという続きも、作業が止まり未完成だったという続きも考えられます。一方、I drew a map.（地図を一枚描いた）なら、何らかの地図ができたという読みがごく自然です。動詞は同じ draw（描く）。どこで差が生じるでしょう。"
+        },
+        {
+          "id": "L03-U09-column-b1",
+          "type": "mechanism",
+          "body": "紙に道を一本引く段階から最後の文字を書くまで、作業を横長の帯とします。過去進行形では、帯の内側に小さな観察の窓を開けます。その窓がジョーの到着と重なっていれば説明は成立し、窓の外にある終端については主張していません。これに対し、地図一枚を描くという作業を一件の実績にまとめると、何をもって一件とするかに成果物が効いてきます。「一枚」というまとまりが区切りを与えます。"
+        },
+        {
+          "id": "L03-U09-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today の過去進行形と過去形の比較では、ある時点で進んでいる出来事の描写と、過去の話の背景と主要な出来事の配分という二つの観点が示されます。この例で地図作りが背景になりやすいのは、途中を見せた状態に、境目を持つ到着が重なるからです。しかし話の中心が作業の進み具合なら、読者が本当に欲しい情報は進行形の側にあります。"
+        },
+        {
+          "id": "L03-U09-column-b3",
+          "type": "alternative",
+          "body": "「長い動作なら進行形、短い出来事なら過去形」という分類も試してみます。I waited for two hours.（二時間待った）は長いのに進行形ではありません。二時間を一まとまりの経験として提示しています。どれくらい続いたかと、内部を切り出して話したかは独立に変えられます。"
+        },
+        {
+          "id": "L03-U09-column-b4",
+          "type": "limitations",
+          "body": "すべての過去形に成果物の完成が含まれるわけでもありません。「待った」には地図一枚に相当する完成品がありませんし、地図を描いたという報告から検査や印刷まで済んだとも言えません。作業の性質と観察する範囲の両方に注目すると、どの時点の状態を確認し直すべきかが分かります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U09-column-claim",
+          "statement": "過去進行形ではある過去の時点で進行中の出来事を描写でき、過去形の主要な出来事の背景を表す使い方もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv9",
+              "locator": "Past continuous or past simple? の Events in progress in the past、Emphasising main events with the past simple",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "二つの形式の使い分けだけで、作業完了の有無をすべての動詞について断定できない。",
+          "blockRef": "L03-U09-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv9"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

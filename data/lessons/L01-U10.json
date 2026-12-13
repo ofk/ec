@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U10",
+  "sourceRefs": [
+    "basicNeg",
+    "basicPresent",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "会場で探し物です。誰のことか、どこか、なぜか。答えとして必要な情報を先に決めると質問の一語目が選べます。",
+  "summary": "何を尋ねるかを決め、疑問詞自体が主語か確認します。相手を動かす指示では、実行と禁止を区別します。",
+  "words": [
+    {
+      "id": "L01-U10.where.place",
+      "lemma": "where",
+      "pos": "疑問副詞",
+      "ipa": "/wɛr/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "where"
+      ],
+      "meaning": "どこ。場所を尋ねる。",
+      "pattern": "Where is ...?",
+      "exampleRef": "L01-U10.s1",
+      "register": "道案内にも使えます。",
+      "selection": "NGSL 1.2 見出し順位 86。語義別の順位は不明。「会場で場所や理由を尋ね人を案内する」課題に使う。",
+      "audio": {
+        "id": "L01-U10-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0089150b213662f1cb885693f1414336c686ca0dd65cf4e41c96b19c73c2ec91"
+      }
+    },
+    {
+      "id": "L01-U10.who.person",
+      "lemma": "who",
+      "pos": "疑問代名詞",
+      "ipa": "/hu/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "who"
+      ],
+      "meaning": "誰。人を尋ねる。",
+      "pattern": "Who has ...?",
+      "exampleRef": "L01-U10.s1",
+      "register": "主語にもなります。",
+      "selection": "NGSL 1.2 見出し順位 44。語義別の順位は不明。「会場で場所や理由を尋ね人を案内する」課題に使う。",
+      "audio": {
+        "id": "L01-U10-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "383d09b525b06ab4a3b1adec8a96a2821e7c53b9d18df64be2db96b5d8d24ac6"
+      }
+    },
+    {
+      "id": "L01-U10.what.thing",
+      "lemma": "what",
+      "pos": "疑問代名詞",
+      "ipa": "/wʌt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "what"
+      ],
+      "meaning": "何。物や内容を尋ねる。",
+      "pattern": "What do you need?",
+      "exampleRef": "L01-U10.s2",
+      "register": "必要な物の確認。",
+      "selection": "NGSL 1.2 見出し順位 51。語義別の順位は不明。「会場で場所や理由を尋ね人を案内する」課題に使う。",
+      "audio": {
+        "id": "L01-U10-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c4d88c58ecd7c815e4807aed6d7f910e516180006bc75699be6415258461d50a"
+      }
+    },
+    {
+      "id": "L01-U10.when.time",
+      "lemma": "when",
+      "pos": "疑問副詞",
+      "ipa": "/wɛn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "when"
+      ],
+      "meaning": "いつ。",
+      "pattern": "When do we start?",
+      "exampleRef": "L01-U10.s2",
+      "register": "日時を尋ねます。",
+      "selection": "NGSL 1.2 見出し順位 46。語義別の順位は不明。「会場で場所や理由を尋ね人を案内する」課題に使う。",
+      "audio": {
+        "id": "L01-U10-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b90ab82a73d3f8b3896ec7777b80e794cef6976ea4fe2826c802072dd620e232"
+      }
+    },
+    {
+      "id": "L01-U10.why.reason",
+      "lemma": "why",
+      "pos": "疑問副詞",
+      "ipa": "/waɪ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "why"
+      ],
+      "meaning": "なぜ。",
+      "pattern": "Why do you need it?",
+      "exampleRef": "L01-U10.s3",
+      "register": "強く言うと詰問に聞こえることがあります。",
+      "selection": "NGSL 1.2 見出し順位 154。語義別の順位は不明。「会場で場所や理由を尋ね人を案内する」課題に使う。",
+      "audio": {
+        "id": "L01-U10-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b3d519e7d09b21686a936ea08b615a20634b96d4b09653b0e6789cb5ac8fb001"
+      }
+    },
+    {
+      "id": "L01-U10.how.method",
+      "lemma": "how",
+      "pos": "疑問副詞",
+      "ipa": "/haʊ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "how"
+      ],
+      "meaning": "どのように。",
+      "pattern": "How do I open it?",
+      "exampleRef": "L01-U10.s3",
+      "register": "手順を尋ねます。",
+      "selection": "NGSL 1.2 見出し順位 93。語義別の順位は不明。「会場で場所や理由を尋ね人を案内する」課題に使う。",
+      "audio": {
+        "id": "L01-U10-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ced2024b4858b28df9ee480356a183aec9cd0e2c16507f2c9ceabb3c9b8a446c"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U10.wh",
+      "form": "疑問詞 ＋ 質問の骨格 ／ 動詞原形で始める指示",
+      "meaning": "who は人、what は物や内容、when は時、where は場所、why は理由、how は方法や様子です。",
+      "conditions": "Where is Jo? や What do you need? は疑問詞を先頭にします。Who has the key? では who 自体が主語。指示は Show the card.、禁止は Don't show the card. です。返事の Yes. は了承、No. は拒否の一例です。",
+      "contrast": "Who needs it? は必要な人、What do you need? は必要な物を尋ねます。後者だけに do があります。",
+      "exampleRef": "L01-U10.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U10.sound.fall",
+      "rule": "普通の情報質問と明確な指示では、伝えたい語に山を置いて終わりで下げる読みを試します。",
+      "contrast": "聞き返すときに上げることもあります。禁止を聞き逃さないよう冒頭の Don't にも注意します。",
+      "exampleRef": "L01-U10.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U10.s1",
+      "en": "Where is Jo? Who has the key?",
+      "ja": "ジョーはどこですか。誰が鍵を持っていますか。",
+      "analysis": "一問目では場所、二問目では主語になる人が未知です。",
+      "constructionRefs": [
+        "L01-U10.wh"
+      ],
+      "tokens": [
+        {
+          "surface": "Where",
+          "senseRef": "L01-U10.where.place"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "Who",
+          "senseRef": "L01-U10.who.person"
+        },
+        {
+          "surface": "has",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U10-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "dc4d86f5a463daa2f94aa7cf3857a4c9d2497cb55f3138c19f8bd7c602477bc4"
+      }
+    },
+    {
+      "id": "L01-U10.s2",
+      "en": "What do you need? When do we start?",
+      "ja": "何が必要ですか。いつ始めますか。",
+      "analysis": "do の後ろが主語。物と時をそれぞれ求めます。",
+      "constructionRefs": [
+        "L01-U10.wh"
+      ],
+      "tokens": [
+        {
+          "surface": "What",
+          "senseRef": "L01-U10.what.thing"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "When",
+          "senseRef": "L01-U10.when.time"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "start",
+          "gloss": "始める"
+        }
+      ],
+      "audio": {
+        "id": "L01-U10-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3e28897b2b2218668deb5cc8fc925309fc454ee82f7ea3abe576b012dd53a0d7"
+      }
+    },
+    {
+      "id": "L01-U10.s3",
+      "en": "Why do you need it? How do I open it?",
+      "ja": "なぜそれが必要ですか。どうやって開けますか。",
+      "analysis": "理由と手段を区別します。",
+      "constructionRefs": [
+        "L01-U10.wh"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "senseRef": "L01-U10.why.reason"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "How",
+          "senseRef": "L01-U10.how.method"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "open",
+          "gloss": "開ける"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        }
+      ],
+      "audio": {
+        "id": "L01-U10-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4a64cb37ab38b0b1f99f2e00ce7b055e36fe3088a6182477db11059cae0d758e"
+      }
+    },
+    {
+      "id": "L01-U10.s4",
+      "en": "Don't open the door. Show the key.",
+      "ja": "ドアを開けないで。鍵を見せて。",
+      "analysis": "初めが禁止、次は実行の指示です。",
+      "constructionRefs": [
+        "L01-U10.wh"
+      ],
+      "tokens": [
+        {
+          "surface": "Don't",
+          "gloss": "〜しない"
+        },
+        {
+          "surface": "open",
+          "gloss": "開ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "Show",
+          "gloss": "見せる"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U10-audio-10",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3ead6b5498991edb98abe211020c002265754edcf0936860fcbe1cd889e85952"
+      }
+    },
+    {
+      "id": "L01-U10.s5",
+      "en": "Where is the key? Show Jo the key.",
+      "ja": "鍵はどこですか。ジョーに鍵を見せてください。",
+      "analysis": "質問と指示を切り、鍵に山を置いて読みます。",
+      "constructionRefs": [
+        "L01-U10.wh"
+      ],
+      "tokens": [
+        {
+          "surface": "Where",
+          "senseRef": "L01-U10.where.place"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "Show",
+          "gloss": "見せる"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U10-audio-11",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "dd202375041e48fcd5a9d6e39354764617586261b6df2dbfe975c209ffa8e131"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U10.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Who needs a pen? に「ペン」と答えたら何が足りませんか。",
+      "answer": "必要としている人の名前です。",
+      "reason": "who が主語に当たります。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading"
+      ],
+      "targets": [
+        "L01-U10.who.person",
+        "L01-U10.wh"
+      ]
+    },
+    {
+      "id": "L01-U10.explanation",
+      "stage": "explanation",
+      "prompt": "会場で場所や理由を尋ね人を案内するときに、何を先に判断しますか。",
+      "answer": "Where is Jo? や What do you need? は疑問詞を先頭にします。Who has the key? では who 自体が主語。指示は Show the card.、禁止は Don't show the card. です。返事の Yes. は了承、No. は拒否の一例です。",
+      "reason": "Who needs it? は必要な人、What do you need? は必要な物を尋ねます。後者だけに do があります。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading",
+        "L01-U10.goal.listening",
+        "L01-U10.goal.writing",
+        "L01-U10.goal.speaking"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.what.thing",
+        "L01-U10.when.time",
+        "L01-U10.why.reason",
+        "L01-U10.how.method",
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    },
+    {
+      "id": "L01-U10.worked",
+      "stage": "worked",
+      "prompt": "Where is Jo? Who has the key?　文を区切り、意味を追います。",
+      "answer": "ジョーはどこですか。誰が鍵を持っていますか。",
+      "reason": "一問目では場所、二問目では主語になる人が未知です。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.wh"
+      ]
+    },
+    {
+      "id": "L01-U10.completion",
+      "stage": "completion",
+      "prompt": "___ do we start? 開始時刻を一語で尋ねるなら？",
+      "answer": "When",
+      "reason": "Where なら開始場所になります。",
+      "objectiveRefs": [
+        "L01-U10.goal.writing"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.when.time",
+        "L01-U10.wh"
+      ]
+    },
+    {
+      "id": "L01-U10.retrieval",
+      "stage": "retrieval",
+      "prompt": "人・物・時・場所・理由・方法を問う語を順に書き、場所の質問と禁止を一つずつ下げて読みます。",
+      "answer": "who, what, when, where, why, how。Where is Jo? Don't open it.",
+      "reason": "人には who。場所には where。命令の前に Don't を置けば禁止になります。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading",
+        "L01-U10.goal.writing",
+        "L01-U10.goal.speaking"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.what.thing",
+        "L01-U10.when.time",
+        "L01-U10.why.reason",
+        "L01-U10.how.method",
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    },
+    {
+      "id": "L01-U10.processing",
+      "stage": "processing",
+      "prompt": "Who is ready? What do you need? When do we start? Where is Pat? Why do we stop? How do we start? の答えは人、物、時、場所、理由、方法のどれですか。",
+      "answer": "順に人、物、時、場所、理由、方法です。",
+      "reason": "who の直後に is。最後の二つは止める理由と始める方法です。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.what.thing",
+        "L01-U10.when.time",
+        "L01-U10.why.reason",
+        "L01-U10.how.method",
+        "L01-U10.wh"
+      ]
+    },
+    {
+      "id": "L01-U10.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「会場で場所や理由を尋ね人を案内する」場面の内容を日本語で復元してください。",
+      "answer": "Don't open the door. Show the key.　ドアを開けないで。鍵を見せて。",
+      "reason": "初めが禁止、次は実行の指示です。 聞き返すときに上げることもあります。禁止を聞き逃さないよう冒頭の Don't にも注意します。",
+      "sentenceRef": "L01-U10.s4",
+      "objectiveRefs": [
+        "L01-U10.goal.listening"
+      ],
+      "targets": [
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    },
+    {
+      "id": "L01-U10.writing",
+      "stage": "writing",
+      "prompt": "「扉を開けて」「箱は開けないで」を二文にします。",
+      "answer": "Open the door. Don't open the box.",
+      "reason": "命令では原形を先頭へ、禁止はその前に Don't。",
+      "objectiveRefs": [
+        "L01-U10.goal.writing"
+      ],
+      "targets": [
+        "L01-U10.wh"
+      ]
+    },
+    {
+      "id": "L01-U10.speaking",
+      "stage": "speaking",
+      "prompt": "相手に鍵を示すよう命じ、次に扉は開けないよう伝えます。役を替え、指示を受けたら動作を説明し了承します。",
+      "answer": "Show the key. Don't open the door. → 鍵を示す。ドアは閉じたまま。Yes.",
+      "reason": "実行するのは一つだけです。禁止の冒頭と、指示の終わりの下降を確かめます。",
+      "objectiveRefs": [
+        "L01-U10.goal.speaking"
+      ],
+      "targets": [
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    },
+    {
+      "id": "L01-U10.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、情報疑問と指示の下降に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Where is the key? Show Jo the key.　鍵はどこですか。ジョーに鍵を見せてください。",
+      "reason": "普通の情報質問と明確な指示では、伝えたい語に山を置いて終わりで下げる読みを試します。",
+      "sentenceRef": "L01-U10.s5",
+      "objectiveRefs": [
+        "L01-U10.goal.listening",
+        "L01-U10.goal.speaking"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    },
+    {
+      "id": "L01-U10.revisit",
+      "stage": "revisit",
+      "prompt": "六つの疑問詞を使い、担当者・持ち物・開始時・場所・中止理由・開け方を順に声で聞きます。",
+      "answer": "Who is the driver? What do you need? When do we start? Where is Jo? Why do we stop? How do we open it?",
+      "reason": "who が主語なら do は不要。情報を求める語の後も文末まで読みます。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading",
+        "L01-U10.goal.writing",
+        "L01-U10.goal.speaking"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.what.thing",
+        "L01-U10.when.time",
+        "L01-U10.why.reason",
+        "L01-U10.how.method",
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    },
+    {
+      "id": "L01-U10.transfer",
+      "stage": "transfer",
+      "prompt": "別会場で誰が鍵を持つか、何が必要か、いつ・どこで始めるか、なぜここでどう始めるかを聞きます。最後に開けないよう指示します。",
+      "answer": "Who has the key? What do we need? When do we start? Where do we start? Why do we start here? How do we start? Don't open it.",
+      "reason": "主語を尋ねる who と、主語が既にある問いを分けます。指示の終わりを下げて発話します。",
+      "objectiveRefs": [
+        "L01-U10.goal.reading",
+        "L01-U10.goal.writing",
+        "L01-U10.goal.speaking"
+      ],
+      "targets": [
+        "L01-U10.where.place",
+        "L01-U10.who.person",
+        "L01-U10.what.thing",
+        "L01-U10.when.time",
+        "L01-U10.why.reason",
+        "L01-U10.how.method",
+        "L01-U10.wh",
+        "L01-U10.sound.fall"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U10.column",
+      "title": "疑問詞が先頭でも do がない",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "Who needs it? と Who do you need? の差は、どこで決まるのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U10.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "Who needs it? と Who do you need? の差は、どこで決まるのでしょうか。",
+          "answerRefs": [
+            "L01-U10.connection",
+            "L01-U10.mechanism",
+            "L01-U10.evidence",
+            "L01-U10.alternative",
+            "L01-U10.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U10.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U10.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U10.connection",
+          "type": "connection",
+          "body": "Who needs it?（誰がそれを必要としますか）と Who do you need?（あなたには誰が必要ですか）の最初の語は同じです。一つ目で名前を答えれば、その人は何かを必要としている側です。二つ目で名前を答えれば、その人は別の人に必要とされている側です。どちらの who も人を表しますが、出来事の中の役割が違います。"
+        },
+        {
+          "id": "L01-U10.mechanism",
+          "type": "mechanism",
+          "body": "答えがジョーだと仮定し、普通の文を作ります。Jo needs it.（ジョーはそれが必要だ）の Jo を伏せると、主語が空きます。そこに who を入れれば質問の先頭が埋まり、動詞 needs は続けて使えます。You need Jo.（あなたにはジョーが必要だ）で名前を伏せた場合、主語には you がすでにいます。目的語の正体を問う who を先頭に出し、その後ろには Do you need ...? の骨格を置きます。動詞の後ろで Jo が担っていた役割は、先頭の who と結び付けて解釈します。"
+        },
+        {
+          "id": "L01-U10.evidence",
+          "type": "evidence",
+          "body": "British Council の Questions and negatives は、who、what、which で目的語を問う場合と主語を問う場合を分けています。Present simple の解説にも、人を問うときに do や does を伴わない例があります。ここからの予測は、what に替えても同じ差が出ることです。What stops?（何が止まる）と What do you stop?（あなたは何を止める）の対照がその検査になります。"
+        },
+        {
+          "id": "L01-U10.alternative",
+          "type": "alternative",
+          "body": "「人を尋ねる who なら do は不要」という仮説では、二つ目の質問が作れません。さらに Who is ready?（誰が準備できているか）と Where is Jo?（ジョーはどこか）はどちらも do がありませんが、後者には別の主語 Jo があります。すでに be がある場合も見分けなければなりません。"
+        },
+        {
+          "id": "L01-U10.limitations",
+          "type": "limitations",
+          "body": "この手順は普通の情報質問を組み立てる検査です。驚いて相手の言葉をそのまま問い返す発話まで、必ず疑問詞を前に置くと予測することはできません。先頭の語を分類するだけで終えず、答えを一度補ってみると、何が未知だったかを見失わずに済みます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U10.claim",
+          "statement": "一般動詞の現在形で、誰が主語かを尋ねる場合と目的語を尋ねる場合には違う語順がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicPresent",
+              "locator": "Present simple questions / Present simple and present time",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "普通の肯定の情報疑問に限る。強調や聞き返しを含む特殊な発話は別に調べる必要がある。",
+          "blockRef": "L01-U10.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicNeg",
+        "basicPresent"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

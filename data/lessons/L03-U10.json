@@ -1,0 +1,558 @@
+{
+  "id": "L03-U10",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv10"
+  ],
+  "introduction": "施設を借りるときの案内には、許可と助言と禁止が混ざります。書いてあることが行動の選択肢をどう変えるかで読み分けましょう。",
+  "summary": "may で許可、should で助言、must で義務。否定文を見たら、行動を禁じているのか、義務がないのかを確かめます。",
+  "words": [
+    {
+      "id": "L03-U10.may.permission",
+      "lemma": "may",
+      "forms": [
+        "may"
+      ],
+      "ipa": "/meɪ/",
+      "pos": "助動詞",
+      "syllables": 1,
+      "stress": "一音節。語末まで二重母音でつなぐ。",
+      "meaning": "〜してよい",
+      "register": "許可をやや改まって求めます。",
+      "selection": "NGSL 1.2 見出し順位 97。語義別頻度は不明。可能・義務・助言・否定の対象。",
+      "pattern": "May I sit here?",
+      "exampleRef": "L03-U10-line1",
+      "audio": {
+        "id": "L03-U10-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c1b615d77a7322fa0725ef3a3483999f521c9bcd9a1c624e41f71155f9d96234"
+      }
+    },
+    {
+      "id": "L03-U10.should.advice",
+      "lemma": "should",
+      "forms": [
+        "should"
+      ],
+      "ipa": "/ʃʊd/",
+      "pos": "助動詞",
+      "syllables": 1,
+      "stress": "一音節。l は発音しない。",
+      "meaning": "〜したほうがよい",
+      "register": "判断や助言として。",
+      "selection": "NGSL 1.2 見出し順位 89。語義別頻度は不明。可能・義務・助言・否定の対象。",
+      "pattern": "You should ask.",
+      "exampleRef": "L03-U10-line2",
+      "audio": {
+        "id": "L03-U10-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8c4e7e8e18ecfbe62965842720430766bae13ee4a878e45a40457f78e02fe1c6"
+      }
+    },
+    {
+      "id": "L03-U10.must.obligation",
+      "lemma": "must",
+      "forms": [
+        "must"
+      ],
+      "ipa": "/mʌst/",
+      "pos": "助動詞",
+      "syllables": 1,
+      "stress": "一音節。語末の子音が続く。",
+      "meaning": "〜しなければならない",
+      "register": "義務を表し、否定では禁止に使います。",
+      "selection": "NGSL 1.2 見出し順位 160。語義別頻度は不明。可能・義務・助言・否定の対象。",
+      "pattern": "You must stop.",
+      "exampleRef": "L03-U10-line3",
+      "audio": {
+        "id": "L03-U10-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cbe979d6a943ae969af9321fd6e23ed5dafb903ee6d36dde70a6090ec3536b9e"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U10-line1",
+      "en": "May I use this room?",
+      "ja": "この部屋を使ってもよいですか。",
+      "analysis": "許可を求める人が I です。",
+      "tokens": [
+        {
+          "surface": "May",
+          "senseRef": "L03-U10.may.permission"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "this",
+          "gloss": "これ・この"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U10.permission"
+      ],
+      "audio": {
+        "id": "L03-U10-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "daca0c38ab538efedf79eb84c6afb04d967503c320a5c5faa1abbfc229bd9e43"
+      }
+    },
+    {
+      "id": "L03-U10-line2",
+      "en": "You should ask first.",
+      "ja": "先に尋ねたほうがいいです。",
+      "analysis": "勧めであって許可そのものではありません。",
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "should",
+          "senseRef": "L03-U10.should.advice"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U10.permission"
+      ],
+      "audio": {
+        "id": "L03-U10-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0effa7ebe058a56d2d21b4f42914e394c6f9d622479df91ec87768307198fc6c"
+      }
+    },
+    {
+      "id": "L03-U10-line3",
+      "en": "You must not use this door.",
+      "ja": "このドアを使ってはいけません。",
+      "analysis": "not 以下の不使用が必須です。",
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "must",
+          "senseRef": "L03-U10.must.obligation"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "this",
+          "gloss": "これ・この"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U10.permission"
+      ],
+      "audio": {
+        "id": "L03-U10-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "89da0e0e191223c0f5dfaf0f6010f9c157d967cb73f552364238d38daf86346b"
+      }
+    },
+    {
+      "id": "L03-U10-line4",
+      "en": "You may sit here. You must not eat here.",
+      "ja": "ここに座ってかまいません。ここで食べてはいけません。",
+      "analysis": "許される行動と禁じられる行動が違います。",
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "may",
+          "senseRef": "L03-U10.may.permission"
+        },
+        {
+          "surface": "sit",
+          "gloss": "座る"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここに"
+        },
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "must",
+          "senseRef": "L03-U10.must.obligation"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "eat",
+          "gloss": "食べる"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここに"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U10.permission"
+      ],
+      "audio": {
+        "id": "L03-U10-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "256ba72bb4c562f553944b638c9c15153cbd545a34bd6b50ba972389b955995e"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U10.permission",
+      "form": "May I＋動詞の原形？ ／ 主語＋助動詞＋原形",
+      "meaning": "許可を尋ねるときは May を I の前に出し、後ろにしたい行動を置きます。答えの may は許可、should は勧めです。",
+      "conditions": "ここでは規則として使う must を扱います。must not は禁止で、直後の動詞に to を付けません。",
+      "contrast": "You don't have to wait.（待つ必要はありません）なら、待つことまで禁じているとは限りません。",
+      "exampleRef": "L03-U10-line1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U10.sound.modalNot",
+      "rule": "must NOT の not をはっきり聞き取ります。短い形 mustn't でも最後の鼻音を含む部分に注意します。",
+      "contrast": "should は弱いと /ʃəd/ にもなります。音の強さだけで決まりか助言かを判断せず、助動詞の種類も確かめます。",
+      "exampleRef": "L03-U10-line3"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "You should ask the guide. もう案内人の許可が出ていますか。",
+      "answer": "許可は確認できません。",
+      "reason": "尋ねることを勧めているだけです。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading"
+      ],
+      "targets": [
+        "L03-U10.permission"
+      ]
+    },
+    {
+      "id": "L03-U10-explanation",
+      "stage": "explanation",
+      "prompt": "「May I＋動詞の原形？ ／ 主語＋助動詞＋原形」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "許可を尋ねるときは May を I の前に出し、後ろにしたい行動を置きます。答えの may は許可、should は勧めです。　May I sit here? ／ You should ask. ／ You must stop.",
+      "reason": "You don't have to wait.（待つ必要はありません）なら、待つことまで禁じているとは限りません。 should は弱いと /ʃəd/ にもなります。音の強さだけで決まりか助言かを判断せず、助動詞の種類も確かめます。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-listening",
+        "L03-U10-goal-writing",
+        "L03-U10-goal-speaking"
+      ],
+      "targets": [
+        "L03-U10.may.permission",
+        "L03-U10.should.advice",
+        "L03-U10.must.obligation",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ]
+    },
+    {
+      "id": "L03-U10-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。May I use this room?",
+      "answer": "May I use this room?　この部屋を使ってもよいですか。",
+      "reason": "許可を求める人が I です。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-writing"
+      ],
+      "targets": [
+        "L03-U10.may.permission",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ],
+      "sentenceRef": "L03-U10-line1"
+    },
+    {
+      "id": "L03-U10-completion",
+      "stage": "completion",
+      "prompt": "「この席に座っていいですか」___ I sit here? 改まった言い方で。",
+      "answer": "May",
+      "reason": "自分の行動について許可を求めます。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-writing"
+      ],
+      "targets": [
+        "L03-U10.permission"
+      ]
+    },
+    {
+      "id": "L03-U10-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「〜してよい、〜したほうがよい、〜しなければならない」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「must NOT の not をはっきり聞き取ります。短い形 mustn't でも最後の鼻音を含む部分に注意します。」を意識します。",
+      "answer": "may /meɪ/ ／ should /ʃʊd/ ／ must /mʌst/。例　May I sit here? ／ You should ask. ／ You must stop.",
+      "reason": "ここでは規則として使う must を扱います。must not は禁止で、直後の動詞に to を付けません。 should は弱いと /ʃəd/ にもなります。音の強さだけで決まりか助言かを判断せず、助動詞の種類も確かめます。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-listening",
+        "L03-U10-goal-writing",
+        "L03-U10-goal-speaking"
+      ],
+      "targets": [
+        "L03-U10.may.permission",
+        "L03-U10.should.advice",
+        "L03-U10.must.obligation",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ]
+    },
+    {
+      "id": "L03-U10-processing",
+      "stage": "processing",
+      "prompt": "You must not eat here. You don't have to leave. その場にいて食べずに待ってもよいですか。",
+      "answer": "この二文からは禁じられていません。",
+      "reason": "食事は禁止、退出は任意です。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading"
+      ],
+      "targets": [
+        "L03-U10.permission"
+      ]
+    },
+    {
+      "id": "L03-U10-listening",
+      "stage": "listening",
+      "prompt": "聞こえた二つの行動のうち、どちらが許されますか。",
+      "answer": "座ること。食べるのは禁止です。　You may sit here. You must not eat here.　ここに座ってかまいません。ここで食べてはいけません。",
+      "reason": "may と must not の後ろの動作を分けます。",
+      "objectiveRefs": [
+        "L03-U10-goal-listening"
+      ],
+      "targets": [
+        "L03-U10.may.permission",
+        "L03-U10.must.obligation",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ],
+      "sentenceRef": "L03-U10-line4"
+    },
+    {
+      "id": "L03-U10-writing",
+      "stage": "writing",
+      "prompt": "図書館で「ここで電話を使っていいですか。外で使ったほうがよいですか」と書いて質問してください。",
+      "answer": "May I use my phone here? Should I use it outside?",
+      "reason": "最初は許可、次は助言を求めます。",
+      "objectiveRefs": [
+        "L03-U10-goal-writing"
+      ],
+      "targets": [
+        "L03-U10.permission"
+      ]
+    },
+    {
+      "id": "L03-U10-speaking",
+      "stage": "speaking",
+      "prompt": "係員にこの席に座ってよいか尋ねます。返事は Yes, but you must not eat here. 食事について復唱してください。",
+      "answer": "May I sit here? OK, I must not eat here.",
+      "reason": "I で自分が守る条件として言い直せます。",
+      "objectiveRefs": [
+        "L03-U10-goal-speaking"
+      ],
+      "targets": [
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ]
+    },
+    {
+      "id": "L03-U10-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。should は弱いと /ʃəd/ にもなります。音の強さだけで決まりか助言かを判断せず、助動詞の種類も確かめます。",
+      "answer": "You must not use this door.　このドアを使ってはいけません。",
+      "reason": "not 以下の不使用が必須です。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U10-goal-listening",
+        "L03-U10-goal-speaking"
+      ],
+      "targets": [
+        "L03-U10.must.obligation",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ],
+      "sentenceRef": "L03-U10-line3"
+    },
+    {
+      "id": "L03-U10-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「May I＋動詞の原形？ ／ 主語＋助動詞＋原形」を口頭で再現します。さらに may・should・must を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "May I sit here? ／ You should ask. ／ You must stop.。音の確認　may /meɪ/ ／ should /ʃʊd/ ／ must /mʌst/",
+      "reason": "〜してよい、〜したほうがよい、〜しなければならない。must NOT の not をはっきり聞き取ります。短い形 mustn't でも最後の鼻音を含む部分に注意します。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-listening",
+        "L03-U10-goal-writing",
+        "L03-U10-goal-speaking"
+      ],
+      "targets": [
+        "L03-U10.may.permission",
+        "L03-U10.should.advice",
+        "L03-U10.must.obligation",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ]
+    },
+    {
+      "id": "L03-U10-transfer",
+      "stage": "transfer",
+      "prompt": "練習室で許可を求める役と係員役の二役をします。窓を開けてもよいか聞き、管理人に聞くことを勧め、ドアは開けてはいけないと答えます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "May I open the window? You should ask the manager. You must not open the door.",
+      "reason": "窓の可否は保留され、ドアだけが明確に禁止されています。 must NOT の not をはっきり聞き取ります。短い形 mustn't でも最後の鼻音を含む部分に注意します。",
+      "objectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-listening",
+        "L03-U10-goal-writing",
+        "L03-U10-goal-speaking"
+      ],
+      "targets": [
+        "L03-U10.may.permission",
+        "L03-U10.should.advice",
+        "L03-U10.must.obligation",
+        "L03-U10.permission",
+        "L03-U10.sound.modalNot"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U10-column",
+      "title": "否定するのは行動か義務か",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "must not と don't have to が逆の判断を招くのは、どこに否定が届くからか。",
+      "requiredUnitRefs": [
+        "L03-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U10-goal-reading",
+        "L03-U10-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "must not と don't have to が逆の判断を招くのは、どこに否定が届くからか。",
+          "answerRefs": [
+            "L03-U10-column-b1",
+            "L03-U10-column-b2",
+            "L03-U10-column-b3",
+            "L03-U10-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U10-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U10-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U10-column-b0",
+          "type": "connection",
+          "body": "ある説明会で You must leave.（退出しなければなりません）と You have to leave.（退出する必要があります）を聞きます。どちらの案内でも退出するつもりになります。ところが否定すると、You must not leave. は「退出禁止」、You don't have to leave. は「退出しなくてもよい」。同じ行動を指す言葉を残し、義務を示す箇所に否定を組み合わせたはずなのに、判断が変わります。"
+        },
+        {
+          "id": "L03-U10-column-b1",
+          "type": "mechanism",
+          "body": "二段の箱を考えます。内側には「退出する」という行動、外側には「規則上必ずそうする」という条件を置きます。否定が内側に届くと、必ず守るべき内容は「退出しない」です。外側に届くと「退出する義務がある」という判断のほうを退けます。どこまでを否定の対象にしたかを作用域と呼びます。この場面の must not は内側を、don't have to は外側を否定する読みです。"
+        },
+        {
+          "id": "L03-U10-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today の must の解説は、禁止と必要がないことを分け、さらに義務の否定を使って遠回しにやめるよう伝える用法も挙げています。ここで、会場をいったん出てから戻ってよいかで検査します。禁止の案内なら最初の退出が規則に反します。義務がないとだけ言われたなら、出てもよいかどうかには別の規則が関係し得ます。義務がないという一文は、積極的に退出を許可する文と常に同じではありません。"
+        },
+        {
+          "id": "L03-U10-column-b3",
+          "type": "alternative",
+          "body": "それでも帰り支度をしている客に You don't have to leave. と声をかければ、引き止めたいと伝わるかもしれません。言わなくてもよい場面でわざわざ口にした理由を、聞き手が状況から補うためです。相手が「もう帰る時間だ」と誤解しているなら、単に誤解を解いただけという可能性も残ります。どちらの意図でも「帰らなくてよい」と矛盾しません。"
+        },
+        {
+          "id": "L03-U10-column-b4",
+          "type": "limitations",
+          "body": "この違いを否定語の位置だけから未知の助動詞すべてに移すことはできません。今回は行動の規則を話題にしています。状況から事実を推測する must などは別に確かめる必要があります。施設で迷ったら、意図を推測して出てしまう前に May I leave?（退出してよいですか）と選択肢を直接確認できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U10-column-claim",
+          "statement": "規則の must not は禁止を示し、don't have to は必要がないことを示す。後者には遠回しに行動を止める用法もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv10",
+              "locator": "Must and have (got) to? の禁止と不要の対照、批判を表す用法の注記",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "推量など、行動規則以外の用法は別に分析する必要がある。",
+          "blockRef": "L03-U10-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv10"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

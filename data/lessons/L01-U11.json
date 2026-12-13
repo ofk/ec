@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U11",
+  "sourceRefs": [
+    "basicThere",
+    "basicClause",
+    "basicPlace",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "会議の前に、空いている部屋を見て中に備品があるかを報告します。分かる数と分からない数は区別しましょう。",
+  "summary": "一つなら there is、複数なら there are で存在を紹介し、必要に応じて場所を添えます。",
+  "words": [
+    {
+      "id": "L01-U11.there.existential",
+      "lemma": "there",
+      "pos": "存在文を導く語",
+      "ipa": "/ðɛr/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "there"
+      ],
+      "meaning": "ある物の存在を導く。",
+      "pattern": "There is ...",
+      "exampleRef": "L01-U11.s1",
+      "register": "ここでは場所を指していません。",
+      "selection": "NGSL 1.2 見出し順位 40。語義別の順位は不明。「部屋にある物の種類と数を伝える」課題に使う。",
+      "audio": {
+        "id": "L01-U11-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3adc48ec21aaabb9d37dec34794664b10fbabf911800154a2b4733392a3a1c34"
+      }
+    },
+    {
+      "id": "L01-U11.some.unspecified",
+      "lemma": "some",
+      "pos": "限定詞",
+      "ipa": "/sʌm/",
+      "syllables": 1,
+      "stress": "強形は一音節。",
+      "forms": [
+        "some"
+      ],
+      "meaning": "いくつかの。",
+      "pattern": "some chairs",
+      "exampleRef": "L01-U11.s2",
+      "register": "正確な数は示しません。",
+      "selection": "NGSL 1.2 見出し順位 53。語義別の順位は不明。「部屋にある物の種類と数を伝える」課題に使う。",
+      "audio": {
+        "id": "L01-U11-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "36b8d32e7c06df341a871cfe2015789145d3f19b1641ccfdfef63d045a762e32"
+      }
+    },
+    {
+      "id": "L01-U11.chair.seat",
+      "lemma": "chair",
+      "pos": "名詞",
+      "ipa": "/tʃɛr/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "chair",
+        "chairs"
+      ],
+      "meaning": "椅子。",
+      "pattern": "a chair",
+      "exampleRef": "L01-U11.s1",
+      "register": "数えられます。",
+      "selection": "NGSL 1.2 見出し順位 1060。語義別の順位は不明。「部屋にある物の種類と数を伝える」課題に使う。",
+      "audio": {
+        "id": "L01-U11-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f638e5aece4b02a71a8f0584901055c4cb62f20862750f0df716f6cf81181557"
+      }
+    },
+    {
+      "id": "L01-U11.room.space",
+      "lemma": "room",
+      "pos": "名詞",
+      "ipa": "/rum/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "room",
+        "rooms"
+      ],
+      "meaning": "部屋。",
+      "pattern": "in the room",
+      "exampleRef": "L01-U11.s2",
+      "register": "ここでは空間の余裕を表す用法と区別します。",
+      "selection": "NGSL 1.2 見出し順位 254。語義別の順位は不明。「部屋にある物の種類と数を伝える」課題に使う。",
+      "audio": {
+        "id": "L01-U11-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "617272c5dc5a1b55eaa24d8330e8fd1dbbbe0d53913b5ebfe3c0ca80f5669ab3"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U11.existential",
+      "form": "There ＋ be ＋ 物 ＋ 場所",
+      "meaning": "場所に何があるかを相手に初めて伝えます。",
+      "conditions": "一脚なら There is a chair. 複数なら There are two chairs. 正確な数を言わない場合は some chairs。場所は in the room として後ろに添えられます。",
+      "contrast": "The chair is in the room. では、すでに話題の椅子の場所を答えます。存在を紹介する文の there を「そこ」と訳す必要はありません。",
+      "exampleRef": "L01-U11.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U11.sound.weakSome",
+      "rule": "there is は there's と縮められます。there are は二語を続けて読み、物と数に耳を向けます。",
+      "contrast": "some が強調されず /səm/ のように短く聞こえる場合もあります。数詞 two を聞いた場合と区別します。",
+      "exampleRef": "L01-U11.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U11.s1",
+      "en": "There is a chair.",
+      "ja": "椅子が一脚あります。",
+      "analysis": "a chair なので is です。",
+      "constructionRefs": [
+        "L01-U11.existential"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "chair",
+          "senseRef": "L01-U11.chair.seat"
+        }
+      ],
+      "audio": {
+        "id": "L01-U11-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "71a1cc8f98fce9bdda1c435922eec8dfd5fd8288de82be44c59646fc9e23d24b"
+      }
+    },
+    {
+      "id": "L01-U11.s2",
+      "en": "There are some chairs in the room.",
+      "ja": "その部屋に椅子が何脚かあります。",
+      "analysis": "some と複数の chairs から正確な数までは分かりません。",
+      "constructionRefs": [
+        "L01-U11.existential"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "some",
+          "senseRef": "L01-U11.some.unspecified"
+        },
+        {
+          "surface": "chairs",
+          "senseRef": "L01-U11.chair.seat"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L01-U11.room.space"
+        }
+      ],
+      "audio": {
+        "id": "L01-U11-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3646e62f6572506346f58b6e47ef2607be3d05594baaf5503572bced09b3ea45"
+      }
+    },
+    {
+      "id": "L01-U11.s3",
+      "en": "There is a fan in the room.",
+      "ja": "その部屋には扇風機が一台あります。",
+      "analysis": "場所は物の後ろです。",
+      "constructionRefs": [
+        "L01-U11.existential"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L01-U11.room.space"
+        }
+      ],
+      "audio": {
+        "id": "L01-U11-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "27bdfa6952b5cd1243dc82a3d25cf87f7e469452fdf3c202f80837be64599342"
+      }
+    },
+    {
+      "id": "L01-U11.s4",
+      "en": "There are three chairs. There is a fan.",
+      "ja": "椅子が三脚、扇風機が一台あります。",
+      "analysis": "there の後で are と is が交代します。",
+      "constructionRefs": [
+        "L01-U11.existential"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "chairs",
+          "senseRef": "L01-U11.chair.seat"
+        },
+        {
+          "surface": "There",
+          "senseRef": "L01-U11.there.existential"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        }
+      ],
+      "audio": {
+        "id": "L01-U11-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b70b05a5f2087444e2a35debb76a3a0a6ddc9a5132f3f09744f18d7287c36360"
+      }
+    },
+    {
+      "id": "L01-U11.s5",
+      "en": "There's a chair in the room.",
+      "ja": "部屋に椅子が一脚あります。",
+      "analysis": "there's を there is に戻して数を確かめます。",
+      "constructionRefs": [
+        "L01-U11.existential"
+      ],
+      "tokens": [
+        {
+          "surface": "There's",
+          "gloss": "〜がある"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "chair",
+          "senseRef": "L01-U11.chair.seat"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L01-U11.room.space"
+        }
+      ],
+      "audio": {
+        "id": "L01-U11-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7373681c0a8bcf218b5af07e7429b40e0521efd994ac16f22e6f0957277212ed"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U11.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "There are some chairs. を聞いて三脚あると記録してよいですか。",
+      "answer": "正確な数は記録できません。",
+      "reason": "some はここでは複数という以上の数を指定しません。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.existential"
+      ]
+    },
+    {
+      "id": "L01-U11.explanation",
+      "stage": "explanation",
+      "prompt": "部屋にある物の種類と数を伝えるときに、何を先に判断しますか。",
+      "answer": "一脚なら There is a chair. 複数なら There are two chairs. 正確な数を言わない場合は some chairs。場所は in the room として後ろに添えられます。",
+      "reason": "The chair is in the room. では、すでに話題の椅子の場所を答えます。存在を紹介する文の there を「そこ」と訳す必要はありません。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading",
+        "L01-U11.goal.listening",
+        "L01-U11.goal.writing",
+        "L01-U11.goal.speaking"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    },
+    {
+      "id": "L01-U11.worked",
+      "stage": "worked",
+      "prompt": "There is a fan in the room.　文を区切り、意味を追います。",
+      "answer": "その部屋には扇風機が一台あります。",
+      "reason": "場所は物の後ろです。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.room.space",
+        "L01-U11.existential"
+      ]
+    },
+    {
+      "id": "L01-U11.completion",
+      "stage": "completion",
+      "prompt": "There ___ two chairs in the room. に入る be の形は？",
+      "answer": "are",
+      "reason": "two chairs は複数です。",
+      "objectiveRefs": [
+        "L01-U11.goal.writing"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential"
+      ]
+    },
+    {
+      "id": "L01-U11.retrieval",
+      "stage": "retrieval",
+      "prompt": "「部屋に椅子が一脚ある」「何脚かある」を英語で書き、there と be を続けて発話します。",
+      "answer": "There is a chair in the room. There are some chairs in the room.",
+      "reason": "a chair なら is、some chairs なら are を使います。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading",
+        "L01-U11.goal.writing",
+        "L01-U11.goal.speaking"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    },
+    {
+      "id": "L01-U11.processing",
+      "stage": "processing",
+      "prompt": "There are two fans in the room. で場所を示すのは there と in the room のどちら？",
+      "answer": "in the room。",
+      "reason": "最初の there は存在を紹介する文の目印です。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.room.space",
+        "L01-U11.existential"
+      ]
+    },
+    {
+      "id": "L01-U11.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「部屋にある物の種類と数を伝える」場面の内容を日本語で復元してください。",
+      "answer": "There are three chairs. There is a fan.　椅子が三脚、扇風機が一台あります。",
+      "reason": "there の後で are と is が交代します。 some が強調されず /səm/ のように短く聞こえる場合もあります。数詞 two を聞いた場合と区別します。",
+      "sentenceRef": "L01-U11.s4",
+      "objectiveRefs": [
+        "L01-U11.goal.listening"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    },
+    {
+      "id": "L01-U11.writing",
+      "stage": "writing",
+      "prompt": "部屋に椅子が二脚、鍵が一本あると報告します。",
+      "answer": "There are two chairs in the room. There is a key.",
+      "reason": "複数に are、単数に is。二文目では共有できる場所を省きました。",
+      "objectiveRefs": [
+        "L01-U11.goal.writing"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential"
+      ]
+    },
+    {
+      "id": "L01-U11.speaking",
+      "stage": "speaking",
+      "prompt": "下見で椅子が何脚かあると伝え、数を聞かれたら三脚だと言い直します。",
+      "answer": "There are some chairs in the room. There are three chairs.",
+      "reason": "正確な数が分かったところで some を three に替えます。",
+      "objectiveRefs": [
+        "L01-U11.goal.speaking"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    },
+    {
+      "id": "L01-U11.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、there と後続の beに注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "There's a chair in the room.　部屋に椅子が一脚あります。",
+      "reason": "there is は there's と縮められます。there are は二語を続けて読み、物と数に耳を向けます。",
+      "sentenceRef": "L01-U11.s5",
+      "objectiveRefs": [
+        "L01-U11.goal.listening",
+        "L01-U11.goal.speaking"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    },
+    {
+      "id": "L01-U11.revisit",
+      "stage": "revisit",
+      "prompt": "部屋に椅子が一脚、棚に鍵が何本かあります。記憶から二文を作り、一文目を縮めて読みます。",
+      "answer": "There's a chair in the room. There are some keys on the shelf.",
+      "reason": "there's は there is。後ろの keys は複数です。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading",
+        "L01-U11.goal.writing",
+        "L01-U11.goal.speaking"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    },
+    {
+      "id": "L01-U11.transfer",
+      "stage": "transfer",
+      "prompt": "イベント会場の在庫票を見ず、部屋に扇風機が一台と椅子が何脚かあることを受付に書いて伝え、続けて読み上げます。",
+      "answer": "There's a fan in the room. There are some chairs.",
+      "reason": "物ごとに単複を判断し、there is の短縮と there are の違いを確認します。",
+      "objectiveRefs": [
+        "L01-U11.goal.reading",
+        "L01-U11.goal.writing",
+        "L01-U11.goal.speaking"
+      ],
+      "targets": [
+        "L01-U11.there.existential",
+        "L01-U11.some.unspecified",
+        "L01-U11.chair.seat",
+        "L01-U11.room.space",
+        "L01-U11.existential",
+        "L01-U11.sound.weakSome"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U11.column",
+      "title": "二つの there は重複か",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "There is a chair there. と言うと、同じ場所を二度指しているのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U11.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "There is a chair there. と言うと、同じ場所を二度指しているのでしょうか。",
+          "answerRefs": [
+            "L01-U11.connection",
+            "L01-U11.mechanism",
+            "L01-U11.evidence",
+            "L01-U11.alternative",
+            "L01-U11.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U11.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U11.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U11.connection",
+          "type": "connection",
+          "body": "There is a chair there.（そこに椅子が一脚ある）では、同じ綴りの語が文の両端にあります。最初の there にも最後の there にも「そこ」という訳を置くと不自然です。片方を入れ替えたり取り除いたりして、二語が何を担当しているか調べます。"
+        },
+        {
+          "id": "L01-U11.mechanism",
+          "type": "mechanism",
+          "body": "最後の there を here（ここ）に替えると There is a chair here.（ここに椅子が一脚ある）になります。初めが依然として「そこ」を意味するなら、一脚の椅子の位置がここであり、同時にそこでもあることになります。しかし、発話者が目の前の椅子について言うのに矛盾はありません。最初の there は存在を紹介する型の先頭にあり、後ろに置いた語が位置を指定すると考えると、交換しても意味が通る理由が分かります。"
+        },
+        {
+          "id": "L01-U11.evidence",
+          "type": "evidence",
+          "body": "British Council の Clause structure and verb patterns は、通常の主語の位置を埋める there に触れています。Adverbials of place の一覧では here と there が場所を表す副詞です。さらに Using 'there is' and 'there are' は、後ろに続く名詞が単数なら is、複数なら are という基本形を示します。最初の there をそのままにしても There are two chairs here.（ここに椅子が二脚ある）と形を変えられるのです。"
+        },
+        {
+          "id": "L01-U11.alternative",
+          "type": "alternative",
+          "body": "もう一つの仮説は、位置を示す最後の語を言わなければ存在文は成立しないというものです。しかし備品の有無だけを問われたら There is a chair.（椅子があります）で答えられます。部屋の指定は話し手と聞き手の共有情報で補える一方、文の先頭を同じように削ると、Is a chair ...? という質問の始まりのように読まれます。"
+        },
+        {
+          "id": "L01-U11.limitations",
+          "type": "limitations",
+          "body": "ただし後ろの物が複数なら、口頭でも常に are しか現れないとまでは言えません。資料は複数の単数名詞を順に列挙するくだけた口調で there's が使われる場合にも触れます。一つの複数名詞句をまとめて出す練習と、一つずつ思い出して列挙する会話は、条件を分けて観察しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U11.claim",
+          "statement": "存在を述べる there と場所を示す副詞 there があり、存在文の単複には基本の対応がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicThere",
+              "locator": "Grammar explanation, Affirmative",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure と Verb patterns、Other patterns",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicPlace",
+              "locator": "Location / Direction / Distance",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "話し言葉の列挙には異なる一致の例もある。語の出現頻度や歴史的な変化は扱わない。",
+          "blockRef": "L01-U11.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicThere",
+        "basicClause",
+        "basicPlace"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}
