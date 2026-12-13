@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U11.reading",
+      "id": "L00-U11.goal.reading",
       "canDo": "文字で識別 — 短い操作指示を音で捉え、目的語を it で受ける",
       "criterion": "指示された箇所を特定し、命令文と代名詞を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U11.listening",
+      "id": "L00-U11.goal.listening",
       "canDo": "音で識別 — 短い操作指示を音で捉え、目的語を it で受ける",
       "criterion": "文字に頼らず対象を選び、子音と次の母音の連結を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U11.writing",
+      "id": "L00-U11.goal.writing",
       "canDo": "書いて伝達 — 短い操作指示を音で捉え、目的語を it で受ける",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U11.speaking",
+      "id": "L00-U11.goal.speaking",
       "canDo": "声で伝達 — 短い操作指示を音で捉え、目的語を it で受ける",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -45,28 +45,28 @@
   "schoolMappings": [
     {
       "itemRef": "activity-001",
-      "objectiveRef": "L00-U11.listening",
+      "objectiveRef": "L00-U11.goal.listening",
       "teachingRef": "L00-U11.explanation",
       "practiceRef": "L00-U11.listening",
       "rationale": "身近な語の聞き取りを「口頭の操作を再現し次の人へ伝える」場面の聴取で確かめる。"
     },
     {
       "itemRef": "primary-001",
-      "objectiveRef": "L00-U11.listening",
+      "objectiveRef": "L00-U11.goal.listening",
       "teachingRef": "L00-U11.explanation",
       "practiceRef": "L00-U11.listening",
       "rationale": "身近な表現の聴取を「口頭の操作を再現し次の人へ伝える」場面の聴取で確かめる。"
     },
     {
       "itemRef": "primary-005",
-      "objectiveRef": "L00-U11.reading",
+      "objectiveRef": "L00-U11.goal.reading",
       "teachingRef": "L00-U11.explanation",
       "practiceRef": "L00-U11.processing",
       "rationale": "音で覚えた表現を読むを「口頭の操作を再現し次の人へ伝える」場面の読み分けで確かめる。"
     },
     {
       "itemRef": "primary-016",
-      "objectiveRef": "L00-U11.listening",
+      "objectiveRef": "L00-U11.goal.listening",
       "teachingRef": "L00-U11.explanation",
       "practiceRef": "L00-U11.listening",
       "rationale": "音のつながりを「口頭の操作を再現し次の人へ伝える」場面の聴取で確かめる。"
@@ -82,7 +82,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U11.reading",
+        "objectiveRef": "L00-U11.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "音で覚えた Send it. と Open it. を読み、後で聞かせる指示の方を指す。",
@@ -91,7 +91,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U11.listening",
+        "objectiveRef": "L00-U11.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "二つの既習操作から選び、it を続けて自然な速さで読む。操作と二語の境界を尋ねる。",
@@ -100,7 +100,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U11.writing",
+        "objectiveRef": "L00-U11.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "話題の文書を開くよう it を使って指示し、次に送るよう書き添える。",
@@ -109,7 +109,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U11.speaking",
+        "objectiveRef": "L00-U11.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "対象を尋ねられたらファイルと答え、次にそれを開くよう二語で言う。",

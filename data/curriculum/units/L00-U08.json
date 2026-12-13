@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U08.reading",
+      "id": "L00-U08.goal.reading",
       "canDo": "文字で識別 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
       "criterion": "指示された箇所を特定し、数詞と複数接尾辞を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U08.listening",
+      "id": "L00-U08.goal.listening",
       "canDo": "音で識別 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
       "criterion": "文字に頼らず対象を選び、複数語尾 /s/ /z/ /ɪz/を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U08.writing",
+      "id": "L00-U08.goal.writing",
       "canDo": "書いて伝達 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U08.speaking",
+      "id": "L00-U08.goal.speaking",
       "canDo": "声で伝達 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -54,7 +54,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U08.reading",
+        "objectiveRef": "L00-U08.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "two bags と a book について総点数と各語尾を判断する。",
@@ -63,7 +63,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U08.listening",
+        "objectiveRef": "L00-U08.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "二冊または二袋を一度だけ英語で読み、品名と語末の音の有声性を尋ねる。",
@@ -72,7 +72,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U08.writing",
+        "objectiveRef": "L00-U08.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "一袋と本二冊を、数を含むひと続きのリストにする。",
@@ -81,7 +81,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U08.speaking",
+        "objectiveRef": "L00-U08.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "本を一冊から二冊に注文変更し、袋についても同じ訂正をする。",

@@ -119,6 +119,10 @@ export function validate(
     prior.add(p.id);
     for (const obj of p.objectives) register(obj.id);
     register(p.exam.id);
+    for (const mapping of p.schoolMappings) {
+      if (p.objectives.some((o) => o.id === mapping.teachingRef || o.id === mapping.practiceRef))
+        error("REF-01", p.id, mapping.itemRef, "指導・練習IDと技能目標IDの衝突");
+    }
     for (const skill of skills) {
       const sections = p.exam.sections.filter((s) => s.skill === skill);
       if (sections.length !== 1) error("ASM-01", p.id, skill, "技能配分");

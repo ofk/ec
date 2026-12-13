@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L04-U11-reading",
+      "id": "L04-U11-goal-reading",
       "skill": "reading",
       "canDo": "失敗が起きた順と再発を防ぐ手順を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L04-U11-listening",
+      "id": "L04-U11-goal-listening",
       "skill": "listening",
       "canDo": "失敗が起きた順と再発を防ぐ手順を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L04-U11-writing",
+      "id": "L04-U11-goal-writing",
       "skill": "writing",
       "canDo": "失敗が起きた順と再発を防ぐ手順が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、時間順と手順の再構成を適切に使う"
     },
     {
-      "id": "L04-U11-speaking",
+      "id": "L04-U11-goal-speaking",
       "skill": "speaking",
       "canDo": "失敗が起きた順と再発を防ぐ手順を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、順序語と区切りを意識して質問にも応じる"
@@ -35,28 +35,28 @@
   "schoolMappings": [
     {
       "itemRef": "junior-002",
-      "objectiveRef": "L04-U11-listening",
+      "objectiveRef": "L04-U11-goal-listening",
       "teachingRef": "L04-U11-explanation",
       "practiceRef": "L04-U11-listening",
       "rationale": "失敗の経緯から手順を書き直す場面で「日常の話の概要を聞く」を音声から識別する。"
     },
     {
       "itemRef": "junior-008",
-      "objectiveRef": "L04-U11-speaking",
+      "objectiveRef": "L04-U11-goal-speaking",
       "teachingRef": "L04-U11-explanation",
       "practiceRef": "L04-U11-speaking",
       "rationale": "失敗の経緯から手順を書き直す場面で「整理して質疑応答」を発話で表し、伝わるかを確かめる。"
     },
     {
       "itemRef": "junior-011",
-      "objectiveRef": "L04-U11-speaking",
+      "objectiveRef": "L04-U11-goal-speaking",
       "teachingRef": "L04-U11-explanation",
       "practiceRef": "L04-U11-speaking",
       "rationale": "失敗の経緯から手順を書き直す場面で「日常のまとまった発表」を発話で表し、伝わるかを確かめる。"
     },
     {
       "itemRef": "junior-014",
-      "objectiveRef": "L04-U11-writing",
+      "objectiveRef": "L04-U11-goal-writing",
       "teachingRef": "L04-U11-explanation",
       "practiceRef": "L04-U11-writing",
       "rationale": "失敗の経緯から手順を書き直す場面で「まとまりのある記述」を英文にして伝える。"
@@ -83,7 +83,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L04-U11-reading",
+        "objectiveRef": "L04-U11-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "I closed the file. Then I saw the warning. I had no copy. 何が問題でどの手順を先に行うべきでしたか。",
@@ -92,7 +92,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L04-U11-listening",
+        "objectiveRef": "L04-U11-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "駅で切符を買わず改札へ行き、駅員に聞いて戻り、切符を買った出来事を四文で聞かせ、概要を問う。",
@@ -101,7 +101,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L04-U11-writing",
+        "objectiveRef": "L04-U11-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "書類を送ってから名前の誤りに気づきました。出来事と反省、次回の手順をまとめてください。",
@@ -110,7 +110,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L04-U11-speaking",
+        "objectiveRef": "L04-U11-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "会計前に列を間違えた体験を時間順に発表し、相手に事情を尋ね返して、次はどうするか答えてください。",

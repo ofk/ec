@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L01-U03.reading",
+      "id": "L01-U03.goal.reading",
       "skill": "reading",
       "canDo": "短い英文から使う人、必要な物と実際に使う物の違いを特定する",
       "criterion": "使う人と必要な物と実際に使う物の違いを文中の手掛かりで説明できる"
     },
     {
-      "id": "L01-U03.listening",
+      "id": "L01-U03.goal.listening",
       "skill": "listening",
       "canDo": "音声から使う人、必要な物と実際に使う物の違いを聞き取る",
       "criterion": "使う人と必要な物と実際に使う物の違いを文字なしで復元できる"
     },
     {
-      "id": "L01-U03.writing",
+      "id": "L01-U03.goal.writing",
       "skill": "writing",
       "canDo": "必要な道具の用途を説明するための英文を書く",
       "criterion": "他動詞の名詞・代名詞目的語を用いて情報を欠かさず伝えられる"
     },
     {
-      "id": "L01-U03.speaking",
+      "id": "L01-U03.goal.speaking",
       "skill": "speaking",
       "canDo": "必要な道具の用途を説明する場面で相手に応じて話す",
       "criterion": "目的語の弱形に注意し、求められた内容を伝え直せる"
@@ -35,14 +35,14 @@
   "schoolMappings": [
     {
       "itemRef": "primary-047",
-      "objectiveRef": "L01-U03.writing",
+      "objectiveRef": "L01-U03.goal.writing",
       "teachingRef": "L01-U03.explanation",
       "practiceRef": "L01-U03.writing",
       "rationale": "必要な道具の用途を説明する活動で「目的語名詞」を扱う。名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。"
     },
     {
       "itemRef": "primary-048",
-      "objectiveRef": "L01-U03.reading",
+      "objectiveRef": "L01-U03.goal.reading",
       "teachingRef": "L01-U03.explanation",
       "practiceRef": "L01-U03.processing",
       "rationale": "必要な道具の用途を説明する活動で「目的語代名詞」を扱う。名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。"
@@ -70,7 +70,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L01-U03.reading",
+        "objectiveRef": "L01-U03.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "I need the key. Jo uses it. 代名詞の指す物と誰が何をするかを答える。",
@@ -79,7 +79,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L01-U03.listening",
+        "objectiveRef": "L01-U03.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "Mia が鍵を必要とし、Tom がそれを使うと二文で聞かせる。",
@@ -88,7 +88,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L01-U03.writing",
+        "objectiveRef": "L01-U03.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "鍵が必要で、ドアに使うと二文で書く。ドアには for the door が使える。",
@@ -97,7 +97,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L01-U03.speaking",
+        "objectiveRef": "L01-U03.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "相手の鍵を借りたい状況で必要な物を言い、なぜか聞かれたら用途に触れる。",

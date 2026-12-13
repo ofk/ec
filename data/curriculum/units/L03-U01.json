@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L03-U01-reading",
+      "id": "L03-U01-goal-reading",
       "skill": "reading",
       "canDo": "部屋そのものとドア・隣接場所の区別を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L03-U01-listening",
+      "id": "L03-U01-goal-listening",
       "skill": "listening",
       "canDo": "部屋そのものとドア・隣接場所の区別を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L03-U01-writing",
+      "id": "L03-U01-goal-writing",
       "skill": "writing",
       "canDo": "部屋そのものとドア・隣接場所の区別が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、後置修飾と主要部を適切に使う"
     },
     {
-      "id": "L03-U01-speaking",
+      "id": "L03-U01-goal-speaking",
       "skill": "speaking",
       "canDo": "部屋そのものとドア・隣接場所の区別を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、複合名詞の強勢を意識して質問にも応じる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-004",
-      "objectiveRef": "L03-U01-reading",
+      "objectiveRef": "L03-U01-goal-reading",
       "teachingRef": "L03-U01-explanation",
       "practiceRef": "L03-U01-processing",
       "rationale": "案内板から該当の部屋を選ぶ場面で「必要情報を読む」を本文の手掛かりで判断する。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L03-U01-reading",
+        "objectiveRef": "L03-U01-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "The door to Room K is red. The room next to Room K is blue. 青いものと赤いものをそれぞれ特定してください。",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L03-U01-listening",
+        "objectiveRef": "L03-U01-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "受付から右へ進み、左にある赤いドアの隣の部屋へ、という指示を英語で伝え、進む向きと目的地を問う。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L03-U01-writing",
+        "objectiveRef": "L03-U01-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "B室の隣の部屋は閉まっているが、B室のドアは開いていると掲示してください。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L03-U01-speaking",
+        "objectiveRef": "L03-U01-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "青いドアのある部屋へ案内し、隣の部屋かと聞かれたら訂正してください。",

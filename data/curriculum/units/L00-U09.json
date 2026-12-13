@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U09.reading",
+      "id": "L00-U09.goal.reading",
       "canDo": "文字で識別 — 名詞句全体をまとめ、動作とその対象を切り分ける",
       "criterion": "指示された箇所を特定し、形容詞を含む名詞句と動詞句を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U09.listening",
+      "id": "L00-U09.goal.listening",
       "canDo": "音で識別 — 名詞句全体をまとめ、動作とその対象を切り分ける",
       "criterion": "文字に頼らず対象を選び、句のまとまりと切れ目を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U09.writing",
+      "id": "L00-U09.goal.writing",
       "canDo": "書いて伝達 — 名詞句全体をまとめ、動作とその対象を切り分ける",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U09.speaking",
+      "id": "L00-U09.goal.speaking",
       "canDo": "声で伝達 — 名詞句全体をまとめ、動作とその対象を切り分ける",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -46,7 +46,7 @@
   "schoolMappings": [
     {
       "itemRef": "primary-019",
-      "objectiveRef": "L00-U09.speaking",
+      "objectiveRef": "L00-U09.goal.speaking",
       "teachingRef": "L00-U09.explanation",
       "practiceRef": "L00-U09.speaking",
       "rationale": "区切りを「変更対象と操作を分けて読む」場面の発声で確かめる。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U09.reading",
+        "objectiveRef": "L00-U09.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "the new file と We plan. で物を指すまとまりと文を分ける。",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U09.listening",
+        "objectiveRef": "L00-U09.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "新しいファイルと新しい本の一方を含むリストを読み、対象と区切りを尋ねる。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U09.writing",
+        "objectiveRef": "L00-U09.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "例の新しいファイルを表す三語を一まとまりで書く。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U09.speaking",
+        "objectiveRef": "L00-U09.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "既に話題になった新しい本とファイルを、別々のまとまりとして伝える。",

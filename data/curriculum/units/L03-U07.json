@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L03-U07-reading",
+      "id": "L03-U07-goal-reading",
       "skill": "reading",
       "canDo": "受け手と利益を受ける人の区別を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L03-U07-listening",
+      "id": "L03-U07-goal-listening",
       "skill": "listening",
       "canDo": "受け手と利益を受ける人の区別を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L03-U07-writing",
+      "id": "L03-U07-goal-writing",
       "skill": "writing",
       "canDo": "受け手と利益を受ける人の区別が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、二重目的語と to・forを適切に使う"
     },
     {
-      "id": "L03-U07-speaking",
+      "id": "L03-U07-goal-speaking",
       "skill": "speaking",
       "canDo": "受け手と利益を受ける人の区別を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、前置詞の弱形を意識して質問にも応じる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-042",
-      "objectiveRef": "L03-U07-writing",
+      "objectiveRef": "L03-U07-goal-writing",
       "teachingRef": "L03-U07-explanation",
       "practiceRef": "L03-U07-writing",
       "rationale": "代理購入と受け渡しを頼む場面で「二重目的語と代名詞」を英文にして伝える。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L03-U07-reading",
+        "objectiveRef": "L03-U07-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "I bought a ticket for Ken, but I sent it to Emi. 誰のための券で誰に送ったのですか。",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L03-U07-listening",
+        "objectiveRef": "L03-U07-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "祖父に贈り物を買い妹に届けたと英語で伝え、購入の相手と宛先を問う。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L03-U07-writing",
+        "objectiveRef": "L03-U07-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "ペンを二本示された。私に一本買ってと頼み、住所をジョンに教えてと続けてください。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L03-U07-speaking",
+        "objectiveRef": "L03-U07-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "切符を指して自分に一枚買ってほしいと頼み、届け先を聞かれたら友人を指定してください。",

@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L03-U04-reading",
+      "id": "L03-U04-goal-reading",
       "skill": "reading",
       "canDo": "二つ一組と集合全体の区別を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L03-U04-listening",
+      "id": "L03-U04-goal-listening",
       "skill": "listening",
       "canDo": "二つ一組と集合全体の区別を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L03-U04-writing",
+      "id": "L03-U04-goal-writing",
       "skill": "writing",
       "canDo": "二つ一組と集合全体の区別が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、数量代名詞と of 句を適切に使う"
     },
     {
-      "id": "L03-U04-speaking",
+      "id": "L03-U04-goal-speaking",
       "skill": "speaking",
       "canDo": "二つ一組と集合全体の区別を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、of の短縮と連結を意識して質問にも応じる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-056",
-      "objectiveRef": "L03-U04-speaking",
+      "objectiveRef": "L03-U04-goal-speaking",
       "teachingRef": "L03-U04-explanation",
       "practiceRef": "L03-U04-speaking",
       "rationale": "在庫から対象を絞る場面で「数量代名詞」を発話で表し、伝わるかを確かめる。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L03-U04-reading",
+        "objectiveRef": "L03-U04-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "Both of the red cups are clean. All five blue cups are wet. 赤いカップの数と青のうちぬれている数は？",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L03-U04-listening",
+        "objectiveRef": "L03-U04-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "赤い二つの箱と白い三つの箱から、赤は両方、白は全部使えると告げ、色ごとに数を聞く。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L03-U04-writing",
+        "objectiveRef": "L03-U04-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "鍵は二つとも机の上、カードは六枚全部かばんの中だと一文ずつ書いてください。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L03-U04-speaking",
+        "objectiveRef": "L03-U04-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "予備二台のどちらを借りるかに両方と答え、棚の別の三台についても全部必要と伝えてください。",

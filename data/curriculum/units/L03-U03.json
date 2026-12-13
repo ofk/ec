@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L03-U03-reading",
+      "id": "L03-U03-goal-reading",
       "skill": "reading",
       "canDo": "初回の作業・やり直し・作業者の区別を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L03-U03-listening",
+      "id": "L03-U03-goal-listening",
       "skill": "listening",
       "canDo": "初回の作業・やり直し・作業者の区別を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L03-U03-writing",
+      "id": "L03-U03-goal-writing",
       "skill": "writing",
       "canDo": "初回の作業・やり直し・作業者の区別が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、接辞による品詞と意味の変化を適切に使う"
     },
     {
-      "id": "L03-U03-speaking",
+      "id": "L03-U03-goal-speaking",
       "skill": "speaking",
       "canDo": "初回の作業・やり直し・作業者の区別を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、接頭辞と語幹の強勢を意識して質問にも応じる"
@@ -54,7 +54,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L03-U03-reading",
+        "objectiveRef": "L03-U03-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "A writer will reread the last page and rewrite the title. 誰が何を読み直し何を書き直すのですか。",
@@ -63,7 +63,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L03-U03-listening",
+        "objectiveRef": "L03-U03-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "書き手が手紙を書き直し、読み手がそれをもう一度読むと伝え、役割と順序を問う。",
@@ -72,7 +72,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L03-U03-writing",
+        "objectiveRef": "L03-U03-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "私は読み手に一行目を読み直し、書き手に最終行を書き直してほしい。二人への依頼を書いてください。",
@@ -81,7 +81,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L03-U03-speaking",
+        "objectiveRef": "L03-U03-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "担当編集者に表題の書き直しを頼み、読み直すだけでよいかという質問に答えてください。",

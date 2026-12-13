@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L04-U10-reading",
+      "id": "L04-U10-goal-reading",
       "skill": "reading",
       "canDo": "直接引用における発言者と人称の対応を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L04-U10-listening",
+      "id": "L04-U10-goal-listening",
       "skill": "listening",
       "canDo": "直接引用における発言者と人称の対応を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L04-U10-writing",
+      "id": "L04-U10-goal-writing",
       "skill": "writing",
       "canDo": "直接引用における発言者と人称の対応が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、発言の引用と照応を適切に使う"
     },
     {
-      "id": "L04-U10-speaking",
+      "id": "L04-U10-goal-speaking",
       "skill": "speaking",
       "canDo": "直接引用における発言者と人称の対応を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、引用境界の音調を意識して質問にも応じる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-022",
-      "objectiveRef": "L04-U10-writing",
+      "objectiveRef": "L04-U10-goal-writing",
       "teachingRef": "L04-U10-explanation",
       "practiceRef": "L04-U10-writing",
       "rationale": "誰の発言かを保って伝える場面で「引用符」を英文にして伝える。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L04-U10-reading",
+        "objectiveRef": "L04-U10-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "I need a map, said Jo. I have one, replied Mina. 原文には引用符が欠けています。各発言者と one の指す物を特定してください。",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L04-U10-listening",
+        "objectiveRef": "L04-U10-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "別々の二人の短い発言を発言者付きで読み、誰の I かと it の指示対象を問う。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L04-U10-writing",
+        "objectiveRef": "L04-U10-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "ジョンが英語で「この鍵は私のです」、メイが「それを使っていい？」と答えた。英語の引用符を使って記録してください。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L04-U10-speaking",
+        "objectiveRef": "L04-U10-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "友人二人の短い問答を発言者が分かるように再現し、誰の持ち物かを聞かれたら答えてください。",

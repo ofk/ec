@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L01-U04.reading",
+      "id": "L01-U04.goal.reading",
       "skill": "reading",
       "canDo": "短い英文から受取手、物と引渡し方法を特定する",
       "criterion": "受取手と物と引渡し方法を文中の手掛かりで説明できる"
     },
     {
-      "id": "L01-U04.listening",
+      "id": "L01-U04.goal.listening",
       "skill": "listening",
       "canDo": "音声から受取手、物と引渡し方法を聞き取る",
       "criterion": "受取手と物と引渡し方法を文字なしで復元できる"
     },
     {
-      "id": "L01-U04.writing",
+      "id": "L01-U04.goal.writing",
       "skill": "writing",
       "canDo": "新人に渡す物と見せる物を区別するための英文を書く",
       "criterion": "受取手と渡す物を用いて情報を欠かさず伝えられる"
     },
     {
-      "id": "L01-U04.speaking",
+      "id": "L01-U04.goal.speaking",
       "skill": "speaking",
       "canDo": "新人に渡す物と見せる物を区別する場面で相手に応じて話す",
       "criterion": "新情報の強勢に注意し、求められた内容を伝え直せる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-041",
-      "objectiveRef": "L01-U04.writing",
+      "objectiveRef": "L01-U04.goal.writing",
       "teachingRef": "L01-U04.explanation",
       "practiceRef": "L01-U04.writing",
       "rationale": "新人に渡す物と見せる物を区別する活動で「二重目的語と名詞」を扱う。give・show・send のいずれも受取手と物を動詞の直後にこの順で置く。カードと鍵を使い、訂正箇所に強勢を置く。"
@@ -63,7 +63,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L01-U04.reading",
+        "objectiveRef": "L01-U04.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "I send Ken a card. I show Emi the key. 二人が受けるものと方法を説明する。",
@@ -72,7 +72,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L01-U04.listening",
+        "objectiveRef": "L01-U04.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "Kai にカードを渡し Rio に同じカードを見せると伝える。",
@@ -81,7 +81,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L01-U04.writing",
+        "objectiveRef": "L01-U04.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "私が Jun に鍵を渡し Lea にカードを送る手順を書く。",
@@ -90,7 +90,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L01-U04.speaking",
+        "objectiveRef": "L01-U04.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "受付担当として Sam にカードを見せることを伝え、次にそれを渡すと伝える。",

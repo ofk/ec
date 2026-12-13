@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U02.reading",
+      "id": "L00-U02.goal.reading",
       "canDo": "文字で識別 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
       "criterion": "指示された箇所を特定し、名詞一語のラベルと字名を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U02.listening",
+      "id": "L00-U02.goal.listening",
       "canDo": "音で識別 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
       "criterion": "文字に頼らず対象を選び、字名と短母音 /ɛ/ /ɪ/を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U02.writing",
+      "id": "L00-U02.goal.writing",
       "canDo": "書いて伝達 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U02.speaking",
+      "id": "L00-U02.goal.speaking",
       "canDo": "声で伝達 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -45,35 +45,35 @@
   "schoolMappings": [
     {
       "itemRef": "activity-003",
-      "objectiveRef": "L00-U02.listening",
+      "objectiveRef": "L00-U02.goal.listening",
       "teachingRef": "L00-U02.explanation",
       "practiceRef": "L00-U02.listening",
       "rationale": "文字名から識別を「文具のラベルを聞いて大小の活字体で転記する」場面の聴取で確かめる。"
     },
     {
       "itemRef": "primary-004",
-      "objectiveRef": "L00-U02.reading",
+      "objectiveRef": "L00-U02.goal.reading",
       "teachingRef": "L00-U02.explanation",
       "practiceRef": "L00-U02.processing",
       "rationale": "活字体の読みを「文具のラベルを聞いて大小の活字体で転記する」場面の読み分けで確かめる。"
     },
     {
       "itemRef": "primary-012",
-      "objectiveRef": "L00-U02.writing",
+      "objectiveRef": "L00-U02.goal.writing",
       "teachingRef": "L00-U02.explanation",
       "practiceRef": "L00-U02.writing",
       "rationale": "大文字小文字を書くを「文具のラベルを聞いて大小の活字体で転記する」場面の筆記で確かめる。"
     },
     {
       "itemRef": "primary-015",
-      "objectiveRef": "L00-U02.speaking",
+      "objectiveRef": "L00-U02.goal.speaking",
       "teachingRef": "L00-U02.explanation",
       "practiceRef": "L00-U02.speaking",
       "rationale": "発音を「文具のラベルを聞いて大小の活字体で転記する」場面の発声で確かめる。"
     },
     {
       "itemRef": "primary-020",
-      "objectiveRef": "L00-U02.reading",
+      "objectiveRef": "L00-U02.goal.reading",
       "teachingRef": "L00-U02.explanation",
       "practiceRef": "L00-U02.processing",
       "rationale": "大小の活字体を「文具のラベルを聞いて大小の活字体で転記する」場面の読み分けで確かめる。"
@@ -89,7 +89,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U02.reading",
+        "objectiveRef": "L00-U02.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "PIN の大小を書き分け、中央の字名と語中の音を説明する。",
@@ -98,7 +98,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U02.listening",
+        "objectiveRef": "L00-U02.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "文具の二語を区別する発音で一語を読み、次に中央の文字の名称を一度言う。語と字を選ばせる。",
@@ -107,7 +107,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U02.writing",
+        "objectiveRef": "L00-U02.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "「ペン」の棚札に大文字、次の行に小文字で同じ語を書く。",
@@ -116,7 +116,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U02.speaking",
+        "objectiveRef": "L00-U02.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "留め針のラベルを一語で読み、聞き返されたら中央の文字名を伝える。",

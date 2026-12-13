@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L04-U04-reading",
+      "id": "L04-U04-goal-reading",
       "skill": "reading",
       "canDo": "質問内容の語順、伝達先と確信の区別を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L04-U04-listening",
+      "id": "L04-U04-goal-listening",
       "skill": "listening",
       "canDo": "質問内容の語順、伝達先と確信の区別を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L04-U04-writing",
+      "id": "L04-U04-goal-writing",
       "skill": "writing",
       "canDo": "質問内容の語順、伝達先と確信の区別が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、伝達と間接疑問と形容詞の that 節を適切に使う"
     },
     {
-      "id": "L04-U04-speaking",
+      "id": "L04-U04-goal-speaking",
       "skill": "speaking",
       "canDo": "質問内容の語順、伝達先と確信の区別を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、埋込み節の平叙語順と音調を意識して質問にも応じる"
@@ -35,35 +35,35 @@
   "schoolMappings": [
     {
       "itemRef": "junior-039",
-      "objectiveRef": "L04-U04-reading",
+      "objectiveRef": "L04-U04-goal-reading",
       "teachingRef": "L04-U04-explanation",
       "practiceRef": "L04-U04-processing",
       "rationale": "問い合わせ内容と確定事項を引き継ぐ場面で「目的語that節」を本文の手掛かりで判断する。"
     },
     {
       "itemRef": "junior-040",
-      "objectiveRef": "L04-U04-speaking",
+      "objectiveRef": "L04-U04-goal-speaking",
       "teachingRef": "L04-U04-explanation",
       "practiceRef": "L04-U04-speaking",
       "rationale": "問い合わせ内容と確定事項を引き継ぐ場面で「目的語間接疑問」を発話で表し、伝わるかを確かめる。"
     },
     {
       "itemRef": "junior-044",
-      "objectiveRef": "L04-U04-writing",
+      "objectiveRef": "L04-U04-goal-writing",
       "teachingRef": "L04-U04-explanation",
       "practiceRef": "L04-U04-writing",
       "rationale": "問い合わせ内容と確定事項を引き継ぐ場面で「二重目的語とthat節」を英文にして伝える。"
     },
     {
       "itemRef": "junior-045",
-      "objectiveRef": "L04-U04-writing",
+      "objectiveRef": "L04-U04-goal-writing",
       "teachingRef": "L04-U04-explanation",
       "practiceRef": "L04-U04-writing",
       "rationale": "問い合わせ内容と確定事項を引き継ぐ場面で「二重目的語と間接疑問」を英文にして伝える。"
     },
     {
       "itemRef": "junior-052",
-      "objectiveRef": "L04-U04-writing",
+      "objectiveRef": "L04-U04-goal-writing",
       "teachingRef": "L04-U04-explanation",
       "practiceRef": "L04-U04-writing",
       "rationale": "問い合わせ内容と確定事項を引き継ぐ場面で「be形容詞とthat節」を英文にして伝える。"
@@ -90,7 +90,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L04-U04-reading",
+        "objectiveRef": "L04-U04-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "I know that Pat is here. Jo asked me where Pat works. 確定情報と質問された内容、質問を受けた人を答えてください。",
@@ -99,7 +99,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L04-U04-listening",
+        "objectiveRef": "L04-U04-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "受付係が客に開館時刻を伝えたが、閉館時刻を担当者に尋ねたと伝え、誰に何をしたかを問う。",
@@ -108,7 +108,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L04-U04-writing",
+        "objectiveRef": "L04-U04-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "私は店が開いていると確信している。友人にそのことを告げた。友人は私にいつ閉まるか聞いた。これを英文で。",
@@ -117,7 +117,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L04-U04-speaking",
+        "objectiveRef": "L04-U04-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "駅がどこか知っていると伝え、相手にいつ出発するか尋ね、同行者に返答の内容を伝えてください。",

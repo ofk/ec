@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U07.reading",
+      "id": "L00-U07.goal.reading",
       "canDo": "文字で識別 — 人名と動詞の順序から行為者と相手を区別する",
       "criterion": "指示された箇所を特定し、主語と目的語の位置を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U07.listening",
+      "id": "L00-U07.goal.listening",
       "canDo": "音で識別 — 人名と動詞の順序から行為者と相手を区別する",
       "criterion": "文字に頼らず対象を選び、対照を置いた人名の強勢を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U07.writing",
+      "id": "L00-U07.goal.writing",
       "canDo": "書いて伝達 — 人名と動詞の順序から行為者と相手を区別する",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U07.speaking",
+      "id": "L00-U07.goal.speaking",
       "canDo": "声で伝達 — 人名と動詞の順序から行為者と相手を区別する",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -46,14 +46,14 @@
   "schoolMappings": [
     {
       "itemRef": "primary-013",
-      "objectiveRef": "L00-U07.writing",
+      "objectiveRef": "L00-U07.goal.writing",
       "teachingRef": "L00-U07.explanation",
       "practiceRef": "L00-U07.writing",
       "rationale": "語順を守る書写を「担当者と連絡先を交換して伝票を直す」場面の筆記で確かめる。"
     },
     {
       "itemRef": "primary-025",
-      "objectiveRef": "L00-U07.reading",
+      "objectiveRef": "L00-U07.goal.reading",
       "teachingRef": "L00-U07.explanation",
       "practiceRef": "L00-U07.processing",
       "rationale": "日英の語順を「担当者と連絡先を交換して伝票を直す」場面の読み分けで確かめる。"
@@ -69,7 +69,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U07.reading",
+        "objectiveRef": "L00-U07.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "May and Ben help Jo. と日本語の対応する語順の違いを説明する。",
@@ -78,7 +78,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U07.listening",
+        "objectiveRef": "L00-U07.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "三人の人名を提示し、二人が残る一人に電話する短文を読み、発信者を尋ねる。",
@@ -87,7 +87,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U07.writing",
+        "objectiveRef": "L00-U07.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "聞き慣れた型を使った They call Sue. を順序を保って写し、相手だけを Tim に変えてもう一度書く。",
@@ -96,7 +96,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U07.speaking",
+        "objectiveRef": "L00-U07.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "二人組を they で受け、助ける相手を Lou と伝えた後、相手を訂正する。",

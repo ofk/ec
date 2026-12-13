@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L01-U01.reading",
+      "id": "L01-U01.goal.reading",
       "skill": "reading",
       "canDo": "短い英文から装置の種類、起動と停止の違いを特定する",
       "criterion": "装置の種類と起動と停止の違いを文中の手掛かりで説明できる"
     },
     {
-      "id": "L01-U01.listening",
+      "id": "L01-U01.goal.listening",
       "skill": "listening",
       "canDo": "音声から装置の種類、起動と停止の違いを聞き取る",
       "criterion": "装置の種類と起動と停止の違いを文字なしで復元できる"
     },
     {
-      "id": "L01-U01.writing",
+      "id": "L01-U01.goal.writing",
       "skill": "writing",
       "canDo": "装置の起動と停止を実況するための英文を書く",
       "criterion": "主語と自動詞の一致を用いて情報を欠かさず伝えられる"
     },
     {
-      "id": "L01-U01.speaking",
+      "id": "L01-U01.goal.speaking",
       "skill": "speaking",
       "canDo": "装置の起動と停止を実況する場面で相手に応じて話す",
       "criterion": "語頭の子音連続に注意し、求められた内容を伝え直せる"
@@ -35,21 +35,21 @@
   "schoolMappings": [
     {
       "itemRef": "primary-026",
-      "objectiveRef": "L01-U01.writing",
+      "objectiveRef": "L01-U01.goal.writing",
       "teachingRef": "L01-U01.explanation",
       "practiceRef": "L01-U01.writing",
       "rationale": "装置の起動と停止を実況する活動で「単文」を扱う。一台と複数台を変え、現在形の肯定単文と st の音を扱う。"
     },
     {
       "itemRef": "primary-027",
-      "objectiveRef": "L01-U01.writing",
+      "objectiveRef": "L01-U01.goal.writing",
       "teachingRef": "L01-U01.explanation",
       "practiceRef": "L01-U01.writing",
       "rationale": "装置の起動と停止を実況する活動で「肯定平叙」を扱う。一台と複数台を変え、現在形の肯定単文と st の音を扱う。"
     },
     {
       "itemRef": "primary-043",
-      "objectiveRef": "L01-U01.reading",
+      "objectiveRef": "L01-U01.goal.reading",
       "teachingRef": "L01-U01.explanation",
       "practiceRef": "L01-U01.processing",
       "rationale": "装置の起動と停止を実況する活動で「SV」を扱う。一台と複数台を変え、現在形の肯定単文と st の音を扱う。"
@@ -77,7 +77,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L01-U01.reading",
+        "objectiveRef": "L01-U01.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "The motor starts. The fans stop. 二行の記録を装置ごとに説明する。",
@@ -86,7 +86,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L01-U01.listening",
+        "objectiveRef": "L01-U01.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "扇風機一台が止まり複数のモーターが動き出す様子を英語の短文二つで聞かせる。",
@@ -95,7 +95,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L01-U01.writing",
+        "objectiveRef": "L01-U01.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "試運転で扇風機が二台とも停止する様子を一文で報告する。",
@@ -104,7 +104,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L01-U01.speaking",
+        "objectiveRef": "L01-U01.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "モーター一台の起動を実況し、次に二台の場合を言う。",

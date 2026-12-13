@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L04-U09-reading",
+      "id": "L04-U09-goal-reading",
       "skill": "reading",
       "canDo": "開始時点・継続期間・比較対象を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L04-U09-listening",
+      "id": "L04-U09-goal-listening",
       "skill": "listening",
       "canDo": "開始時点・継続期間・比較対象を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L04-U09-writing",
+      "id": "L04-U09-goal-writing",
       "skill": "writing",
       "canDo": "開始時点・継続期間・比較対象が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、現在完了進行と期間比較を適切に使う"
     },
     {
-      "id": "L04-U09-speaking",
+      "id": "L04-U09-goal-speaking",
       "skill": "speaking",
       "canDo": "開始時点・継続期間・比較対象を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、have been の連続を意識して質問にも応じる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-070",
-      "objectiveRef": "L04-U09-writing",
+      "objectiveRef": "L04-U09-goal-writing",
       "teachingRef": "L04-U09-explanation",
       "practiceRef": "L04-U09-writing",
       "rationale": "待ち時間と継続中の作業を比較する場面で「現在完了進行」を英文にして伝える。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L04-U09-reading",
+        "objectiveRef": "L04-U09-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "I have been waiting since noon. Ken has been waiting for twenty minutes. It is one now. 長く待っているのは誰で何分差ですか。",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L04-U09-listening",
+        "objectiveRef": "L04-U09-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "二人の作業開始時刻を現在完了進行形で伝え、現在時刻を添え、どちらが長く続けたか問う。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L04-U09-writing",
+        "objectiveRef": "L04-U09-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "午前九時からずっと働いており、今は正午で、サムより一時間長いという連絡を書いてください。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L04-U09-speaking",
+        "objectiveRef": "L04-U09-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "待ち始めてからの長さを相手に尋ね、自分の開始時刻を答えたうえで二人を比較してください。",

@@ -29,6 +29,15 @@ test("pilot is preview only", () => {
   expect(codes(l, true)).toContain("COL-02");
   expect(codes(l, true)).toContain("QA-01");
 });
+test("plan references may not reuse goal IDs for exercise IDs", () => {
+  const copy = structuredClone(p);
+  copy.schoolMappings[0].practiceRef = copy.objectives[0].id;
+  expect(
+    validate([copy], [], licenses, sources, "personal", false, () => undefined).some(
+      (i) => i.code === "REF-01",
+    ),
+  ).toBe(true);
+});
 test("deliberate mutations block the pilot", () => {
   const cases: [string, (v: typeof l) => void][] = [
     ["VOC-01", (v) => v.words.pop()],

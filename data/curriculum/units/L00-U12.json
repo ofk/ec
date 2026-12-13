@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U12.reading",
+      "id": "L00-U12.goal.reading",
       "canDo": "文字で識別 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
       "criterion": "指示された箇所を特定し、確認の指示と対象リストを手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U12.listening",
+      "id": "L00-U12.goal.listening",
       "canDo": "音で識別 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
       "criterion": "文字に頼らず対象を選び、区切りごとの核強勢を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U12.writing",
+      "id": "L00-U12.goal.writing",
       "canDo": "書いて伝達 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U12.speaking",
+      "id": "L00-U12.goal.speaking",
       "canDo": "声で伝達 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -53,7 +53,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U12.reading",
+        "objectiveRef": "L00-U12.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "Check the list. Send the file. の最初の対象と次の操作を順に報告する。",
@@ -62,7 +62,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U12.listening",
+        "objectiveRef": "L00-U12.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "開く、送る、確認するから異なる二動作を選び対象を伴って発音。順序と対象を尋ねる。",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U12.writing",
+        "objectiveRef": "L00-U12.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "リストを開いてからそれを確認するという内容を二文で記す。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U12.speaking",
+        "objectiveRef": "L00-U12.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "紙のリストを確認し、次にファイルを送るよう頼む。相手が順序を逆に確認したら直す。",

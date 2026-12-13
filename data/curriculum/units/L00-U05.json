@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U05.reading",
+      "id": "L00-U05.goal.reading",
       "canDo": "文字で識別 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
       "criterion": "指示された箇所を特定し、二つの物を and で列挙を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U05.listening",
+      "id": "L00-U05.goal.listening",
       "canDo": "音で識別 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
       "criterion": "文字に頼らず対象を選び、二音節語の強勢と弱母音を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U05.writing",
+      "id": "L00-U05.goal.writing",
       "canDo": "書いて伝達 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U05.speaking",
+      "id": "L00-U05.goal.speaking",
       "canDo": "声で伝達 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -46,14 +46,14 @@
   "schoolMappings": [
     {
       "itemRef": "activity-012",
-      "objectiveRef": "L00-U05.speaking",
+      "objectiveRef": "L00-U05.goal.speaking",
       "teachingRef": "L00-U05.explanation",
       "practiceRef": "L00-U05.speaking",
       "rationale": "日本語とリズムを比較を「持参する文具を二つ伝える」場面の発声で確かめる。"
     },
     {
       "itemRef": "primary-017",
-      "objectiveRef": "L00-U05.speaking",
+      "objectiveRef": "L00-U05.goal.speaking",
       "teachingRef": "L00-U05.explanation",
       "practiceRef": "L00-U05.speaking",
       "rationale": "強勢を「持参する文具を二つ伝える」場面の発声で確かめる。"
@@ -69,7 +69,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U05.reading",
+        "objectiveRef": "L00-U05.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "pencil and paper の二つの名詞を音節に分け、強い箇所に印を付ける。",
@@ -78,7 +78,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U05.listening",
+        "objectiveRef": "L00-U05.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "紙と鉛筆を英語で一回ずつ順不同に列挙。先に聞こえた物と各語の強勢位置を尋ねる。",
@@ -87,7 +87,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U05.writing",
+        "objectiveRef": "L00-U05.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "参加者への持ち物メモに紙を先、鉛筆を後にして三語を記す。",
@@ -96,7 +96,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U05.speaking",
+        "objectiveRef": "L00-U05.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "二つの品を英語で告げ、日本語でペンシルと言う時とのリズムの違いを指摘する。",

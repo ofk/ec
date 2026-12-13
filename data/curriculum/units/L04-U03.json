@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L04-U03-reading",
+      "id": "L04-U03-goal-reading",
       "skill": "reading",
       "canDo": "関係節が選び出す対象と節内での役割を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L04-U03-listening",
+      "id": "L04-U03-goal-listening",
       "skill": "listening",
       "canDo": "関係節が選び出す対象と節内での役割を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L04-U03-writing",
+      "id": "L04-U03-goal-writing",
       "skill": "writing",
       "canDo": "関係節が選び出す対象と節内での役割が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、制限関係節の主格と目的格を適切に使う"
     },
     {
-      "id": "L04-U03-speaking",
+      "id": "L04-U03-goal-speaking",
       "skill": "speaking",
       "canDo": "関係節が選び出す対象と節内での役割を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、限定のまとまりを意識して質問にも応じる"
@@ -35,35 +35,35 @@
   "schoolMappings": [
     {
       "itemRef": "junior-057",
-      "objectiveRef": "L04-U03-reading",
+      "objectiveRef": "L04-U03-goal-reading",
       "teachingRef": "L04-U03-explanation",
       "practiceRef": "L04-U03-processing",
       "rationale": "候補から人と物を一意に選ぶ場面で「制限主格that」を本文の手掛かりで判断する。"
     },
     {
       "itemRef": "junior-058",
-      "objectiveRef": "L04-U03-reading",
+      "objectiveRef": "L04-U03-goal-reading",
       "teachingRef": "L04-U03-explanation",
       "practiceRef": "L04-U03-processing",
       "rationale": "候補から人と物を一意に選ぶ場面で「制限主格which」を本文の手掛かりで判断する。"
     },
     {
       "itemRef": "junior-059",
-      "objectiveRef": "L04-U03-reading",
+      "objectiveRef": "L04-U03-goal-reading",
       "teachingRef": "L04-U03-explanation",
       "practiceRef": "L04-U03-processing",
       "rationale": "候補から人と物を一意に選ぶ場面で「制限主格who」を本文の手掛かりで判断する。"
     },
     {
       "itemRef": "junior-060",
-      "objectiveRef": "L04-U03-writing",
+      "objectiveRef": "L04-U03-goal-writing",
       "teachingRef": "L04-U03-explanation",
       "practiceRef": "L04-U03-writing",
       "rationale": "候補から人と物を一意に選ぶ場面で「制限目的格that」を英文にして伝える。"
     },
     {
       "itemRef": "junior-061",
-      "objectiveRef": "L04-U03-writing",
+      "objectiveRef": "L04-U03-goal-writing",
       "teachingRef": "L04-U03-explanation",
       "practiceRef": "L04-U03-writing",
       "rationale": "候補から人と物を一意に選ぶ場面で「制限目的格which」を英文にして伝える。"
@@ -90,7 +90,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L04-U03-reading",
+        "objectiveRef": "L04-U03-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "The girl who found the keys called the man that I met. 誰が鍵を見つけ、私が会ったのは誰ですか。",
@@ -99,7 +99,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L04-U03-listening",
+        "objectiveRef": "L04-U03-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "手紙を届けた人と私が届けた手紙をそれぞれ制限関係節で説明し、主語の違いを問う。",
@@ -108,7 +108,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L04-U03-writing",
+        "objectiveRef": "L04-U03-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "青い光を出す箱と君が見つけた箱を、どちらも which を使って区別してください。",
@@ -117,7 +117,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L04-U03-speaking",
+        "objectiveRef": "L04-U03-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "出口を知る係員と、あなたが探している地図を関係節で説明し、どちらの地図かとの質問に応じてください。",

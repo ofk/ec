@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L03-U08-reading",
+      "id": "L03-U08-goal-reading",
       "skill": "reading",
       "canDo": "済んだ作業と現在残っている作業を、初見の英文から読み取る",
       "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
     },
     {
-      "id": "L03-U08-listening",
+      "id": "L03-U08-goal-listening",
       "skill": "listening",
       "canDo": "済んだ作業と現在残っている作業を、文字を見ずに聞き取る",
       "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
     },
     {
-      "id": "L03-U08-writing",
+      "id": "L03-U08-goal-writing",
       "skill": "writing",
       "canDo": "済んだ作業と現在残っている作業が伝わる短い英文を書く",
       "criterion": "必要な情報を落とさず、完了と現在の関連を適切に使う"
     },
     {
-      "id": "L03-U08-speaking",
+      "id": "L03-U08-goal-speaking",
       "skill": "speaking",
       "canDo": "済んだ作業と現在残っている作業を音声で伝え、相手と確認する",
       "criterion": "聞き手が対象を特定できるように話し、have の短縮を意識して質問にも応じる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "junior-069",
-      "objectiveRef": "L03-U08-writing",
+      "objectiveRef": "L03-U08-goal-writing",
       "teachingRef": "L03-U08-explanation",
       "practiceRef": "L03-U08-writing",
       "rationale": "作業が済んだか報告する場面で「現在完了」を英文にして伝える。"
@@ -62,7 +62,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L03-U08-reading",
+        "objectiveRef": "L03-U08-goal-reading",
         "count": 5,
         "points": 5,
         "anchor": "We have already finished the map. We have not finished the report yet. 今見せられる物と残る作業は？",
@@ -71,7 +71,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L03-U08-listening",
+        "objectiveRef": "L03-U08-goal-listening",
         "count": 5,
         "points": 5,
         "anchor": "ある二つの品目について既に終わった検査とまだの検査を短縮形を含めて読み、どちらが出荷可能か問う。",
@@ -80,7 +80,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L03-U08-writing",
+        "objectiveRef": "L03-U08-goal-writing",
         "count": 5,
         "points": 5,
         "anchor": "箱詰めはもう済んだが、伝票はまだ書き終えていないことを現在完了で報告してください。",
@@ -89,7 +89,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L03-U08-speaking",
+        "objectiveRef": "L03-U08-goal-speaking",
         "count": 5,
         "points": 5,
         "anchor": "相手に清掃が終わったか聞き、逆に自分の担当を問われたら既に済んだと答えてください。",

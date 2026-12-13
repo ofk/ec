@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L01-U05.reading",
+      "id": "L01-U05.goal.reading",
       "skill": "reading",
       "canDo": "短い英文から移動させる物、移動先の位置を特定する",
       "criterion": "移動させる物と移動先の位置を文中の手掛かりで説明できる"
     },
     {
-      "id": "L01-U05.listening",
+      "id": "L01-U05.goal.listening",
       "skill": "listening",
       "canDo": "音声から移動させる物、移動先の位置を聞き取る",
       "criterion": "移動させる物と移動先の位置を文字なしで復元できる"
     },
     {
-      "id": "L01-U05.writing",
+      "id": "L01-U05.goal.writing",
       "skill": "writing",
       "canDo": "棚の配置を指示するための英文を書く",
       "criterion": "場所の補部と前置詞句を用いて情報を欠かさず伝えられる"
     },
     {
-      "id": "L01-U05.speaking",
+      "id": "L01-U05.goal.speaking",
       "skill": "speaking",
       "canDo": "棚の配置を指示する場面で相手に応じて話す",
       "criterion": "put と母音の境界に注意し、求められた内容を伝え直せる"
@@ -35,14 +35,14 @@
   "schoolMappings": [
     {
       "itemRef": "primary-023",
-      "objectiveRef": "L01-U05.speaking",
+      "objectiveRef": "L01-U05.goal.speaking",
       "teachingRef": "L01-U05.explanation",
       "practiceRef": "L01-U05.speaking",
       "rationale": "棚の配置を指示する活動で「基本連語」を扱う。on the shelf と in the box を含め、物を it で受ける場面も出す。"
     },
     {
       "itemRef": "junior-064",
-      "objectiveRef": "L01-U05.writing",
+      "objectiveRef": "L01-U05.goal.writing",
       "teachingRef": "L01-U05.explanation",
       "practiceRef": "L01-U05.writing",
       "rationale": "棚の配置を指示する活動で「前置詞」を扱う。on the shelf と in the box を含め、物を it で受ける場面も出す。"
@@ -70,7 +70,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L01-U05.reading",
+        "objectiveRef": "L01-U05.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "Put the key in the box. Put the card on the box. 何が見える状態で残るか説明する。箱は閉じる。",
@@ -79,7 +79,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L01-U05.listening",
+        "objectiveRef": "L01-U05.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "棚の上の鍵について箱の中に置くよう英語で指示し、移動先を尋ねる。",
@@ -88,7 +88,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L01-U05.writing",
+        "objectiveRef": "L01-U05.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "カードを棚に、鍵を箱に入れるよう二つの指示を書く。",
@@ -97,7 +97,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L01-U05.speaking",
+        "objectiveRef": "L01-U05.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "鍵の置き場所を棚の上に指定し、相手が箱の中だと誤解したら訂正する。",

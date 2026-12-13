@@ -9,25 +9,25 @@
   "objectives": [
     {
       "skill": "reading",
-      "id": "L00-U10.reading",
+      "id": "L00-U10.goal.reading",
       "canDo": "文字で識別 — 同じファイルの移動を送り手と受け手から言い換える",
       "criterion": "指示された箇所を特定し、送り手と受け手の視点を手掛かりに意味を説明する"
     },
     {
       "skill": "listening",
-      "id": "L00-U10.listening",
+      "id": "L00-U10.goal.listening",
       "canDo": "音で識別 — 同じファイルの移動を送り手と受け手から言い換える",
       "criterion": "文字に頼らず対象を選び、語頭子音と末尾の閉鎖を聞き分ける"
     },
     {
       "skill": "writing",
-      "id": "L00-U10.writing",
+      "id": "L00-U10.goal.writing",
       "canDo": "書いて伝達 — 同じファイルの移動を送り手と受け手から言い換える",
       "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
     },
     {
       "skill": "speaking",
-      "id": "L00-U10.speaking",
+      "id": "L00-U10.goal.speaking",
       "canDo": "声で伝達 — 同じファイルの移動を送り手と受け手から言い換える",
       "criterion": "相手が意図を再現できるように発音し、確認に応じる"
     }
@@ -54,7 +54,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L00-U10.reading",
+        "objectiveRef": "L00-U10.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "You send the file. We get the file. の物の流れを矢印で表す。",
@@ -63,7 +63,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L00-U10.listening",
+        "objectiveRef": "L00-U10.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "we と you の役割を一方に定め、送付または受領の一文を発音し移動方向を問う。",
@@ -72,7 +72,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L00-U10.writing",
+        "objectiveRef": "L00-U10.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "こちらがファイルを送り相手が受け取ることを二つの文に書く。",
@@ -81,7 +81,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L00-U10.speaking",
+        "objectiveRef": "L00-U10.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "相手が送る側だと短く指示し、受け取るのは自分たちだと続ける。",

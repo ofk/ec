@@ -8,25 +8,25 @@
   ],
   "objectives": [
     {
-      "id": "L01-U12.reading",
+      "id": "L01-U12.goal.reading",
       "skill": "reading",
       "canDo": "短い英文から手にした道具、用途と利用可否を特定する",
       "criterion": "手にした道具と用途と利用可否を文中の手掛かりで説明できる"
     },
     {
-      "id": "L01-U12.listening",
+      "id": "L01-U12.goal.listening",
       "skill": "listening",
       "canDo": "音声から手にした道具、用途と利用可否を聞き取る",
       "criterion": "手にした道具と用途と利用可否を文字なしで復元できる"
     },
     {
-      "id": "L01-U12.writing",
+      "id": "L01-U12.goal.writing",
       "skill": "writing",
       "canDo": "道具を示して実演し質問を受けるための英文を書く",
       "criterion": "指示と用途の統合を用いて情報を欠かさず伝えられる"
     },
     {
-      "id": "L01-U12.speaking",
+      "id": "L01-U12.goal.speaking",
       "skill": "speaking",
       "canDo": "道具を示して実演し質問を受ける場面で相手に応じて話す",
       "criterion": "名詞句の焦点に注意し、求められた内容を伝え直せる"
@@ -35,7 +35,7 @@
   "schoolMappings": [
     {
       "itemRef": "activity-009",
-      "objectiveRef": "L01-U12.speaking",
+      "objectiveRef": "L01-U12.goal.speaking",
       "teachingRef": "L01-U12.explanation",
       "practiceRef": "L01-U12.speaking",
       "rationale": "道具を示して実演し質問を受ける活動で「物を示す発表」を扱う。指さす物を明示し、初出と代名詞、習慣、否定または確認の問答を組み合わせる。発話では実物か代用品を示し、音声のみなら動作は自己確認し説明を採点する。"
@@ -63,7 +63,7 @@
     "sections": [
       {
         "skill": "reading",
-        "objectiveRef": "L01-U12.reading",
+        "objectiveRef": "L01-U12.goal.reading",
         "count": 5,
         "points": 5,
         "anchor": "This is a key. We use it for Room B. Do you need it? 相手の説明と申し出の内容を説明する。",
@@ -72,7 +72,7 @@
       },
       {
         "skill": "listening",
-        "objectiveRef": "L01-U12.listening",
+        "objectiveRef": "L01-U12.goal.listening",
         "count": 5,
         "points": 5,
         "anchor": "テープを切る道具を紹介し、今日は使えないと付け加えて聞かせる。",
@@ -81,7 +81,7 @@
       },
       {
         "skill": "writing",
-        "objectiveRef": "L01-U12.writing",
+        "objectiveRef": "L01-U12.goal.writing",
         "count": 5,
         "points": 5,
         "anchor": "道具の名前、使い道、今借りられるかを書く。名前は a tool でもよい。",
@@ -90,7 +90,7 @@
       },
       {
         "skill": "speaking",
-        "objectiveRef": "L01-U12.speaking",
+        "objectiveRef": "L01-U12.goal.speaking",
         "count": 5,
         "points": 5,
         "anchor": "手元の物か代用品を指して紹介し、使い道を実演するつもりで説明し、貸してほしいという依頼に答える。",
