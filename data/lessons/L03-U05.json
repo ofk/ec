@@ -1,0 +1,561 @@
+{
+  "id": "L03-U05",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv5"
+  ],
+  "introduction": "実演が速くて手順を追えないとき、ほんの少し調整してほしい場合と、速度を大きく落としてほしい場合を言い分けます。",
+  "summary": "まず何の動作か、次に比べる基準は何か、最後にどれだけ変えるかを説明してみましょう。",
+  "words": [
+    {
+      "id": "L03-U05.more.degree",
+      "lemma": "more",
+      "forms": [
+        "more"
+      ],
+      "ipa": "/mɔr/",
+      "pos": "副詞",
+      "syllables": 1,
+      "stress": "一音節。強調時は母音を明確に。",
+      "meaning": "より一層",
+      "register": "程度を比較します。",
+      "selection": "NGSL 1.2 見出し順位 42。語義別頻度は不明。形容詞/副詞・比較と程度の対象。",
+      "pattern": "more slowly",
+      "exampleRef": "L03-U05-line1",
+      "audio": {
+        "id": "L03-U05-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d3797b1be67d3c5e1f2523abc194cfe79d6b4e25372d19a88b9e7b3567d6ad0a"
+      }
+    },
+    {
+      "id": "L03-U05.slowly.pace",
+      "lemma": "slowly",
+      "forms": [
+        "slowly"
+      ],
+      "ipa": "/ˈsloʊli/",
+      "pos": "副詞",
+      "syllables": 2,
+      "stress": "最初の音節が強い。",
+      "meaning": "ゆっくりと",
+      "register": "動作の進み方を説明します。",
+      "selection": "NGSL 1.2 見出し順位 1512。語義別頻度は不明。形容詞/副詞・比較と程度の対象。",
+      "pattern": "speak slowly",
+      "exampleRef": "L03-U05-line1",
+      "audio": {
+        "id": "L03-U05-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "75a88a0420d8ddcb81c05bf46abc3ac8ff77133fb2f6d4ba4ed6bd07a12dff1d"
+      }
+    },
+    {
+      "id": "L03-U05.much.degree",
+      "lemma": "much",
+      "forms": [
+        "much"
+      ],
+      "ipa": "/mʌtʃ/",
+      "pos": "副詞",
+      "syllables": 1,
+      "stress": "一音節。語尾に母音を足しません。",
+      "meaning": "ずっと・大幅に",
+      "register": "比較の差が大きいことを伝えます。",
+      "selection": "NGSL 1.2 見出し順位 91。語義別頻度は不明。形容詞/副詞・比較と程度の対象。",
+      "pattern": "much more slowly",
+      "exampleRef": "L03-U05-line2",
+      "audio": {
+        "id": "L03-U05-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0502190eafbc6a7b05203efcd2bd3d8392ff61a0a08ce4b34b1e594ac50e5035"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U05-line1",
+      "en": "Ana walks more slowly than Ben.",
+      "ja": "アナはベンよりゆっくり歩きます。",
+      "analysis": "slowly が walks の仕方を示し、than の後が比較の基準です。",
+      "tokens": [
+        {
+          "surface": "Ana",
+          "gloss": "人名アナ"
+        },
+        {
+          "surface": "walks",
+          "gloss": "歩く"
+        },
+        {
+          "surface": "more",
+          "senseRef": "L03-U05.more.degree"
+        },
+        {
+          "surface": "slowly",
+          "senseRef": "L03-U05.slowly.pace"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜より"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U05.degree"
+      ],
+      "audio": {
+        "id": "L03-U05-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4a93770860c929c2aaaf07c898beadba7cc92a8cba4f0af8ec0fbab39c61274c"
+      }
+    },
+    {
+      "id": "L03-U05-line2",
+      "en": "Please speak much more slowly.",
+      "ja": "ずっとゆっくり話してください。",
+      "analysis": "現状が暗黙の基準です。分量を増やす要求ではありません。",
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "speak",
+          "gloss": "話す"
+        },
+        {
+          "surface": "much",
+          "senseRef": "L03-U05.much.degree"
+        },
+        {
+          "surface": "more",
+          "senseRef": "L03-U05.more.degree"
+        },
+        {
+          "surface": "slowly",
+          "senseRef": "L03-U05.slowly.pace"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U05.degree"
+      ],
+      "audio": {
+        "id": "L03-U05-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "414f10908660e228bbf6a532ad77958e5ec26be00661baa919089baee23fefcb"
+      }
+    },
+    {
+      "id": "L03-U05-line3",
+      "en": "Please move a little more slowly.",
+      "ja": "もう少しゆっくり動いてください。",
+      "analysis": "a little が指すのは今との差です。",
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "move",
+          "gloss": "動く"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "little",
+          "gloss": "少し"
+        },
+        {
+          "surface": "more",
+          "senseRef": "L03-U05.more.degree"
+        },
+        {
+          "surface": "slowly",
+          "senseRef": "L03-U05.slowly.pace"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U05.degree"
+      ],
+      "audio": {
+        "id": "L03-U05-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c26b7318a78976e7743b18b5a4b91939e7fe60a4cdaddcff01072ffdca5a174b"
+      }
+    },
+    {
+      "id": "L03-U05-line4",
+      "en": "Read it much more slowly this time.",
+      "ja": "今度はそれをずっとゆっくり読んでください。",
+      "analysis": "much が付くと変えてほしい幅が大きくなります。",
+      "tokens": [
+        {
+          "surface": "Read",
+          "gloss": "読む"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "much",
+          "senseRef": "L03-U05.much.degree"
+        },
+        {
+          "surface": "more",
+          "senseRef": "L03-U05.more.degree"
+        },
+        {
+          "surface": "slowly",
+          "senseRef": "L03-U05.slowly.pace"
+        },
+        {
+          "surface": "this",
+          "gloss": "これ・この"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U05.degree"
+      ],
+      "audio": {
+        "id": "L03-U05-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c9a61f279e434a4727624a34f5d95914c80e0bd90afd882d4212ef3603dbec61"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U05.degree",
+      "form": "動詞＋差の程度＋more slowly＋than 比較対象",
+      "meaning": "slowly は動詞の進み方を示す副詞。more slowly で基準より遅いことを表し、much と a little で差を加減します。",
+      "conditions": "than の後ろは比べる相手です。直前の実演と比べると分かるなら比較対象を言わなくてもかまいません。",
+      "contrast": "速さを上げる場合は faster と一語で比較できるので more を重ねません。",
+      "exampleRef": "L03-U05-line1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U05.sound.degreeStress",
+      "rule": "more slowly の SLOW に山を置いたあと、大きな差を特に求めるときには MUCH を際立たせます。",
+      "contrast": "a little の調整から much に変えるときは差を表す語が焦点です。音量の違いだけで数値までは分かりません。",
+      "exampleRef": "L03-U05-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I work more slowly than Leo. どちらが速いでしょう。",
+      "answer": "レオ。",
+      "reason": "文の主語がより遅い側です。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading"
+      ],
+      "targets": [
+        "L03-U05.degree"
+      ]
+    },
+    {
+      "id": "L03-U05-explanation",
+      "stage": "explanation",
+      "prompt": "「動詞＋差の程度＋more slowly＋than 比較対象」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "slowly は動詞の進み方を示す副詞。more slowly で基準より遅いことを表し、much と a little で差を加減します。　more slowly ／ speak slowly ／ much more slowly",
+      "reason": "速さを上げる場合は faster と一語で比較できるので more を重ねません。 a little の調整から much に変えるときは差を表す語が焦点です。音量の違いだけで数値までは分かりません。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-listening",
+        "L03-U05-goal-writing",
+        "L03-U05-goal-speaking"
+      ],
+      "targets": [
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.much.degree",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ]
+    },
+    {
+      "id": "L03-U05-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。Ana walks more slowly than Ben.",
+      "answer": "Ana walks more slowly than Ben.　アナはベンよりゆっくり歩きます。",
+      "reason": "slowly が walks の仕方を示し、than の後が比較の基準です。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-writing"
+      ],
+      "targets": [
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ],
+      "sentenceRef": "L03-U05-line1"
+    },
+    {
+      "id": "L03-U05-completion",
+      "stage": "completion",
+      "prompt": "Please read ___ more slowly. 大幅な変更を表す一語は？",
+      "answer": "much",
+      "reason": "比較級の前で差を示します。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-writing"
+      ],
+      "targets": [
+        "L03-U05.degree"
+      ]
+    },
+    {
+      "id": "L03-U05-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「より一層、ゆっくりと、ずっと・大幅に」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「more slowly の SLOW に山を置いたあと、大きな差を特に求めるときには MUCH を際立たせます。」を意識します。",
+      "answer": "more /mɔr/ ／ slowly /ˈsloʊli/ ／ much /mʌtʃ/。例　more slowly ／ speak slowly ／ much more slowly",
+      "reason": "than の後ろは比べる相手です。直前の実演と比べると分かるなら比較対象を言わなくてもかまいません。 a little の調整から much に変えるときは差を表す語が焦点です。音量の違いだけで数値までは分かりません。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-listening",
+        "L03-U05-goal-writing",
+        "L03-U05-goal-speaking"
+      ],
+      "targets": [
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.much.degree",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ]
+    },
+    {
+      "id": "L03-U05-processing",
+      "stage": "processing",
+      "prompt": "Jo moves more slowly than Ann. Mia moves more slowly than Jo. 一番遅く動くのは？",
+      "answer": "ミア。",
+      "reason": "ジョーがアンより遅く、さらにそのジョーよりミアが遅い関係です。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading"
+      ],
+      "targets": [
+        "L03-U05.degree"
+      ]
+    },
+    {
+      "id": "L03-U05-listening",
+      "stage": "listening",
+      "prompt": "相手が動きに求めたのは小さな変化か大きな変化か、方向とともに答えます。",
+      "answer": "少しだけ、遅くする。　Please move a little more slowly.　もう少しゆっくり動いてください。",
+      "reason": "a little と more slowly の両方を拾います。",
+      "objectiveRefs": [
+        "L03-U05-goal-listening"
+      ],
+      "targets": [
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ],
+      "sentenceRef": "L03-U05-line3"
+    },
+    {
+      "id": "L03-U05-writing",
+      "stage": "writing",
+      "prompt": "私は去年よりずっとゆっくり走る、と変化の大きさと一緒に書きます。",
+      "answer": "I run much more slowly than I did last year.",
+      "reason": "did は走ったという動作を受けます。",
+      "objectiveRefs": [
+        "L03-U05-goal-writing"
+      ],
+      "targets": [
+        "L03-U05.degree"
+      ]
+    },
+    {
+      "id": "L03-U05-speaking",
+      "stage": "speaking",
+      "prompt": "相手に少しゆっくり話してと頼み、まだ聞き取れなければ変更幅を大きくして再度頼みます。",
+      "answer": "Could you speak a little more slowly? Much more slowly, please.",
+      "reason": "二度目は変えてほしい点だけで通じます。",
+      "objectiveRefs": [
+        "L03-U05-goal-speaking"
+      ],
+      "targets": [
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ]
+    },
+    {
+      "id": "L03-U05-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。a little の調整から much に変えるときは差を表す語が焦点です。音量の違いだけで数値までは分かりません。",
+      "answer": "Read it much more slowly this time.　今度はそれをずっとゆっくり読んでください。",
+      "reason": "much が付くと変えてほしい幅が大きくなります。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U05-goal-listening",
+        "L03-U05-goal-speaking"
+      ],
+      "targets": [
+        "L03-U05.much.degree",
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ],
+      "sentenceRef": "L03-U05-line4"
+    },
+    {
+      "id": "L03-U05-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「動詞＋差の程度＋more slowly＋than 比較対象」を口頭で再現します。さらに more・slowly・much を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "more slowly ／ speak slowly ／ much more slowly。音の確認　more /mɔr/ ／ slowly /ˈsloʊli/ ／ much /mʌtʃ/",
+      "reason": "より一層、ゆっくりと、ずっと・大幅に。more slowly の SLOW に山を置いたあと、大きな差を特に求めるときには MUCH を際立たせます。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-listening",
+        "L03-U05-goal-writing",
+        "L03-U05-goal-speaking"
+      ],
+      "targets": [
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.much.degree",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ]
+    },
+    {
+      "id": "L03-U05-transfer",
+      "stage": "transfer",
+      "prompt": "案内役に、歩く速度を今よりずっと落としてほしいことを伝えてください。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "Could you walk much more slowly, please?",
+      "reason": "変える動作を walk にして必要な差を指定します。 more slowly の SLOW に山を置いたあと、大きな差を特に求めるときには MUCH を際立たせます。",
+      "objectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-listening",
+        "L03-U05-goal-writing",
+        "L03-U05-goal-speaking"
+      ],
+      "targets": [
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.much.degree",
+        "L03-U05.degree",
+        "L03-U05.sound.degreeStress"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U05-column",
+      "title": "比較の右側で消えた動作",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "more slowly than Ben の Ben は動作をする人だとどう判断できるのか。",
+      "requiredUnitRefs": [
+        "L03-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "more slowly than Ben の Ben は動作をする人だとどう判断できるのか。",
+          "answerRefs": [
+            "L03-U05-column-b1",
+            "L03-U05-column-b2",
+            "L03-U05-column-b3",
+            "L03-U05-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U05-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U05-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U05-column-b0",
+          "type": "connection",
+          "body": "アナとベンが歩いていました。Ana walks more slowly than Ben.（アナはベンよりゆっくり歩く）を、アナが歩いていてベンは座ったままの場面で聞いても、普段の二人の歩き方を比べた発言として理解できます。紙に見える walks は一つ。でも比べているのは二つの歩行の速さです。二人の身長や年齢を比較していないのはなぜでしょう。"
+        },
+        {
+          "id": "L03-U05-column-b1",
+          "type": "mechanism",
+          "body": "比較を作るには、大小を並べられる一つの軸と、その上に置く二つの値が必要です。slowly がどんな動きの進み方かは前の動詞で決まります。そこで左側の Ana walks に合わせ、右側を Ben does として展開します。does はここで walks を繰り返さずに済ませる役割です。さらに読み手が復元できる範囲で短くすると、名前だけを残した形に対応します。表現を伸ばすと、比べている行為の種類が見やすくなります。"
+        },
+        {
+          "id": "L03-U05-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today の副詞比較の項では、代名詞を使うと見える差が説明されています。日常的には than me（私より）という目的格の形も、動詞を置いた than I do（私がするより）という形も使えます。後者の I は do の主語です。ここで重要なのは、I do の do だけを消せば自動的に me になるわけではない点です。単純な文字列の引き算では二つの形を対応させられません。"
+        },
+        {
+          "id": "L03-U05-column-b3",
+          "type": "alternative",
+          "body": "別の分析として、than の後ろに前置詞の後と同様に名詞句を置き、動作を意味の上で補うと考えることもできます。名前の Ben は主格でも目的格でも同じ形ですから、この一例ではどちらの分析を採るか決められません。目的格と主格が見分けられる代名詞を使うと、説明しなければならない違いがはっきりします。"
+        },
+        {
+          "id": "L03-U05-column-b4",
+          "type": "limitations",
+          "body": "実際の依頼で Please walk more slowly.（もっとゆっくり歩いてください）と言えば、比較相手そのものも現れません。文脈が直前の歩き方を基準として与えるためです。ここから必要な速度を何割と計算することはできません。比べる軸の特定と基準の特定、さらに実際の調整量の決定は別々の作業です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U05-column-claim",
+          "statement": "副詞の比較で than の後に目的格の代名詞を置く型と、主格に動詞を続ける型がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv5",
+              "locator": "Comparative adverbs: using than",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "二つの型が常に同じ構造から派生することを示す資料ではない。",
+          "blockRef": "L03-U05-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv5"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyLink"
+  ],
+  "introduction": "打ち合わせを断るときにも、可能な日を先に知らせる方法があります。二つの事実を並べ、どちらに理由を添えるかを選びましょう。",
+  "summary": "候補日と制約を示した後に、because が説明する内容だけを日本語で取り出しましょう。",
+  "words": [
+    {
+      "id": "L02-U09.but.contrast",
+      "lemma": "but",
+      "forms": [
+        "but"
+      ],
+      "ipa": "/bʌt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "しかし、でも",
+      "pos": "接続詞",
+      "register": "二つを対照させます。",
+      "pattern": "but I can’t",
+      "selection": "NGSL 1.2 見出し順位 25。語義別の順位は不明。候補日の制約と理由を述べるために選んだ語。",
+      "exampleRef": "L02-U09.line0",
+      "audio": {
+        "id": "L02-U09-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6c9e6dd1db41c2b734ad2b096dc5fcc4f85748b1073f615678370b4b694048b6"
+      }
+    },
+    {
+      "id": "L02-U09.because.cause",
+      "lemma": "because",
+      "forms": [
+        "because"
+      ],
+      "ipa": "/bɪˈkəz/",
+      "syllables": 2,
+      "stress": "後ろに強勢。",
+      "meaning": "〜なので",
+      "pos": "接続詞",
+      "register": "理由となる節を導きます。",
+      "pattern": "because I work",
+      "selection": "NGSL 1.2 見出し順位 62。語義別の順位は不明。候補日の制約と理由を述べるために選んだ語。",
+      "exampleRef": "L02-U09.line0",
+      "audio": {
+        "id": "L02-U09-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "fa02ee4bbd8a0657dea4b537ee67b1d308da22a2eed7c8dca0eb87735d04858e"
+      }
+    },
+    {
+      "id": "L02-U09.and.add",
+      "lemma": "and",
+      "forms": [
+        "and"
+      ],
+      "ipa": "/ænd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "そして、〜と",
+      "pos": "接続詞",
+      "register": "同じ種類の要素を並べます。",
+      "pattern": "Jo and Kim",
+      "selection": "NGSL 1.2 見出し順位 3。語義別の順位は不明。候補日の制約と理由を述べるために選んだ語。",
+      "exampleRef": "L02-U09.line1",
+      "audio": {
+        "id": "L02-U09-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d0f1bf40af621a8332bd31681594350817210a5cf88d01d3596eb1d6e1cd6cce"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U09.coordinate",
+      "form": "文＋and／but＋文、主節＋because＋理由",
+      "meaning": "and は追加、but は対照を表します。主語と動詞を含む文を対等につなぐと重文になります。because は理由を表す節を導きます。",
+      "conditions": "前半の内容と後半がどう関係するかを決めます。理由を先に出すなら Because I work, ... と区切れます。",
+      "contrast": "I can meet and help. は動作を二つ並べた形。I can meet, and Jo can help. では主語と動詞を備えた二つの節が並びます。",
+      "exampleRef": "L02-U09.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U09.sound.linkWords",
+      "rule": "二つの節の境目で軽く区切ります。短い and や but の後ろで機械的に止めず、続く主語と読んでみましょう。",
+      "contrast": "because の後ろの理由を最後まで一つのまとまりとして聞きます。必ず間が空くとは限りません。",
+      "exampleRef": "L02-U09.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U09.line0",
+      "en": "I can meet today, but I can't meet tomorrow because I work.",
+      "ja": "今日は会えますが、明日は仕事なので会えません。",
+      "analysis": "but が二日の都合を対照させ、because 以下が明日の事情を説明します。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "but",
+          "senseRef": "L02-U09.but.contrast"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can't",
+          "gloss": "できない"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "tomorrow",
+          "gloss": "明日"
+        },
+        {
+          "surface": "because",
+          "senseRef": "L02-U09.because.cause"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U09.coordinate"
+      ],
+      "audio": {
+        "id": "L02-U09-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3c7ec169798bcf0040a248eb5142849baefb90ec0a3405989f79b94f66d44dbd"
+      }
+    },
+    {
+      "id": "L02-U09.line1",
+      "en": "Jo can call, and we can help.",
+      "ja": "ジョーは電話でき、私たちは手伝えます。",
+      "analysis": "別々の主語があり、二つの文を and でつないでいます。",
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "and",
+          "senseRef": "L02-U09.and.add"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "help",
+          "gloss": "手伝う"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U09.coordinate"
+      ],
+      "audio": {
+        "id": "L02-U09-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7b6dc79d9f071cd2281894d39a40444e0096debff2d8e0a19d6ae3cad3c94130"
+      }
+    },
+    {
+      "id": "L02-U09.line2",
+      "en": "I can't meet on Monday because I work, but I can meet on Friday.",
+      "ja": "月曜は仕事で会えませんが、金曜は会えます。",
+      "analysis": "ここでは理由を前半に付けてから、but で代案を述べます。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can't",
+          "gloss": "できない"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Monday",
+          "gloss": "月曜"
+        },
+        {
+          "surface": "because",
+          "senseRef": "L02-U09.because.cause"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "but",
+          "senseRef": "L02-U09.but.contrast"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U09.coordinate"
+      ],
+      "audio": {
+        "id": "L02-U09-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f4109cac012437f1648d8a3a340766c98fe0102d65ef2b2b5d4e7892d3abea8c"
+      }
+    },
+    {
+      "id": "L02-U09.line3",
+      "en": "I work on Tuesday and Friday.",
+      "ja": "火曜と金曜に働きます。",
+      "analysis": "and が二つの曜日をつないでいます。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "work",
+          "gloss": "働く"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Tuesday",
+          "gloss": "火曜"
+        },
+        {
+          "surface": "and",
+          "senseRef": "L02-U09.and.add"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U09.coordinate"
+      ],
+      "audio": {
+        "id": "L02-U09-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2c348de929ef2bfcdb3e585b0345e238d4be44f89e6a898aef563fa341054c20"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U09.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I work, but I can meet. 仕事があると会えないと言っていますか。",
+      "answer": "会えます。",
+      "reason": "but の後ろで「仕事だから無理」という予想を修正します。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading"
+      ],
+      "targets": [
+        "L02-U09.coordinate"
+      ]
+    },
+    {
+      "id": "L02-U09.explanation",
+      "stage": "explanation",
+      "prompt": "候補日の制約と理由を述べるとき、何に注目するか。",
+      "answer": "and は追加、but は対照を表します。主語と動詞を含む文を対等につなぐと重文になります。because は理由を表す節を導きます。 二つの節の境目で軽く区切ります。短い and や but の後ろで機械的に止めず、続く主語と読んでみましょう。",
+      "reason": "前半の内容と後半がどう関係するかを決めます。理由を先に出すなら Because I work, ... と区切れます。 because の後ろの理由を最後まで一つのまとまりとして聞きます。必ず間が空くとは限りません。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading",
+        "L02-U09.goal.listening",
+        "L02-U09.goal.writing",
+        "L02-U09.goal.speaking"
+      ],
+      "targets": [
+        "L02-U09.but.contrast",
+        "L02-U09.because.cause",
+        "L02-U09.and.add",
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ]
+    },
+    {
+      "id": "L02-U09.worked",
+      "stage": "worked",
+      "prompt": "I can meet today, but I can't meet tomorrow because I work. を区切って意味を取る。",
+      "answer": "今日は会えますが、明日は仕事なので会えません。",
+      "reason": "but が二日の都合を対照させ、because 以下が明日の事情を説明します。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading"
+      ],
+      "targets": [
+        "L02-U09.coordinate"
+      ]
+    },
+    {
+      "id": "L02-U09.completion",
+      "stage": "completion",
+      "prompt": "I can’t meet ___ I work. に理由のつなぎを入れる。",
+      "answer": "because",
+      "reason": "後ろに仕事という理由を示します。and では因果関係を指定できません。",
+      "objectiveRefs": [
+        "L02-U09.goal.writing"
+      ],
+      "targets": [
+        "L02-U09.coordinate"
+      ]
+    },
+    {
+      "id": "L02-U09.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、しかし、でも／〜なので／そして、〜と に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "but、because、and。文＋and／but＋文、主節＋because＋理由。二つの節の境目で軽く区切ります。短い and や but の後ろで機械的に止めず、続く主語と読んでみましょう。",
+      "reason": "I can meet and help. は動作を二つ並べた形。I can meet, and Jo can help. では主語と動詞を備えた二つの節が並びます。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading",
+        "L02-U09.goal.listening",
+        "L02-U09.goal.writing",
+        "L02-U09.goal.speaking"
+      ],
+      "targets": [
+        "L02-U09.but.contrast",
+        "L02-U09.because.cause",
+        "L02-U09.and.add",
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ]
+    },
+    {
+      "id": "L02-U09.processing",
+      "stage": "processing",
+      "prompt": "I can call, and Sam can visit, but Kim can’t visit. 電話する人と訪ねられない人は？",
+      "answer": "電話できるのは私、訪ねられないのはキムです。",
+      "reason": "and は別の人の役割を追加し、but は対照となる三つ目の節を導きます。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading"
+      ],
+      "targets": [
+        "L02-U09.coordinate"
+      ]
+    },
+    {
+      "id": "L02-U09.listening",
+      "stage": "listening",
+      "prompt": "会える日と、もう一方の日に会えない理由を聞き取ります。",
+      "answer": "金曜は会えます。月曜は仕事で会えません。",
+      "reason": "because I work は月曜の都合に対応し、but の後ろに可能な日があります。",
+      "objectiveRefs": [
+        "L02-U09.goal.listening"
+      ],
+      "targets": [
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ],
+      "sentenceRef": "L02-U09.line2"
+    },
+    {
+      "id": "L02-U09.writing",
+      "stage": "writing",
+      "prompt": "月曜は会えるが金曜は仕事で無理、と予定を対比して理由を添える。",
+      "answer": "I can meet on Monday, but I can’t meet on Friday because I work.",
+      "reason": "二つの都合を but でつなぎ、断る方に because を続けます。",
+      "objectiveRefs": [
+        "L02-U09.goal.writing"
+      ],
+      "targets": [
+        "L02-U09.coordinate"
+      ]
+    },
+    {
+      "id": "L02-U09.speaking",
+      "stage": "speaking",
+      "prompt": "木曜に仕事があるので会えないと断って、水曜を提案する。",
+      "answer": "I can’t meet on Thursday because I work. Can we meet on Wednesday?",
+      "reason": "because の後の理由を言い終えてから、別の候補を質問します。",
+      "objectiveRefs": [
+        "L02-U09.goal.speaking"
+      ],
+      "targets": [
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ]
+    },
+    {
+      "id": "L02-U09.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「月曜は仕事で会えませんが、金曜は会えます。」を文字を見ずに復唱する。",
+      "answer": "I can't meet on Monday because I work, but I can meet on Friday.",
+      "reason": "ここでは理由を前半に付けてから、but で代案を述べます。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U09.goal.speaking"
+      ],
+      "targets": [
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ],
+      "sentenceRef": "L02-U09.line2"
+    },
+    {
+      "id": "L02-U09.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、but、because、and の意味と使い方を思い出し、「ジョーは電話でき、私たちは手伝えます。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "but I can’t（しかし、でも）、because I work（〜なので）、Jo and Kim（そして、〜と）。Jo can call, and we can help.",
+      "reason": "別々の主語があり、二つの文を and でつないでいます。 because の後ろの理由を最後まで一つのまとまりとして聞きます。必ず間が空くとは限りません。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading",
+        "L02-U09.goal.listening",
+        "L02-U09.goal.writing",
+        "L02-U09.goal.speaking"
+      ],
+      "targets": [
+        "L02-U09.but.contrast",
+        "L02-U09.because.cause",
+        "L02-U09.and.add",
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ]
+    },
+    {
+      "id": "L02-U09.transfer",
+      "stage": "transfer",
+      "prompt": "同じチームで、あなたとサムは電話できるが、キムは仕事で無理。三人の都合を一度に報告し、意味で区切って発話する。",
+      "answer": "Sam and I can call, but Kim can’t call because Kim is at work.",
+      "reason": "and は二人を組にし、but で担当可能性を対照、because でキムの事情に限定します。at work は「勤務中」です。",
+      "objectiveRefs": [
+        "L02-U09.goal.reading",
+        "L02-U09.goal.listening",
+        "L02-U09.goal.writing",
+        "L02-U09.goal.speaking"
+      ],
+      "targets": [
+        "L02-U09.but.contrast",
+        "L02-U09.because.cause",
+        "L02-U09.and.add",
+        "L02-U09.coordinate",
+        "L02-U09.sound.linkWords"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U09.column",
+      "title": "同じ対照にも異なる接続の仕組み",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "but から後ろを文の先頭へそのまま移せないのはなぜでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U09.goal.reading",
+        "L02-U09.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "but から後ろを文の先頭へそのまま移せないのはなぜでしょうか。",
+          "answerRefs": [
+            "L02-U09.block0",
+            "L02-U09.block1",
+            "L02-U09.block2",
+            "L02-U09.block3",
+            "L02-U09.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U09.block1"
+      ],
+      "connectionRefs": [
+        "L02-U09.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U09.block0",
+          "type": "connection",
+          "body": "I work, but I can meet. は「仕事があるが会える」。これと同じ場面を Although I work, I can meet.（仕事はあるけれど会える）とも説明できます。新しく出た although も対照を示します。ところが日本語の「けれど」を手掛かりに一語ずつ入れ替えると、But I work, I can meet. という一文を作りたくなります。ここでどこがつながらなくなるのでしょうか。"
+        },
+        {
+          "id": "L02-U09.block1",
+          "type": "mechanism",
+          "body": "二つの小さな文をカードに書きます。but を使うときは、二枚の間に置いて左のカードと右のカードを並列に結びます。カードの順番を逆にするなら、接続の位置は間に残します。I can meet, but I work. では会えることが出発点になり、仕事という制約の方を最後に知らせます。事実が同じでも会話の続きとして自然な内容は変わります。"
+        },
+        {
+          "id": "L02-U09.block2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、but が同じ文法的種類の要素を結ぶ一方で、although の付いた節は主節の前に置けると説明しています。although を最初のカードに貼ると、そのカード全体が背景の条件を示すまとまりになります。Although I work, I can meet. から I can meet although I work. と動かしても、背景は仕事で、主な報告は会えることです。"
+        },
+        {
+          "id": "L02-U09.block3",
+          "type": "alternative",
+          "body": "「英語では文頭に but を置けない」と覚えれば済むようにも思えます。しかし相手が「仕事だね」と言った後で But I can meet.（でも会えますよ）と返せます。ここでは対照の片方が既に会話にあります。冒頭の不自然な一文では、but を先頭で使ってしまうと、その後に独立した二文をコンマだけで並べることになります。問題は最初の文字の位置だけではありません。"
+        },
+        {
+          "id": "L02-U09.block4",
+          "type": "limitations",
+          "body": "カードの説明は二つの節を比べる道具です。話し言葉の言い直しや、文学作品で意図的に区切りを崩す文まで禁止する規則ではありません。まずどの二つを結び付ける必要があるかを決め、それから対照を示す語の位置を確かめてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U09.claim",
+          "statement": "but は対等な要素を結び、although を含む従属節は主節に先行できる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyLink",
+              "locator": "Although/though と But or although?",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "節の結合についての説明だけでは、別の発話への応答の適否は決められない。",
+          "blockRef": "L02-U09.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyLink"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

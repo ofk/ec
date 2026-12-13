@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U08",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyAdverb"
+  ],
+  "introduction": "駅での打ち合わせが一時間遅くなりました。いつもの予定と今日の変更点を聞き分け、何が変わらないかも伝えましょう。",
+  "summary": "場所、時刻、繰り返しの頻度を一つずつ外し、残る意味を確かめてください。",
+  "words": [
+    {
+      "id": "L02-U08.often.frequency",
+      "lemma": "often",
+      "forms": [
+        "often"
+      ],
+      "ipa": "/ˈɔfən/",
+      "syllables": 2,
+      "stress": "前半に強勢。/t/ を発音する形もあります。",
+      "meaning": "たびたび、よく",
+      "pos": "副詞",
+      "register": "何度もあることを、割合を特定せずに表します。",
+      "pattern": "often meet",
+      "selection": "NGSL 1.2 見出し順位 288。語義別の順位は不明。集合場所と頻度をすり合わせるために選んだ語。",
+      "exampleRef": "L02-U08.line0",
+      "audio": {
+        "id": "L02-U08-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f4f5f0558c5e4eacd9fc35aa59111d2a7103e4d6caa1d7311dc684842c7ad0c1"
+      }
+    },
+    {
+      "id": "L02-U08.near.close",
+      "lemma": "near",
+      "forms": [
+        "near"
+      ],
+      "ipa": "/nɪr/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜の近くで",
+      "pos": "前置詞",
+      "register": "距離の近さを示します。",
+      "pattern": "near the station",
+      "selection": "NGSL 1.2 見出し順位 427。語義別の順位は不明。集合場所と頻度をすり合わせるために選んだ語。",
+      "exampleRef": "L02-U08.line0",
+      "audio": {
+        "id": "L02-U08-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "75cb8c7b506f32c5379796be905fa6aefa493abd906af57742b751cae9f7b90b"
+      }
+    },
+    {
+      "id": "L02-U08.meet.gather",
+      "lemma": "meet",
+      "forms": [
+        "meet",
+        "meets",
+        "met",
+        "meeting"
+      ],
+      "ipa": "/miːt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "落ち合う",
+      "pos": "動詞",
+      "register": "相談や集合にも使います。",
+      "pattern": "meet at six",
+      "selection": "NGSL 1.2 見出し順位 135。語義別の順位は不明。集合場所と頻度をすり合わせるために選んだ語。",
+      "exampleRef": "L02-U08.line0",
+      "audio": {
+        "id": "L02-U08-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b953b4336ffb0c7358344acde854fdff3444a3b7a8e5544ff7a44f0136f2a552"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U08.adjunct",
+      "form": "主語＋often＋動詞＋場所＋時",
+      "meaning": "We meet. に「よく」「駅の近くで」「六時に」を足せます。これらは出来事の背景を詳しくする付加部です。",
+      "conditions": "often は普通の動詞の前、be の後ろが基本です。場所は near the station、時刻は at six。時を先頭に移すと、今日と普段を対比できます。",
+      "contrast": "near the station は駅の近く。at the station は駅を集合地点とします。near の直後に at は入れません。",
+      "exampleRef": "L02-U08.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U08.sound.timeStress",
+      "rule": "訂正では新しく伝える時刻を少し長く、はっきり言います。",
+      "contrast": "時刻が同じで場所を直すときは、場所を目立たせます。合成音声の強さは目安です。",
+      "exampleRef": "L02-U08.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U08.line0",
+      "en": "We often meet near the station at five.",
+      "ja": "私たちはよく五時に駅の近くで落ち合う。",
+      "analysis": "often は頻度、near 以下は場所、at 以下は時刻です。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "often",
+          "senseRef": "L02-U08.often.frequency"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "near",
+          "senseRef": "L02-U08.near.close"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ],
+      "audio": {
+        "id": "L02-U08-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "60f2e07543a1ba334dd7cdcd3227234fcee5c7af69ff9a5d7b1d9a6b1f2c2989"
+      }
+    },
+    {
+      "id": "L02-U08.line1",
+      "en": "Today we meet at six.",
+      "ja": "今日は六時に会います。",
+      "analysis": "決まっている日程を現在形で示します。Today を最初に置いています。",
+      "tokens": [
+        {
+          "surface": "Today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ],
+      "audio": {
+        "id": "L02-U08-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c4dad7ab178c81d7523243c38824faf58782609806173c4186e30e44eb2099bf"
+      }
+    },
+    {
+      "id": "L02-U08.line2",
+      "en": "Can you meet near the office at seven? Sorry, at eight.",
+      "ja": "七時に職場の近くで会えますか。すみません、八時です。",
+      "analysis": "Sorry に続いて時刻だけを言い直しています。",
+      "tokens": [
+        {
+          "surface": "Can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "meet",
+          "senseRef": "L02-U08.meet.gather"
+        },
+        {
+          "surface": "near",
+          "senseRef": "L02-U08.near.close"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "office",
+          "gloss": "職場"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "seven",
+          "gloss": "七"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "すみません"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "eight",
+          "gloss": "八"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ],
+      "audio": {
+        "id": "L02-U08-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e76c015822543acf020021791baaade7472ba3c82136bcceff71e6a9f1502041"
+      }
+    },
+    {
+      "id": "L02-U08.line3",
+      "en": "I am often here at nine.",
+      "ja": "私は九時によくここにいます。",
+      "analysis": "be 動詞の am の後ろに often を置いています。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "am",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "often",
+          "senseRef": "L02-U08.often.frequency"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここで"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U08.adjunct"
+      ],
+      "audio": {
+        "id": "L02-U08-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "89bb047471a156d6b42735516aaefc2926db43daa07ea5c14d3c2213cd734ed1"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U08.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We often meet. の情報だけで今日の時刻は決まりますか。",
+      "answer": "決まりません。",
+      "reason": "頻度と一回の日時は別の情報です。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading"
+      ],
+      "targets": [
+        "L02-U08.adjunct"
+      ]
+    },
+    {
+      "id": "L02-U08.explanation",
+      "stage": "explanation",
+      "prompt": "集合場所と頻度をすり合わせるとき、何に注目するか。",
+      "answer": "We meet. に「よく」「駅の近くで」「六時に」を足せます。これらは出来事の背景を詳しくする付加部です。 訂正では新しく伝える時刻を少し長く、はっきり言います。",
+      "reason": "often は普通の動詞の前、be の後ろが基本です。場所は near the station、時刻は at six。時を先頭に移すと、今日と普段を対比できます。 時刻が同じで場所を直すときは、場所を目立たせます。合成音声の強さは目安です。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading",
+        "L02-U08.goal.listening",
+        "L02-U08.goal.writing",
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.often.frequency",
+        "L02-U08.near.close",
+        "L02-U08.meet.gather",
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ]
+    },
+    {
+      "id": "L02-U08.worked",
+      "stage": "worked",
+      "prompt": "We often meet near the station at five. を区切って意味を取る。",
+      "answer": "私たちはよく五時に駅の近くで落ち合う。",
+      "reason": "often は頻度、near 以下は場所、at 以下は時刻です。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading"
+      ],
+      "targets": [
+        "L02-U08.adjunct"
+      ]
+    },
+    {
+      "id": "L02-U08.completion",
+      "stage": "completion",
+      "prompt": "We ___ meet at eight. の空欄に「たびたび」を入れ、場所として「駅の近く」も足す。",
+      "answer": "We often meet near the station at eight.",
+      "reason": "often は meet の前。場所と時刻は後ろに置けます。",
+      "objectiveRefs": [
+        "L02-U08.goal.writing"
+      ],
+      "targets": [
+        "L02-U08.adjunct"
+      ]
+    },
+    {
+      "id": "L02-U08.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、たびたび、よく／〜の近くで／落ち合う に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "often、near、meet。主語＋often＋動詞＋場所＋時。訂正では新しく伝える時刻を少し長く、はっきり言います。",
+      "reason": "near the station は駅の近く。at the station は駅を集合地点とします。near の直後に at は入れません。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading",
+        "L02-U08.goal.listening",
+        "L02-U08.goal.writing",
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.often.frequency",
+        "L02-U08.near.close",
+        "L02-U08.meet.gather",
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ]
+    },
+    {
+      "id": "L02-U08.processing",
+      "stage": "processing",
+      "prompt": "We often meet near the office at six. Today we meet there at five. 場所と時間のどちらが変わりましたか。",
+      "answer": "場所は職場の近くのまま。時刻は一時間早くなりました。",
+      "reason": "there は前の場所を引き継ぎます。六時と五時を比較します。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading"
+      ],
+      "targets": [
+        "L02-U08.adjunct"
+      ]
+    },
+    {
+      "id": "L02-U08.listening",
+      "stage": "listening",
+      "prompt": "最終的な頼みはどこで何時に会うことですか。訂正前の時刻も答える。",
+      "answer": "職場の近くで八時。訂正前は七時。",
+      "reason": "言い直されたのは at から始まる時刻だけです。",
+      "objectiveRefs": [
+        "L02-U08.goal.listening"
+      ],
+      "targets": [
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ],
+      "sentenceRef": "L02-U08.line2"
+    },
+    {
+      "id": "L02-U08.writing",
+      "stage": "writing",
+      "prompt": "普段は駅の近くで七時によく会うが、今日はそこで八時に会うと書く。",
+      "answer": "We often meet near the station at seven. Today we meet there at eight.",
+      "reason": "often は習慣、Today は一回の予定。there は同じ場所を受けます。",
+      "objectiveRefs": [
+        "L02-U08.goal.writing"
+      ],
+      "targets": [
+        "L02-U08.adjunct"
+      ]
+    },
+    {
+      "id": "L02-U08.speaking",
+      "stage": "speaking",
+      "prompt": "職場の近くで会おうと電話します。六時と口にした直後に五時に訂正してください。",
+      "answer": "Can you meet near the office at six? Sorry, at five.",
+      "reason": "five を強く言い、変化のない場所は繰り返さなくても伝わります。",
+      "objectiveRefs": [
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ]
+    },
+    {
+      "id": "L02-U08.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「七時に職場の近くで会えますか。すみません、八時です。」を文字を見ずに復唱する。",
+      "answer": "Can you meet near the office at seven? Sorry, at eight.",
+      "reason": "Sorry に続いて時刻だけを言い直しています。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ],
+      "sentenceRef": "L02-U08.line2"
+    },
+    {
+      "id": "L02-U08.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、often、near、meet の意味と使い方を思い出し、「今日は六時に会います。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "often meet（たびたび、よく）、near the station（〜の近くで）、meet at six（落ち合う）。Today we meet at six.",
+      "reason": "決まっている日程を現在形で示します。Today を最初に置いています。 時刻が同じで場所を直すときは、場所を目立たせます。合成音声の強さは目安です。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading",
+        "L02-U08.goal.listening",
+        "L02-U08.goal.writing",
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.often.frequency",
+        "L02-U08.near.close",
+        "L02-U08.meet.gather",
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ]
+    },
+    {
+      "id": "L02-U08.transfer",
+      "stage": "transfer",
+      "prompt": "別の班に予定を引き継ぎます。ふだんは職場の近くでよく会い、明日は例外で駅の近くに九時と伝えます。時刻を強調して復唱してください。",
+      "answer": "We often meet near the office. Tomorrow we’ll meet near the station at nine. At nine.",
+      "reason": "習慣と個別の約束を別の文にします。near の後ろは二度とも場所です。",
+      "objectiveRefs": [
+        "L02-U08.goal.reading",
+        "L02-U08.goal.listening",
+        "L02-U08.goal.writing",
+        "L02-U08.goal.speaking"
+      ],
+      "targets": [
+        "L02-U08.often.frequency",
+        "L02-U08.near.close",
+        "L02-U08.meet.gather",
+        "L02-U08.adjunct",
+        "L02-U08.sound.timeStress"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U08.column",
+      "title": "よく会う、の「よく」の置き場",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ頻度を伝えるのに、often はなぜ動詞の前にも後ろにも現れるのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U08.goal.reading",
+        "L02-U08.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "同じ頻度を伝えるのに、often はなぜ動詞の前にも後ろにも現れるのでしょうか。",
+          "answerRefs": [
+            "L02-U08.block0",
+            "L02-U08.block1",
+            "L02-U08.block2",
+            "L02-U08.block3",
+            "L02-U08.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U08.block1"
+      ],
+      "connectionRefs": [
+        "L02-U08.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U08.block0",
+          "type": "connection",
+          "body": "We often meet.（よく会います）を覚えると、まず「よく」を動詞の直前に置くという予測ができます。ところが I am often here.（私はよくここにいます）では、am が動詞なのに often が後ろに来ます。では「動作の有無」で置き場を分ければよいのでしょうか。それとも、意味のまとまりと文中の位置には別々の制約が働くのでしょうか。"
+        },
+        {
+          "id": "L02-U08.block1",
+          "type": "mechanism",
+          "body": "主語を先に置き、その後ろに時制や話し手の判断を担う場所、さらに出来事や状態の内容を置くと考えます。助動詞が見える例 We can often meet.（私たちはしばしば会うことができます）では can の後、meet の前が使えます。be の文でも人称を受け持つ am の後ろに here があり、その間に often が入ります。一般動詞一つの文では動詞の手前を使います。こう並べると、動きを伴うかに関係なく、三つの並びを予測できます。"
+        },
+        {
+          "id": "L02-U08.block2",
+          "type": "evidence",
+          "body": "British Council の頻度表現の解説は、一語の頻度表現の基本位置として本動詞の前と be の後ろを対比します。さらに a lot で頻度を表すときには節の終わりを使うと説明しています。独自例 We meet a lot.（よく会います）は、We often meet. と似た意味です。ところが a lot をそのまま often の場所に差し込む方法では自然な文になりません。"
+        },
+        {
+          "id": "L02-U08.block3",
+          "type": "alternative",
+          "body": "一つの仮説は、短い要素ほど文の中に組み込みやすく、長い要素ほど末尾が好まれるというものです。ただし often と a lot の差だけでは長さ、語数、文法上の種類が同時に変わります。原因を長さに絞るには、同じ語を含む短い形と長い形を複数組比べて、強調や対比の有無も揃えなければなりません。"
+        },
+        {
+          "id": "L02-U08.block4",
+          "type": "limitations",
+          "body": "ここで予測したのは普段の報告で選びやすい位置です。文頭の Often, ...（よくあることだが…）のように、頻度を最初に示して後ろ全体を受ける置き方もできます。位置が異なる例に出会ったら誤りと即断せず、動詞の組み立てと、話し手が先に示したい情報を分けて観察しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U08.claim",
+          "statement": "一語の頻度表現は本動詞の前、be の後ろが基本で、頻度を表す a lot には節末の用法がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyAdverb",
+              "locator": "How often の冒頭、one-word adverbials と a lot の解説",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "基本位置の記述は移動の全面禁止や、長さが原因という証明ではない。",
+          "blockRef": "L02-U08.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyAdverb"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

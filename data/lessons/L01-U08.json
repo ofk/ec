@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U08",
+  "sourceRefs": [
+    "basicNeg",
+    "basicPresent",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "備品を貸し出せないとき、持っていないのか、あっても今は使えないのかで次の対応が変わります。",
+  "summary": "be に続く not と、do / does に続く not を見分けます。does があるとき後ろは have に戻します。",
+  "words": [
+    {
+      "id": "L01-U08.not.negative",
+      "lemma": "not",
+      "pos": "副詞",
+      "ipa": "/nɑt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "not"
+      ],
+      "meaning": "否定を作る、〜でない。",
+      "pattern": "is not available",
+      "exampleRef": "L01-U08.s1",
+      "register": "会話では短縮もよく使います。",
+      "selection": "NGSL 1.2 見出し順位 14。語義別の順位は不明。「備品の有無と使用可否を訂正する」課題に使う。",
+      "audio": {
+        "id": "L01-U08-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f36662c4bd4cc27310081ff855f1305bee106fd0df2f2784d3b9376f353d8512"
+      }
+    },
+    {
+      "id": "L01-U08.have.possess",
+      "lemma": "have",
+      "pos": "動詞",
+      "ipa": "/hæv/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "meaning": "物を持っている。",
+      "pattern": "have a key",
+      "exampleRef": "L01-U08.s2",
+      "register": "ここでは所持を表す一般動詞。",
+      "selection": "NGSL 1.2 見出し順位 8。語義別の順位は不明。「備品の有無と使用可否を訂正する」課題に使う。",
+      "audio": {
+        "id": "L01-U08-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4386d15f9013204d4eb18116b6a2905b43115dbbfc5cf5806b8d28e7979d444b"
+      }
+    },
+    {
+      "id": "L01-U08.available.free",
+      "lemma": "available",
+      "pos": "形容詞",
+      "ipa": "/əˈveɪləbəl/",
+      "syllables": 4,
+      "stress": "二音節目を強く。",
+      "forms": [
+        "available"
+      ],
+      "meaning": "利用できる、空いている。",
+      "pattern": "be available",
+      "exampleRef": "L01-U08.s1",
+      "register": "貸出や予約の可否に使います。",
+      "selection": "NGSL 1.2 見出し順位 459。語義別の順位は不明。「備品の有無と使用可否を訂正する」課題に使う。",
+      "audio": {
+        "id": "L01-U08-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a7c5d650d2cf28dbc883c63c9d16c3b9b5c1f5a27c0724c3ce2a50f455b8945e"
+      }
+    },
+    {
+      "id": "L01-U08.no.reply",
+      "lemma": "no",
+      "pos": "応答語",
+      "ipa": "/noʊ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "no"
+      ],
+      "meaning": "いいえ。",
+      "pattern": "No, I don't.",
+      "exampleRef": "L01-U08.s2",
+      "register": "問いに対する否定の返事。",
+      "selection": "NGSL 1.2 見出し順位 60。語義別の順位は不明。「備品の有無と使用可否を訂正する」課題に使う。",
+      "audio": {
+        "id": "L01-U08-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2a4445bc3a60ef56e4307d3b86afab31251d9ef6e72df8ac906d058ac06b6243"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U08.negation",
+      "form": "主語 ＋ be ＋ not ／ 主語 ＋ do・does ＋ not ＋ 原形",
+      "meaning": "状態と所持を別々に否定します。",
+      "conditions": "The key is not available. では is の後に not。We do not have the key. では do を置き、その後に not を入れます。No は質問への否定の返事です。",
+      "contrast": "一人の Jo では Jo has ... を Jo does not have ... にします。does と has の両方に三人称単数を付けません。",
+      "exampleRef": "L01-U08.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U08.sound.negative",
+      "rule": "isn't、don't、doesn't は n の響きと後ろの語の始まりまで聞きます。",
+      "contrast": "最後の /t/ が弱くても肯定とは限りません。まず完全形で区切り、次に短縮形に戻します。",
+      "exampleRef": "L01-U08.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U08.s1",
+      "en": "The key is not available.",
+      "ja": "その鍵は使用できません。",
+      "analysis": "is のすぐ後が not。鍵がないとは言っていません。",
+      "constructionRefs": [
+        "L01-U08.negation"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "not",
+          "senseRef": "L01-U08.not.negative"
+        },
+        {
+          "surface": "available",
+          "senseRef": "L01-U08.available.free"
+        }
+      ],
+      "audio": {
+        "id": "L01-U08-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f168950d0deb9649a51bebda7117a0e49e09cdda78929d6984874f673c6ff511"
+      }
+    },
+    {
+      "id": "L01-U08.s2",
+      "en": "No, I do not have a card.",
+      "ja": "いいえ、私はカードを持っていません。",
+      "analysis": "No は応答、not は後ろの文での否定です。",
+      "constructionRefs": [
+        "L01-U08.negation"
+      ],
+      "tokens": [
+        {
+          "surface": "No",
+          "senseRef": "L01-U08.no.reply"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "not",
+          "senseRef": "L01-U08.not.negative"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L01-U08.have.possess"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        }
+      ],
+      "audio": {
+        "id": "L01-U08-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ed23b9f222818f200a7cf774a15cf8cc7885a3681a6f4259554699ed54077444"
+      }
+    },
+    {
+      "id": "L01-U08.s3",
+      "en": "Jo does not have a key.",
+      "ja": "ジョーは鍵を持っていません。",
+      "analysis": "does に主語との一致が現れ、have は原形です。",
+      "constructionRefs": [
+        "L01-U08.negation"
+      ],
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "does",
+          "gloss": "疑問・否定を作る助動詞"
+        },
+        {
+          "surface": "not",
+          "senseRef": "L01-U08.not.negative"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L01-U08.have.possess"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U08-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "51dec6f6a1626cb524c11deac6d4d5e7d4e92462c445557215aadcf64a8f7228"
+      }
+    },
+    {
+      "id": "L01-U08.s4",
+      "en": "We have a key. It isn't available.",
+      "ja": "私たちは鍵を持っていますが、使えません。",
+      "analysis": "二文目だけが否定。it は鍵です。",
+      "constructionRefs": [
+        "L01-U08.negation"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L01-U08.have.possess"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "It",
+          "gloss": "それ"
+        },
+        {
+          "surface": "isn't",
+          "gloss": "〜でない"
+        },
+        {
+          "surface": "available",
+          "senseRef": "L01-U08.available.free"
+        }
+      ],
+      "audio": {
+        "id": "L01-U08-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "20cda1ab433cd6d2f2c2031de2896790b82de0f2a32e61e5b985bdbeca9ea2a8"
+      }
+    },
+    {
+      "id": "L01-U08.s5",
+      "en": "Lee doesn't have a card.",
+      "ja": "リーはカードを持っていません。",
+      "analysis": "doesn't を does not に戻すと否定が確認できます。",
+      "constructionRefs": [
+        "L01-U08.negation"
+      ],
+      "tokens": [
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "doesn't",
+          "gloss": "〜しない"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L01-U08.have.possess"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        }
+      ],
+      "audio": {
+        "id": "L01-U08-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "534a2deb47fe7a211dcbd3b763b7134bf3af178e754c63243d1ef4bd59901846"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U08.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The fan isn't available. だけで、扇風機が倉庫に一台もないと言えますか。",
+      "answer": "言えません。",
+      "reason": "使用できない理由までは示していません。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading"
+      ],
+      "targets": [
+        "L01-U08.available.free",
+        "L01-U08.negation"
+      ]
+    },
+    {
+      "id": "L01-U08.explanation",
+      "stage": "explanation",
+      "prompt": "備品の有無と使用可否を訂正するときに、何を先に判断しますか。",
+      "answer": "The key is not available. では is の後に not。We do not have the key. では do を置き、その後に not を入れます。No は質問への否定の返事です。",
+      "reason": "一人の Jo では Jo has ... を Jo does not have ... にします。does と has の両方に三人称単数を付けません。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading",
+        "L01-U08.goal.listening",
+        "L01-U08.goal.writing",
+        "L01-U08.goal.speaking"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.no.reply",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    },
+    {
+      "id": "L01-U08.worked",
+      "stage": "worked",
+      "prompt": "Jo does not have a key.　文を区切り、意味を追います。",
+      "answer": "ジョーは鍵を持っていません。",
+      "reason": "does に主語との一致が現れ、have は原形です。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.negation"
+      ]
+    },
+    {
+      "id": "L01-U08.completion",
+      "stage": "completion",
+      "prompt": "Jo does not ___ the key. に have と has のどちらを入れますか。",
+      "answer": "have",
+      "reason": "does が現在の三人称単数を示します。",
+      "objectiveRefs": [
+        "L01-U08.goal.writing"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.negation"
+      ]
+    },
+    {
+      "id": "L01-U08.retrieval",
+      "stage": "retrieval",
+      "prompt": "「いいえ、鍵は持っていません。カードも使えません」を完全形と短縮形で書いて、声にします。",
+      "answer": "No, I do not have a key. The card is not available. → No, I don't have a key. The card isn't available.",
+      "reason": "所持には do not、利用可否には is not。n の響きも確認します。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading",
+        "L01-U08.goal.writing",
+        "L01-U08.goal.speaking"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.no.reply",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    },
+    {
+      "id": "L01-U08.processing",
+      "stage": "processing",
+      "prompt": "I don't have a fan. Jo has one. では誰が持っていますか。",
+      "answer": "ジョー。",
+      "reason": "don't が否定するのは話者の所持だけ。one は扇風機一台を受けます。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading"
+      ],
+      "targets": [
+        "L01-U08.have.possess",
+        "L01-U08.negation"
+      ]
+    },
+    {
+      "id": "L01-U08.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「備品の有無と使用可否を訂正する」場面の内容を日本語で復元してください。",
+      "answer": "We have a key. It isn't available.　私たちは鍵を持っていますが、使えません。",
+      "reason": "二文目だけが否定。it は鍵です。 最後の /t/ が弱くても肯定とは限りません。まず完全形で区切り、次に短縮形に戻します。",
+      "sentenceRef": "L01-U08.s4",
+      "objectiveRefs": [
+        "L01-U08.goal.listening"
+      ],
+      "targets": [
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    },
+    {
+      "id": "L01-U08.writing",
+      "stage": "writing",
+      "prompt": "リーにはカードがなく、扇風機も利用できないと、二種類の否定平叙文で書きます。",
+      "answer": "Lee does not have a card. The fan is not available.",
+      "reason": "have の前に does not、is の後に not。",
+      "objectiveRefs": [
+        "L01-U08.goal.writing"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.negation"
+      ]
+    },
+    {
+      "id": "L01-U08.speaking",
+      "stage": "speaking",
+      "prompt": "貸出用カードを持っているか聞かれました。持っていないと否定し、鍵も利用できないと答えます。",
+      "answer": "No, I don't have a card. The key isn't available.",
+      "reason": "No だけで済ませず、どの状態を否定するかを補います。",
+      "objectiveRefs": [
+        "L01-U08.goal.speaking"
+      ],
+      "targets": [
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.no.reply",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    },
+    {
+      "id": "L01-U08.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、短縮否定の聞き分けに注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Lee doesn't have a card.　リーはカードを持っていません。",
+      "reason": "isn't、don't、doesn't は n の響きと後ろの語の始まりまで聞きます。",
+      "sentenceRef": "L01-U08.s5",
+      "objectiveRefs": [
+        "L01-U08.goal.listening",
+        "L01-U08.goal.speaking"
+      ],
+      "targets": [
+        "L01-U08.have.possess",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    },
+    {
+      "id": "L01-U08.revisit",
+      "stage": "revisit",
+      "prompt": "「いいえ、ベンは鍵を持っていません。そのカードも使用不可です」を見ずに短縮形で言い、not を戻します。",
+      "answer": "No, Ben doesn't have a key. The card isn't available. → No, Ben does not have a key. The card is not available.",
+      "reason": "has に戻せるのは does のない肯定文です。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading",
+        "L01-U08.goal.writing",
+        "L01-U08.goal.speaking"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.no.reply",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    },
+    {
+      "id": "L01-U08.transfer",
+      "stage": "transfer",
+      "prompt": "予約先で扇風機があるか聞かれました。手元には無いと伝え、別室にはあるものの使用できないと口頭とメールで説明します。",
+      "answer": "No, I don't have a fan. They have a fan. It isn't available.",
+      "reason": "別室の担当者を they としました。have と be の否定を分けて、短縮形にも n を残します。",
+      "objectiveRefs": [
+        "L01-U08.goal.reading",
+        "L01-U08.goal.writing",
+        "L01-U08.goal.speaking"
+      ],
+      "targets": [
+        "L01-U08.not.negative",
+        "L01-U08.have.possess",
+        "L01-U08.available.free",
+        "L01-U08.no.reply",
+        "L01-U08.negation",
+        "L01-U08.sound.negative"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U08.column",
+      "title": "否定文で has が姿を消す理由",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "Jo has a key. を否定すると、なぜ does の後に has を残さないのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U08.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "Jo has a key. を否定すると、なぜ does の後に has を残さないのでしょうか。",
+          "answerRefs": [
+            "L01-U08.connection",
+            "L01-U08.mechanism",
+            "L01-U08.evidence",
+            "L01-U08.alternative",
+            "L01-U08.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U08.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U08.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U08.connection",
+          "type": "connection",
+          "body": "肯定の Jo has a key.（ジョーは鍵を持つ）と否定の Jo does not have a key.（ジョーは鍵を持たない）を並べます。増えたはずの否定の印に目を奪われがちですが、has が have に戻ったことも同じくらい重要です。これを覚えるために have 専用の例外を作る必要があるでしょうか。"
+        },
+        {
+          "id": "L01-U08.mechanism",
+          "type": "mechanism",
+          "body": "一つの短い節で、現在という時制と三人称単数という主語の情報を、動詞の列のどこで示すかを調べます。肯定文で動詞が一語なら have 自身がその情報を引き受け、has という形を選びます。否定を作るために助け役の do が前に入ると、この位置が時制と一致を引き受けて does になります。後ろには所持という意味を担う have が原形で残ります。情報の置き場所を一つにするという分析です。"
+        },
+        {
+          "id": "L01-U08.evidence",
+          "type": "evidence",
+          "body": "British Council の Questions and negatives の表では一般動詞と be の否定が別々に整理され、所持の have にも do を使った否定が示されています。Present simple に載る三人称単数の疑問文でも does の後には原形が来ます。そこで、以前の Ken takes the bus.（ケンはバスに乗る）に同じ予測を適用すると、Ken does not take the bus.（ケンはバスに乗らない）となります。have だけの特別な変化という説明より広く使えます。"
+        },
+        {
+          "id": "L01-U08.alternative",
+          "type": "alternative",
+          "body": "一方、「否定なら必ず do を挿入する」という説明では Jo is not ready.（ジョーは準備できていない）が例外になります。be は自分で時制と一致を示し、その直後に not を取れるため、追加の助け役を要求しません。not の有無だけでなく、どの種類の動詞がすでにあるかを見る必要があります。"
+        },
+        {
+          "id": "L01-U08.limitations",
+          "type": "limitations",
+          "body": "この説明は現代の一般的な短文を整理するモデルです。所持の have が直接前に出る疑問文などの別形式も資料に挙がりますし、この配置がいつ生じたかは現在の文例だけから決まりません。ここでは does が見えたときに原形を予測し、実際の文と照らすところまでが検査できる範囲です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U08.claim",
+          "statement": "三人称単数の現在形で do による否定を作るとき、does の後の本動詞は原形になる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicPresent",
+              "locator": "Present simple questions / Present simple and present time",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "所持の have の一般的な型に限る。すべての英語変種に唯一の形式を要求しない。",
+          "blockRef": "L01-U08.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicNeg",
+        "basicPresent"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U09",
+  "sourceRefs": [
+    "basicNeg",
+    "basicPresent",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "受付にいる相手の手が空いているか、必要な物を持っているかを順に尋ねます。質問を始める語が短い返事の鍵です。",
+  "summary": "状態は Are you ...?、所持は Do you have ...?。返事では you を自分の I に切り替えます。",
+  "words": [
+    {
+      "id": "L01-U09.do.auxiliary",
+      "lemma": "do",
+      "pos": "助動詞",
+      "ipa": "/du/",
+      "syllables": 1,
+      "stress": "単独の強形は一音節。",
+      "forms": [
+        "do",
+        "does",
+        "did"
+      ],
+      "meaning": "一般動詞の疑問や短い返事を作る。",
+      "pattern": "Do you have ...?",
+      "exampleRef": "L01-U09.s2",
+      "register": "身体動作を表す do と用途が違います。",
+      "selection": "NGSL 1.2 見出し順位 21。語義別の順位は不明。「受付で利用条件を確かめる」課題に使う。",
+      "audio": {
+        "id": "L01-U09-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6d418f19569d367ef587b7162c3e1f77f1d0145eba6bdf6f49e5869205a02796"
+      }
+    },
+    {
+      "id": "L01-U09.you.addressee",
+      "lemma": "you",
+      "pos": "代名詞",
+      "ipa": "/ju/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "you"
+      ],
+      "meaning": "あなた、あなた方。",
+      "pattern": "Are you ...?",
+      "exampleRef": "L01-U09.s1",
+      "register": "相手が一人でも複数でも同じです。",
+      "selection": "NGSL 1.2 見出し順位 10。語義別の順位は不明。「受付で利用条件を確かめる」課題に使う。",
+      "audio": {
+        "id": "L01-U09-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9352040c0bbc0980b41edc6bc36a623aa96f403f5059419bc326731ea27a8d1d"
+      }
+    },
+    {
+      "id": "L01-U09.yes.reply",
+      "lemma": "yes",
+      "pos": "応答語",
+      "ipa": "/jɛs/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "yes"
+      ],
+      "meaning": "はい。",
+      "pattern": "Yes, I am.",
+      "exampleRef": "L01-U09.s1",
+      "register": "肯定の返事です。",
+      "selection": "NGSL 1.2 見出し順位 228。語義別の順位は不明。「受付で利用条件を確かめる」課題に使う。",
+      "audio": {
+        "id": "L01-U09-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "55dbaaf4803febea94635486405813dbede61d2c12eccebd935ac98e2ba76da9"
+      }
+    },
+    {
+      "id": "L01-U09.free.available",
+      "lemma": "free",
+      "pos": "形容詞",
+      "ipa": "/fri/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "free"
+      ],
+      "meaning": "ここでは手が空いている。",
+      "pattern": "Are you free?",
+      "exampleRef": "L01-U09.s1",
+      "register": "無料の意味もあるので場面に注意します。",
+      "selection": "NGSL 1.2 見出し順位 395。語義別の順位は不明。「受付で利用条件を確かめる」課題に使う。",
+      "audio": {
+        "id": "L01-U09-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "03757c53c5ff53219453839d4a20ef4a748e6b857574d8023ce459c337663b88"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U09.polar",
+      "form": "Are you ...? ／ Do you ...?",
+      "meaning": "相手の状態や行為について、肯定か否定かで答えられる質問を作ります。",
+      "conditions": "You are free. は Are you free? にします。You have a card. は Do you have a card? です。応答は Yes, I am. や No, I don't. のようにコンマで区切りピリオドで終えます。",
+      "contrast": "Do you ...? の返事なら I do、Are you ...? なら I am。I'm だけで肯定の短い返事を終えません。",
+      "exampleRef": "L01-U09.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U09.sound.rise",
+      "rule": "確認を求める読みでは Are you free? の free 付近で声を上げてみます。",
+      "contrast": "語順と場面も手掛かりです。すべての質問が上がるわけではなく、合成音声は抑揚の正解を一つに決めるものではありません。",
+      "exampleRef": "L01-U09.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U09.s1",
+      "en": "Are you free? Yes, I am.",
+      "ja": "今お時間ありますか。はい、あります。",
+      "analysis": "are が先に来ます。返事の主語は I なので am です。",
+      "constructionRefs": [
+        "L01-U09.polar"
+      ],
+      "tokens": [
+        {
+          "surface": "Are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "free",
+          "senseRef": "L01-U09.free.available"
+        },
+        {
+          "surface": "Yes",
+          "senseRef": "L01-U09.yes.reply"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "am",
+          "gloss": "〜である"
+        }
+      ],
+      "audio": {
+        "id": "L01-U09-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "823528c95d30b31815121985568ff27d7be0b092def7f4e544877c0350d64094"
+      }
+    },
+    {
+      "id": "L01-U09.s2",
+      "en": "Do you have a card? No, I don't.",
+      "ja": "カードを持っていますか。いいえ。",
+      "analysis": "一般動詞 have の質問なので返事も do の仲間です。",
+      "constructionRefs": [
+        "L01-U09.polar"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "senseRef": "L01-U09.do.auxiliary"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "don't",
+          "gloss": "〜しない"
+        }
+      ],
+      "audio": {
+        "id": "L01-U09-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "82cd8bfb143188ab8f4d328a65d31053669aff93693f034f4bc24186bb721a22"
+      }
+    },
+    {
+      "id": "L01-U09.s3",
+      "en": "Do you need the key? Yes, I do.",
+      "ja": "その鍵が必要ですか。はい。",
+      "analysis": "do に続く need the key は答えで繰り返していません。",
+      "constructionRefs": [
+        "L01-U09.polar"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "senseRef": "L01-U09.do.auxiliary"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "Yes",
+          "senseRef": "L01-U09.yes.reply"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "do",
+          "senseRef": "L01-U09.do.auxiliary"
+        }
+      ],
+      "audio": {
+        "id": "L01-U09-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "063a7c1cd9871f17102ec90f23eb51e9df59e2c519b44db4e7840f2c6118a89f"
+      }
+    },
+    {
+      "id": "L01-U09.s4",
+      "en": "Are you ready? No, I'm not. Do you need a pen? Yes, I do.",
+      "ja": "準備できましたか。いいえ。ペンが必要ですか。はい。",
+      "analysis": "二つ目だけが肯定です。質問の先頭も異なります。",
+      "constructionRefs": [
+        "L01-U09.polar"
+      ],
+      "tokens": [
+        {
+          "surface": "Are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "ready",
+          "gloss": "準備ができた"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "私は〜です"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "Do",
+          "senseRef": "L01-U09.do.auxiliary"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "Yes",
+          "senseRef": "L01-U09.yes.reply"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "do",
+          "senseRef": "L01-U09.do.auxiliary"
+        }
+      ],
+      "audio": {
+        "id": "L01-U09-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b28e54d83857a91d90221a8718695a3eafdcb62c4d7deb805abe86c9693076ce"
+      }
+    },
+    {
+      "id": "L01-U09.s5",
+      "en": "Are you free? No, I'm not.",
+      "ja": "手が空いていますか。いいえ。",
+      "analysis": "一問目の最後を上げ、返事で落ち着かせる練習をします。",
+      "constructionRefs": [
+        "L01-U09.polar"
+      ],
+      "tokens": [
+        {
+          "surface": "Are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "you",
+          "senseRef": "L01-U09.you.addressee"
+        },
+        {
+          "surface": "free",
+          "senseRef": "L01-U09.free.available"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "私は〜です"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        }
+      ],
+      "audio": {
+        "id": "L01-U09-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a7f958ace72279a7326f9c68b260a31be473ac3f8f5ac2208d0d8d8e051c730e"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U09.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Do you free? で「手が空いていますか」と聞けますか。",
+      "answer": "Are you free? です。",
+      "reason": "ここでの free は状態を表す形容詞です。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.free.available",
+        "L01-U09.polar"
+      ]
+    },
+    {
+      "id": "L01-U09.explanation",
+      "stage": "explanation",
+      "prompt": "受付で利用条件を確かめるときに、何を先に判断しますか。",
+      "answer": "You are free. は Are you free? にします。You have a card. は Do you have a card? です。応答は Yes, I am. や No, I don't. のようにコンマで区切りピリオドで終えます。",
+      "reason": "Do you ...? の返事なら I do、Are you ...? なら I am。I'm だけで肯定の短い返事を終えません。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading",
+        "L01-U09.goal.listening",
+        "L01-U09.goal.writing",
+        "L01-U09.goal.speaking"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.free.available",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    },
+    {
+      "id": "L01-U09.worked",
+      "stage": "worked",
+      "prompt": "Do you need the key? Yes, I do.　文を区切り、意味を追います。",
+      "answer": "その鍵が必要ですか。はい。",
+      "reason": "do に続く need the key は答えで繰り返していません。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.polar"
+      ]
+    },
+    {
+      "id": "L01-U09.completion",
+      "stage": "completion",
+      "prompt": "___ you use the card? Yes, I ___. 同じ語を入れます。",
+      "answer": "Do you use the card? Yes, I do.",
+      "reason": "一般動詞 use の疑問文です。",
+      "objectiveRefs": [
+        "L01-U09.goal.writing"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.polar"
+      ]
+    },
+    {
+      "id": "L01-U09.retrieval",
+      "stage": "retrieval",
+      "prompt": "「お時間ありますか。はい。鍵は持っていますか。はい」を英語で書き、問いの最後を上げます。",
+      "answer": "Are you free? Yes, I am. Do you have a key? Yes, I do.",
+      "reason": "質問と返事で主語が入れ替わります。疑問符、コンマ、ピリオドも確認します。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading",
+        "L01-U09.goal.writing",
+        "L01-U09.goal.speaking"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.free.available",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    },
+    {
+      "id": "L01-U09.processing",
+      "stage": "processing",
+      "prompt": "Are you the driver? Yes, I am. Do you have a card? No, I don't. で確認できたことは？",
+      "answer": "相手は担当運転手で、カードを持っていません。",
+      "reason": "Yes は最初、No は後の質問に対応します。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.polar"
+      ]
+    },
+    {
+      "id": "L01-U09.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「受付で利用条件を確かめる」場面の内容を日本語で復元してください。",
+      "answer": "Are you ready? No, I'm not. Do you need a pen? Yes, I do.　準備できましたか。いいえ。ペンが必要ですか。はい。",
+      "reason": "二つ目だけが肯定です。質問の先頭も異なります。 語順と場面も手掛かりです。すべての質問が上がるわけではなく、合成音声は抑揚の正解を一つに決めるものではありません。",
+      "sentenceRef": "L01-U09.s4",
+      "objectiveRefs": [
+        "L01-U09.goal.listening"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    },
+    {
+      "id": "L01-U09.writing",
+      "stage": "writing",
+      "prompt": "「手が空いていますか。いいえ。ペンは使いますか。はい」を会話の形で書き、三種類の句読点を確かめます。",
+      "answer": "Are you free? No, I'm not. Do you use a pen? Yes, I do.",
+      "reason": "質問の末尾に ?、応答語の直後にコンマ、答えの末尾にピリオドです。",
+      "objectiveRefs": [
+        "L01-U09.goal.writing"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.free.available",
+        "L01-U09.polar"
+      ]
+    },
+    {
+      "id": "L01-U09.speaking",
+      "stage": "speaking",
+      "prompt": "役割メモは「空き時間あり、カード所持なし」。受付役として二点を尋ね、客に替わって答えます。問いは確認の上昇で。",
+      "answer": "Are you free? Yes, I am. Do you have a card? No, I don't.",
+      "reason": "状態には be、所持には do。交代後は I にします。",
+      "objectiveRefs": [
+        "L01-U09.goal.speaking"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.free.available",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    },
+    {
+      "id": "L01-U09.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、確認の上昇と句末に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Are you free? No, I'm not.　手が空いていますか。いいえ。",
+      "reason": "確認を求める読みでは Are you free? の free 付近で声を上げてみます。",
+      "sentenceRef": "L01-U09.s5",
+      "objectiveRefs": [
+        "L01-U09.goal.listening",
+        "L01-U09.goal.speaking"
+      ],
+      "targets": [
+        "L01-U09.you.addressee",
+        "L01-U09.free.available",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    },
+    {
+      "id": "L01-U09.revisit",
+      "stage": "revisit",
+      "prompt": "相手が空いていて鍵も必要だとします。二つの質問と肯定の短答を見ずに言い、文末の音を確認します。",
+      "answer": "Are you free? Yes, I am. Do you need a key? Yes, I do.",
+      "reason": "free は状態、need は一般動詞。確認として質問を上げてみます。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading",
+        "L01-U09.goal.writing",
+        "L01-U09.goal.speaking"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.free.available",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    },
+    {
+      "id": "L01-U09.transfer",
+      "stage": "transfer",
+      "prompt": "会議の司会を交代したい場面で、同僚が空いているか、配布用カードを使うかを聞き、どちらにも肯定で答える台本を読みます。",
+      "answer": "Are you free? Yes, I am. Do you use the cards? Yes, I do.",
+      "reason": "二つ目の動詞が have から use に替わっても do。確認の抑揚と応答の区切りを保ちます。",
+      "objectiveRefs": [
+        "L01-U09.goal.reading",
+        "L01-U09.goal.writing",
+        "L01-U09.goal.speaking"
+      ],
+      "targets": [
+        "L01-U09.do.auxiliary",
+        "L01-U09.you.addressee",
+        "L01-U09.yes.reply",
+        "L01-U09.free.available",
+        "L01-U09.polar",
+        "L01-U09.sound.rise"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U09.column",
+      "title": "短い返事が運ぶ文の骨格",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "Yes, I do. の do からどうして「持っている」とも「使う」とも分かるのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U09.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "Yes, I do. の do からどうして「持っている」とも「使う」とも分かるのでしょうか。",
+          "answerRefs": [
+            "L01-U09.connection",
+            "L01-U09.mechanism",
+            "L01-U09.evidence",
+            "L01-U09.alternative",
+            "L01-U09.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U09.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U09.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U09.connection",
+          "type": "connection",
+          "body": "Do you have a key?（鍵を持っていますか）と Do you use a key?（鍵を使いますか）に対して、どちらにも Yes, I do. と答えられます。返事を紙片に写してばらばらにしたら、どちらの問いへの答えかは分かりません。会話では何が紙片に足されたのでしょうか。"
+        },
+        {
+          "id": "L01-U09.mechanism",
+          "type": "mechanism",
+          "body": "まず、質問を聞いた時点で、相手が鍵を持つ場合と持たない場合の二つが検討の対象になります。肯定の Yes は前者を選びます。I で答える人を示し、do が、質問された一般動詞の述語をそのまま使えばよいという手掛かりになります。ここでいう述語とは、主語について何を述べているかを担う部分で、最初の問いでは have a key（鍵を持つ）です。鍵という語だけを補っても、持つか使うかまでは復元できません。"
+        },
+        {
+          "id": "L01-U09.evidence",
+          "type": "evidence",
+          "body": "British Council の Questions and negatives は be の疑問での語順と一般動詞の疑問での do の働きを、Present simple は主語による do と does の違いを示します。これを利用し、Are you free?（手が空いていますか）には Yes, I am.、Do you need a key?（鍵が必要ですか）には Yes, I do. と対応を取れます。質問に現れた文の骨格が短い返事にも残ります。"
+        },
+        {
+          "id": "L01-U09.alternative",
+          "type": "alternative",
+          "body": "「最初の語を単純にコピーする」という仮説も試せます。Do にはうまくいくのに、Are では失敗します。尋ねられた you が答えの I に変わるため、be は are から am に替わります。音のコピーよりも、どの種類の文かを保ちつつ新しい主語に一致させる説明のほうが、両方の例を予測できます。"
+        },
+        {
+          "id": "L01-U09.limitations",
+          "type": "limitations",
+          "body": "この仕組みは直前の話題が共有されている場合に特によく働きます。質問が二つ重なれば、Yes, I do. だけではどれを肯定したか曖昧になります。省かれた意味が文脈から復元できるという観察と、話し手が頭の中で全文を一度作り、後から音だけを削除したという仮説も区別しましょう。短い対話例だけで後者まで証明することはできません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U09.claim",
+          "statement": "現在の一般動詞の疑問で do または does が使われ、be の疑問では主語と be の順が替わる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicPresent",
+              "locator": "Present simple questions / Present simple and present time",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "短い返事の復元は教材例に対する分析。実際の理解にかかる時間や脳内表現は測定していない。",
+          "blockRef": "L01-U09.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicNeg",
+        "basicPresent"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

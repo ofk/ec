@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U06",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "wordClass"
+  ],
+  "introduction": "掲示の Work は「仕事」という項目名にも、「働いて」という指示にもなります。辞書で候補を集めたら、次はその語が入る場所を確認します。",
+  "words": [
+    {
+      "id": "work.labor",
+      "lemma": "work",
+      "pos": "名詞・動詞",
+      "ipa": "/wɝk/",
+      "forms": [
+        "work"
+      ],
+      "syllables": 1,
+      "stress": "一音節。r を含んだ母音が中心。",
+      "meaning": "仕事。動詞なら働く。",
+      "register": "仕事一般を指す名詞なら通常は数えない。",
+      "pattern": "We work.",
+      "exampleRef": "L00-U06.s1",
+      "selection": "NGSL 1.2 見出し順位 67。語義別の順位は不明。作業名と実行指示を区別するために選んだ語。",
+      "audio": {
+        "id": "L00-U06-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b89998d1a0926cbafd21898d524e52acb42efb4a5a26ad9b3a2dd0c7b7d38064"
+      }
+    },
+    {
+      "id": "plan.design",
+      "lemma": "plan",
+      "pos": "名詞・動詞",
+      "ipa": "/plæn/",
+      "forms": [
+        "plan"
+      ],
+      "syllables": 1,
+      "stress": "一音節。pl の間に母音を挟まない。",
+      "meaning": "計画。動詞なら計画を立てる。",
+      "register": "一つの案を表す名詞なら数えられる。",
+      "pattern": "a plan / We plan.",
+      "exampleRef": "L00-U06.s2",
+      "selection": "NGSL 1.2 見出し順位 232。語義別の順位は不明。作業名と実行指示を区別するために選んだ語。",
+      "audio": {
+        "id": "L00-U06-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0bbcbcbf8134062bb89009bcb10adef9f2d4d212f569291cdd3956ee77ad1b05"
+      }
+    },
+    {
+      "id": "we.team",
+      "lemma": "we",
+      "pos": "代名詞",
+      "ipa": "/wiː/",
+      "forms": [
+        "we"
+      ],
+      "syllables": 1,
+      "stress": "通常は続く動詞より弱い。",
+      "meaning": "私たち。話し手を含む集団。",
+      "register": "聞き手を含めるかは場面で決まる。",
+      "pattern": "We ＋ 動詞",
+      "exampleRef": "L00-U06.s1",
+      "selection": "NGSL 1.2 見出し順位 16。語義別の順位は不明。作業名と実行指示を区別するために選んだ語。",
+      "audio": {
+        "id": "L00-U06-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9e732d30adf99395defea4a5895fa6606db0e39fb728379a3be31e82975e3275"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U06.category",
+      "form": "We ＋ 動詞",
+      "meaning": "話し手を含む組が行うことを述べます。",
+      "conditions": "ここでの we は主語。後ろに現在の動作・習慣を述べる動詞を置きます。",
+      "contrast": "a plan は一つの案を指す名詞のまとまりで、誰かが計画するとはまだ述べていません。",
+      "exampleRef": "L00-U06.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U06.sound.wordStress",
+      "rule": "初めて行動を知らせる返答では We WORK. の動詞に山を作ります。",
+      "contrast": "誰がするのかを訂正するときは WE work. も可能です。強さだけで品詞を決めないでください。",
+      "exampleRef": "L00-U06.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U06.s1",
+      "en": "We work.",
+      "ja": "私たちは働きます。",
+      "analysis": "動作を述べる位置の work。",
+      "constructionRefs": [
+        "L00-U06.category"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "we.team"
+        },
+        {
+          "surface": "work",
+          "senseRef": "work.labor"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "391174600f71dc4cf7f6215e1019d28f8e373cc82138b8d3ee169ef4b5085a40"
+      }
+    },
+    {
+      "id": "L00-U06.s2",
+      "en": "A plan.",
+      "ja": "一つの計画。",
+      "analysis": "a があるのでここは名詞。",
+      "constructionRefs": [
+        "L00-U06.category"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "plan",
+          "senseRef": "plan.design"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "987397def04fa13f7f466faade28de5d621713a9a11e9acc648a5b548b503b09"
+      }
+    },
+    {
+      "id": "L00-U06.s3",
+      "en": "We plan.",
+      "ja": "私たちは計画を立てます。",
+      "analysis": "今度は動詞です。",
+      "constructionRefs": [
+        "L00-U06.category"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "we.team"
+        },
+        {
+          "surface": "plan",
+          "senseRef": "plan.design"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0cc622f51c91b943daa9e537e2e98ea27be4de9e2abdad19d3009387e80a24cc"
+      }
+    },
+    {
+      "id": "L00-U06.s4",
+      "en": "We plan. We work.",
+      "ja": "私たちは計画を立てます。私たちは働きます。",
+      "analysis": "同じ主語で動詞だけが変わります。",
+      "constructionRefs": [
+        "L00-U06.category"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "we.team"
+        },
+        {
+          "surface": "plan",
+          "senseRef": "plan.design"
+        },
+        {
+          "surface": "We",
+          "senseRef": "we.team"
+        },
+        {
+          "surface": "work",
+          "senseRef": "work.labor"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b5d8f49b821407c8840c2d95ba079f0dadabc3f7e8058299c001610922dbcc4b"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U06.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "ホワイトボードに Plan と一語だけあれば、案の名前か指示か決められますか。",
+      "answer": "文脈が必要です。",
+      "reason": "同じ形が複数の役割を担えます。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.explanation",
+      "stage": "explanation",
+      "prompt": "「物や事柄を指す」「動作を述べる」を a と we の直後で比べます。",
+      "answer": "a plan は名詞を含むまとまり、We plan. は文です。We work. も同じ仕組みです。",
+      "reason": "名詞・動詞は語の種類、主語は文で果たす働きです。we は代名詞で、ここでは主語になります。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.listening",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.worked",
+      "stage": "worked",
+      "prompt": "We plan. の plan を work に替えます。",
+      "answer": "We work.",
+      "reason": "動詞の場所に別の動詞を入れ、主語を残せます。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.completion",
+      "stage": "completion",
+      "prompt": "「一つの計画」なら ___ plan の先頭は a と we のどちらですか。",
+      "answer": "a。",
+      "reason": "人の行動を報告していません。",
+      "objectiveRefs": [
+        "L00-U06.goal.writing"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.retrieval",
+      "stage": "retrieval",
+      "prompt": "私たち、働く、計画するの三語を思い出し、動詞を目立たせて二文を言います。",
+      "answer": "We WORK. We PLAN.",
+      "reason": "同じ主語に異なる動作を結びます。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.listening",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.processing",
+      "stage": "processing",
+      "prompt": "A plan. We plan. で実際に行為者が示されるのはどちらですか。",
+      "answer": "後者。話し手を含む人々です。",
+      "reason": "a は行為者を表しません。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.listening",
+      "stage": "listening",
+      "prompt": "行動の報告を聞き、仕事と計画のどちらが先か答えてください。",
+      "answer": "計画、仕事の順です。",
+      "reason": "同じ we の後の音を聞き分けます。",
+      "objectiveRefs": [
+        "L00-U06.goal.listening"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ],
+      "sentenceRef": "L00-U06.s4"
+    },
+    {
+      "id": "L00-U06.writing",
+      "stage": "writing",
+      "prompt": "部署の役割を「私たちは働き、計画を立てる」と一行で書きます。",
+      "answer": "We work and plan.",
+      "reason": "同じ主語が二つの動詞に掛かります。",
+      "objectiveRefs": [
+        "L00-U06.goal.writing"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.speaking",
+      "stage": "speaking",
+      "prompt": "「彼らですか」と聞かれ、自分たちが計画すると強調して答えます。",
+      "answer": "WE plan.",
+      "reason": "訂正する対象は主語です。",
+      "objectiveRefs": [
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.repetition",
+      "stage": "repetition",
+      "prompt": "音声の通り二文を復唱してから順を逆にし、主語が抜けなくなったら終えます。",
+      "answer": "We plan. We work. → We work. We plan.",
+      "reason": "一文ずつ主語と動詞を対応させます。",
+      "objectiveRefs": [
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ],
+      "sentenceRef": "L00-U06.s4"
+    },
+    {
+      "id": "L00-U06.revisit",
+      "stage": "revisit",
+      "prompt": "同じ綴りで、計画という名札と私たちの行動を作り、仕事に替えられる方を読みます。",
+      "answer": "A plan. We plan. → We work.",
+      "reason": "仕事一般を意味する work は a plan と同様には数えません。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.listening",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.transfer",
+      "stage": "transfer",
+      "prompt": "別部署への申し送りです。見出しを「仕事」、本文を「私たちは計画し、働きます」として、行動を強めて読みます。",
+      "answer": "Work ／ We PLAN and WORK.",
+      "reason": "同じ work が見出しでは名詞、本文では動詞です。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.listening",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "work.labor",
+        "plan.design",
+        "we.team",
+        "L00-U06.category",
+        "L00-U06.sound.wordStress"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U06.column",
+      "title": "意味だけで品詞は決まるか",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "「計画」は行動を伴うのに、なぜ a plan の plan は名詞なのか。",
+      "requiredUnitRefs": [
+        "L00-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "「計画」は行動を伴うのに、なぜ a plan の plan は名詞なのか。",
+          "answerRefs": [
+            "L00-U06.b1",
+            "L00-U06.b2",
+            "L00-U06.b3",
+            "L00-U06.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U06.b1"
+      ],
+      "connectionRefs": [
+        "L00-U06.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U06.b0",
+          "type": "connection",
+          "body": "紙の上で plan を丸で囲み、周囲を隠してみる。将来何をするか決める話だとは見当が付く。それでも a を左に戻すか we を戻すかで、語をどんな種類として読めばよいかが変わる。ここで保たれているのは計画に関わるという意味の大枠で、変わるのは式の中で結合できる相手だ。"
+        },
+        {
+          "id": "L00-U06.b1",
+          "type": "mechanism",
+          "body": "ある形が現れられる環境の集まりを分布という。a のすぐ後ろに一語だけを置き、そこで名詞のまとまりを閉じる枠を作る。plan はここに入る。今度は We の後ろに一語だけを置いて、私たちの行動を述べる普通の文を閉じる。ここにも plan は入る。一つの位置だけで決めるより、複数の環境に同じ語を置くと、その語の使い方の幅が見える。"
+        },
+        {
+          "id": "L00-U06.b2",
+          "type": "evidence",
+          "body": "English Grammar Today の品詞の節は book にも名詞と動詞の使用があることを例示する。日本語で「本」と訳す使い方と「予約する」と訳す使い方だ。語末の形も品詞のヒントにはなるが、いつでも判定できるとは扱っていない。本章の plan の二つの用法では、綴りの末尾まで見ても違いがない。環境を操作する理由がここにある。"
+        },
+        {
+          "id": "L00-U06.b3",
+          "type": "alternative",
+          "body": "ただし一つの検査に失敗しても、ただちにその品詞から除外はできない。仕事一般を表す work を a の直後に置くと意図した読みになりにくい。a の枠が要求したのは、名詞であることに加え一個と数える解釈だからだ。芸術作品を一つと数える別の読みが浮かぶ人なら、同じ枠を受け入れても意味が動いている。取り替えた際に意味が保たれたかも記録する必要がある。"
+        },
+        {
+          "id": "L00-U06.b4",
+          "type": "limitations",
+          "body": "これだけで辞書の中に独立の二項目があるのか、一つの基礎形から別の用法が組み立てられるのかは判定できない。新しい語を教えて別の枠にもすぐ使えるかを調べれば、初めて生産性の問題に近づける。今回判断できたのは、目の前の例でどの使い方が選ばれたかまでだ。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U06.evidence0",
+          "statement": "一つの語形が複数の品詞に使われ、語尾だけでは判定できない場合がある。",
+          "limitations": "個々の語の獲得過程を記述する資料ではない。",
+          "status": "established",
+          "blockRef": "L00-U06.b2",
+          "evidence": [
+            {
+              "sourceRef": "wordClass",
+              "locator": "Major word classes、Typical word-class suffixes",
+              "relation": "本文の照合対象は「一つの語形が複数の品詞に使われ、語尾だけでは判定できない場合がある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "wordClass"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "訳語を一つに固定する前に、すぐ左と文全体を確認しましょう。明日は a plan と We plan. をそれぞれ別の用途で復元します。"
+}

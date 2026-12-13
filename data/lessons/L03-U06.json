@@ -1,0 +1,556 @@
+{
+  "id": "L03-U06",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv6"
+  ],
+  "introduction": "英語で名詞が続いても、登場人物が増えるとは限りません。人と役職の組み合わせを手掛かりに、後ろから説明されているのが誰かを見抜きます。",
+  "summary": "主語か目的語かを決めたら、名前や状態との間に be を挟み、元の文の一部に対応する関係になるか確かめます。",
+  "words": [
+    {
+      "id": "L03-U06.become.change",
+      "lemma": "become",
+      "forms": [
+        "become",
+        "becomes",
+        "became"
+      ],
+      "ipa": "/bɪˈkʌm/",
+      "pos": "動詞",
+      "syllables": 2,
+      "stress": "後半を強く。",
+      "meaning": "〜になる",
+      "register": "身分・状態の変化を示す。",
+      "selection": "NGSL 1.2 見出し順位 141。語義別頻度は不明。V+名詞/前置詞/形容詞の対象。",
+      "pattern": "become a guide",
+      "exampleRef": "L03-U06-line1",
+      "audio": {
+        "id": "L03-U06-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1ca668c722b6bc9b056cd1e7967453e08158b0bc24e0c1369fb836b34576d9f3"
+      }
+    },
+    {
+      "id": "L03-U06.keep.maintain",
+      "lemma": "keep",
+      "forms": [
+        "keep",
+        "keeps",
+        "kept"
+      ],
+      "ipa": "/kiːp/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "一音節。最後の /p/ は唇で閉じる。",
+      "meaning": "〜の状態に保つ",
+      "register": "状態を維持する対象を示します。",
+      "selection": "NGSL 1.2 見出し順位 177。語義別頻度は不明。V+名詞/前置詞/形容詞の対象。",
+      "pattern": "keep the room clean",
+      "exampleRef": "L03-U06-line2",
+      "audio": {
+        "id": "L03-U06-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ce23aad28fffeb98dfd1c0a9c48589c19fe5c2613da6ba8f26f5f5f1586a24ba"
+      }
+    },
+    {
+      "id": "L03-U06.call.name",
+      "lemma": "call",
+      "forms": [
+        "call",
+        "calls",
+        "called"
+      ],
+      "ipa": "/kɔːl/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "一音節。母音のあと舌先を上げます。",
+      "meaning": "〜と呼ぶ",
+      "register": "名前や通称を言う場合。",
+      "selection": "NGSL 1.2 見出し順位 105。語義別頻度は不明。V+名詞/前置詞/形容詞の対象。",
+      "pattern": "call him Sam",
+      "exampleRef": "L03-U06-line3",
+      "audio": {
+        "id": "L03-U06-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "93f5df5109fd81d719a8435c8d82fe1a197b230464e2deb28a53850e8bd372e7"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U06-line1",
+      "en": "Sam became a guide.",
+      "ja": "サムは案内人になりました。",
+      "analysis": "Sam と a guide は同じ人です。",
+      "tokens": [
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "became",
+          "senseRef": "L03-U06.become.change"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U06.complement"
+      ],
+      "audio": {
+        "id": "L03-U06-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5afd93615e95ddf6e553fd10b539ee0fa88b30e19135b96b897cafc31bda9651"
+      }
+    },
+    {
+      "id": "L03-U06-line2",
+      "en": "We keep the room clean.",
+      "ja": "私たちは部屋を清潔に保ちます。",
+      "analysis": "clean なのは room です。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "keep",
+          "senseRef": "L03-U06.keep.maintain"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "clean",
+          "gloss": "清潔な"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U06.complement"
+      ],
+      "audio": {
+        "id": "L03-U06-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3bbe87ef78b8138c9e5064a09caa3281aed37d38f3b935a85d5b780d7a4937f7"
+      }
+    },
+    {
+      "id": "L03-U06-line3",
+      "en": "They call her Kim.",
+      "ja": "皆は彼女をキムと呼びます。",
+      "analysis": "her と Kim が同じ人を指します。",
+      "tokens": [
+        {
+          "surface": "They",
+          "gloss": "それらは"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L03-U06.call.name"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の・彼女に"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U06.complement"
+      ],
+      "audio": {
+        "id": "L03-U06-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "61b15fffff937a50ea303f9fefb9a8a8ad0ad8521219e308d6f2588067e98878"
+      }
+    },
+    {
+      "id": "L03-U06-line4",
+      "en": "The office became quiet. Jo kept the door open.",
+      "ja": "事務所は静かになりました。ジョーはドアを開けておきました。",
+      "analysis": "quiet は事務所、open はドアの状態です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "office",
+          "gloss": "事務所"
+        },
+        {
+          "surface": "became",
+          "senseRef": "L03-U06.become.change"
+        },
+        {
+          "surface": "quiet",
+          "gloss": "静かな"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "kept",
+          "senseRef": "L03-U06.keep.maintain"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いている"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U06.complement"
+      ],
+      "audio": {
+        "id": "L03-U06-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "70d9cc7d164f79f27080622a7844460cc5c7a345b6c0e812c6fcde6009564ac2"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U06.complement",
+      "form": "主語＋become＋補語 ／ 主語＋call・keep＋目的語＋補語",
+      "meaning": "補語は主語や目的語の役割・状態を説明する語句です。become の後ろは主語、ここでの call と keep の後ろでは目的語が説明されます。",
+      "conditions": "職業名や名前のような名詞、quiet（静かな）のような形容詞が使えます。どの組が使えるかは動詞とその意味に依存します。",
+      "contrast": "I met a guide.（私は案内人に会った）なら通常は別の二人。I became a guide.（私は案内人になった）なら一人の変化です。",
+      "exampleRef": "L03-U06-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U06.sound.complementBeat",
+      "rule": "状態が新情報なら keep the room CLEAN のように末尾の補語を強く読みます。",
+      "contrast": "部屋を訂正するときは ROOM にも山を置けます。強い語が必ず補語とは限りません。",
+      "exampleRef": "L03-U06-line2"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U06-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I became a teacher. 私と教師、何人が登場しますか。",
+      "answer": "一人。",
+      "reason": "教師は私の新しい職業です。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading"
+      ],
+      "targets": [
+        "L03-U06.complement"
+      ]
+    },
+    {
+      "id": "L03-U06-explanation",
+      "stage": "explanation",
+      "prompt": "「主語＋become＋補語 ／ 主語＋call・keep＋目的語＋補語」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "補語は主語や目的語の役割・状態を説明する語句です。become の後ろは主語、ここでの call と keep の後ろでは目的語が説明されます。　become a guide ／ keep the room clean ／ call him Sam",
+      "reason": "I met a guide.（私は案内人に会った）なら通常は別の二人。I became a guide.（私は案内人になった）なら一人の変化です。 部屋を訂正するときは ROOM にも山を置けます。強い語が必ず補語とは限りません。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-listening",
+        "L03-U06-goal-writing",
+        "L03-U06-goal-speaking"
+      ],
+      "targets": [
+        "L03-U06.become.change",
+        "L03-U06.keep.maintain",
+        "L03-U06.call.name",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ]
+    },
+    {
+      "id": "L03-U06-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。We keep the room clean.",
+      "answer": "We keep the room clean.　私たちは部屋を清潔に保ちます。",
+      "reason": "clean なのは room です。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-writing"
+      ],
+      "targets": [
+        "L03-U06.keep.maintain",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ],
+      "sentenceRef": "L03-U06-line2"
+    },
+    {
+      "id": "L03-U06-completion",
+      "stage": "completion",
+      "prompt": "「窓を開けておいて」Keep the window ___.",
+      "answer": "open",
+      "reason": "窓について持続させたい状態です。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-writing"
+      ],
+      "targets": [
+        "L03-U06.complement"
+      ]
+    },
+    {
+      "id": "L03-U06-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「〜になる、〜の状態に保つ、〜と呼ぶ」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「状態が新情報なら keep the room CLEAN のように末尾の補語を強く読みます。」を意識します。",
+      "answer": "become /bɪˈkʌm/ ／ keep /kiːp/ ／ call /kɔːl/。例　become a guide ／ keep the room clean ／ call him Sam",
+      "reason": "職業名や名前のような名詞、quiet（静かな）のような形容詞が使えます。どの組が使えるかは動詞とその意味に依存します。 部屋を訂正するときは ROOM にも山を置けます。強い語が必ず補語とは限りません。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-listening",
+        "L03-U06-goal-writing",
+        "L03-U06-goal-speaking"
+      ],
+      "targets": [
+        "L03-U06.become.change",
+        "L03-U06.keep.maintain",
+        "L03-U06.call.name",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ]
+    },
+    {
+      "id": "L03-U06-processing",
+      "stage": "processing",
+      "prompt": "We call him Leo. He became a cook. 料理人とレオの関係は？",
+      "answer": "同じ人です。",
+      "reason": "him の呼び名が Leo、次の He がその人を指します。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading"
+      ],
+      "targets": [
+        "L03-U06.complement"
+      ]
+    },
+    {
+      "id": "L03-U06-listening",
+      "stage": "listening",
+      "prompt": "静かになったのは何で、開いたままの物は何でしょう。",
+      "answer": "事務所、ドア。　The office became quiet. Jo kept the door open.　事務所は静かになりました。ジョーはドアを開けておきました。",
+      "reason": "become の前、keep の後ろに注目します。",
+      "objectiveRefs": [
+        "L03-U06-goal-listening"
+      ],
+      "targets": [
+        "L03-U06.become.change",
+        "L03-U06.keep.maintain",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ],
+      "sentenceRef": "L03-U06-line4"
+    },
+    {
+      "id": "L03-U06-writing",
+      "stage": "writing",
+      "prompt": "私は案内人になり、皆は私をケイと呼ぶ。部屋は暗くなり、私は窓を閉めておく。四つの短文にします。",
+      "answer": "I became a guide. They call me Kay. The room became dark. I keep the window closed.",
+      "reason": "職業と暗さは主語を、呼び名と閉じた状態は目的語を説明します。",
+      "objectiveRefs": [
+        "L03-U06-goal-writing"
+      ],
+      "targets": [
+        "L03-U06.complement"
+      ]
+    },
+    {
+      "id": "L03-U06-speaking",
+      "stage": "speaking",
+      "prompt": "班長になったと話し、皆が何と呼ぶかを聞かれたら、ジョーと答えます。",
+      "answer": "I became the team leader. They call me Jo.",
+      "reason": "役職と通称は両方とも自分に関係します。",
+      "objectiveRefs": [
+        "L03-U06-goal-speaking"
+      ],
+      "targets": [
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ]
+    },
+    {
+      "id": "L03-U06-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。部屋を訂正するときは ROOM にも山を置けます。強い語が必ず補語とは限りません。",
+      "answer": "We keep the room clean.　私たちは部屋を清潔に保ちます。",
+      "reason": "clean なのは room です。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U06-goal-listening",
+        "L03-U06-goal-speaking"
+      ],
+      "targets": [
+        "L03-U06.keep.maintain",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ],
+      "sentenceRef": "L03-U06-line2"
+    },
+    {
+      "id": "L03-U06-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「主語＋become＋補語 ／ 主語＋call・keep＋目的語＋補語」を口頭で再現します。さらに become・keep・call を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "become a guide ／ keep the room clean ／ call him Sam。音の確認　become /bɪˈkʌm/ ／ keep /kiːp/ ／ call /kɔːl/",
+      "reason": "〜になる、〜の状態に保つ、〜と呼ぶ。状態が新情報なら keep the room CLEAN のように末尾の補語を強く読みます。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-listening",
+        "L03-U06-goal-writing",
+        "L03-U06-goal-speaking"
+      ],
+      "targets": [
+        "L03-U06.become.change",
+        "L03-U06.keep.maintain",
+        "L03-U06.call.name",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ]
+    },
+    {
+      "id": "L03-U06-transfer",
+      "stage": "transfer",
+      "prompt": "転校先で友人の紹介。友人は教師になり、生徒は先生をサムと呼びます。先生は教室をきれいに保ちます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "My friend became a teacher. The students call him Sam. He keeps the classroom clean.",
+      "reason": "teacher は友人の職業、Sam は呼び名、clean は教室の状態です。 状態が新情報なら keep the room CLEAN のように末尾の補語を強く読みます。",
+      "objectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-listening",
+        "L03-U06-goal-writing",
+        "L03-U06-goal-speaking"
+      ],
+      "targets": [
+        "L03-U06.become.change",
+        "L03-U06.keep.maintain",
+        "L03-U06.call.name",
+        "L03-U06.complement",
+        "L03-U06.sound.complementBeat"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U06-column",
+      "title": "登場人物を数えずに文の構造を決める",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "二つの名詞が動詞の後ろに続くとき、物の受け渡しと名付けをどう見分けるか。",
+      "requiredUnitRefs": [
+        "L03-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "二つの名詞が動詞の後ろに続くとき、物の受け渡しと名付けをどう見分けるか。",
+          "answerRefs": [
+            "L03-U06-column-b1",
+            "L03-U06-column-b2",
+            "L03-U06-column-b3",
+            "L03-U06-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U06-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U06-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U06-column-b0",
+          "type": "connection",
+          "body": "They call her Kim.（皆は彼女をキムと呼ぶ）で、her と Kim は一人を指しています。一方、前に学んだ They give her a key.（皆は彼女に鍵を渡す）では、受取人と鍵は別々です。二つとも動詞の後に短い名詞相当の表現が二つ並びます。単語の並びだけを数えても、一方が命名で他方が移動であることは分かりません。"
+        },
+        {
+          "id": "L03-U06-column-b1",
+          "type": "mechanism",
+          "body": "名付けのほうは、「彼女についてキムという呼び名が成り立つ」という小さな説明を含んでいます。鍵を渡すほうには「彼女が鍵だ」という説明は含まれません。動詞の後のまとまりをひとまず左側と右側に分け、右側が左側の名前や状態を述べると解釈できるか試すと、二種類の関係を切り分けられます。このように文の一部で何かについて性質や身分を述べる関係を、述語付けと呼びます。"
+        },
+        {
+          "id": "L03-U06-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today は補語の説明先が主語にある例と目的語にある例を対照しています。ここでの Sam became a guide.（サムは案内人になった）では職業が主語の説明です。We keep the room clean.（私たちは部屋を清潔に保つ）では清潔なのは目的語の部屋です。後者の clean は名詞ではないので、二つの名詞が同じ対象を指すかどうかだけで判定する方法は使えません。何の状態かと問い直す必要があります。"
+        },
+        {
+          "id": "L03-U06-column-b3",
+          "type": "alternative",
+          "body": "逆向きの落とし穴もあります。I saw myself.（自分自身が見えた）では I と myself は同じ人でも、myself は「見る」という動作の対象です。話に登場する人数が少ないことは補語の証拠になりません。人の同一性はその場面についての事実であり、文の中で対象に性質を付けているかとは独立しています。"
+        },
+        {
+          "id": "L03-U06-column-b4",
+          "type": "limitations",
+          "body": "be を入れてみる方法も、変化や維持の意味までは保存しません。窓が開いているだけでは誰かが開けたままにしているとは言えないからです。検査で見つかるのは内側の説明関係であり、その関係をどう成立させるかは元の動詞で別に読み取ります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U06-column-claim",
+          "statement": "主語の説明となる補語と、目的語に情報を加える補語を区別できる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv6",
+              "locator": "Complements の Subject and object complements",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "同じ人を指すという事実だけから補語と判定できるわけではない。",
+          "blockRef": "L03-U06-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv6"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

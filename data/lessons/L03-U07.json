@@ -1,0 +1,579 @@
+{
+  "id": "L03-U07",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv7"
+  ],
+  "introduction": "代わりに品物を買い、別の人に渡す場合、誰のための買い物かと誰が受け取るかは別々に確認します。",
+  "summary": "人、品物、行為の三つを書き出し、受け手と受益者を混同しないよう自分の買い物で言い換えましょう。",
+  "words": [
+    {
+      "id": "L03-U07.buy.purchase",
+      "lemma": "buy",
+      "forms": [
+        "buy",
+        "buys",
+        "bought"
+      ],
+      "ipa": "/baɪ/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "一音節。最後まで滑らかに。",
+      "meaning": "買う",
+      "register": "依頼で相手のために購入する場合。",
+      "selection": "NGSL 1.2 見出し順位 242。語義別頻度は不明。二重目的語とto/forの対象。",
+      "pattern": "buy her one",
+      "exampleRef": "L03-U07-line1",
+      "audio": {
+        "id": "L03-U07-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "644d199a0f1b187f4d35cb4dfcf0e34c7f09bd5d5ff46f6d4b88d26622f07512"
+      }
+    },
+    {
+      "id": "L03-U07.tell.inform",
+      "lemma": "tell",
+      "forms": [
+        "tell",
+        "tells",
+        "told"
+      ],
+      "ipa": "/tɛl/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "一音節。舌先を上の歯茎へ。",
+      "meaning": "伝える",
+      "register": "情報を相手に伝える。",
+      "selection": "NGSL 1.2 見出し順位 103。語義別頻度は不明。二重目的語とto/forの対象。",
+      "pattern": "tell me the time",
+      "exampleRef": "L03-U07-line2",
+      "audio": {
+        "id": "L03-U07-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "746a106e0da9a8a9f195f3659f448a2d865c05755e6d8d2bc88432d04e3eff88"
+      }
+    },
+    {
+      "id": "L03-U07.for.benefit",
+      "lemma": "for",
+      "forms": [
+        "for"
+      ],
+      "ipa": "/fɚ/",
+      "pos": "前置詞",
+      "syllables": 1,
+      "stress": "一音節。弱形の例。",
+      "meaning": "〜のために",
+      "register": "ここでは利益を受ける人。",
+      "selection": "NGSL 1.2 見出し順位 12。語義別頻度は不明。二重目的語とto/forの対象。",
+      "pattern": "a ticket for Jo",
+      "exampleRef": "L03-U07-line3",
+      "audio": {
+        "id": "L03-U07-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "267b246ac67cacbeaa0d37a4157d268aef7f0e7935782f0f532fbec3106924d0"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U07-line1",
+      "en": "Please buy me one.",
+      "ja": "私に一つ買ってください。",
+      "analysis": "me が受益者、one が文脈で決まる品物です。",
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "buy",
+          "senseRef": "L03-U07.buy.purchase"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "one",
+          "gloss": "一つ"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U07.dative"
+      ],
+      "audio": {
+        "id": "L03-U07-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1711cdac4b7f684f4e86e8f17b6dcabe327c0dd707751ebfd6eb9ee0a78e7a4a"
+      }
+    },
+    {
+      "id": "L03-U07-line2",
+      "en": "Tell me the price.",
+      "ja": "値段を教えてください。",
+      "analysis": "me は情報の受け手、the price は内容です。",
+      "tokens": [
+        {
+          "surface": "Tell",
+          "senseRef": "L03-U07.tell.inform"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "price",
+          "gloss": "値段"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U07.dative"
+      ],
+      "audio": {
+        "id": "L03-U07-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9dbaa838a965363bec60899487a87f2d075d45ca756abadfa8d423635f27d03e"
+      }
+    },
+    {
+      "id": "L03-U07-line3",
+      "en": "I bought a ticket for Jo. I sent it to Ben.",
+      "ja": "ジョーのために券を一枚買って、ベンに送りました。",
+      "analysis": "for は購入の目的に関わる人、to は今回の送り先です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "bought",
+          "senseRef": "L03-U07.buy.purchase"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "切符"
+        },
+        {
+          "surface": "for",
+          "senseRef": "L03-U07.for.benefit"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "sent",
+          "gloss": "送った"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ・〜に"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名ベン"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U07.dative"
+      ],
+      "audio": {
+        "id": "L03-U07-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "29deff253e17a5bd114ce70ad64c576d9d23a0c35a8c7bf2266b725b06def88a"
+      }
+    },
+    {
+      "id": "L03-U07-line4",
+      "en": "Buy a map for Ana. Send it to Tom.",
+      "ja": "アナ用の地図を買い、トムに送ってください。",
+      "analysis": "for Ana と to Tom に違う人が入っています。",
+      "tokens": [
+        {
+          "surface": "Buy",
+          "senseRef": "L03-U07.buy.purchase"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "for",
+          "senseRef": "L03-U07.for.benefit"
+        },
+        {
+          "surface": "Ana",
+          "gloss": "人名アナ"
+        },
+        {
+          "surface": "Send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ・〜に"
+        },
+        {
+          "surface": "Tom",
+          "gloss": "人名トム"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U07.dative"
+      ],
+      "audio": {
+        "id": "L03-U07-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c08db09bddd955b348e7d3384d4d777d7c134e9de7ec9acba8cbe35717faab44"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U07.dative",
+      "form": "動詞＋人＋物 ／ 動詞＋物＋to・for＋人",
+      "meaning": "buy me one では一つ前に話題にした種類の品を one が表します。buy one for me も同じ依頼に使えます。手渡すなら give it to me。",
+      "conditions": "動詞によって選ぶ前置詞が違います。tell me the time のように伝える内容も目的語になります。",
+      "contrast": "one は同じ種類の一つ。既に特定した物なら it を使い、send it to me の順にすると相手が明瞭です。",
+      "exampleRef": "L03-U07-line1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U07.sound.beneficiary",
+      "rule": "for と to は後ろの人名に山を譲り、/fɚ/、/tə/ のように弱くなります。母音の前の to は /tu/ にもなります。",
+      "contrast": "人が違えば for ANA、to TOM と名前に山を置きます。前置詞自体を訂正する場合には強く読めます。",
+      "exampleRef": "L03-U07-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U07-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I bought Mia a bag. ミアは買った人ですか。",
+      "answer": "ミアのために私が買いました。",
+      "reason": "買った人は I。Mia は二つの目的語のうち初めの人です。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading"
+      ],
+      "targets": [
+        "L03-U07.dative"
+      ]
+    },
+    {
+      "id": "L03-U07-explanation",
+      "stage": "explanation",
+      "prompt": "「動詞＋人＋物 ／ 動詞＋物＋to・for＋人」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "buy me one では一つ前に話題にした種類の品を one が表します。buy one for me も同じ依頼に使えます。手渡すなら give it to me。　buy her one ／ tell me the time ／ a ticket for Jo",
+      "reason": "one は同じ種類の一つ。既に特定した物なら it を使い、send it to me の順にすると相手が明瞭です。 人が違えば for ANA、to TOM と名前に山を置きます。前置詞自体を訂正する場合には強く読めます。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-listening",
+        "L03-U07-goal-writing",
+        "L03-U07-goal-speaking"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.tell.inform",
+        "L03-U07.for.benefit",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ]
+    },
+    {
+      "id": "L03-U07-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。Please buy me one.",
+      "answer": "Please buy me one.　私に一つ買ってください。",
+      "reason": "me が受益者、one が文脈で決まる品物です。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-writing"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ],
+      "sentenceRef": "L03-U07-line1"
+    },
+    {
+      "id": "L03-U07-completion",
+      "stage": "completion",
+      "prompt": "「それをベンに送る」Send it ___ Ben.",
+      "answer": "to",
+      "reason": "送る先は to で指定します。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-writing"
+      ],
+      "targets": [
+        "L03-U07.dative"
+      ]
+    },
+    {
+      "id": "L03-U07-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「買う、伝える、〜のために」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「for と to は後ろの人名に山を譲り、/fɚ/、/tə/ のように弱くなります。母音の前の to は /tu/ にもなります。」を意識します。",
+      "answer": "buy /baɪ/ ／ tell /tɛl/ ／ for /fɚ/。例　buy her one ／ tell me the time ／ a ticket for Jo",
+      "reason": "動詞によって選ぶ前置詞が違います。tell me the time のように伝える内容も目的語になります。 人が違えば for ANA、to TOM と名前に山を置きます。前置詞自体を訂正する場合には強く読めます。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-listening",
+        "L03-U07-goal-writing",
+        "L03-U07-goal-speaking"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.tell.inform",
+        "L03-U07.for.benefit",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ]
+    },
+    {
+      "id": "L03-U07-processing",
+      "stage": "processing",
+      "prompt": "I bought Sam a book. I gave it to Ann. 本は誰のために買い、誰に渡しましたか。",
+      "answer": "サム用に買い、アンに渡しました。",
+      "reason": "buy と give の相手が別々です。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading"
+      ],
+      "targets": [
+        "L03-U07.dative"
+      ]
+    },
+    {
+      "id": "L03-U07-listening",
+      "stage": "listening",
+      "prompt": "誰のために券を買ったかと、送り先を順に答えましょう。",
+      "answer": "ジョーのために購入、送り先はベン。実際に使う人は明言されていません。　I bought a ticket for Jo. I sent it to Ben.　ジョーのために券を一枚買って、ベンに送りました。",
+      "reason": "for の後と to の後を別々に取ります。",
+      "objectiveRefs": [
+        "L03-U07-goal-listening"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.for.benefit",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ],
+      "sentenceRef": "L03-U07-line3"
+    },
+    {
+      "id": "L03-U07-writing",
+      "stage": "writing",
+      "prompt": "ノートがたくさんあります。私に一冊買ってほしいと伝え、値段も教えてもらいます。人を先に置く二文を書きます。",
+      "answer": "Please buy me one. Tell me the price, please.",
+      "reason": "二つの me がそれぞれ受益者と情報の受け手です。one も目的語になります。",
+      "objectiveRefs": [
+        "L03-U07-goal-writing"
+      ],
+      "targets": [
+        "L03-U07.dative"
+      ]
+    },
+    {
+      "id": "L03-U07-speaking",
+      "stage": "speaking",
+      "prompt": "切符が売り切れでした。別の日の物を一枚頼んで、届け先を指定します。",
+      "answer": "Can you buy me one for Friday? Please send it to Sam.",
+      "reason": "一枚を選ぶ時点では one、選んだ後は it です。",
+      "objectiveRefs": [
+        "L03-U07-goal-speaking"
+      ],
+      "targets": [
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ]
+    },
+    {
+      "id": "L03-U07-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。人が違えば for ANA、to TOM と名前に山を置きます。前置詞自体を訂正する場合には強く読めます。",
+      "answer": "Buy a map for Ana. Send it to Tom.　アナ用の地図を買い、トムに送ってください。",
+      "reason": "for Ana と to Tom に違う人が入っています。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U07-goal-listening",
+        "L03-U07-goal-speaking"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.for.benefit",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ],
+      "sentenceRef": "L03-U07-line4"
+    },
+    {
+      "id": "L03-U07-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「動詞＋人＋物 ／ 動詞＋物＋to・for＋人」を口頭で再現します。さらに buy・tell・for を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "buy her one ／ tell me the time ／ a ticket for Jo。音の確認　buy /baɪ/ ／ tell /tɛl/ ／ for /fɚ/",
+      "reason": "買う、伝える、〜のために。for と to は後ろの人名に山を譲り、/fɚ/、/tə/ のように弱くなります。母音の前の to は /tu/ にもなります。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-listening",
+        "L03-U07-goal-writing",
+        "L03-U07-goal-speaking"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.tell.inform",
+        "L03-U07.for.benefit",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ]
+    },
+    {
+      "id": "L03-U07-transfer",
+      "stage": "transfer",
+      "prompt": "店員に色違いの鞄の値段を聞き、それを友人用に買うと同行者に伝え、受け渡しも頼みます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "Can you tell me the price? I'll buy it for Jo. Please give it to Ben.",
+      "reason": "代わりに受け取る人はベンです。ジョーは購入の目的に関わる人です。 for と to は後ろの人名に山を譲り、/fɚ/、/tə/ のように弱くなります。母音の前の to は /tu/ にもなります。",
+      "objectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-listening",
+        "L03-U07-goal-writing",
+        "L03-U07-goal-speaking"
+      ],
+      "targets": [
+        "L03-U07.buy.purchase",
+        "L03-U07.tell.inform",
+        "L03-U07.for.benefit",
+        "L03-U07.dative",
+        "L03-U07.sound.beneficiary"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U07-column",
+      "title": "まだ手元にない贈り物",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "buy Jo a ticket と give Jo a ticket ではジョーが切符を手に入れたと言える条件がどう違うのか。",
+      "requiredUnitRefs": [
+        "L03-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "buy Jo a ticket と give Jo a ticket ではジョーが切符を手に入れたと言える条件がどう違うのか。",
+          "answerRefs": [
+            "L03-U07-column-b1",
+            "L03-U07-column-b2",
+            "L03-U07-column-b3",
+            "L03-U07-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U07-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U07-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U07-column-b0",
+          "type": "connection",
+          "body": "I bought Jo a ticket.（ジョーに切符を一枚買った）に「でも、まだ私の机の中だ」と付け加えてみます。ジョーに会うのが明日なら、何も不自然な点はありません。I gave Jo a ticket.（ジョーに切符を一枚渡した）にも「まだ私の机の中だ」と続けられるでしょうか。ジョーが受け取ってから机に戻した、電子的な権利だけ渡したなど、何か事情が欲しくなります。"
+        },
+        {
+          "id": "L03-U07-column-b1",
+          "type": "mechanism",
+          "body": "二つの文を「人と物を動詞の後に並べれば、その人が物を得る」と覚えたとします。この説明だと、買ったが本人には届いていない例を扱えません。代わりに、購入から受領までを段階に分けます。代金を払う、品物を確保する、誰かに渡す、相手が受け取る。buy は購入、give は譲渡に焦点を置きます。後ろの二つの目的語が人と物のつながりを示していても、そのつながりが出来事のどの段階で成立するのかは動詞ごとに違います。"
+        },
+        {
+          "id": "L03-U07-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today の目的語の項には、間接目的語を先に置く型に加えて、直接目的語を先に置き人を前置詞で示す型があります。give は to の組、buy は for の組です。この別が先ほどの観察を確かめる手掛かりです。動きの向かう先を表す to と、誰のためにするかを示す for では、同じジョーという名前を置いても役割が異なります。"
+        },
+        {
+          "id": "L03-U07-column-b3",
+          "type": "alternative",
+          "body": "もっとも、to があれば到着したという推論も強すぎます。I sent it to Jo.（ジョーにそれを送った）の後に、まだ届いていないと伝えることができます。send は送り出す側の動きを述べていて、想定した終点に物が着いたとは保証しないからです。動詞の寄与を落として前置詞だけを唯一の規則にはできません。"
+        },
+        {
+          "id": "L03-U07-column-b4",
+          "type": "limitations",
+          "body": "ここで使った方法は、後ろに状況を一つ付け足し、元の意味と両立するかを試すものです。日常の贈り物で自然に期待することと、発言から必ず成り立つことを分けられます。ただし話し手が電子券を想定していれば判断が変わります。語の違いを検査するには、同じ一枚の紙の切符という前提も固定する必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U07-column-claim",
+          "statement": "間接目的語と直接目的語の組を、物を先にして to または for で人を示す形に言い換えられる動詞がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv7",
+              "locator": "Objects の Indirect objects と動詞一覧",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "資料は動詞別の型を示す。個々の所有権の成立時点を規定していない。",
+          "blockRef": "L03-U07-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv7"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

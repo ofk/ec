@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U07",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "basicClause"
+  ],
+  "introduction": "交代の連絡で「誰が誰に電話するか」を逆にすると、二人とも待ち続けます。英語の短い報告を、する側、動作、相手の三か所に分けます。",
+  "words": [
+    {
+      "id": "help.assist",
+      "lemma": "help",
+      "pos": "動詞",
+      "ipa": "/hɛlp/",
+      "forms": [
+        "help"
+      ],
+      "syllables": 1,
+      "stress": "一音節。最後の lp を一続きに。",
+      "meaning": "人を助ける。",
+      "register": "日常の手助けにも使う。",
+      "pattern": "help ＋ 人",
+      "exampleRef": "L00-U07.s1",
+      "selection": "NGSL 1.2 見出し順位 133。語義別の順位は不明。担当者と連絡先を交換して伝票を直すために選んだ語。",
+      "audio": {
+        "id": "L00-U07-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "37145e98ddcd34cf7009d6853a9a73f1337ca61139eed01b2dff5fd48ddba0cd"
+      }
+    },
+    {
+      "id": "call.phone",
+      "lemma": "call",
+      "pos": "動詞",
+      "ipa": "/kɔl/",
+      "forms": [
+        "call"
+      ],
+      "syllables": 1,
+      "stress": "一音節。最後の l に母音を足さない。",
+      "meaning": "人に電話する。",
+      "register": "ここでは電話連絡を指す。",
+      "pattern": "call ＋ 人",
+      "exampleRef": "L00-U07.s2",
+      "selection": "NGSL 1.2 見出し順位 105。語義別の順位は不明。担当者と連絡先を交換して伝票を直すために選んだ語。",
+      "audio": {
+        "id": "L00-U07-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "93f5df5109fd81d719a8435c8d82fe1a197b230464e2deb28a53850e8bd372e7"
+      }
+    },
+    {
+      "id": "they.group",
+      "lemma": "they",
+      "pos": "代名詞",
+      "ipa": "/ðeɪ/",
+      "forms": [
+        "they"
+      ],
+      "syllables": 1,
+      "stress": "一音節。舌先を歯に寄せて始める。",
+      "meaning": "その人たち。",
+      "register": "ここでは既に挙がった複数人。",
+      "pattern": "They ＋ 動詞",
+      "exampleRef": "L00-U07.s2",
+      "selection": "NGSL 1.2 見出し順位 13。語義別の順位は不明。担当者と連絡先を交換して伝票を直すために選んだ語。",
+      "audio": {
+        "id": "L00-U07-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4176d62f9d45074dee72e86ec7b1dc99c193300f23d03ce118cf69d5c533b3f4"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U07.roles",
+      "form": "主語 ＋ 動詞 ＋ 目的語",
+      "meaning": "平叙文で「誰が何をするか」を表す基本の一つです。",
+      "conditions": "ここでの help と call は相手をすぐ後ろに置けます。主語が二人でも一つのまとまりです。",
+      "contrast": "日本語の「私たちはケンを助ける」では動作が最後。英語では相手より先に help を置きます。",
+      "exampleRef": "L00-U07.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U07.sound.phraseAccent",
+      "rule": "相手を訂正するなら最後の人名を強めます。",
+      "contrast": "電話か支援かを訂正するなら動詞を強めます。強さが移っても二人の役割は入れ替わりません。",
+      "exampleRef": "L00-U07.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U07.s1",
+      "en": "We help Ken.",
+      "ja": "私たちはケンを助けます。",
+      "analysis": "We が主語、Ken が目的語。",
+      "constructionRefs": [
+        "L00-U07.roles"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "help",
+          "senseRef": "help.assist"
+        },
+        {
+          "surface": "Ken",
+          "gloss": "ケン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U07-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "290e21e2936cfdde36b60902cffc5333b95f992288b9889062cdd32dff273ada"
+      }
+    },
+    {
+      "id": "L00-U07.s2",
+      "en": "They call Pat.",
+      "ja": "その人たちはパットに電話します。",
+      "analysis": "電話する側を They で受けます。",
+      "constructionRefs": [
+        "L00-U07.roles"
+      ],
+      "tokens": [
+        {
+          "surface": "They",
+          "senseRef": "they.group"
+        },
+        {
+          "surface": "call",
+          "senseRef": "call.phone"
+        },
+        {
+          "surface": "Pat",
+          "gloss": "パット"
+        }
+      ],
+      "audio": {
+        "id": "L00-U07-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6fae0b166a74d8c97617d0164068ba5af5b85be1d2118f5ede3de0a294f3aecf"
+      }
+    },
+    {
+      "id": "L00-U07.s3",
+      "en": "Kim and Jo help Lee.",
+      "ja": "キムとジョーがリーを助けます。",
+      "analysis": "動詞の前の三語が一つの主語です。",
+      "constructionRefs": [
+        "L00-U07.roles"
+      ],
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "キム"
+        },
+        {
+          "surface": "and",
+          "gloss": "と"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "ジョー"
+        },
+        {
+          "surface": "help",
+          "senseRef": "help.assist"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "リー"
+        }
+      ],
+      "audio": {
+        "id": "L00-U07-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "69f8bfe967ed5a022f11fbe4ec8b3f6bd027852c6c3169be33dc7050be0c8c3b"
+      }
+    },
+    {
+      "id": "L00-U07.s4",
+      "en": "They help Jo. We call Kim.",
+      "ja": "その人たちはジョーを助けます。私たちはキムに電話します。",
+      "analysis": "動詞ごとに相手を分けます。",
+      "constructionRefs": [
+        "L00-U07.roles"
+      ],
+      "tokens": [
+        {
+          "surface": "They",
+          "senseRef": "they.group"
+        },
+        {
+          "surface": "help",
+          "senseRef": "help.assist"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "ジョー"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "call",
+          "senseRef": "call.phone"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "キム"
+        }
+      ],
+      "audio": {
+        "id": "L00-U07-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c239c69e2883de1ca68a60d33f2f8dd859886d945845240e7bc6455c35770934"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U07.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We call Jo. のどこに日本語の「に」に相当する語があるでしょう。",
+      "answer": "独立の語はありません。",
+      "reason": "ここでは call の後ろの位置が相手を示します。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.explanation",
+      "stage": "explanation",
+      "prompt": "「キムとジョーがリーを助ける」を三つの箱に分け、英語の順に並べます。",
+      "answer": "Kim and Jo ／ help ／ Lee. 二人を受け直すなら They help Lee.",
+      "reason": "日本語では「を」で相手を示し、英語では動詞の直後に相手を置きます。人名の最初は大文字です。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading",
+        "L00-U07.goal.listening",
+        "L00-U07.goal.writing",
+        "L00-U07.goal.speaking"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.worked",
+      "stage": "worked",
+      "prompt": "They call Pat. の相手だけをケンに替えます。",
+      "answer": "They call Ken.",
+      "reason": "最後の場所だけを置き換えます。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.completion",
+      "stage": "completion",
+      "prompt": "「私たちがジョーを助ける」なら We ___ Jo. の空欄は何ですか。",
+      "answer": "help。",
+      "reason": "call なら電話になり、行動が変わります。",
+      "objectiveRefs": [
+        "L00-U07.goal.writing"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.retrieval",
+      "stage": "retrieval",
+      "prompt": "二人組を一語で受け、ケンを助ける文と電話する文を暗唱して書きます。違いを動詞で強調します。",
+      "answer": "They HELP Ken. They CALL Ken.",
+      "reason": "変わらない二つの役割の間に動詞を置きます。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading",
+        "L00-U07.goal.listening",
+        "L00-U07.goal.writing",
+        "L00-U07.goal.speaking"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.processing",
+      "stage": "processing",
+      "prompt": "Lee and Pat call Kim. と Kim and Lee call Pat. で、受話側と発信側の両方に登場する人を答えます。日本語と英語の動詞の位置も比べます。",
+      "answer": "キムとパット。英語では主語の後、日本語の普通の訳では文末です。",
+      "reason": "リーは両方とも発信側です。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.listening",
+      "stage": "listening",
+      "prompt": "二件の連絡です。私たちが電話する相手だけを書き取ります。",
+      "answer": "Kim。",
+      "reason": "前半の Jo は支援を受ける人です。",
+      "objectiveRefs": [
+        "L00-U07.goal.listening"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.s4"
+    },
+    {
+      "id": "L00-U07.writing",
+      "stage": "writing",
+      "prompt": "一度聞いた後に They call Pat. を語順と大小を保って写し、次に支援の記録に直します。",
+      "answer": "They call Pat. → They help Pat.",
+      "reason": "人の位置は固定します。",
+      "objectiveRefs": [
+        "L00-U07.goal.writing"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.s2"
+    },
+    {
+      "id": "L00-U07.speaking",
+      "stage": "speaking",
+      "prompt": "キムとジョーを they にまとめ、リーを助けると報告します。相手をパットに訂正してください。",
+      "answer": "They help Lee. They help PAT.",
+      "reason": "変えた名前を目立たせます。",
+      "objectiveRefs": [
+        "L00-U07.goal.speaking"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.repetition",
+      "stage": "repetition",
+      "prompt": "長い主語を一息で読み、誰が助けられるか見ずに言えるまで繰り返します。",
+      "answer": "Kim and Jo help Lee.",
+      "reason": "and は二人をまとめます。",
+      "objectiveRefs": [
+        "L00-U07.goal.speaking"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.s3"
+    },
+    {
+      "id": "L00-U07.revisit",
+      "stage": "revisit",
+      "prompt": "二人組はパットに電話しケンを助けます。二文に戻し、それぞれの最後を強めます。",
+      "answer": "They call PAT. They help KEN.",
+      "reason": "日本語で先に現れた相手を英語では動詞の後に置きます。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading",
+        "L00-U07.goal.listening",
+        "L00-U07.goal.writing",
+        "L00-U07.goal.speaking"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ]
+    },
+    {
+      "id": "L00-U07.transfer",
+      "stage": "transfer",
+      "prompt": "受付担当を交代します。聞いた二件の相手を入れ替え、動作と担当は変えずに伝票を書き、変更箇所を強く読みます。",
+      "answer": "They help KIM. We call JO.",
+      "reason": "動詞の後だけを交換すれば、誰が何をするかは保てます。",
+      "objectiveRefs": [
+        "L00-U07.goal.reading",
+        "L00-U07.goal.listening",
+        "L00-U07.goal.writing",
+        "L00-U07.goal.speaking"
+      ],
+      "targets": [
+        "help.assist",
+        "call.phone",
+        "they.group",
+        "L00-U07.roles",
+        "L00-U07.sound.phraseAccent"
+      ],
+      "sentenceRef": "L00-U07.s4"
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U07.column",
+      "title": "語の順番と役割の順番",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "「最初の語が主語」と覚えると、どの例で壊れるか。",
+      "requiredUnitRefs": [
+        "L00-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U07.goal.reading",
+        "L00-U07.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "「最初の語が主語」と覚えると、どの例で壊れるか。",
+          "answerRefs": [
+            "L00-U07.b1",
+            "L00-U07.b2",
+            "L00-U07.b3",
+            "L00-U07.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U07.b1"
+      ],
+      "connectionRefs": [
+        "L00-U07.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U07.b0",
+          "type": "connection",
+          "body": "We help Ken. の最初の一語を丸で囲むと、ちょうど手伝う人に当たる。この成功から「先頭一語を取る」という方法と「動詞の前の一つのまとまりを取る」という方法は区別できない。二つの説明が同じ答えを出す例だけ集めても、どちらを採用すべきか判断できない。"
+        },
+        {
+          "id": "L00-U07.b1",
+          "type": "mechanism",
+          "body": "そこで語数だけを変える。Kim and Jo help Lee. なら、最初の一語を取る方法はキムしか拾わない。もう一方ではキムとジョーの両方が手伝う。二人を既に話題にしていたなら They help Lee. と言い換えられる。このとき消えた三語と入った一語が同じ場所を占めた。複数の語をまとめて別の一つの表現に替える操作を、置換の検査と呼ぶ。"
+        },
+        {
+          "id": "L00-U07.b2",
+          "type": "evidence",
+          "body": "British Council の節構造の記述は主語を名詞句、つまり名詞や代名詞を中心にしたまとまりとして扱い、他動詞の後ろにも名詞のまとまりを置く。教材内で後ろも長くした We help Kim and Jo.（私たちはキムとジョーを助ける）を考えると、同じ二人の名前の組が今度は助けられる側に移る。まとまりの内側は保たれ、外側との関係で役割が変わる。"
+        },
+        {
+          "id": "L00-U07.b3",
+          "type": "alternative",
+          "body": "では動詞より前なら全部が主語か。Today, we help Ken.（今日は私たちがケンを助ける）では先頭の Today は時を示す。They に置換できるのは人の部分だけだ。また Meet Ken.（ケンを出迎えて）という指示には主語が表れていない。命令文が異なる構造を取れることも同じ資料に記されている。"
+        },
+        {
+          "id": "L00-U07.b4",
+          "type": "limitations",
+          "body": "この検査一つであらゆる文の構造が決まるわけではない。誰を指すかが十分に共有されていなければ、代名詞に替えると伝達に失敗する。その失敗はまとまりが存在しない証拠にはならない。まず登場人物を共有し、平叙文の範囲で長さを変え、それでも保たれる関係を取り出すのが本章の方法だ。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U07.evidence0",
+          "statement": "英語の基本的な節の主語は名詞句で表せ、命令文では主語を明示しない用法がある。",
+          "limitations": "先頭の語を機械的に主語とする方法ではない。",
+          "status": "established",
+          "blockRef": "L00-U07.b2",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure、Transitive and intransitive verbs",
+              "relation": "本文の照合対象は「英語の基本的な節の主語は名詞句で表せ、命令文では主語を明示しない用法がある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "basicClause"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "名前の数を数える前に、動詞を見つけて前後のまとまりを確認します。次回は主語を二人の名前から they に替えましょう。"
+}

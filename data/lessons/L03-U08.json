@@ -1,0 +1,578 @@
+{
+  "id": "L03-U08",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv8"
+  ],
+  "introduction": "出荷判定で欲しい情報は「いつ作業したか」でしょうか、それとも「いま終わっているか」でしょうか。報告の視点を使い分けます。",
+  "summary": "今の確認なら have と過去分詞の組を探します。時点を昨日に固定して言い直す練習もしてください。",
+  "words": [
+    {
+      "id": "L03-U08.finish.complete",
+      "lemma": "finish",
+      "forms": [
+        "finish",
+        "finishes",
+        "finished"
+      ],
+      "ipa": "/ˈfɪnɪʃ/",
+      "pos": "動詞",
+      "syllables": 2,
+      "stress": "初めの音節に強勢。",
+      "meaning": "終える",
+      "register": "終点のある作業に。",
+      "selection": "NGSL 1.2 見出し順位 609。語義別頻度は不明。現在完了の入口の対象。",
+      "pattern": "finish the work",
+      "exampleRef": "L03-U08-line1",
+      "audio": {
+        "id": "L03-U08-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e41148d1fa5642c84d83efab38efe53aa1ebf68f8bc9e22153f7d26ede0fe437"
+      }
+    },
+    {
+      "id": "L03-U08.already.byNow",
+      "lemma": "already",
+      "forms": [
+        "already"
+      ],
+      "ipa": "/ɔlˈrɛdi/",
+      "pos": "副詞",
+      "syllables": 3,
+      "stress": "二番目の音節が強い。",
+      "meaning": "すでに",
+      "register": "予想より早い含みを持つ場合もあります。",
+      "selection": "NGSL 1.2 見出し順位 302。語義別頻度は不明。現在完了の入口の対象。",
+      "pattern": "have already finished",
+      "exampleRef": "L03-U08-line1",
+      "audio": {
+        "id": "L03-U08-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e9ea0011edf89c18802750b93b65acf865fa31c1e6c738478a07f39d7215c213"
+      }
+    },
+    {
+      "id": "L03-U08.yet.untilNow",
+      "lemma": "yet",
+      "forms": [
+        "yet"
+      ],
+      "ipa": "/jɛt/",
+      "pos": "副詞",
+      "syllables": 1,
+      "stress": "一音節。最後は舌を上げて止める。",
+      "meaning": "否定文の「まだ」・疑問文の「もう」",
+      "register": "終わる可能性を視野に入れる場合。",
+      "selection": "NGSL 1.2 見出し順位 311。語義別頻度は不明。現在完了の入口の対象。",
+      "pattern": "not finished yet",
+      "exampleRef": "L03-U08-line2",
+      "audio": {
+        "id": "L03-U08-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9a7600723245f9191fe2ed214a2b329d0246f94085131f413c5fa0cabd74c765"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U08-line1",
+      "en": "I have already finished the list.",
+      "ja": "一覧はもう作り終えました。",
+      "analysis": "今、一覧が使えるかが話題です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ・完了の助動詞"
+        },
+        {
+          "surface": "already",
+          "senseRef": "L03-U08.already.byNow"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U08.perfect"
+      ],
+      "audio": {
+        "id": "L03-U08-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4c3f9ad88e2e317428b13b3ed37bbfe1292a61bbdf417ca31c8c29855847057e"
+      }
+    },
+    {
+      "id": "L03-U08-line2",
+      "en": "We have not finished the map yet.",
+      "ja": "地図はまだ仕上がっていません。",
+      "analysis": "not と yet で今の時点で完了していないと伝えます。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ・完了の助動詞"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "yet",
+          "senseRef": "L03-U08.yet.untilNow"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U08.perfect"
+      ],
+      "audio": {
+        "id": "L03-U08-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "703ad1fa885f77a62e5981bb92f416b22ea950936b5722c7baec764b1f30ac3a"
+      }
+    },
+    {
+      "id": "L03-U08-line3",
+      "en": "I've finished the test. I haven't finished the report yet.",
+      "ja": "テストは終えました。報告書はまだです。",
+      "analysis": "後半の否定を聞き落とすと進み具合を逆に取ります。",
+      "tokens": [
+        {
+          "surface": "I've",
+          "gloss": "私は＋完了の助動詞"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "test",
+          "gloss": "検査"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "完了の否定"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "report",
+          "gloss": "報告書"
+        },
+        {
+          "surface": "yet",
+          "senseRef": "L03-U08.yet.untilNow"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U08.perfect"
+      ],
+      "audio": {
+        "id": "L03-U08-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "988efb6cec7452105d37eabc3a9279b22a3b77e426e840b4e62dcaded49bf6c1"
+      }
+    },
+    {
+      "id": "L03-U08-line4",
+      "en": "We've already finished the work.",
+      "ja": "作業はもう終えました。",
+      "analysis": "We と have が一つのまとまりになっています。",
+      "tokens": [
+        {
+          "surface": "We've",
+          "gloss": "私たちは＋完了の助動詞"
+        },
+        {
+          "surface": "already",
+          "senseRef": "L03-U08.already.byNow"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "work",
+          "gloss": "作業"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U08.perfect"
+      ],
+      "audio": {
+        "id": "L03-U08-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ab6952a549693464ca2720710ced5b20f29f87dac0dc34b533407a6fd972251a"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U08.perfect",
+      "form": "have・has＋過去分詞",
+      "meaning": "今までを振り返り、終えたかどうかを伝えます。finish は過去形と過去分詞が同じ finished。he や she なら has を使います。",
+      "conditions": "already はここでは助動詞と過去分詞の間に、未完を示す yet は否定文の最後に置きます。",
+      "contrast": "I finished it yesterday.（昨日それを終えた）は時点を指定した過去の報告です。ここでは yesterday と現在完了を一緒には使いません。",
+      "exampleRef": "L03-U08-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U08.sound.contractHave",
+      "rule": "I've /aɪv/、we've /wiːv/ の語末で下唇を上の歯に軽く触れさせ、次の音へ続けます。",
+      "contrast": "finished /ˈfɪnɪʃt/ の最後は /t/。作業が済んだかどうかを確かめるには haven't の否定も重要です。",
+      "exampleRef": "L03-U08-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U08-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Has Jo finished yet? これだけで作業は終わったと言えますか。",
+      "answer": "未確定です。",
+      "reason": "終わったかを今確認する問いです。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading"
+      ],
+      "targets": [
+        "L03-U08.perfect"
+      ]
+    },
+    {
+      "id": "L03-U08-explanation",
+      "stage": "explanation",
+      "prompt": "「have・has＋過去分詞」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "今までを振り返り、終えたかどうかを伝えます。finish は過去形と過去分詞が同じ finished。he や she なら has を使います。　finish the work ／ have already finished ／ not finished yet",
+      "reason": "I finished it yesterday.（昨日それを終えた）は時点を指定した過去の報告です。ここでは yesterday と現在完了を一緒には使いません。 finished /ˈfɪnɪʃt/ の最後は /t/。作業が済んだかどうかを確かめるには haven't の否定も重要です。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-listening",
+        "L03-U08-goal-writing",
+        "L03-U08-goal-speaking"
+      ],
+      "targets": [
+        "L03-U08.finish.complete",
+        "L03-U08.already.byNow",
+        "L03-U08.yet.untilNow",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ]
+    },
+    {
+      "id": "L03-U08-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。We have not finished the map yet.",
+      "answer": "We have not finished the map yet.　地図はまだ仕上がっていません。",
+      "reason": "not と yet で今の時点で完了していないと伝えます。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-writing"
+      ],
+      "targets": [
+        "L03-U08.finish.complete",
+        "L03-U08.yet.untilNow",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ],
+      "sentenceRef": "L03-U08-line2"
+    },
+    {
+      "id": "L03-U08-completion",
+      "stage": "completion",
+      "prompt": "「彼はもう終えた」He ___ already finished.",
+      "answer": "has",
+      "reason": "主語 he に合わせます。finished は過去分詞です。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-writing"
+      ],
+      "targets": [
+        "L03-U08.perfect"
+      ]
+    },
+    {
+      "id": "L03-U08-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「終える、すでに、否定文の「まだ」・疑問文の「もう」」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「I've /aɪv/、we've /wiːv/ の語末で下唇を上の歯に軽く触れさせ、次の音へ続けます。」を意識します。",
+      "answer": "finish /ˈfɪnɪʃ/ ／ already /ɔlˈrɛdi/ ／ yet /jɛt/。例　finish the work ／ have already finished ／ not finished yet",
+      "reason": "already はここでは助動詞と過去分詞の間に、未完を示す yet は否定文の最後に置きます。 finished /ˈfɪnɪʃt/ の最後は /t/。作業が済んだかどうかを確かめるには haven't の否定も重要です。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-listening",
+        "L03-U08-goal-writing",
+        "L03-U08-goal-speaking"
+      ],
+      "targets": [
+        "L03-U08.finish.complete",
+        "L03-U08.already.byNow",
+        "L03-U08.yet.untilNow",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ]
+    },
+    {
+      "id": "L03-U08-processing",
+      "stage": "processing",
+      "prompt": "I've already finished the test. I haven't finished the list yet. 今どちらを提出できそうですか。",
+      "answer": "テストのほう。",
+      "reason": "一覧には否定が付きます。提出の許可までは分かりません。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading"
+      ],
+      "targets": [
+        "L03-U08.perfect"
+      ]
+    },
+    {
+      "id": "L03-U08-listening",
+      "stage": "listening",
+      "prompt": "テストと報告書、終わっているものだけを答えてください。",
+      "answer": "テスト。　I've finished the test. I haven't finished the report yet.　テストは終えました。報告書はまだです。",
+      "reason": "haven't と yet が共にあるのは後者です。",
+      "objectiveRefs": [
+        "L03-U08-goal-listening"
+      ],
+      "targets": [
+        "L03-U08.finish.complete",
+        "L03-U08.yet.untilNow",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ],
+      "sentenceRef": "L03-U08-line3"
+    },
+    {
+      "id": "L03-U08-writing",
+      "stage": "writing",
+      "prompt": "一覧は既に作り終え、報告書は未完と書きます。",
+      "answer": "We have already finished the list. We have not finished the report yet.",
+      "reason": "already と not ... yet を対象ごとに使い分けます。",
+      "objectiveRefs": [
+        "L03-U08-goal-writing"
+      ],
+      "targets": [
+        "L03-U08.perfect"
+      ]
+    },
+    {
+      "id": "L03-U08-speaking",
+      "stage": "speaking",
+      "prompt": "一覧が完成したか尋ね、地図はと聞き返されたらまだと答えます。",
+      "answer": "Have you finished the list yet? I haven't finished the map yet.",
+      "reason": "疑問では Have を主語より前に出します。",
+      "objectiveRefs": [
+        "L03-U08-goal-speaking"
+      ],
+      "targets": [
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ]
+    },
+    {
+      "id": "L03-U08-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。finished /ˈfɪnɪʃt/ の最後は /t/。作業が済んだかどうかを確かめるには haven't の否定も重要です。",
+      "answer": "We've already finished the work.　作業はもう終えました。",
+      "reason": "We と have が一つのまとまりになっています。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U08-goal-listening",
+        "L03-U08-goal-speaking"
+      ],
+      "targets": [
+        "L03-U08.already.byNow",
+        "L03-U08.finish.complete",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ],
+      "sentenceRef": "L03-U08-line4"
+    },
+    {
+      "id": "L03-U08-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「have・has＋過去分詞」を口頭で再現します。さらに finish・already・yet を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "finish the work ／ have already finished ／ not finished yet。音の確認　finish /ˈfɪnɪʃ/ ／ already /ɔlˈrɛdi/ ／ yet /jɛt/",
+      "reason": "終える、すでに、否定文の「まだ」・疑問文の「もう」。I've /aɪv/、we've /wiːv/ の語末で下唇を上の歯に軽く触れさせ、次の音へ続けます。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-listening",
+        "L03-U08-goal-writing",
+        "L03-U08-goal-speaking"
+      ],
+      "targets": [
+        "L03-U08.finish.complete",
+        "L03-U08.already.byNow",
+        "L03-U08.yet.untilNow",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ]
+    },
+    {
+      "id": "L03-U08-transfer",
+      "stage": "transfer",
+      "prompt": "文化祭の片付けで、会場は清掃済み、台所はまだと仲間に報告します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "We've already finished the hall. We haven't finished the kitchen yet.",
+      "reason": "作業内容を共有しているので場所で担当作業を指せます。 I've /aɪv/、we've /wiːv/ の語末で下唇を上の歯に軽く触れさせ、次の音へ続けます。",
+      "objectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-listening",
+        "L03-U08-goal-writing",
+        "L03-U08-goal-speaking"
+      ],
+      "targets": [
+        "L03-U08.finish.complete",
+        "L03-U08.already.byNow",
+        "L03-U08.yet.untilNow",
+        "L03-U08.perfect",
+        "L03-U08.sound.contractHave"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U08-column",
+      "title": "同じ時刻の出来事を二通りで報告する",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "昨日書いた一覧について今 have finished と言えるのに、なぜ同じ文に yesterday を足しにくいのか。",
+      "requiredUnitRefs": [
+        "L03-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "昨日書いた一覧について今 have finished と言えるのに、なぜ同じ文に yesterday を足しにくいのか。",
+          "answerRefs": [
+            "L03-U08-column-b1",
+            "L03-U08-column-b2",
+            "L03-U08-column-b3",
+            "L03-U08-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U08-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U08-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U08-column-b0",
+          "type": "connection",
+          "body": "午後に頼まれた一覧を昨夜完成させました。朝、進捗を聞かれたので I've finished the list.（一覧は作り終えました）と答えます。次に、いつかと聞かれ I finished it yesterday.（昨日終えました）と答えます。二回完成させたわけではありません。出来事の日時が同じでも、どの時間について質問に答えるかで形が変わります。"
+        },
+        {
+          "id": "L03-U08-column-b1",
+          "type": "mechanism",
+          "body": "時間の線に、話している今と、作業が終わった点と、報告の対象にする範囲を書きます。最初の質問は今の進み具合です。今に至る範囲のどこかで完成したという事実を出せば足ります。次の質問は昨日という区間に作業の終点が入るかです。昨日という完結した区間を報告の中心に据えると、その外にある今を足場に振り返る形とはかみ合いにくくなります。"
+        },
+        {
+          "id": "L03-U08-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today は現在完了について、今に関わる過去の一回の行為だけでなく、経験や今まで続く状態も別の項目で扱っています。例えば I have lived here for a year.（ここに住んで一年になる）なら、居住をやめたという報告にはなりません。ここで「完了」という用語を「終わった」の一語だけに置き換える説明は予測を外します。finish 自体の終わるという意味と、have と過去分詞の組が作る時間の見方を分ける必要があります。"
+        },
+        {
+          "id": "L03-U08-column-b3",
+          "type": "alternative",
+          "body": "一方「過去を示す語があったら現在完了は禁止」も成り立ちません。I have been here since yesterday.（昨日からここにいる）では昨日は始まりを指定し、報告する範囲は今に届きます。同じ yesterday でも、単独の場合と since（〜以来）の後では働きが違います。"
+        },
+        {
+          "id": "L03-U08-column-b4",
+          "type": "limitations",
+          "body": "この説明で決まるのは短い標準的な報告で選びやすい形です。現在完了で一覧を作り終えたと言っても、今そのファイルを開けるとは限りません。削除してしまった可能性があるからです。現在の話題に関係することと、求めていた結果が今もすべて保存されていることは区別してください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U08-column-claim",
+          "statement": "現在完了は現在に関わる過去の行為に加えて、過去から続く状態にも使われる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv8",
+              "locator": "Present perfect simple: uses の Past events, present results と Time + for and since",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "個別の発言でどの結果を期待するかは会話の文脈にも依存する。",
+          "blockRef": "L03-U08-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv8"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}
