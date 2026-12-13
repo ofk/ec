@@ -1,5 +1,52 @@
 # 実装状態（2026-12-13）
 
+## 義務教育範囲の検証結果と再開地点
+
+2026-12-13、main。L00-U01〜L04-U12の60章を収録。**学校範囲の教材・別紙試験・書誌照合・独立AIレビューが揃った。完全版は未完成。** 学校項目への対応は教材の範囲を示す。個人の修了、CEFR認定や英検合格の証明には使えない。以下の日誌は作業時点の数値であり、本節が最新。
+
+| 範囲       | 実績                                                                                                                                                                                                                                |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 章と段階   | 本文・章別の固定試験仕様は各60/120。四技能別紙試験は5/10、音声も5件。L00とL02は第2版、他は第1版。最新の試験変更は `d2f78f9`                                                                                                         |
+| 学校       | 小学校63/63、中学校79/79に指導・練習・評価への対応。現行課程のみ。旧課程との比較は含めない                                                                                                                                          |
+| 見出し     | 202から2,300へ。小学校相当696、中学校で新たに1,604。L00からの各段階初出は118、254、324、772、832                                                                                                                                    |
+| 頻度と順序 | NGSL 1.2の期限内の累計は順に82/82、322/322、652/652、1,402/1,402、2,201/2,201。後段階分の先行導入も含め2,276/2,809。順位付きCSV外24見出し。指導語数の参考値と独自の単語配列を区別                                                   |
+| 章内       | 語義2,433、文法等72と語彙の用法769、音声規則60、技能目標240。各分母で掲載、導入、説明、練習、再訪、転移、評価仕様の参照が全件揃う。全語の実出題や正答を指さない                                                                     |
+| 実例       | 例文1,147、活動3,266、章音声3,580。語彙の769場面では想起・別例での再訪・転移の解答を分けた。通勤時の読書習慣、演奏会、バスの費用比較などで複数の章を結ぶ                                                                            |
+| 審査       | 語彙拡充50章・51コラムの独立AI審査で37点を修正。書誌を含めた現行版は60章・62コラムの122件全て承認。指摘欄44件、未解決の重大指摘0。旧版500件は別。段階試験は5件全て承認、指摘欄15件。版をまたいで同じ指摘を合算しない。書誌確認86/86 |
+| コラム     | 62本、独立AI採点90〜98点。章合格後のみ解放、読了不要。設計目安の1章2〜3本に未達。人による学術査読・音声の実聴、難度校正・効果測定は未実施                                                                                           |
+
+### 検証と再開手順
+
+- `mise run gate` で整形・lint・型・部分検証と単体等56件が成功。コミットフックも使用。プレビューは `mise run build:preview` → `mise run preview:partial`。出力は `dist/preview/` の2,571ページと `generated/finals-preview/final-L00/` 〜 `final-L04/` の別紙一式。サイトでの92件の検査と別紙改訂後の照合は次節参照。対話相手・採点者が必要な別紙試験はサイトの履歴や修了判定に未接続。
+- `mise run verify` は整形とlintを通過し完全版検証で終了1（`generated/schoolVerify.log`）。67件は L05-U01〜L09-U12 の60章（CUR-01）、全章の必修・評価仕様未確定（CUR-02が1件）、final-L05〜09（ASM-01が5件）、頻度表の残り533語（VOC-01が1件）。学校対応・未確認書誌・審査のエラーは0。完全版の後続テスト・ビルド・E2Eには未到達。既定の全量条件は維持。レポートは再実行で上書きされる。
+- 教材の補強には `reports/coverage.json` の `lexemes.schoolPlanning.byUnit` と `inputProfile` を使う。終章69語を含む1,707見出しは導入後の別の章の例文に登録語形が出ていない。章内の異なる産出課題、解答、カードはこの指標の対象外。別の章での再使用を優先する。例文の登録語形未一致は延べ991/9,713、活動で使う音声原稿は256/2,198。人名、語注、活用、同綴異義語があるため実測の未知語率とは区別する。
+- 未実装の開始は L05-U01。期限17語のうち未導入9語。先行導入分の別用法を吟味し、基準と章仕様を先に固定する。教材変更時は対象の審査指紋を再計算して再審査する。詳細は `reports/validation.json`、`reports/coverage.json`、`reports/reviews/`。
+- 書誌は参照箇所の照合まで。許諾のない第三者本文・図表を再配布しない。NGSLと派生配列はCC BY-SA 4.0。合成波形は端末内でのみ使用し、AI送信・再配布不可。CI・push・公開・デプロイなし。
+
+### 今回の判断とローカルコミット
+
+[ADR-0017](decisions/0017-context-practice.md) で追加語の独立基準と3種類の産出、[ADR-0018](decisions/0018-scene-resume.md) で場面ごとの再開、[ADR-0019](decisions/0019-weekdays-numbers.md) で曜日・数の初期導入を採用。起点 `1034561` からの検証済み変更を古い順に示す。最終集計コミットは `git log` で追跡する。
+
+- `89090cf` feat(curriculum): validate vocabulary in three distinct contexts per scene
+- `343e8c4` content(L01): teach 224 senses through 83 independently reviewed situations
+- `431d9ce` content(L02): cover 679 primary headwords and compare commuters’ reading routines
+- `4d49653` feat(progress): resume individual vocabulary scenes and share the course catalog
+- `1e0206a` docs(sources): verify and pin four policy and Eiken references
+- `0837e46` content(L03): integrate 769 senses and a cumulative speaking task
+- `7cc6a57` feat(coverage): measure unregistered forms in examples and assessment passages
+- `46895ef` content(L00): teach weekdays and numbers in calls and lending tasks
+- `2d4ceb3` content(L04): complete the 2,300-headword school sequence and cumulative proposal
+- `9dfba69` docs(sources): verify school standards and frequency data across all 60 units
+- `305bde5` docs(sources): confirm greeting evidence and the two introductory columns
+- `da8b6d5` docs(sources): check all 12 L03 grammar sources against chapter and column claims
+- `6961da6` docs(sources): verify 11 clause and word order references across 14 units
+- `d2efe0e` docs(sources): recheck grammar and usage claims across all L04 units
+- `47ad410` docs(sources): tie L02 tense, comparison and request claims to checked passages
+- `d7cd314` docs(sources): reproduce L00 phonetics, word class and dictionary evidence
+- `048ac98` docs(sources): corroborate plural formation and language history with 16 references
+- `3c904e6` test(review): enforce coauthor separation and current school approvals
+- `d2f78f9` content(exams): remove rehearsed L00 sentences and clarify name scoring in L00 and L02
+
 ## 既習の短文と段階試験の再照合（2026-12-13）
 
 共同執筆者の検査は `3c904e6`。ADR-0013・0016に基づき独立AIが5試験の読解・聴解を再点検。L00初版の読解2/6文・聴解3/5文が既習例や練習解答と一致。第2版は既習語で指示、数量、曜日などの組を変えて読解と聴解を再作成。物の特徴を求める問いを採点基準に揃え、必要な参照章を追加。教材の短文と一致しないことと記号・人名を除く全語形を回帰検査。L02第2版は飲み物の対比を扱ったU11を聴解範囲に追加。両版とも聞いた人名を区別できればカナ表記を認める。L02末尾の短い定型句は既習だが設問の答えを含まない。配点・閾値は変更なし。旧採点票は使用できない。
@@ -128,7 +175,7 @@ L01 の反映は `343e8c4`。ADR-0017に従い、315語義・124場面・373活�
 - 別担当のAIが本文とコラム計6件を点検し、転移聴解と再訪の答えの重複、三人称単数の説明（本文とコラム）、時刻の訂正を示す例の参照を修正後に再確認した。コラムは順に94・93・90点。審査記録は `data/reviews/lexical-*.json`。合成音声の聞きやすさや試験の実測は含まない。
 - 見出しはL00から順に101、37、20、23、21語の純増。後続例文に登録語形が出ないものは65語。L04までの未導入語と例文の綴りの一致は105語、うち2章以上が36語。現在の条件でL04まで少なくともあと2,077見出しを要する。今回の試行では、各章の頻度割当をまだすべて扱えていない。
 
-## 義務教育範囲の再開地点
+## 旧記録・語彙拡充前の試行時点（現在の状況は冒頭）
 
 2026-12-13。L00〜L04の60章すべてに本文・章試験・聴解音声・コラムがあり、5段階分の別紙試験を生成できる。**未完了**。必要な語彙量と書誌の正式確認が残るので、義務教育範囲の修了を保証しない。学習UIと既定ビルドの全量条件は変更していない。コミット前の起点は `e9038bb`、作業先は main。GitHub CI・push・公開・デプロイなし。
 
@@ -152,7 +199,7 @@ L01 の反映は `343e8c4`。ADR-0017に従い、315語義・124場面・373活�
 - `mise run test:e2e:preview` は19件成功。320、390、1280pxと150%文字拡大、既習スキップ、音声なし、振り返りの位置、コラムの解放と非保存・再読込、音声復号を確認。実行ログは `generated/vocabularyBuild.log`、`generated/vocabularyBrowser.log`。
 - `mise run verify` は整形・lint後の完全版検証で終了1。155件の内訳は未確定書誌 QA-01 が86、L05〜L09の欠章 CUR-01 が60、段階試験 ASM-01 が5、学校対応 CUR-03 が2、全章仕様 CUR-02 と語彙 VOC-01 が各1。後続の完全版テスト・ビルド・ブラウザ検査は未実行。完全版検証ログは `generated/vocabularyVerify.log`。詳細は `reports/validation.json` と `reports/coverage.json`、審査は `reports/reviews/index.json` と `history.json`。レポートは検証のたびに再生成され、Git管理外。
 
-### 次の作業
+### 試行時点の予定（後続作業で更新）
 
 1. `reports/coverage.json` の `lexemes.byUnit` で L01-U01 から再開する。改訂後は未導入9語（over、any、thing、most、right、mean、even、many、such）と遅れ6語（find、should、need、much、how、may）。章の目的に合わない語は別の短い場面へ分ける。繰り返し語注で登場する box、today、office も導入時期を確認する。L02末の既習とL03以後の追加語を再集計しながら、L04-U12まで優先する。学校の語数にはNGSL以外の語も含み、分母は別管理。
 2. 章ごとに原資料、導入する用法、試験対象と語義を固定し、指紋と改訂理由を残す。語注を掲載しただけでは数えない。用例・注釈・音声・想起・再訪・転移・評価仕様を揃え、対象章と前後を再検証。音声のAI入力は禁止。現版の審査を引き継ぐ場合も、本文とコラムへの影響を別担当が確認したうえで再署名する。
