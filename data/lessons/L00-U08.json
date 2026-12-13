@@ -6,7 +6,21 @@
     "primaryGuide",
     "ngsl",
     "pluralGuide",
-    "lexicalProductivity"
+    "lexicalProductivity",
+    "meBooks",
+    "oeMasculine",
+    "oeNeuter",
+    "oeNorthern",
+    "oeSchwa",
+    "meNorse",
+    "meNasal",
+    "mePlural",
+    "footCognate",
+    "footOrder",
+    "footForms",
+    "footVowel",
+    "footChildren",
+    "footPersistence"
   ],
   "introduction": "本と袋を貸し出します。伝票で同じ s を書いても、聞こえる語尾は同じとは限りません。数えられる物を一個から二個に変え、直前の音を観察します。",
   "words": [
@@ -577,7 +591,579 @@
         "pluralGuide",
         "lexicalProductivity"
       ],
-      "reviewStatus": "pending"
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U08.history",
+      "title": "本は books、両足は feet になるまで",
+      "category": "歴史言語学",
+      "depth": "synthesis",
+      "summaryQuestion": "なぜ複数には -s が広がり、foot の複数には feet が残ったのか。",
+      "requiredUnitRefs": [
+        "L00-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "なぜ複数には -s が広がり、foot の複数には feet が残ったのか。",
+          "answerRefs": [
+            "L00-U08.history.b9",
+            "L00-U08.history.b13",
+            "L00-U08.history.b14",
+            "L00-U08.history.b15",
+            "L00-U08.history.b16",
+            "L00-U08.history.b19",
+            "L00-U08.history.b21",
+            "L00-U08.history.b25"
+          ]
+        },
+        {
+          "question": "古英語のどの格の語尾が出発点か。別の語尾が広がる余地はあったか。",
+          "answerRefs": [
+            "L00-U08.history.b2",
+            "L00-U08.history.b3",
+            "L00-U08.history.b4",
+            "L00-U08.history.b5",
+            "L00-U08.history.b6",
+            "L00-U08.history.b7",
+            "L00-U08.history.b8",
+            "L00-U08.history.b9",
+            "L00-U08.history.b12",
+            "L00-U08.history.b15",
+            "L00-U08.history.b17",
+            "L00-U08.history.b18",
+            "L00-U08.history.b19"
+          ]
+        },
+        {
+          "question": "どの音が変わり、いつ単数と複数の違いが語の内側に残ったのか。",
+          "answerRefs": [
+            "L00-U08.history.b10",
+            "L00-U08.history.b11",
+            "L00-U08.history.b20",
+            "L00-U08.history.b21",
+            "L00-U08.history.b22"
+          ]
+        },
+        {
+          "question": "foots は可能だったか。今の規則での予測と、実際に残る記録はどこまで重なるか。",
+          "answerRefs": [
+            "L00-U08.history.b0",
+            "L00-U08.history.b23",
+            "L00-U08.history.b24",
+            "L00-U08.history.b26"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U08.history.b9",
+        "L00-U08.history.b10",
+        "L00-U08.history.b11",
+        "L00-U08.history.b14",
+        "L00-U08.history.b19",
+        "L00-U08.history.b20",
+        "L00-U08.history.b21"
+      ],
+      "connectionRefs": [
+        "L00-U08.history.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U08.history.b0",
+          "type": "connection",
+          "body": "本を一冊から二冊に増やすと a book が two books になる。片足を床に置いて a foot（片足）と言おう。同じ規則を使えば、両足をついたときの答えは two foots になりそうだ。/t/ は無声で歯擦音の仲間にも入らないから、語尾は books と同じ /s/ と予測できる。ところが今の標準的な答えは two feet（両足）だ。ここで一度、本と足を入れ替えて考えたい。もし昔は「本」の方も母音を替えて数えていたとしたら、説明が要るのはどちらだろう。"
+        },
+        {
+          "id": "L00-U08.history.b1",
+          "type": "evidence",
+          "body": "古英語で「本」の代表的な単数と複数は bōc と bēc だった。棒を上に載せた ō や ē は長い母音を表す。中の母音を替える点で「足」の fōt と fēt によく似ている。大きく変わったのは、現代で規則的に見える book の方でもある。二語の分かれ道を探すため、同じ時代のほかの名詞を並べよう。"
+        },
+        {
+          "id": "L00-U08.history.b2",
+          "type": "evidence",
+          "body": "古英語の小さな屈折表　　屈折とは、同じ単語が文の中での働きや数に応じて形を変えること。左から主格（主語など）、対格（直接の対象など）、属格（所有など）、与格（受け手など）の順に読む。「石」は男性の a 語幹、「船」は中性の短い a 語幹、「名前」は弱変化の n 語幹と呼ぶ組に属する。これは古い作り方に基づく分類で、見えている語の最後の字を当てる検査には使えない。性も文法上の分類だ。"
+        },
+        {
+          "id": "L00-U08.history.b3",
+          "type": "evidence",
+          "body": "石　単数　｜ stān ｜ stān ｜ stānes ｜ stāne"
+        },
+        {
+          "id": "L00-U08.history.b4",
+          "type": "evidence",
+          "body": "石　複数　｜ stānas ｜ stānas ｜ stāna ｜ stānum"
+        },
+        {
+          "id": "L00-U08.history.b5",
+          "type": "evidence",
+          "body": "船　単数　｜ scip ｜ scip ｜ scipes ｜ scipe"
+        },
+        {
+          "id": "L00-U08.history.b6",
+          "type": "evidence",
+          "body": "船　複数　｜ scipu ｜ scipu ｜ scipa ｜ scipum"
+        },
+        {
+          "id": "L00-U08.history.b7",
+          "type": "evidence",
+          "body": "名前　単数　｜ nama ｜ naman ｜ naman ｜ naman"
+        },
+        {
+          "id": "L00-U08.history.b8",
+          "type": "evidence",
+          "body": "名前　複数　｜ naman ｜ naman ｜ namena ｜ namum"
+        },
+        {
+          "id": "L00-U08.history.b9",
+          "type": "mechanism",
+          "body": "主格で一つから複数に移ると、「石」は -as、「船」は -u、「名前」は末尾の -a が -an になる。次に「石」の行を横に読む。複数でも、所有を表す側に回ると stāna で s が消える。逆に stānes なら s があっても単数だ。この表にある -as を受け継ぐには二つの広がりが要った。他の格で使えるようになることと、「石」とは違う組にも使えるようになることだ。"
+        },
+        {
+          "id": "L00-U08.history.b10",
+          "type": "mechanism",
+          "body": "語の初めに強勢があり後ろが弱い発音を考えよう。語尾の違う母音が、舌を口の中央付近に置く弱い母音 [ə] に近づくと、別々だった終わり方が重なる。Hickey が挙げる「石」の綴りでも、古い -as の a に対応する位置が中英語では e で書かれるようになる。耳で聞く変化を単純化すれば、-as は [əs] に近づき、さらにこの母音が落ちる環境では子音だけが残る。これで中英語の -es と現在の -s がどうつながり得るかが見える。綴りから正確な音価や変化した年までは読み取れない。"
+        },
+        {
+          "id": "L00-U08.history.b11",
+          "type": "mechanism",
+          "body": "同じ変化を「船」の表で試す。単数与格 -e と複数属格 -a と複数主格 -u の三つの母音をどれも [ə] と仮定すると、三つの印は耳では一つだ。さらにその弱い母音を落とすと、語尾のない単数主格とも重なる。実際の語形は時代や方言ごとに組み替わったので、これは情報が失われる仕組みを取り出す実験だ。語尾だけで格を決めにくい文では、前置詞のように名詞の前に置く語も役割を知る手掛かりになる。中英語でこうした手段の使用が広がった。"
+        },
+        {
+          "id": "L00-U08.history.b12",
+          "type": "alternative",
+          "body": "しかし「名前」の -an も弱まれば [ən] と考えられる。子音が残るという利点ならこちらにもある。逆に北部の古英語の一部では、強勢のない語末で /n/ が落ち、弱変化の複数も母音終わりの組に合流した。もしこの競合の中で -as が最初から一方的に広がっていたなら、その組の名詞がよその型に移る例は少ないはずだ。"
+        },
+        {
+          "id": "L00-U08.history.b13",
+          "type": "evidence",
+          "body": "10世紀、北部のリンディスファーン福音書にラテン語の行間に書き込まれた古英語を調べると、面白い数が出る。Rodríguez Ledesma の集計では、男性 a 語幹の「パン」に当たる語の主格・対格複数が合わせて27例。そのうち hlafas のような -as 終わりは15例で、hlafo のような母音終わりも12例あった。さらに、この資料とダラムの祈祷書の注釈では、別の組にまで広く入り込んでいた s は主に属格単数の方だった。二つの資料の s を全部まとめて数えれば、複数の広がりを見誤る。"
+        },
+        {
+          "id": "L00-U08.history.b14",
+          "type": "mechanism",
+          "body": "それでも一つの型を別の名詞に移す機会は多かった。「石が一つなら stān、複数なら stānas。この組の他の単語も同じだ」と共通点を取り出して、初めて数える品にもその関係を移す。これを類推という。違う名詞を何種類も知っていると、語を入れ替えても残る部分を発見しやすい。これが型を支える語の種類数の効果だ。古英語では a 語幹が大きな組だった。ただし「船」からも分かるとおり、この組を丸ごと -as の支持票にはできない。"
+        },
+        {
+          "id": "L00-U08.history.b15",
+          "type": "evidence",
+          "body": "時と場所を変えると、別の型でも同じ力が働いた形跡がある。中英語の南部では弱変化の -an に由来する -en が、以前はその組に入っていなかった語や、ほかの言語から来た語にも広がった。Minkova と Lefkowitz の表には housen（複数の家）や lampen（複数の灯具）がある。家も灯具も、今の標準形なら houses、lamps だ。新顔を受け入れられる力を生産性と呼ぶなら、-en にも生産性があった。"
+        },
+        {
+          "id": "L00-U08.history.b16",
+          "type": "evidence",
+          "body": "一方、北部と中部北寄りでは1200年ごろまでに -s 系が普通の作り方になり、13世紀には中部のほかの地域へ、14世紀には南部まで広く定着したという概観がある。これは最後の -en が消えた日付ではない。チョーサーの英語にも wightes（人々、生き物たち）のような -es と eyen（両目など）のような -en が同居する。Lerer によれば、この時代には複数の本を bokes とする形が優勢になっていた。"
+        },
+        {
+          "id": "L00-U08.history.b17",
+          "type": "alternative",
+          "body": "広がり方には誰と誰が接触したかも関わり得る。北部の英語と古ノルド語が接触した地域で、よく似た語でも語尾が違えば、どの終わり方を期待するかを学び直す機会が増え得る。さらに Emonds には、複数の摩擦音自体を北欧の有声音にさかのぼらせる説がある。接触が既存の傾向を後押ししたという説明と、語尾そのものの出所を別に求めるこの説では、必要な証拠が違う。当時の s の字だけから声帯の振動を決めることはできない。"
+        },
+        {
+          "id": "L00-U08.history.b18",
+          "type": "alternative",
+          "body": "写本の書き手が移れば綴りも移り得る。北部・中部からロンドンへの人の移動は、Lerer が代名詞の普及で検討する要因だ。ただしそこで挙げられた14世紀末以降の移動で、1200年ごろの北部の複数形を説明することはできない。話し言葉での拡大と、特定の綴りが記録に残りやすくなることを分けるには、同時代・同地域で書き手や文書の種類を替えた比較が要る。"
+        },
+        {
+          "id": "L00-U08.history.b19",
+          "type": "mechanism",
+          "body": "では、なぜ -s だったのか。-as には既に多くの手本があり、母音の差が失われても印が残りやすかった。北部で -n が失われる場合にはこの非対称がとくに大きい。ある地域で -s 系を使う名詞が増えれば、次の世代が類推の手本にできる種類はさらに増える。この説明は北部で先に優勢になった事実と合う。反対に、南部の -en を使う共同体とのやり取りばかりが増えたと仮定すれば、広く -en を教わる英語も想像できる。前者の要因がそれぞれどれほど効いたかも、後者の世界で本当に -en が残ったかも、今の結果一つからは決まらない。"
+        },
+        {
+          "id": "L00-U08.history.b20",
+          "type": "mechanism",
+          "body": "足の方にはもっと早い時代の仕掛けがある。星印 * は直接の記録に先立つ再構形に付ける。ゲルマン祖語の複数に *fōtiz が想定される。語尾の /i/ は舌の前部を高くする母音だ。後ろの /i/ を言うための構えが一つ前の音節に先回りすると、語幹の後ろ寄りの長母音 /oː/ も前に寄る。唇の丸みを残して舌を前に寄せた中間段階を、おおよそ *[øː] と表せる。これが i による母音変異の一例だ。"
+        },
+        {
+          "id": "L00-U08.history.b21",
+          "type": "mechanism",
+          "body": "Hayes の説明をたどると、次に引き金となった弱い母音が失われ、前寄りになった母音の丸みも失われて /eː/ に近づく。初めは次の母音を聞けば予測できた差が、その次の母音がなくなると、語の中に残された数の手掛かりになる。順番を逆にして最初に /i/ を完全に取り去ると、前に寄るきっかけ自体が消えてしまう。確かに必要なのは前寄りになるときに引き金があったことだ。丸みが消えた時期と語尾消失の細かな前後を、すべての方言でこの通りとは決められない。"
+        },
+        {
+          "id": "L00-U08.history.b22",
+          "type": "evidence",
+          "body": "古英語には単数 fōt、複数 fēt が記録される。母音が長いことを示す棒は現代の編集上の印だ。さらに中英語末から近代英語にかけて長母音が大きく位置を変えた。大母音推移と呼ばれるこの変化を、標準的な発音へつながる道筋に絞ってみよう。複数側の長い e は高くなって /iː/ へ進み、feet は /fiːt/ になる。単数側の /oː/ は /uː/ へ上がり、そこから一部の語で短くゆるい /ʊ/ になった。だから foot は /fʊt/ だ。同じ /t/ の前でも boot（長靴）は /buːt/ のまま。単数の短化は長母音が上がれば必ず続く変化ではない。"
+        },
+        {
+          "id": "L00-U08.history.b23",
+          "type": "alternative",
+          "body": "では foots は可能だったか。語形を作る力、実際の記録、標準的な意味を順に確かめよう。第一に、現代の規則で /fʊt/ に /s/ を付ける計算はできる。第二に、歴史辞書の foot の項には1523年の長さ・幅について述べる箇所に footes、1844年の砥石の大きさを分類する用語に foots が載る。後者は砥石を測る特殊な単位だ。この二例が存在しても、当時「両足」を一般に two foots と言った証拠にはならない。"
+        },
+        {
+          "id": "L00-U08.history.b24",
+          "type": "evidence",
+          "body": "今の標準的な英語で身体の「両足」には feet を使う。第三に、子どもが不規則な語にも規則を広げることを過剰規則化という。Marcus は foots などを取り上げ、英語を使う1歳3か月から5歳2か月の子ども10人の発話記録を調べた。報告された名詞の過剰規則化率の平均は8.5%。これは foot 一語の割合でも、中世の話者の誤りの割合でもない。正しい不規則形が先に現れることもあるので、あとで規則形を口にしただけで「以前の形を知らなかった」とも言えない。"
+        },
+        {
+          "id": "L00-U08.history.b25",
+          "type": "alternative",
+          "body": "なぜ片方の feet は残れたのだろう。多種類の語から型を取り出す機会の多さと、特定の一語を何度も取り出す機会の多さは、別々に数えられる。feet に繰り返し出会えば、規則で作る前にまとまった形を思い出しやすいという説明が立つ。Versloot と Adamczyk は古い変化を保つ語と頻度の関係を検討し、記録される頻度に文書の種類も影響すると指摘する。法文書にあまり現れない語も、日常では何度も使われ得る。特に book と foot の分岐を頻度だけで説明するには、語全体の回数に加え、変化の起きる前の複数形の使用を同じ条件で比較する必要がある。"
+        },
+        {
+          "id": "L00-U08.history.b26",
+          "type": "limitations",
+          "body": "貸出伝票に戻ろう。新しい品名の末尾が /k/ なら books と同じ /s/、/ɡ/ なら bags と同じ /z/。/s/ なら buses のように /ɪz/ や /əz/ と一音節を加える。この予測に使うのは現代の音の並びだ。feet を聞いて、昔の語尾の /i/ をもう一度付ける必要はない。古い規則が動いた結果を一語ずつ覚える部分と、初めて聞く品に今すぐ使える規則とを、同じ伝票の上で見分けられる。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U08.history.claim0",
+          "statement": "古英語の「本」には bōc に対する bēc があり、のちに -s 系の bokes が広がった。",
+          "limitations": "時代を二点で比べた記述であり、すべての綴りが一斉に交替した年は示さない。",
+          "status": "attested",
+          "blockRef": "L00-U08.history.b1",
+          "evidence": [
+            {
+              "sourceRef": "meBooks",
+              "locator": "第4章 Nouns、p.99",
+              "relation": "母音交替をもつ単複と類推による bokes を例示する。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim1",
+          "statement": "古英語の stān では主格・対格複数が -as、属格単数が -es となる。",
+          "limitations": "入門用の標準的な変化表で、個別写本の綴りには異同がある。",
+          "status": "established",
+          "blockRef": "L00-U08.history.b4",
+          "evidence": [
+            {
+              "sourceRef": "oeMasculine",
+              "locator": "§5 General Masculine Declension",
+              "relation": "石の各格の単複を照合した。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim2",
+          "statement": "scip の主格複数は scipu、nama の主格複数は naman。",
+          "limitations": "中性全般と弱変化全般をこの二例で尽くせない。",
+          "status": "established",
+          "blockRef": "L00-U08.history.b8",
+          "evidence": [
+            {
+              "sourceRef": "oeNeuter",
+              "locator": "§§7–8 General Neuter、-an Declension",
+              "relation": "船と名前の単数・複数各格を照合した。"
+            },
+            {
+              "sourceRef": "oeNorthern",
+              "locator": "§§4–5",
+              "relation": "弱変化の n 語幹と中性 a 語幹を区分する。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim3",
+          "statement": "強勢のない母音の弱化で語尾に [ə] が広がり、環境によってその後の消失もあった。",
+          "limitations": "[əs] は変化を追うための概略。中世の全地域での摩擦音の有声性や同時期の脱落を意味しない。",
+          "status": "established",
+          "blockRef": "L00-U08.history.b10",
+          "evidence": [
+            {
+              "sourceRef": "oeSchwa",
+              "locator": "§§3.4–3.5",
+              "relation": "弱い母音の成立と語末での消失、stanas の綴りの変化を扱う。"
+            },
+            {
+              "sourceRef": "meNorse",
+              "locator": "複数形と f/v 交替の節",
+              "relation": "語尾の母音の消失を論じる。"
+            },
+            {
+              "sourceRef": "meBooks",
+              "locator": "第4章 Nouns、pp.98–99",
+              "relation": "格語尾の平準化と -s・-es の用法を述べる。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim4",
+          "statement": "別の格と数の印を同じ弱い母音に置き換えると、形だけでは区別できない欄が増える。",
+          "limitations": "この操作から scip の具体的な中間形を復元したわけではない。",
+          "status": "pedagogical_analogy",
+          "blockRef": "L00-U08.history.b11",
+          "evidence": [
+            {
+              "sourceRef": "oeNeuter",
+              "locator": "§7 scip の変化表",
+              "relation": "操作前に比較する語尾を確認した。"
+            },
+            {
+              "sourceRef": "meBooks",
+              "locator": "第4章 Nouns",
+              "relation": "格の区別と前置詞の利用に関する記述がある。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim5",
+          "statement": "10世紀のリンディスファーン福音書の注釈で「パン」の主格・対格複数は -as が15例、母音終わりが12例だった。",
+          "limitations": "一語の集計であり、二写本全体でも当時の会話全体でもない。",
+          "status": "attested",
+          "blockRef": "L00-U08.history.b13",
+          "evidence": [
+            {
+              "sourceRef": "oeNorthern",
+              "locator": "§6 例(22)・(23)の前、§7",
+              "relation": "実例と内訳、複数の -as と単数属格の -es の広がりの差を確認した。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim6",
+          "statement": "同じ変化をする語の種類の多さは、他の組にその型が移る条件になり得る。",
+          "limitations": "北部では母音終わりの型も強く、a 語幹の総数から -as の将来は決まらない。",
+          "status": "supported_hypothesis",
+          "blockRef": "L00-U08.history.b14",
+          "evidence": [
+            {
+              "sourceRef": "oeNorthern",
+              "locator": "a 語幹の分布、§7 最終部",
+              "relation": "種類数と出現回数を区別し、語末 /n/ の消失と母音型の拡大を検討する。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim7",
+          "statement": "中英語の南部では本来の弱変化以外にも -en が拡大した。",
+          "limitations": "標準語で少数になった語尾の、当時の地域を限った生産性である。",
+          "status": "attested",
+          "blockRef": "L00-U08.history.b15",
+          "evidence": [
+            {
+              "sourceRef": "meNasal",
+              "locator": "§3.2.2、表7",
+              "relation": "housen と借用語の lampen を確認した。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim8",
+          "statement": "中英語の -s 系の優勢は地域差を伴い、広まった後にも -en の複数形があった。",
+          "limitations": "年代は地域ごとの概観。原資料の全用例を再集計した結果ではない。",
+          "status": "established",
+          "blockRef": "L00-U08.history.b16",
+          "evidence": [
+            {
+              "sourceRef": "meNorse",
+              "locator": "冒頭、Baugh & Cable の概観引用と Ormulum",
+              "relation": "北部・中部・南部と1200年ごろから14世紀までの流れを、論文が紹介する資料から照合。"
+            },
+            {
+              "sourceRef": "mePlural",
+              "locator": "Nouns の規則形と旧 -en 型",
+              "relation": "チョーサーの英語の wightes と eyen を対照。"
+            },
+            {
+              "sourceRef": "meBooks",
+              "locator": "第4章 Nouns",
+              "relation": "複数形の -en の残存を説明する。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim9",
+          "statement": "北欧との接触の影響について、語尾そのものを北欧系とする提案まである。",
+          "limitations": "接触による形の揺れ、直接の由来、古英語内の類推は同じ主張ではない。北欧起源と確定できない。",
+          "status": "contested",
+          "blockRef": "L00-U08.history.b17",
+          "evidence": [
+            {
+              "sourceRef": "meNorse",
+              "locator": "要旨と導入部",
+              "relation": "北欧の有声摩擦音にさかのぼる説を提案。"
+            },
+            {
+              "sourceRef": "oeNorthern",
+              "locator": "冒頭および§7",
+              "relation": "古英語の語形と、名詞の組を越える類推の証拠を扱う。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim10",
+          "statement": "書き手の地域間移動は語尾の記録にも影響した可能性がある。",
+          "limitations": "引用した移動の議論は代名詞に関するもので、名詞複数の変化を実証する資料ではない。",
+          "status": "speculative",
+          "blockRef": "L00-U08.history.b18",
+          "evidence": [
+            {
+              "sourceRef": "meBooks",
+              "locator": "第4章 Personal Pronouns",
+              "relation": "北部・中部からロンドンへの移動と書記の影響を別の言語現象について論じる。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim11",
+          "statement": "別の接触条件では -en がさらに広く定着した可能性も考えられる。",
+          "limitations": "南部で実際に拡大した記録と、仮定した社会での結末を区別する。",
+          "status": "counterfactual",
+          "blockRef": "L00-U08.history.b19",
+          "evidence": [
+            {
+              "sourceRef": "meNasal",
+              "locator": "§3.2.2",
+              "relation": "南部での -en の拡大という反実仮想の出発点を支える。"
+            },
+            {
+              "sourceRef": "oeNorthern",
+              "locator": "§7",
+              "relation": "北部の語末 /n/ の消失が競合条件を変え得ることを示す。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim12",
+          "statement": "複数 *fōtiz に含まれた /i/ が語幹の長い母音の前舌化を引き起こしたと考えられる。",
+          "limitations": "星印は再構形。祖語から古英語までのすべての中間段階を記録した綴りはない。",
+          "status": "reconstructed",
+          "blockRef": "L00-U08.history.b20",
+          "evidence": [
+            {
+              "sourceRef": "footCognate",
+              "locator": "p.29 注2",
+              "relation": "祖語の複数語尾と母音変異を照合。"
+            },
+            {
+              "sourceRef": "oeSchwa",
+              "locator": "§2.3 Front rounded vowels",
+              "relation": "丸みを保った前舌母音と後の非円唇化を扱う。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim13",
+          "statement": "前舌化の引き金の消失と前舌円唇母音の非円唇化を経て、古英語の fōt と fēt の対立を説明できる。",
+          "limitations": "Hayes の段階は説明用に単純化されている。前舌化には後続音が必要だが、非円唇化の地域ごとの絶対年代は推定しない。",
+          "status": "reconstructed",
+          "blockRef": "L00-U08.history.b21",
+          "evidence": [
+            {
+              "sourceRef": "footOrder",
+              "locator": "pp.556–557 Early English Umlaut から ø Unrounding",
+              "relation": "母音変異、弱化、語末消失、非円唇化の順をたどるモデル。"
+            },
+            {
+              "sourceRef": "oeSchwa",
+              "locator": "§2.3",
+              "relation": "古英語の長母音の音価と非円唇化を確認。"
+            },
+            {
+              "sourceRef": "footForms",
+              "locator": "Foot sb. 冒頭の Forms",
+              "relation": "古い単数と複数の記録形を照合。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim14",
+          "statement": "大母音推移で長い母音が高くなった後、単数の foot には別の短化が生じた。",
+          "limitations": "中英語の複数母音は Toal では /eː/、Potrykus 注2では [ɛː] と表記が異なる。本文は上昇後の到達点を示し、全方言を一律に扱わない。",
+          "status": "established",
+          "blockRef": "L00-U08.history.b22",
+          "evidence": [
+            {
+              "sourceRef": "footVowel",
+              "locator": "Great Vowel Shift と直後の練習",
+              "relation": "feet の上昇、foot の短化、boot との対比を明示。"
+            },
+            {
+              "sourceRef": "footCognate",
+              "locator": "pp.29–30 と注2",
+              "relation": "単数側の上昇・短化と、複数側の到達点を扱う。"
+            },
+            {
+              "sourceRef": "footOrder",
+              "locator": "p.558",
+              "relation": "大母音推移の後に一部の語に生じた変化を説明する。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim15",
+          "statement": "歴史辞書に長さに関する footes と砥石の寸法の呼称 foots の記録がある。",
+          "limitations": "原写本の確認ではなく辞書の採録を確認。身体の足に対する一般性や現在の標準形を示さない。",
+          "status": "attested",
+          "blockRef": "L00-U08.history.b23",
+          "evidence": [
+            {
+              "sourceRef": "footForms",
+              "locator": "Foot sb. 用例83・106",
+              "relation": "1523年と1844年の綴りと文脈を照合。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim16",
+          "statement": "英語を話す子ども10人の発話記録の研究で、名詞複数の過剰規則化率の平均8.5%が報告された。",
+          "limitations": "抄録で対象と結果を確認。foot に限定した件数・率や歴史変化の速さは示さない。",
+          "status": "attested",
+          "blockRef": "L00-U08.history.b24",
+          "evidence": [
+            {
+              "sourceRef": "footChildren",
+              "locator": "Abstract 冒頭",
+              "relation": "対象年齢、人数、率、正しい形と過剰規則化が現れる順を明記。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim17",
+          "statement": "特定の語を使う回数の多さは、古い複数形の保持に寄与する可能性がある。",
+          "limitations": "資料の種類による偏りがあり、個々の単語の変化を頻度で一意に説明できない。",
+          "status": "supported_hypothesis",
+          "blockRef": "L00-U08.history.b25",
+          "evidence": [
+            {
+              "sourceRef": "footPersistence",
+              "locator": "結論、p.564 前後",
+              "relation": "古い変化を保つ foot などと頻度、資料偏りを議論する。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U08.history.claim18",
+          "statement": "現代の規則複数の語尾は直前音の有声性や歯擦音かどうかに応じて発音が変わる。",
+          "limitations": "歴史上の -s の優勢や、どの名詞が不規則かを決める説明ではない。",
+          "status": "established",
+          "blockRef": "L00-U08.history.b26",
+          "evidence": [
+            {
+              "sourceRef": "pluralGuide",
+              "locator": "§1.3.1",
+              "relation": "規則複数の有声・無声と歯擦音条件を説明。"
+            },
+            {
+              "sourceRef": "lexicalProductivity",
+              "locator": "§7.4",
+              "relation": "歯擦音後の語尾を初見の名称に適用する例を示す。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "meBooks",
+        "oeMasculine",
+        "oeNeuter",
+        "oeNorthern",
+        "oeSchwa",
+        "meNorse",
+        "meNasal",
+        "mePlural",
+        "footCognate",
+        "footOrder",
+        "footForms",
+        "footVowel",
+        "footChildren",
+        "footPersistence",
+        "pluralGuide",
+        "lexicalProductivity"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "数を変えたら冠詞と名詞の両方を確認し、語尾は綴りの最後の字ではなく、元の語の最後の音から予測します。"
