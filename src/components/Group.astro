@@ -7,6 +7,7 @@ interface Props {
 }
 const { group: g } = Astro.props;
 const course = readCourse();
+const workshop = course.workshops.find((w) => w.id === g.key);
 const sets = reviewSets(course.recaps);
 const lessons = course.lessons.filter((l) =>
   g.levels.includes(l.id.slice(0, 3)),
@@ -41,6 +42,11 @@ const stages = [
     : "前の課程の知識は前提です。前後の課程の受験記録は問いません。"}{" "}
   本教材内の判定で、資格の認定とは別です。
 </p>
+{workshop && (
+  <p>
+    <a href="#practice">段階試験の前に四技能をまとめて試す ↓</a>
+  </p>
+)}
 <h2 id="steps">段階別の点検</h2>
 <p>
   未合格の章を終え、練習で苦手な技能を確かめます。スキップは無採点、音声なしの章試験は聴解・発話が未評価です。四技能の別紙試験はどちらの場合も必要です。
@@ -98,6 +104,39 @@ const stages = [
   </p>
 )}
 <h2 id="practice">課程内で復習する</h2>
+{workshop && (
+  <section class="panel">
+    <h3>四技能の実習</h3>
+    <p>{workshop.goal}</p>
+    <p>
+      試験官は不要です。解答例で点検し、苦手な技能を練習してから別の事例で試します。任意の練習で、修了判定には入りません。
+    </p>
+    <p>
+      <a class="primary" href={"/groups/" + g.key + "/practice-1/"}>
+        初回の実習を始める
+      </a>
+    </p>
+    <p>
+      <a href={"/groups/" + g.key + "/practice-2/"}>
+        翌週に別の事例で再挑戦する
+      </a>
+    </p>
+    <details>
+      <summary>
+        段階試験に備える語句と用例（{workshop.vocabulary.length}件）
+      </summary>
+      <p>まず例文の中で意味を推測し、答えを開いて確認しましょう。</p>
+      {workshop.vocabulary.map((v) => (
+        <details>
+          <summary lang="en">{v.example}</summary>
+          <p>
+            <b lang="en">{v.form}</b>　{v.meaning}
+          </p>
+        </details>
+      ))}
+    </details>
+  </section>
+)}
 <p>
   <a href={"/cards/?scope=" + g.key}>この課程の単語帳（{count}語義）</a>
 </p>

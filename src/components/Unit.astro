@@ -1,10 +1,12 @@
 ---
+import type { Workshop } from "../../schemas/workshop.ts";
 import type { Group } from "../lib/groups.ts";
 import Skip from "./Skip.astro";
 import type { Lesson, Plan } from "../../schemas/model.ts";
 interface Props {
   lesson: Lesson;
   plan: Plan;
+  retry?: Workshop["retries"][number] | undefined;
   group?: Group | undefined;
   recapCount?: number | undefined;
   lastReview?: { id: string; title: string } | undefined;
@@ -19,7 +21,14 @@ const confidence = {
   counterfactual: "反実仮想",
   pedagogical_analogy: "学習用の比喩",
 };
-const { lesson: l, plan: p, group, recapCount, lastReview } = Astro.props;
+const {
+  lesson: l,
+  plan: p,
+  retry,
+  group,
+  recapCount,
+  lastReview,
+} = Astro.props;
 const contexts = l.constructions.filter((g) => g.lexicalRefs);
 const contextual = new Set(contexts.flatMap((g) => g.lexicalRefs!));
 const core = l.words.filter((w) => !contextual.has(w.id));
@@ -75,6 +84,13 @@ const labels = {
         </p>
       )}
       <h2>{labels[a.stage]}</h2>
+      {retry?.activityRef === a.id && (
+        <details data-retry>
+          <summary>振り返りから再挑戦するとき</summary>
+          <p>{retry.instruction}</p>
+          <a href="#review">振り返りに戻る</a>
+        </details>
+      )}
       {a.stage === "explanation" && (
         <>
           {core.map((w) => (
@@ -253,10 +269,23 @@ const labels = {
       <a href={"/units/" + p.coaching.previous + "/#" + p.coaching.activity}>
         {p.coaching.previous} の解説を復習
       </a>
+      <p>復習したらブラウザーでここに戻ります。</p>
+      {retry && (
+        <div>
+          <p>{retry.instruction}</p>
+          <a data-retry-link href={"#" + retry.activityRef}>
+            この手順で練習し直す
+          </a>
+        </div>
+      )}
       <p>
-        復習したらブラウザーでここに戻り、
         <a href={"#" + p.coaching.retry}>別の場面で試す</a>。
         {listenAgain && <a href={"#" + listenAgain.id}>音声でもう一度試す</a>}
+        {group && retry && (
+          <a href={"/groups/" + group.key + "/#practice"}>
+            {group.name}の実習に進む
+          </a>
+        )}
       </p>
     </aside>
   )}

@@ -1,0 +1,131 @@
+---
+import { skills } from "../../schemas/model.ts";
+import type { Workshop } from "../../schemas/workshop.ts";
+import { readCourse } from "../../tools/site.ts";
+import { groupOf } from "../../tools/workshops.ts";
+interface Props {
+  workshop: Workshop;
+  index: number;
+}
+const { workshop: w, index } = Astro.props;
+const group = groupOf(w.id);
+const home = "/groups/" + group.key + "/";
+const c = w.cases[index];
+const labels = {
+  reading: "読解",
+  listening: "聴解",
+  writing: "作文",
+  speaking: "発話",
+};
+const { lessons } = readCourse();
+---
+
+<a href={home + "#practice"}>← {group.name}のまとめ</a>
+<p class="eyebrow">四技能の実習　{index === 0 ? "初回" : "翌週の再挑戦"}</p>
+<h1>{c.title}</h1>
+<p>{w.goal}</p>
+<p>
+  架空の事例です。自分のメモに答えを残してください。自己点検は成績に入りません。
+</p>
+<nav aria-label="実習の手順">
+  <a href="#reading">資料</a>
+  <a href="#listening">対話</a>
+  <a href="#writing">作文</a>
+  <a href="#speaking">発話</a>
+  <a href="#check">自己点検</a>
+</nav>
+<h2 id="reading">1　資料から判断する</h2>
+<p class="callout">{c.reading.prompt}</p>
+{c.passage.split(/\n\s*\n/).map((p) => (
+  <p lang="en">{p}</p>
+))}
+<details>
+  <summary>資料と対話の語注</summary>
+  {c.notes.map((n) => (
+    <p>
+      <b lang="en">{n.form}</b>　{n.meaning}
+    </p>
+  ))}
+</details>
+<h2 id="listening">2　対話で分かったことを加える</h2>
+<p>{c.listening.prompt}</p>
+<p>
+  1回目は話の流れをつかみ、2回目は誰が何を言い直したかを確かめます。合成音声です。台本で解いた場合は、聴解と区別してください。
+</p>
+<audio
+  controls
+  preload="none"
+  aria-label="実習の対話"
+  src={"/audio/" + c.audio.id + ".wav"}
+></audio>
+<details data-transcript>
+  <summary>台本だけを読む</summary>
+  {c.transcript.split(" // ").map((line, i) => (
+    <p lang="en">
+      <b>{i % 2 ? "B" : "A"}</b>　{line}
+    </p>
+  ))}
+</details>
+<h2 id="writing">3　書いて伝える</h2>
+<p>{c.writing.prompt}</p>
+<h2 id="speaking">4　話して応じる</h2>
+<p>{c.speaking.prompt}</p>
+<details data-follow-up>
+  <summary>話し終えてから追質問を開く</summary>
+  <p lang="en">{c.speaking.followUp}</p>
+  <p>原稿を見ずに英語で答え、何を言い直したかメモします。</p>
+</details>
+<h2 id="check">自己点検</h2>
+<p>
+  追質問まで答えたら、例と比べます。表現が違っても、判断とその根拠が伝わるかを確かめてください。
+</p>
+{skills.map((skill) => (
+  <details data-model={skill}>
+    <summary>{labels[skill]}の解答例と根拠</summary>
+    {c[skill].model.split(/\n\s*\n/).map((p) => (
+      <p lang={skill === "writing" || skill === "speaking" ? "en" : undefined}>
+        {p}
+      </p>
+    ))}
+    {skill === "speaking" && (
+      <>
+        <strong>追質問への返答例</strong>
+        <p lang="en">{c.speaking.reply}</p>
+      </>
+    )}
+    <p class="callout">{c[skill].reason}</p>
+  </details>
+))}
+<h2 id="repair">苦手な技能を練習し直す</h2>
+<p>
+  一つ選んで練習したら、ブラウザーの「戻る」でここへ戻り、同じ相手にもう一度答えます。
+</p>
+{w.repairs.map((r) => {
+  const l = lessons.find((l) =>
+    l.activities.some((a) => a.id === r.activityRef),
+  )!;
+  return (
+    <details data-repair={r.skill}>
+      <summary>
+        {labels[r.skill]}　{r.when}
+      </summary>
+      <p>{r.action}</p>
+      <a href={"/units/" + l.id + "/#" + r.activityRef}>
+        {l.id} の{labels[r.skill]}を練習する
+      </a>
+      <p>{r.check}</p>
+    </details>
+  );
+})}
+<h2>初回と翌週を比べる</h2>
+<p>{w.compare}</p>
+{index === 0 && (
+  <p>
+    <a href={home + "practice-2/"}>翌週に開く別の事例</a>
+  </p>
+)}
+<p>
+  <a class="primary" href={home + "#steps"}>
+    段階試験と修了状況を確認する
+  </a>
+</p>

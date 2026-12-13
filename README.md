@@ -29,7 +29,17 @@ mise run preview
 - L07・L08では、異なる人の意見を整理し、反論や制約を踏まえて設計案を修正します。NGSL 1.2の全2,809見出しはここまでに導入します。
 - L09では、規格と研究の主張を照合し、交渉と質疑を経て提言を書き直します。英語の変種は3種類の設定による合成音声で練習します。実話者の聞き取りは別に確かめてください。
 
-L05以降は「振り返り」の「つまずいたら」から、最初の問題と既習章の解説を確認できます。元の章へ戻って「別の場面で試す」で使い直してください。
+L05以降は「振り返り」の「つまずいたら」から、最初の問題と既習章の解説を確認できます。元の章へ戻って「この手順で練習し直す」から該当する問題に進み、音声と別の場面でも試してください。
+
+### 上位課程のまとめと実習
+
+「課程」から B1・B2・C1志向の各「まとめ」を開きます。各課程に初回と翌週の2件の実習、技能別の復習先、試験前に予習できる語句と用例があります。初回の資料と対話を照合して書き、話し終えてから追質問を開きます。台本を使ったときは聴解と分けて記録してください。自分のメモに所要時間と根拠、直した一文を残し、苦手な技能を練習したら翌週に別の事例で改善を確かめます。
+
+- L05・06では、値札の更新と計量の引き継ぎで、手順と実際の結果の違いを説明します。
+- L07・08では、衣装の返却作業と音の地図の調査で、複数の資料と発言を照合し、相手の異論に応じて案を修正します。
+- L09では、包装材の発注と作曲審査で、規則、研究方法、交渉で変わった条件に基づいて提言し直します。
+
+この実習は独習用で、合否やコラムの解放に影響しません。課程の修了には各段階の章合格と、試験官が採点する別紙試験の合格が必要です。学校課程では、さらに必修項目の評価を確認します。
 
 ## 章の学習と試験
 
@@ -81,7 +91,7 @@ L05以降は「振り返り」の「つまずいたら」から、最初の問�
 - `mise run format` で整形します。`mise run gate` は全入力の部分検証、整形確認、lint、型検査、単体・統合テストを実行します。コミット時にも自動実行します。`mise run test:astro` で不正な Astro の検出を確認します。
 - 学校版は `mise run verify:school` で整形・lint・全60章の検証・テスト・静的生成・ブラウザ検査を順に実行します。`reports/school/coverage.json` の `recap` に全語義の再使用先と不足、`reports/school/reviews/index.json` に現行本文・コラムの審査状況が出ます。
 - B1課程までの累積84章には `mise run verify:b1`、B2課程までの累積108章には `mise run verify:b2` を使います。制作途中の教材は `mise run build:preview` と `mise run preview:partial` で閲覧できます。別紙試験は `generated/finals-preview/` にあります。
-- `mise run verify:audio` では正本の全語彙・例文・復習・別紙聴解を再合成し、登録したSHA-256と保存した波形に照合します。単独で再生成する例は `mise exec -- node tools/synthesize.mjs data/lessons/L07-U10.json` です。出力先は `generated/audio/` で、正本と保存音声は上書きしません。発音の自然さや聞き取りやすさは別途試聴が必要です。
+- `mise run verify:audio` では正本の全語彙・例文・復習・課程実習・別紙聴解を再合成し、登録したSHA-256と保存した波形に照合します。単独で再生成する例は `mise exec -- node tools/synthesize.mjs data/lessons/L07-U10.json` です。出力先は `generated/audio/` で、正本と保存音声は上書きしません。発音の自然さや聞き取りやすさは別途試聴が必要です。
 - `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → verify:audio → build → test:e2e の順で、失敗時に停止します。
 - `mise run report` は完全版を検査し、不足があれば非ゼロで終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
 - `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文、`data/spiral/` が章をまたぐ復習、`data/spiral-reviews/` がその独立審査です。`data/school-reviews/` には学校基準の項目ごとに、扱う内容と直接評価できない範囲を記録しています。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。

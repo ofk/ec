@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "id": "c1",
+  "author": "Codex-c1_check",
+  "rightsRef": "author",
+  "goal": "二つの架空の審議を通して、資料の主張を吟味し、交渉で判明した条件から英語の提言を組み直します。一件に約50分を見込みます。初回は一件目だけに取り組み、七日後に二件目を開いてください。資料と対話から根拠を一つずつ抜き出し、自分の推論と分けてメモします。提言を書き、原稿を伏せて発言を録音してから追質問を開き、その場で答えます。音声を使えない日は台本を読み、聞き取りは未確認と記録します。録音が難しければ、口頭で答えた内容をすぐに書き留め、比較に使います。",
+  "compare": "日付、実際にかかった時間、最初の提言、追質問で直した一文とその根拠を残します。解答例と照らし、見落とした条件があれば技能別の練習に戻り、同じ相手にもう一度答えます。本文と対話の両方に出る語を語注から一つ選び、何を指すか比べ、次に使う例文を自作してください。例えば一件目では packaging に何を含めるかを二つの報告で確かめられます。七日後は前のメモを伏せて二件目に取り組み、同じ手順でその場の用語を調べます。最後に二件の初稿と録音または発言メモを並べ、根拠の出所、約束できる範囲、判断を変える条件のうち、前回直した点を今度は初めから伝えられたか確かめます。",
+  "repairs": [
+    {
+      "skill": "reading",
+      "when": "観測した値が正しいと、提案の結論まで正しいと思ったとき",
+      "activityRef": "L09-U04-processing",
+      "action": "展示の調査を読み、実際の記録、そこから求めた量、要旨の主張を三行に分けます。最後の行が崩れても前の二行が成り立つ場面を英語で説明します。",
+      "check": "実習の報告に戻り、記録だけでは分からない点と、それを調べるために何を比べるかを一組で言えますか。"
+    },
+    {
+      "skill": "listening",
+      "when": "会話の途中で出た要望を、最後に出た許可だと受け取ったとき",
+      "activityRef": "L09-U08-audio-task-1",
+      "action": "照明の交渉を台本を伏せて聞き、割り込みの前後で誰の条件が話題になったかを書き取ります。二度目は相手が何に応じたかを確かめます。",
+      "check": "実習の対話から、すでに引き受けた仕事と、本人以外の返事が要る仕事を一つずつ聞き分け、発言を根拠に示せますか。"
+    },
+    {
+      "skill": "writing",
+      "when": "反論に答えた段落を読むと、何を提案したいのか分からなくなったとき",
+      "activityRef": "L09-U06-writing",
+      "action": "辞書の表示について、反例を認める一文から始め、どの範囲なら改善を主張できるかを書き足します。別の説明を検討する方法を続けます。",
+      "check": "実習の提言でも、認めた反例と両立する行動、方針を変える観測、その確認者が読み手に伝わりますか。"
+    },
+    {
+      "skill": "speaking",
+      "when": "追質問の前提をそのまま繰り返し、根拠のない約束をしてしまったとき",
+      "activityRef": "L09-U10-speaking",
+      "action": "案内図についての問いを聞かれたつもりで、訂正したい語を強めて返事をします。相手が困る点を言い直してから、次に確認することを申し出ます。",
+      "check": "実習の追質問にもう一度答え、相手の新しい事情を受け止めたうえで、維持する約束とまだできない約束を区別できましたか。"
+    }
+  ],
+  "cases": [
+    {
+      "title": "鉢植えを運ぶトレーを一括発注するか",
+      "passage": "The purchasing committee of a growers' cooperative meets on Friday. Its chair wants to replace the cardboard boxes used to deliver potted herbs to shops with heavy plastic trays that can be collected, washed and filled again. The proposed order would cover both the southern and the northern districts for a year. The following papers have been circulated ahead of the vote.\n\nExtract from the cooperative's purchasing rules\n\nBefore a system can be adopted as standard practice, a four-week trial must demonstrate a reduction in the weight of discarded packaging per hundred pots delivered in each district covered by the order. In each district the two systems must serve the same shops over the same period. All trays issued for the trial must be accounted for before the committee votes. A tray still in use contributes nothing to the weight discarded. A tray thrown away counts in full, even if the shop intends to claim a refund.\n\nPackaging includes anything used to protect the pots in transit, down to the paper sleeve around each one. Neither the plant nor the pot in which it is sold counts as packaging. A note recommends weighing each component separately to make future comparisons easier.\n\nSouthern district report\n\nOver the four weeks, we delivered eight hundred pots in boxes and another eight hundred in trays to the same shops. All the boxes and the paper inside them were discarded, weighing twenty-four kilograms in total. Under the new system we discarded twelve kilograms of sleeves and one broken tray weighing three kilograms. We recovered every other tray. The discarded packaging figures exclude the pots, including six that cracked on the journey.\n\nNorthern district report\n\nEach shop took deliveries under both systems throughout the same four weeks. Four hundred pots arrived in boxes and four hundred in trays. We recorded twelve kilograms of discarded packaging for the boxes, including the sleeves. The sleeves used with the trays weighed eight kilograms and were all thrown away. At the time of writing, three trays weighing three kilograms each were missing. All the others were back in service.\n\nChair's covering letter\n\nEven if all three missing trays end up in the waste, the combined figures favor a switch. Our customers will welcome the news that we are cutting waste across the board. I see no reason to let a little unfinished paperwork cost us the supplier's discount.",
+      "transcript": "Have you got a minute before you go into the meeting? I'm calling from the northern depot. One of those three trays turned up in the van this morning. It's back on the line. // So we're missing two. I thought your driver said the shop had sent both of them back. // She said the shop had sent both labels back. They were peeling off, so the manager put them in an envelope. He'll check the storeroom and the waste records when he comes in on Monday. // That's a relief about the first tray, anyway. The supplier wants an answer by four this afternoon if we're to get the discount. Could we take the southern allocation now and add the rest on Monday? // We could ask. But I wouldn't count on getting the same price. Did you see the last page of the offer? // I did. The discount applies to a single order for both districts. What if we pay a deposit to hold the price? // I've just spoken to the supplier. They'll hold the stock until Tuesday without a deposit. It's the price they won't guarantee. And there's a separate charge for collecting empty trays in the north. // How much are we talking about? // That depends on whether we can share a truck with the fruit growers. I can get a quote for a separate trip today. I can't speak for the growers. // Please get that quote. I'll ask the supplier for written terms for the south alone. Shall I tell our chair we can count on you for the packaging figures on Monday? // You can tell her I'll call on Monday, even if the shop hasn't found a thing. I'd rather she heard that distinction from you before the vote.",
+      "audio": {
+        "id": "workshop-c1-1",
+        "rightsRef": "formant",
+        "sha256": "7e088a863dea6e7bbef6157c4f562844452d2bb851ea7d9098743f96672836ba",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "実習の対話。米語と英語の設定で交互に合成",
+        "method": "TTS"
+      },
+      "notes": [
+        {
+          "form": "packaging",
+          "meaning": "商品を包んだり運んだりする包装材の総称。どこまで数えるかは規則の定義で確かめる"
+        },
+        {
+          "form": "accounted for",
+          "meaning": "行方や扱いが確認できている"
+        },
+        {
+          "form": "in transit",
+          "meaning": "輸送中に"
+        },
+        {
+          "form": "sleeve",
+          "meaning": "物にかぶせる筒状の覆い"
+        },
+        {
+          "form": "across the board",
+          "meaning": "全体にわたって、一律に"
+        },
+        {
+          "form": "depot",
+          "meaning": "集配や保管の拠点"
+        },
+        {
+          "form": "turned up",
+          "meaning": "行方の分からなかった物が見つかった"
+        },
+        {
+          "form": "count on",
+          "meaning": "当てにする、確実に得られると見込む"
+        },
+        {
+          "form": "hold the stock",
+          "meaning": "在庫を取り置く"
+        },
+        {
+          "form": "quote",
+          "meaning": "ここでは費用の見積もり"
+        }
+      ],
+      "reading": {
+        "prompt": "金曜の会議で配られた規則と南北の報告を読みます。委員長の計算を最も不利な条件で確かめ、その計算で採否を決められるか説明してください。包装材に含むもの、除くものを挙げ、規則の要件と注の扱いも分けます。",
+        "model": "南の廃棄量は従来24キロ、新方式は筒状の覆い12キロと破損トレー3キロで15キロ。北は従来12キロ、新方式は未確認の3枚を全て捨てても8＋9＝17キロ。合計は36キロから最大32キロへ減り、両方式とも1,200鉢なので合算での計算は正しい。ただし規則は発注対象の各地区で100鉢当たりの減少を求める。南は3キロから1.875キロに減るが、北はこの仮定では3キロから4.25キロに増える。行方の確認も終わっていない。輸送に使った覆いや捨てたトレーは含み、商品である鉢や植物は除く。部品ごとの計量は推奨にとどまる。",
+        "reason": "each district の指定を見落とすと、委員長の正しい足し算から採用を決めてしまいます。地区を行、方式を列にした表に直し、重さと鉢数の両方を入れます。規則本文の must と注の recommends にも別の印を付けます。"
+      },
+      "listening": {
+        "prompt": "集配所から会議の担当者への電話です。現物についての訂正、業者が確保するものとしないもの、金曜と月曜の各人の約束を聞き分けます。まだ他の人の返事を要する点も示してください。",
+        "model": "3枚のうち1枚は車内で見つかり使用中。店が返したのは残り2枚のラベルだった。業者は手付金なしで火曜まで在庫を取り置くが価格は保証しない。両地区一括の割引については金曜午後4時までに回答が必要。北の回収費は別で、果物の生産者とのトラックの共同利用は未確定。集配所の担当者は当日中に単独便の見積もりを取り、月曜は結果が出なくても電話する。店長が月曜に倉庫と廃棄記録を調べる。会議側は南だけの条件を書面で業者に求める。",
+        "reason": "both の後で何が返されたのかが言い直されます。代名詞を現物の名前に置き換えて聞き直します。最後は電話することと数値を確定することを別の動詞で記録し、約束の範囲を確かめます。"
+      },
+      "writing": {
+        "prompt": "購買委員に宛て、両地区一括発注の可否と代案を英語で複数段落にまとめます。報告後の電話で得た情報から北の判定が変わる境目を求め、割引を逃すとの異論に応じて、誰に何を確かめたら方針を変えるかを示してください。",
+        "model": "I recommend deferring the joint order. The chair is right about the combined weight, but our rule protects each district separately. The southern trial reduced discarded packaging from twenty-four to fifteen kilograms for the same number of pots. That finding would support a separate order if the terms were acceptable.\n\nIn the north, the depot has recovered one tray since the report was written. The shop returned labels for the other two. If neither tray was discarded, the new total is eight kilograms. If one was discarded, it is eleven. Both figures beat twelve kilograms for four hundred pots. If both were discarded, the total rises to fourteen and the northern system fails the test. We need a record of what happened to each tray before voting.\n\nI recognize that waiting may cost us the discount. The supplier will hold stock until Tuesday, which gives us time to request a separate southern price and obtain the depot's estimate for a dedicated collection trip. I would reconsider a joint order only if the shop's records establish a reduction in the north and the revised terms, including collection, are affordable. A call on Monday may tell us where the search stands without settling either issue.",
+        "reason": "電話前の3枚をそのまま使うと最新の判定になりません。残った2枚の廃棄数ごとに重さを出します。両方式の鉢数が地区内で同じなので、地区ごとの合計で大小を比べても構いません。割引による利点は認めつつ、規則への適合と費用面の判断を別々の条件にします。"
+      },
+      "speaking": {
+        "prompt": "委員長が「割引を逃せば会員に説明できない」と急いでいます。会議担当者として、委員長の主張の妥当な部分を認め、規則と電話の内容を使って今日できる交渉を英語で提案し、同意を求めます。",
+        "model": "I agree that losing the discount would be hard to explain, particularly when the combined figures look so encouraging. Could we give members the southern results today and tell them exactly what we're checking in the north? One tray is back in use, but the two labels that came in don't establish what happened to the trays themselves. Our rules require us to settle that question before we vote on a joint order. The supplier will keep the stock for us until Tuesday. I'd like to use this afternoon to ask for a price for the south alone while the depot checks collection costs. Would you be willing to put that plan to the committee?",
+        "reason": "追質問で写真を認めれば、北の廃棄量は最大でも11キロと更新できます。なお残るのは全ての行方を確認する手続きです。数字の異論に先に答え、何が変われば投票へ進めるか説明できたかを録音で確かめます。",
+        "followUp": "The manager has just sent a photo of one of the two trays back in use. Even if the other one was thrown away, we're ahead. Why can't we vote on the whole order now?",
+        "reply": "You're right about the weight. Even with one more tray discarded, we'd be at eleven kilograms against twelve. The rule also requires us to account for every tray before voting. Could we ask the manager to check the last one now while I confirm the collection charge?"
+      }
+    },
+    {
+      "title": "名前を伏せると審査は公正になるか",
+      "passage": "An orchestra offers six places each summer to young composers. Each applicant submits a recording of a short piece played by the orchestra's own musicians. Until last summer, the judges could read the composer's name and biography as they listened. This year the orchestra is considering a rule that would keep the composer's identity from the judges until the first round is over.\n\nReport from the artistic director\n\nWe asked two judges to revisit the twelve entries from last summer. At the original session each judge drew up a list of six pieces. Three pieces appeared on both lists. Six months later the same judges heard the same recordings in a new order, this time identified only by number. Again, we asked each judge to select six. Five pieces appeared on both lists.\n\nBefore the second session, the judges spent an afternoon comparing their interpretations of the selection criteria. They used examples from a different collection. At the session itself, they made their choices in separate rooms and submitted their lists independently. Neither judge was asked whether a piece sounded familiar. We retained the lists but made no record of the reasons for individual choices.\n\nIn my view, the greater degree of agreement vindicates our decision to withhold names. The result should reassure applicants that their background can no longer influence the outcome. I propose that we advertise this year's competition as the first in which every composer is guaranteed a fair hearing.\n\nConditions attached to this year's funding\n\nEach entry must receive two independent assessments. Judges may discuss the criteria in advance using material from outside the competition. They must record their own assessments before discussing any entry with another judge. A judge who recognizes a composer must stop listening immediately and refer that entry to the coordinator. A substitute must assess it in that judge's place. Assessments of other entries remain valid.\n\nThe coordinator may appoint a substitute only from a list approved by the funder. A note suggests asking all substitutes to attend the opening session. The funder does not prescribe how the orchestra should identify recordings.\n\nMessage from a former applicant\n\nI would welcome the chance to be heard without a biography. But I studied with one of your judges for three years. She could probably pick out my work after the opening bars. What happens to my piece then?",
+      "transcript": "Before I put the announcement on the website, can we run through what happens if one of the judges recognizes a composer? I gather you've got two people lined up to step in. // Two people on the list, yes. Only one of them, Jo, has said she can help this week. The other won't be back until the end of the month. // And Jo can be here for the opening session on Thursday? // She can listen from home on Friday morning. She can't come in on Thursday. I've checked with the funder, and remote participation is fine as long as she has a connection that only she can use. // We can arrange that. I was hoping to release the first round results on Thursday evening, though. The players need time to prepare for the next round. // Is it the results they need, or the music? // Good point. The librarian has copies of every score. I suppose we could ask the players to look at the whole set. // They might have something to say about that. What if we asked the conductor to move the first rehearsal back a day instead? // I could put that to her after lunch. How many pieces can Jo assess on Friday? // Three at most. And she wants some assurance that she'll be making an independent assessment. Her invitation says we'll send her the first judge's comments along with each recording. // That was my mistake. I'll change the invitation now and make sure the comments stay with the coordinator. Can you check that Jo is still available if we have fewer than three pieces for her? // I'll call her this afternoon. Let's wait until we've heard from both of them before we announce a date.",
+      "audio": {
+        "id": "workshop-c1-2",
+        "rightsRef": "formant",
+        "sha256": "0d05e0be95d8a3d24b29776b3dd98f2d322d2db1966f2e800ab45b1a4e7e3c2e",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "実習の対話。米語と英語の設定で交互に合成",
+        "method": "TTS"
+      },
+      "notes": [
+        {
+          "form": "drew up",
+          "meaning": "案や一覧を作成した。原形は draw up"
+        },
+        {
+          "form": "independent",
+          "meaning": "ここでは他の審査員の判断に左右されずに行う"
+        },
+        {
+          "form": "vindicates",
+          "meaning": "判断や行動が正しかったことを示す"
+        },
+        {
+          "form": "withhold",
+          "meaning": "情報などを相手に知らせずにおく"
+        },
+        {
+          "form": "a fair hearing",
+          "meaning": "言い分や作品を偏りなく検討してもらう機会"
+        },
+        {
+          "form": "substitute",
+          "meaning": "代わりを務める人"
+        },
+        {
+          "form": "pick out",
+          "meaning": "見分ける、聞き分ける"
+        },
+        {
+          "form": "opening bars",
+          "meaning": "曲の冒頭の数小節"
+        },
+        {
+          "form": "lined up",
+          "meaning": "ここでは人や手はずを整えた"
+        },
+        {
+          "form": "score",
+          "meaning": "ここでは演奏に使う楽譜"
+        },
+        {
+          "form": "move the first rehearsal back a day",
+          "meaning": "最初の練習を一日遅らせる"
+        }
+      ],
+      "reading": {
+        "prompt": "芸術監督は何を比べ、何が証明されたと考えていますか。審査の一致、名前を伏せた効果、公正さを分けて論じてください。元応募者の問いには、助成条件の義務と推奨を区別して答えます。",
+        "model": "各審査員が12曲から6曲を選び、2人の一覧に共通する曲が3曲から5曲に増えた。監督は匿名化の効果と考えるが、2回目の前に審査基準をすり合わせたことも影響し得るし、同じ審査員が同じ曲を覚えていた可能性も残る。一致していても共通の偏りはあり得る。個別の理由も記録されず、経歴の影響が消えたとは言えない。元の指導者が、自分の教え子だった応募者の曲だと気づいたら直ちに聴くのをやめ、その作品を担当者に回す。承認名簿から代役がその人の分を審査する。ほかの作品の審査は有効。初回への代役の出席は推奨で、録音の識別方法も指定されていない。",
+        "reason": "five pieces は両者が選んだ曲数で、公正に扱われた人の数ではありません。二回の手続きで変わった点を名前の表示以外にも探します。別の素材を使って基準を相談することは助成条件で認められていても、二回の結果の違いを説明する要因になり得ます。"
+      },
+      "listening": {
+        "prompt": "告知を準備する人と運営側の相談です。候補者の人数と実際の対応可能数、木曜と金曜の予定、訂正する招待内容を記録します。練習の案を二つ聞き分け、最後に誰が誰の返事を待つのか説明してください。",
+        "model": "名簿には2人いるが今週頼めるのはジョーだけ。木曜の初回には来られず、金曜午前に自宅から最大3曲を審査できる。本人しか利用できない接続環境を確保すれば遠隔参加は認められている。木曜夕方の結果発表は希望。全曲の楽譜に目を通してもらう案と初練習を一日遅らせる案が出た。告知担当者が昼食後に指揮者に延期を打診し、招待状から先の審査員のコメントを送るという記載を外す。コメントは運営担当者の手元に残す。電話の相手は午後にジョーへ3曲未満でも対応するか確認する。指揮者とジョーの返事を待って発表日を決める。",
+        "reason": "two は人数、three は曲数です。数字に単位を付け、少数でも引き受けるかどうかと上限を分けます。both of them の指示先は、直前までの打診を担当者ごとに書くと確認できます。"
+      },
+      "writing": {
+        "prompt": "芸術監督に向けて、募集案内で公表できる内容と発表日を決める条件を英語で複数段落にまとめます。資料と対話を根拠に、応募者の懸念と演奏者の準備時間の両方に応じます。匿名化の効果を今後どう検証するか、どんな結果なら案内の表現を改めるかも添えてください。",
+        "model": "I support removing biographies. I suggest explaining the procedure and leaving applicants to judge how far it addresses their concerns. The judges agreed on five selections instead of three after a discussion of the criteria and a second hearing of the same material. We cannot tell how much of the change was due to removing names. The former applicant has good reason to ask what happens when a teacher recognizes a pupil's work.\n\nWe can promise to refer that piece to an approved substitute and keep the other judge's comments from the substitute. Jo could hear up to three pieces privately on Friday morning. Before announcing a date, please confirm that she would accept a smaller assignment and that the conductor can delay rehearsal. Asking the players to prepare every score would shift the cost of our uncertainty onto them. If the number of referrals exceeds capacity, we will need a later session or another approved judge.\n\nFor a separate study, I would ask comparable panels to assess the same unfamiliar pieces, randomly assigning panels to receive biographies or numbers alone. All panels would have the same preparation. I would record recognition and reasons for choices alongside the selections. If judges regularly identified composers even without names, I would describe precisely which details we remove and drop any suggestion that identities remain hidden.",
+        "reason": "告知で約束する行為を、確認できていない効果から切り離します。今の審査の実施条件と今後の比較研究は段落を分けます。改善案では研修と既聴の影響をどうそろえるかを書き、公正さ全体を一つの指標で断言していないか読み返します。"
+      },
+      "speaking": {
+        "prompt": "あなたは運営担当者です。木曜に結果が欲しい指揮者に、作品が見分けられた場合の手続きと電話で得た情報を英語で伝えます。練習時間を守りたいという要望に応じながら、何をいつまで保留し、何を相談したいか示します。",
+        "model": "I understand why you want the results on Thursday. The players need time with the scores. If a judge recognizes a composer, though, we have to bring in an approved substitute for that piece. Jo is the only person on the list who can help this week, and her first opportunity is Friday morning. We can arrange a private connection and keep the other judge's notes out of her invitation. Could we move the first rehearsal back a day so the players still have time to prepare? I'd hold off on announcing a date until we've heard from you and confirmed whether Jo can handle a small assignment of up to three pieces. If nobody needs a substitute, we can revisit the earlier timetable.",
+        "reason": "相手が練習延期を受け入れた時点で、その条件は解決しています。新しい問題は曲数と任命資格です。善意を受け止めた後、初めて聴くという事情で承認手続きを省いていないか、代案と保留の範囲を伝えたか確認します。",
+        "followUp": "I can move the rehearsal, but four pieces have just been referred to us. Could I take the fourth one myself? I've never heard it and I can do it tonight.",
+        "reply": "Thank you for moving the rehearsal. Hearing the piece for the first time would help, but we can only appoint someone on the approved list. Could we ask the funder today whether they can add you before you listen? If they can't, we'll need another session with an approved judge. I wouldn't promise results on Friday yet."
+      }
+    }
+  ],
+  "retries": [
+    {
+      "unit": "L09-U01",
+      "activityRef": "L09-U01-writing",
+      "instruction": "出展者への依頼案を書いてから、電話で伝え直します。相手が最初の案を断った場合にも、行き先と期限が一つずつ聞き取れるか確かめます。"
+    },
+    {
+      "unit": "L09-U02",
+      "activityRef": "L09-U02-speaking",
+      "instruction": "実演を見た人の発言を二通りの声で再現します。観察したことと推測した意図を分け、本人にどんな問いを返すか決めます。"
+    },
+    {
+      "unit": "L09-U03",
+      "activityRef": "L09-U03-audio-task-3",
+      "instruction": "割り込み直前の話題を短い問いにしてから、復帰の合図を聞き取ります。最後の訂正で答えが変わる問いはどれかを確かめます。"
+    },
+    {
+      "unit": "L09-U04",
+      "activityRef": "L09-U04-writing",
+      "instruction": "作業の元記録から指標を求めるまでを、実験者を主語にして説明します。式だけを読んだ人にも採用した試行が分かるか確かめます。"
+    },
+    {
+      "unit": "L09-U05",
+      "activityRef": "L09-U05-processing",
+      "instruction": "各映像について、対象を絞る表現と義務を表す語を抜き出します。条件を一つだけ変えて適用外になる例を作り、注の扱いも確かめます。"
+    },
+    {
+      "unit": "L09-U06",
+      "activityRef": "L09-U06-speaking",
+      "instruction": "発表練習をめぐる反論をまず認めます。残したい提案は誰に何のために必要か、二度目の制約を聞いた後で絞り直します。"
+    },
+    {
+      "unit": "L09-U07",
+      "activityRef": "L09-U07-writing",
+      "instruction": "修理受付の動作と条件を一つずつ箇条書きにしてから英文にまとめます。書いた文だけで元の各項目が復元できるか調べます。"
+    },
+    {
+      "unit": "L09-U08",
+      "activityRef": "L09-U08-speaking",
+      "instruction": "朗読会の交渉で、割り込みを受け止めてから元の条件に戻ります。条件ごとに誰が確認し、誰が同意するのかを相手に問い直します。"
+    },
+    {
+      "unit": "L09-U09",
+      "activityRef": "L09-U09-audio-task-2",
+      "instruction": "紙の枚数をめぐる問い返しに続けて、聞こえた数を復唱します。訂正を聞いてから手元の数と追加分の合計を検算し、届け先も言い直します。"
+    },
+    {
+      "unit": "L09-U10",
+      "activityRef": "L09-U10-speaking",
+      "instruction": "案内図に関する質問が当然視する事実を一文にします。根拠がある範囲だけを残して質問を組み直し、続く懸念にも応じます。"
+    },
+    {
+      "unit": "L09-U11",
+      "activityRef": "L09-U11-processing",
+      "instruction": "案内の利用について、記録と証言の出所を示します。二つを組み合わせて初めて考えられる仮説と、それを確かめる比較を一つずつ挙げます。"
+    },
+    {
+      "unit": "L09-U12",
+      "activityRef": "L09-U12-processing",
+      "instruction": "助成案について人数の比較と契約の条件を別々に点検します。一つの異論を認めた後にも残せる提案と、それを撤回する観測を英語で説明します。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "form": "unaided",
+      "meaning": "人の助けや道具を借りずに",
+      "example": "I can carry the little drum unaided."
+    },
+    {
+      "form": "consecutive",
+      "meaning": "間に抜けがない連続した",
+      "example": "The rain fell for six consecutive days."
+    },
+    {
+      "form": "loose inserts",
+      "meaning": "本体にとじ込まれていない別紙",
+      "example": "The board game comes with two loose inserts showing the starting positions."
+    },
+    {
+      "form": "abbreviation",
+      "meaning": "略語、語を短くした形",
+      "example": "The abbreviation for September fits in this small box."
+    },
+    {
+      "form": "deem",
+      "meaning": "〜と判断する、みなす",
+      "example": "We can change the order of the songs if you deem it necessary."
+    },
+    {
+      "form": "indexing",
+      "meaning": "項目を探せるように索引を作ること",
+      "example": "The cookbook is ready for indexing now that the page numbers are fixed."
+    },
+    {
+      "form": "disclose",
+      "meaning": "伏せられていた情報を明らかにする",
+      "example": "Please disclose any extra charges before I choose a seat."
+    },
+    {
+      "form": "provision",
+      "meaning": "規則や契約に定めた条項",
+      "example": "One provision of the lease allows us to keep a cat."
+    },
+    {
+      "form": "subject to",
+      "meaning": "〜を条件として",
+      "example": "Use of the rehearsal room is subject to approval by the conductor."
+    },
+    {
+      "form": "have yet to",
+      "meaning": "まだ〜していない",
+      "example": "We have yet to decide which colors to use."
+    },
+    {
+      "form": "summit",
+      "meaning": "首脳や責任者が集まる会議",
+      "example": "The mayors held a summit on river transport."
+    },
+    {
+      "form": "sound out",
+      "meaning": "人の意向をそれとなく探る。代名詞なら sound them out の語順",
+      "example": "Could you sound out the neighbors about sharing a garden?"
+    },
+    {
+      "form": "come out of",
+      "meaning": "費用が特定の資金から支払われる",
+      "example": "The cost of the new oven will come out of our savings."
+    },
+    {
+      "form": "leave it at that",
+      "meaning": "そこで話を切り上げる、それ以上は言わない",
+      "example": "I said the soup needed salt and decided to leave it at that."
+    },
+    {
+      "form": "set aside",
+      "meaning": "使う目的を決めて時間などを取っておく",
+      "example": "I set aside an hour to tune the piano."
+    },
+    {
+      "form": "take on",
+      "meaning": "仕事や責任を引き受ける",
+      "example": "Can you take on the evening shift while I am away?"
+    }
+  ]
+}

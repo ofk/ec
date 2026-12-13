@@ -2,6 +2,8 @@ import type { BuildSettings } from "./build-settings.ts";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { Lesson } from "../schemas/model.ts";
 import type { FinalExam } from "../schemas/final.ts";
+import type { Workshop } from "../schemas/workshop.ts";
+import { groupOf } from "./workshops.ts";
 import type { Spiral } from "../schemas/spiral.ts";
 import { identity } from "./finals.ts";
 import { spiralHash } from "./spiral.ts";
@@ -22,6 +24,7 @@ export function auditList(
   recaps: Spiral[],
   finals: FinalExam[],
   index: { entityId: string; contentHash: string; accepted: boolean }[],
+  workshops: Workshop[] = [],
 ) {
   const result: Case[] = [];
   const hashes = new Map(index.filter((t) => t.accepted).map((t) => [t.entityId, t.contentHash]));
@@ -98,6 +101,30 @@ export function auditList(
     );
     for (const e of b.entries)
       add(unit, "復習の音声", e.audio.id, e.en, e.ja, book, e.audio.sha256, e.audio);
+  }
+  for (const w of workshops) {
+    const unit = groupOf(w.id).last;
+    const path = "workshops/" + w.id;
+    add(
+      unit,
+      "課程実習",
+      "workshop-" + w.id,
+      w.goal,
+      "別件への転移、設問・解答例、再挑戦先を点検。",
+      path,
+      sha(JSON.stringify(w)),
+    );
+    for (const c of w.cases)
+      add(
+        unit,
+        "課程実習の音声",
+        c.audio.id,
+        c.transcript,
+        c.title + "　数・条件・話者交替が聞き取れるか確認。",
+        path,
+        c.audio.sha256,
+        c.audio,
+      );
   }
   for (const f of finals) {
     const s = f.listening,

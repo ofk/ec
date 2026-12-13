@@ -2,6 +2,8 @@ import { mkdirSync, readdirSync, readFileSync } from "node:fs";
 import { renderBatch } from "./audio-batch.ts";
 import { readJson } from "./json.ts";
 import { lesson } from "../schemas/model.ts";
+import { workshop } from "../schemas/workshop.ts";
+import { groupOf } from "./workshops.ts";
 import { spiral } from "../schemas/spiral.ts";
 import { finalExam } from "../schemas/final.ts";
 
@@ -14,6 +16,10 @@ function recordings(path) {
     const exam = finalExam.parse(input);
     return { level: exam.levelRef, exam: true, rows: [exam.listening] };
   }
+  if (input?.cases) {
+    const w = workshop.parse(input);
+    return { level: groupOf(w.id).last.slice(0, 3), exam: false, rows: w.cases };
+  }
   if (input?.entries) {
     const block = spiral.parse(input);
     return { level: block.id.slice(0, 3), exam: false, rows: block.entries };
@@ -21,7 +27,7 @@ function recordings(path) {
   const unit = lesson.parse(input);
   return { level: unit.id.slice(0, 3), exam: false, rows: [...unit.words, ...unit.sentences] };
 }
-const directories = ["data/lessons", "data/spiral", "data/curriculum/finals"];
+const directories = ["data/lessons", "data/spiral", "data/curriculum/finals", "data/workshops"];
 const files = audit
   ? directories.flatMap((dir) =>
       readdirSync(dir)
@@ -38,7 +44,7 @@ for (const file of files) {
     const { audio } = row;
     if (seen.has(audio.id)) throw Error("重複 " + audio.id);
     seen.add(audio.id);
-    const text = row.en ?? row.lemma ?? row.passage;
+    const text = row.en ?? row.lemma ?? row.transcript ?? row.passage;
     rowsToRender.push({ audio, text, level, exam });
   }
 }

@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "b2",
+  "author": "Codex-b2_check",
+  "rightsRef": "author",
+  "goal": "架空の職場で、報告書と現場の声を突き合わせ、判断の根拠と限界を伝えます。相手の異論を聞いたら、目的を保ったまま手順を変え、誰がいつ何を確かめるか、相手に同意を求めましょう。初回は一件目だけに約40分を見込み、読み取り・聞き取りのメモ、英語の提案書と口頭での返答を手元に残します。",
+  "compare": "初回は解答例を開く前に所要時間と台本の使用、各判断の出所、まだ相手の承諾が要る点を記録します。例と比べ、根拠を取り違えた一文か、条件が抜けた一文を選び、直す前後と理由を残してください。該当する技能を練習し、翌週は一件目のメモを伏せ、二件目を同じ手順で実施します。時間と台本の使用を並べ、前に直した点を今度は自力で示せたか、どの発言や記録を使ったかを説明します。速さだけで判断せず、残った弱点の練習後に自分の案を言い直してください。",
+  "repairs": [
+    {
+      "skill": "reading",
+      "when": "記事の見出しや結論をそのまま採用し、調べた条件や例外を落としたとき",
+      "activityRef": "L07-U09-processing",
+      "action": "表示装置の記事を読み、背景ごとに、試した項目と記事が読みやすさの判定に使った項目を表にします。バス停で必要な情報を基準に、記事の結論を書き換えます。",
+      "check": "どの条件で何が読めたかを本文から指せますか。実習でも、記録の範囲を越えた語を一つ見つけ、条件を添えて言い直します。"
+    },
+    {
+      "skill": "listening",
+      "when": "相手が賛成したように聞こえて、元の案、修正案、実行の条件を混ぜたとき",
+      "activityRef": "L07-U10-audio-task-1",
+      "action": "雨の日のツアーの会話を聞き、二人の欄に発言順の番号を振ります。最後の人が受けた案と、実施に必要な条件を別々に英語で報告します。",
+      "check": "最後の返事がどの提案に向いたものか説明できますか。実習の会話でも、確認を引き受けた人と、その先の実施を決められる人を照合します。"
+    },
+    {
+      "skill": "writing",
+      "when": "二つの数字の出所や単位を書かず、比べられないものを比べたとき",
+      "activityRef": "L08-U10-writing",
+      "action": "配信の集計と登録者調査で、何を一つと数えたかを添えて英文を書きます。結論を支えるにはどの対象の記録が足りないか、一文加えます。",
+      "check": "資料を見ていない人が、値の出所と推測の境目を読めますか。実習の提案書でも、比較する対象と数え方をそろえる手順を足します。"
+    },
+    {
+      "skill": "speaking",
+      "when": "異論に対して元の案を繰り返したり、相手が同意する前に変更を決定として伝えたりしたとき",
+      "activityRef": "L08-U06-speaking",
+      "action": "楽器を並べる提案に対し、目的への賛同、実行上の心配、別の方法の順に区切って話します。最後は相手が案を修正できる問いで止めます。",
+      "check": "相手が守りたい目的を残しましたか。実習の追質問に戻り、追加条件を一度受け止め、次の行動の担当と期限を提案して返答を待ちます。"
+    }
+  ],
+  "cases": [
+    {
+      "title": "衣装の返却作業は本当に早くなったか",
+      "passage": "A. From the costume shop newsletter\n\nOn a busy evening, a single coat on the wrong rail can hold up an entire production. Our shop has more than a thousand costumes, many of which look much the same from the back. Last week we tried a simple way to speed up returns. We hung a coloured card on each hanger to show which rail the costume belonged on. According to our latest trial, the cards saved us five minutes on every twenty costumes. We should have them on all our hangers before the summer season.\n\nB. Instructions for staff\n\nEach costume has a number sewn into the lining. Each hanger carries a matching number, but costumes sometimes come back on the wrong hanger. Use the number sewn into the costume to find the right rail on the list by the door. You may use a card as a guide, but a second person must check the number against the list once the costume is on the rail. Correct any mistakes before you mark the return as complete. Never attach anything directly to the fabric.\n\nC. Notes from the trial\n\nOn Monday, Sam sorted twenty items without cards. The delivery included coats, dresses and trousers from four shows. It took fourteen minutes to put the last hanger on a rail. On Tuesday, Sam sorted twenty coats from a single show in nine minutes using cards. The coats belonged on just two rails near the door. Both deliveries arrived at the same entrance.\n\nThe clock started when Sam picked up the first hanger and stopped when the last one was in place. By the time Sam started on Tuesday, another member of staff had already put the cards on the hangers using the hanger numbers. Neither day's figures include the final check.",
+      "transcript": "Eva, I saw the figures you sent me. As the person who sorted both deliveries, I'd love to keep the cards. Did you find any problems when you checked the numbers? // Just one, Sam. Two of Tuesday's coats had come back on the wrong hangers. I used the hanger numbers to pick the cards. Following the cards put both coats on the wrong rail. // How long did that take to put right? I'm trying to work out when we could actually lend the costumes out again. // On Monday the check took two minutes. On Tuesday it took five, including the time I spent moving those two coats. And I spent three minutes putting the cards on before you started. None of our jobs overlapped. // Could we borrow the training room on Thursday and run a fairer test with some spare costumes? I'd rather do that than hold up a real delivery. // I'll ask the manager about the room by noon tomorrow. I can do the checks on Thursday morning, but I'm in the shop all afternoon. // All right. I'll put two similar sets of costumes together this afternoon. Let's wait for an answer before we invite anyone else.",
+      "audio": {
+        "id": "workshop-b2-1",
+        "rightsRef": "formant",
+        "sha256": "42974025adb483680c2f3246f0a52a59a610bb4da864f50c7c090cf617c04a39",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "実習の対話。米語と英語の設定で交互に合成",
+        "method": "TTS"
+      },
+      "notes": [
+        {
+          "form": "rail",
+          "meaning": "衣装を掛ける棒、ここでは衣装ラック"
+        },
+        {
+          "form": "hold up",
+          "meaning": "作業などを遅らせる"
+        },
+        {
+          "form": "hanger",
+          "meaning": "衣服を掛けるハンガー"
+        },
+        {
+          "form": "lining",
+          "meaning": "衣服の裏地"
+        },
+        {
+          "form": "check the number against the list",
+          "meaning": "番号を一覧と照らし合わせる"
+        },
+        {
+          "form": "on the wrong hangers",
+          "meaning": "本来とは違うハンガーに掛けて"
+        },
+        {
+          "form": "put right",
+          "meaning": "間違いを直す"
+        },
+        {
+          "form": "overlapped",
+          "meaning": "時間が重なった"
+        }
+      ],
+      "reading": {
+        "prompt": "店内報の「五分」の計算を再現し、どの区間の差なら裏付けられるかを説明します。カードの効果と断定できない理由を品物と配置から挙げ、作業完了の条件を手順書で確認してください。",
+        "model": "Cでは最初のハンガーを取ってから最後の一本を掛けるまでが月曜14分、火曜9分で、観測した差は5分。月曜は四公演分の複数の品目で、火曜は一公演分のコートだけ、しかも入口近くのラック二つに限られた。月曜のラックまでの距離も分からない。Cの計時には火曜のカード準備も両日の最終確認も含まれず、Bでは別の人が衣装の番号を一覧と照合して誤りを直すまで完了にできない。Aのように毎回5分短縮できるとは言えない。",
+        "reason": "同じ担当者が同じ入口で二十点を扱っても、仕分ける品物や移動距離まで同じとは限りません。二つの時刻の間に入っていない作業を、手順書の完了条件から拾い直します。"
+      },
+      "listening": {
+        "prompt": "仕分け担当と確認担当を名前で特定し、火曜の誤りの原因、各日の確認時間と準備時間の扱いをメモします。再試験について、二人が引き受けたこととまだ確定していないことを分けてください。",
+        "model": "仕分けはサム、番号の確認はエバ。火曜はコート二着が違うハンガーで返却され、エバがハンガーの番号でカードを選んだので、二着が誤ったラックに置かれた。確認は月曜2分、火曜は修正込み5分。火曜はそのほかにエバの事前準備3分があり、作業の重なりはない。サムは今日の午後に似た二組を用意する。エバは明日の正午までに管理者に研修室を使えるか尋ねる。木曜は午前なら確認を担当できる。部屋の使用と実施は未定で、ほかの人を誘うのは返事の後。",
+        "reason": "including に続く作業をもう一度加えると重複します。I'll ask の期限は問い合わせの期限です。管理者から返事が来る期限や、部屋を使えるという約束に書き換えていないか見直します。"
+      },
+      "writing": {
+        "prompt": "運営担当として、店内報の編集者に英語で三段落ほどの修正案を書きます。本文と会話のどこから何を足したかが分かるよう、記録された作業の合計を比較してください。全てのハンガーへの導入に対する判断、比較し直す方法、会場と担当の条件も含めます。",
+        "model": "I would keep the figures from the trial notes but change the headline claim. Sam put twenty items on the rails five minutes faster on Tuesday. The notes also show that Tuesday's delivery consisted entirely of coats for two nearby rails. We cannot tell how much the cards helped.\n\nEva says the jobs took place in sequence. Adding her two minutes to Monday's fourteen gives sixteen minutes. Tuesday took seventeen minutes in all, with three for the cards, nine for sorting and five for checking and correcting. The shop requires that last step even with cards.\n\nBefore extending the scheme, let's use the two sets Sam will prepare. Match the items and distances, try each set both ways in opposite orders, and record mistakes and time from preparation through correction. Eva will ask about the room by noon tomorrow. If the manager agrees, let's run the test on Thursday morning while Eva can check the numbers.",
+        "reason": "仕分けだけの差と、記録された全工程の差で向きが変わります。合計に直しても品物の違いは残ります。「カードで一分遅くなる」と結論づけたら、二日間の観測結果と、同条件で調べたい問いに文を分けます。"
+      },
+      "speaking": {
+        "prompt": "「番号を確認するならカードは全く役に立たない」と言う管理者に英語で応じます。資料とエバの報告を根拠に、カードを残して試す価値と危険な使い方を説明し、業務を妨げず比較する案に同意を求めてください。ここでいったん発言を終えます。",
+        "model": "I see why you'd question the extra work. The notes show a shorter sorting time with cards, and a quick guide might help when several coats look alike. But Eva found two coats on the wrong rail because the hangers were wrong. I'd keep the number check and see whether the cards save time overall with similar deliveries. Sam can prepare the costumes, and Eva is available on Thursday morning. Could we use the training room then so that the shop can carry on as usual?",
+        "reason": "時間の短い試行で全てのハンガーへの導入まで約束すると、最初の過大な主張を繰り返します。追加条件を聞いたら、片付け時間を先に確保し、途中で打ち切った場合に報告できることを限定します。最後は決定を代行せず、管理者に判断を返します。",
+        "followUp": "The training room is booked all week. I can give you half an hour in the shop before we open on Thursday, but the rails must be clear by opening time. What could you test in that time?",
+        "reply": "Thanks. Half an hour might be too short for two full deliveries. Could we start with five items per method, stop after twenty minutes and leave ten minutes to clear the rails? I'll check with Eva today and ask Sam to bring the smaller sets. If we run out of time, we'll record where we stopped and leave the full comparison for another day. Would that work for you?"
+      }
+    },
+    {
+      "title": "音の地図に空白ができた理由",
+      "passage": "A. A question from the neighbourhood council\n\nFor six weeks our volunteers have been recording the sounds of the canal at dawn. The new map shows a row of blue circles along the west bank, each marking a place where someone heard a bird. Across the water there are no circles at all. A councillor has suggested moving the entire spring bird walk to the west bank because the birds seem to have left the east side. She wants to announce the change on Friday.\n\nB. How the map works\n\nOn Saturday mornings, volunteers visit six points on each bank. At each point they listen for ten minutes, make a recording and complete a field sheet, even if they hear nothing. A second volunteer checks the recording before adding a circle to the map. A circle means that at least one bird call has been confirmed at that point this season. It says nothing about how many birds made the calls.\n\nThe map accepts only recordings with a date and a site code. If either is missing, the file stays in a separate folder. The map gives no indication that a file is waiting there. The project rules allow us to publish short extracts of bird calls, provided no human voices can be heard in them.\n\nC. Last Saturday's field sheets\n\nAll six western points were visited. The volunteers noted calls at four. On the east bank, a fallen tree blocked the path to the last two points. At three of the four points they reached, the volunteers noted calls. A film crew was working near the eastern bridge and several voices can be heard in the background of one recording.",
+      "transcript": "You built the map, Leo. Did you also check the recordings from the east bank? // I built the part that puts the circles on the screen, Nina. Jo checks the sound. I looked into the missing circles yesterday and found four files from Saturday in the separate folder. // How did you know they were from the east bank if the site codes were missing? // The codes were there. It was the date that was missing. I matched the codes and the file names with the list Jo keeps for each trip. She wrote down the date on that list. // So once you add the date, can we put those three circles on the map in time for the council meeting? // Jo still has to listen. She's away until Thursday, and one of the clips may need editing before we can share it. I can restore the dates by Wednesday evening. // I'll ask Jo to check the calls on Thursday. Could you also make the map show where we're still waiting for a check? // I can bring a sketch to the meeting on Friday. I'd need another week to try it out with the volunteers.",
+      "audio": {
+        "id": "workshop-b2-2",
+        "rightsRef": "formant",
+        "sha256": "0ec41974e9198f2acc5bcc1e4d1957eea31a19753ccc9edb1adfdb7b3530ac1d",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "実習の対話。米語と英語の設定で交互に合成",
+        "method": "TTS"
+      },
+      "notes": [
+        {
+          "form": "at dawn",
+          "meaning": "夜明けに"
+        },
+        {
+          "form": "bank",
+          "meaning": "川や運河の岸"
+        },
+        {
+          "form": "field sheet",
+          "meaning": "現地調査で記入する記録用紙"
+        },
+        {
+          "form": "site code",
+          "meaning": "調査地点を識別する記号"
+        },
+        {
+          "form": "extracts",
+          "meaning": "録音などから抜き出した短い部分"
+        },
+        {
+          "form": "provided",
+          "meaning": "ここでは「～という条件で」"
+        },
+        {
+          "form": "looked into",
+          "meaning": "原因や事情を調べた"
+        },
+        {
+          "form": "restore",
+          "meaning": "欠けた情報を元に戻す"
+        },
+        {
+          "form": "sketch",
+          "meaning": "構想を示す簡単な図"
+        }
+      ],
+      "reading": {
+        "prompt": "議員の推測を、地図の印が付く条件と土曜の記録から検討してください。両岸で調べた地点数と鳴き声の記録がある地点数を区別し、東岸に印がない理由として考えられることを二つ挙げます。音の一部を公開できる条件も示します。",
+        "model": "青い丸は今季一度でも別の担当者が鳴き声を確認した地点を表し、鳥の数や毎週の状況は示さない。土曜の現地記録は西岸で訪問6地点中4地点、東岸で訪問4地点中3地点に鳴き声があり、東岸の残る2地点は倒木で未訪問。例えば日付や地点記号が欠けて別フォルダーにある場合も、まだ録音を確認していない場合も印は付かない。東岸に鳥がいなくなったとは判断できない。鳴き声を短く抜き出して公開するには、人の声が聞こえない部分を使う必要がある。",
+        "reason": "地図は今季の累積、現地記録は一日分です。三地点という記録を三羽あるいは三件の確認済みデータに読み替えた場合は、何を一件と数え、誰が確かめたかを書き添えます。"
+      },
+      "listening": {
+        "prompt": "聞き手は最初の二つの発言で、担当と原因について何を確かめようとしていますか。レオが実際に調べた方法、ニーナとレオがいつ何をするか、ジョーからまだ得られていない返事を整理します。",
+        "model": "ニーナは地図を作ったレオが録音も調べたのか、地点記号がなければなぜ東岸と特定できたのかと尋ねた。レオは画面に丸を出す部分を担当し、音を確認するのはジョー。四つのファイルで欠けたのは日付で、残っていた地点記号とファイル名をジョーの調査日別の一覧に照合した。レオは水曜夕方までに日付を戻せると言い、金曜の会議に確認待ちの表示案を持参できると答えた。試用にはさらに一週間必要。ニーナはジョーに木曜の確認を依頼するが、本人から引き受けるという返事はまだない。",
+        "reason": "質問の中の仮定をそのまま出来事として記録すると、復元すべき情報を取り違えます。It was に続く訂正と、I can、I'll ask、I'd need で始まる発言を拾い、作業の見込み、依頼、必要な期間に分けてください。"
+      },
+      "writing": {
+        "prompt": "地図の運営チームから議会に、金曜に告知できる範囲を英語で提案します。三資料と対話を照合し、今の空白をどう説明するか、表示の変更案とその試し方、現地での確認や音声公開に必要な手順を三段落ほどにまとめます。",
+        "model": "I would hold off on moving the walk on the strength of the map. The circles show confirmed locations for the season. Last Saturday's sheets mention calls at three of four eastern sites visited and four of six western sites. Two eastern sites were out of reach. Those figures cannot tell us which bank has more birds.\n\nLeo traced four eastern files to missing dates. He can restore them by Wednesday evening. Nina will ask Jo to check the calls on Thursday, so on Friday we should report only what Jo has confirmed. We can leave out any sound extract that contains voices. Please check whether the eastern path has reopened before fixing a route.\n\nLeo can show a sketch on Friday. I suggest separate symbols for visits awaiting review and sites we could not reach. Over the following week, ask volunteers to use the draft map to identify which sites need another visit and compare their choices with the field sheets.",
+        "reason": "地点に丸を付けるための確認と、録音を公開するための条件は別です。声の入ったファイルを丸ごと捨てる案にした場合は、鳴き声の確認に使い、公開する抜粋からは外せるかを考えます。表示案の試験では、誰のどの判断を何と照合するかまで書きます。"
+      },
+      "speaking": {
+        "prompt": "「確認待ちまで表示したら地図が読みにくくなる」という議員に、担当者として英語で答えます。現地記録とレオの調査に触れ、見やすさを保つ別案と金曜に判断してほしいことを述べ、相手の意向を尋ねてください。",
+        "model": "I agree that too many symbols could make the map hard to read. But the field sheets suggest birds were heard at three eastern sites, and Leo found four files held back by missing dates. A blank space could give people the wrong impression. Could we keep the circles and add a short note beside the map explaining which visits are still under review? Leo could show us the layout on Friday. Would you be willing to let the volunteers test that version for a week before we choose a design?",
+        "reason": "追加条件は印刷の締切と一文という長さです。確認前に地点数を印刷すると後の調査に対応できません。凡例が一文で読めるか、確認者と締切を提案できたか、試用への賛否を相手に残したかを声に出して点検します。",
+        "followUp": "The printer needs the leaflet tomorrow. We can't wait for the test, and there's room for only one sentence under the map. What would you put there, and who will check it?",
+        "reply": "Then I'd use a sentence that will still be true after the checks. How about this? “Circles show where bird calls have been confirmed this season, and birds may also be present elsewhere.” I'll ask Nina to check that wording against the map rules today. If she agrees, may I send it to the printer tomorrow and keep the design discussion on Friday's agenda?"
+      }
+    }
+  ],
+  "retries": [
+    {
+      "unit": "L07-U01",
+      "activityRef": "L07-U01-transfer",
+      "instruction": "工房の知らせを三つの動作に分け、動作ごとに担当者を記します。写真の説明に測定を表す名詞を使った後、誰が測ったかを動詞で言い直して照合します。"
+    },
+    {
+      "unit": "L07-U02",
+      "activityRef": "L07-U02-speaking",
+      "instruction": "ホテルの句を観客の位置と中継元に分けて二通りに読み、確認の質問を作ります。返答を聞いたつもりで、位置を取り違えにくい一文に直します。"
+    },
+    {
+      "unit": "L07-U03",
+      "activityRef": "L07-U03-transfer",
+      "instruction": "要旨の冒頭を主語のある節に広げます。夜と翌朝で誰が何をしたか実験記録と照合してから、要旨を組み直します。"
+    },
+    {
+      "unit": "L07-U04",
+      "activityRef": "L07-U04-transfer",
+      "instruction": "塗装の予定と四時の観察を分け、作業時刻と室温について仮説を一つずつ立てます。追加の記録を読んで、まだ残る可能性を過去の推量で言い直します。"
+    },
+    {
+      "unit": "L07-U05",
+      "activityRef": "L07-U05-transfer",
+      "instruction": "映画祭の実際の選択を一行にし、別の選択ならどうなったかを初日と現在に分けます。追加の申し出がいつ判断に使えたかも時間軸で確かめます。"
+    },
+    {
+      "unit": "L07-U06",
+      "activityRef": "L07-U06-transfer",
+      "instruction": "劇場の記事ではまず受動文を能動文に戻し、誰が何をしたかを取材メモと照合します。冒頭の診断で扱った強調の形を使い、訂正したい部分を一つ際立たせます。"
+    },
+    {
+      "unit": "L07-U07",
+      "activityRef": "L07-U07-transfer",
+      "instruction": "観光船の待ち時間の集計対象と窓口閉鎖の影響を受ける人を並べます。根拠の届く範囲を限定し、結論に足りない調査を英語で提案します。"
+    },
+    {
+      "unit": "L07-U08",
+      "activityRef": "L07-U08-transfer",
+      "instruction": "夜の公演について、主張を表す節を囲みます。聞き取った相手と実際に確かめた行動を分け、主張の検証に必要な比較を口頭で補います。"
+    },
+    {
+      "unit": "L07-U09",
+      "activityRef": "L07-U09-processing",
+      "instruction": "表示装置の試験を背景別の二行にし、番号と地名の二列で結果表を作ります。各欄で成功例の有無と全件成功を区別し、記事の結論を点検します。"
+    },
+    {
+      "unit": "L07-U10",
+      "activityRef": "L07-U10-transfer",
+      "instruction": "製本会議の発言を担当者ごとに二列で追い、最初の意見と最後の返答を対応させます。発注先に今伝えられる範囲を一文で報告します。"
+    },
+    {
+      "unit": "L07-U11",
+      "activityRef": "L07-U11-transfer",
+      "instruction": "期間や費用をそろえて比較するのと同じ要領で、園芸係の提案では比較の単位を一株と庭全体に分けます。省略された動作を補い、各単位で結論を出せるか確かめます。"
+    },
+    {
+      "unit": "L07-U12",
+      "activityRef": "L07-U12-transfer",
+      "instruction": "直前の二人のカバーの報告を聞き直し、試した大きさと天候を組み合わせて記録します。記事のどこまでなら残せるか、反例と未確認の条件を分けて答えます。"
+    },
+    {
+      "unit": "L08-U01",
+      "activityRef": "L08-U01-transfer",
+      "instruction": "劇場の経歴メモで、在籍の起点、担当が限られた仕事、今も行う仕事を分けます。三点を英語で話し、予算についての追質問に担当範囲を示して答えます。"
+    },
+    {
+      "unit": "L08-U02",
+      "activityRef": "L08-U02-transfer",
+      "instruction": "撮影の記録を本人と相方に分けてメモします。工夫の効果を確かめるには何を同じ条件にするか考え、本人の立場から追加試験を提案します。"
+    },
+    {
+      "unit": "L08-U03",
+      "activityRef": "L08-U03-transfer",
+      "instruction": "予約の当初の想定と追記を並べ、組分けの仕方を二通り考えます。確認の返事を受けて、まだ決められない配置上の条件を質問にします。"
+    },
+    {
+      "unit": "L08-U04",
+      "activityRef": "L08-U04-transfer",
+      "instruction": "温室の記述から変更前と変更後の図を一つずつ自分で描きます。センサー、表示装置、ファンを置き、値を送る側から受ける側へ矢印を引きます。関係節が説明する語を指し、ファンまでの新旧の経路を声でたどります。"
+    },
+    {
+      "unit": "L08-U05",
+      "activityRef": "L08-U05-transfer",
+      "instruction": "台車の三案を同じ使用期間で比べます。柔らかさと音の変化を一組にし、交換の頻度と費用については数値で比べられる範囲を確かめます。"
+    },
+    {
+      "unit": "L08-U06",
+      "activityRef": "L08-U06-transfer",
+      "instruction": "注文の合図について、支持する目的と時間帯に関する懸念を一つずつ述べます。店側の返答を受け、試したい変更を示して具体的な行動を促す問いで終えます。"
+    },
+    {
+      "unit": "L08-U07",
+      "activityRef": "L08-U07-transfer",
+      "instruction": "バスの出発記録で、報告時刻と報告の中の出来事を分けます。報告までに起きていたことを過去完了でまとめ、次の停留所の確認時刻も別に示します。"
+    },
+    {
+      "unit": "L08-U08",
+      "activityRef": "L08-U08-transfer",
+      "instruction": "メニューの確認について、決定、できるという発言、引き受けるという返事を区別します。追加連絡の範囲を復唱し、未担当の作業を確かめます。"
+    },
+    {
+      "unit": "L08-U09",
+      "activityRef": "L08-U09-transfer",
+      "instruction": "鍵と封筒の中の札を別々の欄に置き、現行仕様の禁止と推奨、会議で出た提案を書き分けます。変更を求める箇所を規定に結び付けます。"
+    },
+    {
+      "unit": "L08-U10",
+      "activityRef": "L08-U10-transfer",
+      "instruction": "講演の資料ごとに、本数の横に何が利用できる本数なのかを添えます。出典を挟んで案内し、内容を全て知りたい人にどこまで約束できるか確かめます。"
+    },
+    {
+      "unit": "L08-U11",
+      "activityRef": "L08-U11-transfer",
+      "instruction": "来客数の実演で指示語を直前の変化に置き換えます。予告と結論が同じ量を指すように直し、実演に足りない操作を口頭で加えます。"
+    },
+    {
+      "unit": "L08-U12",
+      "activityRef": "L08-U12-transfer",
+      "instruction": "直前の経路案内の会話を聞き、決定、担当、期限、保留の四欄を埋めます。施設記録を受けて変えたい点を別にし、すでに合意した条件を守れるか相手に尋ねます。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "form": "median",
+      "meaning": "中央値。値を順に並べた中央の値で、個数が偶数のときは中央の二つの平均",
+      "example": "The three heights were 80, 95 and 98 centimetres, so the median was 95."
+    },
+    {
+      "form": "comparable",
+      "meaning": "同じ基準で比較できる",
+      "example": "We weighed both baskets without their lids to get comparable figures."
+    },
+    {
+      "form": "grid",
+      "meaning": "縦横に区切った格子状の配列",
+      "example": "Draw a grid on the paper and put one letter in each square."
+    },
+    {
+      "form": "on the strength of",
+      "meaning": "～を判断の根拠にして",
+      "example": "She got the job on the strength of her first novel."
+    },
+    {
+      "form": "following",
+      "meaning": "ここでは話の流れを追って理解すること",
+      "example": "I had trouble following the plot until I drew a family tree."
+    },
+    {
+      "form": "allocation",
+      "meaning": "資源などの割り当て、配分",
+      "example": "The new coach changed the allocation of practice time between the two teams."
+    },
+    {
+      "form": "confirmation",
+      "meaning": "確定したことを知らせる連絡",
+      "example": "We received confirmation that our poem would appear in the next issue."
+    },
+    {
+      "form": "duplicate",
+      "meaning": "同じものが重複した",
+      "example": "The teacher removed a duplicate entry from the class list."
+    },
+    {
+      "form": "reconcile",
+      "meaning": "食い違う記録や説明を照らし合わせて矛盾を解く",
+      "example": "Can you reconcile the two accounts of how the band got its name?"
+    },
+    {
+      "form": "provisional",
+      "meaning": "後で変更する可能性がある、暫定の",
+      "example": "The chef sent us a provisional menu for the autumn dinner."
+    },
+    {
+      "form": "rule out",
+      "meaning": "可能性を除外する",
+      "example": "A clear sky this morning does not rule out rain tonight."
+    },
+    {
+      "form": "interruptions",
+      "meaning": "作業や話が途中で止められること、中断",
+      "example": "After several interruptions, the pianist started the piece again."
+    }
+  ]
+}

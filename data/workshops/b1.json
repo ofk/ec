@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "id": "b1",
+  "author": "Codex-b1_check",
+  "rightsRef": "author",
+  "goal": "初めて見る手引きと現場の会話を照合し、予想と食い違った理由をどこまで説明できるか判断します。担当を交代する人が実際に動けるよう、英語でメモを書き、口頭で案内し、聞き返しにも応じます。初回は一件目だけを開き、解答例を見る前に四つの課題と追質問に答えてください。紙に開始時刻、読み取った条件、その根拠の一節、聞いて確かめた数値と対象、次の一手、終了時刻を残しましょう。",
+  "compare": "初回の答えを例と照合し、根拠が抜けた箇所、数値の取り違え、未確認のことを断定した箇所に印を付けます。表現が違っても意味が同じなら直す必要はありません。一つ選んで該当する技能の練習に戻り、元の一文と直した一文を並べ、次に何をするか決めます。例えば、聞いた数値に毎回対象の名を添えます。翌週、二件目でその方法を試し、初回と同じ項目を記録します。音声の再生回数や台本を見た時点もそろえましょう。台本を使って解いた場合は読んで確かめたと記します。所要時間と、同じ種類の誤りが残ったかを並べ、根拠を示して次の人に渡せた一文を読み上げます。題材が違うので時間だけで上達を決めず、次に続ける工夫を一つ書きます。",
+  "repairs": [
+    {
+      "skill": "reading",
+      "when": "手引きで、今できる作業と確認が済むまで待つ作業を取り違えたとき",
+      "activityRef": "L05-U08-processing",
+      "action": "予定表の説明から操作を順に拾い、until の後ろにある確認事項と、実際に確認済みの項目を別々に書きます。",
+      "check": "確認する人と対象の両方を言えたら、実習の手引きに戻り、次の操作を許す条件に下線を引きます。"
+    },
+    {
+      "skill": "listening",
+      "when": "似た音の数字を入れ替えたり、問い返した側の数字をそのまま採用したりしたとき",
+      "activityRef": "L06-U02-audio-task-1",
+      "action": "座席の案内を聞き、列と席の欄を別にして、話し手の思い込みは欄外に置きます。もう一度聞いて、最後の確認を復唱します。",
+      "check": "台本で各数字が指す物を確かめ、実習の会話でも数字をどの物や試行に結び付けたか説明します。"
+    },
+    {
+      "skill": "writing",
+      "when": "メモを読み返すと、同僚がどこから試せばよいか、何が予想外だったか分からないとき",
+      "activityRef": "L06-U06-writing",
+      "action": "音量の試験を書き直します。開始時の設定と操作を先に書き、予想、実際の変化、同じ手順を試した回数を続けます。",
+      "check": "文だけを頼りに指で操作を再現します。実習のメモでも、次に試すときに変える点と保つ点を特定できるか確かめます。"
+    },
+    {
+      "skill": "speaking",
+      "when": "相手の推測に合わせて故障を断定したり、次の作業を頼み忘れたりしたとき",
+      "activityRef": "L06-U12-speaking",
+      "action": "左右の音の確認を頼む場面で、観察を一文、条件付きの依頼を一文で話します。相手の問いを読み、確かめていない点を短く返します。",
+      "check": "実習の追質問にも、分かっている範囲と次の確認を自分の英語で返します。聞き手がいつ何をするか、主語と動詞で確かめます。"
+    }
+  ],
+  "cases": [
+    {
+      "title": "画廊の開店前に値札を更新する",
+      "passage": "Each work of art in our gallery has a small electronic price card beside it. If an artist changes a price, the manager writes the new price on the list at the front desk. Use that list to update the card before the gallery opens.\n\nTake the tablet to the work of art. Read the number on the back of the card and find it on the list. Open the price app and choose that number. Check that the name of the work on the screen matches the name on the list.\n\nThere are two ways to use the app. In Practice mode, you can enter a price and tap Send to see how it will look on the tablet. The card on the wall will stay as it is. To change the card itself, choose Live mode, enter the new price and tap Send.\n\nAllow one minute for the card to change. If it still shows the old price after a minute in Live mode, leave the app open and call the manager. Do not send the price again.",
+      "transcript": "Could you come to the back room? The price beside the wooden bird still says twenty pounds. I sent the new price two minutes ago. // Is that card number sixty, the one beside the painting of a lake? // No, the bird is number sixteen. One six. I've got the list here. It says thirty pounds for the bird, and that's what I see on the tablet. // Can you read the word at the top of the screen, just above the picture? // It says Practice. That's what it said when I tapped Send, too. I forgot to change it after yesterday's training. // Thanks. Leave everything where it is. I'll ask the next person on duty to help you before we open.",
+      "audio": {
+        "id": "workshop-b1-1",
+        "rightsRef": "formant",
+        "sha256": "9fcff4f0ace207daf8ab92923e3b48cd204ba768f87122f586c0d0ed11973110",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "実習の対話。米語と英語の設定で交互に合成",
+        "method": "TTS"
+      },
+      "notes": [
+        {
+          "form": "work of art",
+          "meaning": "美術作品。ここでの work は数えられる名詞"
+        },
+        {
+          "form": "electronic price card",
+          "meaning": "価格を電子的に表示する値札"
+        },
+        {
+          "form": "tablet",
+          "meaning": "タブレット端末"
+        },
+        {
+          "form": "matches",
+          "meaning": "〜と一致する"
+        },
+        {
+          "form": "mode",
+          "meaning": "機器やアプリの動作の仕方を決める設定"
+        },
+        {
+          "form": "tap",
+          "meaning": "画面の一か所に指で軽く触れる"
+        },
+        {
+          "form": "Allow one minute",
+          "meaning": "1分間の余裕を見て待つ"
+        },
+        {
+          "form": "on duty",
+          "meaning": "当番に当たっている、勤務中の"
+        }
+      ],
+      "reading": {
+        "prompt": "手引きだけを使います。番号と作品名をどこで照合しますか。二つの設定で Send の結果はどう違い、どんなときに誰を呼びますか。その際に控える操作も挙げてください。",
+        "model": "値札の裏の番号を受付の一覧で探し、アプリでその番号を選び、画面と一覧の作品名を照合する。Practice では端末上で見え方を確認でき、壁の値札は変わらない。Live で価格を入力して送ると値札が変わるはずだ。Live で送って1分後も旧価格なら、アプリを開いたまま責任者を呼び、再送を控える。",
+        "reason": "二つの設定で同じ Send を使います。見出し代わりに Practice と Live を書き、変化を見る場所を一つずつ対応させましょう。最後の if の中には、経過時間と設定の両方が入っています。"
+      },
+      "listening": {
+        "prompt": "二人が話している作品と、聞き返すときに出た別の作品の番号を分けます。送ってからの時間、壁・一覧・端末の価格、画面上部の表示をメモしてください。",
+        "model": "対象は木の鳥で16番。60番は聞き手が挙げた湖の絵。送ったのは2分前。壁は20ポンド、一覧と端末は30ポンド。画面上部は Practice。",
+        "reason": "最初の sixty は質問の中に出てきます。返答で一桁ずつ言い直した部分を拾い、作品と組にします。that's what I see の that が指す価格は、直前に一覧から読み上げた額です。"
+      },
+      "writing": {
+        "prompt": "手引きと会話を基に、交代する担当者に英語で二段落のメモを書きます。どの作品で何を期待し、何が起きたかを説明し、次に使う設定と操作、責任者に連絡する条件を伝えます。",
+        "model": "We expected the price of the wooden bird to change from twenty to thirty pounds. Two minutes later, card sixteen still shows twenty. The tablet shows thirty, but the app is in Practice mode. That explains why the card stayed the same.\n\nCheck the card number and the name against the list. Choose Live, enter thirty pounds and tap Send. Wait one minute. If the card still shows twenty, keep the app open and call the manager. Please don't send the price again.",
+        "reason": "二分待ったことだけを根拠に責任者を呼ぶと、Live という条件を飛ばします。会話で判明した設定を前段に、設定を切り替えた後で改めて測る時間を後段に置きましょう。"
+      },
+      "speaking": {
+        "prompt": "交代する担当者として木の鳥の前に立ちます。手引きと会話を踏まえ、値札、一覧、端末を指すつもりで、価格が違う理由と今からする操作を同僚に英語で実演してください。最後に一緒に確認することを頼みます。",
+        "model": "Look at the back of this card. It's number sixteen. Let's check the name of the work on the tablet against our list. We can see thirty pounds here, but we're in Practice mode, so the wall card still says twenty. I'll choose Live, enter thirty and tap Send. Could you check the card with me in a minute?",
+        "reason": "端末と壁をどちらも here だけで指すと、相手が違う表示を見かねません。最初に物の名を言い、操作の後に間を置きます。追質問の then がどの時点かを言葉で補ってから対応を伝えましょう。",
+        "followUp": "If it still says twenty then, should I tap Send a second time?",
+        "reply": "No. Leave the app open and call the manager. Tell them we waited a full minute after sending the price in Live mode."
+      }
+    },
+    {
+      "title": "毛糸の店で計量を引き継ぐ",
+      "passage": "We sell wool by weight. Before you serve your first customer, check the scale at your table. Each table has a bag marked Test. The wool and the bag together weigh five hundred grams. Keep the bag closed throughout the check.\n\nPut an empty tray on the scale. Press Zero and wait until the screen shows zero grams. Set the test bag on the tray. Write down the number on the screen and the color of the tray. We accept any reading from four hundred and ninety-eight to five hundred and two grams, including both ends of the range.\n\nIf the reading falls outside that range, take everything off the scale and turn it off. Turn it back on and repeat the check with the same tray and the same test bag. Start with the empty tray again.\n\nYou may use the scale if it passes this second check. If it fails again, put a sign marked Closed on your table. Ask the shop manager to bring another scale and check it before you start selling wool.",
+      "transcript": "Can I start selling wool now? The scale gave me two different numbers this morning. // Tell me what you did. Did you start with an empty tray? // Yes, I put the yellow tray on the scale and pressed Zero. The screen showed zero. Then I put the test bag on it and got four hundred and ninety-seven grams. // And what happened when you tried again? // I took everything off and turned the scale off and on again. I followed the same steps with the same bag and got five hundred and two grams. // Was that with the yellow tray again? // Oh, I picked up the white one by mistake. Both trays are here, and the test bag is still closed. // All right. Let's ask the next person to help us finish the check.",
+      "audio": {
+        "id": "workshop-b1-2",
+        "rightsRef": "formant",
+        "sha256": "0facc77e76346b24b0a7c56c441e2cafc54f65676eeb8f7bd93e2eff90aee5c8",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "実習の対話。米語と英語の設定で交互に合成",
+        "method": "TTS"
+      },
+      "notes": [
+        {
+          "form": "by weight",
+          "meaning": "重さに応じて価格を決めて"
+        },
+        {
+          "form": "scale",
+          "meaning": "重さを測るはかり"
+        },
+        {
+          "form": "tray",
+          "meaning": "物を載せるトレー"
+        },
+        {
+          "form": "throughout the check",
+          "meaning": "点検している間ずっと"
+        },
+        {
+          "form": "reading",
+          "meaning": "計器が示した値"
+        },
+        {
+          "form": "both ends of the range",
+          "meaning": "範囲の下限と上限の両方"
+        },
+        {
+          "form": "falls outside",
+          "meaning": "ある範囲を外れる"
+        },
+        {
+          "form": "by mistake",
+          "meaning": "間違えて、うっかり"
+        }
+      ],
+      "reading": {
+        "prompt": "点検手順を読み、ゼロを合わせるときと測るときに載せる物を順番に挙げます。認められる最小値と最大値、範囲を外れたときの再点検でそろえる条件、その再点検でも外れた場合の対応を説明してください。",
+        "model": "空のトレーを載せて Zero を押し、0グラムを確認してから、封をしたままの試験用の袋をトレーに載せる。498〜502グラムで両端も含む。外れたら全部を降ろして電源を切り、入れ直す。同じトレーと同じ袋で、空のトレーからやり直す。再び外れたら売り場に閉鎖の札を置く。店長に別のはかりを持ってきてもらい、販売前にそれも点検する。",
+        "reason": "袋だけで500グラムと解釈すると中身を取り出しかねません。together の主語を二つ拾います。次に including で境界を、same が繰り返される箇所で比較の条件を確認します。"
+      },
+      "listening": {
+        "prompt": "二回の測定について、使ったトレーの色と測定値を単位付きで記録してください。二回目の前にした電源操作、袋について分かっていること、聞き返しで分かった点を区別します。",
+        "model": "一回目は黄色で497グラム。いったん全部を降ろして電源を切り、入れ直した。二回目は白で502グラム。袋は同じで封もしたまま。同じ手順を踏んだという話の後で、トレーはうっかり白を取ったと分かった。",
+        "reason": "the same steps と聞いたところでメモを止めず、最後の確認まで聞きます。the white one の one を直前の質問の名詞に戻すと、袋の色と取り違えずに済みます。"
+      },
+      "writing": {
+        "prompt": "店長への英語の報告を二段落で書きます。手引きで期待される値と、同僚が実際に測った二つの値を照合します。今すぐ販売を始めてよいかを理由付きで判断し、次の点検手順と結果別の対応を提案します。",
+        "model": "The test bag should weigh five hundred grams. We accept readings from 498 to 502 grams. We got 497 with the yellow tray and 502 with the white one. The second reading is within the range, but we changed trays. We should wait before serving customers.\n\nLet's clear the scale, turn it off and on, and set it to zero with the empty yellow tray. We'll weigh the same closed bag again. If the reading is acceptable, we can open. Otherwise we'll put up a sign marked Closed and ask you for another scale to check.",
+        "reason": "二回目の数値を範囲外とする誤りと、範囲内なので即販売できるとする誤りを別々に点検します。数値と手順の両方に触れ、同じ条件でやり直した後の判断を if で分けましょう。"
+      },
+      "speaking": {
+        "prompt": "交代する担当者として、同僚に二つのトレーを示しながら、販売開始の判断を英語で伝えます。会話と手引きを使い、やり直す理由を説明し、どちらを使って何をするか実演して、記録を頼んでください。",
+        "model": "Let's wait. We got four hundred and ninety-seven grams with this yellow tray. The reading with the white one was fine, but we need to repeat the check with the yellow one. I'll clear the scale and switch it off and on. I'll put the empty yellow tray back, press Zero and wait for zero before I add the same bag. Could you write down the reading and the tray color?",
+        "reason": "最初のやり直しと追質問で同じ数値が出ても、使うトレーが違います。数値を言うときにトレーの色を添え、追質問では手順を守った場合の判断として答えましょう。",
+        "followUp": "Suppose we get exactly five hundred and two grams with the yellow tray this time. Do we need another scale?",
+        "reply": "No. That's the highest reading we accept. If we get it with the same bag and the yellow tray after following all the steps, we can start selling wool."
+      }
+    }
+  ],
+  "retries": [
+    {
+      "unit": "L05-U01",
+      "activityRef": "L05-U01-transfer",
+      "instruction": "校正の注意書きで、unless の条件と禁止される変更を二欄に書きます。依頼が届いたときと今とで、変わる判断だけを言い直します。"
+    },
+    {
+      "unit": "L05-U02",
+      "activityRef": "L05-U02-audio-task-2",
+      "instruction": "照明の連絡を聞き、映画のためにした操作と今の依頼を矢印で表します。照明を複数形の代名詞で受けて後の依頼を復唱します。"
+    },
+    {
+      "unit": "L05-U03",
+      "activityRef": "L05-U03-audio-task-1",
+      "instruction": "送付の指示を聞き、前置詞から始まる部分を一つずつ復唱します。従う決まり、送り先、目的のどれを示すか振り分けます。"
+    },
+    {
+      "unit": "L05-U04",
+      "activityRef": "L05-U04-processing",
+      "instruction": "レースの連絡から、金曜の時点とそれ以降の変化を別々に抜き出します。今の申し込みについて判断する根拠を動詞ごと示します。"
+    },
+    {
+      "unit": "L05-U05",
+      "activityRef": "L05-U05-audio-task-3",
+      "instruction": "撮影班の相談を聞き、できると述べたことだけを先に復唱します。すでに分かっている制約と実現に必要な条件を一つずつ戻します。"
+    },
+    {
+      "unit": "L05-U06",
+      "activityRef": "L05-U06-audio-task-3",
+      "instruction": "昼食を届ける指示を聞き、人を絞る短い句を who と動詞を使う節に直します。案内役を含めるか、二つの言い方で同じ判断になるか確かめます。"
+    },
+    {
+      "unit": "L05-U07",
+      "activityRef": "L05-U07-transfer",
+      "instruction": "上着の表示で、洗うことと乾かすことを分けます。語尾が示す品詞と、語頭が可能性の判断にどう響くかを説明します。"
+    },
+    {
+      "unit": "L05-U08",
+      "activityRef": "L05-U08-audio-task-3",
+      "instruction": "調理タイマーの指示を聞いて三つの操作を順に並べます。今はどこまで進めるか、最後の操作の前に何を確かめるかを言います。"
+    },
+    {
+      "unit": "L05-U09",
+      "activityRef": "L05-U09-audio-task-1",
+      "instruction": "洗い上がりの報告で、観察した状態と失敗の理由を聞き分けます。台本で原因を明示する節を指し、どの工程に関係するか確かめます。"
+    },
+    {
+      "unit": "L05-U10",
+      "activityRef": "L05-U10-processing",
+      "instruction": "市場の話を最後まで読み、最後に持参した物から逆にたどります。誰の行動が別の人の解釈を変えたか、順を戻して語ります。"
+    },
+    {
+      "unit": "L05-U11",
+      "activityRef": "L05-U11-transfer",
+      "instruction": "公演の連絡を、演出家の発言、名簿で見えること、手伝いの人の発言に分けます。未確認の内容だけを質問に直します。"
+    },
+    {
+      "unit": "L05-U12",
+      "activityRef": "L05-U12-processing",
+      "instruction": "案内画面の手引きから required を含む文を選び、利用者を主語にして言い直します。何がどの操作の前に必要かを午前と午後に分けて示します。"
+    },
+    {
+      "unit": "L06-U01",
+      "activityRef": "L06-U01-processing",
+      "instruction": "制限時間を決め、返却に関係する見出しを先に探します。重さとふたの状態を組にし、赤い光を再現する条件と未確認の境目を分けます。"
+    },
+    {
+      "unit": "L06-U02",
+      "activityRef": "L06-U02-audio-task-3",
+      "instruction": "看板の寸法を新旧の二欄に単位付きで書き取ります。購入前に使う数を選び、一桁ずつ読み上げて元の音声と照合します。"
+    },
+    {
+      "unit": "L06-U03",
+      "activityRef": "L06-U03-audio-task-3",
+      "instruction": "ランプの指示を聞き、短い代名詞を元の名詞に戻して操作を実演します。次は代名詞に戻し、番号を記録する前に何をどこへ戻すか確かめます。"
+    },
+    {
+      "unit": "L06-U04",
+      "activityRef": "L06-U04-processing",
+      "instruction": "ユニフォームの説明で二つの match の前後を抜き出します。「一致する」「対応付ける」のどちらが合うか、結び付く名詞を根拠に説明します。"
+    },
+    {
+      "unit": "L06-U05",
+      "activityRef": "L06-U05-processing",
+      "instruction": "受付の報告で This change を具体的な行動に戻します。二つの結果をその行動に結び、別の会議で扱う論点を一文で切り離します。"
+    },
+    {
+      "unit": "L06-U06",
+      "activityRef": "L06-U06-transfer",
+      "instruction": "曲を登録する試行で、開始時の一覧、追加した曲、予想と結果を表にします。二回で変わった条件と、同じ手順だったか未確認の点を分け、結論を見直します。"
+    },
+    {
+      "unit": "L06-U07",
+      "activityRef": "L06-U07-audio-task-3",
+      "instruction": "看板の進捗を聞き、何時までの予定かを先に押さえます。その時点の予定と実績を同じ単位で並べ、残りの作業に必要な物を頼みます。"
+    },
+    {
+      "unit": "L06-U08",
+      "activityRef": "L06-U08-audio-task-3",
+      "instruction": "音楽と声の相談を聞き、解決すべき問題と選べる案を分けます。一案を選んで担当を尋ね、いつ試せるかも質問します。"
+    },
+    {
+      "unit": "L06-U09",
+      "activityRef": "L06-U09-transfer",
+      "instruction": "車輪の依頼を数と特徴に分け、相手の返事と照合します。対象を言い換えて復唱を頼み、合意できた時点で応答します。"
+    },
+    {
+      "unit": "L06-U10",
+      "activityRef": "L06-U10-writing",
+      "instruction": "充電場所の観察から言える提案を作ります。観察と提案を一文にまとめ、ほかの時間帯について言える範囲を二文目で示します。"
+    },
+    {
+      "unit": "L06-U11",
+      "activityRef": "L06-U11-processing",
+      "instruction": "住所を入力した人の予想と結果を二行に分けます。時間の単位をそろえ、誤りの数と二回目に誤った箇所から、次に変える確認方法を一つ選びます。"
+    },
+    {
+      "unit": "L06-U12",
+      "activityRef": "L06-U12-processing",
+      "instruction": "予約した公演の曜日と受け取った枚数を試行ごとに並べます。掲示で予想を修正し、券面で確かめることと窓口に連絡する条件を口頭で引き継ぎます。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "form": "captions",
+      "meaning": "映像に付ける字幕",
+      "example": "The captions helped me follow the Thai cooking show."
+    },
+    {
+      "form": "folder",
+      "meaning": "ファイルをまとめておく場所",
+      "example": "I keep my guitar music in a folder called Songs."
+    },
+    {
+      "form": "export",
+      "meaning": "データを外で使える形に書き出す",
+      "example": "Can this map app export a list of street names?"
+    },
+    {
+      "form": "draft",
+      "meaning": "書きかけの原稿、下書き",
+      "example": "My first draft of the poem was a page long."
+    },
+    {
+      "form": "flashing",
+      "meaning": "光が点滅している",
+      "example": "We saw a flashing sign above the dance floor."
+    },
+    {
+      "form": "steady",
+      "meaning": "光などが変化せず一定の",
+      "example": "The lamp gave off a steady light."
+    },
+    {
+      "form": "charging",
+      "meaning": "充電している",
+      "example": "My watch is charging beside the bed."
+    },
+    {
+      "form": "headphones",
+      "meaning": "ヘッドホン",
+      "example": "I wear headphones to listen to music on the bus."
+    },
+    {
+      "form": "calendar",
+      "meaning": "日付や予定を載せる予定表",
+      "example": "The school calendar lists all the holidays."
+    },
+    {
+      "form": "laptop",
+      "meaning": "持ち運べるノート型パソコン",
+      "example": "The band uses a laptop to control the lights."
+    },
+    {
+      "form": "series",
+      "meaning": "関連するものの一続き",
+      "example": "The museum is offering a series of talks on glass."
+    },
+    {
+      "form": "duplicate",
+      "meaning": "ほかと重複している、同一の",
+      "example": "We removed duplicate photos from the family album."
+    },
+    {
+      "form": "receipt",
+      "meaning": "受け取りを確認する書面や記録",
+      "example": "Keep the receipt for your library donation."
+    },
+    {
+      "form": "attachment",
+      "meaning": "電子メールなどの添付ファイル",
+      "example": "The invitation includes a map as an attachment."
+    },
+    {
+      "form": "cases",
+      "meaning": "個別に調べたり数えたりする事例、件",
+      "example": "In most cases, the missing pets came home on their own."
+    },
+    {
+      "form": "sign out",
+      "meaning": "サービスでの自分の利用を終了する",
+      "example": "Please sign out when you finish using the music service."
+    }
+  ]
+}

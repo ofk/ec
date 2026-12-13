@@ -17,6 +17,7 @@ const files: Record<string, string> = {};
 mkdirSync(out + "/audio", { recursive: true });
 const recordings = [
   ...course.lessons.flatMap((l) => [...l.words, ...l.sentences]),
+  ...course.workshops.flatMap((w) => w.cases),
   ...course.recaps.flatMap((b) => b.entries),
 ];
 for (const { audio } of recordings) {

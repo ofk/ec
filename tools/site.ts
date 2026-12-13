@@ -3,6 +3,7 @@ import { availableGroups, type Group } from "../src/lib/groups.ts";
 import { readFileSync } from "node:fs";
 import type { Plan, Lesson, Source } from "../schemas/model.ts";
 import type { Outline } from "../schemas/catalog.ts";
+import type { Workshop } from "../schemas/workshop.ts";
 import type { Spiral } from "../schemas/spiral.ts";
 import { reviewSets, boundaries, terminalReview } from "./spiral.ts";
 import { prompt } from "./prompt.ts";
@@ -17,6 +18,7 @@ type Course = Pick<BuildSettings, "profile" | "edition"> & {
   outline: Outline;
   lessons: Lesson[];
   recaps: Spiral[];
+  workshops: Workshop[];
   readingLengths: Record<string, number>;
   plans: Plan[];
   finals: NonNullable<Catalog["finals"]>;
@@ -79,6 +81,7 @@ export function routes(course: Course) {
     title: string;
     unit?: string;
     group?: Group;
+    practice?: { id: string; index: number };
     recap?: string;
     recapCount?: number;
     lastReview?: { id: string; title: string } | undefined;
@@ -99,6 +102,14 @@ export function routes(course: Course) {
     pages.push({ slug: "groups/" + group.key, title: group.name + "のまとめ", group });
   for (const level of outline.levels)
     pages.push({ slug: "levels/" + level.id, title: level.id + " の目標", level: level.id });
+  for (const w of course.workshops)
+    for (const [index, c] of w.cases.entries()) {
+      pages.push({
+        slug: "groups/" + w.id + "/practice-" + (index + 1),
+        title: c.title,
+        practice: { id: w.id, index },
+      });
+    }
   const sets = reviewSets(course.recaps);
   for (const [id, entries] of sets) {
     if (course.edition === "preview" || terminalReview(id) || plans.some((p) => p.id === id))

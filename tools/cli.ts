@@ -6,6 +6,8 @@ import {
   writeFileSync,
   lstatSync,
 } from "node:fs";
+import { workshop, workshopReview } from "../schemas/workshop.ts";
+import { checkWorkshops, groupOf, workshopTexts, lengths, workshopHash } from "./workshops.ts";
 import { buildSettings } from "./build-settings.ts";
 import { citationOf } from "./site.ts";
 import { checkOverlap } from "./exam-overlap.ts";
@@ -97,7 +99,7 @@ for (const dir of ["data", "reference-data", "assets"]) {
     if (entry.isSymbolicLink()) throw Error("入力リンク禁止 " + path);
     if (
       !recognized.has(path) &&
-      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|spiral|spiral-reviews|school-reviews|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
+      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|workshops|workshop-reviews|spiral|spiral-reviews|school-reviews|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
         path,
       ) &&
       !/^assets\/[A-Za-z][A-Za-z0-9._-]*\.wav$/.test(path)
@@ -159,6 +161,26 @@ const recap = checkSpiral(
   scope,
 );
 issues.push(...recap.issues);
+const allWorkshops = files("data/workshops", workshop);
+const workshops = allWorkshops.filter((w) => required.includes(groupOf(w.id).last));
+const excludedWorkshops = allWorkshops.filter((w) => !workshops.includes(w));
+for (const w of excludedWorkshops) for (const c of w.cases) outsideAudio.add(c.audio.id + ".wav");
+const workshopReviews = files("data/workshop-reviews", workshopReview).filter((r) =>
+  required.includes(groupOf(r.id).last),
+);
+issues.push(
+  ...checkWorkshops(
+    workshops,
+    workshopReviews,
+    lessons,
+    plans,
+    required,
+    licenses,
+    profile,
+    asset,
+    !preview,
+  ),
+);
 for (const file of existsSync("assets") ? readdirSync("assets") : []) {
   if (!inputs["assets/" + file] && !outsideAudio.has(file))
     issues.push(issue("RGT-01", file, "audio", "参照・権利記録がない音声"));
@@ -169,13 +191,10 @@ const [matrix] = load("reference-data/sequence.json", sequence);
 const [scenePlan] = load("reference-data/school-vocabulary.json", schoolVocabulary);
 const [upperPlan] = load("reference-data/upper-vocabulary.json", upperVocabulary);
 finalIssues.push(
-  ...checkOverlap(
-    finals,
-    plans,
-    lessons,
-    recaps,
-    upperPlan?.units.map((u) => u.listeningSample) ?? [],
-  ),
+  ...checkOverlap(finals, plans, lessons, recaps, [
+    ...(upperPlan?.units.map((u) => u.listeningSample) ?? []),
+    ...workshops.flatMap(workshopTexts),
+  ]),
 );
 issues.push(...finalIssues);
 const upper =
@@ -479,6 +498,12 @@ const counts = {
   levelAudio: finals.length,
   recapAudio: recaps.flatMap((b) => b.entries).length,
   recapReviews: recapReviews.length,
+  workshops: workshops.length,
+  workshopReviews: workshopReviews.length,
+  workshopAudio: workshops.flatMap((w) => w.cases).length,
+  workshopRetries: workshops.flatMap((w) => w.retries).length,
+  workshopRepairs: workshops.flatMap((w) => w.repairs).length,
+  workshopVocabulary: workshops.flatMap((w) => w.vocabulary).length,
   sentences: lessons.flatMap((l) => l.sentences).length,
   activities: lessons.flatMap((l) => l.activities).length,
   phonology: lessons.flatMap((l) => l.phonology).length,
@@ -501,7 +526,7 @@ const manifest = {
     allowed: permitted(licenses, profile, r.id),
     dependencies: r.dependencies,
   })),
-  excluded: [...later, ...excludedFinals].map((r) => r.id),
+  excluded: [...later, ...excludedFinals, ...excludedWorkshops].map((r) => r.id),
   substitutions: [],
 };
 function output(path: string, value: unknown) {
@@ -528,6 +553,18 @@ output(reportDir + "coverage.json", {
   expectedUnits: required,
   missing,
   recap: recap.coverage,
+  workshops: workshops.map((w) => ({
+    id: w.id,
+    levels: groupOf(w.id).levels,
+    retries: w.retries.map((r) => r.unit),
+    skills: w.repairs.map((r) => r.skill),
+    cases: w.cases.map((c) => {
+      const [reading, listening, writing, speaking] = lengths(c);
+      return { title: c.title, reading, listening, writing, speaking, notes: c.notes.length };
+    }),
+    fingerprint: workshopHash(w, lessons, plans),
+    review: workshopReviews.find((r) => r.id === w.id)?.status,
+  })),
   lexemes,
   deadlines: lexemes?.byUnit.filter((row) => required.includes(row.unitRef)),
   inputProfile: inputProfile(lessons, finals),
@@ -576,6 +613,7 @@ if (errors.length) {
       .filter((row) => row.assessed && row.taught && row.practiced)
       .map((row) => ({ id: row.id, unit: row.unitRef, objective: row.mapping!.objectiveRef })),
     plans: used,
+    workshops,
     lessons,
     recaps,
     readingLengths: Object.fromEntries(
@@ -592,6 +630,6 @@ if (errors.length) {
     edition,
   });
   outputFinals(finals, build, asset);
-  if (!preview) outputAudit(auditList(lessons, recaps, finals, reviewIndex), build);
+  if (!preview) outputAudit(auditList(lessons, recaps, finals, reviewIndex, workshops), build);
   output("generated/manifest.json", manifest);
 }

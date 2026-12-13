@@ -1,4 +1,5 @@
 ---
+import Workshop from "../components/Workshop.astro";
 import Group from "../components/Group.astro";
 import { availableGroups } from "../lib/groups.ts";
 import Layout from "../components/Layout.astro";
@@ -15,6 +16,7 @@ type Props = ReturnType<typeof routes>[number]["props"];
 const {
   slug,
   group,
+  practice,
   title,
   unit,
   recap,
@@ -25,7 +27,8 @@ const {
   catalog,
   prompt,
 } = Astro.props;
-const { outline, lessons, plans, edition, sources, school } = readCourse();
+const { outline, lessons, plans, edition, sources, school, workshops } =
+  readCourse();
 const lesson = lessons.find((l) => l.id === unit);
 const plan = plans.find((p) => p.id === unit);
 const levelPlan = outline.levels.find((l) => l.id === level);
@@ -45,6 +48,12 @@ const position = lessons.findIndex((l) => l.id === unit);
 
 <Layout title={title} catalog={catalog} edition={edition}>
   {group && <Group group={group} />}
+  {practice && (
+    <Workshop
+      workshop={workshops.find((w) => w.id === practice.id)!}
+      index={practice.index}
+    />
+  )}
   {recap && <Recap at={recap} title={title} />}
   {slug === "" && (
     <>
@@ -176,6 +185,9 @@ const position = lessons.findIndex((l) => l.id === unit);
         plan={plan}
         recapCount={recapCount}
         lastReview={lastReview}
+        retry={workshops
+          .flatMap((w) => w.retries)
+          .find((r) => r.unit === plan.id)}
         group={groups.find((g) => g.levels.includes(plan.id.slice(0, 3)))}
       />
 
