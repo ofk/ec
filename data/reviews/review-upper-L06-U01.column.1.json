@@ -1,0 +1,50 @@
+{
+  "id": "review-upper-L06-U01.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U01.column.1",
+  "contentHash": "2d6066411b7ec2ba3f98e1096b832afb9fa298cea63fb7633d4dedec89911452",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aParagraph",
+      "locator": "Purdue OWL, On Paragraphs の A topic sentence",
+      "check": "55、56行で指紋を再現。冒頭近くに主題を置く助言があっても、途中や末尾、明示しない場合を認める。冒頭だけで条件の例外を読み落とす作例と合う。"
+    },
+    {
+      "sourceRef": "aScan",
+      "locator": "TeachingEnglish, Skimming の定義・対比・授業の説明",
+      "check": "該当三行で指紋を再現。概略の把握と特定情報の探索は異なる目的と明記してあり、時間制限を最適速度の主張に拡張していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "眠れなかった原因を扇風機とだけ言うと騒音への苦情なのか不明だった。",
+      "resolution": "音が原因だと明記し、一人の客や発生源を示す語注も確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "不要なカードを処分するときに他のカードを見せる必然性が示されなかった。",
+      "resolution": "二つのランプをカウンター上の位置で区別し、取り除く表現の語注を修正した版を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "衣服を表す作例の語が実験の頻度操作の対象だったと読み取られかねなかった。",
+      "resolution": "衣服の文と実験文の数、どちらが操作の対象かを明記した改稿を方法欄と再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "雨天の貸出という例で、段落の選択と中止条件の確定を分ける。主題文を冒頭へ置いても most に残る例外で失敗し、逆に条件を列挙した冒頭で足りる場合も検討する。文章作成の助言を読者の成績の実測へ広げていない。"
+}

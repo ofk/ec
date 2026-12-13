@@ -1,0 +1,50 @@
+{
+  "id": "review-upper-L06-U02.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U02.column.1",
+  "contentHash": "c8c6d48ae761ca1866b126b1e9d0bcf8c5c17c3cd0a6acbdc106b34a97a2b42d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bStressShift",
+      "locator": "序論、§2 のコーパスと判定、§2.2 の名詞句の内訳",
+      "check": "1999〜2009年の英国放送から条件を満たす1263本、対象の名詞句96例中85例の強勢移動、対比の除外と二人の判定者の手続を確認。この割合から数字を逆に推定せず、複合語の集計にも広げない。"
+    },
+    {
+      "sourceRef": "bTeens",
+      "locator": "Stress in Numbers 冒頭、三つの強勢練習",
+      "check": "十三から十九の両音節、句末での後半、十の倍数の前半という対照を確認。単独の fourteen と forty を比べる練習に適合する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "float が自動詞の意味だけで、復習の小舟と転移の風船には他動詞を用いていた。",
+      "resolution": "「浮かべる」を補い、let の後での使い方と直接目的語を置く用法を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "風船の個数を告げる側と聞き返す側の境界が不明だった。",
+      "resolution": "一人目と二人目を英和の応答に明記したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "調査対象の「十台の数」という表現が範囲を明確にしていなかった。",
+      "resolution": "対象を十三から十九までの数とする記述に統一し、名詞修飾時の候補数とともに再照合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "boats が後続する場合の隣接する強い音節を手掛かりに、機械的に四十と判定する読みを検査。調査条件と移動しなかった11例、訂正の例が調査に含まれない点、桁読みの効用は未測定という範囲を守る。"
+}

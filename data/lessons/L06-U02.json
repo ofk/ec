@@ -1,0 +1,1659 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U02",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bMiss",
+    "bTeens",
+    "bStressShift",
+    "bClarify",
+    "basicNeg",
+    "ngsl"
+  ],
+  "introduction": "荷物の受け渡し場所を聞いたのに、窓口番号の最後が周りの音に紛れました。書き取った数字を見て、末尾を聞き直す、単位を確認する、相手に一桁ずつ尋ねる、のどれが必要か選んでください。番号が分かったら荷物の個数も取り違えていないか確認しましょう。",
+  "summary": "音だけが曖昧なら数字の最後に集中して聞きます。何の数かが抜けていたら、前後の名詞ごと声に出します。相手の訂正を落としたときは、最初の予想に線を引いて確定値だけを復唱します。明日は別の数字で、選んだ方法が役に立つか試しましょう。",
+  "words": [
+    {
+      "id": "L06-U02.focus.miss",
+      "lemma": "miss",
+      "pos": "動詞",
+      "forms": [
+        "miss",
+        "misses",
+        "missed",
+        "missing"
+      ],
+      "ipa": "/mɪs/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U02-term-miss",
+        "rightsRef": "formant",
+        "sha256": "d6bbd83610e0a1ee26108ab2e26e51ecd3cae0e47b5d36871583231457e6201e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を聞き逃す",
+      "register": "口頭の説明で拾えなかった部分を伝えます。I missed の後ろに金額や名前などを置けば、相手はどこを繰り返せばよいか絞れます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 645。語義別の順位ではありません。",
+      "pattern": "I missed the number. Did you say gate fourteen or gate forty?　番号を聞き逃しました。14番ゲートと言いましたか、それとも40番ゲートですか。",
+      "exampleRef": "L06-U02.worked"
+    },
+    {
+      "id": "L06-U02.scene.permission",
+      "lemma": "permission",
+      "pos": "名詞",
+      "forms": [
+        "permission"
+      ],
+      "ipa": "/pɚˈmɪʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U02-term-permission",
+        "rightsRef": "formant",
+        "sha256": "1302fe13243ba8febadc23a20ecb7acd42142e1a8362f0b8b960ca3273868563",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "許可",
+      "register": "permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "selection": "NGSL 1.2 見出し順位 2414。語義別の順位ではありません。",
+      "pattern": "Do you have permission to float down the river through the valley?　谷を通る川を流れに乗って下る許可がありますか。",
+      "exampleRef": "L06-U02.usage.permission.example"
+    },
+    {
+      "id": "L06-U02.scene.valley",
+      "lemma": "valley",
+      "pos": "名詞",
+      "forms": [
+        "valley"
+      ],
+      "ipa": "/ˈvæli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U02-term-valley",
+        "rightsRef": "formant",
+        "sha256": "79643854f2b0ff1867f81fb550162b2b06c339b4e3ad4f1dab472e88de0c9a1d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "谷",
+      "register": "permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "selection": "NGSL 1.2 見出し順位 2415。語義別の順位ではありません。",
+      "pattern": "Do you have permission to float down the river through the valley?　谷を通る川を流れに乗って下る許可がありますか。",
+      "exampleRef": "L06-U02.usage.permission.example"
+    },
+    {
+      "id": "L06-U02.scene.float",
+      "lemma": "float",
+      "pos": "動詞",
+      "forms": [
+        "float",
+        "floated"
+      ],
+      "ipa": "/floʊt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U02-term-float",
+        "rightsRef": "formant",
+        "sha256": "aef4b3bfadbb4f7aed113caee569cd087f91a15339daa2a9a4e6dc7a5b113516",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "漂う、浮かべる",
+      "register": "permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "selection": "NGSL 1.2 見出し順位 2416。語義別の順位ではありません。",
+      "pattern": "Do you have permission to float down the river through the valley?　谷を通る川を流れに乗って下る許可がありますか。",
+      "exampleRef": "L06-U02.usage.permission.example"
+    },
+    {
+      "id": "L06-U02.scene.mad",
+      "lemma": "mad",
+      "pos": "形容詞",
+      "forms": [
+        "mad"
+      ],
+      "ipa": "/mæd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U02-term-mad",
+        "rightsRef": "formant",
+        "sha256": "02d2c8489eb4e6790bdd864b64ed676ba2be06475fc24de4d44d7fd7dd0f8fdc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "腹を立てた",
+      "register": "mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "selection": "NGSL 1.2 見出し順位 2417。語義別の順位ではありません。",
+      "pattern": "She was mad at the crew but greatly admired their impressive work.　彼女はスタッフに腹を立てていましたが、見事な仕事ぶりには大いに感心しました。",
+      "exampleRef": "L06-U02.usage.mad.example"
+    },
+    {
+      "id": "L06-U02.scene.greatly",
+      "lemma": "greatly",
+      "pos": "副詞",
+      "forms": [
+        "greatly"
+      ],
+      "ipa": "/ˈɡreɪtli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U02-term-greatly",
+        "rightsRef": "formant",
+        "sha256": "26e04c03ac2d0b0612471085b021e4a8908dfd6fee9b5e48040f9708a6cfaac1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大いに",
+      "register": "mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "selection": "NGSL 1.2 見出し順位 2418。語義別の順位ではありません。",
+      "pattern": "She was mad at the crew but greatly admired their impressive work.　彼女はスタッフに腹を立てていましたが、見事な仕事ぶりには大いに感心しました。",
+      "exampleRef": "L06-U02.usage.mad.example"
+    },
+    {
+      "id": "L06-U02.scene.impressive",
+      "lemma": "impressive",
+      "pos": "形容詞",
+      "forms": [
+        "impressive"
+      ],
+      "ipa": "/ɪmˈprɛsɪv/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U02-term-impressive",
+        "rightsRef": "formant",
+        "sha256": "09705aefb16ab51d81799e4f2c7668de23f5e2a1f4d15f3858e6ef0f2c7493ee",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "見事な",
+      "register": "mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "selection": "NGSL 1.2 見出し順位 2421。語義別の順位ではありません。",
+      "pattern": "She was mad at the crew but greatly admired their impressive work.　彼女はスタッフに腹を立てていましたが、見事な仕事ぶりには大いに感心しました。",
+      "exampleRef": "L06-U02.usage.mad.example"
+    },
+    {
+      "id": "L06-U02.scene.visible",
+      "lemma": "visible",
+      "pos": "形容詞",
+      "forms": [
+        "visible"
+      ],
+      "ipa": "/ˈvɪzəbəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U02-term-visible",
+        "rightsRef": "formant",
+        "sha256": "c39b5a2a82761d524fdfa34d38ac139c84a70622c54f1db8a4840cb6384563bc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "目に見える",
+      "register": "visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "selection": "NGSL 1.2 見出し順位 2419。語義別の順位ではありません。",
+      "pattern": "Were the electric signs visible during the violent rainstorm?　激しい雨の中で電光表示は見えていましたか。",
+      "exampleRef": "L06-U02.usage.visible.example"
+    },
+    {
+      "id": "L06-U02.scene.electric",
+      "lemma": "electric",
+      "pos": "形容詞",
+      "forms": [
+        "electric"
+      ],
+      "ipa": "/ɪˈlɛktrɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U02-term-electric",
+        "rightsRef": "formant",
+        "sha256": "6719f30b23d3bd9c540e60559da6106d8feddfd67f93d619b249dc1d41285bf8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "電気の",
+      "register": "visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "selection": "NGSL 1.2 見出し順位 2420。語義別の順位ではありません。",
+      "pattern": "Were the electric signs visible during the violent rainstorm?　激しい雨の中で電光表示は見えていましたか。",
+      "exampleRef": "L06-U02.usage.visible.example"
+    },
+    {
+      "id": "L06-U02.scene.violent",
+      "lemma": "violent",
+      "pos": "形容詞",
+      "forms": [
+        "violent"
+      ],
+      "ipa": "/ˈvaɪələnt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U02-term-violent",
+        "rightsRef": "formant",
+        "sha256": "df90c393bf91196ea161aed1f41dc66fbdeae985d5cd8b9787f2952f027d130e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "激しい",
+      "register": "visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "selection": "NGSL 1.2 見出し順位 2424。語義別の順位ではありません。",
+      "pattern": "Were the electric signs visible during the violent rainstorm?　激しい雨の中で電光表示は見えていましたか。",
+      "exampleRef": "L06-U02.usage.visible.example"
+    },
+    {
+      "id": "L06-U02.scene.evolution",
+      "lemma": "evolution",
+      "pos": "名詞",
+      "forms": [
+        "evolution"
+      ],
+      "ipa": "/ˌɛvəˈluʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U02-term-evolution",
+        "rightsRef": "formant",
+        "sha256": "db9014f37d86e17d4afd9315f8fae3ed50caac832d9a5e10581e3b93c6d97128",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "変遷",
+      "register": "slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "selection": "NGSL 1.2 見出し順位 2422。語義別の順位ではありません。",
+      "pattern": "Which records show the evolution of local awareness of the slave trade?　どの記録から奴隷貿易に対する地元の認識の変遷が分かりますか。",
+      "exampleRef": "L06-U02.usage.evolution.example"
+    },
+    {
+      "id": "L06-U02.scene.awareness",
+      "lemma": "awareness",
+      "pos": "名詞",
+      "forms": [
+        "awareness"
+      ],
+      "ipa": "/əˈwɛrnəs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U02-term-awareness",
+        "rightsRef": "formant",
+        "sha256": "47d781ba79555aaca628bfc1cf4602f04b0e0ed3d4fca489a2f026ae4f02c26a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "認識",
+      "register": "slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "selection": "NGSL 1.2 見出し順位 2423。語義別の順位ではありません。",
+      "pattern": "Which records show the evolution of local awareness of the slave trade?　どの記録から奴隷貿易に対する地元の認識の変遷が分かりますか。",
+      "exampleRef": "L06-U02.usage.evolution.example"
+    },
+    {
+      "id": "L06-U02.scene.slave",
+      "lemma": "slave",
+      "pos": "名詞",
+      "forms": [
+        "slave"
+      ],
+      "ipa": "/sleɪv/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U02-term-slave",
+        "rightsRef": "formant",
+        "sha256": "2b07bbe04ea732d3375e084cf07915f3186193569fd7f7bccf8868354efae540",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "奴隷にされた人",
+      "register": "slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "selection": "NGSL 1.2 見出し順位 2425。語義別の順位ではありません。",
+      "pattern": "Which records show the evolution of local awareness of the slave trade?　どの記録から奴隷貿易に対する地元の認識の変遷が分かりますか。",
+      "exampleRef": "L06-U02.usage.evolution.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U02.repair",
+      "form": "I missed ＋ 聞き逃した部分。Did you say A or B?　How many ＋ 複数名詞 ＋ 疑問文の続き？",
+      "meaning": "候補が二つなら or で並べて選んでもらいます。候補さえ分からなければ、何を数えているかを how many の後に置いて数を尋ねます。",
+      "conditions": "先に単位を言えるか試します。番号なら What number did you say?（何番と言いましたか）、箱の数なら How many boxes did you send?（何箱送りましたか）です。確認できたら数字と単位を一緒に言い直します。",
+      "contrast": "Did you say forty?（40と言いましたか）には No. とだけ返る可能性があります。どの数が正しいか必要なら What was the number?（数字はいくつでしたか）と補います。",
+      "exampleRef": "L06-U02.worked"
+    },
+    {
+      "id": "L06-U02.usage.permission",
+      "lexicalRefs": [
+        "L06-U02.scene.permission",
+        "L06-U02.scene.valley",
+        "L06-U02.scene.float"
+      ],
+      "form": "We got permission to let a balloon float over the valley.",
+      "meaning": "風船を谷の上に漂わせる許可を得ました。",
+      "conditions": "permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "contrast": "Do you have permission to float down the river through the valley?　谷を通る川を流れに乗って下る許可がありますか。",
+      "exampleRef": "L06-U02.usage.permission.example"
+    },
+    {
+      "id": "L06-U02.usage.mad",
+      "lexicalRefs": [
+        "L06-U02.scene.mad",
+        "L06-U02.scene.greatly",
+        "L06-U02.scene.impressive"
+      ],
+      "form": "I was mad about the delay, but I greatly enjoyed the impressive show.",
+      "meaning": "遅れには腹を立てましたが、見事なショーを大いに楽しみました。",
+      "conditions": "mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "contrast": "She was mad at the crew but greatly admired their impressive work.　彼女はスタッフに腹を立てていましたが、見事な仕事ぶりには大いに感心しました。",
+      "exampleRef": "L06-U02.usage.mad.example"
+    },
+    {
+      "id": "L06-U02.usage.visible",
+      "lexicalRefs": [
+        "L06-U02.scene.visible",
+        "L06-U02.scene.electric",
+        "L06-U02.scene.violent"
+      ],
+      "form": "After the violent storm, only two electric lights were visible.",
+      "meaning": "激しい嵐の後、見える電灯は二つだけでした。",
+      "conditions": "visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "contrast": "Were the electric signs visible during the violent rainstorm?　激しい雨の中で電光表示は見えていましたか。",
+      "exampleRef": "L06-U02.usage.visible.example"
+    },
+    {
+      "id": "L06-U02.usage.evolution",
+      "lexicalRefs": [
+        "L06-U02.scene.evolution",
+        "L06-U02.scene.awareness",
+        "L06-U02.scene.slave"
+      ],
+      "form": "The exhibit traces the evolution of public awareness of the slave trade.",
+      "meaning": "展示は奴隷貿易に対する社会の認識の変遷をたどります。",
+      "conditions": "slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "contrast": "Which records show the evolution of local awareness of the slave trade?　どの記録から奴隷貿易に対する地元の認識の変遷が分かりますか。",
+      "exampleRef": "L06-U02.usage.evolution.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U02.sound.repair",
+      "rule": "数字を単独で比べます。fourTEEN（14）は語末の /tin/、FORty（40）は初めの音節が目立ちやすく、末尾に /n/ がありません。大文字は練習で目立たせる位置です。",
+      "contrast": "名詞が続くと fourteen でも前半が強くなり得ます。後ろの /n/ が聞き取りにくい場合も、聞こえなかっただけで40と決めません。候補を伝えるか、一桁ずつ言い直してもらいます。",
+      "exampleRef": "L06-U02.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U02.worked",
+      "en": "I missed the number. Did you say gate fourteen or gate forty?",
+      "ja": "番号を聞き逃しました。14番ゲートと言いましたか、それとも40番ゲートですか。",
+      "analysis": "聞こえた gate を残し、二つの候補を同じ形で並べます。fourteen の最後の /n/ は舌先を上の歯の少し後ろに付け、鼻に音を通します。forty は母音で終わります。まだどちらとも決まっていません。",
+      "audio": {
+        "id": "L06-U02-line-0",
+        "rightsRef": "formant",
+        "sha256": "d75e4cf234028036f174d1a4050672e7dae1cd0fba01650fdba8bad914fbf101",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.repair"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "missed",
+          "senseRef": "L06-U02.focus.miss"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "number",
+          "gloss": "番号"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の質問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "say",
+          "gloss": "言う"
+        },
+        {
+          "surface": "gate",
+          "gloss": "ゲート"
+        },
+        {
+          "surface": "fourteen",
+          "gloss": "14"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "gate",
+          "gloss": "ゲート"
+        },
+        {
+          "surface": "forty",
+          "gloss": "40"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.listening.1",
+      "en": "I missed the distance. Was it nineteen miles or ninety miles?",
+      "ja": "距離を聞き逃しました。19マイルですか、90マイルですか。",
+      "analysis": "最初の nineteen には末尾の /n/ があり、後の ninety にはありません。直後が miles なので、強勢だけで順を決めないようにします。",
+      "audio": {
+        "id": "L06-U02-line-1",
+        "rightsRef": "formant",
+        "sha256": "97c53b3f9e8aeb573a2bc1b598cb4336a8fd2132e40dff1f1d505cdf2c34c9ad",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.repair"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "missed",
+          "gloss": "〜を聞き逃す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "distance",
+          "gloss": "距離"
+        },
+        {
+          "surface": "Was",
+          "gloss": "〜でした"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "nineteen",
+          "gloss": "19"
+        },
+        {
+          "surface": "miles",
+          "gloss": "マイル、距離の単位"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "ninety",
+          "gloss": "90"
+        },
+        {
+          "surface": "miles",
+          "gloss": "マイル、距離の単位"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.listening.2",
+      "en": "The message said row fourteen, seat six. I thought it was row forty, so I checked. It was fourteen.",
+      "ja": "伝言では14列6番でした。40列だと思ったので確認しました。14列でした。",
+      "analysis": "thought は思い込みを示します。checked の後の最後の fourteen を聞き、先に聞いた seat six と組み直します。",
+      "audio": {
+        "id": "L06-U02-line-2",
+        "rightsRef": "formant",
+        "sha256": "1e80e801c6a2db310722eeeba93242afef4ea82355fc1336f52ce5148cc4c68a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.repair"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "message",
+          "gloss": "伝言"
+        },
+        {
+          "surface": "said",
+          "gloss": "〜と述べた"
+        },
+        {
+          "surface": "row",
+          "gloss": "座席の列"
+        },
+        {
+          "surface": "fourteen",
+          "gloss": "14"
+        },
+        {
+          "surface": "seat",
+          "gloss": "席"
+        },
+        {
+          "surface": "six",
+          "gloss": "6"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "〜だと思っていた"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜でした"
+        },
+        {
+          "surface": "row",
+          "gloss": "座席の列"
+        },
+        {
+          "surface": "forty",
+          "gloss": "40"
+        },
+        {
+          "surface": "so",
+          "gloss": "それで"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜でした"
+        },
+        {
+          "surface": "fourteen",
+          "gloss": "14"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.listening.3",
+      "en": "We ordered ninety cups. Only nineteen arrived. I checked the count twice.",
+      "ja": "カップを90個注文しました。届いたのは19個だけでした。個数を二度確かめました。",
+      "analysis": "ordered が注文数、arrived が届いた数につながります。twice は数を確かめた回数です。",
+      "audio": {
+        "id": "L06-U02-line-3",
+        "rightsRef": "formant",
+        "sha256": "a9746321af8f70d8c6d8d2a277d9e57559e0444de1038700d505615bbe79ea86",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.repair"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "ordered",
+          "gloss": "注文した"
+        },
+        {
+          "surface": "ninety",
+          "gloss": "90"
+        },
+        {
+          "surface": "cups",
+          "gloss": "カップ"
+        },
+        {
+          "surface": "Only",
+          "gloss": "わずかに"
+        },
+        {
+          "surface": "nineteen",
+          "gloss": "19"
+        },
+        {
+          "surface": "arrived",
+          "gloss": "届いた"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "count",
+          "gloss": "個数"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.listening.4",
+      "en": "The new sign is seventy centimeters wide. The old sign was seventeen centimeters wide. Check the width before you buy a frame.",
+      "ja": "新しい看板の幅は70センチです。古い看板は幅17センチでした。額を買う前に幅を確認してください。",
+      "analysis": "先に新しい方が出ました。迷った数字があれば新旧を示す語まで戻り、単位を保持します。最後は七十を7と0に分けています。",
+      "audio": {
+        "id": "L06-U02-line-4",
+        "rightsRef": "formant",
+        "sha256": "a17878a7236937ad08e097aff314b15a1549d167770a02d83bb5ea027483ed04",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.repair"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "sign",
+          "gloss": "看板"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "seventy",
+          "gloss": "70"
+        },
+        {
+          "surface": "centimeters",
+          "gloss": "センチメートル"
+        },
+        {
+          "surface": "wide",
+          "gloss": "幅が〜ある"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        },
+        {
+          "surface": "sign",
+          "gloss": "看板"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜でした"
+        },
+        {
+          "surface": "seventeen",
+          "gloss": "17"
+        },
+        {
+          "surface": "centimeters",
+          "gloss": "センチメートル"
+        },
+        {
+          "surface": "wide",
+          "gloss": "幅が〜ある"
+        },
+        {
+          "surface": "Check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "width",
+          "gloss": "幅"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "buy",
+          "gloss": "買う"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "frame",
+          "gloss": "額縁"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.usage.permission.example",
+      "en": "We got permission to let a balloon float over the valley.",
+      "ja": "風船を谷の上に漂わせる許可を得ました。",
+      "analysis": "permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "audio": {
+        "id": "L06-U02-line-5",
+        "rightsRef": "formant",
+        "sha256": "678bda84c45b5539c145a24b42075e60aeae943edaa046e5ce5381c8c92cf0a9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.usage.permission"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "got",
+          "gloss": "得た"
+        },
+        {
+          "surface": "permission",
+          "senseRef": "L06-U02.scene.permission"
+        },
+        {
+          "surface": "to",
+          "gloss": "許可の内容を示す"
+        },
+        {
+          "surface": "let",
+          "gloss": "〜させる"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "balloon",
+          "gloss": "風船"
+        },
+        {
+          "surface": "float",
+          "senseRef": "L06-U02.scene.float"
+        },
+        {
+          "surface": "over",
+          "gloss": "〜の上に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "valley",
+          "senseRef": "L06-U02.scene.valley"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.usage.mad.example",
+      "en": "I was mad about the delay, but I greatly enjoyed the impressive show.",
+      "ja": "遅れには腹を立てましたが、見事なショーを大いに楽しみました。",
+      "analysis": "mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "audio": {
+        "id": "L06-U02-line-6",
+        "rightsRef": "formant",
+        "sha256": "cefcba901c40a9bce17825c6ce4931f049002ad41c00df31c3d3e0eee52c9856",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.usage.mad"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "mad",
+          "senseRef": "L06-U02.scene.mad"
+        },
+        {
+          "surface": "about",
+          "gloss": "怒りの対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "greatly",
+          "senseRef": "L06-U02.scene.greatly"
+        },
+        {
+          "surface": "enjoyed",
+          "gloss": "楽しんだ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "impressive",
+          "senseRef": "L06-U02.scene.impressive"
+        },
+        {
+          "surface": "show",
+          "gloss": "ショー"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.usage.visible.example",
+      "en": "After the violent storm, only two electric lights were visible.",
+      "ja": "激しい嵐の後、見える電灯は二つだけでした。",
+      "analysis": "visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "audio": {
+        "id": "L06-U02-line-7",
+        "rightsRef": "formant",
+        "sha256": "7e3655cd4dc6a3d945bace3b4e167ba14bcd35e1ceee8bb82f3641fbfe7dd22a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.usage.visible"
+      ],
+      "tokens": [
+        {
+          "surface": "After",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "violent",
+          "senseRef": "L06-U02.scene.violent"
+        },
+        {
+          "surface": "storm",
+          "gloss": "嵐"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "electric",
+          "senseRef": "L06-U02.scene.electric"
+        },
+        {
+          "surface": "lights",
+          "gloss": "明かり"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "visible",
+          "senseRef": "L06-U02.scene.visible"
+        }
+      ]
+    },
+    {
+      "id": "L06-U02.usage.evolution.example",
+      "en": "The exhibit traces the evolution of public awareness of the slave trade.",
+      "ja": "展示は奴隷貿易に対する社会の認識の変遷をたどります。",
+      "analysis": "slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "audio": {
+        "id": "L06-U02-line-8",
+        "rightsRef": "formant",
+        "sha256": "10965d47b9509be2b1c73babff34d2dba140e0994888a621281a7a1fccb76159",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U02.usage.evolution"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "exhibit",
+          "gloss": "展示"
+        },
+        {
+          "surface": "traces",
+          "gloss": "たどる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "evolution",
+          "senseRef": "L06-U02.scene.evolution"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "public",
+          "gloss": "社会一般の"
+        },
+        {
+          "surface": "awareness",
+          "senseRef": "L06-U02.scene.awareness"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "slave",
+          "senseRef": "L06-U02.scene.slave"
+        },
+        {
+          "surface": "trade",
+          "gloss": "貿易"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U02-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I missed the room number. Did you say forty? この言葉だけを聞いて40号室へ案内してよいでしょうか。",
+      "answer": "まだ確定していません。もう一人の答えを待ちます。",
+      "reason": "did で始まる二文目は自分の候補を相手に確かめています。数字を拾えたのに間違えたら質問と返答を二行に分けます。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「聴解のボトルネック診断」の手掛かりを探します。",
+      "answer": "I missed ＋ 聞き逃した部分。Did you say A or B?　How many ＋ 複数名詞 ＋ 疑問文の続き？",
+      "reason": "口頭の説明で拾えなかった部分を伝えます。I missed の後ろに金額や名前などを置けば、相手はどこを繰り返せばよいか絞れます。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading",
+        "L06-U02-goal-listening",
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.scene.permission",
+        "L06-U02.scene.valley",
+        "L06-U02.scene.float",
+        "L06-U02.scene.mad",
+        "L06-U02.scene.greatly",
+        "L06-U02.scene.impressive",
+        "L06-U02.scene.visible",
+        "L06-U02.scene.electric",
+        "L06-U02.scene.violent",
+        "L06-U02.scene.evolution",
+        "L06-U02.scene.awareness",
+        "L06-U02.scene.slave",
+        "L06-U02.repair",
+        "L06-U02.usage.permission",
+        "L06-U02.usage.mad",
+        "L06-U02.usage.visible",
+        "L06-U02.usage.evolution",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。番号を聞き逃しました。14番ゲートと言いましたか、それとも40番ゲートですか。",
+      "answer": "I missed the number. Did you say gate fourteen or gate forty?",
+      "reason": "聞こえた gate を残し、二つの候補を同じ形で並べます。fourteen の最後の /n/ は舌先を上の歯の少し後ろに付け、鼻に音を通します。forty は母音で終わります。まだどちらとも決まっていません。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading",
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-completion",
+      "stage": "completion",
+      "prompt": "「何匹の犬がいたか」を聞き直します。How ___ dogs did you see? の空所は many と much のどちらですか。",
+      "answer": "many",
+      "reason": "dogs は一匹ずつ数えられる複数形です。何を数えるかが抜けたら how many dogs とまとめ直します。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading",
+        "L06-U02-goal-writing"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二つの候補を単位も含めて復唱します。自分で最後の音を聞き直すか、二つの数を単独で発音するか選びましょう。",
+      "answer": "Nineteen miles or ninety miles?",
+      "reason": "最初の nineteen には末尾の /n/ があり、後の ninety にはありません。直後が miles なので、強勢だけで順を決めないようにします。　音声を確認　I missed the distance. Was it nineteen miles or ninety miles?　距離を聞き逃しました。19マイルですか、90マイルですか。",
+      "objectiveRefs": [
+        "L06-U02-goal-listening",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ],
+      "sentenceRef": "L06-U02.listening.1"
+    },
+    {
+      "id": "L06-U02.usage.permission.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。風船を谷の上に漂わせる許可を得ました。",
+      "answer": "We got permission to let a balloon float over the valley.",
+      "reason": "permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.permission",
+        "L06-U02.scene.permission",
+        "L06-U02.scene.valley",
+        "L06-U02.scene.float"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.mad.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。遅れには腹を立てましたが、見事なショーを大いに楽しみました。",
+      "answer": "I was mad about the delay, but I greatly enjoyed the impressive show.",
+      "reason": "mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.mad",
+        "L06-U02.scene.mad",
+        "L06-U02.scene.greatly",
+        "L06-U02.scene.impressive"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.visible.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。激しい嵐の後、見える電灯は二つだけでした。",
+      "answer": "After the violent storm, only two electric lights were visible.",
+      "reason": "visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.visible",
+        "L06-U02.scene.visible",
+        "L06-U02.scene.electric",
+        "L06-U02.scene.violent"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.evolution.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。展示は奴隷貿易に対する社会の認識の変遷をたどります。",
+      "answer": "The exhibit traces the evolution of public awareness of the slave trade.",
+      "reason": "slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.evolution",
+        "L06-U02.scene.evolution",
+        "L06-U02.scene.awareness",
+        "L06-U02.scene.slave"
+      ]
+    },
+    {
+      "id": "L06-U02-processing",
+      "stage": "processing",
+      "prompt": "A note says, “Meet at desk seventeen. Bring seventy labels.” Kai wrote “seventeen labels” on a bag. The clerk checked the note and said, “The bag needs the larger number.” 袋の表示を直し、係と待ち合わせる窓口番号とともに英語で書きます。どの手掛かりで直しましたか。",
+      "answer": "Seventy labels. Meet at desk seventeen.　窓口は17番で、ラベルは大きい方の70枚です。",
+      "reason": "数だけでは二つとも案内にあります。desk と labels に対応させ、係の the larger number と照合します。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-audio-task-1",
+      "stage": "listening",
+      "prompt": "座席の列と番号を答えてください。聞き手の最初の思い込みはどの数字でしたか。",
+      "answer": "14列6番です。聞き手は40列だと思っていました。",
+      "reason": "thought は思い込みを示します。checked の後の最後の fourteen を聞き、先に聞いた seat six と組み直します。　音声を確認　The message said row fourteen, seat six. I thought it was row forty, so I checked. It was fourteen.　伝言では14列6番でした。40列だと思ったので確認しました。14列でした。",
+      "objectiveRefs": [
+        "L06-U02-goal-listening"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ],
+      "sentenceRef": "L06-U02.listening.2"
+    },
+    {
+      "id": "L06-U02-writing",
+      "stage": "writing",
+      "prompt": "会議の開始時刻は分かりましたが、部屋が19号室か90号室か聞き取れませんでした。聞き逃した部分を明示し、二つの候補で英語の確認メッセージを書きます。",
+      "answer": "I got the start time, but I missed the room number. Is it room nineteen or room ninety?",
+      "reason": "聞こえた情報は繰り返さなくて済むようにします。番号であることを room と一緒に示します。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-speaking",
+      "stage": "speaking",
+      "prompt": "照明係です。必要な電球の個数を聞き直します。相手が「14個、うち二つは予備」と答えたら、予備も含めて14個かと確認します。",
+      "answer": "I missed the number. How many bulbs do we need? So that's fourteen bulbs including the two extra ones, right?",
+      "reason": "最初の質問では候補を決めずに数を尋ねます。返答では予備の二個を加えるのか、総数に含むのかを確認します。",
+      "objectiveRefs": [
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。番号を聞き逃しました。14番ゲートと言いましたか、それとも40番ゲートですか。",
+      "answer": "I missed the number. Did you say gate fourteen or gate forty?",
+      "reason": "数字を単独で比べます。fourTEEN（14）は語末の /tin/、FORty（40）は初めの音節が目立ちやすく、末尾に /n/ がありません。大文字は練習で目立たせる位置です。",
+      "objectiveRefs": [
+        "L06-U02-goal-listening",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ],
+      "sentenceRef": "L06-U02.worked"
+    },
+    {
+      "id": "L06-U02-audio-task-2",
+      "stage": "revisit",
+      "prompt": "届いた数と注文数を、この順に英語で答えます。回数を示す言葉を個数に混ぜないでください。",
+      "answer": "Nineteen arrived. We ordered ninety cups.",
+      "reason": "ordered が注文数、arrived が届いた数につながります。twice は数を確かめた回数です。　音声を確認　We ordered ninety cups. Only nineteen arrived. I checked the count twice.　カップを90個注文しました。届いたのは19個だけでした。個数を二度確かめました。",
+      "objectiveRefs": [
+        "L06-U02-goal-listening",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ],
+      "sentenceRef": "L06-U02.listening.3"
+    },
+    {
+      "id": "L06-U02.usage.permission.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。谷を通る川を流れに乗って下る許可がありますか。",
+      "answer": "Do you have permission to float down the river through the valley?",
+      "reason": "最初の用例と比べましょう。We got permission to let a balloon float over the valley.　permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing"
+      ],
+      "targets": [
+        "L06-U02.usage.permission",
+        "L06-U02.scene.permission",
+        "L06-U02.scene.valley",
+        "L06-U02.scene.float"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.mad.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼女はスタッフに腹を立てていましたが、見事な仕事ぶりには大いに感心しました。",
+      "answer": "She was mad at the crew but greatly admired their impressive work.",
+      "reason": "最初の用例と比べましょう。I was mad about the delay, but I greatly enjoyed the impressive show.　mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing"
+      ],
+      "targets": [
+        "L06-U02.usage.mad",
+        "L06-U02.scene.mad",
+        "L06-U02.scene.greatly",
+        "L06-U02.scene.impressive"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.visible.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。激しい雨の中で電光表示は見えていましたか。",
+      "answer": "Were the electric signs visible during the violent rainstorm?",
+      "reason": "最初の用例と比べましょう。After the violent storm, only two electric lights were visible.　visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing"
+      ],
+      "targets": [
+        "L06-U02.usage.visible",
+        "L06-U02.scene.visible",
+        "L06-U02.scene.electric",
+        "L06-U02.scene.violent"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.evolution.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。どの記録から奴隷貿易に対する地元の認識の変遷が分かりますか。",
+      "answer": "Which records show the evolution of local awareness of the slave trade?",
+      "reason": "最初の用例と比べましょう。The exhibit traces the evolution of public awareness of the slave trade.　slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "objectiveRefs": [
+        "L06-U02-goal-writing"
+      ],
+      "targets": [
+        "L06-U02.usage.evolution",
+        "L06-U02.scene.evolution",
+        "L06-U02.scene.awareness",
+        "L06-U02.scene.slave"
+      ]
+    },
+    {
+      "id": "L06-U02-audio-task-3",
+      "stage": "transfer",
+      "prompt": "額を買う係です。新旧の寸法を英語でメモし、新しい方を確認する質問を口頭で伝えます。最後に一桁ずつ読み直してください。",
+      "answer": "Old sign, seventeen centimeters. New sign, seventy centimeters. Is the new sign seventy centimeters wide? Seven, zero?",
+      "reason": "先に新しい方が出ました。迷った数字があれば新旧を示す語まで戻り、単位を保持します。最後は七十を7と0に分けています。　音声を確認　The new sign is seventy centimeters wide. The old sign was seventeen centimeters wide. Check the width before you buy a frame.　新しい看板の幅は70センチです。古い看板は幅17センチでした。額を買う前に幅を確認してください。",
+      "objectiveRefs": [
+        "L06-U02-goal-listening",
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ],
+      "sentenceRef": "L06-U02.listening.4"
+    },
+    {
+      "id": "L06-U02-transfer",
+      "stage": "transfer",
+      "prompt": "作業台に伝言があります。Cut the blue cloth into seventeen pieces. Cut the white cloth into seventy pieces. The bag marked 70 is for the white cloth. 手元のメモには青70とあります。色別に枚数を英語で書き直し、袋の表示を根拠にどちらの色が70枚かを口頭で確認します。",
+      "answer": "Blue cloth, seventeen pieces. White cloth, seventy pieces. The bag says seventy. That's for the white cloth, right?",
+      "reason": "青の数字を取り違えたら、最初の二文とは独立に三文目から対応を確認できます。別の色や枚数を指示されても使える方法です。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading",
+        "L06-U02-goal-writing",
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.focus.miss",
+        "L06-U02.repair",
+        "L06-U02.sound.repair"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.permission.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。一人目「谷の上に風船を二個浮かべる許可があります」二人目「二個ですか、十二個ですか」",
+      "answer": "A: We have permission to float two balloons above the valley. B: Is that two or twelve?",
+      "reason": "最初の用例と比べましょう。We got permission to let a balloon float over the valley.　permission to は許可の内容を導きます。let の直後に物を置き、その次に float の原形を置くと、その物を漂わせる意味になります。float a balloon のように、float の直後に物を置くと「浮かべる」です。",
+      "objectiveRefs": [
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.permission",
+        "L06-U02.scene.permission",
+        "L06-U02.scene.valley",
+        "L06-U02.scene.float"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.mad.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。料金に腹を立てたのですか。私はすばらしい演奏を大いに楽しみました。",
+      "answer": "Were you mad about the price? I greatly enjoyed the impressive performance.",
+      "reason": "最初の用例と比べましょう。I was mad about the delay, but I greatly enjoyed the impressive show.　mad at 人 は人に怒る意味です。mad about は怒る意味にも夢中になる意味にもなり、ここでは遅れへの反応と後半の対比で判断できます。",
+      "objectiveRefs": [
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.mad",
+        "L06-U02.scene.mad",
+        "L06-U02.scene.greatly",
+        "L06-U02.scene.impressive"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.visible.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。強風の後で電線が見えるようになりました。何本見えますか。",
+      "answer": "The electric cables became visible after the violent winds. How many can you see?",
+      "reason": "最初の用例と比べましょう。After the violent storm, only two electric lights were visible.　visible は見ようとすれば見える状態です。誰かが実際に見たとまでは言っていません。violent はここでは天候の激しさを示します。",
+      "objectiveRefs": [
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.visible",
+        "L06-U02.scene.visible",
+        "L06-U02.scene.electric",
+        "L06-U02.scene.violent"
+      ]
+    },
+    {
+      "id": "L06-U02.usage.evolution.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。奴隷貿易への関心を高める運動がどう変わってきたかを説明してください。",
+      "answer": "Explain the evolution of the campaign to raise awareness of the slave trade.",
+      "reason": "最初の用例と比べましょう。The exhibit traces the evolution of public awareness of the slave trade.　slave trade は人を奴隷として売買した歴史を指す用語です。evolution はここでは時間をかけた変化であり、改善したという評価を含みません。",
+      "objectiveRefs": [
+        "L06-U02-goal-speaking"
+      ],
+      "targets": [
+        "L06-U02.usage.evolution",
+        "L06-U02.scene.evolution",
+        "L06-U02.scene.awareness",
+        "L06-U02.scene.slave"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U02.column.1",
+      "title": "十四の前半が強くなるとき",
+      "category": "英語のリズムと強勢移動",
+      "depth": "phenomenon",
+      "summaryQuestion": "fourteen の最初が強く聞こえたら、四十に訂正すべきか。",
+      "requiredUnitRefs": [
+        "L06-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U02-goal-reading",
+        "L06-U02-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "fourteen の最初が強く聞こえたら、四十に訂正すべきか。",
+          "answerRefs": [
+            "L06-U02.column.1.p2",
+            "L06-U02.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U02.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U02.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U02.column.1.p1",
+          "type": "connection",
+          "body": "乗船場の係が Fourteen.（十四です）と答えた後で、別の係が Fourteen boats.（十四隻です）と復唱しました。本編で比べた forty（四十）と同じように、二人目の four が目立ったとします。前の係の記録を直す前に、後ろに boats が付いたことで、境目にどんな強い音節が並ぶか考えましょう。"
+        },
+        {
+          "id": "L06-U02.column.1.p2",
+          "type": "mechanism",
+          "body": "fourteen の後半に主な強勢を置き、続く boats も目立たせると、強い音節が隣り合います。そこで、もともと弱い方の強勢を受けられる four に主な強さを移すと、二つの山の間に teen が入ります。これを強勢移動と呼びます。山が前に寄っても、後ろの音節には /n/ を含む形が残り得ます。数が変わったと考える前に、語の中の音の並びと、前後の語を含むリズムを分けて検査できます。"
+        },
+        {
+          "id": "L06-U02.column.1.p3",
+          "type": "evidence",
+          "body": "Mompeán は1999年から2009年の英国の放送ニュースから、対象とした発音の条件などを満たす1,263本を分析に使いました。十三から十九までの数が後ろの名詞を修飾して強勢移動が起こり得ると判定した96例のうち、85例で移動を報告しています。二人の判定者が耳で独立に調べ、食い違った場合は三人目の意見や音響分析も用いています。これは十三から十九までの数が現れる一部の環境での割合です。前を強く聞いたとき、答えが十四である確率を測った数値ではありません。"
+        },
+        {
+          "id": "L06-U02.column.1.p4",
+          "type": "alternative",
+          "body": "「次の語に強勢があれば、必ず前に移る」と決めれば済むでしょうか。96例のうち11例では移動が報告されませんでした。そもそも、この研究では、話し手が対比して訂正したために強さが変わった可能性のある例を候補から外しています。係が相手の「四十ですね」を受けて「十四です」と訂正した発話は、同じ語順でも別の力が働く可能性があります。ニュースでの割合を訂正の会話にそのまま移せません。"
+        },
+        {
+          "id": "L06-U02.column.1.p5",
+          "type": "limitations",
+          "body": "したがって、前半が強いというだけでは記録を四十に直せません。後ろの /n/ が周囲の音に紛れて分からなければ、One four or four zero?（一、四ですか。四、ゼロですか）と桁で確かめます。放送の発音の調査と、桁で尋ねるのが有効かを調べる実験は別です。後者はここでの聞き返しの工夫で、調査した人の成績ではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U02.column.1.c1",
+          "statement": "対象の英国放送1,263本から選ばれた名詞句の候補96例中85例で移動を報告。対比による移動の可能性のある例は抽出から除かれた。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bStressShift",
+              "locator": "序論の強勢移動とリズム、§2 の資料・判定法・§2.2 の名詞修飾例",
+              "relation": "強い音節の隣接を避けるという説明を試し、名詞句の小計を使って必ず移動するという予測を検討した。"
+            }
+          ],
+          "limitations": "放送用の特定の発音での集計。複合語は本文中で件数表記に揺れがあり合算せず、会話の聞き分けの正答率ともみなさない。",
+          "blockRef": "L06-U02.column.1.p3"
+        },
+        {
+          "id": "L06-U02.column.1.c2",
+          "statement": "十の倍数では初めの音節、句末の十三から十九では後ろの音節を強める対照練習が提示されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bTeens",
+              "locator": "Stress in Numbers、数の種類による強勢と句末の練習",
+              "relation": "単独での復唱と名詞を後ろに置く場合を比較する出発点とした。"
+            }
+          ],
+          "limitations": "単語の練習の目標であり、どの発話でも前半の強勢が同じ数を指すと保証する規則ではない。",
+          "blockRef": "L06-U02.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bStressShift",
+        "bTeens"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U02.column.2",
+      "title": "「何枚？」に同じ数を答えるとき",
+      "category": "会話の修復と情報要求",
+      "depth": "phenomenon",
+      "summaryQuestion": "聞き返された側は、同じ数字を繰り返すべきか、別の数字を補うべきか。",
+      "requiredUnitRefs": [
+        "L06-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U02-goal-reading",
+        "L06-U02-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "聞き返された側は、同じ数字を繰り返すべきか、別の数字を補うべきか。",
+          "answerRefs": [
+            "L06-U02.column.2.p2",
+            "L06-U02.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U02.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U02.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U02.column.2.p1",
+          "type": "connection",
+          "body": "印刷係から We need seventy copies.（七十部必要です）と聞いた人が How many?（何部ですか）と尋ねました。あなたが係なら、まず七十部と繰り返すでしょう。次に We need copies for each class.（各クラスに配る印刷物が必要です）の後で、同じ How many? を聞いたとします。今回はそもそも繰り返す数がありません。もう一つ、七十部という総数を確認した後、クラスごとの袋を指して How many? と言われたらどうでしょう。"
+        },
+        {
+          "id": "L06-U02.column.2.p2",
+          "type": "mechanism",
+          "body": "短い問いの後ろには、文脈から取り戻せる情報があります。一つ目では copies（印刷物）を補い、先ほど聞き逃した総数を求める読みができます。二つ目では総数か各組の数かが未指定です。三つ目では How many copies per class?（一クラス何部ですか）が有力です。話し手が数を知りたい点は共通でも、いままでの説明と同じ欄を埋め直すのか、別の欄を新たに埋めるのかで必要な答えが変わります。"
+        },
+        {
+          "id": "L06-U02.column.2.p3",
+          "type": "evidence",
+          "body": "バルーク校の発音教材は、同じ短い時の問いを、相手の言ったことを再確認する場合と、それを踏まえて先の情報を求める場合に分けています。前者には語尾の上昇、後者には普通の疑問詞の問いに見られる下降を結び付け、相手の返事も対照しています。その観点を数に移せば、最初の聞き返しで終わりを上げると、相手は数字をもう一度言うのが役に立つと考えられます。"
+        },
+        {
+          "id": "L06-U02.column.2.p4",
+          "type": "alternative",
+          "body": "それでも、上がった声は聞き逃しの証拠でしょうか。同じ資料が挙げている別の可能性は、聞こえていたのに信じられない場合です。ふだん七部しか印刷しない人が七十部と聞けば、意外に思って同じ問いを高く返せます。その人には七十とだけ復唱されるより、十組に七部ずつ配ると内訳を添えられた方が納得しやすいかもしれません。聞こえなかった人と驚いた人が、よく似た聞き返しを作れるわけです。"
+        },
+        {
+          "id": "L06-U02.column.2.p5",
+          "type": "limitations",
+          "body": "必要なのは、総数の再確認と一組当たりの新しい情報を区別することです。相手の目的が分からなければ Do you mean the total?（合計のことですか）と一度確かめられます。音調と返答の対応は対話例からの予想です。ここでは返答の成功率を比べていません。周囲が騒がしくて問いの末尾まで届かなかった場面にも、数字を含む範囲を明示する方法が残ります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U02.column.2.c1",
+          "statement": "疑問詞の問いでも繰り返しを求める場面には上昇があり、追加情報を求める場面と対照されている。音の聞き落としに加え、信じにくさも理由になり得る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bClarify",
+              "locator": "Requests for Clarification の冒頭、同じ時の問いに対する二つの答え、Practice 1",
+              "relation": "時刻の問いの区別を、印刷部数の総数、内訳、意外さという三つの情報状態に応用した。"
+            }
+          ],
+          "limitations": "数の聞き分け実験ではない。実際の意図を声の上がり下がりだけから確定できない。",
+          "blockRef": "L06-U02.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bClarify"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

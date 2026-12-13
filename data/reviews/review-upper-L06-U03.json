@@ -1,0 +1,66 @@
+{
+  "id": "review-upper-L06-U03",
+  "schemaVersion": 1,
+  "entityId": "L06-U03",
+  "contentHash": "70dfc90d23d522e0cf26355f073920e8ccc4baf43d3a96303a52965e9790d53a",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucPick",
+      "locator": "Collins COBUILD pick up の語義1と3",
+      "check": "持ち上げる用法の二語順、取りに行って引き取る用法を確認した。布を取る見本とフロントから封筒を受け取る作文で使い分けている。"
+    },
+    {
+      "sourceRef": "bParticleOrder",
+      "locator": "British Council の Separable、Non-separable",
+      "check": "分離可能な句動詞では、名詞と異なり人称代名詞を動詞と小辞の間に置く説明と一致する。対象が同じかは別途確認している。"
+    },
+    {
+      "sourceRef": "ucAssimilation",
+      "locator": "Baruch の Assimilation: When Two Sounds Combine、口蓋化の有声・無声の対比",
+      "check": "could、would 等の語末の /d/ と資料の /y/ が /dʒ/ に、/t/ との組は /tʃ/ になり得る。/y/ の表示を /j/ と読み替える旨を記しており、個々の音声への断定はない。"
+    },
+    {
+      "sourceRef": "ucLink",
+      "locator": "Baruch の Consonant to Vowel Linking、綴りと音の区別",
+      "check": "語末の子音から次語の語頭母音へつなぐ説明を確認した。pick up の /k/ の連結と子音二つの同化を別の現象として対比できる。"
+    },
+    {
+      "sourceRef": "ucSeg",
+      "locator": "Cutler・Norris 実験1と2の刺激、反応時間、語頭起算と語末子音起算の記述",
+      "check": "単音節の実在語の末尾に二子音が並ぶ設定と強・弱の操作を確認。語頭起算の平均は強強・強弱の順に実験1が1061・983ミリ秒、切り出した実験2が740・751ミリ秒で後者は有意差なし。境界を越える語の検出に負担が生じる説明を仮説に留めた。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の見出し語と順位・ファイル指紋",
+      "check": "pick 583、wealthy 2426から buyer 2438までの13見出しを全件照合した。pick up の意味の順位とは扱っていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "過去の問いにも you を依頼相手とし、on を上面に限るような語注があった。",
+      "resolution": "話し掛ける相手、表面の語注に更新された。硬貨とランプの台本で再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "同化前の /d/ が Could you 全体の語末であるように読めた。",
+      "resolution": "一語目の最後の /d/ と明確にした説明を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "形容詞 random の見本が at random の句だった。",
+      "resolution": "a random sample of three measurements に変更。標本の語注、例文分析と想起の正解も再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "pick up the cloth と pick them up を対比し、筆と硬貨では途中で指示対象や統語上の役割を変えた。補助例の a random sample、a burst of coal imports はそれぞれ選び方と短い急増を示す自然な連語となった。",
+  "translation": "カップと皿の扱い、ランプを戻してから番号を書く順序が訳でも明確。測定値三つと一つの標本を区別し、価格を押し下げた事実とモデルが説明に成功したことも取り違えていない。",
+  "scope": "句動詞と連結を通じ短い指示の対象と順序を確かめる範囲。音節の強さによる分割仮説は発展に限定しており、点数や音声処理速度を求めない。",
+  "audio": "14語のIPA・強勢、用例9件の台本と割当を照合。Could you と Did you で最初の語末の子音に注目し、実際に同化を聞けたことを要求していない。音源の試聴は含まない。",
+  "assessment": "貝殻の想起、食器の聞き分け、硬貨の過去の問い、ランプの復元、スカーフの訂正で手順を組み替えている。試験のカード、大小の袋、配達、二色のマイクから分離し、試験の選択や解答を示していない。"
+}

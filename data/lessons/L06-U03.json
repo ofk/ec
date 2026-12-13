@@ -1,0 +1,1738 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucPick",
+    "bParticleOrder",
+    "ucAssimilation",
+    "ucLink",
+    "ucSeg",
+    "ngsl"
+  ],
+  "introduction": "作業台には見本の布と紙が一枚ずつあります。続けて頼まれたことを聞き、手を動かす代わりに紙片を置いて再現してみてください。頼み方の初めが聞こえなかった人は二語の境目を、取る物が分からなかった人は短い代名詞を聞き直します。",
+  "summary": "動詞と up の間にあった音を、作業台のどの物に戻せましたか。もう一度聞く、対象を描いて読む、前の章で語順を確かめる、のうち一つを選びましょう。翌日は別の連続した指示を初めから聞いて、動かす物と順番を指さしてみます。",
+  "words": [
+    {
+      "id": "L06-U03.focus.pick",
+      "lemma": "pick",
+      "pos": "動詞",
+      "forms": [
+        "pick",
+        "picks",
+        "picked",
+        "picking"
+      ],
+      "ipa": "/pɪk/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U03-term-pick",
+        "rightsRef": "formant",
+        "sha256": "c5e64ed1a2053969e8bae310ea3653c5b695938a238df314af798fbbfed6e260",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "up と合わせて〜を手に取る",
+      "register": "人に物を手に取ってほしいとき pick up と言います。取りに行って受け取る場合にも使い、場所を from の後ろに添えられます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 583。語義別の順位ではありません。",
+      "pattern": "Could you pick up the cloth and lay it flat on the table?　布を手に取って、テーブルの上に平らに広げてもらえますか。",
+      "exampleRef": "L06-U03.worked"
+    },
+    {
+      "id": "L06-U03.scene.wealthy",
+      "lemma": "wealthy",
+      "pos": "形容詞",
+      "forms": [
+        "wealthy"
+      ],
+      "ipa": "/ˈwɛlθi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U03-term-wealthy",
+        "rightsRef": "formant",
+        "sha256": "004103880824cf389234e70b09ad0a26ecbc386c4cd37f0c4f2f68b4801e4c8a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "裕福な",
+      "register": "only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "selection": "NGSL 1.2 見出し順位 2426。語義別の順位ではありません。",
+      "pattern": "Do wealthy buyers receive special privileges?　裕福な買い手には特別な特典があるのですか。",
+      "exampleRef": "L06-U03.usage.wealthy.example"
+    },
+    {
+      "id": "L06-U03.scene.buyer",
+      "lemma": "buyer",
+      "pos": "名詞",
+      "forms": [
+        "buyer",
+        "buyers"
+      ],
+      "ipa": "/ˈbaɪɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U03-term-buyer",
+        "rightsRef": "formant",
+        "sha256": "f78db3355f701c7466054440f469386cd1d6a98ea1903aab1a9e71ad97d5517c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "買い手",
+      "register": "only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "selection": "NGSL 1.2 見出し順位 2438。語義別の順位ではありません。",
+      "pattern": "Do wealthy buyers receive special privileges?　裕福な買い手には特別な特典があるのですか。",
+      "exampleRef": "L06-U03.usage.wealthy.example"
+    },
+    {
+      "id": "L06-U03.scene.privilege",
+      "lemma": "privilege",
+      "pos": "名詞",
+      "forms": [
+        "privilege",
+        "privileges"
+      ],
+      "ipa": "/ˈprɪvəlɪdʒ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U03-term-privilege",
+        "rightsRef": "formant",
+        "sha256": "51c2cfeafbfc35f40f3bc09853def4b142bad3ada4ffab09168bf5e77ea0680d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "特典",
+      "register": "only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "selection": "NGSL 1.2 見出し順位 2437。語義別の順位ではありません。",
+      "pattern": "Do wealthy buyers receive special privileges?　裕福な買い手には特別な特典があるのですか。",
+      "exampleRef": "L06-U03.usage.wealthy.example"
+    },
+    {
+      "id": "L06-U03.scene.architecture",
+      "lemma": "architecture",
+      "pos": "名詞",
+      "forms": [
+        "architecture"
+      ],
+      "ipa": "/ˈɑrkətɛktʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U03-term-architecture",
+        "rightsRef": "formant",
+        "sha256": "34dff0b4a1e7a5bbfce7fd737bd0add4986bc5e0c0275f4d11861466946a448c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "建築",
+      "register": "architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "selection": "NGSL 1.2 見出し順位 2427。語義別の順位ではありません。",
+      "pattern": "Which illustration did the journal of modern architecture select?　近代建築の専門誌はどの挿絵を選びましたか。",
+      "exampleRef": "L06-U03.usage.architecture.example"
+    },
+    {
+      "id": "L06-U03.scene.illustration",
+      "lemma": "illustration",
+      "pos": "名詞",
+      "forms": [
+        "illustration",
+        "illustrations"
+      ],
+      "ipa": "/ˌɪləˈstreɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U03-term-illustration",
+        "rightsRef": "formant",
+        "sha256": "b41563fcaabf8560b7d869fbc41d28d066c3c9cd5e8b1c826c0be70f49803cc8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "挿絵",
+      "register": "architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "selection": "NGSL 1.2 見出し順位 2435。語義別の順位ではありません。",
+      "pattern": "Which illustration did the journal of modern architecture select?　近代建築の専門誌はどの挿絵を選びましたか。",
+      "exampleRef": "L06-U03.usage.architecture.example"
+    },
+    {
+      "id": "L06-U03.scene.journal",
+      "lemma": "journal",
+      "pos": "名詞",
+      "forms": [
+        "journal"
+      ],
+      "ipa": "/ˈdʒɝnəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U03-term-journal",
+        "rightsRef": "formant",
+        "sha256": "ca6e336af500e6ba7e763d950888f6d991860dade60d002b20ba89901a4eb2bd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "専門誌",
+      "register": "architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "selection": "NGSL 1.2 見出し順位 2429。語義別の順位ではありません。",
+      "pattern": "Which illustration did the journal of modern architecture select?　近代建築の専門誌はどの挿絵を選びましたか。",
+      "exampleRef": "L06-U03.usage.architecture.example"
+    },
+    {
+      "id": "L06-U03.scene.acceptable",
+      "lemma": "acceptable",
+      "pos": "形容詞",
+      "forms": [
+        "acceptable"
+      ],
+      "ipa": "/əkˈsɛptəbəl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U03-term-acceptable",
+        "rightsRef": "formant",
+        "sha256": "cc4b415346c4beed8bc751c0ae44c0d2bb467f1e50d4ff495fd7d876e6a7d93a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "許容できる",
+      "register": "a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "selection": "NGSL 1.2 見出し順位 2428。語義別の順位ではありません。",
+      "pattern": "Are all the measurements in this random sample acceptable?　この無作為標本に含まれる測定値はすべて許容範囲内ですか。",
+      "exampleRef": "L06-U03.usage.acceptable.example"
+    },
+    {
+      "id": "L06-U03.scene.measurement",
+      "lemma": "measurement",
+      "pos": "名詞",
+      "forms": [
+        "measurement",
+        "measurements"
+      ],
+      "ipa": "/ˈmɛʒɚmənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U03-term-measurement",
+        "rightsRef": "formant",
+        "sha256": "67dadb0a4e1a392d24c089300df0f512a25fda705dfe3ea0447c4cd7b2b8646b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "測定値",
+      "register": "a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "selection": "NGSL 1.2 見出し順位 2431。語義別の順位ではありません。",
+      "pattern": "Are all the measurements in this random sample acceptable?　この無作為標本に含まれる測定値はすべて許容範囲内ですか。",
+      "exampleRef": "L06-U03.usage.acceptable.example"
+    },
+    {
+      "id": "L06-U03.scene.random",
+      "lemma": "random",
+      "pos": "形容詞",
+      "forms": [
+        "random"
+      ],
+      "ipa": "/ˈrændəm/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U03-term-random",
+        "rightsRef": "formant",
+        "sha256": "32f4f484ff6ee719175675ac112b227bcc0140de3ed03a992a30e68d69b757f1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "無作為な",
+      "register": "a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "selection": "NGSL 1.2 見出し順位 2432。語義別の順位ではありません。",
+      "pattern": "Are all the measurements in this random sample acceptable?　この無作為標本に含まれる測定値はすべて許容範囲内ですか。",
+      "exampleRef": "L06-U03.usage.acceptable.example"
+    },
+    {
+      "id": "L06-U03.scene.coal",
+      "lemma": "coal",
+      "pos": "名詞",
+      "forms": [
+        "coal"
+      ],
+      "ipa": "/koʊl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U03-term-coal",
+        "rightsRef": "formant",
+        "sha256": "e44becf4e71fe714aaba66359ad4d5339473d3c18bedbbc541fe888553adf7c6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "石炭",
+      "register": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2430。語義別の順位ではありません。",
+      "pattern": "Did the report successfully explain why a burst of coal production depressed prices?　石炭生産の急増が価格を押し下げた理由を、報告書はうまく説明できましたか。",
+      "exampleRef": "L06-U03.usage.coal.example"
+    },
+    {
+      "id": "L06-U03.scene.depress",
+      "lemma": "depress",
+      "pos": "動詞",
+      "forms": [
+        "depress",
+        "depressed"
+      ],
+      "ipa": "/dɪˈprɛs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U03-term-depress",
+        "rightsRef": "formant",
+        "sha256": "0344e489a06328d44b011d5fb856c81e34ece1ba34e8f530a4594337c9079118",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "押し下げる",
+      "register": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2434。語義別の順位ではありません。",
+      "pattern": "Did the report successfully explain why a burst of coal production depressed prices?　石炭生産の急増が価格を押し下げた理由を、報告書はうまく説明できましたか。",
+      "exampleRef": "L06-U03.usage.coal.example"
+    },
+    {
+      "id": "L06-U03.scene.successfully",
+      "lemma": "successfully",
+      "pos": "副詞",
+      "forms": [
+        "successfully"
+      ],
+      "ipa": "/səkˈsɛsfəli/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U03-term-successfully",
+        "rightsRef": "formant",
+        "sha256": "8f2702db5034448bb76e41e7c6723c2eed486c0c1f4fca328c50a872a29b1d9f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "うまく",
+      "register": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2433。語義別の順位ではありません。",
+      "pattern": "Did the report successfully explain why a burst of coal production depressed prices?　石炭生産の急増が価格を押し下げた理由を、報告書はうまく説明できましたか。",
+      "exampleRef": "L06-U03.usage.coal.example"
+    },
+    {
+      "id": "L06-U03.scene.burst",
+      "lemma": "burst",
+      "pos": "名詞",
+      "forms": [
+        "burst"
+      ],
+      "ipa": "/bɝst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U03-term-burst",
+        "rightsRef": "formant",
+        "sha256": "5c2dc1860aa3a54c8edb3df5ce5ea7aca00ff96d5cc90137c1161726af559d4c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "急増",
+      "register": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2436。語義別の順位ではありません。",
+      "pattern": "Did the report successfully explain why a burst of coal production depressed prices?　石炭生産の急増が価格を押し下げた理由を、報告書はうまく説明できましたか。",
+      "exampleRef": "L06-U03.usage.coal.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U03.boundary",
+      "form": "pick ＋ it または them ＋ up、続けて and ＋ 次の動詞",
+      "meaning": "pick と up で一つの動作です。pick up the cloth と pick the cloth up の対象は同じ布です。短い代名詞なら pick it up と間に入り、and の後の動作でも同じ物を it で指し直せます。",
+      "conditions": "動詞だけで急いで手を動かさず、up と次の指示の境を探します。次に it が何かを前後の名詞で埋め、二番目の動詞には同じ対象と別の対象のどちらが付くかを確かめます。",
+      "contrast": "Pick it up and fold it.（それを手に取って折ってください）なら同じ物です。Pick it up and fold the paper.（それを手に取り、紙を折ってください）では紙が最初の it と同じかは、指している物を見て確認します。",
+      "exampleRef": "L06-U03.worked"
+    },
+    {
+      "id": "L06-U03.usage.wealthy",
+      "lexicalRefs": [
+        "L06-U03.scene.wealthy",
+        "L06-U03.scene.buyer",
+        "L06-U03.scene.privilege"
+      ],
+      "form": "Only wealthy buyers could afford that privilege.",
+      "meaning": "その特典にお金を出せたのは裕福な購入者だけでした。",
+      "conditions": "only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "contrast": "Do wealthy buyers receive special privileges?　裕福な買い手には特別な特典があるのですか。",
+      "exampleRef": "L06-U03.usage.wealthy.example"
+    },
+    {
+      "id": "L06-U03.usage.architecture",
+      "lexicalRefs": [
+        "L06-U03.scene.architecture",
+        "L06-U03.scene.illustration",
+        "L06-U03.scene.journal"
+      ],
+      "form": "The architecture journal needs an illustration of the bridge.",
+      "meaning": "建築専門誌には橋の挿絵が必要です。",
+      "conditions": "architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "contrast": "Which illustration did the journal of modern architecture select?　近代建築の専門誌はどの挿絵を選びましたか。",
+      "exampleRef": "L06-U03.usage.architecture.example"
+    },
+    {
+      "id": "L06-U03.usage.acceptable",
+      "lexicalRefs": [
+        "L06-U03.scene.acceptable",
+        "L06-U03.scene.measurement",
+        "L06-U03.scene.random"
+      ],
+      "form": "Select a random sample of three measurements and check whether they are acceptable.",
+      "meaning": "測定値を無作為に三つ選び、許容できるか確認してください。",
+      "conditions": "a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "contrast": "Are all the measurements in this random sample acceptable?　この無作為標本に含まれる測定値はすべて許容範囲内ですか。",
+      "exampleRef": "L06-U03.usage.acceptable.example"
+    },
+    {
+      "id": "L06-U03.usage.coal",
+      "lexicalRefs": [
+        "L06-U03.scene.coal",
+        "L06-U03.scene.depress",
+        "L06-U03.scene.successfully",
+        "L06-U03.scene.burst"
+      ],
+      "form": "The model successfully explained how a burst of coal imports depressed prices.",
+      "meaning": "そのモデルは石炭輸入の急増で価格が下がった仕組みをうまく説明しました。",
+      "conditions": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "contrast": "Did the report successfully explain why a burst of coal production depressed prices?　石炭生産の急増が価格を押し下げた理由を、報告書はうまく説明できましたか。",
+      "exampleRef": "L06-U03.usage.coal.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U03.sound.assimilation",
+      "rule": "Could you の一語目の最後の /d/ と次の /j/ が一緒になり、/dʒ/ に近く聞こえることがあります。隣り合う音が影響し合う同化の一例です。pick it up では /k/ や /t/ から次の母音へ、間を空けずにつなぐ連結にも注意します。",
+      "contrast": "まず Could you を依頼の合図として拾い、次に pick と up の間の母音を探します。一音ずつ読む場合もあります。必ず同化させたり、合成音に特定の音が必ず現れると考えたりする必要はありません。",
+      "exampleRef": "L06-U03.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U03.worked",
+      "en": "Could you pick up the cloth and lay it flat on the table?",
+      "ja": "布を手に取って、テーブルの上に平らに広げてもらえますか。",
+      "analysis": "Could you の二語を一まとまりで読みます。pick と up の境で /k/ が次の母音につながっても、何を取るかは the cloth です。lay の後の it も同じ布です。",
+      "audio": {
+        "id": "L06-U03-line-0",
+        "rightsRef": "formant",
+        "sha256": "fac4bf06a14193352769b3cd72cf8ad5650027fe5b9d958ab612b0c925fa6649",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.boundary"
+      ],
+      "tokens": [
+        {
+          "surface": "Could",
+          "gloss": "you と合わせて丁寧に頼む"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは、話し掛ける相手"
+        },
+        {
+          "surface": "pick",
+          "senseRef": "L06-U03.focus.pick"
+        },
+        {
+          "surface": "up",
+          "gloss": "pick と組んで手に取る"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "cloth",
+          "gloss": "布"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "lay",
+          "gloss": "置く"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "flat",
+          "gloss": "平らに"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜の表面に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.listening.1",
+      "en": "Here is a shell. Could you pick it up and look inside?",
+      "ja": "ここに貝殻があります。手に取って中を見てもらえますか。",
+      "analysis": "依頼の初めの音がつながっても二語です。pick と up の間に短く入る it を直前の shell に戻します。",
+      "audio": {
+        "id": "L06-U03-line-1",
+        "rightsRef": "formant",
+        "sha256": "1fb51b0e3e87bb7f0c5fe14d81adf538e661e9ce4dd1f38513e01f12926eb33b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.boundary"
+      ],
+      "tokens": [
+        {
+          "surface": "Here",
+          "gloss": "ここに"
+        },
+        {
+          "surface": "is",
+          "gloss": "ある"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "shell",
+          "gloss": "貝殻"
+        },
+        {
+          "surface": "Could",
+          "gloss": "you と合わせて丁寧に頼む"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは、話し掛ける相手"
+        },
+        {
+          "surface": "pick",
+          "gloss": "up と合わせて〜を手に取る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "up",
+          "gloss": "pick と組んで手に取る"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "look",
+          "gloss": "見る"
+        },
+        {
+          "surface": "inside",
+          "gloss": "中を"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.listening.2",
+      "en": "There are two cups by the sink. Would you pick them up and dry them? Leave the plates for me.",
+      "ja": "流しのそばにカップが二つあります。手に取って拭いてもらえますか。皿は私に任せてください。",
+      "analysis": "Would you の境目に注意します。二度の them は cups を指し、最後の文で plates が登場します。",
+      "audio": {
+        "id": "L06-U03-line-2",
+        "rightsRef": "formant",
+        "sha256": "a39522ae6917fd0ecba1aec0d2fe0e602594493c275448d646d970be1d4ead9b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.boundary"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "gloss": "are と組んで存在を示す"
+        },
+        {
+          "surface": "are",
+          "gloss": "複数の物がある"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "cups",
+          "gloss": "カップ、複数"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜のそばに"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "sink",
+          "gloss": "流し"
+        },
+        {
+          "surface": "Would",
+          "gloss": "you と組んで丁寧に頼む"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは、話し掛ける相手"
+        },
+        {
+          "surface": "pick",
+          "gloss": "up と合わせて〜を手に取る"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "up",
+          "gloss": "pick と組んで手に取る"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "dry",
+          "gloss": "拭いて乾かす"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "Leave",
+          "gloss": "任せる"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "plates",
+          "gloss": "皿、複数"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に任せて"
+        },
+        {
+          "surface": "me",
+          "gloss": "私"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.listening.3",
+      "en": "I dropped a coin near your foot. Did you pick it up or did it roll under the chair?",
+      "ja": "あなたの足元に硬貨を落としました。拾ってくれましたか、それともいすの下に転がっていきましたか。",
+      "analysis": "Did you の終わりも一つの音に近づくことがあります。最初の it は拾われる物、後の it は転がる物です。",
+      "audio": {
+        "id": "L06-U03-line-3",
+        "rightsRef": "formant",
+        "sha256": "3e77c26a709f760d28e0eb588686bb264ff39a0512fbee7fc3de4d32f41e9a6b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.boundary"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "dropped",
+          "gloss": "落とした"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "coin",
+          "gloss": "硬貨"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近くに"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "foot",
+          "gloss": "足"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは、話し掛ける相手"
+        },
+        {
+          "surface": "pick",
+          "gloss": "up と合わせて〜を手に取る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "up",
+          "gloss": "pick と組んで手に取る"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "roll",
+          "gloss": "転がる"
+        },
+        {
+          "surface": "under",
+          "gloss": "〜の下に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "chair",
+          "gloss": "いす"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.listening.4",
+      "en": "Could you pick up the lamp and check the number on the bottom? Put it back on the shelf before you write the number down.",
+      "ja": "ランプを手に取って底の番号を確かめてもらえますか。番号を書き留める前にランプを棚に戻してください。",
+      "analysis": "shelf に戻す it と down の直前にある number を区別します。before の後にある作業は最後です。",
+      "audio": {
+        "id": "L06-U03-line-4",
+        "rightsRef": "formant",
+        "sha256": "ee50b2a194501227d870deee683e5127c9263e2173adf9ee30d6a7dfeb997d9f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.boundary"
+      ],
+      "tokens": [
+        {
+          "surface": "Could",
+          "gloss": "you と合わせて丁寧に頼む"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは、話し掛ける相手"
+        },
+        {
+          "surface": "pick",
+          "gloss": "up と合わせて〜を手に取る"
+        },
+        {
+          "surface": "up",
+          "gloss": "pick と組んで手に取る"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "lamp",
+          "gloss": "ランプ"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "number",
+          "gloss": "番号"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜の表面に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "bottom",
+          "gloss": "底"
+        },
+        {
+          "surface": "Put",
+          "gloss": "置く"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "back",
+          "gloss": "元に戻して"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜の表面に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "shelf",
+          "gloss": "棚"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは、話し掛ける相手"
+        },
+        {
+          "surface": "write",
+          "gloss": "書く"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "number",
+          "gloss": "番号"
+        },
+        {
+          "surface": "down",
+          "gloss": "write と合わせて書き留める"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.usage.wealthy.example",
+      "en": "Only wealthy buyers could afford that privilege.",
+      "ja": "その特典にお金を出せたのは裕福な購入者だけでした。",
+      "analysis": "only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "audio": {
+        "id": "L06-U03-line-5",
+        "rightsRef": "formant",
+        "sha256": "9c7132d243e0f4683fd144999e31daa8ce2f46613e4f3c7a23e89892b5e494fa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.usage.wealthy"
+      ],
+      "tokens": [
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "wealthy",
+          "senseRef": "L06-U03.scene.wealthy"
+        },
+        {
+          "surface": "buyers",
+          "senseRef": "L06-U03.scene.buyer"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できた"
+        },
+        {
+          "surface": "afford",
+          "gloss": "お金を出す余裕がある"
+        },
+        {
+          "surface": "that",
+          "gloss": "あの、その。"
+        },
+        {
+          "surface": "privilege",
+          "senseRef": "L06-U03.scene.privilege"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.usage.architecture.example",
+      "en": "The architecture journal needs an illustration of the bridge.",
+      "ja": "建築専門誌には橋の挿絵が必要です。",
+      "analysis": "architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "audio": {
+        "id": "L06-U03-line-6",
+        "rightsRef": "formant",
+        "sha256": "665a3db186fba13e1709dd71709effdf68ccd59c726c547f4ea0598659e66d50",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.usage.architecture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "architecture",
+          "senseRef": "L06-U03.scene.architecture"
+        },
+        {
+          "surface": "journal",
+          "senseRef": "L06-U03.scene.journal"
+        },
+        {
+          "surface": "needs",
+          "gloss": "必要としている"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "illustration",
+          "senseRef": "L06-U03.scene.illustration"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bridge",
+          "gloss": "橋"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.usage.acceptable.example",
+      "en": "Select a random sample of three measurements and check whether they are acceptable.",
+      "ja": "測定値を無作為に三つ選び、許容できるか確認してください。",
+      "analysis": "a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "audio": {
+        "id": "L06-U03-line-7",
+        "rightsRef": "formant",
+        "sha256": "b3a53e7f09cf7324ee0de37cdcd3b0ebed203b16ccf7044da029cdd22533cfc4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.usage.acceptable"
+      ],
+      "tokens": [
+        {
+          "surface": "Select",
+          "gloss": "選ぶ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "random",
+          "senseRef": "L06-U03.scene.random"
+        },
+        {
+          "surface": "sample",
+          "gloss": "標本"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "measurements",
+          "senseRef": "L06-U03.scene.measurement"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "they",
+          "gloss": "選んだ測定値"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "acceptable",
+          "senseRef": "L06-U03.scene.acceptable"
+        }
+      ]
+    },
+    {
+      "id": "L06-U03.usage.coal.example",
+      "en": "The model successfully explained how a burst of coal imports depressed prices.",
+      "ja": "そのモデルは石炭輸入の急増で価格が下がった仕組みをうまく説明しました。",
+      "analysis": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "audio": {
+        "id": "L06-U03-line-8",
+        "rightsRef": "formant",
+        "sha256": "93a1e458551a5a57d4113af33ecde6850b8a6e632ae5ab7460917526c70dd55c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U03.usage.coal"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "model",
+          "gloss": "モデル"
+        },
+        {
+          "surface": "successfully",
+          "senseRef": "L06-U03.scene.successfully"
+        },
+        {
+          "surface": "explained",
+          "gloss": "説明した"
+        },
+        {
+          "surface": "how",
+          "gloss": "どのように"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "burst",
+          "senseRef": "L06-U03.scene.burst"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "coal",
+          "senseRef": "L06-U03.scene.coal"
+        },
+        {
+          "surface": "imports",
+          "gloss": "輸入"
+        },
+        {
+          "surface": "depressed",
+          "senseRef": "L06-U03.scene.depress"
+        },
+        {
+          "surface": "prices",
+          "gloss": "価格"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U03-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The lid is on the floor. Pick it up and cover the bowl. 手に取る物と覆う物は同じですか。",
+      "answer": "違います。ふたを手に取り、器にかぶせます。",
+      "reason": "it を the lid に戻せます。cover の後には別の名詞 the bowl が来ています。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「連続音声・精聴・多聴」の手掛かりを探します。",
+      "answer": "pick ＋ it または them ＋ up、続けて and ＋ 次の動詞",
+      "reason": "人に物を手に取ってほしいとき pick up と言います。取りに行って受け取る場合にも使い、場所を from の後ろに添えられます。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading",
+        "L06-U03-goal-listening",
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.scene.wealthy",
+        "L06-U03.scene.buyer",
+        "L06-U03.scene.privilege",
+        "L06-U03.scene.architecture",
+        "L06-U03.scene.illustration",
+        "L06-U03.scene.journal",
+        "L06-U03.scene.acceptable",
+        "L06-U03.scene.measurement",
+        "L06-U03.scene.random",
+        "L06-U03.scene.coal",
+        "L06-U03.scene.depress",
+        "L06-U03.scene.successfully",
+        "L06-U03.scene.burst",
+        "L06-U03.boundary",
+        "L06-U03.usage.wealthy",
+        "L06-U03.usage.architecture",
+        "L06-U03.usage.acceptable",
+        "L06-U03.usage.coal",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。布を手に取って、テーブルの上に平らに広げてもらえますか。",
+      "answer": "Could you pick up the cloth and lay it flat on the table?",
+      "reason": "Could you の二語を一まとまりで読みます。pick と up の境で /k/ が次の母音につながっても、何を取るかは the cloth です。lay の後の it も同じ布です。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading",
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03-completion",
+      "stage": "completion",
+      "prompt": "二枚のタオルを指して「それらを手に取ってください」と言います。Pick ___ up. の空所は it と them のどちらですか。",
+      "answer": "them",
+      "reason": "二枚を指す複数の代名詞を pick と up の間に入れます。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading",
+        "L06-U03-goal-writing"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "依頼の二語から up までを復唱し、何を取るか答えてください。",
+      "answer": "Could you pick it up? 貝殻です。",
+      "reason": "依頼の初めの音がつながっても二語です。pick と up の間に短く入る it を直前の shell に戻します。　音声を確認　Here is a shell. Could you pick it up and look inside?　ここに貝殻があります。手に取って中を見てもらえますか。",
+      "objectiveRefs": [
+        "L06-U03-goal-listening",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ],
+      "sentenceRef": "L06-U03.listening.1"
+    },
+    {
+      "id": "L06-U03.usage.wealthy.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その特典にお金を出せたのは裕福な購入者だけでした。",
+      "answer": "Only wealthy buyers could afford that privilege.",
+      "reason": "only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.wealthy",
+        "L06-U03.scene.wealthy",
+        "L06-U03.scene.buyer",
+        "L06-U03.scene.privilege"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.architecture.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。建築専門誌には橋の挿絵が必要です。",
+      "answer": "The architecture journal needs an illustration of the bridge.",
+      "reason": "architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.architecture",
+        "L06-U03.scene.architecture",
+        "L06-U03.scene.illustration",
+        "L06-U03.scene.journal"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.acceptable.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。測定値を無作為に三つ選び、許容できるか確認してください。",
+      "answer": "Select a random sample of three measurements and check whether they are acceptable.",
+      "reason": "a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.acceptable",
+        "L06-U03.scene.acceptable",
+        "L06-U03.scene.measurement",
+        "L06-U03.scene.random"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.coal.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。そのモデルは石炭輸入の急増で価格が下がった仕組みをうまく説明しました。",
+      "answer": "The model successfully explained how a burst of coal imports depressed prices.",
+      "reason": "a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.coal",
+        "L06-U03.scene.coal",
+        "L06-U03.scene.depress",
+        "L06-U03.scene.successfully",
+        "L06-U03.scene.burst"
+      ]
+    },
+    {
+      "id": "L06-U03-processing",
+      "stage": "processing",
+      "prompt": "Two brushes are on the desk. The larger one is clean. The smaller one still has paint on it. Could you pick the clean one up and put it in the case? Leave the other one out until I wash it. どちらをしまいますか。依頼の中の clean one と other one、最後の it が何を指すかを根拠に、もう一方の扱いも説明しましょう。",
+      "answer": "大きい筆を手に取ってケースに入れます。小さい筆は話し手が洗うまで出したままです。",
+      "reason": "clean one が大きい筆で、other one は小さい筆です。最後の it は小さい筆に替わります。途中の put it の it と同じ物のままではありません。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03-audio-task-1",
+      "stage": "listening",
+      "prompt": "何をいくつ、どうしますか。話し手に任せる物は何ですか。",
+      "answer": "カップを二つ手に取って拭きます。皿は話し手に任せます。",
+      "reason": "Would you の境目に注意します。二度の them は cups を指し、最後の文で plates が登場します。　音声を確認　There are two cups by the sink. Would you pick them up and dry them? Leave the plates for me.　流しのそばにカップが二つあります。手に取って拭いてもらえますか。皿は私に任せてください。",
+      "objectiveRefs": [
+        "L06-U03-goal-listening"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ],
+      "sentenceRef": "L06-U03.listening.2"
+    },
+    {
+      "id": "L06-U03-writing",
+      "stage": "writing",
+      "prompt": "ホテルで、フロントから封筒を受け取り、中にある写真二枚を取り出して部屋の机に置いてもらいます。取り出した二枚を代名詞で指し、二つの作業に区切って英語で依頼してください。",
+      "answer": "Please pick up the envelope from the front desk. Take the two photos out and put them on the desk in the room.",
+      "reason": "一つ目は受け取り、次の文では取り出した写真二枚を them で受け、置く場所を示します。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary"
+      ]
+    },
+    {
+      "id": "L06-U03-speaking",
+      "stage": "speaking",
+      "prompt": "絵の授業で、鉛筆を手に取って名前を書き、鉛筆を元の場所へ戻すよう英語で頼みます。「名前を書く紙も戻すのですか」と問われたら、鉛筆だけだと補ってください。",
+      "answer": "Could you pick up the pencil, write your name and put it back? Just the pencil. Keep the paper.",
+      "reason": "依頼の最初の二語をつなぎ、戻す物を代名詞で受けます。聞き返されたら名詞で言い直します。",
+      "objectiveRefs": [
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。布を手に取って、テーブルの上に平らに広げてもらえますか。",
+      "answer": "Could you pick up the cloth and lay it flat on the table?",
+      "reason": "Could you の一語目の最後の /d/ と次の /j/ が一緒になり、/dʒ/ に近く聞こえることがあります。隣り合う音が影響し合う同化の一例です。pick it up では /k/ や /t/ から次の母音へ、間を空けずにつなぐ連結にも注意します。",
+      "objectiveRefs": [
+        "L06-U03-goal-listening",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ],
+      "sentenceRef": "L06-U03.worked"
+    },
+    {
+      "id": "L06-U03-audio-task-2",
+      "stage": "revisit",
+      "prompt": "依頼ではなく、すでに起きたかを尋ねている動作は何ですか。もう一つの可能性は何ですか。",
+      "answer": "相手が硬貨を拾ったかどうかです。拾わずにいすの下に転がった可能性もあります。",
+      "reason": "Did you の終わりも一つの音に近づくことがあります。最初の it は拾われる物、後の it は転がる物です。　音声を確認　I dropped a coin near your foot. Did you pick it up or did it roll under the chair?　あなたの足元に硬貨を落としました。拾ってくれましたか、それともいすの下に転がっていきましたか。",
+      "objectiveRefs": [
+        "L06-U03-goal-listening",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ],
+      "sentenceRef": "L06-U03.listening.3"
+    },
+    {
+      "id": "L06-U03.usage.wealthy.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。裕福な買い手には特別な特典があるのですか。",
+      "answer": "Do wealthy buyers receive special privileges?",
+      "reason": "最初の用例と比べましょう。Only wealthy buyers could afford that privilege.　only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing"
+      ],
+      "targets": [
+        "L06-U03.usage.wealthy",
+        "L06-U03.scene.wealthy",
+        "L06-U03.scene.buyer",
+        "L06-U03.scene.privilege"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.architecture.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。近代建築の専門誌はどの挿絵を選びましたか。",
+      "answer": "Which illustration did the journal of modern architecture select?",
+      "reason": "最初の用例と比べましょう。The architecture journal needs an illustration of the bridge.　architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing"
+      ],
+      "targets": [
+        "L06-U03.usage.architecture",
+        "L06-U03.scene.architecture",
+        "L06-U03.scene.illustration",
+        "L06-U03.scene.journal"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.acceptable.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この無作為標本に含まれる測定値はすべて許容範囲内ですか。",
+      "answer": "Are all the measurements in this random sample acceptable?",
+      "reason": "最初の用例と比べましょう。Select a random sample of three measurements and check whether they are acceptable.　a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing"
+      ],
+      "targets": [
+        "L06-U03.usage.acceptable",
+        "L06-U03.scene.acceptable",
+        "L06-U03.scene.measurement",
+        "L06-U03.scene.random"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.coal.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。石炭生産の急増が価格を押し下げた理由を、報告書はうまく説明できましたか。",
+      "answer": "Did the report successfully explain why a burst of coal production depressed prices?",
+      "reason": "最初の用例と比べましょう。The model successfully explained how a burst of coal imports depressed prices.　a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "objectiveRefs": [
+        "L06-U03-goal-writing"
+      ],
+      "targets": [
+        "L06-U03.usage.coal",
+        "L06-U03.scene.coal",
+        "L06-U03.scene.depress",
+        "L06-U03.scene.successfully",
+        "L06-U03.scene.burst"
+      ]
+    },
+    {
+      "id": "L06-U03-audio-task-3",
+      "stage": "transfer",
+      "prompt": "返す物と書くものを英語でメモし、確認から記録までの順番を口頭で伝えてください。",
+      "answer": "The lamp goes back on the shelf. I'll pick it up, check the number, put the lamp back and then write down the number.",
+      "reason": "shelf に戻す it と down の直前にある number を区別します。before の後にある作業は最後です。　音声を確認　Could you pick up the lamp and check the number on the bottom? Put it back on the shelf before you write the number down.　ランプを手に取って底の番号を確かめてもらえますか。番号を書き留める前にランプを棚に戻してください。",
+      "objectiveRefs": [
+        "L06-U03-goal-listening",
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ],
+      "sentenceRef": "L06-U03.listening.4"
+    },
+    {
+      "id": "L06-U03-transfer",
+      "stage": "transfer",
+      "prompt": "落とし物係へのメモです。There are two scarves on the bench. Pick them up, check the names and hang the dry one by the door. Put the wet one in the tray. ベンチから持ってくる数と最初の確認事項を英語で書き、受け取った人に二枚の行き先を口頭で伝えます。「両方とも扉のそばですか」と聞かれたら訂正してください。",
+      "answer": "Pick up both scarves and check the names. Hang the dry one by the door. The wet one goes in the tray. No, only the dry one goes by the door.",
+      "reason": "最初の them を二枚に戻してから、二つの one を乾き具合で分けます。聞き手が両方とまとめた所を訂正します。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading",
+        "L06-U03-goal-writing",
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.focus.pick",
+        "L06-U03.boundary",
+        "L06-U03.sound.assimilation"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.wealthy.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。なぜこの特典を裕福な購入者に限らず全購入者が利用できるのか説明してください。",
+      "answer": "Explain why this privilege is available to every buyer, not just the wealthy ones.",
+      "reason": "最初の用例と比べましょう。Only wealthy buyers could afford that privilege.　only の位置で対象が限られます。could afford は払える余裕があったことで、実際に買ったかは別です。",
+      "objectiveRefs": [
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.wealthy",
+        "L06-U03.scene.wealthy",
+        "L06-U03.scene.buyer",
+        "L06-U03.scene.privilege"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.architecture.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。建築専門誌に挿絵を送り、大きさを問い合わせてください。",
+      "answer": "Send the illustration to the architecture journal and ask about the size.",
+      "reason": "最初の用例と比べましょう。The architecture journal needs an illustration of the bridge.　architecture journal は建築を扱う専門誌、an illustration of は何を描いた図かを示すまとまりです。",
+      "objectiveRefs": [
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.architecture",
+        "L06-U03.scene.architecture",
+        "L06-U03.scene.illustration",
+        "L06-U03.scene.journal"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.acceptable.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。測定値から無作為に標本を取り、許容できる最大値に印を付けてください。",
+      "answer": "Take a random sample of measurements and mark the highest acceptable value.",
+      "reason": "最初の用例と比べましょう。Select a random sample of three measurements and check whether they are acceptable.　a random sample は無作為に選んだ標本です。三つなのは標本に含まれる測定値です。選ばれたものが合格かは別の基準で判定します。",
+      "objectiveRefs": [
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.acceptable",
+        "L06-U03.scene.acceptable",
+        "L06-U03.scene.measurement",
+        "L06-U03.scene.random"
+      ]
+    },
+    {
+      "id": "L06-U03.usage.coal.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。石炭輸出の急増はうまく予測できました。それは現地価格を押し下げましたか。",
+      "answer": "We successfully predicted a burst of coal exports. Did it depress local prices?",
+      "reason": "最初の用例と比べましょう。The model successfully explained how a burst of coal imports depressed prices.　a burst of は短い間の急な増加を表します。successfully はここでは説明がうまくいったことで、価格の下落を歓迎する評価ではありません。",
+      "objectiveRefs": [
+        "L06-U03-goal-speaking"
+      ],
+      "targets": [
+        "L06-U03.usage.coal",
+        "L06-U03.scene.coal",
+        "L06-U03.scene.depress",
+        "L06-U03.scene.successfully",
+        "L06-U03.scene.burst"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U03.column.1",
+      "title": "消えた you を探す",
+      "category": "英語音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "Could you が一続きに聞こえたら、二つの子音の片方が消えたと考えてよいか。",
+      "requiredUnitRefs": [
+        "L06-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U03-goal-reading",
+        "L06-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "Could you が一続きに聞こえたら、二つの子音の片方が消えたと考えてよいか。",
+          "answerRefs": [
+            "L06-U03.column.1.p2",
+            "L06-U03.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U03.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U03.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U03.column.1.p1",
+          "type": "connection",
+          "body": "布を手に取る依頼を、Could you pick it up?（手に取ってもらえますか）と声に出します。二語目を「ユー」とはっきり言った場合と、最初の二語を滑らかにつないだ場合とを比べてください。後者で「ジュ」に近い響きがしたなら、you の最初の子音が抜けたのでしょうか。それとも、could の終わりが次の音の影響を受けて、両方を別々には聞き取りにくくなったのでしょうか。"
+        },
+        {
+          "id": "L06-U03.column.1.p2",
+          "type": "mechanism",
+          "body": "本編のもう一か所、pick up のつながりも振り返ります。pick の最後の /k/ から up の母音へ移れば、二つの語の境が聞こえにくくても、/k/ の響きは探せます。Could you では子音の後に別の子音が来ます。you の出だしを国際音声記号では /j/ と書きます。この音と直前の /d/ がまとまって、job（仕事）の初めのような /dʒ/ に近づくことがあります。二語を区切らず読むことと、その境目の子音の性質が変わることとを分けて考えます。"
+        },
+        {
+          "id": "L06-U03.column.1.p3",
+          "type": "evidence",
+          "body": "バルーク校の同化の解説には、/d/ で終わる語に you が続く場合のほかに、声を伴わない /t/ が同じ環境に置かれる場合が出ています。同資料の you の初めを示す /y/ は、ここでは /j/ と表しました。この対応を自分で試せるよう、We need you.（あなたが必要です）と We'll meet you.（あなたに会いに行きます）を並べます。一つ目で /dʒ/ に近づくとすれば、二つ目では chair（いす）の初めに似た /tʃ/ が候補です。"
+        },
+        {
+          "id": "L06-U03.column.1.p4",
+          "type": "alternative",
+          "body": "「後ろの /j/ をただ取り去る」という説明なら、残るはずなのは前の語の /d/ か /t/ です。それだけでは、どちらにも共通して加わる、こすれるような響きを説明できません。「you がいつでもジュになる」という考えでは、今度は meet の後に /tʃ/ が来る場合を取りこぼします。Could we（私たちで〜できますか）と言い替え、前の語を残したまま次の音を替えると、/d/ と /j/ の組そのものがなくなります。"
+        },
+        {
+          "id": "L06-U03.column.1.p5",
+          "type": "limitations",
+          "body": "この比較は、実際にそういう響きがしたときに、元の二語を推測する手掛かりです。ためらって途中で止まった場合、相手を強く指して you を言い直した場合まで、同じつながりを予想する必要はありません。自分の発音で /d/ と /j/ を分けて言えた人も、別の人の声で /dʒ/ に近い音を聞いたときは、依頼の形と後ろの動詞に戻って you が入る場所を探してください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U03.column.1.c1",
+          "statement": "語末の /d/ と /t/ は、you の初めの子音と連続すると、それぞれ /dʒ/、/tʃ/ のようにまとまる場合がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucAssimilation",
+              "locator": "Assimilation: When Two Sounds Combine の有声音と無声音での口蓋化の例",
+              "relation": "前の子音だけを替える対比を作り、後ろの子音を単に消す予測と比べた。"
+            }
+          ],
+          "limitations": "出現頻度の測定や各音源の発音の断定には使えない。",
+          "blockRef": "L06-U03.column.1.p3"
+        },
+        {
+          "id": "L06-U03.column.1.c2",
+          "statement": "次の語が母音で始まるとき、前の語の末尾の子音をその母音につなげられる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucLink",
+              "locator": "Consonant to Vowel Linking の語末子音・語頭母音の説明",
+              "relation": "子音が二つ続く環境と違い、pick up では /k/ の後ろは母音であることを確認した。"
+            }
+          ],
+          "limitations": "一続きに聞こえることだけで子音が同化したと判定できない。",
+          "blockRef": "L06-U03.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucAssimilation",
+        "ucLink"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U03.column.2",
+      "title": "次の母音を聞くと、前の語に気づくのが遅れるか",
+      "category": "心理言語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "語の終わりまで聞き取れるはずなのに、続く音によってその語を見つける速さが変わるのはなぜか。",
+      "requiredUnitRefs": [
+        "L06-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U03-goal-reading",
+        "L06-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "語の終わりまで聞き取れるはずなのに、続く音によってその語を見つける速さが変わるのはなぜか。",
+          "answerRefs": [
+            "L06-U03.column.2.p2",
+            "L06-U03.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U03.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U03.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U03.column.2.p1",
+          "type": "connection",
+          "body": "pick it up と一息に言われ、途中から何の単語か分からなくなったとします。紙なら空白を見て pick を探せます。声の中で単語の先頭を探すなら、どのあたりから探し始めるとよいでしょう。逆に、語の途中に次の語の始まりらしい音の並びが聞こえたら、そこまでに出た語をひとまとめにするのが遅れないでしょうか。"
+        },
+        {
+          "id": "L06-U03.column.2.p2",
+          "type": "mechanism",
+          "body": "カトラーとノリスが検討した考え方は、英語では強い音節を新しい語の始まりの候補にするというものです。この研究で強いかどうかの区別は音量だけで決まりません。弱まっていない母音を含む音節と、曖昧母音のように弱まった母音を含む音節を分けます。二音節の音列を作り、最初から二音節目の初めの子音までを拾うと、知っている単語になるようにします。二つ目も強ければ、そこで区切りたくなり、境界の向こうへ行った子音を取り戻す手間が生じるという予測です。"
+        },
+        {
+          "id": "L06-U03.column.2.p3",
+          "type": "evidence",
+          "body": "実験一では、意味を持たない音列の初めに実在語を見つけたらボタンを押し、見つけた語を言います。目標は mint（ミント）など、一音節で最後に子音が二つ続く語です。語頭から反応までの平均は、強い音節が二つ続く条件で千六十一ミリ秒、次が弱い音節の条件で九百八十三ミリ秒でした。最初の音節は両方とも強く、続く音節が強い方で反応が遅れています。"
+        },
+        {
+          "id": "L06-U03.column.2.p4",
+          "type": "alternative",
+          "body": "「初めの部分も、片方の録音の方がたまたま聞き取りにくかっただけ」という説明もあり得ます。そこで同じ録音から、目標語の後ろに付けた部分を切り取ったのが実験二です。初めの部分だけで遅れが生じるなら、切った後も元の二条件の差が残りそうです。ところが語頭からの平均は元が強・強のものが七百四十ミリ秒、元が強・弱のものが七百五十一ミリ秒でした。研究ではここに統計的に有意な差を認めませんでした。"
+        },
+        {
+          "id": "L06-U03.column.2.p5",
+          "type": "limitations",
+          "body": "切り取った部分を含めて聞くときの区切り方が関わるという予測には合います。ただし、差を確かめられなかったことから二つの録音の冒頭が完全に同じ音だったとまでは言えません。実験の目標語と違い、pick の語末の子音は一つで、実際の依頼には相手や道具の情報もあります。先ほどの時間差を依頼の聞き取りに移さず、聞き慣れない語の直前で、次の音節に渡した子音を前の語に戻せないか試すのが一案です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U03.column.2.c1",
+          "statement": "実験1では二音節目が強い条件で実在語への反応が遅れ、末尾を切り取った実験2では元の条件間の差は統計的に有意ではなかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucSeg",
+              "locator": "Cutler と Norris、実験1と2の方法・結果・考察、図1と2の近くにある語頭起算の平均",
+              "relation": "語末子音起算の数値と区別し、どちらも語頭からの反応時間で比較した。"
+            }
+          ],
+          "limitations": "刺激は人工的な音列で、日常の依頼や英語学習者の処理時間を測ったものではない。",
+          "blockRef": "L06-U03.column.2.p3"
+        },
+        {
+          "id": "L06-U03.column.2.c2",
+          "statement": "強い音節の開始を境に音列を区切ると、その境をまたぐ語の検出に再結合の負担が生じるという説明が提案された。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "ucSeg",
+              "locator": "論文冒頭の強い音節と弱い音節の定義、実験1の予測と考察",
+              "relation": "反応の遅れを予測する一案として、最初から音が不明瞭だったという別案と比較した。"
+            }
+          ],
+          "limitations": "二つの実験だけで、話し言葉の分割に使える手掛かりをすべて特定することはできない。",
+          "blockRef": "L06-U03.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucSeg"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

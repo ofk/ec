@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L06-U01.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U01.column.2",
+  "contentHash": "e3f07bee2aea05224bd446e18fdc7ac0b2710f901aef8c139dc4acbdf76ee35c",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aScanStudy",
+      "locator": "White ほか、大学公開原稿 Abstract、Method の Participants・Materials & Design・Procedure、Results の初読・総時間",
+      "check": "要旨15行の指紋を再現。母語話者24人、各課題の衣服関連10文とそれ以外54文、後者で頻度と綴りの親密性を操作した点を照合。目標語の総時間での頻度差は内容理解69ミリ秒、話題探索40ミリ秒。初読との対照を支持する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "眠れなかった原因を扇風機とだけ言うと騒音への苦情なのか不明だった。",
+      "resolution": "音が原因だと明記し、一人の客や発生源を示す語注も確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "不要なカードを処分するときに他のカードを見せる必然性が示されなかった。",
+      "resolution": "二つのランプをカウンター上の位置で区別し、取り除く表現の語注を修正した版を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "衣服を表す作例の語が実験の頻度操作の対象だったと読み取られかねなかった。",
+      "resolution": "衣服の文と実験文の数、どちらが操作の対象かを明記した改稿を方法欄と再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "目標語の初読と総時間を分け、話題探索では語の処理を全て省くとする予測に反例を示す。分析した文を衣服の例文から分け、差を検出しなかったことから同一性を断定しない。個々の読み返しの目的までは測れない点も明瞭。"
+}

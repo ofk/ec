@@ -1,0 +1,28 @@
+{
+  "id": "L06-U02",
+  "schemaVersion": 1,
+  "author": "codex-root / codex-scenes_b",
+  "reviewer": "codex-scenes_a",
+  "method": "independent-ai",
+  "reviewedAt": "2026-12-14",
+  "fingerprint": "0af5cf7b30f8024e017c2a6e885832a26991811d86f1bf8987069f37e94add05",
+  "status": "accepted",
+  "assessment": "5例13語を照合。名前を聞き直す依頼、小舟を浮かべる許可、監督への怒りと評価、桟橋の電灯、博物館事業の変遷で、既出の内容を別場面に移し、対象語義が保たれている。",
+  "findings": [
+    {
+      "problem": "float が自動詞の意味だけで、復習の小舟と転移の風船には他動詞を用いていた。",
+      "resolution": "「浮かべる」を補い、let の後での使い方と直接目的語を置く用法を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "風船の個数を告げる側と聞き返す側の境界が不明だった。",
+      "resolution": "一人目と二人目を英和の応答に明記したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "調査対象の「十台の数」という表現が範囲を明確にしていなかった。",
+      "resolution": "対象を十三から十九までの数とする記述に統一し、名詞修飾時の候補数とともに再照合。",
+      "blocking": false
+    }
+  ]
+}

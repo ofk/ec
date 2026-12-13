@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L06-U03.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U03.column.2",
+  "contentHash": "e55360af6491dc753f2b8dd51cde48ce9ac1e136dfbea066ea62069669514c0d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucSeg",
+      "locator": "Cutler・Norris 実験1と2の刺激、反応時間、語頭起算と語末子音起算の記述",
+      "check": "単音節の実在語の末尾に二子音が並ぶ設定と強・弱の操作を確認。語頭起算の平均は強強・強弱の順に実験1が1061・983ミリ秒、切り出した実験2が740・751ミリ秒で後者は有意差なし。境界を越える語の検出に負担が生じる説明を仮説に留めた。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "過去の問いにも you を依頼相手とし、on を上面に限るような語注があった。",
+      "resolution": "話し掛ける相手、表面の語注に更新された。硬貨とランプの台本で再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "同化前の /d/ が Could you 全体の語末であるように読めた。",
+      "resolution": "一語目の最後の /d/ と明確にした説明を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "形容詞 random の見本が at random の句だった。",
+      "resolution": "a random sample of three measurements に変更。標本の語注、例文分析と想起の正解も再照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "次音節の強さによる分割仮説一つを同じ論文の二つの実験で検討する。反応時間の起点を統一し、音の明瞭度という対立説明を切り出し条件で検査した。有意差なしを同一性の証明とせず、pick の末尾は実験と異なる一子音という接続上の限界も明記した。"
+}

@@ -1,0 +1,1883 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aScan",
+    "aParagraph",
+    "aScanStudy",
+    "aSentenceStress",
+    "ngsl"
+  ],
+  "introduction": "予約の不具合を次の当番に引き継ぎます。手元には何通もの連絡があり、知りたいのは、同じ現象をもう一度見るための条件です。最初の読み時間を自分で決め、時計があれば記録してください。速くても大事な例外を落としたら、どこに戻るかを選びます。",
+  "summary": "時間内に見つけた語を隠して、いつ何が起き、どの場合には起きなかったかを説明できましたか。場所を探すのに迷ったら段落に題を付け、条件を誤ったらその一文を読み直します。翌日は同じ時間で新しい案内を選び、抜けた情報が減ったか比べましょう。",
+  "words": [
+    {
+      "id": "L06-U01.focus.scan",
+      "lemma": "scan",
+      "pos": "動詞",
+      "forms": [
+        "scan",
+        "scans",
+        "scanned",
+        "scanning"
+      ],
+      "ipa": "/skæn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U01-term-scan",
+        "rightsRef": "formant",
+        "sha256": "e07415d7cc210d7e78d518a8a3ea822a95978cefff5aaee476533ac1be644e11",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "必要な情報を探してざっと見る",
+      "register": "探す範囲を scan の直後に置き、目当ての情報を for で続けられます。文書を機械に読み取らせる意味もあるので、何を探すのか確かめます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 2611。語義別の順位ではありません。",
+      "pattern": "Scan the notes for a pattern. A booking disappears only when I change the date twice. One change is fine.　規則性を探してメモにざっと目を通してください。日付を二度変えたときだけ予約が消えます。一度の変更なら問題ありません。",
+      "exampleRef": "L06-U01.worked"
+    },
+    {
+      "id": "L06-U01.scene.dare",
+      "lemma": "dare",
+      "pos": "動詞",
+      "forms": [
+        "dare",
+        "dared"
+      ],
+      "ipa": "/dɛr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U01-term-dare",
+        "rightsRef": "formant",
+        "sha256": "81cbf380d347ed3685aa40e4203065fc89b7784c0b42e78e94976eafae51bb2b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "思い切って〜する",
+      "register": "dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "selection": "NGSL 1.2 見出し順位 2401。語義別の順位ではありません。",
+      "pattern": "Who would dare to bury a time capsule in these ruins?　この遺跡にタイムカプセルを埋めようという人がいるでしょうか。",
+      "exampleRef": "L06-U01.usage.dare.example"
+    },
+    {
+      "id": "L06-U01.scene.ruin",
+      "lemma": "ruin",
+      "pos": "名詞",
+      "forms": [
+        "ruin",
+        "ruins"
+      ],
+      "ipa": "/ˈruɪn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-ruin",
+        "rightsRef": "formant",
+        "sha256": "133a827d693b8ed4cb9de2a67069b634da7e43ceba4129c2edacff379d1c4573",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "遺跡",
+      "register": "dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "selection": "NGSL 1.2 見出し順位 2405。語義別の順位ではありません。",
+      "pattern": "Who would dare to bury a time capsule in these ruins?　この遺跡にタイムカプセルを埋めようという人がいるでしょうか。",
+      "exampleRef": "L06-U01.usage.dare.example"
+    },
+    {
+      "id": "L06-U01.scene.bury",
+      "lemma": "bury",
+      "pos": "動詞",
+      "forms": [
+        "bury",
+        "buried"
+      ],
+      "ipa": "/ˈbɛri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-bury",
+        "rightsRef": "formant",
+        "sha256": "ed6dcd98119804d840a96294de5fc51ed5059febdc4fe68e4a034dc7879345ad",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "埋める",
+      "register": "dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "selection": "NGSL 1.2 見出し順位 2406。語義別の順位ではありません。",
+      "pattern": "Who would dare to bury a time capsule in these ruins?　この遺跡にタイムカプセルを埋めようという人がいるでしょうか。",
+      "exampleRef": "L06-U01.usage.dare.example"
+    },
+    {
+      "id": "L06-U01.scene.barrier",
+      "lemma": "barrier",
+      "pos": "名詞",
+      "forms": [
+        "barrier",
+        "barriers"
+      ],
+      "ipa": "/ˈbæriɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U01-term-barrier",
+        "rightsRef": "formant",
+        "sha256": "202f2fcacb456b860655cc7b141fa931e0a22d1e82d214e86a630b2008c03654",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "障壁",
+      "register": "a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2402。語義別の順位ではありません。",
+      "pattern": "Are frequent staff changes a barrier to the survival of the project?　頻繁な担当者の交代は事業の存続の妨げになりますか。",
+      "exampleRef": "L06-U01.usage.barrier.example"
+    },
+    {
+      "id": "L06-U01.scene.survival",
+      "lemma": "survival",
+      "pos": "名詞",
+      "forms": [
+        "survival"
+      ],
+      "ipa": "/sɚˈvaɪvəl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U01-term-survival",
+        "rightsRef": "formant",
+        "sha256": "0cbad28c2a7d08ae31c78aa4d8a02c785533b77600aac11891d5ff3a2e7e2cf6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "存続",
+      "register": "a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2411。語義別の順位ではありません。",
+      "pattern": "Are frequent staff changes a barrier to the survival of the project?　頻繁な担当者の交代は事業の存続の妨げになりますか。",
+      "exampleRef": "L06-U01.usage.barrier.example"
+    },
+    {
+      "id": "L06-U01.scene.frequent",
+      "lemma": "frequent",
+      "pos": "形容詞",
+      "forms": [
+        "frequent"
+      ],
+      "ipa": "/ˈfrikwənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-frequent",
+        "rightsRef": "formant",
+        "sha256": "e4052962304bfd7f891ee025a60acd73cbc5ae978a02bb38239fba4588401249",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "頻繁な",
+      "register": "a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2409。語義別の順位ではありません。",
+      "pattern": "Are frequent staff changes a barrier to the survival of the project?　頻繁な担当者の交代は事業の存続の妨げになりますか。",
+      "exampleRef": "L06-U01.usage.barrier.example"
+    },
+    {
+      "id": "L06-U01.scene.divorce",
+      "lemma": "divorce",
+      "pos": "名詞",
+      "forms": [
+        "divorce"
+      ],
+      "ipa": "/dɪˈvɔrs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-divorce",
+        "rightsRef": "formant",
+        "sha256": "a3eaa75cf2106246165e5781b6a1dfd6df76add658e2beff42ca878cecd7927c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "離婚",
+      "register": "counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "selection": "NGSL 1.2 見出し順位 2404。語義別の順位ではありません。",
+      "pattern": "When you counsel people after divorce, do you notice a tendency to worry about money?　離婚後の人たちの相談に乗るとき、お金を心配する傾向に気づきますか。",
+      "exampleRef": "L06-U01.usage.divorce.example"
+    },
+    {
+      "id": "L06-U01.scene.counsel",
+      "lemma": "counsel",
+      "pos": "動詞",
+      "forms": [
+        "counsel",
+        "counsels"
+      ],
+      "ipa": "/ˈkaʊnsəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-counsel",
+        "rightsRef": "formant",
+        "sha256": "cd69232b6cc3b53866e690c34fafb43102d0ea84e2d78968b028053c90569199",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "相談に乗る",
+      "register": "counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "selection": "NGSL 1.2 見出し順位 2407。語義別の順位ではありません。",
+      "pattern": "When you counsel people after divorce, do you notice a tendency to worry about money?　離婚後の人たちの相談に乗るとき、お金を心配する傾向に気づきますか。",
+      "exampleRef": "L06-U01.usage.divorce.example"
+    },
+    {
+      "id": "L06-U01.scene.tendency",
+      "lemma": "tendency",
+      "pos": "名詞",
+      "forms": [
+        "tendency"
+      ],
+      "ipa": "/ˈtɛndənsi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U01-term-tendency",
+        "rightsRef": "formant",
+        "sha256": "6763c5ae581753678c1f82e83c49ae2e25141aa72e1ca942eba68d351f289032",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "傾向",
+      "register": "counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "selection": "NGSL 1.2 見出し順位 2408。語義別の順位ではありません。",
+      "pattern": "When you counsel people after divorce, do you notice a tendency to worry about money?　離婚後の人たちの相談に乗るとき、お金を心配する傾向に気づきますか。",
+      "exampleRef": "L06-U01.usage.divorce.example"
+    },
+    {
+      "id": "L06-U01.scene.rid",
+      "lemma": "rid",
+      "pos": "形容詞",
+      "forms": [
+        "rid"
+      ],
+      "ipa": "/rɪd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U01-term-rid",
+        "rightsRef": "formant",
+        "sha256": "b0a3e511d90031a7880f94ebd3cb970cfc180f0a9021322baef55819a2cff690",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "取り除かれた状態で",
+      "register": "get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "selection": "NGSL 1.2 見出し順位 2403。語義別の順位ではありません。",
+      "pattern": "Before you get rid of the old counter, check whether we possess a spare one.　古いカウンターを処分する前に予備があるか確かめてください。",
+      "exampleRef": "L06-U01.usage.rid.example"
+    },
+    {
+      "id": "L06-U01.scene.counter",
+      "lemma": "counter",
+      "pos": "名詞",
+      "forms": [
+        "counter",
+        "counters"
+      ],
+      "ipa": "/ˈkaʊntɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-counter",
+        "rightsRef": "formant",
+        "sha256": "d00725e98f1b02e8579ec786ae701a1f18a2f2c01fcc5393c2900b85d1a7cb87",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "カウンター",
+      "register": "get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "selection": "NGSL 1.2 見出し順位 2412。語義別の順位ではありません。",
+      "pattern": "Before you get rid of the old counter, check whether we possess a spare one.　古いカウンターを処分する前に予備があるか確かめてください。",
+      "exampleRef": "L06-U01.usage.rid.example"
+    },
+    {
+      "id": "L06-U01.scene.possess",
+      "lemma": "possess",
+      "pos": "動詞",
+      "forms": [
+        "possess"
+      ],
+      "ipa": "/pəˈzɛs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U01-term-possess",
+        "rightsRef": "formant",
+        "sha256": "b23c04d6d828940d37d292d29d904d6e5b1eddba0a309397c5ad99dbe3a52e0a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "所有している",
+      "register": "get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "selection": "NGSL 1.2 見出し順位 2413。語義別の順位ではありません。",
+      "pattern": "Before you get rid of the old counter, check whether we possess a spare one.　古いカウンターを処分する前に予備があるか確かめてください。",
+      "exampleRef": "L06-U01.usage.rid.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U01.scan",
+      "form": "Scan ＋ 資料 ＋ for ＋ 目当ての情報。段落の主題を表す文と、それを支える具体的な条件を対応させる。",
+      "meaning": "段落で何を述べているかを大づかみに読むのと、指定された情報を探しに行くのは目的の違う読み方です。まずどちらが必要かを決めます。",
+      "conditions": "「誰がいつ連絡したか」と「どうすると問題が起きるか」では、探す表現が違います。手順を知りたいなら操作の語を目印にし、その前後の when や only の範囲を確かめます。条件を見つけたら、起きなかった場合まで読みます。",
+      "contrast": "The problem was reported in May. は報告した月です。The problem occurs only in May. は起きる時期を限定します。どちらも May で止まっては判断できません。",
+      "exampleRef": "L06-U01.worked"
+    },
+    {
+      "id": "L06-U01.usage.dare",
+      "lexicalRefs": [
+        "L06-U01.scene.dare",
+        "L06-U01.scene.ruin",
+        "L06-U01.scene.bury"
+      ],
+      "form": "Nobody dared to bury the box near the ruins.",
+      "meaning": "遺跡の近くに思い切って箱を埋める人は誰もいませんでした。",
+      "conditions": "dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "contrast": "Who would dare to bury a time capsule in these ruins?　この遺跡にタイムカプセルを埋めようという人がいるでしょうか。",
+      "exampleRef": "L06-U01.usage.dare.example"
+    },
+    {
+      "id": "L06-U01.usage.barrier",
+      "lexicalRefs": [
+        "L06-U01.scene.barrier",
+        "L06-U01.scene.survival",
+        "L06-U01.scene.frequent"
+      ],
+      "form": "Frequent rent increases are a barrier to the survival of small shops.",
+      "meaning": "家賃の頻繁な値上げは小規模店の存続を阻む要因です。",
+      "conditions": "a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "contrast": "Are frequent staff changes a barrier to the survival of the project?　頻繁な担当者の交代は事業の存続の妨げになりますか。",
+      "exampleRef": "L06-U01.usage.barrier.example"
+    },
+    {
+      "id": "L06-U01.usage.divorce",
+      "lexicalRefs": [
+        "L06-U01.scene.divorce",
+        "L06-U01.scene.counsel",
+        "L06-U01.scene.tendency"
+      ],
+      "form": "I counsel people after divorce and notice a tendency to avoid certain topics.",
+      "meaning": "離婚後の人たちの相談に乗っていて、特定の話題を避ける傾向に気づきます。",
+      "conditions": "counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "contrast": "When you counsel people after divorce, do you notice a tendency to worry about money?　離婚後の人たちの相談に乗るとき、お金を心配する傾向に気づきますか。",
+      "exampleRef": "L06-U01.usage.divorce.example"
+    },
+    {
+      "id": "L06-U01.usage.rid",
+      "lexicalRefs": [
+        "L06-U01.scene.rid",
+        "L06-U01.scene.counter",
+        "L06-U01.scene.possess"
+      ],
+      "form": "We possess two old lamps. We need to get rid of the one on the counter.",
+      "meaning": "古いランプが二つあります。カウンターの上にある方を処分する必要があります。",
+      "conditions": "get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "contrast": "Before you get rid of the old counter, check whether we possess a spare one.　古いカウンターを処分する前に予備があるか確かめてください。",
+      "exampleRef": "L06-U01.usage.rid.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U01.sound.pace",
+      "rule": "急いで読み上げるときも、対象や動作を伝える語に少し重みを置き、その前後の短い語を添えて意味のまとまりごとに伝えます。",
+      "contrast": "for の後に何を探すか、only の後にどの条件が来るかを組にして聞きます。短い語を落とすと範囲が変わります。速さを上げる前に、一組ずつ相手に復唱してもらいます。",
+      "exampleRef": "L06-U01.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U01.worked",
+      "en": "Scan the notes for a pattern. A booking disappears only when I change the date twice. One change is fine.",
+      "ja": "規則性を探してメモにざっと目を通してください。日付を二度変えたときだけ予約が消えます。一度の変更なら問題ありません。",
+      "analysis": "メモの主題は予約が消える条件です。change the date twice をまとめて読み、twice に重みを置きます。次の One change と比べ、一度では消えないことを添えます。",
+      "audio": {
+        "id": "L06-U01-line-0",
+        "rightsRef": "formant",
+        "sha256": "010269520b9c3223eedfd6f49a5dd49942d6fc67c314b8d11530c760b034b674",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.scan"
+      ],
+      "tokens": [
+        {
+          "surface": "Scan",
+          "senseRef": "L06-U01.focus.scan"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "notes",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を探して、または〜を求めて"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "pattern",
+          "gloss": "規則性"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "booking",
+          "gloss": "予約"
+        },
+        {
+          "surface": "disappears",
+          "gloss": "消える"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜するとき"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "change",
+          "gloss": "変更する、変更"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        },
+        {
+          "surface": "One",
+          "gloss": "一人の、一度の、一つの"
+        },
+        {
+          "surface": "change",
+          "gloss": "変更する、変更"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "fine",
+          "gloss": "問題がない"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.listening.1",
+      "en": "Scan the board for late trains. The train to Green Hill is late, but the train to the coast is on time.",
+      "ja": "遅れている列車を探して掲示板を見てください。グリーンヒル行きは遅れていますが、海岸行きは定刻です。",
+      "analysis": "late trains を一組で聞き、on time の列車を除きます。",
+      "audio": {
+        "id": "L06-U01-line-1",
+        "rightsRef": "formant",
+        "sha256": "8970260300af32932e344b39dabaab10809b851ab673a8e5b6b76c45a8328519",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.scan"
+      ],
+      "tokens": [
+        {
+          "surface": "Scan",
+          "gloss": "必要な情報を探してざっと見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "board",
+          "gloss": "掲示板"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を探して、または〜を求めて"
+        },
+        {
+          "surface": "late",
+          "gloss": "遅れている"
+        },
+        {
+          "surface": "trains",
+          "gloss": "列車複数"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "train",
+          "gloss": "列車"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜行きの"
+        },
+        {
+          "surface": "Green",
+          "gloss": "Hill と合わせて地名"
+        },
+        {
+          "surface": "Hill",
+          "gloss": "Green Hill でグリーンヒル"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "late",
+          "gloss": "遅れている"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "train",
+          "gloss": "列車"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜行きの"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "coast",
+          "gloss": "海岸"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に、on time で定刻に"
+        },
+        {
+          "surface": "time",
+          "gloss": "on time で定刻に"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.listening.2",
+      "en": "I scanned the log for printing errors. Pages with photos were fine. Only pages with a colored border came out blank. A black border caused no trouble.",
+      "ja": "印刷の誤りを探して記録に目を通しました。写真のあるページは問題ありませんでした。色付きの枠線があるページだけ白紙で出ました。黒の枠線は問題ありませんでした。",
+      "analysis": "photos は別の候補です。only を含む文の border を見つけ、最後の文と比べます。",
+      "audio": {
+        "id": "L06-U01-line-2",
+        "rightsRef": "formant",
+        "sha256": "95e8edf784512a0a8d58b0ca2b83ebdece1c35513d2db97eee2588ea8863364b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.scan"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "scanned",
+          "gloss": "必要な情報を探してざっと見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "log",
+          "gloss": "記録"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を探して、または〜を求めて"
+        },
+        {
+          "surface": "printing",
+          "gloss": "印刷"
+        },
+        {
+          "surface": "errors",
+          "gloss": "誤り"
+        },
+        {
+          "surface": "Pages",
+          "gloss": "ページ複数"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜のある"
+        },
+        {
+          "surface": "photos",
+          "gloss": "写真"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "fine",
+          "gloss": "問題がない"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "pages",
+          "gloss": "ページ複数"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜のある"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "colored",
+          "gloss": "色付きの"
+        },
+        {
+          "surface": "border",
+          "gloss": "枠線"
+        },
+        {
+          "surface": "came",
+          "gloss": "out と合わせて出てきた"
+        },
+        {
+          "surface": "out",
+          "gloss": "came out で出てきた"
+        },
+        {
+          "surface": "blank",
+          "gloss": "白紙の"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "black",
+          "gloss": "黒い"
+        },
+        {
+          "surface": "border",
+          "gloss": "枠線"
+        },
+        {
+          "surface": "caused",
+          "gloss": "引き起こした"
+        },
+        {
+          "surface": "no",
+          "gloss": "〜がない"
+        },
+        {
+          "surface": "trouble",
+          "gloss": "問題"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.listening.3",
+      "en": "Please scan the replies for complaints about noise. Two guests mentioned the music, but they loved it. One guest could not sleep because of the noise from the fan.",
+      "ja": "騒音への苦情を探して返事をざっと読んでください。二人の客が音楽に触れましたが、二人とも気に入っていました。一人は扇風機の音のせいで眠れませんでした。",
+      "analysis": "音楽は話題に出ましたが肯定的な感想です。眠れなかった人が述べた原因を残します。",
+      "audio": {
+        "id": "L06-U01-line-3",
+        "rightsRef": "formant",
+        "sha256": "b16a1aae4f051c46d91c3365a38624c566a71b0d3ae262d889d82ec082caa67f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.scan"
+      ],
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "scan",
+          "gloss": "必要な情報を探してざっと見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "replies",
+          "gloss": "返事"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を探して、または〜を求めて"
+        },
+        {
+          "surface": "complaints",
+          "gloss": "苦情"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "noise",
+          "gloss": "騒音"
+        },
+        {
+          "surface": "Two",
+          "gloss": "二人の"
+        },
+        {
+          "surface": "guests",
+          "gloss": "客たち"
+        },
+        {
+          "surface": "mentioned",
+          "gloss": "〜に触れた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "they",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "loved",
+          "gloss": "とても気に入った"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "One",
+          "gloss": "一人の、一度の、一つの"
+        },
+        {
+          "surface": "guest",
+          "gloss": "客"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できた"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "sleep",
+          "gloss": "眠る"
+        },
+        {
+          "surface": "because",
+          "gloss": "of と合わせて〜のせいで"
+        },
+        {
+          "surface": "of",
+          "gloss": "because of で原因を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "noise",
+          "gloss": "騒音"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜からの"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.listening.4",
+      "en": "I scanned the delivery notes. Packages marked as gifts arrive without a price. All the others show a price. Only one customer asked for a price on a gift.",
+      "ja": "配送メモに目を通しました。贈り物と記された荷物は価格を表示せずに届きます。そのほかはすべて価格が表示されます。贈り物に価格を付けてほしいと頼んだ客は一人でした。",
+      "analysis": "一人の要望が届いたことまでは確かです。実際に価格を付けて発送したという報告はないので質問にします。",
+      "audio": {
+        "id": "L06-U01-line-4",
+        "rightsRef": "formant",
+        "sha256": "021c6e59c1226d144a7278df8ff9e0ca32e6109248ab82841469d8b574ecca34",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.scan"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "scanned",
+          "gloss": "必要な情報を探してざっと見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delivery",
+          "gloss": "配送"
+        },
+        {
+          "surface": "notes",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "Packages",
+          "gloss": "荷物複数"
+        },
+        {
+          "surface": "marked",
+          "gloss": "印を付けられた"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "gifts",
+          "gloss": "贈り物複数"
+        },
+        {
+          "surface": "arrive",
+          "gloss": "届く"
+        },
+        {
+          "surface": "without",
+          "gloss": "〜なしで"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "price",
+          "gloss": "値段"
+        },
+        {
+          "surface": "All",
+          "gloss": "すべて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "others",
+          "gloss": "ほかのもの"
+        },
+        {
+          "surface": "show",
+          "gloss": "表示する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "price",
+          "gloss": "値段"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "one",
+          "gloss": "一人の、一度の、一つの"
+        },
+        {
+          "surface": "customer",
+          "gloss": "客"
+        },
+        {
+          "surface": "asked",
+          "gloss": "for と合わせて依頼した"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を探して、または〜を求めて"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "price",
+          "gloss": "値段"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に、on time で定刻に"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "gift",
+          "gloss": "贈り物"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.usage.dare.example",
+      "en": "Nobody dared to bury the box near the ruins.",
+      "ja": "遺跡の近くに思い切って箱を埋める人は誰もいませんでした。",
+      "analysis": "dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "audio": {
+        "id": "L06-U01-line-5",
+        "rightsRef": "formant",
+        "sha256": "559ed9fefd23a95ab02d83e16cd10e84ee7723a1fb943fa5b5f72631bf432469",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.usage.dare"
+      ],
+      "tokens": [
+        {
+          "surface": "Nobody",
+          "gloss": "誰も〜ない"
+        },
+        {
+          "surface": "dared",
+          "senseRef": "L06-U01.scene.dare"
+        },
+        {
+          "surface": "to",
+          "gloss": "行動を導く"
+        },
+        {
+          "surface": "bury",
+          "senseRef": "L06-U01.scene.bury"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近くに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ruins",
+          "senseRef": "L06-U01.scene.ruin"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.usage.barrier.example",
+      "en": "Frequent rent increases are a barrier to the survival of small shops.",
+      "ja": "家賃の頻繁な値上げは小規模店の存続を阻む要因です。",
+      "analysis": "a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "audio": {
+        "id": "L06-U01-line-6",
+        "rightsRef": "formant",
+        "sha256": "3bd33cbd0feb024ae7ae435eb8aa2bb12cbab8c82ab46debf1d0a4c5723d0929",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.usage.barrier"
+      ],
+      "tokens": [
+        {
+          "surface": "Frequent",
+          "senseRef": "L06-U01.scene.frequent"
+        },
+        {
+          "surface": "rent",
+          "gloss": "家賃"
+        },
+        {
+          "surface": "increases",
+          "gloss": "値上げ"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "barrier",
+          "senseRef": "L06-U01.scene.barrier"
+        },
+        {
+          "surface": "to",
+          "gloss": "妨げの対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "survival",
+          "senseRef": "L06-U01.scene.survival"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さい"
+        },
+        {
+          "surface": "shops",
+          "gloss": "店舗"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.usage.divorce.example",
+      "en": "I counsel people after divorce and notice a tendency to avoid certain topics.",
+      "ja": "離婚後の人たちの相談に乗っていて、特定の話題を避ける傾向に気づきます。",
+      "analysis": "counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "audio": {
+        "id": "L06-U01-line-7",
+        "rightsRef": "formant",
+        "sha256": "44045fbec1355f4b2941c5208ad9e830ce925c77fe6e57dc6f50474fdde93bf1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.usage.divorce"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "counsel",
+          "senseRef": "L06-U01.scene.counsel"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々、複数の人。"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "divorce",
+          "senseRef": "L06-U01.scene.divorce"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "notice",
+          "gloss": "気づく"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "tendency",
+          "senseRef": "L06-U01.scene.tendency"
+        },
+        {
+          "surface": "to",
+          "gloss": "傾向の内容を示す"
+        },
+        {
+          "surface": "avoid",
+          "gloss": "避ける"
+        },
+        {
+          "surface": "certain",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "topics",
+          "gloss": "話題"
+        }
+      ]
+    },
+    {
+      "id": "L06-U01.usage.rid.example",
+      "en": "We possess two old lamps. We need to get rid of the one on the counter.",
+      "ja": "古いランプが二つあります。カウンターの上にある方を処分する必要があります。",
+      "analysis": "get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "audio": {
+        "id": "L06-U01-line-8",
+        "rightsRef": "formant",
+        "sha256": "48852358e3c9e31c8b4c93e5837e84871e1197b6d02a001ac8acecebc53907f8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U01.usage.rid"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "possess",
+          "senseRef": "L06-U01.scene.possess"
+        },
+        {
+          "surface": "two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        },
+        {
+          "surface": "lamps",
+          "gloss": "ランプ"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "to",
+          "gloss": "need to で〜する必要がある"
+        },
+        {
+          "surface": "get",
+          "gloss": "rid of と合わせて取り除く"
+        },
+        {
+          "surface": "rid",
+          "senseRef": "L06-U01.scene.rid"
+        },
+        {
+          "surface": "of",
+          "gloss": "get rid of の一部"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "one",
+          "gloss": "一方のランプ"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の面に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "counter",
+          "senseRef": "L06-U01.scene.counter"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "A passenger called at six. The door opens only at seven. 扉が開く時刻を探すなら六時を残しますか。",
+      "answer": "残しません。開くのは七時です。",
+      "reason": "六時は電話の時刻です。探す動作を opens に絞ると、only at seven が対応します。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「読解速度と理解の両立」の手掛かりを探します。",
+      "answer": "Scan ＋ 資料 ＋ for ＋ 目当ての情報。段落の主題を表す文と、それを支える具体的な条件を対応させる。",
+      "reason": "探す範囲を scan の直後に置き、目当ての情報を for で続けられます。文書を機械に読み取らせる意味もあるので、何を探すのか確かめます。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading",
+        "L06-U01-goal-listening",
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scene.dare",
+        "L06-U01.scene.ruin",
+        "L06-U01.scene.bury",
+        "L06-U01.scene.barrier",
+        "L06-U01.scene.survival",
+        "L06-U01.scene.frequent",
+        "L06-U01.scene.divorce",
+        "L06-U01.scene.counsel",
+        "L06-U01.scene.tendency",
+        "L06-U01.scene.rid",
+        "L06-U01.scene.counter",
+        "L06-U01.scene.possess",
+        "L06-U01.scan",
+        "L06-U01.usage.dare",
+        "L06-U01.usage.barrier",
+        "L06-U01.usage.divorce",
+        "L06-U01.usage.rid",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。規則性を探してメモにざっと目を通してください。日付を二度変えたときだけ予約が消えます。一度の変更なら問題ありません。",
+      "answer": "Scan the notes for a pattern. A booking disappears only when I change the date twice. One change is fine.",
+      "reason": "メモの主題は予約が消える条件です。change the date twice をまとめて読み、twice に重みを置きます。次の One change と比べ、一度では消えないことを添えます。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading",
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01-completion",
+      "stage": "completion",
+      "prompt": "値段だけを探します。Scan the list ___ prices. に for、from のどちらを入れますか。",
+      "answer": "for",
+      "reason": "目を通す対象は the list で、その中で探す情報が prices です。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading",
+        "L06-U01-goal-writing"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "最初の指示を言い直し、求められた行き先だけを英語で伝えます。",
+      "answer": "Scan the board for late trains. Green Hill.",
+      "reason": "late trains を一組で聞き、on time の列車を除きます。　音声を確認　Scan the board for late trains. The train to Green Hill is late, but the train to the coast is on time.　遅れている列車を探して掲示板を見てください。グリーンヒル行きは遅れていますが、海岸行きは定刻です。",
+      "objectiveRefs": [
+        "L06-U01-goal-listening",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ],
+      "sentenceRef": "L06-U01.listening.1"
+    },
+    {
+      "id": "L06-U01.usage.dare.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。遺跡の近くに思い切って箱を埋める人は誰もいませんでした。",
+      "answer": "Nobody dared to bury the box near the ruins.",
+      "reason": "dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.dare",
+        "L06-U01.scene.dare",
+        "L06-U01.scene.ruin",
+        "L06-U01.scene.bury"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.barrier.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。家賃の頻繁な値上げは小規模店の存続を阻む要因です。",
+      "answer": "Frequent rent increases are a barrier to the survival of small shops.",
+      "reason": "a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.barrier",
+        "L06-U01.scene.barrier",
+        "L06-U01.scene.survival",
+        "L06-U01.scene.frequent"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.divorce.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。離婚後の人たちの相談に乗っていて、特定の話題を避ける傾向に気づきます。",
+      "answer": "I counsel people after divorce and notice a tendency to avoid certain topics.",
+      "reason": "counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.divorce",
+        "L06-U01.scene.divorce",
+        "L06-U01.scene.counsel",
+        "L06-U01.scene.tendency"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.rid.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。古いランプが二つあります。カウンターの上にある方を処分する必要があります。",
+      "answer": "We possess two old lamps. We need to get rid of the one on the counter.",
+      "reason": "get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.rid",
+        "L06-U01.scene.rid",
+        "L06-U01.scene.counter",
+        "L06-U01.scene.possess"
+      ]
+    },
+    {
+      "id": "L06-U01-processing",
+      "stage": "processing",
+      "prompt": "制限時間を自分で決め、道具の返却に関する情報だけを探します。Workshop news. Our first class started late because the teacher was waiting for a train. The evening class ended on time. Both classes used the same tools. Tool returns. A red light comes on when a box is too heavy. We tested six boxes yesterday. With the lid open, even the heaviest box produced no light. We repeated the test with the lid closed. Only the two heaviest boxes produced a red light. 重い箱で赤い光を再現するには、何を確かめる必要がありますか。重さの境目は分かりますか。",
+      "answer": "ふたを閉じ、重い方の二箱のどちらかで試します。何キロから光るかは分かりません。",
+      "reason": "返却の段落に絞り、ふたの開閉と箱の重さを対にします。最も重い箱でも開いている間は光りません。二個という数だけで、全ての箱に共通する重さの値は出せません。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01-audio-task-1",
+      "stage": "listening",
+      "prompt": "何を変えて印刷し直すと、白紙になる条件を調べられますか。二つの条件を英語で抜き出します。",
+      "answer": "a colored border と a black border。枠線の色を変えます。",
+      "reason": "photos は別の候補です。only を含む文の border を見つけ、最後の文と比べます。　音声を確認　I scanned the log for printing errors. Pages with photos were fine. Only pages with a colored border came out blank. A black border caused no trouble.　印刷の誤りを探して記録に目を通しました。写真のあるページは問題ありませんでした。色付きの枠線があるページだけ白紙で出ました。黒の枠線は問題ありませんでした。",
+      "objectiveRefs": [
+        "L06-U01-goal-listening"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ],
+      "sentenceRef": "L06-U01.listening.2"
+    },
+    {
+      "id": "L06-U01-writing",
+      "stage": "writing",
+      "prompt": "午前に三種類の紙を試し、青い紙だけ文字がにじんだと係に知らせます。再試験の条件が分かる見出しと、結果の二文を書きます。「にじむ」は run が使えます。",
+      "answer": "Ink on blue paper. We tested three kinds of paper this morning. The ink ran only on the blue paper.",
+      "reason": "見出しが探す場所を示します。午前は試験した時、only on の後ろが結果を分けた条件です。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan"
+      ]
+    },
+    {
+      "id": "L06-U01-speaking",
+      "stage": "speaking",
+      "prompt": "貸し出したカメラのうち、屋外で使ったときだけ画面が暗くなったと説明します。「夜だけですか」と問われたら、昼しか試していないと答えます。",
+      "answer": "The screen went dark only outside. We tested the camera only during the day. We need to check it at night.",
+      "reason": "outside と during the day を一組ずつ区別します。夜の様子は記録から補いません。",
+      "objectiveRefs": [
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。規則性を探してメモにざっと目を通してください。日付を二度変えたときだけ予約が消えます。一度の変更なら問題ありません。",
+      "answer": "Scan the notes for a pattern. A booking disappears only when I change the date twice. One change is fine.",
+      "reason": "急いで読み上げるときも、対象や動作を伝える語に少し重みを置き、その前後の短い語を添えて意味のまとまりごとに伝えます。",
+      "objectiveRefs": [
+        "L06-U01-goal-listening",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ],
+      "sentenceRef": "L06-U01.worked"
+    },
+    {
+      "id": "L06-U01-audio-task-2",
+      "stage": "revisit",
+      "prompt": "人数の多い方を報告に入れますか。指示の中の探す対象と、該当する音の原因を答えます。",
+      "answer": "探すのは complaints about noise で、報告するのは the fan です。",
+      "reason": "音楽は話題に出ましたが肯定的な感想です。眠れなかった人が述べた原因を残します。　音声を確認　Please scan the replies for complaints about noise. Two guests mentioned the music, but they loved it. One guest could not sleep because of the noise from the fan.　騒音への苦情を探して返事をざっと読んでください。二人の客が音楽に触れましたが、二人とも気に入っていました。一人は扇風機の音のせいで眠れませんでした。",
+      "objectiveRefs": [
+        "L06-U01-goal-listening",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ],
+      "sentenceRef": "L06-U01.listening.3"
+    },
+    {
+      "id": "L06-U01.usage.dare.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この遺跡にタイムカプセルを埋めようという人がいるでしょうか。",
+      "answer": "Who would dare to bury a time capsule in these ruins?",
+      "reason": "最初の用例と比べましょう。Nobody dared to bury the box near the ruins.　dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing"
+      ],
+      "targets": [
+        "L06-U01.usage.dare",
+        "L06-U01.scene.dare",
+        "L06-U01.scene.ruin",
+        "L06-U01.scene.bury"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.barrier.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。頻繁な担当者の交代は事業の存続の妨げになりますか。",
+      "answer": "Are frequent staff changes a barrier to the survival of the project?",
+      "reason": "最初の用例と比べましょう。Frequent rent increases are a barrier to the survival of small shops.　a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing"
+      ],
+      "targets": [
+        "L06-U01.usage.barrier",
+        "L06-U01.scene.barrier",
+        "L06-U01.scene.survival",
+        "L06-U01.scene.frequent"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.divorce.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。離婚後の人たちの相談に乗るとき、お金を心配する傾向に気づきますか。",
+      "answer": "When you counsel people after divorce, do you notice a tendency to worry about money?",
+      "reason": "最初の用例と比べましょう。I counsel people after divorce and notice a tendency to avoid certain topics.　counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing"
+      ],
+      "targets": [
+        "L06-U01.usage.divorce",
+        "L06-U01.scene.divorce",
+        "L06-U01.scene.counsel",
+        "L06-U01.scene.tendency"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.rid.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。古いカウンターを処分する前に予備があるか確かめてください。",
+      "answer": "Before you get rid of the old counter, check whether we possess a spare one.",
+      "reason": "最初の用例と比べましょう。We possess two old lamps. We need to get rid of the one on the counter.　get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "objectiveRefs": [
+        "L06-U01-goal-writing"
+      ],
+      "targets": [
+        "L06-U01.usage.rid",
+        "L06-U01.scene.rid",
+        "L06-U01.scene.counter",
+        "L06-U01.scene.possess"
+      ]
+    },
+    {
+      "id": "L06-U01-audio-task-3",
+      "stage": "transfer",
+      "prompt": "発送係に通常の扱いを一文で書き、例外を希望した人の荷物だけどの点を確認するか口頭で尋ねます。",
+      "answer": "Gifts usually arrive without a price. Did we show the price on that customer's gift?",
+      "reason": "一人の要望が届いたことまでは確かです。実際に価格を付けて発送したという報告はないので質問にします。　音声を確認　I scanned the delivery notes. Packages marked as gifts arrive without a price. All the others show a price. Only one customer asked for a price on a gift.　配送メモに目を通しました。贈り物と記された荷物は価格を表示せずに届きます。そのほかはすべて価格が表示されます。贈り物に価格を付けてほしいと頼んだ客は一人でした。",
+      "objectiveRefs": [
+        "L06-U01-goal-listening",
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ],
+      "sentenceRef": "L06-U01.listening.4"
+    },
+    {
+      "id": "L06-U01-transfer",
+      "stage": "transfer",
+      "prompt": "急ぎの連絡です。We changed the desk labels last week. Most visitors found the right desk. Those who used the old floor plan went to the wrong desk. Both groups used the same entrance. 間違いをもう一度調べる条件を探し、試す資料を英語でメモします。入口を変更すべきか、担当者に根拠とともに口頭で伝えます。",
+      "answer": "Test the old floor plan. Both groups used the same entrance, so I would check the plan first.",
+      "reason": "違いは手元の案内図にあります。入口の良し悪しの結論を急がず、まず案内図の違いで結果が変わるかを試します。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading",
+        "L06-U01-goal-writing",
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.focus.scan",
+        "L06-U01.scan",
+        "L06-U01.sound.pace"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.dare.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。物語では旅人が大胆にも遺跡の下に地図を埋めています。いつのことか分かりますか。",
+      "answer": "The story says a traveler dared to bury a map under the ruins. Do we know when?",
+      "reason": "最初の用例と比べましょう。Nobody dared to bury the box near the ruins.　dare to は思い切った行動を示します。遺跡の意味では ruins と複数形を使います。",
+      "objectiveRefs": [
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.dare",
+        "L06-U01.scene.dare",
+        "L06-U01.scene.ruin",
+        "L06-U01.scene.bury"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.barrier.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。頻繁な休館のほかに地元の劇場の存続を阻む条件を二つ挙げてください。",
+      "answer": "List two barriers to the survival of local theaters besides frequent closures.",
+      "reason": "最初の用例と比べましょう。Frequent rent increases are a barrier to the survival of small shops.　a barrier to の to は前置詞です。後ろの survival が何の存続かを of 以下で確かめます。",
+      "objectiveRefs": [
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.barrier",
+        "L06-U01.scene.barrier",
+        "L06-U01.scene.survival",
+        "L06-U01.scene.frequent"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.divorce.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。彼女は離婚後の人たちの相談に乗り、自分の仕事の中で気づいた傾向を説明します。",
+      "answer": "She counsels people after divorce and describes a tendency she has noticed in her own work.",
+      "reason": "最初の用例と比べましょう。I counsel people after divorce and notice a tendency to avoid certain topics.　counsel の直後は相談に来る人です。a tendency to は行動の傾向を示します。話者の観察に範囲を限り、すべての人に当てはめないようにします。",
+      "objectiveRefs": [
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.divorce",
+        "L06-U01.scene.divorce",
+        "L06-U01.scene.counsel",
+        "L06-U01.scene.tendency"
+      ]
+    },
+    {
+      "id": "L06-U01.usage.rid.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。その壊れたカウンターを撤去するために必要な道具はまだ持っていますか。",
+      "answer": "Do we still possess the tools we need to get rid of that broken counter?",
+      "reason": "最初の用例と比べましょう。We possess two old lamps. We need to get rid of the one on the counter.　get rid of はまとまりで「取り除く」と読みます。possess は have より硬い語です。the one は二つのランプのうち一方を指します。on the counter はその位置を指定します。",
+      "objectiveRefs": [
+        "L06-U01-goal-speaking"
+      ],
+      "targets": [
+        "L06-U01.usage.rid",
+        "L06-U01.scene.rid",
+        "L06-U01.scene.counter",
+        "L06-U01.scene.possess"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U01.column.1",
+      "title": "冒頭の一文で見切ってよいか",
+      "category": "文章構成と情報探索",
+      "depth": "phenomenon",
+      "summaryQuestion": "すべての段落の最初の一文を読む方法で、相談に答える段落を取りこぼさずに選べるか。",
+      "requiredUnitRefs": [
+        "L06-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U01-goal-reading",
+        "L06-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "すべての段落の最初の一文を読む方法で、相談に答える段落を取りこぼさずに選べるか。",
+          "answerRefs": [
+            "L06-U01.column.1.p2",
+            "L06-U01.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U01.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U01.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U01.column.1.p1",
+          "type": "connection",
+          "body": "雨の日に自転車を借りられるか、貸し出し案内で調べます。最初の段落が Our bikes are popular in summer.（夏は自転車が人気です）で始まり、次の段落が Bring a towel on rainy days.（雨の日はタオルをお持ちください）で始まるとします。一つしか読めないなら、二番目に進みたくなるかもしれません。では一番目の末尾が In heavy rain we stop lending bikes.（大雨の間は貸し出しを中止します）だったらどうでしょう。"
+        },
+        {
+          "id": "L06-U01.column.1.p2",
+          "type": "mechanism",
+          "body": "短時間で概要を取る読みでは、自転車の話と雨具の話という二つの見出しを作れそうです。相談に答えるには、雨という条件と、借りられるかという動作が一緒に現れる所を探します。最初の段落に夏の利用者数、晴天時の受付と続いた後、大雨についての但し書きがあれば、そこには貸し出しという一本の筋があります。反対に、雨という語を含む段落が屋内で濡れた体を拭く話だけで終わることもあります。"
+        },
+        {
+          "id": "L06-U01.column.1.p3",
+          "type": "evidence",
+          "body": "British Council は、全体の意味を大づかみにする読みと、指定した情報を探す読みを区別しています。では段落の主題を告げる文の位置に頼れないでしょうか。Purdue の文章作成の解説は、読者が主題をつかみやすくする工夫として初めの方にその文を置くことを勧めます。同時に、段落の途中や末尾に来る場合も、主題を一文ではっきり書いていない場合もあると述べています。"
+        },
+        {
+          "id": "L06-U01.column.1.p4",
+          "type": "alternative",
+          "body": "一番目の段落だけを書き換えて、冒頭に We lend bikes in most kinds of weather.（たいていの天候なら貸し出します）と補います。主題の位置を整えたので、今度は一番目を候補に残しやすくなります。それでも most とあるので、大雨が含まれるかは冒頭から決まりません。候補の段落を選ぶことと、そこで条件の境目まで求めることを、別々に採点する理由がここにあります。"
+        },
+        {
+          "id": "L06-U01.column.1.p5",
+          "type": "limitations",
+          "body": "書き方の助言をひっくり返して、どの文章でも冒頭だけで十分という読みの保証にはできません。一方、案内の先頭に全ての中止条件が明記されているなら、そこだけで足りる場合もあります。時間を限るなら、動作に関係する段落を残し、その中で条件と例外を探します。二つの段階でどれだけ時間がかかるかは、実際の資料で別に確かめる必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U01.column.1.c1",
+          "statement": "段落の主題を知らせる文は冒頭に限らず、明示されない段落もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aParagraph",
+              "locator": "A topic sentence、冒頭近くへの配置の勧めと他の配置",
+              "relation": "冒頭に主題を加えても大雨という例外まで確定しない作例で、主題の位置と具体的な条件の位置を分けた。"
+            }
+          ],
+          "limitations": "書き手への助言であり、特定の読み方の正答率を表すデータではない。",
+          "blockRef": "L06-U01.column.1.p3"
+        },
+        {
+          "id": "L06-U01.column.1.c2",
+          "statement": "概要を取る読みと、特定の情報を探す読みは目的が異なる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aScan",
+              "locator": "Skimming 冒頭の二つの読みの対比",
+              "relation": "貸し出し案内の概要と、雨の日に借りられるかという問いへの答えを区別した。"
+            }
+          ],
+          "limitations": "二つをどの順で使うのが最速かまでは示さない。",
+          "blockRef": "L06-U01.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aParagraph",
+        "aScan"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U01.column.2",
+      "title": "急いで探す間も単語に反応しているか",
+      "category": "読書の心理学と眼球運動",
+      "depth": "phenomenon",
+      "summaryQuestion": "話題に合う文を探すだけなら、よく見る語と珍しい語で目が止まる時間の差は消えるか。",
+      "requiredUnitRefs": [
+        "L06-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U01-goal-reading",
+        "L06-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "話題に合う文を探すだけなら、よく見る語と珍しい語で目が止まる時間の差は消えるか。",
+          "answerRefs": [
+            "L06-U01.column.2.p2",
+            "L06-U01.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U01.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U01.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U01.column.2.p1",
+          "type": "connection",
+          "body": "衣服に関係する文だけを選ぶつもりで、The boy left his coat on the bench.（少年はベンチに上着を置いていきました）を読みます。coat が目に入ればもう答えられそうです。ところが寒さの話でも衣服の話とは限りません。決まった綴りを一個探す場合と、ある話題に当てはまる文を拾う場合とでは、途中の語の扱いが違うかもしれません。目の止まり方からどこまで確かめられるでしょう。"
+        },
+        {
+          "id": "L06-U01.column.2.p2",
+          "type": "mechanism",
+          "body": "よく見る語とあまり見ない語で目が止まる時間が違えば、読み手が語に応じて処理を変えた手掛かりになります。測り方を二つ考えます。一つはその語に最初に目が来てから離れるまでに止まっていた時間です。もう一つは、離れた後で読み返した分まで含めた合計です。話題探しでは語の認識まで省くなら、初めから差は小さくなりそうです。後から文全体とつなぎ直す時間を減らすなら、二つの測り方で結果が変わり得ます。"
+        },
+        {
+          "id": "L06-U01.column.2.p3",
+          "type": "evidence",
+          "body": "White らは英語母語話者二十四人を対象に、内容を理解して答える読みと、衣服に関係する文を探す読みを比較しました。各課題に衣服に関する十文と無関係の五十四文を混ぜ、衣服に関係しない方の各文の一語について、出現頻度と綴りの見慣れやすさを考慮した条件を作っています。初めにその語を読むときには、どちらの課題でも頻度の違いによる差があり、語の条件による差が課題次第で変わるという明瞭な証拠は得られませんでした。読み返しを含む総時間では、頻度による差は内容を理解する読みの方が大きくなりました。"
+        },
+        {
+          "id": "L06-U01.column.2.p4",
+          "type": "alternative",
+          "body": "最初の差が残るので、話題を探すときは全ての語を図形のように流す、という極端な予想は支持しにくくなります。一方、初めに二つの課題で違いを検出できないことと、まったく同じ処理をしていることも分けます。目を止める時間に表れなかった違いがあるかもしれません。後で戻った理由も、意味を組み立て直したためか、質問に備えた確認かを、合計だけで一回ごとに判別することはできません。"
+        },
+        {
+          "id": "L06-U01.column.2.p5",
+          "type": "limitations",
+          "body": "したがって話題探しにも語の頻度が関わると読めます。ただし、研究で使った短い英文と、画面を何度も送って条件を探す長文とは違います。教材の読者が未知語を何秒調べるべきかという基準にもなりません。本編で一度だけ立ち止まるなら、見慣れない語が操作の条件を変えるかを問い、その確かめ方を自分で選びます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U01.column.2.c1",
+          "statement": "話題探索でも初読の頻度効果が観察された。再読を含む総時間では頻度による差は内容理解の読みの方が大きかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aScanStudy",
+              "locator": "Abstract、Method の Participants と Procedure、Results の目標語の初読時間と総時間",
+              "relation": "語の認識を一切省く予測と、後の処理に目的の違いが及ぶという予測を、測る範囲を変えて比べた。"
+            }
+          ],
+          "limitations": "英語母語話者が一文ずつ読む実験で、第二言語の長文の読み方や指導法の効果を比較したものではない。",
+          "blockRef": "L06-U01.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aScanStudy"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
