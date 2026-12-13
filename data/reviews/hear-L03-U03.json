@@ -1,0 +1,41 @@
+{
+  "id": "hear-L03-U03",
+  "schemaVersion": 1,
+  "entityId": "L03-U03",
+  "contentHash": "6d6affe50c0b62989b8245eed2f2d7e52c5f1f8133ebc9dea160a3f52dd18765",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。read 207、write 121、writer 1024。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の語の活用、日常の指示の理解を補う。接辞そのものを独立の学校必修項目として数えていない。"
+    },
+    {
+      "sourceRef": "cgAdv3",
+      "locator": "Prefixes・Suffixes・Conversion、接尾辞の分類表",
+      "check": "Suffixes の人を表す二種類の接尾辞と Conversion における形を加えない品詞変更を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "転移課題の「題名を見直す」が read に再読の含みを足していた。",
+      "resolution": "正本で「題名を読む」に変更され、rewrite との対比が維持されたことを再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "re- で繰り返す動作を指す場合と -er で人を指す場合を、語順と併せて確認した。writer の綴りと read の時制別発音に整合性がある。 聴解追加分ではwill が read と rewrite の双方にかかり、実行者は同じ writer。",
+  "translation": "読み手も書けるという聴解の仕掛けで人物を取り違えていない。最後の一行と最初の一行も別々に訳されている。 題名は「読む」、最後の二行は「書き直す」で、繰り返しと行数を正しく保存。",
+  "scope": "中学の語の活用、日常の指示の理解を補う。接辞そのものを独立の学校必修項目として数えていない。 原稿を扱う別場面でも接辞の働きから人と動作を聞き分ける。",
+  "audio": "rewrite の後部強勢と writer の初頭強勢が口頭再現につながる。read の読み分けは合成の品質に注意が必要。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 will の後は原形の read。reread、rewrite と順に聞き分ける材料になっている。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "編集者への依頼で読み手・書き手と対象行、再読・書き直しを組み替えている。初見語の接辞知識を試験の隠れた前提にしていない。 既出のメモの再読と最初の一行の修正に対して、新しい原稿では題名と末尾二行を区別する解答になった。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L03-U03 と一致。旧版の出典確認・指摘を継承した。"
+}

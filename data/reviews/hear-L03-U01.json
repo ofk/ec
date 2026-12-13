@@ -1,0 +1,35 @@
+{
+  "id": "hear-L03-U01",
+  "schemaVersion": 1,
+  "entityId": "L03-U01",
+  "contentHash": "707b0a870cad67fb2eefe312dd3dcffff607e621261b90594c11592162a519b5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。room 254、door 490、next 151。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の読むことアに対し、掲示の二つの候補を with 以下で選び分ける課題が直接対応する。"
+    },
+    {
+      "sourceRef": "cgAdv1",
+      "locator": "Noun phrases 冒頭の定義と head / dependent word(s) の表",
+      "check": "名詞句の主要部と前後の従属部分の定義および場所を後置した表を確認。数の操作例は教材の独自分析。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "room と door をそれぞれ主要部にする構造と next to による位置づけを確認。meeting は用途を限定する。 聴解追加分ではroom が二度出ても、最初の to の目的地全体に next to the meeting room が含まれる。続く Use は入口の指示。",
+  "translation": "閉じた部屋と開いた扉を区別し、聴解訳も進む向きと目印の色を保持。 訳の「会議室の隣の部屋」「緑のドア」が場所と入口を区別している。",
+  "scope": "中学の読むことアに対し、掲示の二つの候補を with 以下で選び分ける課題が直接対応する。 写真展での場所の特定も位置の後置修飾と色の前置修飾で追える。",
+  "audio": "meeting room の用途名の強勢と対比で移る焦点を混同していない。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 案内の二つの room と次文の green door を聞き取る構成。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "試験は例文にない部屋の符号と色、経路を使い、転移で求めた名詞句を四技能で再利用できる。 事務室を机の置き場と取り違えず、開いたドアから部屋の利用可否を推定せず、転移で隣室と入口を順に答えられる。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L03-U01 と一致。旧版の出典確認・指摘を継承した。"
+}

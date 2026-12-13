@@ -282,6 +282,61 @@
         "variant": "米語",
         "sha256": "bd9e4c76a006aa032fc0f2228a3f93c8591de7bfd5aa97ba80ab84485df6e073"
       }
+    },
+    {
+      "id": "L03-U02.listeningExtension",
+      "en": "I'll make a map. Mia will run the meeting.",
+      "ja": "私が地図を作ります。ミアが打ち合わせを進めます。",
+      "analysis": "I'll は I will の短縮形。make の目的語は a map、run の目的語は the meeting です。",
+      "tokens": [
+        {
+          "surface": "I'll",
+          "gloss": "私が〜します"
+        },
+        {
+          "surface": "make",
+          "senseRef": "L03-U02.make.prepare"
+        },
+        {
+          "surface": "a",
+          "gloss": "一枚の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "ミア"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定"
+        },
+        {
+          "surface": "run",
+          "senseRef": "L03-U02.run.manage"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "meeting",
+          "senseRef": "L03-U02.meeting.session"
+        }
+      ],
+      "audio": {
+        "id": "L03-U02-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "86f17c79a5eec2f4b8c8ed620eff0ad30fb0ac577f9aad602651c69673a25937"
+      },
+      "constructionRefs": [
+        "L03-U02.polysemy"
+      ]
     }
   ],
   "constructions": [
@@ -389,6 +444,23 @@
       ]
     },
     {
+      "id": "L03-U02.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "メモを閉じて担当者の話を聞きます。毎回の準備で何を作りますか。会議の司会もすると言いましたか。",
+      "answer": "会議のたびに一覧を作ります。司会をするとは言っていません。　I make a list for each meeting.",
+      "reason": "make の相手は a list。for each meeting は何のための一覧かを示します。",
+      "objectiveRefs": [
+        "L03-U02-goal-listening"
+      ],
+      "targets": [
+        "L03-U02.polysemy",
+        "L03-U02.make.prepare",
+        "L03-U02.meeting.session",
+        "L03-U02.sound.collocation"
+      ],
+      "sentenceRef": "L03-U02-line1"
+    },
+    {
       "id": "L03-U02-processing",
       "stage": "processing",
       "prompt": "I made a list for Jo. Jo ran the meeting. 一覧を誰のために作ったか、進行役は誰かをそれぞれ答えてください。",
@@ -484,6 +556,23 @@
       ]
     },
     {
+      "id": "L03-U02.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で聞き直します。一人だけの担当でしょうか。会議の進行と資料作成のどちらの話ですか。",
+      "answer": "複数の人で一緒に会議を進める話です。　We run the meeting together.",
+      "reason": "run のすぐ後ろが the meeting です。We と最後の together が共同作業の手掛かりです。",
+      "objectiveRefs": [
+        "L03-U02-goal-listening"
+      ],
+      "targets": [
+        "L03-U02.polysemy",
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.sound.collocation"
+      ],
+      "sentenceRef": "L03-U02-line2"
+    },
+    {
       "id": "L03-U02-transfer",
       "stage": "transfer",
       "prompt": "町内会の新任者です。自分が進行し、相手には計画を用意してほしいと頼みます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -502,6 +591,24 @@
         "L03-U02.polysemy",
         "L03-U02.sound.collocation"
       ]
+    },
+    {
+      "id": "L03-U02.hear.transfer",
+      "stage": "transfer",
+      "prompt": "料理教室の打ち合わせで役割が変わりました。案内用の地図は誰が作り、打ち合わせは誰が進めますか。担当を二人分メモします。",
+      "answer": "地図を作るのは話し手、打ち合わせを進めるのはミアです。　I'll make a map. Mia will run the meeting.",
+      "reason": "最初の make は地図を作る作業、次の run は打ち合わせの進行です。二文で主語が替わります。",
+      "objectiveRefs": [
+        "L03-U02-goal-listening"
+      ],
+      "targets": [
+        "L03-U02.polysemy",
+        "L03-U02.make.prepare",
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.sound.collocation"
+      ],
+      "sentenceRef": "L03-U02.listeningExtension"
     }
   ],
   "columns": [

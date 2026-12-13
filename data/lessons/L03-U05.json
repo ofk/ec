@@ -255,6 +255,61 @@
         "variant": "米語",
         "sha256": "c9a61f279e434a4727624a34f5d95914c80e0bd90afd882d4212ef3603dbec61"
       }
+    },
+    {
+      "id": "L03-U05.listeningExtension",
+      "en": "Jo cuts the vegetables much more slowly than Kim.",
+      "ja": "ジョーはキムよりずっとゆっくり野菜を切ります。",
+      "analysis": "much more slowly が cuts という動作を詳しくし、than Kim が比べる相手を示します。",
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "ジョー"
+        },
+        {
+          "surface": "cuts",
+          "gloss": "切る"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "vegetables",
+          "gloss": "野菜の複数形"
+        },
+        {
+          "surface": "much",
+          "senseRef": "L03-U05.much.degree"
+        },
+        {
+          "surface": "more",
+          "senseRef": "L03-U05.more.degree"
+        },
+        {
+          "surface": "slowly",
+          "senseRef": "L03-U05.slowly.pace"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "キム"
+        }
+      ],
+      "audio": {
+        "id": "L03-U05-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f5dbdef47450ab4bba24a0d033d0c2c8ef424c0bdc6995b4ee55c7593922b2ba"
+      },
+      "constructionRefs": [
+        "L03-U05.degree"
+      ]
     }
   ],
   "constructions": [
@@ -362,6 +417,23 @@
       ]
     },
     {
+      "id": "L03-U05.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "散歩の話を聞きます。より速い人が歩調を落として合わせるなら、どちらが合わせる側になりますか。速さの差の大きさも分かりますか。",
+      "answer": "速いベンがアナに合わせます。差の大きさは指定されていません。　Ana walks more slowly than Ben.",
+      "reason": "Ana が more slowly と言われる側。than の後の Ben は比較の基準で、程度を強める much はありません。",
+      "objectiveRefs": [
+        "L03-U05-goal-listening"
+      ],
+      "targets": [
+        "L03-U05.degree",
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.sound.degreeStress"
+      ],
+      "sentenceRef": "L03-U05-line1"
+    },
+    {
       "id": "L03-U05-processing",
       "stage": "processing",
       "prompt": "Jo moves more slowly than Ann. Mia moves more slowly than Jo. 一番遅く動くのは？",
@@ -458,6 +530,24 @@
       ]
     },
     {
+      "id": "L03-U05.hear.revisit",
+      "stage": "revisit",
+      "prompt": "しばらく後で依頼を聞きます。変えてほしいのは読む速さと話す速さのどちらですか。少しの調整でよいでしょうか。",
+      "answer": "話す速さです。大幅にゆっくり話してほしいと言っています。　Please speak much more slowly.",
+      "reason": "speak が動作、much が差の大きさを伝えます。more slowly だけなら大きさは決まりません。",
+      "objectiveRefs": [
+        "L03-U05-goal-listening"
+      ],
+      "targets": [
+        "L03-U05.degree",
+        "L03-U05.much.degree",
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.sound.degreeStress"
+      ],
+      "sentenceRef": "L03-U05-line2"
+    },
+    {
       "id": "L03-U05-transfer",
       "stage": "transfer",
       "prompt": "案内役に、歩く速度を今よりずっと落としてほしいことを伝えてください。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -476,6 +566,24 @@
         "L03-U05.degree",
         "L03-U05.sound.degreeStress"
       ]
+    },
+    {
+      "id": "L03-U05.hear.transfer",
+      "stage": "transfer",
+      "prompt": "料理動画で二人が野菜を切っています。どちらがかなりゆっくりですか。もう一人との速さの差を示す部分も答えます。",
+      "answer": "ジョーの方がキムよりずっとゆっくりです。　Jo cuts the vegetables much more slowly than Kim.",
+      "reason": "Jo の切り方が much more slowly。than の後の Kim が基準です。much が大きな差を示します。",
+      "objectiveRefs": [
+        "L03-U05-goal-listening"
+      ],
+      "targets": [
+        "L03-U05.degree",
+        "L03-U05.much.degree",
+        "L03-U05.more.degree",
+        "L03-U05.slowly.pace",
+        "L03-U05.sound.degreeStress"
+      ],
+      "sentenceRef": "L03-U05.listeningExtension"
     }
   ],
   "columns": [

@@ -1,0 +1,46 @@
+{
+  "id": "hear-L03-U04",
+  "schemaVersion": 1,
+  "entityId": "L03-U04",
+  "contentHash": "47c0b2750242048127d07b0a1cf76476d536a28e10e21298daeea0eba2b1c0e9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。all 33、both 128、of 4。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の数量代名詞。二つと四つの袋を話し分け、both と all の双方を代名詞として使用している。"
+    },
+    {
+      "sourceRef": "cgAdv4",
+      "locator": "Both with nouns、Both with pronouns、Both as a pronoun",
+      "check": "名詞の直前、所有限定詞と組む場合、of と代名詞、代名詞の後置型および代名詞単独の型を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "構文の「二つの対」は二組とも読める。",
+      "resolution": "「二つのうち両方だと強調するなら」に修正され、条件と再生課題で一致。",
+      "blocking": false
+    },
+    {
+      "problem": "想起に、状態の記述 are red からは分からない印付けの作業が入っていた。",
+      "resolution": "「赤い鍵は一本だけですか」と色の範囲に絞ったことを正本で再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "both keys、both of them、them both を分け、両方と全体を選ぶ表現の成立条件を確認。 聴解追加分ではBoth of them は二本のマイク、All of them は三本の電池を受ける。work と are charged の使い分けも自然。",
+  "translation": "四袋全部が青いという範囲、椅子二脚と三脚の色別状態が原文と対応。指示範囲の曖昧さを処理課題で扱っている。 訳は機能することと充電済みという状態を分け、本数と全数性を維持。",
+  "scope": "中学の数量代名詞。二つと四つの袋を話し分け、both と all の双方を代名詞として使用している。 録音室に移っても二つ一組と集合全体を取り違えないことが中心。",
+  "audio": "both 語末の摩擦から弱い of への接続を、二つの語を分離し過ぎない練習として確認。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 two と three に続く数量詞を別々の発話で回収できる原稿。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "カップ、鍵、カード、予備機への変更で対象の個数と全称の範囲を確認できる。提示された組の大きさを受けて答える必要がある。 想起で赤い鍵の範囲を問い、五本そろっている場合の不足数を求めてから、機材と電池を別々の組として判断する。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L03-U04 と一致。旧版の出典確認・指摘を継承した。"
+}

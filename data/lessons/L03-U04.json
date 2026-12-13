@@ -247,6 +247,93 @@
         "variant": "米語",
         "sha256": "3034bc12bf96904d92fb146a8da6d02f7927e83b02313fa1e2312fa7f8c1bcce"
       }
+    },
+    {
+      "id": "L03-U04.listeningExtension",
+      "en": "We have two microphones. Both of them work. We have three batteries. All of them are charged.",
+      "ja": "マイクが二本あり、両方とも動きます。電池が三本あり、すべて充電済みです。",
+      "analysis": "二本を Both of them、三本を All of them で受けます。them が何を指すかは直前の文で決まります。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "two",
+          "gloss": "二本の"
+        },
+        {
+          "surface": "microphones",
+          "gloss": "マイクの複数形"
+        },
+        {
+          "surface": "Both",
+          "senseRef": "L03-U04.both.pair"
+        },
+        {
+          "surface": "of",
+          "senseRef": "L03-U04.of.partitive"
+        },
+        {
+          "surface": "them",
+          "gloss": "それら"
+        },
+        {
+          "surface": "work",
+          "gloss": "動く"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "three",
+          "gloss": "三本の"
+        },
+        {
+          "surface": "batteries",
+          "gloss": "電池の複数形"
+        },
+        {
+          "surface": "All",
+          "senseRef": "L03-U04.all.whole"
+        },
+        {
+          "surface": "of",
+          "senseRef": "L03-U04.of.partitive"
+        },
+        {
+          "surface": "them",
+          "gloss": "それら"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "charged",
+          "gloss": "充電済みの"
+        }
+      ],
+      "audio": {
+        "id": "L03-U04-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2be79c2abfec0eba7d6913b0dd911fb765cfcbdee1995646432c53f2a479f720"
+      },
+      "constructionRefs": [
+        "L03-U04.quantifier"
+      ]
     }
   ],
   "constructions": [
@@ -354,6 +441,23 @@
       ]
     },
     {
+      "id": "L03-U04.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "二本の鍵の色を聞きます。赤い鍵は一本だけですか。どの語で判断しましたか。",
+      "answer": "二本とも赤です。冒頭で両方と聞こえます。　Both of them are red.",
+      "reason": "Both は二つを一組にして全て含めます。of them は話題の鍵を指します。",
+      "objectiveRefs": [
+        "L03-U04-goal-listening"
+      ],
+      "targets": [
+        "L03-U04.quantifier",
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.sound.ofWeak"
+      ],
+      "sentenceRef": "L03-U04-line2"
+    },
+    {
       "id": "L03-U04-processing",
       "stage": "processing",
       "prompt": "青い箱が三つ、白い箱が二つ。Both are empty. だけで白い箱と断定できますか。",
@@ -449,6 +553,22 @@
       ]
     },
     {
+      "id": "L03-U04.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で備品の報告を聞きます。何本の鍵がここにあり、その組で足りない鍵は何本ですか。",
+      "answer": "五本ともここにあり、不足はゼロです。　All five keys are here.",
+      "reason": "All のすぐ後ろの five が組の大きさです。all だけを聞いても五本という数は決まりません。",
+      "objectiveRefs": [
+        "L03-U04-goal-listening"
+      ],
+      "targets": [
+        "L03-U04.quantifier",
+        "L03-U04.all.whole",
+        "L03-U04.sound.ofWeak"
+      ],
+      "sentenceRef": "L03-U04-line1"
+    },
+    {
       "id": "L03-U04-transfer",
       "stage": "transfer",
       "prompt": "会場で机二台と椅子六脚を手配しました。それぞれ全部到着済みと伝えます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -467,6 +587,24 @@
         "L03-U04.quantifier",
         "L03-U04.sound.ofWeak"
       ]
+    },
+    {
+      "id": "L03-U04.hear.transfer",
+      "stage": "transfer",
+      "prompt": "録音室の機材を確認しています。使えるマイクは何本、充電が済んだ電池は何本ですか。それぞれ全数かどうかも答えます。",
+      "answer": "マイクは二本とも使え、電池は三本全部が充電済みです。　We have two microphones. Both of them work. We have three batteries. All of them are charged.",
+      "reason": "最初の Both of them は二本のマイク。次の All of them は直前に出た三本の電池を指します。",
+      "objectiveRefs": [
+        "L03-U04-goal-listening"
+      ],
+      "targets": [
+        "L03-U04.quantifier",
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.all.whole",
+        "L03-U04.sound.ofWeak"
+      ],
+      "sentenceRef": "L03-U04.listeningExtension"
     }
   ],
   "columns": [

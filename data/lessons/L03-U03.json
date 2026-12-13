@@ -290,6 +290,73 @@
         "variant": "米語",
         "sha256": "c5822dae75f3125c05c747e35925a1e7294a9057e60d06548da96b5c72c8f2b6"
       }
+    },
+    {
+      "id": "L03-U03.listeningExtension",
+      "en": "The writer will read the title and rewrite the last two lines.",
+      "ja": "書き手は題名を読み、最後の二行を書き直す予定です。",
+      "analysis": "writer が両方を担当します。read と rewrite を and でつなぎ、読みと書き直しを区別します。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "writer",
+          "senseRef": "L03-U03.writer.author"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定"
+        },
+        {
+          "surface": "read",
+          "senseRef": "L03-U03.read.text"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "title",
+          "gloss": "題名"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "rewrite",
+          "gloss": "書き直す"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "lines",
+          "gloss": "行の複数形"
+        }
+      ],
+      "audio": {
+        "id": "L03-U03-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "47621793d7b24d312aa34c102961533aa7f91b37ef866c278a870089b7459615"
+      },
+      "constructionRefs": [
+        "L03-U03.affix"
+      ]
     }
   ],
   "constructions": [
@@ -396,6 +463,22 @@
       ]
     },
     {
+      "id": "L03-U03.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "音声を聞いて、作業する人と繰り返す動作を答えます。何かを書き直しますか。",
+      "answer": "書き手がメモを読み直します。書き直すとは言っていません。　The writer will reread the note.",
+      "reason": "writer は役割を表す人の名です。will の後の reread は再度読むという動作です。",
+      "objectiveRefs": [
+        "L03-U03-goal-listening"
+      ],
+      "targets": [
+        "L03-U03.affix",
+        "L03-U03.writer.author",
+        "L03-U03.sound.prefix"
+      ],
+      "sentenceRef": "L03-U03-line2"
+    },
+    {
       "id": "L03-U03-processing",
       "stage": "processing",
       "prompt": "The writer will reread the title. The reader will rewrite it. 文字を変えるのはどちら？",
@@ -489,6 +572,21 @@
       ]
     },
     {
+      "id": "L03-U03.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を少し置いて、修正の依頼を聞きます。読むだけで足りますか。作業する範囲も答えます。",
+      "answer": "読むだけでは足りません。最初の一行を書き直します。　Please rewrite the first line.",
+      "reason": "rewrite はもう一度書くことです。first がどの行かを絞ります。",
+      "objectiveRefs": [
+        "L03-U03-goal-listening"
+      ],
+      "targets": [
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ],
+      "sentenceRef": "L03-U03-line4"
+    },
+    {
       "id": "L03-U03-transfer",
       "stage": "transfer",
       "prompt": "回覧板の編集係として、書き手に通知を読んで返事を書き、その返事を読み直してほしいと段取りを共有します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -507,6 +605,23 @@
         "L03-U03.affix",
         "L03-U03.sound.prefix"
       ]
+    },
+    {
+      "id": "L03-U03.hear.transfer",
+      "stage": "transfer",
+      "prompt": "ラジオの原稿を仕上げています。題名を読むのは誰で、どの部分を書き直す予定ですか。そのまま読む部分と区別します。",
+      "answer": "書き手が題名を読み、最後の二行を書き直す予定です。　The writer will read the title and rewrite the last two lines.",
+      "reason": "read は題名を読む動作。二つ目の rewrite にだけやり直しの印があり、last two lines が書き直す範囲です。",
+      "objectiveRefs": [
+        "L03-U03-goal-listening"
+      ],
+      "targets": [
+        "L03-U03.affix",
+        "L03-U03.writer.author",
+        "L03-U03.read.text",
+        "L03-U03.sound.prefix"
+      ],
+      "sentenceRef": "L03-U03.listeningExtension"
     }
   ],
   "columns": [

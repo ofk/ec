@@ -286,6 +286,77 @@
         "variant": "米語",
         "sha256": "2c318717666170a1d5f7f6c59fc96b66cdd317b2bbab6fa56d213907111b63bf"
       }
+    },
+    {
+      "id": "L03-U09.listeningExtension",
+      "en": "When the teacher arrived, we were singing. Then we took a short break.",
+      "ja": "先生が着いたとき、私たちは歌っていました。それから短い休憩を取りました。",
+      "analysis": "When で到着時を定め、were singing で途中の動作を示します。took a short break はその後の一つの出来事です。",
+      "tokens": [
+        {
+          "surface": "When",
+          "senseRef": "L03-U09.when.time"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "teacher",
+          "gloss": "先生"
+        },
+        {
+          "surface": "arrived",
+          "senseRef": "L03-U09.arrive.reach"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜していた"
+        },
+        {
+          "surface": "singing",
+          "gloss": "歌っている"
+        },
+        {
+          "surface": "Then",
+          "gloss": "その後"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "took",
+          "gloss": "取った"
+        },
+        {
+          "surface": "a",
+          "gloss": "一回の"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "break",
+          "gloss": "休憩"
+        }
+      ],
+      "audio": {
+        "id": "L03-U09-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "76d02a87220843ed091f02c434b3fa05654199313ad6fd59283f4d7e6ec2b928"
+      },
+      "constructionRefs": [
+        "L03-U09.pastProgressive"
+      ]
     }
   ],
   "constructions": [
@@ -393,6 +464,23 @@
       ]
     },
     {
+      "id": "L03-U09.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を伏せて到着時の報告を聞きます。着いたのは誰ですか。その時点でサムは何をしていましたか。",
+      "answer": "到着したのは話し手です。サムは何かを読んでいる途中でした。　When I arrived, Sam was reading.",
+      "reason": "When の直後の I が arrived の主語です。Sam was reading はそのときの様子を示し、読んでいた物は特定していません。",
+      "objectiveRefs": [
+        "L03-U09-goal-listening"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive",
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.sound.timeline"
+      ],
+      "sentenceRef": "L03-U09-line1"
+    },
+    {
       "id": "L03-U09-processing",
       "stage": "processing",
       "prompt": "I was cooking when the bus arrived. Then I called Jo. バス到着より前に電話をしたことは読み取れますか。",
@@ -488,6 +576,23 @@
       ]
     },
     {
+      "id": "L03-U09.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で二人の状況を聞きます。到着したのはどちらですか。その時に別の人は書き終えていましたか。",
+      "answer": "到着したのはベンです。アナはまだ書いている途中でした。　While Ana was writing, Ben arrived.",
+      "reason": "先頭の While から writing までが進行中の動作で、後ろの Ben arrived が重なった出来事です。",
+      "objectiveRefs": [
+        "L03-U09-goal-listening"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive",
+        "L03-U09.while.during",
+        "L03-U09.arrive.reach",
+        "L03-U09.sound.timeline"
+      ],
+      "sentenceRef": "L03-U09-line4"
+    },
+    {
       "id": "L03-U09-transfer",
       "stage": "transfer",
       "prompt": "会議の記録係です。皆が待つ間に先生が到着、そのとき私は地図を書いていたと伝えます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -506,6 +611,23 @@
         "L03-U09.pastProgressive",
         "L03-U09.sound.timeline"
       ]
+    },
+    {
+      "id": "L03-U09.hear.transfer",
+      "stage": "transfer",
+      "prompt": "音楽教室の録音メモです。先生が着いた時点で生徒がしていたことと、その次にしたことを順に記録します。",
+      "answer": "到着時には歌っている途中で、その後に短い休憩を取りました。　When the teacher arrived, we were singing. Then we took a short break.",
+      "reason": "arrived が時点を決め、were singing はそこに重なる活動です。Then が次の出来事を導きます。",
+      "objectiveRefs": [
+        "L03-U09-goal-listening"
+      ],
+      "targets": [
+        "L03-U09.pastProgressive",
+        "L03-U09.when.time",
+        "L03-U09.arrive.reach",
+        "L03-U09.sound.timeline"
+      ],
+      "sentenceRef": "L03-U09.listeningExtension"
     }
   ],
   "columns": [

@@ -1,0 +1,41 @@
+{
+  "id": "hear-L03-U08",
+  "schemaVersion": 1,
+  "entityId": "L03-U08",
+  "contentHash": "40cb4ce7480bd9aed6aebeedb4ba696671568536da567b0483445a8c585740cf",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。finish 609、already 302、yet 311。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の現在完了。英作文で肯定・否定を一覧と報告書に振り分けて現在の状況を示している。"
+    },
+    {
+      "sourceRef": "cgAdv8",
+      "locator": "Present perfect simple: uses、Past events, present results、Time + for and since",
+      "check": "過去の一回の出来事と今の関連、for と since による現在まで続く状態の説明を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験の聴解指定にある「出荷可能」は検査の完了だけからは保証できない。",
+      "resolution": "「検査を終えた品目を問う」への指定変更を確認。適合の推定が不要になった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "already と yet の位置、has の一致、短縮形を確認した。finish the hall の解釈には片付けを共有する場面が前置きされている。 聴解追加分ではhaven't finished と we've already finished が同じ動詞で未完と完了を対照させる。",
+  "translation": "テストと報告書の完了と未完を逆転させず、yet を含む質問では完了したと決めつけていない。 展覧会の設定に合わせ map を会場図とし、ポスターとの完了状況の違いを訳している。",
+  "scope": "中学の現在完了。英作文で肯定・否定を一覧と報告書に振り分けて現在の状況を示している。 通常課題の検査と報告書を会場図とポスターに替え、未完を先に聞かせる。",
+  "audio": "I've、we've の語末と finished の末尾、haven't を含む原稿を照合。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 not と yet を離して聞いた後に haven’t と we've の異なる短縮を対照できる。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "出荷判定を含む試験では、検査を終えたかどうかと合格したかを区別する必要がある。 一覧を仕上げた本人を I から回収できる。印刷できるのは完成後という条件を設問に置いて判断を可能にした点も確認。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L03-U08 と一致。旧版の出典確認・指摘を継承した。"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hear-L03-U07-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U07-column",
+  "contentHash": "2750be040640314b165b1d924ae6abee489bbb7b285703377c5a8292960ee02a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv7",
+      "locator": "Indirect objects 本文と動詞一覧",
+      "check": "Indirect objects の動詞一覧で give と tell が to 群、buy が for 群であることと、語順を変えた用例表を照合。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "紙の券で後続文との両立を検査し、購入と譲渡のどの段階に注目したかを説明。send to による反例と電子券の場合を分けたことで、前置詞や物理的位置だけによる推論の過大さが分かる。 旧審査 review-basic-L03-U07-column との照合でコラムと依存資料に変更がなく、出典確認・配点を継承。購入が直ちに譲渡や使用を意味しないことを再訪でも維持し、受益者と宛先を切り分ける前提に整合。"
+}

@@ -275,6 +275,61 @@
         "variant": "米語",
         "sha256": "c08db09bddd955b348e7d3384d4d777d7c134e9de7ec9acba8cbe35717faab44"
       }
+    },
+    {
+      "id": "L03-U07.listeningExtension",
+      "en": "Buy a notebook for Kim. Tell Sam the price.",
+      "ja": "キムのためにノートを一冊買ってください。サムには値段を伝えてください。",
+      "analysis": "buy では品物の後に for Kim、tell では Sam の後に伝える情報 the price を置きます。",
+      "tokens": [
+        {
+          "surface": "Buy",
+          "senseRef": "L03-U07.buy.purchase"
+        },
+        {
+          "surface": "a",
+          "gloss": "一冊の"
+        },
+        {
+          "surface": "notebook",
+          "gloss": "ノート"
+        },
+        {
+          "surface": "for",
+          "senseRef": "L03-U07.for.benefit"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "キム"
+        },
+        {
+          "surface": "Tell",
+          "senseRef": "L03-U07.tell.inform"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "サム"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "price",
+          "gloss": "値段"
+        }
+      ],
+      "audio": {
+        "id": "L03-U07-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "62af7dda529f04f1d382ddc08c49a1a8166a6bd9865044e2428caec7f5b3f953"
+      },
+      "constructionRefs": [
+        "L03-U07.dative"
+      ]
     }
   ],
   "constructions": [
@@ -381,6 +436,22 @@
       ]
     },
     {
+      "id": "L03-U07.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "店での短い依頼を聞きます。何かを買うように頼みましたか。誰にどんな情報を渡せばよいか答えます。",
+      "answer": "買い物の依頼ではありません。話した本人に値段を伝えます。　Tell me the price.",
+      "reason": "Tell のすぐ後の me が聞きたい人、the price が伝える情報です。",
+      "objectiveRefs": [
+        "L03-U07-goal-listening"
+      ],
+      "targets": [
+        "L03-U07.dative",
+        "L03-U07.tell.inform",
+        "L03-U07.sound.beneficiary"
+      ],
+      "sentenceRef": "L03-U07-line2"
+    },
+    {
       "id": "L03-U07-processing",
       "stage": "processing",
       "prompt": "I bought Sam a book. I gave it to Ann. 本は誰のために買い、誰に渡しましたか。",
@@ -476,6 +547,23 @@
       ]
     },
     {
+      "id": "L03-U07.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し置いて二つの作業を聞きます。誰のために買うのか、誰に送るのかを分けてください。",
+      "answer": "アナのための地図で、送り先はトムです。　Buy a map for Ana. Send it to Tom.",
+      "reason": "buy に続く for Ana と、send に続く to Tom を区別します。地図が届いたかどうかまでは述べていません。",
+      "objectiveRefs": [
+        "L03-U07-goal-listening"
+      ],
+      "targets": [
+        "L03-U07.dative",
+        "L03-U07.buy.purchase",
+        "L03-U07.for.benefit",
+        "L03-U07.sound.beneficiary"
+      ],
+      "sentenceRef": "L03-U07-line4"
+    },
+    {
       "id": "L03-U07-transfer",
       "stage": "transfer",
       "prompt": "店員に色違いの鞄の値段を聞き、それを友人用に買うと同行者に伝え、受け渡しも頼みます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -494,6 +582,24 @@
         "L03-U07.dative",
         "L03-U07.sound.beneficiary"
       ]
+    },
+    {
+      "id": "L03-U07.hear.transfer",
+      "stage": "transfer",
+      "prompt": "研修の準備です。誰のためにノートを買い、誰に金額を知らせますか。名前と役割を組にして答えます。",
+      "answer": "キムのためにノートを買い、値段をサムに知らせます。　Buy a notebook for Kim. Tell Sam the price.",
+      "reason": "for の後に、誰のために買うのかが示されます。Tell の後は先に情報を聞く人、次に伝える内容が来ます。",
+      "objectiveRefs": [
+        "L03-U07-goal-listening"
+      ],
+      "targets": [
+        "L03-U07.dative",
+        "L03-U07.buy.purchase",
+        "L03-U07.for.benefit",
+        "L03-U07.tell.inform",
+        "L03-U07.sound.beneficiary"
+      ],
+      "sentenceRef": "L03-U07.listeningExtension"
     }
   ],
   "columns": [

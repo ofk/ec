@@ -297,6 +297,77 @@
         "variant": "米語",
         "sha256": "a24b5b52697c0b4979f2bea6e274ba2593070b53504a8290d66c6b200775773b"
       }
+    },
+    {
+      "id": "L03-U01.listeningExtension",
+      "en": "Go to the room next to the meeting room. Use the green door.",
+      "ja": "会議室の隣の部屋へ行ってください。緑のドアを使ってください。",
+      "analysis": "最初の room を next to the meeting room で限定し、次の指示で入口を指定します。",
+      "tokens": [
+        {
+          "surface": "Go",
+          "gloss": "行く"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L03-U01.room.space"
+        },
+        {
+          "surface": "next",
+          "senseRef": "L03-U01.next.beside"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議用の"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L03-U01.room.space"
+        },
+        {
+          "surface": "Use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "green",
+          "gloss": "緑色の"
+        },
+        {
+          "surface": "door",
+          "senseRef": "L03-U01.door.entry"
+        }
+      ],
+      "audio": {
+        "id": "L03-U01-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "57b3ce955bb370780e44ee243f27b1a2470f86807a189159957eb0fd2b129909"
+      },
+      "constructionRefs": [
+        "L03-U01.modifier"
+      ]
     }
   ],
   "constructions": [
@@ -404,6 +475,23 @@
       ]
     },
     {
+      "id": "L03-U01.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "備品の案内を聞いてください。机は事務室の中ですか。その隣ですか。場所を絞る手掛かりも答えます。",
+      "answer": "事務室の隣の部屋です。　The room next to the office has a desk.",
+      "reason": "最初の room に next to the office が続きます。机があるのはこのひとまとまりが指す部屋です。",
+      "objectiveRefs": [
+        "L03-U01-goal-listening"
+      ],
+      "targets": [
+        "L03-U01.modifier",
+        "L03-U01.room.space",
+        "L03-U01.next.beside",
+        "L03-U01.sound.headStress"
+      ],
+      "sentenceRef": "L03-U01-line1"
+    },
+    {
       "id": "L03-U01-processing",
       "stage": "processing",
       "prompt": "掲示に The room with two doors is open. The room with one door is closed. 入れるのはどちらの部屋？",
@@ -500,6 +588,23 @@
       ]
     },
     {
+      "id": "L03-U01.hear.revisit",
+      "stage": "revisit",
+      "prompt": "しばらく後で再生し、開いている物を答えます。会議室そのものが使えるとまで判断できますか。",
+      "answer": "開いているのは会議室のドア。部屋が使えるかはまだ分かりません。　The door to the meeting room is open.",
+      "reason": "最初の door が中心です。to the meeting room はどのドアかを示し、利用の可否には触れていません。",
+      "objectiveRefs": [
+        "L03-U01-goal-listening"
+      ],
+      "targets": [
+        "L03-U01.modifier",
+        "L03-U01.door.entry",
+        "L03-U01.room.space",
+        "L03-U01.sound.headStress"
+      ],
+      "sentenceRef": "L03-U01-line2"
+    },
+    {
       "id": "L03-U01-transfer",
       "stage": "transfer",
       "prompt": "別の建物で会議室を探す人に、赤いドアの隣の部屋が会議室だと案内します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -518,6 +623,24 @@
         "L03-U01.modifier",
         "L03-U01.sound.headStress"
       ]
+    },
+    {
+      "id": "L03-U01.hear.transfer",
+      "stage": "transfer",
+      "prompt": "写真展で受付の場所を尋ねました。どの部屋を目印にして、どの色のドアから入ればよいですか。",
+      "answer": "会議室の隣の部屋を選び、緑のドアから入ります。　Go to the room next to the meeting room. Use the green door.",
+      "reason": "最初の next to は会議室に隣接する部屋を指定します。次の文では green がドアの色です。",
+      "objectiveRefs": [
+        "L03-U01-goal-listening"
+      ],
+      "targets": [
+        "L03-U01.modifier",
+        "L03-U01.room.space",
+        "L03-U01.next.beside",
+        "L03-U01.door.entry",
+        "L03-U01.sound.headStress"
+      ],
+      "sentenceRef": "L03-U01.listeningExtension"
     }
   ],
   "columns": [

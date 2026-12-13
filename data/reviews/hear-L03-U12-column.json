@@ -1,0 +1,29 @@
+{
+  "id": "hear-L03-U12-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U12-column",
+  "contentHash": "7bcd2d3c4996eab6f31b05fcb99f5427ab7c887827430354fadfeff4cf1a9951",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv12",
+      "locator": "agree verb の HAVE THE SAME OPINION・SAY YES・BE THE SAME",
+      "check": "同じ意見、共同での決定または提案への同意、情報の一致を辞書の三つの区分で確認した。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "省かれた話題を候補に分け、直前の質問が絞られた場合との対比で短い返事の解釈を説明。辞書の語義を会話の効力の十分条件とせず、予約への同意と実行も区別する。 旧審査 review-basic-L03-U12-column との照合でコラムと依存資料に変更がなく、出典確認・配点を継承。日付への賛同と配布方法の提案を独立に示しており、合意がどの話題まで及ぶかを問う議論に新証拠を持ち込んでいない。"
+}

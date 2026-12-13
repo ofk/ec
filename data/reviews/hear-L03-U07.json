@@ -1,0 +1,41 @@
+{
+  "id": "hear-L03-U07",
+  "schemaVersion": 1,
+  "entityId": "L03-U07",
+  "contentHash": "ec8eda1d242dd0cc32d23da7e636c4aee1c4c00b13ed9f7bfcf7bf1401c5845b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。buy 242、tell 103、for 12。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の二重目的語。me と one、me と the price を連続させて、直接目的語の代名詞・名詞の両型を作文で実演する。"
+    },
+    {
+      "sourceRef": "cgAdv7",
+      "locator": "Indirect objects 本文と動詞一覧",
+      "check": "Indirect objects の動詞一覧で give と tell が to 群、buy が for 群であることと、語順を変えた用例表を照合。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "再訪と転移で購入の受益者を使い手と決め付け、さらに「金額を聞く相手」が誰に伝えるかを曖昧にした。",
+      "resolution": "正本を再読し、誰のために買うか、誰に送り、誰に金額を知らせるかという問いと理由に修正されたことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "buy と give の交替の違いを、購入と譲渡の物と人の順で説明。tell me the price は物の代わりに情報を扱う例になる。 聴解追加分ではBuy a notebook for Kim と Tell Sam the price で人を置く位置が異なり、後者で伝える情報は価格。",
+  "translation": "切符の購入目的の人物と送り先を別々に保持。one は同種の一つ、it は対象の指定後という注釈も整合。 日本語でもキムのための買い物と、サムへの価格の伝達が明瞭。",
+  "scope": "中学の二重目的語。me と one、me と the price を連続させて、直接目的語の代名詞・名詞の両型を作文で実演する。 地図を買う相手と送付先が異なる場面から、物を買う相手と情報を渡す相手の役割分けに移る。",
+  "audio": "for Ana と to Tom で前置詞を弱くする練習を確認。前置詞自体の訂正なら強く読めるとの補足がある。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。 for Ana と to Tom、続いて for Kim と Tell Sam の人名の位置を聞き取れる原稿。 追加の米語合成音声1件も原稿とメタデータのみを確認し、実聴はしていない。",
+  "assessment": "購入・送付に加え、教える情報を住所に置換している。書く側が誰のためか、誰に渡すかを区別する課題がある。 価格を知らせる依頼、地図の購入と送付、研修の準備をそれぞれ異なる人物関係で確認できる。 追加3活動と転移用の1例を除いた指紋は旧審査 review-basic-L03-U07 と一致。旧版の出典確認・指摘を継承した。"
+}

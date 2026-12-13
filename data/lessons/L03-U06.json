@@ -253,6 +253,61 @@
         "variant": "米語",
         "sha256": "70d9cc7d164f79f27080622a7844460cc5c7a345b6c0e812c6fcde6009564ac2"
       }
+    },
+    {
+      "id": "L03-U06.listeningExtension",
+      "en": "The market became busy. Ken kept the path clear.",
+      "ja": "市場はにぎやかになりました。ケンは通路を空けておきました。",
+      "analysis": "became の後の busy は主語の変化です。kept の後では目的語 the path を clear が説明します。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "market",
+          "gloss": "市場"
+        },
+        {
+          "surface": "became",
+          "senseRef": "L03-U06.become.change"
+        },
+        {
+          "surface": "busy",
+          "gloss": "にぎやかな"
+        },
+        {
+          "surface": "Ken",
+          "gloss": "ケン"
+        },
+        {
+          "surface": "kept",
+          "senseRef": "L03-U06.keep.maintain"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "path",
+          "gloss": "通路"
+        },
+        {
+          "surface": "clear",
+          "gloss": "通行を妨げる物がない"
+        }
+      ],
+      "audio": {
+        "id": "L03-U06-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1303d093197ad49c4f9e0cf691eada971c182a7f70a09cd0c4cb3cae5dcda4bf"
+      },
+      "constructionRefs": [
+        "L03-U06.complement"
+      ]
     }
   ],
   "constructions": [
@@ -359,6 +414,22 @@
       ]
     },
     {
+      "id": "L03-U06.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "紹介を聞いて、案内役に新たになったのは誰か答えます。別の人を案内役と呼んだ話ですか。",
+      "answer": "サムが案内役になりました。別の人の呼び方は出てきません。　Sam became a guide.",
+      "reason": "became の直後の a guide は、最初に聞こえた Sam が何になったかを示します。",
+      "objectiveRefs": [
+        "L03-U06-goal-listening"
+      ],
+      "targets": [
+        "L03-U06.complement",
+        "L03-U06.become.change",
+        "L03-U06.sound.complementBeat"
+      ],
+      "sentenceRef": "L03-U06-line1"
+    },
+    {
       "id": "L03-U06-processing",
       "stage": "processing",
       "prompt": "We call him Leo. He became a cook. 料理人とレオの関係は？",
@@ -453,6 +524,22 @@
       ]
     },
     {
+      "id": "L03-U06.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を置いて聞きます。きれいなのは人でしょうか、場所でしょうか。誰がその状態を保ちますか。",
+      "answer": "部屋をきれいに保つのは私たちです。　We keep the room clean.",
+      "reason": "keep と clean の間にある the room が、きれいな状態を保つ対象です。",
+      "objectiveRefs": [
+        "L03-U06-goal-listening"
+      ],
+      "targets": [
+        "L03-U06.complement",
+        "L03-U06.keep.maintain",
+        "L03-U06.sound.complementBeat"
+      ],
+      "sentenceRef": "L03-U06-line2"
+    },
+    {
       "id": "L03-U06-transfer",
       "stage": "transfer",
       "prompt": "転校先で友人の紹介。友人は教師になり、生徒は先生をサムと呼びます。先生は教室をきれいに保ちます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -471,6 +558,23 @@
         "L03-U06.complement",
         "L03-U06.sound.complementBeat"
       ]
+    },
+    {
+      "id": "L03-U06.hear.transfer",
+      "stage": "transfer",
+      "prompt": "市場で、ある場所の様子が変わりました。一方で係の人が保った状態もあります。何がどう変わり、何をどう保ちましたか。",
+      "answer": "市場はにぎやかになり、ケンは通路を空けておきました。　The market became busy. Ken kept the path clear.",
+      "reason": "busy が説明するのは市場です。kept の後の the path に clear が続き、通路に物を置かない状態を示します。",
+      "objectiveRefs": [
+        "L03-U06-goal-listening"
+      ],
+      "targets": [
+        "L03-U06.complement",
+        "L03-U06.become.change",
+        "L03-U06.keep.maintain",
+        "L03-U06.sound.complementBeat"
+      ],
+      "sentenceRef": "L03-U06.listeningExtension"
     }
   ],
   "columns": [

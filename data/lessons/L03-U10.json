@@ -255,6 +255,69 @@
         "variant": "米語",
         "sha256": "256ba72bb4c562f553944b638c9c15153cbd545a34bd6b50ba972389b955995e"
       }
+    },
+    {
+      "id": "L03-U10.listeningExtension",
+      "en": "You may borrow this tool, but you must return it today.",
+      "ja": "この道具を借りてもかまいませんが、今日中に返さなければなりません。",
+      "analysis": "may borrow で許可、must return で義務を示します。it は同じ道具です。",
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "may",
+          "senseRef": "L03-U10.may.permission"
+        },
+        {
+          "surface": "borrow",
+          "gloss": "借りる"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "tool",
+          "gloss": "道具"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "must",
+          "senseRef": "L03-U10.must.obligation"
+        },
+        {
+          "surface": "return",
+          "gloss": "返す"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日中に"
+        }
+      ],
+      "audio": {
+        "id": "L03-U10-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "96e91e76e360851f2022a5975046593cbec3317ab050f8b8fa5fd804b1284a54"
+      },
+      "constructionRefs": [
+        "L03-U10.permission"
+      ]
     }
   ],
   "constructions": [
@@ -361,6 +424,22 @@
       ]
     },
     {
+      "id": "L03-U10.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "受付に来た人の一言です。何の許可を求めていますか。既に使ってよいという返事まで聞こえましたか。",
+      "answer": "この部屋を使ってよいか尋ねています。返事はまだです。　May I use this room?",
+      "reason": "最初の May I は自分の行動についての許可を求めるまとまりです。後ろの use this room がしたいことです。",
+      "objectiveRefs": [
+        "L03-U10-goal-listening"
+      ],
+      "targets": [
+        "L03-U10.permission",
+        "L03-U10.may.permission",
+        "L03-U10.sound.modalNot"
+      ],
+      "sentenceRef": "L03-U10-line1"
+    },
+    {
       "id": "L03-U10-processing",
       "stage": "processing",
       "prompt": "You must not eat here. You don't have to leave. その場にいて食べずに待ってもよいですか。",
@@ -455,6 +534,22 @@
       ]
     },
     {
+      "id": "L03-U10.hear.revisit",
+      "stage": "revisit",
+      "prompt": "時間を置いて案内を聞きます。何を先にするとよいと言われましたか。規則として強制されていると分かりますか。",
+      "answer": "先に尋ねた方がよいとの助言です。この言い方だけで強制とは分かりません。　You should ask first.",
+      "reason": "should が勧め、ask が行動、first が順番の手掛かりです。",
+      "objectiveRefs": [
+        "L03-U10-goal-listening"
+      ],
+      "targets": [
+        "L03-U10.permission",
+        "L03-U10.should.advice",
+        "L03-U10.sound.modalNot"
+      ],
+      "sentenceRef": "L03-U10-line2"
+    },
+    {
       "id": "L03-U10-transfer",
       "stage": "transfer",
       "prompt": "練習室で許可を求める役と係員役の二役をします。窓を開けてもよいか聞き、管理人に聞くことを勧め、ドアは開けてはいけないと答えます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -473,6 +568,23 @@
         "L03-U10.permission",
         "L03-U10.sound.modalNot"
       ]
+    },
+    {
+      "id": "L03-U10.hear.transfer",
+      "stage": "transfer",
+      "prompt": "小さな工房で道具を借ります。借りられる物と、何をいつまでにする必要があるかを分けて答えます。",
+      "answer": "この道具を借りてもよく、今日中に返さなければなりません。　You may borrow this tool, but you must return it today.",
+      "reason": "may が許可するのは borrow、must が必要とするのは return です。today は返す期限を指定します。",
+      "objectiveRefs": [
+        "L03-U10-goal-listening"
+      ],
+      "targets": [
+        "L03-U10.permission",
+        "L03-U10.may.permission",
+        "L03-U10.must.obligation",
+        "L03-U10.sound.modalNot"
+      ],
+      "sentenceRef": "L03-U10.listeningExtension"
     }
   ],
   "columns": [

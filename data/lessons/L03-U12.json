@@ -282,6 +282,89 @@
         "variant": "米語",
         "sha256": "e606546e644e7a7220ca2bbaedb88a335f237e43ab0d7a149c2b3ed31c19e4fd"
       }
+    },
+    {
+      "id": "L03-U12.listeningExtension",
+      "en": "I agree with Sam about the date. Printing costs too much. Let's send the file instead.",
+      "ja": "日付についてはサムに賛成です。印刷にはお金がかかりすぎます。代わりにファイルを送りましょう。",
+      "analysis": "with で賛成する相手、about で話題を示します。費用を理由に、Let's と instead で別の手段を提案します。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "agree",
+          "senseRef": "L03-U12.agree.accept"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "サム"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "Printing",
+          "gloss": "印刷"
+        },
+        {
+          "surface": "costs",
+          "gloss": "費用がかかる"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "much",
+          "gloss": "多く"
+        },
+        {
+          "surface": "Let's",
+          "gloss": "〜しよう"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "instead",
+          "senseRef": "L03-U12.instead.alternative"
+        }
+      ],
+      "audio": {
+        "id": "L03-U12-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7e6c67ba3f73b2eed25cd9d835c13a8547fbf32630830de343a124184fc80167"
+      },
+      "constructionRefs": [
+        "L03-U12.suggestion"
+      ]
     }
   ],
   "constructions": [
@@ -388,6 +471,22 @@
       ]
     },
     {
+      "id": "L03-U12.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "意見を聞きます。誰のどの点に賛成しましたか。場所も合意済みと言えますか。",
+      "answer": "ジョーの時間についての意見に賛成しました。場所への賛成は確認できません。　I agree with Jo about the time.",
+      "reason": "with Jo で相手、about the time で賛成している話題を絞っています。",
+      "objectiveRefs": [
+        "L03-U12-goal-listening"
+      ],
+      "targets": [
+        "L03-U12.suggestion",
+        "L03-U12.agree.accept",
+        "L03-U12.sound.response"
+      ],
+      "sentenceRef": "L03-U12-line2"
+    },
+    {
       "id": "L03-U12-processing",
       "stage": "processing",
       "prompt": "The hall is closed on Friday. The park is open. Let's have our class there instead. 告知の事情と提案の概要を二点でまとめます。",
@@ -481,6 +580,22 @@
       ]
     },
     {
+      "id": "L03-U12.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で意見を聞き、日と時刻のうち、残してよい条件ともう一度相談する条件を分けます。",
+      "answer": "日は賛成。時刻は賛成していないので相談が必要です。　I agree about the day, but not the time.",
+      "reason": "but not の次にある the time が、賛成の対象から外れます。",
+      "objectiveRefs": [
+        "L03-U12-goal-listening"
+      ],
+      "targets": [
+        "L03-U12.suggestion",
+        "L03-U12.agree.accept",
+        "L03-U12.sound.response"
+      ],
+      "sentenceRef": "L03-U12-line4"
+    },
+    {
       "id": "L03-U12-transfer",
       "stage": "transfer",
       "prompt": "勉強会を外で行う案が出ました。発想と日時には賛成でも、雨なら会場を室内に変える案を出します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -499,6 +614,23 @@
         "L03-U12.suggestion",
         "L03-U12.sound.response"
       ]
+    },
+    {
+      "id": "L03-U12.hear.transfer",
+      "stage": "transfer",
+      "prompt": "資料の配り方を相談する音声です。合意した点を一つ、印刷を取りやめたい理由と代わりの方法を一つずつ伝えてください。",
+      "answer": "日付についてサムに賛成。印刷には費用がかかりすぎるので、ファイルの送付を提案しています。　I agree with Sam about the date. Printing costs too much. Let's send the file instead.",
+      "reason": "about の後は the date。次の文が費用の問題、最後の instead が配布方法を替える合図です。",
+      "objectiveRefs": [
+        "L03-U12-goal-listening"
+      ],
+      "targets": [
+        "L03-U12.suggestion",
+        "L03-U12.agree.accept",
+        "L03-U12.instead.alternative",
+        "L03-U12.sound.response"
+      ],
+      "sentenceRef": "L03-U12.listeningExtension"
     }
   ],
   "columns": [

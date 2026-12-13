@@ -1,0 +1,29 @@
+{
+  "id": "hear-L03-U04-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U04-column",
+  "contentHash": "4aa0e8d0ae92431b3d58319559c4bb3b1bd9c70c3b0403624974f23c85ef8bb4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv4",
+      "locator": "Both with nouns、Both with pronouns、Both as a pronoun",
+      "check": "名詞の直前、所有限定詞と組む場合、of と代名詞、代名詞の後置型および代名詞単独の型を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "範囲の提示と英語固有の語順制約を切り分ける。both my bags で既知性だけの説明を、them both で省略だけの説明を検証する。統語的派生の証明とはしていない。 旧審査 review-basic-L03-U04-column との照合でコラムと依存資料に変更がなく、出典確認・配点を継承。二度出る them の範囲が各先行文により変化するため、語順と集合の同定を区別する議論に沿う。"
+}

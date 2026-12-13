@@ -273,6 +273,73 @@
         "variant": "米語",
         "sha256": "ab6952a549693464ca2720710ced5b20f29f87dac0dc34b533407a6fd972251a"
       }
+    },
+    {
+      "id": "L03-U08.listeningExtension",
+      "en": "We haven't finished the map yet, but we've already finished the poster.",
+      "ja": "会場図はまだできていませんが、ポスターはもう仕上げました。",
+      "analysis": "have not finished と have already finished の対比です。but の前後で対象が地図からポスターに替わります。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "yet",
+          "senseRef": "L03-U08.yet.untilNow"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "we've",
+          "gloss": "私たちは〜した"
+        },
+        {
+          "surface": "already",
+          "senseRef": "L03-U08.already.byNow"
+        },
+        {
+          "surface": "finished",
+          "senseRef": "L03-U08.finish.complete"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "poster",
+          "gloss": "ポスター"
+        }
+      ],
+      "audio": {
+        "id": "L03-U08-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "690bc257fa3bacd96c36a009f6a859adc07ce93e4a9fd5c8a70c2ea1391761c3"
+      },
+      "constructionRefs": [
+        "L03-U08.perfect"
+      ]
     }
   ],
   "constructions": [
@@ -380,6 +447,23 @@
       ]
     },
     {
+      "id": "L03-U08.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "地図係の報告を聞きます。現時点で完成扱いにできますか。判断に使った否定の語と末尾の語を答えます。",
+      "answer": "まだ完成していません。否定の not と末尾の yet が手掛かりです。　We have not finished the map yet.",
+      "reason": "have と finished の間を聞きます。finished だけを聞いて完了と判断すると報告が逆になります。",
+      "objectiveRefs": [
+        "L03-U08-goal-listening"
+      ],
+      "targets": [
+        "L03-U08.perfect",
+        "L03-U08.finish.complete",
+        "L03-U08.yet.untilNow",
+        "L03-U08.sound.contractHave"
+      ],
+      "sentenceRef": "L03-U08-line2"
+    },
+    {
       "id": "L03-U08-processing",
       "stage": "processing",
       "prompt": "I've already finished the test. I haven't finished the list yet. 今どちらを提出できそうですか。",
@@ -475,6 +559,23 @@
       ]
     },
     {
+      "id": "L03-U08.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で別の報告を聞きます。何がもう済んでいますか。話し手は一人分と班全体のどちらの作業として述べていますか。",
+      "answer": "話し手が一覧を仕上げました。自分の作業として述べています。　I have already finished the list.",
+      "reason": "I で始まり、have と finished の間に already があります。作業の対象は the list です。",
+      "objectiveRefs": [
+        "L03-U08-goal-listening"
+      ],
+      "targets": [
+        "L03-U08.perfect",
+        "L03-U08.already.byNow",
+        "L03-U08.finish.complete",
+        "L03-U08.sound.contractHave"
+      ],
+      "sentenceRef": "L03-U08-line1"
+    },
+    {
       "id": "L03-U08-transfer",
       "stage": "transfer",
       "prompt": "文化祭の片付けで、会場は清掃済み、台所はまだと仲間に報告します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -493,6 +594,24 @@
         "L03-U08.perfect",
         "L03-U08.sound.contractHave"
       ]
+    },
+    {
+      "id": "L03-U08.hear.transfer",
+      "stage": "transfer",
+      "prompt": "展覧会の準備で、会場図とポスターのうち印刷に回せるのは完成した方だけです。今どちらを印刷し、どちらを待ちますか。",
+      "answer": "先にポスターを印刷し、会場図は待ちます。　We haven't finished the map yet, but we've already finished the poster.",
+      "reason": "最初は haven't と yet が地図の未完成を伝えます。but の後では already がポスターの完成を強調します。",
+      "objectiveRefs": [
+        "L03-U08-goal-listening"
+      ],
+      "targets": [
+        "L03-U08.perfect",
+        "L03-U08.finish.complete",
+        "L03-U08.yet.untilNow",
+        "L03-U08.already.byNow",
+        "L03-U08.sound.contractHave"
+      ],
+      "sentenceRef": "L03-U08.listeningExtension"
     }
   ],
   "columns": [

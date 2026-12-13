@@ -267,6 +267,73 @@
         "variant": "米語",
         "sha256": "e80a9500dd55c8d8817bb12e1a9caab842729fd31b1b76e688d9ec3787d9c0cf"
       }
+    },
+    {
+      "id": "L03-U11.listeningExtension",
+      "en": "The doors open at about seven thirty. The show starts at eight.",
+      "ja": "七時半ごろに開場します。番組は八時に始まります。",
+      "analysis": "at about seven thirty は open の時刻、at eight は starts の時刻です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "doors",
+          "gloss": "扉の複数形"
+        },
+        {
+          "surface": "open",
+          "gloss": "開く"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "about",
+          "senseRef": "L03-U11.about.approximate"
+        },
+        {
+          "surface": "seven",
+          "gloss": "七"
+        },
+        {
+          "surface": "thirty",
+          "gloss": "三十"
+        },
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "show",
+          "gloss": "番組"
+        },
+        {
+          "surface": "starts",
+          "gloss": "始まる"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "eight",
+          "senseRef": "L03-U11.eight.number"
+        }
+      ],
+      "audio": {
+        "id": "L03-U11-hear-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "87c679c005ff121074cbbbe21035a3d0300186a8e0fb7a789c6fddf17c8d4c63"
+      },
+      "constructionRefs": [
+        "L03-U11.reductions"
+      ]
     }
   ],
   "constructions": [
@@ -375,6 +442,24 @@
       ]
     },
     {
+      "id": "L03-U11.hear.retrieval",
+      "stage": "retrieval",
+      "prompt": "案内を聞き、相手に会う時刻をメモします。時刻の前に、幅を持たせる一語はありますか。",
+      "answer": "八時ごろです。時刻の前に about があります。　Meet me at about eight.",
+      "reason": "at のすぐ後から数字までを聞きます。短い about が入ると八時はおよその目安になります。",
+      "objectiveRefs": [
+        "L03-U11-goal-listening"
+      ],
+      "targets": [
+        "L03-U11.reductions",
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.sound.reduction"
+      ],
+      "sentenceRef": "L03-U11-line2"
+    },
+    {
       "id": "L03-U11-processing",
       "stage": "processing",
       "prompt": "The shop opens at eight. Our bus arrives at about eight. 到着時に店は必ず開いていますか。",
@@ -472,6 +557,24 @@
       ]
     },
     {
+      "id": "L03-U11.hear.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で確認のやり取りを聞きます。言い直しで変わったのは数字でしょうか、時刻の正確さでしょうか。最終的な指定を答えます。",
+      "answer": "数字は同じ八です。「ごろ」を外し、八時と指定し直しています。　At about eight? No, at eight.",
+      "reason": "No の後に at eight とあり、最初の about が消えています。",
+      "objectiveRefs": [
+        "L03-U11-goal-listening"
+      ],
+      "targets": [
+        "L03-U11.reductions",
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.sound.reduction"
+      ],
+      "sentenceRef": "L03-U11-line4"
+    },
+    {
       "id": "L03-U11-transfer",
       "stage": "transfer",
       "prompt": "列車の時刻を確認する友人に、出発は八時、改札に集まるのは七時四十分ごろと連絡します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
@@ -490,6 +593,24 @@
         "L03-U11.reductions",
         "L03-U11.sound.reduction"
       ]
+    },
+    {
+      "id": "L03-U11.hear.transfer",
+      "stage": "transfer",
+      "prompt": "公開録音の朝の連絡です。何時ごろから入場でき、何時に番組が始まりますか。およその時刻を明示して手帳に二つ書きます。",
+      "answer": "入場開始が七時半ごろ、番組の開始は八時です。　The doors open at about seven thirty. The show starts at eight.",
+      "reason": "最初の時刻の前だけに about があります。二文目の at eight は開始予定を八時と指定します。",
+      "objectiveRefs": [
+        "L03-U11-goal-listening"
+      ],
+      "targets": [
+        "L03-U11.reductions",
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.sound.reduction"
+      ],
+      "sentenceRef": "L03-U11.listeningExtension"
     }
   ],
   "columns": [
