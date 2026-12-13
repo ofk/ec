@@ -430,8 +430,8 @@
       "id": "L01-U01.writing",
       "stage": "writing",
       "prompt": "モーター二台が止まるという肯定の単文を点検票に書いてください。",
-      "answer": "The motors stop.",
-      "reason": "二台は複数なので motors にします。台数を明示するなら Two motors stop. でも構いません。",
+      "answer": "Two motors stop.",
+      "reason": "two は二つ。数を明示して複数の motors にし、動詞には s を付けません。",
       "objectiveRefs": [
         "L01-U01.goal.writing"
       ],
@@ -500,8 +500,8 @@
     {
       "id": "L01-U01.transfer",
       "stage": "transfer",
-      "prompt": "換気制御の説明で、先にモーター一台が起動、その後に扇風機数台が停止する仕様を二文で書き、口頭でも伝えます。",
-      "answer": "The motor starts. The fans stop.",
+      "prompt": "換気制御の説明で、先にモーター数台が起動、その後に扇風機一台が起動する仕様を二文で書き、口頭でも伝えます。",
+      "answer": "The motors start. The fan starts.",
       "reason": "文を挙げた順が手順です。単独の動詞だけでは装置も数も伝わりません。語頭の二子音も確認します。",
       "objectiveRefs": [
         "L01-U01.goal.reading",
