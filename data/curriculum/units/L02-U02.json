@@ -51,10 +51,47 @@
   "senseRefs": [
     "L02-U02.will.decision",
     "L02-U02.tomorrow.next",
-    "L02-U02.call.phone"
+    "L02-U02.call.phone",
+    "L02-U02.scene.light",
+    "L02-U02.scene.develop",
+    "L02-U02.scene.remember",
+    "L02-U02.scene.bit",
+    "L02-U02.scene.share",
+    "L02-U02.scene.real",
+    "L02-U02.scene.answer",
+    "L02-U02.scene.sit",
+    "L02-U02.scene.figure",
+    "L02-U02.scene.letter",
+    "L02-U02.scene.decide",
+    "L02-U02.scene.language",
+    "L02-U02.scene.subject",
+    "L02-U02.scene.class",
+    "L02-U02.scene.development",
+    "L02-U02.scene.town",
+    "L02-U02.scene.half",
+    "L02-U02.scene.minute",
+    "L02-U02.scene.food",
+    "L02-U02.scene.clear",
+    "L02-U02.scene.future",
+    "L02-U02.scene.either",
+    "L02-U02.scene.ago",
+    "L02-U02.scene.per",
+    "L02-U02.scene.remain",
+    "L02-U02.scene.top",
+    "L02-U02.scene.break"
   ],
   "constructionRefs": [
-    "L02-U02.future"
+    "L02-U02.future",
+    "L02-U02.usage.language",
+    "L02-U02.usage.subject",
+    "L02-U02.usage.letter",
+    "L02-U02.usage.town",
+    "L02-U02.usage.sit",
+    "L02-U02.usage.share",
+    "L02-U02.usage.break",
+    "L02-U02.usage.develop",
+    "L02-U02.usage.top",
+    "L02-U02.usage.figure"
   ],
   "phonologyRefs": [
     "L02-U02.sound.futureWeak"
@@ -73,7 +110,7 @@
         "count": 5,
         "points": 5,
         "anchor": "I’m going to call Pat tomorrow. / Good. I’ll call Lee. 誰に電話するのが元の予定か。後の人の申し出も説明。",
-        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では既にある予定と会話中の申し出を記述から読み取る力を測る。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では既にある予定と会話中の申し出を記述から読み取る力を測る。 追加で扱える語彙は language（言語）、class（授業）、subject（科目）、decide（決める）、either（どちらか一方の）、letter（手紙）、answer（返事をする）、remember（忘れずに行う）、town（町）、development（開発）、future（将来）、sit（座る）、light（光）、bit（少量）、share（分け合う）、food（食べ物）、half（半分）、break（休憩）、minute（分）、ago（今から〜前に）、develop（身につける）、real（本物の）、top（上部）、remain（そのままでいる）、clear（物のない）、figure（数値）、per（〜当たり）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "既にある予定と会話中の申し出を正確に特定3点、根拠となる表現2点。"
       },
       {
@@ -82,7 +119,7 @@
         "count": 5,
         "points": 5,
         "anchor": "Will you call Mai tomorrow? と聞かせ、依頼の相手と日を答えさせる。",
-        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では明日の出来事と応答の意図を聞き取る力を測る。台本は見せない。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では明日の出来事と応答の意図を聞き取る力を測る。台本は見せない。 追加で扱える語彙は language（言語）、class（授業）、subject（科目）、decide（決める）、either（どちらか一方の）、letter（手紙）、answer（返事をする）、remember（忘れずに行う）、town（町）、development（開発）、future（将来）、sit（座る）、light（光）、bit（少量）、share（分け合う）、food（食べ物）、half（半分）、break（休憩）、minute（分）、ago（今から〜前に）、develop（身につける）、real（本物の）、top（上部）、remain（そのままでいる）、clear（物のない）、figure（数値）、per（〜当たり）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "明日の出来事と応答の意図の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
       },
       {
@@ -91,7 +128,7 @@
         "count": 5,
         "points": 5,
         "anchor": "明日 Sue に電話する既定の予定を述べ、相手が Jan に電話するか will で尋ねる。",
-        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では予定とその場での決定を伝えるための短い英文を書く力を測る。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では予定とその場での決定を伝えるための短い英文を書く力を測る。 追加で扱える語彙は language（言語）、class（授業）、subject（科目）、decide（決める）、either（どちらか一方の）、letter（手紙）、answer（返事をする）、remember（忘れずに行う）、town（町）、development（開発）、future（将来）、sit（座る）、light（光）、bit（少量）、share（分け合う）、food（食べ物）、half（半分）、break（休憩）、minute（分）、ago（今から〜前に）、develop（身につける）、real（本物の）、top（上部）、remain（そのままでいる）、clear（物のない）、figure（数値）、per（〜当たり）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "will と be going toの形2点、意図と情報2点、綴りと区切り1点。"
       },
       {
@@ -100,7 +137,7 @@
         "count": 5,
         "points": 5,
         "anchor": "客先への電話担当が決まっていない場面で自分から電話をかけると申し出る。続けて別の人に明日の電話を will で頼む。",
-        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では予定とその場での決定を伝えるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では予定とその場での決定を伝えるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。 追加で扱える語彙は language（言語）、class（授業）、subject（科目）、decide（決める）、either（どちらか一方の）、letter（手紙）、answer（返事をする）、remember（忘れずに行う）、town（町）、development（開発）、future（将来）、sit（座る）、light（光）、bit（少量）、share（分け合う）、food（食べ物）、half（半分）、break（休憩）、minute（分）、ago（今から〜前に）、develop（身につける）、real（本物の）、top（上部）、remain（そのままでいる）、clear（物のない）、figure（数値）、per（〜当たり）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "情報を伝えて応答2点、will と be going toの使い方2点、通じる発音1点。"
       }
     ]

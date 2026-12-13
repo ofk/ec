@@ -376,6 +376,13 @@ test("the plural history stays closed until chapter credit and closes on reload"
 });
 
 const recordings = Object.keys(manifest.files).filter((f) => f.endsWith(".wav"));
+test("vocabulary entries retain their rank IDs and show natural spelling", async ({ page }) => {
+  await page.goto("/words/L02-U06.scene.TRUE/");
+  await expect(page.locator("h1")).toHaveText("true");
+  await page.goto("/units/L02-U06/");
+  await expect(page.locator("a[href='/words/L02-U06.scene.TRUE/']")).toHaveText("true");
+  await expect(page.getByText("見ずに思い出す", { exact: true }).first()).toBeVisible();
+});
 for (let start = 0; start < recordings.length; start += 150) {
   const group = recordings.slice(start, start + 150);
   test(

@@ -51,10 +51,47 @@
   "senseRefs": [
     "L02-U09.but.contrast",
     "L02-U09.because.cause",
-    "L02-U09.and.add"
+    "L02-U09.and.add",
+    "L02-U09.scene.security",
+    "L02-U09.scene.air",
+    "L02-U09.scene.benefit",
+    "L02-U09.scene.trade",
+    "L02-U09.scene.risk",
+    "L02-U09.scene.news",
+    "L02-U09.scene.standard",
+    "L02-U09.scene.vote",
+    "L02-U09.scene.percent",
+    "L02-U09.scene.focus",
+    "L02-U09.scene.stage",
+    "L02-U09.scene.space",
+    "L02-U09.scene.realize",
+    "L02-U09.scene.data",
+    "L02-U09.scene.single",
+    "L02-U09.scene.address",
+    "L02-U09.scene.performance",
+    "L02-U09.scene.chance",
+    "L02-U09.scene.accept",
+    "L02-U09.scene.society",
+    "L02-U09.scene.technology",
+    "L02-U09.scene.mention",
+    "L02-U09.scene.choice",
+    "L02-U09.scene.save",
+    "L02-U09.scene.common",
+    "L02-U09.scene.culture",
+    "L02-U09.scene.instead"
   ],
   "constructionRefs": [
-    "L02-U09.coordinate"
+    "L02-U09.coordinate",
+    "L02-U09.usage.security",
+    "L02-U09.usage.air",
+    "L02-U09.usage.benefit",
+    "L02-U09.usage.news",
+    "L02-U09.usage.focus",
+    "L02-U09.usage.stage",
+    "L02-U09.usage.single",
+    "L02-U09.usage.realize",
+    "L02-U09.usage.mention",
+    "L02-U09.usage.save"
   ],
   "phonologyRefs": [
     "L02-U09.sound.linkWords"
@@ -73,7 +110,7 @@
         "count": 5,
         "points": 5,
         "anchor": "I can meet on Monday, but I can’t meet on Tuesday because I work. 会える曜日と断る理由を答える。",
-        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では予定の追加と対立、都合がつかない理由を記述から読み取る力を測る。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では予定の追加と対立、都合がつかない理由を記述から読み取る力を測る。 追加で扱える語彙は security（安全対策）、risk（危険）、data（データ）、air（空気）、standard（基準）、benefit（利点）、trade（貿易）、society（社会）、news（知らせ）、vote（投票する）、percent（パーセント）、focus（焦点を当てる）、technology（技術）、culture（文化）、stage（舞台）、space（場所・空間）、performance（公演）、single（一つだけの）、address（住所）、accept（受け付ける）、realize（気づく）、chance（機会）、mention（話に出す）、common（よくある）、choice（選択肢）、save（節約する）、instead（代わりに）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "予定の追加と対立、都合がつかない理由を正確に特定3点、根拠となる表現2点。"
       },
       {
@@ -82,7 +119,7 @@
         "count": 5,
         "points": 5,
         "anchor": "金曜は仕事で無理だが月曜なら可能と伝え、理由と候補日を問う。",
-        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日と制約の因果関係を聞き取る力を測る。台本は見せない。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日と制約の因果関係を聞き取る力を測る。台本は見せない。 追加で扱える語彙は security（安全対策）、risk（危険）、data（データ）、air（空気）、standard（基準）、benefit（利点）、trade（貿易）、society（社会）、news（知らせ）、vote（投票する）、percent（パーセント）、focus（焦点を当てる）、technology（技術）、culture（文化）、stage（舞台）、space（場所・空間）、performance（公演）、single（一つだけの）、address（住所）、accept（受け付ける）、realize（気づく）、chance（機会）、mention（話に出す）、common（よくある）、choice（選択肢）、save（節約する）、instead（代わりに）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "候補日と制約の因果関係の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
       },
       {
@@ -91,7 +128,7 @@
         "count": 5,
         "points": 5,
         "anchor": "火曜には会えるが木曜は仕事で無理と、but と because で伝える。",
-        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日の制約と理由を述べるための短い英文を書く力を測る。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日の制約と理由を述べるための短い英文を書く力を測る。 追加で扱える語彙は security（安全対策）、risk（危険）、data（データ）、air（空気）、standard（基準）、benefit（利点）、trade（貿易）、society（社会）、news（知らせ）、vote（投票する）、percent（パーセント）、focus（焦点を当てる）、technology（技術）、culture（文化）、stage（舞台）、space（場所・空間）、performance（公演）、single（一つだけの）、address（住所）、accept（受け付ける）、realize（気づく）、chance（機会）、mention（話に出す）、common（よくある）、choice（選択肢）、save（節約する）、instead（代わりに）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "等位接続と理由節の形2点、意図と情報2点、綴りと区切り1点。"
       },
       {
@@ -100,7 +137,7 @@
         "count": 5,
         "points": 5,
         "anchor": "予定を二つ and でつなぎ、会う誘いを受ける。追質問で、別の日は無理な理由を加える。",
-        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日の制約と理由を述べるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日の制約と理由を述べるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。 追加で扱える語彙は security（安全対策）、risk（危険）、data（データ）、air（空気）、standard（基準）、benefit（利点）、trade（貿易）、society（社会）、news（知らせ）、vote（投票する）、percent（パーセント）、focus（焦点を当てる）、technology（技術）、culture（文化）、stage（舞台）、space（場所・空間）、performance（公演）、single（一つだけの）、address（住所）、accept（受け付ける）、realize（気づく）、chance（機会）、mention（話に出す）、common（よくある）、choice（選択肢）、save（節約する）、instead（代わりに）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "情報を伝えて応答2点、等位接続と理由節の使い方2点、通じる発音1点。"
       }
     ]

@@ -79,10 +79,46 @@
   "senseRefs": [
     "L02-U10.thank.gratitude",
     "L02-U10.please.request",
-    "L02-U10.help.assist"
+    "L02-U10.help.assist",
+    "L02-U10.scene.total",
+    "L02-U10.scene.demand",
+    "L02-U10.scene.material",
+    "L02-U10.scene.limit",
+    "L02-U10.scene.listen",
+    "L02-U10.scene.due",
+    "L02-U10.scene.wrong",
+    "L02-U10.scene.foot",
+    "L02-U10.scene.effort",
+    "L02-U10.scene.attention",
+    "L02-U10.scene.upon",
+    "L02-U10.scene.complete",
+    "L02-U10.scene.lie",
+    "L02-U10.scene.pick",
+    "L02-U10.scene.reduce",
+    "L02-U10.scene.personal",
+    "L02-U10.scene.ground",
+    "L02-U10.scene.animal",
+    "L02-U10.scene.patient",
+    "L02-U10.scene.current",
+    "L02-U10.scene.century",
+    "L02-U10.scene.evidence",
+    "L02-U10.scene.exist",
+    "L02-U10.scene.similar",
+    "L02-U10.scene.fight",
+    "L02-U10.scene.arrive"
   ],
   "constructionRefs": [
-    "L02-U10.request"
+    "L02-U10.request",
+    "L02-U10.usage.total",
+    "L02-U10.usage.listen",
+    "L02-U10.usage.due",
+    "L02-U10.usage.pick",
+    "L02-U10.usage.lie",
+    "L02-U10.usage.limit",
+    "L02-U10.usage.upon",
+    "L02-U10.usage.evidence",
+    "L02-U10.usage.animal",
+    "L02-U10.usage.fight"
   ],
   "phonologyRefs": [
     "L02-U10.sound.polite"
@@ -101,7 +137,7 @@
         "count": 5,
         "points": 5,
         "anchor": "I’m Hal. I work here. Please help Jin. 誰が話し、誰を手伝うか。依頼を示す部分を指す。",
-        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では自己紹介の流れと頼み事の内容を記述から読み取る力を測る。",
+        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では自己紹介の流れと頼み事の内容を記述から読み取る力を測る。 追加で扱える語彙は total（合計の）、demand（需要）、material（材料）、listen（耳を傾ける）、attention（注意）、patient（辛抱強い）、due（期限が来る）、complete（仕上げる）、current（現在の）、pick（選ぶ）、wrong（間違った）、personal（私用の）、lie（横たわる）、foot（足）、ground（地面）、limit（上限）、reduce（減らす）、effort（労力）、upon（〜するとすぐに）、arrive（到着する）、evidence（証拠）、exist（存在する）、similar（よく似た）、animal（動物）、century（百年間・世紀）、fight（立ち向かう）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "自己紹介の流れと頼み事の内容を正確に特定3点、根拠となる表現2点。"
       },
       {
@@ -110,7 +146,7 @@
         "count": 5,
         "points": 5,
         "anchor": "自己紹介、助力の依頼、承諾、謝意を二役で聞かせ、頼んだ人と助けを受ける人を問う。",
-        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では気持ち・謝意・応答の順序を聞き取る力を測る。台本は見せない。",
+        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では気持ち・謝意・応答の順序を聞き取る力を測る。台本は見せない。 追加で扱える語彙は total（合計の）、demand（需要）、material（材料）、listen（耳を傾ける）、attention（注意）、patient（辛抱強い）、due（期限が来る）、complete（仕上げる）、current（現在の）、pick（選ぶ）、wrong（間違った）、personal（私用の）、lie（横たわる）、foot（足）、ground（地面）、limit（上限）、reduce（減らす）、effort（労力）、upon（〜するとすぐに）、arrive（到着する）、evidence（証拠）、exist（存在する）、similar（よく似た）、animal（動物）、century（百年間・世紀）、fight（立ち向かう）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "気持ち・謝意・応答の順序の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
       },
       {
@@ -119,7 +155,7 @@
         "count": 5,
         "points": 5,
         "anchor": "I’m Mei. I work here. を型に別名で自己紹介し、手伝いを依頼して、引受けへの謝意を一言添える。",
-        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では自己紹介して助けを求め謝意を示すための短い英文を書く力を測る。",
+        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では自己紹介して助けを求め謝意を示すための短い英文を書く力を測る。 追加で扱える語彙は total（合計の）、demand（需要）、material（材料）、listen（耳を傾ける）、attention（注意）、patient（辛抱強い）、due（期限が来る）、complete（仕上げる）、current（現在の）、pick（選ぶ）、wrong（間違った）、personal（私用の）、lie（横たわる）、foot（足）、ground（地面）、limit（上限）、reduce（減らす）、effort（労力）、upon（〜するとすぐに）、arrive（到着する）、evidence（証拠）、exist（存在する）、similar（よく似た）、animal（動物）、century（百年間・世紀）、fight（立ち向かう）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "定型依頼と丁寧な応答の形2点、意図と情報2点、綴りと区切り1点。"
       },
       {
@@ -128,7 +164,7 @@
         "count": 5,
         "points": 5,
         "anchor": "初対面の同僚に名前と仕事を伝え、表情や身振りを添えて手伝いを依頼。承諾後に礼を述べ、役割交替して礼に応じる。",
-        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では自己紹介して助けを求め謝意を示すために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "instructions": "架空の名前と既習の仕事を使用。please、thank you、礼への応答を含める。身振りは本人が言葉で説明し、音声で見えない動き自体は採点しない。 新作では自己紹介して助けを求め謝意を示すために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。 追加で扱える語彙は total（合計の）、demand（需要）、material（材料）、listen（耳を傾ける）、attention（注意）、patient（辛抱強い）、due（期限が来る）、complete（仕上げる）、current（現在の）、pick（選ぶ）、wrong（間違った）、personal（私用の）、lie（横たわる）、foot（足）、ground（地面）、limit（上限）、reduce（減らす）、effort（労力）、upon（〜するとすぐに）、arrive（到着する）、evidence（証拠）、exist（存在する）、similar（よく似た）、animal（動物）、century（百年間・世紀）、fight（立ち向かう）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "情報を伝えて応答2点、定型依頼と丁寧な応答の使い方2点、通じる発音1点。"
       }
     ]

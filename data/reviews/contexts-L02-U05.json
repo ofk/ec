@@ -1,0 +1,46 @@
+{
+  "id": "contexts-L02-U05",
+  "schemaVersion": 1,
+  "entityId": "L02-U05",
+  "contentHash": "3e7ab61ddd76ecd392b44fdd0a8bc83b5b7762ea9cb60d99c9b6622b740fe862",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "追加27語を NGSL 1.2 原CSVの見出し順位と照合。staff 431、activity 432、describe 457、himself 458 を含む。語義別の頻度を割り当てていない。 変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。water 322、cup 1491、two 独立掲載なし。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。場面に合わせた情報整理と基本表現による伝達に、配膳メモと注文の訂正が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）ア",
+      "check": "変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。語と語の連結による音の変化は音声（イ）に該当し、cups of で弱形を意識させる。語数の達成判定には使わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "dailyCount",
+      "locator": "Measures and examples の検索本文",
+      "check": "変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。飲料の注文、砂糖の単位、食品の種類の例で、通常不可算の名詞の可算用法を確認。水の売店は独自設定。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の「言葉で説明する」では、映画が暮らしを描く用例の伝え方を狭めすぎていた。",
+      "resolution": "「様子を伝える」に修正した版で、主語に応じた訳し分けを用法欄と試験範囲で確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "two staff members と a member of staff で人数を数え、activities の複数形、an account の母音前の冠詞を区別。映画を主語とする describes と人を主語とする describe の目的語も適切。",
+  "translation": "修正済みの describe で映画が暮らしを描くことと祖母が学校生活を語ることを「様子を伝える」にまとめた。流し台より上にある棚と棚に載ったカップの位置関係も訳と一致。",
+  "scope": "職員とテーブル、水とカップ、活動の数と曜日など、注文に使う数量を人や予定にも広げる。staff は人数を示す member の単複と一緒に解説している。",
+  "audio": "米語の原稿とIPAを照合。activity は第2音節強勢で4音節。account の初めの弱母音、describe の後半の強勢と説明が整合。実聴なし。",
+  "assessment": "11場面の3活動で異なる数と対象を組み合わせている。試験の4技能は水の量、容器の総数、人数を区別する。追加語の全数が測定済みであるとの推定は避けている。"
+}

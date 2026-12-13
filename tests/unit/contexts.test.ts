@@ -1,6 +1,6 @@
 import { expectedUnits } from "../../tools/validate.ts";
-import { vocabulary } from "../../tools/coverage.ts";
-import { lexicon } from "../../schemas/catalog.ts";
+import { coverage, schoolWords, vocabulary } from "../../tools/coverage.ts";
+import { lexicon, school } from "../../schemas/catalog.ts";
 import { readFileSync } from "node:fs";
 import { test, expect } from "vitest";
 import { plan, lesson } from "../../schemas/model.ts";
@@ -65,4 +65,38 @@ test("all assigned headwords through L01 are taught by their chapter deadlines",
     lessons,
   );
   expect(report.byLevel[1]).toMatchObject({ due: 322, onTime: 322, delayed: 0, notIntroduced: 0 });
+});
+test("all assigned headwords through L02 are taught by their chapter deadlines", () => {
+  const lessons = expectedUnits
+    .slice(0, 36)
+    .map((id) => lesson.parse(load("data/lessons/" + id + ".json")));
+  const report = vocabulary(
+    readFileSync("reference-data/raw/NGSL_1.2_stats.csv"),
+    lexicon.parse(load("reference-data/lexicon.json")),
+    lessons,
+  );
+  expect(report.byLevel[2]).toMatchObject({ due: 652, onTime: 652, delayed: 0, notIntroduced: 0 });
+  expect(schoolWords(lessons).primary).toBe(679);
+  // School items follow the skill sequence. Basic gerunds are taught in L04-U06.
+  const remaining = expectedUnits
+    .slice(36, 60)
+    .map((id) => lesson.parse(load("data/lessons/" + id + ".json")));
+  const plans = expectedUnits
+    .slice(0, 60)
+    .map((id) => plan.parse(load("data/curriculum/units/" + id + ".json")));
+  const baseline = school.parse(load("reference-data/school.json"));
+  const covered = coverage(plans, [...lessons, ...remaining], baseline).school.primary;
+  expect(
+    coverage(plans.slice(0, 36), lessons, baseline)
+      .school.primary.filter((r) => !r.taught)
+      .map((r) => r.id),
+  ).toEqual(["primary-041"]);
+  expect(covered.filter((r) => r.assessed && r.taught && r.practiced)).toHaveLength(63);
+  const short = lessons.map((l) => ({
+    ...l,
+    words: l.words.filter((w) => !w.id.includes(".scene.")),
+  }));
+  expect(
+    coverage(plans, short, baseline).school.primary.find((r) => r.id === "primary-022")?.taught,
+  ).toBe(false);
 });

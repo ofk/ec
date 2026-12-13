@@ -36,10 +36,46 @@
   "senseRefs": [
     "L02-U08.often.frequency",
     "L02-U08.near.close",
-    "L02-U08.meet.gather"
+    "L02-U08.meet.gather",
+    "L02-U08.scene.couple",
+    "L02-U08.scene.act",
+    "L02-U08.scene.range",
+    "L02-U08.scene.quality",
+    "L02-U08.scene.project",
+    "L02-U08.scene.round",
+    "L02-U08.scene.opportunity",
+    "L02-U08.scene.road",
+    "L02-U08.scene.accord",
+    "L02-U08.scene.wish",
+    "L02-U08.scene.therefore",
+    "L02-U08.scene.wear",
+    "L02-U08.scene.fund",
+    "L02-U08.scene.rest",
+    "L02-U08.scene.kid",
+    "L02-U08.scene.industry",
+    "L02-U08.scene.education",
+    "L02-U08.scene.measure",
+    "L02-U08.scene.kill",
+    "L02-U08.scene.serve",
+    "L02-U08.scene.likely",
+    "L02-U08.scene.certainly",
+    "L02-U08.scene.national",
+    "L02-U08.scene.itself",
+    "L02-U08.scene.field",
+    "L02-U08.scene.teach"
   ],
   "constructionRefs": [
-    "L02-U08.adjunct"
+    "L02-U08.adjunct",
+    "L02-U08.usage.couple",
+    "L02-U08.usage.round",
+    "L02-U08.usage.wish",
+    "L02-U08.usage.fund",
+    "L02-U08.usage.measure",
+    "L02-U08.usage.likely",
+    "L02-U08.usage.act",
+    "L02-U08.usage.range",
+    "L02-U08.usage.kill",
+    "L02-U08.usage.itself"
   ],
   "phonologyRefs": [
     "L02-U08.sound.timeStress"
@@ -58,7 +94,7 @@
         "count": 5,
         "points": 5,
         "anchor": "We often meet near the station at six. Today we meet at seven. 普段の場所と今日の変更点を答える。",
-        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では待ち合わせの場所・時刻・頻度を記述から読み取る力を測る。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では待ち合わせの場所・時刻・頻度を記述から読み取る力を測る。 追加で扱える語彙は couple（カップル、夫婦）、road（道）、rest（休む）、round（丸い）、serve（飲食物を出す）、wish（希望する）、opportunity（機会）、teach（教える）、kid（子ども）、fund（資金を提供する）、national（全国規模の）、education（教育）、project（計画、事業）、measure（測定する）、quality（品質）、industry（産業、業界）、likely（〜しそうな）、certainly（確かに、間違いなく）、wear（身に着ける）、act（行動する）、accord（自発的な意思（決まった表現で））、range（幅、範囲）、field（専門分野）、kill（時間をつぶす）、itself（それ自体）、therefore（したがって）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "待ち合わせの場所・時刻・頻度を正確に特定3点、根拠となる表現2点。"
       },
       {
@@ -67,7 +103,7 @@
         "count": 5,
         "points": 5,
         "anchor": "駅の近くで八時に会ってほしいと頼んでから時刻だけ九時に直し、最終の場所と時を問う。",
-        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作ではどの予定が訂正されたかを聞き取る力を測る。台本は見せない。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作ではどの予定が訂正されたかを聞き取る力を測る。台本は見せない。 追加で扱える語彙は couple（カップル、夫婦）、road（道）、rest（休む）、round（丸い）、serve（飲食物を出す）、wish（希望する）、opportunity（機会）、teach（教える）、kid（子ども）、fund（資金を提供する）、national（全国規模の）、education（教育）、project（計画、事業）、measure（測定する）、quality（品質）、industry（産業、業界）、likely（〜しそうな）、certainly（確かに、間違いなく）、wear（身に着ける）、act（行動する）、accord（自発的な意思（決まった表現で））、range（幅、範囲）、field（専門分野）、kill（時間をつぶす）、itself（それ自体）、therefore（したがって）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "どの予定が訂正されたかの要点3点、具体情報2点。耳で判断し日本語の応答も可。"
       },
       {
@@ -76,7 +112,7 @@
         "count": 5,
         "points": 5,
         "anchor": "普段は五時によく駅の近くで会うが明日は六時と連絡。",
-        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では集合場所と頻度をすり合わせるための短い英文を書く力を測る。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では集合場所と頻度をすり合わせるための短い英文を書く力を測る。 追加で扱える語彙は couple（カップル、夫婦）、road（道）、rest（休む）、round（丸い）、serve（飲食物を出す）、wish（希望する）、opportunity（機会）、teach（教える）、kid（子ども）、fund（資金を提供する）、national（全国規模の）、education（教育）、project（計画、事業）、measure（測定する）、quality（品質）、industry（産業、業界）、likely（〜しそうな）、certainly（確かに、間違いなく）、wear（身に着ける）、act（行動する）、accord（自発的な意思（決まった表現で））、range（幅、範囲）、field（専門分野）、kill（時間をつぶす）、itself（それ自体）、therefore（したがって）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "場所・時・頻度の付加部の形2点、意図と情報2点、綴りと区切り1点。"
       },
       {
@@ -85,7 +121,7 @@
         "count": 5,
         "points": 5,
         "anchor": "よく会う場所を相手に説明。追質問では、七時の提案を断り八時を提案する。",
-        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では集合場所と頻度をすり合わせるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では集合場所と頻度をすり合わせるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。 追加で扱える語彙は couple（カップル、夫婦）、road（道）、rest（休む）、round（丸い）、serve（飲食物を出す）、wish（希望する）、opportunity（機会）、teach（教える）、kid（子ども）、fund（資金を提供する）、national（全国規模の）、education（教育）、project（計画、事業）、measure（測定する）、quality（品質）、industry（産業、業界）、likely（〜しそうな）、certainly（確かに、間違いなく）、wear（身に着ける）、act（行動する）、accord（自発的な意思（決まった表現で））、range（幅、範囲）、field（専門分野）、kill（時間をつぶす）、itself（それ自体）、therefore（したがって）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "情報を伝えて応答2点、場所・時・頻度の付加部の使い方2点、通じる発音1点。"
       }
     ]

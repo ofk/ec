@@ -86,10 +86,50 @@
   "senseRefs": [
     "L02-U11.or.option",
     "L02-U11.what.exclaim",
-    "L02-U11.idea.proposal"
+    "L02-U11.idea.proposal",
+    "L02-U11.scene.leader",
+    "L02-U11.scene.fine",
+    "L02-U11.scene.street",
+    "L02-U11.scene.former",
+    "L02-U11.scene.contact",
+    "L02-U11.scene.particularly",
+    "L02-U11.scene.wife",
+    "L02-U11.scene.sport",
+    "L02-U11.scene.prepare",
+    "L02-U11.scene.discuss",
+    "L02-U11.scene.response",
+    "L02-U11.scene.voice",
+    "L02-U11.scene.piece",
+    "L02-U11.scene.suppose",
+    "L02-U11.scene.apply",
+    "L02-U11.scene.president",
+    "L02-U11.scene.fire",
+    "L02-U11.scene.compare",
+    "L02-U11.scene.court",
+    "L02-U11.scene.police",
+    "L02-U11.scene.store",
+    "L02-U11.scene.poor",
+    "L02-U11.scene.knowledge",
+    "L02-U11.scene.laugh",
+    "L02-U11.scene.arm",
+    "L02-U11.scene.heart",
+    "L02-U11.scene.source",
+    "L02-U11.scene.finish"
   ],
   "constructionRefs": [
-    "L02-U11.choice"
+    "L02-U11.choice",
+    "L02-U11.usage.leader",
+    "L02-U11.usage.wife",
+    "L02-U11.usage.prepare",
+    "L02-U11.usage.fine",
+    "L02-U11.usage.president",
+    "L02-U11.usage.piece",
+    "L02-U11.usage.apply",
+    "L02-U11.usage.compare",
+    "L02-U11.usage.poor",
+    "L02-U11.usage.laugh",
+    "L02-U11.usage.court",
+    "L02-U11.usage.police"
   ],
   "phonologyRefs": [
     "L02-U11.sound.choiceTune"
@@ -108,7 +148,7 @@
         "count": 5,
         "points": 5,
         "anchor": "Tea or water? — Tea, please. What a good idea! 選んだ物と評価を読み、感嘆符の役割を答える。",
-        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では候補の数と感嘆の対象を記述から読み取る力を測る。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では候補の数と感嘆の対象を記述から読み取る力を測る。 追加で扱える語彙は leader（リーダー）、former（以前の）、contact（連絡する）、wife（妻）、sport（スポーツ）、particularly（特に）、prepare（準備する）、discuss（話し合う）、finish（終える）、fine（すばらしい）、voice（声）、president（社長）、response（返答）、suppose（〜だと思う）、piece（一曲）、heart（心（ここでは暗記の表現））、apply（応募する）、store（店）、compare（比較する）、source（情報源）、poor（乏しい）、knowledge（知識）、laugh（笑う）、arm（腕）、court（競技用コート）、street（通り）、police（警察）、fire（火事（ここでは消防））。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "候補の数と感嘆の対象を正確に特定3点、根拠となる表現2点。"
       },
       {
@@ -117,7 +157,7 @@
         "count": 5,
         "points": 5,
         "anchor": "会うのは火曜六時か金曜七時かを英語で提案し、各曜日と時刻の組を聞き取らせる。",
-        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では時刻の選択肢と相手の反応を聞き取る力を測る。台本は見せない。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では時刻の選択肢と相手の反応を聞き取る力を測る。台本は見せない。 追加で扱える語彙は leader（リーダー）、former（以前の）、contact（連絡する）、wife（妻）、sport（スポーツ）、particularly（特に）、prepare（準備する）、discuss（話し合う）、finish（終える）、fine（すばらしい）、voice（声）、president（社長）、response（返答）、suppose（〜だと思う）、piece（一曲）、heart（心（ここでは暗記の表現））、apply（応募する）、store（店）、compare（比較する）、source（情報源）、poor（乏しい）、knowledge（知識）、laugh（笑う）、arm（腕）、court（競技用コート）、street（通り）、police（警察）、fire（火事（ここでは消防））。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "時刻の選択肢と相手の反応の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
       },
       {
@@ -126,7 +166,7 @@
         "count": 5,
         "points": 5,
         "anchor": "朝と夕方の二択を英語で示し、相手の名案に What で感嘆する。句読点も付ける。",
-        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では予定を選び相手の提案に反応するための短い英文を書く力を測る。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では予定を選び相手の提案に反応するための短い英文を書く力を測る。 追加で扱える語彙は leader（リーダー）、former（以前の）、contact（連絡する）、wife（妻）、sport（スポーツ）、particularly（特に）、prepare（準備する）、discuss（話し合う）、finish（終える）、fine（すばらしい）、voice（声）、president（社長）、response（返答）、suppose（〜だと思う）、piece（一曲）、heart（心（ここでは暗記の表現））、apply（応募する）、store（店）、compare（比較する）、source（情報源）、poor（乏しい）、knowledge（知識）、laugh（笑う）、arm（腕）、court（競技用コート）、street（通り）、police（警察）、fire（火事（ここでは消防））。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "選択疑問と感嘆文の形2点、意図と情報2点、綴りと区切り1点。"
       },
       {
@@ -135,7 +175,7 @@
         "count": 5,
         "points": 5,
         "anchor": "普段の休憩について短く発表する。相手から二択の提案を受け、選択と意見を答えて、相手の希望を聞き返す。",
-        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では予定を選び相手の提案に反応するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では予定を選び相手の提案に反応するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。 追加で扱える語彙は leader（リーダー）、former（以前の）、contact（連絡する）、wife（妻）、sport（スポーツ）、particularly（特に）、prepare（準備する）、discuss（話し合う）、finish（終える）、fine（すばらしい）、voice（声）、president（社長）、response（返答）、suppose（〜だと思う）、piece（一曲）、heart（心（ここでは暗記の表現））、apply（応募する）、store（店）、compare（比較する）、source（情報源）、poor（乏しい）、knowledge（知識）、laugh（笑う）、arm（腕）、court（競技用コート）、street（通り）、police（警察）、fire（火事（ここでは消防））。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "情報を伝えて応答2点、選択疑問と感嘆文の使い方2点、通じる発音1点。"
       }
     ]
