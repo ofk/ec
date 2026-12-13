@@ -2450,6 +2450,84 @@
         "dailyFuture"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U02.insight",
+      "title": "予定があるかを尋ねる人は、予定を知っているのか",
+      "category": "語用論と時間表現",
+      "depth": "phenomenon",
+      "summaryQuestion": "約束の報告に使う形で、約束があるかどうかも知らない人が質問できるのはなぜか。",
+      "requiredUnitRefs": [
+        "L02-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U02.goal.listening",
+        "L02-U02.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "約束の報告に使う形で、約束があるかどうかも知らない人が質問できるのはなぜか。",
+          "answerRefs": [
+            "L02-U02.insight.b1",
+            "L02-U02.insight.b2",
+            "L02-U02.insight.b3",
+            "L02-U02.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U02.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U02.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U02.insight.b0",
+          "type": "connection",
+          "body": "週末に展示を手伝ってくれる人を探しています。友人に Are you doing anything on Saturday?（土曜日は何か予定がありますか）と聞きました。相手が別の人と会う約束をしているという情報は、こちらには一切ありません。それでも、予定が調整済みのときに便利な形で問いかけられます。予定があると知っている必要はないのでしょうか。"
+        },
+        {
+          "id": "L02-U02.insight.b1",
+          "type": "mechanism",
+          "body": "この章では I’m going to help.（手伝うつもりです）と I’ll help.（私が手伝います）を、相談の場面で言い分けました。今回は相談を切り出す側です。冒頭の are と doing は、今していることを話すのにも使う現在進行形という組です。ここでは土曜日をこれから来る日とします。相手の予定表に、既に埋まっている欄があるかを想像してください。質問する人は欄の中身を書き込まず、埋まっている場合と空いている場合の両方を相手に差し出しています。"
+        },
+        {
+          "id": "L02-U02.insight.b2",
+          "type": "evidence",
+          "body": "British Council の未来表現の解説は、他の人と確認し、日時や場所が分かっている手配について現在進行形を使う場合を示します。そのすぐ後に、相手のこれからの予定を尋ねるのにもこの形をよく使うとあります。一つ目はどんな予定を報告するかの説明で、二つ目は相手に何を教えてもらうかの説明です。予定の報告に向く形なら、その予定があるときだけ質問できる、と読み替えると二つ目の働きを見失います。"
+        },
+        {
+          "id": "L02-U02.insight.b3",
+          "type": "alternative",
+          "body": "では相手が No, I’m not.（いいえ、予定はありません）と答えたら、展示の当番を引き受けたことになるでしょうか。そのまま I’m going to stay home.（家にいるつもりです）と続ける場面を考えます。誰かとの約束はなくても、一人で休むつもりは持てます。質問を「外せない約束があるか」と解釈したのなら、二つの返事が並んでも不思議はありません。家での休養も予定に含める人なら初めから違う答え方をするでしょう。"
+        },
+        {
+          "id": "L02-U02.insight.b4",
+          "type": "limitations",
+          "body": "会話の流れから、相手が誘われそうだと察することはあります。けれども同じ質問は、久しぶりに会った人の近況を知りたいときにもできます。時を示す語でどの日の予定かは絞れても、依頼を予告したかどうかまでは決まりません。当番表に名前を書く根拠になるのは、空き時間の確認を終えたことではなく、手伝いの内容を示して本人に引き受けてもらったことです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U02.insight.claim0",
+          "statement": "British Council は未来の手配を報告する用法に加えて、これからの予定を尋ねる用法にも現在進行形を挙げている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyFuture",
+              "locator": "Future forms: 'will', 'be going to' and present continuous、Grammar explanation の Present continuous、表示38〜47行",
+              "relation": "調整された手配の説明と未来の予定を聞く疑問文を照合。質問に答えることと依頼の承諾を区別する場面は教材の考察。"
+            }
+          ],
+          "limitations": "質問者の知識や、誘いと受け取られる比率を測定した研究ではない。",
+          "blockRef": "L02-U02.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyFuture"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

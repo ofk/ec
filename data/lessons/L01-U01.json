@@ -2481,6 +2481,84 @@
         "basicClause"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U01.insight",
+      "title": "止まる台数と二つの s",
+      "category": "形態統語論",
+      "depth": "phenomenon",
+      "summaryQuestion": "The fan stops. と The fans stop. は、なぜ s の数を数えても区別できないのか。",
+      "requiredUnitRefs": [
+        "L01-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U01.goal.reading",
+        "L01-U01.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "The fan stops. と The fans stop. は、なぜ s の数を数えても区別できないのか。",
+          "answerRefs": [
+            "L01-U01.insight.mechanism",
+            "L01-U01.insight.evidence",
+            "L01-U01.insight.alternative",
+            "L01-U01.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U01.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U01.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U01.insight.connection",
+          "type": "connection",
+          "body": "点検係が一行ずつ記録を読み上げます。The fan stops.（扇風機が止まる）と The fans stop.（扇風機が複数台止まる）。音が途切れ、聞き手には「語末に s を付けた単語が一つあった」とだけ伝わりました。これで何台の話かは決まりません。語尾として足した s が一つという情報を残して、どの情報を捨ててしまったのでしょうか。"
+        },
+        {
+          "id": "L01-U01.insight.mechanism",
+          "type": "mechanism",
+          "body": "紙の上で fan と stop の右に、別々に小さな欄を作ってみます。一台なら最初の欄には何も足さず、二つ目には s。複数台なら最初に s を置き、二つ目には何も足しません。最初の欄は扇風機という名詞に、二つ目は動きを述べる動詞に属します。ここでの動詞の語尾は、主語が話し手でも聞き手でもない単数のときに現れます。名詞側で複数を示す印とは、現れる条件が逆です。"
+        },
+        {
+          "id": "L01-U01.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の節の構造を示す表では、主語になる名詞のまとまりと、動詞を中心とするまとまりが分けてあります。この区切りを点検記録に入れると、The fan と stops、もう一方は The fans と stop。最初のまとまりを読むだけでも台数の区分を予測でき、次のまとまりでその予測と照合できます。片方が雑音で欠けても、残る一方が役立つ可能性がここから出てきます。"
+        },
+        {
+          "id": "L01-U01.insight.alternative",
+          "type": "alternative",
+          "body": "もっと簡単な説明も作れます。「この二語の間で、同じ音を右か左へ動かす」というものです。発音まで予測させるとどうでしょう。books（複数の本）や bags（複数の袋）で覚えた規則を使えば、fan の最後の /n/ は声を伴うので fans の末尾は /z/。一方、stops は /p/ の後で /s/ です。移動したように見えた文字は、必ずしも同じ音で現れません。ここで書き取りの s と実際に聞こえる摩擦の違いが問題になります。"
+        },
+        {
+          "id": "L01-U01.insight.limitations",
+          "type": "limitations",
+          "body": "しかも「どの文でも二欄の合計は一つ」という予測は、I stop.（私は止まる）で崩れます。I は一人を指しても話し手自身です。二欄の点検が使えるのは、単純な現在形で、規則的に単複を作る機械の名を主語にした今回の対照です。聞き取りにどちらの欄が役立つかは、それぞれを隠して台数の区分を選ばせなければ測れません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U01.insight.claim1",
+          "statement": "英語の短い節には名詞句を主語、動詞句を述部とする型がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure 冒頭の主語と動詞句の表、Verb patterns の自動詞",
+              "relation": "二つの語尾をどちらのまとまりに属するかで区別する分析の土台。"
+            }
+          ],
+          "limitations": "今回の数の入れ替えと聞き取りの比較は点検場面に当てはめた独自の検討。",
+          "blockRef": "L01-U01.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicClause"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

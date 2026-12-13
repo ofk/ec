@@ -2143,6 +2143,84 @@
         "basicPresent"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U08.insight",
+      "title": "否定の短縮には二つの切れ目がある",
+      "category": "否定形と短縮",
+      "depth": "phenomenon",
+      "summaryQuestion": "「使えません」を短くした二人の連絡で、なぜ not が残る場合と消えたように見える場合があるか。",
+      "requiredUnitRefs": [
+        "L01-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U08.goal.reading",
+        "L01-U08.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "「使えません」を短くした二人の連絡で、なぜ not が残る場合と消えたように見える場合があるか。",
+          "answerRefs": [
+            "L01-U08.insight.mechanism",
+            "L01-U08.insight.evidence",
+            "L01-U08.insight.alternative",
+            "L01-U08.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U08.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U08.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U08.insight.connection",
+          "type": "connection",
+          "body": "貸出係が鍵の状態を It is not available.（それは使えません）と読み上げました。二人がそれぞれ短くメモします。一人は It isn’t available.、もう一人は It’s not available.。検索で独立した一語の not だけを拾うと、一人目の報告が落ちます。では「アポストロフィーという記号があれば否定」として検索をやり直すとよいでしょうか。"
+        },
+        {
+          "id": "L01-U08.insight.mechanism",
+          "type": "mechanism",
+          "body": "短くする前の四語をカードにします。左から it（それ）、is（状態を述べるときの be の形）、not（否定）、available（使える）。一人目は二枚目と三枚目を合わせて isn’t にしました。二人目は一枚目と二枚目を合わせて it’s にし、三枚目をそのまま残しました。どちらも一か所をまとめて三つのまとまりにできますが、記号が付くのは、片方では否定を含む部分、もう片方では否定より前の部分です。"
+        },
+        {
+          "id": "L01-U08.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の Questions and negatives には、現在形の be を使う文について肯定、疑問、否定を並べた表があります。it の行には短い肯定形があり、否定の欄には二種類の短縮が並びます。一方、I の行で示される短い否定は I’m not です。be の形が変わっても同じ二通りを機械的に作り出せばよいという予測は、その表に載った型の範囲を越えます。"
+        },
+        {
+          "id": "L01-U08.insight.alternative",
+          "type": "alternative",
+          "body": "初めの検索案を壊すために、貸せる鍵について書かれた It’s available.（それは使えます）を加えます。二番目のメモと最初の部分がまったく同じです。記号を探すだけでは、この肯定まで回収してしまいます。逆に、いったん it’s を it is に、isn’t を is not に戻して、いま復元した一連の語に not があるかを調べるなら、三件を正しく分けられます。最初から長い形で記録した四件目も同じ検査に通せます。"
+        },
+        {
+          "id": "L01-U08.insight.limitations",
+          "type": "limitations",
+          "body": "ここでの復元は、直前の話題が鍵で、末尾が available と分かる短い連絡に限ったものです。一般の文書にある記号をすべて同じ語に展開する手順にはなりません。また、二人の報告が同じ状態を表しても、実際に声で何を強く訂正したかは文字数から決まりません。音で受け取るなら、it’s と聞こえたところで状態を記入せず、後ろの否定があるかまで聞く必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U08.insight.claim1",
+          "statement": "現在形の be を用いた it の否定には it’s not と it isn’t の両方があり、it’s は肯定にも使える。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Questions and negatives、Present simple and past simple questions and negatives の be の現在形の表",
+              "relation": "it と I の肯定・否定の短縮形を照合した。貸出の記録を検索し直す例は表記の違いを調べる独自の操作。"
+            }
+          ],
+          "limitations": "表にある形の対照であり、全方言の短縮の可否や、各発話での強勢を確定するものではない。",
+          "blockRef": "L01-U08.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicNeg"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

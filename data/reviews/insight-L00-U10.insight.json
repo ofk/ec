@@ -1,0 +1,35 @@
+{
+  "id": "insight-L00-U10.insight",
+  "schemaVersion": 1,
+  "entityId": "L00-U10.insight",
+  "contentHash": "ee12fefe2d6a583226a65dfdac2a666806a4b04ae38e6835c7b1c0762a761a50",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "getEntry",
+      "locator": "Cambridge Dictionary, get verb (OBTAIN) の受領と持ち帰りの定義",
+      "check": "Cambridge Dictionary の get verb (OBTAIN) で物の受領と、出向いて人や物を連れてくる・持ち帰る定義の双方を検索表示で確認した。倉庫の往復という個別例は教材の推論。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "受け取りと取りに行く行為を互いに排他的とみなすと、受け渡しを伴う往復が抜け落ちる。",
+      "resolution": "両方が成立する朝を末段で明示し、手順表から判断できない情報を区別している。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "箱を手にする人と運ぶ人を別に印す手順で、we と box の役割だけでは復元できない動きを見せる。舞台を離れられない反例、取りに行った先で受け取る重なりが有効。個々の運搬手順が慣行上どれほど自然かは測っていないため、辞書から支持される二語義の範囲で評価した。"
+}

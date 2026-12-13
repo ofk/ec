@@ -2753,6 +2753,84 @@
         "dailyAdverb"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U08.insight",
+      "title": "時刻表から消えた約束",
+      "category": "頻度の意味論",
+      "depth": "phenomenon",
+      "summaryQuestion": "We often meet at five. は「会う日はたいてい五時」と同じ情報を伝えるのか。",
+      "requiredUnitRefs": [
+        "L02-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U08.goal.reading",
+        "L02-U08.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "We often meet at five. は「会う日はたいてい五時」と同じ情報を伝えるのか。",
+          "answerRefs": [
+            "L02-U08.insight.mechanism",
+            "L02-U08.insight.evidence",
+            "L02-U08.insight.alternative",
+            "L02-U08.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U08.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L02-U08.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U08.insight.connection",
+          "type": "connection",
+          "body": "We often meet near the station at five.（私たちはよく五時に駅の近くで会います）。手帳には今月、五時の約束が六つあります。次の約束も五時だろうと考え、先に席を取っておいてよいでしょうか。六回が多いか少ないかを論じる前に、見せてもらったページが五時の予定だけを抜き出した一覧だったらどうなるかを考えてみましょう。"
+        },
+        {
+          "id": "L02-U08.insight.mechanism",
+          "type": "mechanism",
+          "body": "二冊の手帳を作ります。赤い手帳には今月の面会が六回あり、すべて五時。青い手帳には面会が二十回あり、そのうち六回が五時です。「今月、五時に何回会ったか」にはどちらも六回。「会った日に限ると五時だったのは何割か」には、赤が十割、青が三割です。一日一回しか会わないとします。検索で五時だけを残すと、二冊の差を生んだ十四回がそっくり消えます。"
+        },
+        {
+          "id": "L02-U08.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の How often は、often のような短い副詞に加え、週などの期間に回数を添える言い方を紹介しています。さらに頻度の表現と、週末のように時間を限る別の語句を一緒に使う例もあります。本章の at five が指定するのは、一回の面会が何時かです。ひと月の中で何度起きたかを数えるのにも、面会を取り出してその何割かを求めるのにも、同じ時刻の情報が使えます。"
+        },
+        {
+          "id": "L02-U08.insight.alternative",
+          "type": "alternative",
+          "body": "では時刻の当たりやすさを知りたければ、割合だけ取ればよいでしょうか。赤い手帳の六回が全部平日で、今度の約束だけは日曜日だったとします。日曜日については、五時に会った例も、別の時刻に会った例もゼロです。過去の記録を全部使う方がよいか、同じ曜日に限る方がよいかは、曜日で勤務が変わるかといった情報にも左右されます。"
+        },
+        {
+          "id": "L02-U08.insight.limitations",
+          "type": "limitations",
+          "body": "この数字は解釈を試すための仮定です。何回を超えると英語話者が often を選ぶかを測った結果ではありません。同じ場所と同じ時刻でも、過去の出来事を数えることと、次の一回の時刻を決めることは異なります。予約する前に Can we meet at five?（五時に会えますか）と聞き、相手が承諾したときに得るのは、手帳を何度調べ直しても増えない、新しい合意です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U08.insight.claim1",
+          "statement": "頻度は often などの副詞でも、時間の単位と回数を組み合わせても表せる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyAdverb",
+              "locator": "How often の一語の頻度表現、a lot と別の時間表現、every、once と twice の用法",
+              "relation": "期間、回数、時刻を切り分け、五時に会う回数と面会中の割合を比較する。"
+            }
+          ],
+          "limitations": "副詞に対応する一律の比率や、各文脈での解釈頻度を示す資料ではない。",
+          "blockRef": "L02-U08.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "dailyAdverb"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

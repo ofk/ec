@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U09.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U09.insight",
+  "contentHash": "b66e5c2aaf7cb58955517eb3ad3f04522cf359f83003d595b585ecaeb73b7c60",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions、do と does の使い分けと疑問詞に続く例",
+      "check": "Present simple questions で主語に依存する do / does と Angela の行為を問う文に does と do が共存することを確認。"
+    },
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Present simple and past simple questions and negatives、work の表と be の表",
+      "check": "Questions and negatives で work と be の平叙・疑問の対照を確認。移動だけで足りるかの比較を支える。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "主語と行為を順に替え、どちらの do が影響を受けるかを検査。be なら前へ移せるという反例も効く。聞き返しを別にし、通常の質問の語順に絞った。"
+}

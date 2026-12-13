@@ -2075,6 +2075,84 @@
         "basicPron"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U06.insight",
+      "title": "一人の担当者を受ける they",
+      "category": "談話と代名詞",
+      "depth": "phenomenon",
+      "summaryQuestion": "They have the key. と聞いたら、鍵を持っている人は二人以上いるのか。",
+      "requiredUnitRefs": [
+        "L01-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U06.goal.reading",
+        "L01-U06.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "They have the key. と聞いたら、鍵を持っている人は二人以上いるのか。",
+          "answerRefs": [
+            "L01-U06.insight.mechanism",
+            "L01-U06.insight.evidence",
+            "L01-U06.insight.alternative",
+            "L01-U06.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U06.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U06.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U06.insight.connection",
+          "type": "connection",
+          "body": "We have a card. They have the key.（私たちはカードを持っています。向こうは鍵を持っています）。二班が向かい合う本章の場面で、向こうの人たちに一枚ずつ用紙を渡すなら何枚用意しますか。班の人数をまだ聞いていなくても、they がある以上、最低二枚は要ると思うかもしれません。確かなのはどこまででしょうか。"
+        },
+        {
+          "id": "L01-U06.insight.mechanism",
+          "type": "mechanism",
+          "body": "手掛かりを一つずつ変えます。最初に相手の班の二人を指してから They have the key. と言えば、聞き手はその二人に目を向けられます。次は受付の説明を「当番は一人です。誰が来るかはまだ分かりません」として、その後に同じ英文を置きます。ここで鍵の所在を知りたければ、これから来る当番一人を探せば足ります。前の文で作った「当番」という席が一つしかなくても、英語の they でその人を受けられます。"
+        },
+        {
+          "id": "L01-U06.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の人称代名詞の解説は、ある一人の人について he と she のどちらを使うか分からないときの they を紹介しています。さらに別の節では店や航空会社のような組織を指す例も挙げています。受付で「向こうが鍵を管理しています」と聞いた場合にも、管理する組織と今ポケットに入れている一人を区別しなければ、必要な用紙の数は出てきません。"
+        },
+        {
+          "id": "L01-U06.insight.alternative",
+          "type": "alternative",
+          "body": "「一人なら動詞を見れば分かる」という別案はどうでしょう。本章の They have の形は、一人の当番を指しても複数の当番を指しても使えます。一人に触れたからといって They has と作り直すわけではありません。代名詞と動詞がどんな形で組を作るかを決める作業と、その組が今何人に当たるかを決める作業は、同じ情報を使うとは限らないのです。"
+        },
+        {
+          "id": "L01-U06.insight.limitations",
+          "type": "limitations",
+          "body": "一方、一枚しか用紙が届かなかったという結果から、さきほどの they は必ず一人だったとも推論できません。一班で一枚に記入する決まりかもしれないからです。検査するなら一人一枚と決め、前置きだけを替えた二つの伝言から誰を呼び出すか、何枚を渡すかを別々に聞きます。代名詞の解説は可能な読みを教えてくれますが、説明のない短い録音で聞き手がどの読みを真っ先に選ぶかまでは示していません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U06.insight.claim1",
+          "statement": "個人を指す they の例と、組織を指す they の例がともに示されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPron",
+              "locator": "Personal pronouns の he, she and they と you and they",
+              "relation": "代名詞の形から実際の人数を復元する推論の反例。"
+            }
+          ],
+          "limitations": "どの解釈が選ばれるかの頻度を測った資料ではない。",
+          "blockRef": "L01-U06.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPron"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

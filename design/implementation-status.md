@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## L00〜L02の追加コラム（2026-12-13）
+
+前回 `f6fb31f`。[ADR-0023](decisions/0023-insights.md) で学校版の検査を強化。36章72本。新作34本は独立AI審査92〜99点、指摘・修正15件。各章の既存本文とコラムは変更せず、差分審査記録に旧版の根拠と新作との関係を残した。`mise run gate` 62件、`build:preview` とブラウザで追加コラムの直接リンク・再読込、復習からの復帰2件に成功（`generated/primaryColumns.log`、`generated/primaryColumnE.log`）。残りL03・L04の24本は別バッチ。
+
 ## 別文脈の復習とL00（2026-12-13）
 
 前回 `8ea926a`。[ADR-0022](decisions/0022-spiral.md) の新しい必修検査と表示。L00は12章126語義、65問の英文・訳・音声を収録。独立AI審査で5章7か所を修正して再確認。「上手に」の well と「よく知る」の区別など。音声は試聴前。`mise run gate` 61件、`build:preview`、復習の操作1件成功（`generated/sgate.log`、`generated/sprev.log`、`generated/recapE2.log`）。L01〜L04は執筆・審査中のため学校版の厳格な検証は48章の復習が揃うまで未達。

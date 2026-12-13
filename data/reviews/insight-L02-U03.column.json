@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U03.column",
+  "contentHash": "ad03e647a327ca960bde3e3be54f3382e3c021e9dc33c9ea3095eb3e57fdade0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyState",
+      "locator": "Grammar explanation の冒頭から think の対比まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "British Councilの説明で意見としての think は単純形、思考を進めているなら現在進行形。know を含む一覧は通常の傾向として述べられている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U03.column の不変部分を継承）。駅を知っている状態と待機中を分ける本編、時間の長さで know と進行形を分けられないとする既存列を照合。新作は is と being が担う役割と強調説を検討する。形を二段に分けて説明し、当章の進行形の理解だけで読み進められる。旧設問と列の文面に変更はない。 前回の所見　短い知識の表明と長い待機で時間の長さによる予測を検討する。話者の捉え方と慣用上の制限も残しており、元の得点を維持できる。 本文・配点等の継承元は scope-L02-U03.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。短い know と長い waiting の対比から長さだけでは説明できないとする論証は同一。旧審査の think の語義別の説明をNGSLの見出し順位で補強しておらず、前回の採点を維持する。 旧審査 contexts-L02-U03.column の判断と指摘を継承。試合経過を報告する winning にも応用できる「途中に視点を置く」分析。know の短い発話と長時間の waiting で長さ説を両方向から検討している。think の対照について旧版の資料照合を継承。話者の捉え方と語ごとの慣用の限界を示す。"
+}

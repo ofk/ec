@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U06.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U06.column",
+  "contentHash": "c0cadeab1462ba827507231a0affc524f58e47e66cef6b764a8b6418fe7a0e42",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyPossess",
+      "locator": "人称表の一人称から、名詞の反復を省く用法のコートの例まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "British Councilの解説では所有代名詞が名詞句全体に代わる。上着の色が異なる例では同じ種類の別の個体を区別しており、直前の実物をそのまま指す必要はない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U06.column の不変部分を継承）。落とし物の所有者と選択を扱う本編、mine を使う人によって指す相手が変わる旧列を確認。新作は鍵の持ち主を変えても表の位置は保ち、二つの文法上の働きと同形の関係を問う。旧例文、訳、試験に変化はない。 前回の所見　かばんという種類、実物、話者を分けた説明が資料の上着の対照に合う。無言の指さしも検討し、統語分析や所有権まで断定しないため旧配点を維持。 本文・配点等の継承元は scope-L02-U06.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。旧審査で確認した上着の例と、話者が交替する電話の例の関係は同一。指さしの反例があり、mine の意味から実際の所有権を断定していない点も残るため、既存の配点を引き継ぐ。 旧審査 contexts-L02-U06.column の判断と指摘を継承。電話を指す this と mine を手掛かりに、話者交替で所有者が変わる仕組みを追える。旧資料の上着の対比に即して種類と個体を区別し、無言の指さしで直前の名詞を必須とする仮説を検討。実際の所有権や省略構造は断定していない。"
+}

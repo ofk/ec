@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U10.column",
+  "contentHash": "f7bdad1d2114504887853f9e1f01d8b3e9187551bb26b34c26181b8db0d53df2",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyRequest",
+      "locator": "検索で閲覧した本文抜粋、空行を除く。Please から Please with imperatives。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Word order の表で、文中の please は依頼を強め、しばしば強勢が置かれると確認。Please with imperatives は掲示での文頭使用を挙げる。独立した因果効果の実験ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U10.column の不変部分を継承）。旧作が please の位置と催促の響きを扱う一方、申し出とお礼の順が行動の選択に及ぼす違いを取り出す。依頼・感謝・応答の練習をそのまま使い、旧分析に影響しない。 前回の所見　催促かどうかを位置だけで決めず、声の強さや先の依頼回数を分けて検討する。切実さと怒りの別解釈を残す評価を維持する。 本文・配点等の継承元は scope-L02-U10.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。please の位置、声の強さ、初回か催促かを区別し、印象の原因を断定しない点に変更なし。学習指導要領の依頼の扱いは確認できるが、語順に関する個別の根拠は旧審査の Cambridge に依拠する。従来の93点を維持。 旧審査 contexts-L02-U10.column の判断と指摘を継承。please の数が同じでも催促に聞こえる仕組みを、前のやり取りと位置・音の強調から説明。比較で条件が重なったことを挙げ、切実さと怒りの別解釈、実験なしで断定できない範囲を残す。冒頭と末尾での依頼の新例とも接続する。Cambridge の照合は旧審査を継承し、従来の採点根拠を維持。"
+}

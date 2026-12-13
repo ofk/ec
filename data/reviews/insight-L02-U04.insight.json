@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U04.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U04.insight",
+  "contentHash": "da75126f6607be10cb8c4f1908d5fa4129fdcf7a5013d96d8e5ba9f9898dd024",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyModal",
+      "locator": "British Council, Modals: permission and obligation、Permission の can / could / may、表示29〜52行",
+      "check": "British Council の Permission で can と may は求める・与える両方、could は求める側に使う丁寧な形だと確認。提案を許可と受け取る可能性は本稿の考察。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "could を含む返答をどんな文脈でも不適切と読む可能性。",
+      "resolution": "代わりの机を示す提案と正式な許可の機能を分け、両者が重なる場合にも触れている。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "机を使う当人と判断する係を切り分け、丁寧さの一軸だけでは may の両用を説明できないと示す。予約の再確認を加えた代案と決定権のある係の対照も妥当。場面に依存する判断は実例調査とは区別している。"
+}

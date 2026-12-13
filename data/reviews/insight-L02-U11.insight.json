@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U11.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U11.insight",
+  "contentHash": "1f5f190ff2dd99cdebfcf6f89baa6cdff968ea8693059ed02d44952911dcc379",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyChoice",
+      "locator": "English Grammar Today, Questions: alternative questions、Different types of alternative question の or not?",
+      "check": "English Grammar Today、Different types of alternative question で or not を添えた直接的な問いが時にいら立ちや性急さを伝えるという限定を確認。返答保留を介する解釈は独自の仮説。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "締切を設けた依頼との比較だけで催促の要因を特定できるか。",
+      "resolution": "疑問文から依頼文への変更もあると明記し、発音をそろえて文脈だけを替える検査を加えている。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "当日の二通りと受付の保留を分けて催促の読みを仮説化。依頼へ変えると文の型も変わる点を明記し、同一録音に別の前提を与える比較を提案した。語自体が感情を表すという解釈に反例があり、実験は未実施との留保も適切。"
+}

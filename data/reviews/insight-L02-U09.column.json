@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U09.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U09.column",
+  "contentHash": "e03b4ed272e5ef92d38bf3f3e3c78691a84d6c7802d97b3eef25c64c9841d53f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyLink",
+      "locator": "検索で閲覧した本文抜粋、空行を除く。Although/though と But or although?。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Cambridge の雨と休暇の例で although を含む従属節の前置・後置、but による等位接続と誤った移動を照合。独自のカードの操作がこの違いを表す。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U09.column の不変部分を継承）。旧作の but 節の位置と違い、望ましい二条件の間で何が対照になるのかを扱う。日程の提案に戻って and と選び分け、本文の接続詞の働きや旧審査は維持。 前回の所見　接続詞と一緒に節を動かす場合と、順序を替えても接続詞を節の間に残す場合を正しく区別する。別の発話への But の応答まで一律に禁じていない。 本文・配点等の継承元は scope-L02-U09.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。節ごとに動く although と節間の but の違いを追い、会話で But から応答できる反例を扱う。L01-U10 の天気と電車を引き継ぐ訂正も保存。今回の課程確認は接続詞の範囲で、Cambridge の位置の照合は旧記録により95点を維持。 旧審査 contexts-L02-U09.column の判断と指摘を継承。冒頭は旧稿で初出扱いだった although を、L01-U10 の天気と電車の例から明示的に引き継ぐ修正版に変更。節と一緒に動かせる語と節間を結ぶ語をカードで区別し、会話冒頭の But が単なる位置の規則に反する。文章の種類による限界も明記。Cambridge の資料照合は旧審査を継承し、根拠と分析は同じため従来の評価を維持。"
+}

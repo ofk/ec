@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U03.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U03.insight",
+  "contentHash": "7342794cbca264ebf3f2b794ffc932918bdfc7f09d1e0812fc4dd84fc46bda84",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyState",
+      "locator": "British Council, Stative verbs、Verbs that are sometimes stative の be、表示56〜59行",
+      "check": "British Council の Stative verbs、be 欄で持続する性質と一時的な振る舞いを示す進行形を照合。親切の程度と頻度を動かす比較は教材独自。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "進行形から普段は親切でないと逆算できるか。",
+      "resolution": "最後に普段から親切な人の一時的な行動にも言及し、人物評と今回の行動を分けている。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "waiting から being kind へ置換し、時制を持つ形と進行する振る舞いを表す形を識別。very を使う人物評と小さな親切の対照により強調説を検査する。普段の性質も同時に成り立つという留保が妥当で、形容詞全般へ一般化していない。"
+}

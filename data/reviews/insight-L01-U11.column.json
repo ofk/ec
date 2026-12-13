@@ -1,0 +1,39 @@
+{
+  "id": "insight-L01-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U11.column",
+  "contentHash": "827a61b49ee76b32646d96a37a323f7e4729d556aa4608b36e8cccf6eb731c0e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThere",
+      "locator": "Grammar explanation, Affirmative。取得した本文表示の行 20〜39 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "基本の there is と there are の区別に加え、くだけた列挙では単数名詞を複数並べても there’s が使われる例を確認。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "通常の主語位置を埋める there の説明と、他の名詞が主語に立つ一般の例を照合。冒頭の there の分析に合う。"
+    },
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance。取得した本文表示の行 8〜45 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "副詞の表で here と there を確認し、位置を示す語句が必ず存在文の主語になるわけではないと区別できる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L01-U11.column の不変部分を継承）。同形の二つの there が場所を指すかを問う旧作から、場所を別々に指定した存在文が同じ椅子を数える問題へ移る。単複や紹介の授業と旧審査の根拠は変化しない。 前回の所見　二つの there のうち末尾だけを here に換えたり省いたりできる根拠が揃う。話し言葉での列挙を例外に残し、場所の語の歴史にも広げていない。 本文・配点等の継承元は scope-L01-U11.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。文頭の there と場所を指す there を交換・削除で区別し、口頭の列挙には留保を置く。今回確認した存在文の型と一致し、口語の例外に関する根拠は既存の British Council 3資料の審査に限るため97点を維持できる。 旧審査 contexts-L01-U11.column の判断と指摘を継承。there の重複を問うて文末を here に替え、削除しても備品の有無は伝わることから主語位置と場所の指定を分ける。単数名詞を列挙する場合の例外も区別。追加した parents here の語注と接続が明確で、British Council 3資料との照合は旧審査を引き継ぎ、同じ採点根拠を維持できる。"
+}

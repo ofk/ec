@@ -1009,6 +1009,84 @@
         "wordClass"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U06.insight",
+      "title": "行動は二つ、担当は何組か",
+      "category": "文法と情報の省略",
+      "depth": "phenomenon",
+      "summaryQuestion": "We work and plan. の二つの行動を別の班に割り振るには、どこを書き換えればよいか。",
+      "requiredUnitRefs": [
+        "L00-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "We work and plan. の二つの行動を別の班に割り振るには、どこを書き換えればよいか。",
+          "answerRefs": [
+            "L00-U06.insight.mechanism",
+            "L00-U06.insight.evidence",
+            "L00-U06.insight.alternative",
+            "L00-U06.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U06.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U06.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U06.insight.connection",
+          "type": "connection",
+          "body": "作業表に「働く」「計画を立てる」という二つの欄を作り、担当班を記入します。We work. We plan.（私たちが働きます。私たちが計画を立てます）と同じ班の人が続けて言えば、両欄にその班を記入できそうです。We work and plan.（私たちは働き、計画を立てます）ならどうでしょう。二回目の We は見当たりません。そこに別の班を入れる余地はできたでしょうか。"
+        },
+        {
+          "id": "L00-U06.insight.mechanism",
+          "type": "mechanism",
+          "body": "この場面では、誰のことかを一つ決めてから、その人たちが何をするかを二つ並べられます。We［work and plan］と囲むと、角括弧の内側で選ぶのは行動だけです。括弧全体を work 一語に替えても plan 一語に替えても、残る We は同じ人たちを指します。短い文を二つに戻すときにどちらにも We を付けられる理由を、この共有で説明できます。"
+        },
+        {
+          "id": "L00-U06.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today の接続詞の説明では、and などで結べる単位には語のほか、いくつかの語のまとまりや、誰がどうするかを含む節もあります。そこで今度は［We work］and［they plan］（私たちが働き、彼らが計画します）と囲みます。they は前に出てきた別の班を受けています。表の二列目だけ担当が変わるのは、二つ目の節にそれ専用の人を示す場所があるためです。"
+        },
+        {
+          "id": "L00-U06.insight.alternative",
+          "type": "alternative",
+          "body": "「and は同じ人の動作をつなぐ語だ」と覚えても、最初の表は正しく埋まります。ところが二番目の表では破綻します。逆に、and の直後には次の担当が来ると考えれば、最初の plan は班の名前になってしまいます。新しい伝言で確かめましょう。We plan and go.（私たちが計画して行きます）と We plan and they go.（私たちが計画し、彼らが行きます）では、現地へ出るのはどちらの班か。二文目の they を一語消せば、行く側が替わります。"
+        },
+        {
+          "id": "L00-U06.insight.limitations",
+          "type": "limitations",
+          "body": "ただし班の名が同じでも、実際に働いた人が全員、計画にも加わったとは限りません。一つの班の中で仕事を分けても、班として二つの役割を引き受けられます。さらに二人の班長が一文ずつ話したのなら、同じ We でも指す班が異なります。共有される表現の範囲を決めた後、担当を班まで記録すればよいのか、一人ずつ確認するのかを分けて考えましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U06.insight.claim1",
+          "statement": "接続詞は語や句、節を結び、and は接続詞の一つである。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "wordClass",
+              "locator": "Word classes and phrase classes、Other word classes の Conjunctions と Pronouns",
+              "relation": "接続できる単位の範囲と、名詞句を受ける代名詞を確認した。担当欄の記入と書き換えは本章での検査。"
+            }
+          ],
+          "limitations": "個々の構造の導き方や、集団内の実際の分担までを決める記述ではない。",
+          "blockRef": "L00-U06.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "wordClass"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "訳語を一つに固定する前に、すぐ左と文全体を確認しましょう。明日は a plan と We plan. をそれぞれ別の用途で復元します。"

@@ -1,0 +1,46 @@
+{
+  "id": "insight-L02-U05",
+  "schemaVersion": 1,
+  "entityId": "L02-U05",
+  "contentHash": "de3026ed2b13a7f068810f586d5dc1dddd23ce73e5a993a96dc087c18b8fb5d4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L02-U05 の照合記録「追加27語を NGSL 1.2 原CSVの見出し順位と照合。staff 431、activity 432、describe 457、himself 458 を含む。語義別の頻度を割り当てていない。 変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。water 322、cup 1491、two 独立掲載なし。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "旧審査 contexts-L02-U05 の照合記録「変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。場面に合わせた情報整理と基本表現による伝達に、配膳メモと注文の訂正が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）ア",
+      "check": "旧審査 contexts-L02-U05 の照合記録「変更のない箇所は旧審査 hear-L02-U05 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。語と語の連結による音の変化は音声（イ）に該当し、cups of で弱形を意識させる。語数の達成判定には使わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "dailyCount",
+      "locator": "検索で閲覧した本文抜粋、空行を除く。Measures and examples。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Cambridge の検索取得本文で water が通常不可算の物質例に含まれ、量を容器などで示す用例を確認。空行を除いた Measures and examples 周辺の旧指紋を再現。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の「言葉で説明する」では、映画が暮らしを描く用例の伝え方を狭めすぎていた。",
+      "resolution": "「様子を伝える」に修正した版で、主語に応じた訳し分けを用法欄と試験範囲で確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。two staff members と a member of staff で人数を数え、activities の複数形、an account の母音前の冠詞を区別。映画を主語とする describes と人を主語とする describe の目的語も適切。",
+  "translation": "旧審査の記録。修正済みの describe で映画が暮らしを描くことと祖母が学校生活を語ることを「様子を伝える」にまとめた。流し台より上にある棚と棚に載ったカップの位置関係も訳と一致。",
+  "scope": "追加時の差分審査（前回 verified-L02-U05 の不変部分を継承）。水の量と器の数を分ける本編と、水の種類を数える既存列から、写真に写る二脚と名称の対応へ進む。名称だけで計数の場所が変わる例と既習の cups を結び、注文や採点の条件を変更していない。 前回の所見　水の杯数と別に必要な空の器を数える注文は資料の量の単位と整合。人数だけで提供量を決めない旧判定を維持する。 本文・配点等の継承元は scope-L02-U05。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校の日常的な依頼と中学校の語の連結を照合。原CSVの water 322位、cup 1491位に対し two は独立見出し外。配膳時の数量訂正と cups of の扱いは同じで、旧判定を維持する。 旧審査 contexts-L02-U05 の判断と指摘を継承。職員とテーブル、水とカップ、活動の数と曜日など、注文に使う数量を人や予定にも広げる。staff は人数を示す member の単複と一緒に解説している。",
+  "audio": "旧審査の記録。米語の原稿とIPAを照合。activity は第2音節強勢で4音節。account の初めの弱母音、describe の後半の強勢と説明が整合。実聴なし。",
+  "assessment": "旧審査の記録。11場面の3活動で異なる数と対象を組み合わせている。試験の4技能は水の量、容器の総数、人数を区別する。追加語の全数が測定済みであるとの推定は避けている。"
+}

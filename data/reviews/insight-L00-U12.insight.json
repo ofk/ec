@@ -1,0 +1,35 @@
+{
+  "id": "insight-L00-U12.insight",
+  "schemaVersion": 1,
+  "entityId": "L00-U12.insight",
+  "contentHash": "6580eb4f090fc2738588ef00c8982a4ed38e79b91e427392f469c524b71ca277",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicClause",
+      "locator": "British Council, Clause structure and verb patterns、Other patterns の two-part verbs、表示112行",
+      "check": "British Council、Other patterns の two-part verbs で、give back に名詞を続ける並びと名詞を挟む並びを確認。名簿と途中で切れる指示は自作例である。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "当初の draw の目的語の有無は他章の同型の問いと近かった。",
+      "resolution": "作者が名詞句を挟む give back に差し替えた。既出の名簿を用い、聞き取った部分と推測の違いを扱う新しい問いを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "三枚の札と途中で切れる音声で、動作が一つでも意味を担う部分が離れ得ると説明した。look at で同じ移動ができない反例と、借りている事情から推測できる可能性が有効。聞き手の予想は群を分けて調べる案の範囲にとどまる。"
+}

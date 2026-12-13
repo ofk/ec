@@ -1,0 +1,29 @@
+{
+  "id": "insight-L00-U12.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U12.column",
+  "contentHash": "ddf533843d5c371857c24a43a6ae2acbe1c3256620493a7728ed491c89f7c64d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Clause structure の命令文の箇所に、命令・招待・依頼が列挙され、主語を出さない例がある。実際の強制力や依頼先の確定までは扱っていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 13,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L00-U12.column の不変部分を継承）。点検と次の指示の順を保つ本編、主語を明示しない指示の担当を扱う既存列と比較。改稿版は名簿の返却を示す back を聞く位置に焦点を移し、語順を二つ試す。旧課題の正解や担当の判断、解放対象は変わらない。 前回の所見　We を消す短縮説では仕事の担当が入れ替わり得ることを説明できない。命令文に複数の用途があるという原典に沿い、複数の聞き手には呼び掛けを併用するという実用上の限界を保つ。 本文・配点等の継承元は scope-L00-U12.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。We check ... と Check ... で担当が変わり得ること、複数の聞き手には呼びかけも必要なことを再読。命令文の形だけで強制力を決めない説明は、再確認した指示と応答の目標とも矛盾しない。British Council の照合は旧記録を引き継ぎ、92点を維持。 旧審査 hear-L00-U12.column の判断と指摘を継承。前版 phrases-L00-U12.column（codex-daily）の出典照合・審査を継承。主語を言わない命令文の用途を British Council の記述と照合。動作主を場面で補う際に、希望を聞く相手と手渡しを指示する係が異なる追加例が役に立つ。指示と依頼の強制力を表面の形だけで決めないという限界も保たれている。 今回の聴解追加を照合。主語を明示する報告と主語を置かない依頼の両方を聞く。発話場面で担当者を決めるコラムと整合する。"
+}

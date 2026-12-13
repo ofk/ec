@@ -207,3 +207,12 @@ test("listening requires different recordings for recall, review and unseen tran
   }
   expect(codes(draft)).toContain("PHO-01");
 });
+test("a single column or the same question phrased with different punctuation cannot fill both slots", () => {
+  const one = structuredClone(l);
+  one.columns.pop();
+  expect(codes(one, true)).toContain("COL-02");
+  const duplicate = structuredClone(l);
+  duplicate.columns[1].summaryQuestion = l.columns[0].summaryQuestion + "？";
+  duplicate.columns[1].questions[0].question = duplicate.columns[1].summaryQuestion;
+  expect(codes(duplicate)).toContain("COL-01");
+});

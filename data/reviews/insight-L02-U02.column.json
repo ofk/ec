@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U02.column",
+  "contentHash": "c0b5d499cbda31b8ce005e22525ebdfdcbd8e467406eb82a5a92ac5e8c475780",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyFuture",
+      "locator": "Grammar explanation の導入から現在進行形による予定の質問まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Grammar explanation の三形式を照合。発話時に決める場合と決定済みの場合に加え、相手と確認して日時・場所の分かる予定に現在進行形を使う例がある。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U02.column の不変部分を継承）。電話の予定と申し出を区別する既存課題、決定時と実行時を比較する旧列に変更なし。新作は現在進行形を用いて当番の都合を聞く側の知識を論点にし、未習の形を日本語と are、doing に分けて説明している。既存の配点・解放条件を維持できる。 前回の所見　予定の時刻と決定時を分け、改めて約束する反例を教材独自に示す。形から初回決定時刻や職場の頻度を断定しないため配点を維持する。 本文・配点等の継承元は scope-L02-U02.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。同僚への再約束から、電話する時と決めた時を分ける説明は旧版と同じ。三形式の使い分けを頻度や予測一般の規則としておらず、書誌の状態更新による再配点は不要。 旧審査 contexts-L02-U02.column の判断と指摘を継承。電話する時、発話時、決定時を切り分け、同僚への再約束を反例にした点が良い。授業の予定と引き受けの追加例を通じ、未来を一形式に固定しない。旧資料の三形式の対応を踏まえ、天気の予測や実際の使用頻度へ拡張していない。"
+}

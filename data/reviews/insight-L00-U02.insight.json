@@ -1,0 +1,35 @@
+{
+  "id": "insight-L00-U02.insight",
+  "schemaVersion": 1,
+  "entityId": "L00-U02.insight",
+  "contentHash": "2a33c7b3d3cff08bc2b6c598a33a9ebf02af5cf3564811b24a8786c4b59a9a73",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "pinTrajectory",
+      "locator": "§2.2 Methods 面接と標本、§2.3 Discussion 産出と知覚の区別",
+      "check": "Scanlon と Wassink §2.2 でJの面接18人、語ごとに1面接最多3例、鼻音前91対37例を確認。§2.3 Discussion で産出結果から知覚を断定できないとする留保も照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "標本の抽出と産出・知覚の区別を参照する節番号が原典と合わなかった。",
+      "resolution": "§2.2 Methods と §2.3 Discussion に訂正し、原典表示56〜62、173〜176行に一致した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "出題構成を固定して常に一方を選ぶ方法と各群に正答する方法を比較。91/128と各群別正答率の平均を再計算し、話者の声という別の手掛かり、知覚と綴りの誤りを分離した点も評価する。"
+}

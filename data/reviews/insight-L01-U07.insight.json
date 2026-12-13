@@ -1,0 +1,29 @@
+{
+  "id": "insight-L01-U07.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U07.insight",
+  "contentHash": "9e7c95e3bcad952abefcf2b9ab8859172c59c9277250b685b8bae8e57c6ae59f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple 冒頭、現在形の基本形と三人称単数の対照",
+      "check": "Present simple 冒頭で一般動詞の基本形と三人称単数の語尾を照合。復元の可否は候補や話者を限定した例からの帰結。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "名前の候補を二組に制約した場合だけ逆算できる。人数説と人称も使う説が異なる予測をする一人の自己申告を設け、take で再検査する。goes 単独では名簿の誰かを特定できない点も明確。"
+}

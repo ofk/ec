@@ -1106,6 +1106,84 @@
         "linguistics2"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U05.insight",
+      "title": "鉛筆の中の小さな母音",
+      "category": "音節構造",
+      "depth": "phenomenon",
+      "summaryQuestion": "pencil の弱い母音が聞こえなくても、二音節と数えられるのか。",
+      "requiredUnitRefs": [
+        "L00-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U05.goal.listening",
+        "L00-U05.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "pencil の弱い母音が聞こえなくても、二音節と数えられるのか。",
+          "answerRefs": [
+            "L00-U05.insight.mechanism",
+            "L00-U05.insight.evidence",
+            "L00-U05.insight.alternative",
+            "L00-U05.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U05.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U05.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U05.insight.connection",
+          "type": "connection",
+          "body": "Paper and a pencil.（紙と鉛筆）から pencil だけを取り出します。本章の発音欄は /ˈpɛnsəl/。初めの pen（ペン）の後ろに /səl/ が続きます。ところが素早い発音を聞くと、最後の方では「ス」とも「ル」とも違う音が続いて、短い /ə/ だけを指し示せないことがあります。そこで母音が一つ見つからないから一音節、と記録してよいでしょうか。"
+        },
+        {
+          "id": "L00-U05.insight.mechanism",
+          "type": "mechanism",
+          "body": "まず音節のどの部分を数えるのかを決めます。一つの音節の中で響きの中心を担う部分を核と呼びます。paper（紙）の最初の /eɪ/ では、途中で響きが移っても一つの核を作ります。ここで逆の可能性も考えられます。母音を表す記号が一つも書かれていない区間でも、そこに中心を担える音があれば、一音節を作れるのではないでしょうか。"
+        },
+        {
+          "id": "L00-U05.insight.evidence",
+          "type": "evidence",
+          "body": "Anderson らの教科書では、英語でその役を担える子音の例に [l̩] を挙げます。下の小さな縦線は、その音自体が核を務める印です。舌の先の方を上の歯ぐき付近につけても、横には音が通る道があります。後半の [s] の摩擦からこの響きに移り、そこでひとまとまりを作ると考えれば、鉛筆の名の後半を [sl̩] と表すことも考えられます。この分析では、初めの [ɛ] と末尾の [l̩] で核は二つです。"
+        },
+        {
+          "id": "L00-U05.insight.alternative",
+          "type": "alternative",
+          "body": "では、二音節と分かったら [l̩] を使うべきでしょうか。短い母音を経て普通の [l] に移る [əl] でも、後半の核は一つです。しかも教科書は、同じ音を扱う際に二種類の書き方を採る場合にも触れています。別の人が書いた発音記号を二枚集めても、発音そのものに違いがあった証拠にはなりません。実際の舌の接触がいつ始まり、摩擦の後で響きがどう移ったかを同じ発話について比べたいところです。"
+        },
+        {
+          "id": "L00-U05.insight.limitations",
+          "type": "limitations",
+          "body": "反対に、どんな子音も聞こえたら一つずつ数えると、pen の /n/ まで独立させて二音節になってしまいます。本章の pen では /n/ は /ɛ/ の後ろで同じまとまりを閉じます。鉛筆の名の最後に別のまとまりを聞いたことと、その中心をどの音が担ったかを決めたことは、精度の違う二つの観察です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U05.insight.claim1",
+          "statement": "英語には子音が音節の核を担う場合があり、[l̩] のような記号で表せる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§3.6 二重母音と音節を作る子音の表および直後の説明、§3.10 音節核",
+              "relation": "音節の核と、音声記号に母音字が独立して現れることを区別する。"
+            }
+          ],
+          "limitations": "個々の pencil の録音で独立した母音区間が存在するかは測定していない。",
+          "blockRef": "L00-U05.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "linguistics2"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "音節の数、強勢の場所、実際にかかる時間を分けます。次回は pen と pencil を続けて読み、語の後半を保って区別します。"

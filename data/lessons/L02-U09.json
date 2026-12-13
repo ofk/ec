@@ -2596,6 +2596,84 @@
         "dailyLink"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U09.insight",
+      "title": "安くて清潔な部屋を、なぜ「でも」で紹介するのか",
+      "category": "接続詞と予想の読み取り",
+      "depth": "phenomenon",
+      "summaryQuestion": "二つとも望ましい条件を but で結んだとき、読み手はどこに対照を探せるのか。",
+      "requiredUnitRefs": [
+        "L02-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U09.goal.reading",
+        "L02-U09.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "二つとも望ましい条件を but で結んだとき、読み手はどこに対照を探せるのか。",
+          "answerRefs": [
+            "L02-U09.insight.mechanism",
+            "L02-U09.insight.evidence",
+            "L02-U09.insight.alternative",
+            "L02-U09.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U09.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L02-U09.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U09.insight.connection",
+          "type": "connection",
+          "body": "来週の集まりに使う部屋の候補が決まりました。The room is cheap and clean.（その部屋は安くて清潔です）と、The room is cheap but clean.（その部屋は安いけれど清潔です）の二つから案内文を選びます。料金を抑えたい。清潔な所がいい。二つとも仲間の希望に合っています。本編で「今日は会えるが明日は会えない」と言ったときのような、肯定と否定の組もありません。後の書き方を選ぶ理由はあるでしょうか。"
+        },
+        {
+          "id": "L02-U09.insight.mechanism",
+          "type": "mechanism",
+          "body": "部屋を探していた仲間から「この値段なら、掃除はあまりしていないかもしれないね」と言われていたとします。最初の語 cheap（安い）を聞いたところで、その人が次に予想しそうなことを紙に書いてください。そこに「汚れているかも」と書いたなら、実際に見てきた人の clean（清潔な）は、その予想に反します。料金と清潔さをそのまま反対語の組にしなくても、前の情報から一歩先に進んで考えると、食い違う所が見つかります。"
+        },
+        {
+          "id": "L02-U09.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today の But の節には、文法上同じ種類のものをつないで、考えの対照を示す働きが記されています。二つの案内では、どちらも形容詞を二つつないでいます。一方を読んだときだけ料金が高くなったり、掃除の回数が変わったりするわけでもありません。接続詞を替えると、受け手に「どこが対照的か」という読み取りを求めるかどうかが変わると考えられます。"
+        },
+        {
+          "id": "L02-U09.insight.alternative",
+          "type": "alternative",
+          "body": "別の読み方もあります。cheap を「安っぽい」と受け取れば、悪い点と良い点が一つずつ並んだだけかもしれません。そこで値段だけを知らせる文に替えます。It’s only five dollars an hour, but it’s clean.（一時間たったの五ドルですが、清潔です）。これなら cheap の印象に頼らず、掃除の具合を心配していた仲間に例の予想を見直してもらえます。次に、全室同じ清掃サービスが付くと最初から知っていた人を相手にすると、何が意外なのか伝わりにくくなりそうです。"
+        },
+        {
+          "id": "L02-U09.insight.limitations",
+          "type": "limitations",
+          "body": "この読み比べで実際の宿や会場の料金と清潔さの関係は分かりません。仲間の予想も一つの想定です。予定を知らせるときも、I’m working on Monday, but I’m free at noon.（月曜は仕事ですが、正午は空いています）の前半で、相手が「一日中無理かも」と考えそうか試してみましょう。候補を並べたいだけなら、余計な対照を探させずに and が使えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U09.insight.claim1",
+          "statement": "but は文法的に同じ種類の要素を等位に結び、考えの対照を示す。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "dailyLink",
+              "locator": "Conjunctions: contrasting、冒頭と But",
+              "relation": "文法上の結び付けと対照を示す働きを確認した。料金を聞いた人の予想で対照を補う読み方は本稿の場面に即した検討。"
+            }
+          ],
+          "limitations": "どの予想が作られるか、受け手がどの程度意外だと感じるかを測った記述ではない。",
+          "blockRef": "L02-U09.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "dailyLink"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

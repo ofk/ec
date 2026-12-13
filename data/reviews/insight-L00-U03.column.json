@@ -1,0 +1,29 @@
+{
+  "id": "insight-L00-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U03.column",
+  "contentHash": "6f030de909f2cd038257c652bdd0e512e347c003dd15135aec56ce0147c8dd9a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.4 Fricatives / Affricates, §3.6 IPA, §3.10 Syllables, §3.11 Stress。指紋はPDFの抽出テキスト中の摩擦・破擦の定義、meet/meat の例、音節核と強勢の定義を順に改行結合。",
+      "check": "§3.4 は破擦音と破裂音に摩擦音が続く場合が似ること、区別に個別の言語の検討を要することを示す。§3.10 の approach の末尾では破擦音を一単位と数える記述も確認した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L00-U03.column の不変部分を継承）。船の名を伝える同じ既習語でも、従来の語頭の閉鎖と摩擦に対し新作は語末と次の呼び名の両唇音を比べる。章の聴取と発話の評価条件や旧コラムの破擦音の分析は変わらない。 前回の所見　閉鎖と摩擦の二段階から直ちに二音とは決めず、stop で一音節なら一子音という仮説も検査する。原典で照合した調音と音節内での数え方を分けた分析であり、分布の検査案も結果扱いしていない。 本文・配点等の継承元は scope-L00-U03.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。閉鎖と摩擦という二段階と音の単位数を区別し、stop を反例にした本文も旧証跡と同じ。別資料の節をまたぐ抽出指紋の未確認も残るため、根拠の評価を含め元の得点を維持する。 旧審査 hear-L00-U03.column の判断と指摘を継承。前版 phrases-L00-U03.column（codex-daily）の出典照合・審査を継承。閉鎖と摩擦の二段階と、語頭に一単位を認める分析の違いが分かる。stop の反例と分布を比べる追加の検査案がある。新しい文の中でも模型と電子部品の対比は変わらず、合成音声のみで音素分析を証明した扱いはしていない。 今回の聴解追加を照合。閉鎖から摩擦へ移る例を追加しても、二動作と一単位という分析を区別する説明は変わらない。"
+}

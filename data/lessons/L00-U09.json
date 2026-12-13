@@ -1111,6 +1111,84 @@
         "wordClass"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U09.insight",
+      "title": "新しいのは原本か、複製か",
+      "category": "修飾の範囲と推論",
+      "depth": "phenomenon",
+      "summaryQuestion": "new を一度だけ使い、原本の更新とコピーの新しさをどう書き分けるか。",
+      "requiredUnitRefs": [
+        "L00-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U09.goal.reading",
+        "L00-U09.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "new を一度だけ使い、原本の更新とコピーの新しさをどう書き分けるか。",
+          "answerRefs": [
+            "L00-U09.insight.mechanism",
+            "L00-U09.insight.evidence",
+            "L00-U09.insight.alternative",
+            "L00-U09.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U09.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U09.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U09.insight.connection",
+          "type": "connection",
+          "body": "机に、去年作ったファイルと、今朝そのファイルから取ったコピーがあります。中身は一字も変えていません。付箋に a new copy of the file（そのファイルの新しいコピー）と書けるでしょうか。では a copy of the new file（その新しいファイルのコピー）ならどうでしょう。使った六語は同じです。二枚目の付箋では、去年のファイルを新しいもの扱いする理由が欲しくなります。"
+        },
+        {
+          "id": "L00-U09.insight.mechanism",
+          "type": "mechanism",
+          "body": "二つの日付を別々の欄に記録してみます。一つはファイルを作り直した日、もう一つはコピーを取った日です。a new copy［of the file］では、角括弧を指で隠しても a new copy（新しいコピー）が残ります。コピーの方の欄を見れば新旧を判断できます。a copy［of the new file］なら、括弧を隠すと a copy（コピー一部）しか残りません。新しいという条件は、どのファイルから取ったかを示す部分に入っています。"
+        },
+        {
+          "id": "L00-U09.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today の句の説明では、名詞を中心に、その前に形容詞などを、後ろにも説明のまとまりを置けます。前置詞の説明も参照すると、of は二つの語の関係を示すのに使われます。ここでは copy が複製、file が元になる物です。元の物を説明するためにもう一つ名詞のまとまりを使うので、形容詞の居場所にも、外側の copy の前と内側の file の前という二通りができます。"
+        },
+        {
+          "id": "L00-U09.insight.alternative",
+          "type": "alternative",
+          "body": "「新しいファイルのコピーならコピーも新しいはず」と思うかもしれません。では部署で今月から使う版を「新版」と呼び、窓口では汚れずに今刷った紙を「新しいコピー」と呼ぶことにします。新版を月初に刷って掲示した紙がもう汚れているなら、二枚目の付箋には合っても、一枚目の条件では刷り直しです。逆に旧版を今刷った紙なら、コピーの日付だけは合います。二つの欄が別に動くことを両方向で検査できます。"
+        },
+        {
+          "id": "L00-U09.insight.limitations",
+          "type": "limitations",
+          "body": "この区別で分かるのは、何の新しさを述べたかまでです。new そのものが有効期限を指定したわけではありません。更新が毎日ある部署か、年に一度かによっても、同じ日付のファイルを新しいと呼べるかが変わります。版を誤ると困る依頼なら、先にどちらの名詞を限定したのかを確かめ、必要な版の日付を別に伝える方が確実です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U09.insight.claim1",
+          "statement": "名詞を主要部とする句には前置された形容詞や後続する修飾要素が現れ、of などの前置詞は語どうしの関係を表せる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "wordClass",
+              "locator": "Word classes and phrase classes、Phrase classes と Other word classes の Prepositions",
+              "relation": "名詞の前後に現れる要素と of が表す関係を照合。入れ子になった二種類の付箋と日付の比較は本章で考えた例。"
+            }
+          ],
+          "limitations": "どの版が新しいかの基準や、コピーを取った時刻の判断に関する実験を含まない。",
+          "blockRef": "L00-U09.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "wordClass"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "品名を先に確かめ、条件をまとめます。次回は new の位置を動かし、どちらの物を限定しているかを声だけで復元します。"

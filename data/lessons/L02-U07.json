@@ -2643,6 +2643,84 @@
         "dailyCompare"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U07.insight",
+      "title": "速い列車と遅い到着",
+      "category": "比較の意味論",
+      "depth": "phenomenon",
+      "summaryQuestion": "The train is faster than the bus. が正しくても、バスが先に着けるのはなぜか。",
+      "requiredUnitRefs": [
+        "L02-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U07.goal.reading",
+        "L02-U07.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "The train is faster than the bus. が正しくても、バスが先に着けるのはなぜか。",
+          "answerRefs": [
+            "L02-U07.insight.mechanism",
+            "L02-U07.insight.evidence",
+            "L02-U07.insight.alternative",
+            "L02-U07.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U07.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L02-U07.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U07.insight.connection",
+          "type": "connection",
+          "body": "駅の案内係から The train is faster than the bus.（電車の方がバスより速いです）と教わりました。二つの乗り場は隣同士で、どちらに乗っても同じ会場の前に着きます。そこで電車を待っていると、いま出たバスの乗客の方が先に着いたと連絡が来ました。案内係の英語は間違っていたのでしょうか。"
+        },
+        {
+          "id": "L02-U07.insight.mechanism",
+          "type": "mechanism",
+          "body": "時計の針を九時に戻します。バスは今すぐ出て、会場まで二十分。電車は九時十五分に出て、会場まで十分です。乗っている時間は電車の方が十分短くても、出発までに十五分多く待ちます。到着はバスが九時二十分、電車が九時二十五分。乗車時間で得た十分より長い待ち時間を足したので、順序が逆転しました。仮に二つの経路の距離も等しければ、走行区間全体の平均速度も電車が上です。"
+        },
+        {
+          "id": "L02-U07.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の比較級の解説では、二つの物を比べたり、ある物の変化を表したりする使い方が示されます。than the bus が補うのは、何と比べて電車が速いかです。時計を見始めたのが駅に来た瞬間か、乗り物が動き始めた瞬間かという情報までは、この三語に含まれません。聞き手が今からの移動全体を思い浮かべ、話し手は乗車中だけを考えていた可能性があります。"
+        },
+        {
+          "id": "L02-U07.insight.alternative",
+          "type": "alternative",
+          "body": "「先に出るバスがいつも有利」と考え直すのも早計です。電車だけ九時五分発に替えると、到着は九時十五分になり、今度は電車が勝ちます。ちょうど九時十分発なら同着です。両者の差がゼロになる境目を求めると、問題は先に出るかどうかから、何分先に出るかへ変わります。出発の順を保ったまま、到着の順だけを逆にすることができます。"
+        },
+        {
+          "id": "L02-U07.insight.limitations",
+          "type": "limitations",
+          "body": "この境目は、乗車時間も乗降に必要な時間も固定した表の上でのものです。乗り換えや渋滞を入れれば別の計算になります。会場で待つ人が必要とする情報は、どちらが faster かより、いつ着くかかもしれません。先ほどの説明に The bus arrives at nine twenty.（バスは九時二十分に着きます）を加えたとき、比較の一文から欠けていた情報の種類が見えてきます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U07.insight.claim1",
+          "statement": "比較級には二つの対象を比べる用法があり、than で比較の相手を示せる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyCompare",
+              "locator": "Comparative adjectives の Grammar explanation 冒頭、Than 節",
+              "relation": "比較される二者の指定と、計測を始める条件の指定を分ける。"
+            }
+          ],
+          "limitations": "所要時間の計算は仮の時刻表を使う教材独自の検討で、実際の輸送速度を示さない。",
+          "blockRef": "L02-U07.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "dailyCompare"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

@@ -2196,6 +2196,84 @@
         "basicPresent"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U10.insight",
+      "title": "一語で尋ねると答えが広すぎる",
+      "category": "疑問表現と情報の範囲",
+      "depth": "phenomenon",
+      "summaryQuestion": "What do you need? に「鍵」と答えた人に、今度はどの鍵かをどう尋ねるか。",
+      "requiredUnitRefs": [
+        "L01-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U10.goal.reading",
+        "L01-U10.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "What do you need? に「鍵」と答えた人に、今度はどの鍵かをどう尋ねるか。",
+          "answerRefs": [
+            "L01-U10.insight.mechanism",
+            "L01-U10.insight.evidence",
+            "L01-U10.insight.alternative",
+            "L01-U10.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U10.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U10.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U10.insight.connection",
+          "type": "connection",
+          "body": "会場の受付に三つの品物があります。入口の鍵、事務室の鍵、そして入場カードです。What do you need?（何が必要ですか）と尋ねると、相手は A key.（鍵です）と答えました。品物の種類は決まりましたが、まだ手を伸ばす方向が決まりません。二度目の質問でも、最初と同じように動詞の後ろに来る物について尋ねます。どの部分に情報を足せば、相手の手掛かりになるでしょう。"
+        },
+        {
+          "id": "L01-U10.insight.mechanism",
+          "type": "mechanism",
+          "body": "試しに、二つ目の質問を Which key do you need?（どの鍵が必要ですか）とします。which と key を組にして先頭に置くと、後ろの do you need は動かさずに済みます。質問する側はすでに種類を「鍵」とし、答える側にはその中のどれかを絞ってもらいます。カードを引き出しにしまっても、二つの鍵を区別する課題は残ります。質問の先頭のまとまりに、すでに分かった情報と、これから教えてほしい情報を両方載せられるのです。"
+        },
+        {
+          "id": "L01-U10.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の Questions and negatives は、what や which が名詞と組んで質問を始める場合を扱っています。本編の How many terms can you learn?（用語をいくつ覚えられますか）も、最初の何語かを一続きに読んでみましょう。ここで空いているのは数です。Which terms can you learn?（どの用語なら覚えられますか）に替えると、用語が三つと答えても、知りたい項目はなお分かりません。"
+        },
+        {
+          "id": "L01-U10.insight.alternative",
+          "type": "alternative",
+          "body": "では what という語がある限り、品物の種類しか答えられないのでしょうか。What color is the key?（鍵は何色ですか）なら、答えに欲しいのは色です。色が分かれば、金色の鍵と銀色の鍵を区別できるかもしれません。ところが二つとも銀色なら、色の質問には完全に答えてもらえても、渡す鍵は決まりません。質問に対する答えの正確さと、その答えだけで次の仕事に進めるかは別々に確かめる必要があります。"
+        },
+        {
+          "id": "L01-U10.insight.limitations",
+          "type": "limitations",
+          "body": "この受付では二つの鍵を相手も見分けられると仮定しました。相手が部屋の名だけを知る場合は、どこに入りたいかを聞く方が早いこともあります。どの語を使えば一往復で済むかは、品物の区別と相手が持つ情報が一致するかにも左右されます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U10.insight.claim1",
+          "statement": "what と which はそれぞれ名詞を伴って疑問のまとまりを作ることがある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Wh-questions、Questions with who, what, which の名詞を伴う例",
+              "relation": "what と名詞、which と名詞の両方が先頭に置かれる例を照合。候補に関する情報を一段ずつ更新するのは本章独自の分析。"
+            }
+          ],
+          "limitations": "特定の対象が一意に決まる条件や対話に必要な回数までは資料から決まらない。",
+          "blockRef": "L01-U10.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicNeg"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

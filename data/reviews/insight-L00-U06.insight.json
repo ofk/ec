@@ -1,0 +1,29 @@
+{
+  "id": "insight-L00-U06.insight",
+  "schemaVersion": 1,
+  "entityId": "L00-U06.insight",
+  "contentHash": "0a200f69076819b97e486e78544f72b1379891b8dcff17fab7a91d45378c9974",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "wordClass",
+      "locator": "Word classes and phrase classes、Other word classes の Conjunctions と Pronouns",
+      "check": "Cambridge の Conjunctions で and の結合単位に語・句・節が含まれ、Pronouns で名詞句を代名詞で受ける説明を確認。班の一致は条件を固定した自作例での推論。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "表を二通りに埋めてから角括弧で結ぶ範囲を確かめ、go で再試行する。担当が同じという対立案を別の班で退け、個人の分担や話者交替という限界を押さえる。構造は教材上有効な分析で、唯一の統語分析としては採点しない。"
+}

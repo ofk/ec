@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U03.column",
+  "contentHash": "b0412550d15e86ee311164fd298d88d11a250113776bba3586c255c3d8d6ba23",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節。取得した本文表示の行 7〜129 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "表の you と it はそれぞれ左右で同形であり、人と物の違いだけで形が決まる説を支持しない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Transitive and intransitive verbs の主語と目的語の欄を確認。文中の役割の検査と指示先の同定を分ける本文に合う。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L01-U03.column の不変部分を継承）。主語・目的語それぞれの it の形を扱った旧作と異なり、目的語がない型と it で特定する型を比べる。同じ番号を既知とする改訂後も、必要品と使用品を分ける章の評価は保てる。 前回の所見　it を文頭と使う動詞の後ろで入れ替える比較に、人を示す you も同形という反例が効く。鍵とペンが両方ある会話で指示先が定まらない限界も変わらず、旧採点を維持できる。 本文・配点等の継承元は scope-L01-U03.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。I use it. と It stops. で文中の役割を比べる検査と、鍵とペンのどちらを示すかを決める会話上の条件を分けている。今回の言語材料の確認後も you の反例が有効。basicPron と basicClause の照合は前回分を使い、94点を維持する。 旧審査 contexts-L01-U03.column の判断と指摘を継承。leave it の it が先のカードを指す例を、既習の I use it. と It stops. の比較に持ち込める。人を指す you も同形である反例と、鍵とペンが両方あると指示先は決まらない限界が明確。資料照合は旧 hear 版から継承し、本文と必要目標が同じことを確認した。構造と会話上の同定を分ける従来の配点を維持した。"
+}

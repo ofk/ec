@@ -1,0 +1,29 @@
+{
+  "id": "insight-L01-U06.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U06.insight",
+  "contentHash": "784712365e4dd1fb737be4a9ee52d2ffb9c1a2f9d6f8526f7cdc3a95feccc6f5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "Personal pronouns の he, she and they と you and they",
+      "check": "Personal pronouns の he, she and they で一人を指す例、you and they で組織を指す例を別に確認。動詞と指示人数を区別する配布場面は教材での分析。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "文の形を保って先行する担当者の数だけ変え、動詞の形だけで指示人数が分かるという予測を退ける。組織単位の用紙も考え、指示人数と配布規則を切り分けている。聴取時の第一選択まで断定しない。"
+}

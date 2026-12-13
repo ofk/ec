@@ -1,0 +1,29 @@
+{
+  "id": "insight-L00-U07.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U07.column",
+  "contentHash": "077d2941ee92f34fde0737a104ea41dfba1ccb0bae8418f1e4d4a15989b95904",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "表示7〜113行の節構造と動詞の型を再照合した。名詞句を一まとまりとして示す表、命令文を例外とする箇所が主張の範囲に合う。曜日を前に出す検査は教材独自。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L00-U07.column の不変部分を継承）。主語のまとまりを名前や位置で決めない旧作に対し、申し出から支援先をどこまで補えるかという別の問い。既存の We help Ken. を使うため同じ語順の学習に戻れ、旧審査の主語の検査と音声は変わらない。 前回の所見　文頭に Today を加える検査と、命令文で動作主が見えない例を並べることで、先頭の一語を主語と見なす誤りを扱っている。代名詞の相手を特定できる条件は別に残り、本文も前提も同じと判断した。 本文・配点等の継承元は scope-L00-U07.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。On Mondays が文頭にあっても手伝う側は we だと確かめられる。曜日を用いる活動が解説にあっても、主語の位置や命令文の説明は別の根拠を要する。basicClause の旧照合、二人を They で受ける例と反例が変わらず、96点を維持する。 旧審査 contexts-L00-U07.column の判断と指摘を継承。On Mondays we help Pat. の曜日が先頭にあっても、助ける人は we。本文では二人の名前を They に置き換え、Today と命令文で語順だけの仮説を検査する。指示先の共有と語のまとまりの検査を分け、単純な平叙文に範囲を絞る。解放条件と本文は旧 hear 版と同一で、変更のない資料の照合と採点を継承した。"
+}

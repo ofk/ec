@@ -2127,6 +2127,90 @@
         "basicPresent"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U09.insight",
+      "title": "一つの質問に do が二度現れる",
+      "category": "疑問文の構造",
+      "depth": "phenomenon",
+      "summaryQuestion": "Do you do the work? の二つの do は、どちらを消しても同じ質問になるのか。",
+      "requiredUnitRefs": [
+        "L01-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U09.goal.reading",
+        "L01-U09.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "Do you do the work? の二つの do は、どちらを消しても同じ質問になるのか。",
+          "answerRefs": [
+            "L01-U09.insight.mechanism",
+            "L01-U09.insight.evidence",
+            "L01-U09.insight.alternative",
+            "L01-U09.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U09.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U09.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U09.insight.connection",
+          "type": "connection",
+          "body": "受付で担当表を見ながら Do you do the work?（その仕事をするのはあなたですか）と確かめます。日本語の「する」は一度きりです。メモを見直すと do が二度現れるので、重複を消したくなります。ここでの do the work は「その仕事をする」という表現です。仕事をする人をジョーに替えて尋ねたら、どちらの do をどう書き換えることになるでしょう。"
+        },
+        {
+          "id": "L01-U09.insight.mechanism",
+          "type": "mechanism",
+          "body": "まず質問する前の報告を並べます。You do the work.（あなたがその仕事をします）と Jo does the work.（ジョーがその仕事をします）です。後ろの work は何をするかを示す名詞です。これを二人について確かめると Do you do the work? と Does Jo do the work?（ジョーがその仕事をしますか）になります。報告では仕事の直前に現れた do と does の違いが、今度は人を示す語の前に現れました。仕事の直前はどちらも do です。"
+        },
+        {
+          "id": "L01-U09.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の Present simple の疑問文の節には、質問を作るための does と、尋ねている動作を表す do とが一つの文に入る例があります。前者は主語に応じて形を変えます。後者の仕事を調べるには、同じ場所に本章の need を入れてみましょう。Does Jo need the work?（ジョーはその仕事を必要としていますか）なら、仕事を探しているジョーの事情を尋ねられます。質問であることと、何を質問しているかとが別々に動きます。"
+        },
+        {
+          "id": "L01-U09.insight.alternative",
+          "type": "alternative",
+          "body": "「動詞をそのまま先頭へ移せばよい」という案を試すと、Jo does the work. からは Does Jo the work? ができてしまいます。これを通常の質問として使うと、the work に対して何をするのかを示す動詞が足りません。一方、Jo is ready.（ジョーは準備ができています）なら Is Jo ready?（準備はできていますか）で確かめられます。移すだけの方法をすべての動詞に広げたところに問題があります。"
+        },
+        {
+          "id": "L01-U09.insight.limitations",
+          "type": "limitations",
+          "body": "もっとも、最初の Do を落とした You do the work? なら、驚いて聞き返す調子を想像できるかもしれません。ここで検査したのは、担当が分からない係員が、普通の語順で可否を確かめる質問です。相手の発言を繰り返して反応する状況まで同じ判定にはできません。二度の do を区別するには、まず人を替え、次に動作を替え、どこが連動したかを見ます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U09.insight.claim1",
+          "statement": "一般動詞の現在形の疑問では主語に応じて do と does を使い分け、動作を表す do が同じ質問の中に現れることもある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicPresent",
+              "locator": "Present simple questions、do と does の使い分けと疑問詞に続く例",
+              "relation": "人称に応じた疑問形成と、does の後で主語を挟んで do が現れる例を確認した。職務を確認する二択質問は本章の用例。"
+            },
+            {
+              "sourceRef": "basicNeg",
+              "locator": "Present simple and past simple questions and negatives、work の表と be の表",
+              "relation": "一般動詞の後続形と、be を主語の前に置く場合の対照を確認した。"
+            }
+          ],
+          "limitations": "ここでは中立的な情報要求を扱い、音調だけで聞き返す発話の分布や頻度は推定しない。",
+          "blockRef": "L01-U09.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPresent",
+        "basicNeg"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

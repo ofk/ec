@@ -1,0 +1,35 @@
+{
+  "id": "insight-L00-U04.insight",
+  "schemaVersion": 1,
+  "entityId": "L00-U04.insight",
+  "contentHash": "19cd00c8180735c60a939f8e4a9ff66a181821d3543131090f7161f94e2ecffd",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.6 英語の単母音表と直前の方言差の注記",
+      "check": "§3.6 北米英語の単母音表で高い前寄りの非円唇母音二種の緊張・弛緩の別を確認。表の前後には地域差や二重母音化の留保があり、個人の数値目標としない点も合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "四条件しか提示しない実験案に、中間的な音色でだけ変化する場合の予測が置かれていた。",
+      "resolution": "中間も含め三音色を長短各二条件で用意し、六通りで長さ説・音色説と異なる予測を確かめられる形に修正した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "長さ記号を消したときに残る母音記号の違いから出発し、三音色と二持続時間で二つの単独説を検査できる。編集ノイズや話者差も明示。表から知覚の効果量までは実証できないと区別している。"
+}

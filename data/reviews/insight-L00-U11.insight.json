@@ -1,0 +1,35 @@
+{
+  "id": "insight-L00-U11.insight",
+  "schemaVersion": 1,
+  "entityId": "L00-U11.insight",
+  "contentHash": "75b39e2ee1d234625a8f947610f7de1a866dee6adee75aca5880ca21e7085de7",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "TeachingEnglish, Connected speech の Example、Intrusion と Linking",
+      "check": "TeachingEnglish の Connected speech、Example で /w/ の Intrusion と語末子音から次の母音への Linking を確認。Do it. の唇を観察する手順は原典の計測結果ではない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初案では鏡に映らない舌の奥の動きを原典の範囲以上に断定していた。",
+      "resolution": "唇の変化を鏡で見比べる提案へ改稿され、観察できないものと推論の範囲も明示された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "鏡で唇の移りを試し、休みを入れても残る use の語末と、母音の移行で生じ得る音を比較する。原典が直接扱う語の組と教材の予測を区別した。連続音の知覚と発音計画の区別に有効な確認法を挙げるが、記録値はないため機序は候補として評価する。"
+}

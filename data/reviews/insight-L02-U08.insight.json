@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U08.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U08.insight",
+  "contentHash": "408796d701510f59f9f26cc0f9b7314b66c5d0f174ceb637cd98c936597c3c90",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "How often の一語の頻度表現、a lot と別の時間表現、every、once と twice の用法",
+      "check": "How often で一語の副詞、a lot と別の時間表現、every、期間当たりの回数の例を確認。条件を変えた比率は資料の実測値と区別。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "一日一回、同じ月の月曜日だけに六回という条件は暦上成り立たなかった。",
+      "resolution": "同月の平日に六回と修正し、次の日曜を判断する事例がないという比較を保った。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "6/6と6/20の割合、平日だけの記録で日曜を予想する反例を確認。仮想の手帳から often の絶対的な基準を引かず、次の約束には合意が必要と述べる点も妥当。"
+}

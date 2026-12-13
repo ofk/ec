@@ -2568,6 +2568,84 @@
         "basicPresent"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U07.insight",
+      "title": "見えない乗客を語尾から絞る",
+      "category": "人称と動詞の一致",
+      "depth": "phenomenon",
+      "summaryQuestion": "通勤記録の名前が消えても、go と goes の違いでどこまで記録を復元できるか。",
+      "requiredUnitRefs": [
+        "L01-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U07.goal.reading",
+        "L01-U07.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "通勤記録の名前が消えても、go と goes の違いでどこまで記録を復元できるか。",
+          "answerRefs": [
+            "L01-U07.insight.mechanism",
+            "L01-U07.insight.evidence",
+            "L01-U07.insight.alternative",
+            "L01-U07.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U07.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U07.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U07.insight.connection",
+          "type": "connection",
+          "body": "通勤方法を記した表の左端が消え、二行だけが … usually goes by train（ふだん電車で通う）、… usually go by car（ふだん車で通う）と読めます。書き手は係員一人。消えた欄は Jo と Kim and Lee のどちらかで、同じ欄は二度使いません。この条件ならジョーは電車組だと推定できます。では話題を同じ三人に保ち、一人客も二人組も自分たちのことを話して録音した場合にも、この方法で一人と二人を分けられるでしょうか。"
+        },
+        {
+          "id": "L01-U07.insight.mechanism",
+          "type": "mechanism",
+          "body": "動詞の形を決めるとき、人数を数える前に、話す人と聞く人がどう関わるかを調べます。ジョーについて係員が Jo goes by train. と言った内容を、ジョー自身なら I go by train.（私は電車で通います）、ジョーに向けてなら You go by train.（あなたは電車で通います）と言えます。同じ一人、同じ乗り物でも、話題の人物を外から指す形、話し手、聞き手という三つの区別で、動詞の側に二通りの出力が現れました。"
+        },
+        {
+          "id": "L01-U07.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の Present simple は、一般動詞の現在形の基本に対して、三人称単数で語尾が変わることを示しています。この条件を本編の take にも試すと、Jo takes the train.（ジョーは電車に乗ります）に対して I take the train.（私は電車に乗ります）です。Kim and Lee に当たる二人が声をそろえて We take the train.（私たちは電車に乗ります）と言っても take です。規則を使って形を決められても、できた形から元の条件を一つに戻せるとは限りません。"
+        },
+        {
+          "id": "L01-U07.insight.alternative",
+          "type": "alternative",
+          "body": "それなら乗客の人数を数える説と、話し手との関係を使う説を、どんな記録で比べればよいでしょう。人名だけを主語にした第三者の報告を何通集めても、一人と複数を比べる限り両説は同じ予測をします。一人が自分で申告した記録を一通加えれば、人数だけの説は goes を、もう一方は go を予測します。最初に同じ人の声と係員の声を比べる条件を選ぶ理由がここにあります。"
+        },
+        {
+          "id": "L01-U07.insight.limitations",
+          "type": "limitations",
+          "body": "最初の表では名前の候補を二組に制限していたため、語尾の違いが役立ちました。乗客を特定できるだけの情報が goes 自体に入っているわけではありません。名前の異なる一人客を二人加えると、goes に合う名前が三人分になります。欠けた情報を復元するときは、動詞が除外した候補と、名簿の条件が最初から除外していた候補を分けてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U07.insight.claim1",
+          "statement": "一般動詞の単純現在の肯定文では、三人称単数の主語に応じて原形に対し語尾の区別が現れる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicPresent",
+              "locator": "Present simple 冒頭、現在形の基本形と三人称単数の対照",
+              "relation": "一人称単数と三人称単数を対照した説明を照合。通勤の表の復元は、go と take の本編の形に規則を適用する思考実験。"
+            }
+          ],
+          "limitations": "動詞の形だけから人物の名前や実際の乗客数を一意に推定できるという主張ではない。",
+          "blockRef": "L01-U07.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPresent"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

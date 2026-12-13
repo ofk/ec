@@ -2431,6 +2431,84 @@
         "dailyPossess"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U06.insight",
+      "title": "同じ his を二つの欄に書く理由",
+      "category": "形態論と統語論",
+      "depth": "phenomenon",
+      "summaryQuestion": "his は単独でも後ろに名詞を置いても同じ形なのに、二つの使い方を区別する意味はあるか。",
+      "requiredUnitRefs": [
+        "L02-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U06.goal.reading",
+        "L02-U06.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "his は単独でも後ろに名詞を置いても同じ形なのに、二つの使い方を区別する意味はあるか。",
+          "answerRefs": [
+            "L02-U06.insight.b1",
+            "L02-U06.insight.b2",
+            "L02-U06.insight.b3",
+            "L02-U06.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U06.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U06.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U06.insight.b0",
+          "type": "connection",
+          "body": "貸しロッカーの鍵を整理します。This is his key.（これは彼の鍵です）の key を隠すと、This is his.（これは彼のものです）になります。今度は This is her key.（これは彼女の鍵です）で同じことをしてみましょう。「これは彼女のものです」と書きたいときに必要なのは hers です。なぜ一人目のときだけ、最後の語を消す操作がうまくいったのでしょうか。"
+        },
+        {
+          "id": "L02-U06.insight.b1",
+          "type": "mechanism",
+          "body": "持ち主ごとに一行ずつ、表を作ります。左の欄は「鍵」を表す key に直接添える形、右の欄は、鍵だと分かっていて持ち主を示す語だけで答える形です。自分の行は my と mine、相手の行は your と yours。ここまでに二つの欄を作る理由はあります。次に男性一人の行を埋めると、左も右も his になります。異なる文法上の働きを区別して並べた表で、この行では左右の欄の違いが語の形に現れません。"
+        },
+        {
+          "id": "L02-U06.insight.b2",
+          "type": "evidence",
+          "body": "British Council の所有代名詞の表には、名詞に添える形と単独で使う形の両方に his が載っています。さらに she（彼女は）の行を横に読むと、動作を受ける人を表す欄と、名詞に添える欄がともに her で、単独で所有を示す欄は hers です。同じ形が現れる位置の組み合わせが、人を替えると変わることに注目してください。"
+        },
+        {
+          "id": "L02-U06.insight.b3",
+          "type": "alternative",
+          "body": "もし最後に s があれば単独形だと判定できるなら、his key のところで困ります。語末の検査をやめ、語の位置を保ったまま人だけを替えます。I called her.（私は彼女に電話した）を男性に替えるなら I called him.（私は彼に電話した）。一方、her key を替えると his key です。同じ her に対しても、対応する相手が二つに分かれました。人を替える操作が、本来見えない欄の違いを表に出しています。"
+        },
+        {
+          "id": "L02-U06.insight.b4",
+          "type": "limitations",
+          "body": "一つの綴りを二つの欄に書いたからといって、人が二個の his を別々に記憶している証拠にはなりません。一つの語形をいくつかの位置で利用する仕組みも考えられます。ここで確かめたのは、鍵の持ち主を替えながら正しい文を作るとき、どの位置でどの形を選ぶかという予測の違いです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U06.insight.claim0",
+          "statement": "所有を示す二列には同形の his が並び、she の行では目的格と名詞に添える形が her、単独の所有代名詞が hers である。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyPossess",
+              "locator": "British Council, Possessives: pronouns、冒頭の四列表、表示7〜15行",
+              "relation": "人称別の欄の対応を照合。鍵の所有者を替える検査は教材の応用。"
+            }
+          ],
+          "limitations": "語形の分布から記憶内の項目数や歴史的な成立順序は推定できない。",
+          "blockRef": "L02-U06.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyPossess"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

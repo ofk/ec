@@ -2643,6 +2643,84 @@
         "dailyCulture"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U12.insight",
+      "title": "読める人と話せる人で、一つの予定表を作る",
+      "category": "複言語能力と情報伝達",
+      "depth": "phenomenon",
+      "summaryQuestion": "一人ずつでは予定を伝えられない二人が、なぜ一緒なら変更点まで説明できるのか。",
+      "requiredUnitRefs": [
+        "L02-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U12.goal.speaking",
+        "L02-U12.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "一人ずつでは予定を伝えられない二人が、なぜ一緒なら変更点まで説明できるのか。",
+          "answerRefs": [
+            "L02-U12.insight.b1",
+            "L02-U12.insight.b2",
+            "L02-U12.insight.b3",
+            "L02-U12.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U12.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U12.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U12.insight.b0",
+          "type": "connection",
+          "body": "商店の手伝いに来た二人に、当番を引き継ぎます。日本語の掲示には「清掃は毎日。水曜日だけ朝から夕方に変更」とあります。玲はこの掲示を読めますが、英語で曜日を言い間違えます。ノアは日本語の長い文に苦労しますが、英語なら予定を説明できます。二人に英語だけで一人ずつ掲示を説明してもらった結果から、二人で引き継ぎをするときの情報の正確さまで予測できるでしょうか。"
+        },
+        {
+          "id": "L02-U12.insight.b1",
+          "type": "mechanism",
+          "body": "掲示を理解する作業を分けてみます。玲が一週間の表に七つの印を付け、一つだけ夕方の欄に移します。ノアは We clean every day.（私たちは毎日掃除します）に続けて、We clean in the morning except on Wednesday.（水曜以外は朝に掃除します）と On Wednesday we clean in the evening.（水曜は夕方に掃除します）と伝えます。聞いた人に別の白紙の表に印を付けてもらえば、毎日という共通点と、水曜だけ時刻が異なる点が保たれたかを別々に検査できます。表は、玲の読み取った関係をノアが英語の語順に組み直すまで、二人から見える形で保持しています。"
+        },
+        {
+          "id": "L02-U12.insight.b2",
+          "type": "evidence",
+          "body": "欧州評議会の複言語・複文化に関する解説は、身に付けた言葉や経験がつながって使われること、能力の一部だけが発達した場合にも価値があることに注目します。これはまず一人の中にある資源の見方です。例の玲も、日本語を読む力と、英語の曜日を十分には言えなくても週の表で対応を示せる力とを使います。さらに二人の作業をつなぐと何が起こるかは、ここで考える応用です。"
+        },
+        {
+          "id": "L02-U12.insight.b3",
+          "type": "alternative",
+          "body": "うまくいったのは表が見やすかったからだけだ、という説明も試せます。今度は曜日の見出しを全部消して、七つの時刻だけ残します。夕方が一度あることは見えても、それがどの日かは分かりません。一番左を月曜と読むか日曜と読むかでも結果がずれます。共通の表を使うには、印をどの曜日に対応させるかを二人で確かめる手順も必要です。"
+        },
+        {
+          "id": "L02-U12.insight.b4",
+          "type": "limitations",
+          "body": "ただし正しい表が一枚できたことから、玲が翌日一人で英語の変更案内を書けるとは言えません。共同作業で情報を保てたかを測るなら引き継いだ人の表と元の掲示を比べます。個人の英語の力を測るなら、今度は別の曜日を変更した掲示を用意し、助けを受けられる範囲もそろえる必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U12.insight.claim0",
+          "statement": "欧州評議会は個人の言語・文化的な資源の相互のつながりと、部分的な能力にも価値を認める見方を示している。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyCulture",
+              "locator": "Council of Europe, Plurilingualism and pluriculturalism、冒頭第2・第3段落、表示131〜132行",
+              "relation": "個人が資源を組み合わせる見方と部分的な能力への評価を照合。二人の表を介した引き継ぎはその応用例。"
+            }
+          ],
+          "limitations": "共同作業で得点が向上したという実測結果や、図表だけの効果を報告する資料ではない。",
+          "blockRef": "L02-U12.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyCulture"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

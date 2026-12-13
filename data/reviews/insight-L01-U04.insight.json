@@ -1,0 +1,29 @@
+{
+  "id": "insight-L01-U04.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U04.insight",
+  "contentHash": "2f6c90c43950fc41406cddda3cc802e56c529f0f926f76b3bdd3e5581606d6f0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDouble",
+      "locator": "Double object verbs 冒頭の二つの表と Common verbs with to",
+      "check": "Double object verbs 冒頭の二表と動詞一覧で send と to、食事を作る動詞と for の対照を確認。代理で送る場面は独自例で、同じ動詞に二つの言い換えがあると誤認させない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "宛先を固定して依頼者だけ替える操作に加え、誕生日の例で for を依頼主と決める予測を検査できる。代理と受益を判別する文脈の必要性も明記。代理の解釈は動詞表から直接導くものではない。"
+}

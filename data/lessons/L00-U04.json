@@ -921,6 +921,84 @@
         "linguistics2"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U04.insight",
+      "title": "母音を二倍に延ばす実験",
+      "category": "音声知覚",
+      "depth": "phenomenon",
+      "summaryQuestion": "it の母音を長く保てば meet の母音になるのか。",
+      "requiredUnitRefs": [
+        "L00-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U04.goal.listening",
+        "L00-U04.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "it の母音を長く保てば meet の母音になるのか。",
+          "answerRefs": [
+            "L00-U04.insight.mechanism",
+            "L00-U04.insight.evidence",
+            "L00-U04.insight.alternative",
+            "L00-U04.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U04.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U04.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U04.insight.connection",
+          "type": "connection",
+          "body": "待ち合わせの合図 meet（会う）の発音欄は /miːt/。前に出てきた it（それ）は /ɪt/ でした。二つを紙に書き、meet の先頭の /m/ を隠します。「こちらが長い方だ」と覚えた人が、次に長さの印 /ː/ も消したら、残った二つは同じでしょうか。よく見ると /it/ と /ɪt/ です。小文字の i と小さな大文字のような ɪ は別の記号です。"
+        },
+        {
+          "id": "L00-U04.insight.mechanism",
+          "type": "mechanism",
+          "body": "この差を録音の編集で切り分けるとしましょう。it の母音の中央から、よく似た響きが続く短い部分を取り出し、そこだけを繰り返して持続時間を二倍にします。全体の再生を遅くすると声の高さなどまで変わり得るので、ここでは響きと高さをできるだけ保つ編集を想定します。変えたのは同じ響きが続く時間です。舌や唇の構えによってどの周波数帯が響きやすかったかという情報は、繰り返すたびに元の断片から受け継がれます。"
+        },
+        {
+          "id": "L00-U04.insight.evidence",
+          "type": "evidence",
+          "body": "Anderson らの教科書の北米英語の母音表には [i] と [ɪ] が別々に載ります。どちらも舌の前の方を高くし、唇を丸めない音です。それでも表では、緊張と弛緩と呼ばれる二つの組に分かれています。これは音の性質の組み合わせを整理する呼び名で、「口に力を入れるだけで正しい」という命令にはなりません。同じ音色を長く保つ操作だけでは、この二つを作り分けたことにならないのです。"
+        },
+        {
+          "id": "L00-U04.insight.alternative",
+          "type": "alternative",
+          "body": "では長さは聞き取りに無関係でしょうか。話者と前後の音をそろえ、二つの母音と、その中間の響きを作ります。三種類の音色それぞれに短い版と長い版を用意して六つを聞き比べる方法があります。音色だけで判断するなら、同じ音色の二版は同じ答えになります。長さだけなら、長い三つが同じ答えになり、短い三つも一致します。中間的な音色のときだけ長さで答えが動くなら、どちらか一つに決める説明は両方とも外れます。"
+        },
+        {
+          "id": "L00-U04.insight.limitations",
+          "type": "limitations",
+          "body": "この比較は実験の提案です。編集した音に不自然な継ぎ目があれば、別の手掛かりを足したことになります。教科書の表も北米の特定の一人を測った結果ではありません。練習に戻ると、we（私たち）の母音と meet の母音は本章で同じ組に入ります。話す速さが違う二つの録音で、秒数が一致することまで発音の成功条件にする理由はありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U04.insight.claim1",
+          "statement": "北米英語の概略表は [i] と [ɪ] をいずれも前寄りの高い非円唇母音としつつ、緊張と弛緩を区別する。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§3.6 英語の単母音表と直前の方言差の注記",
+              "relation": "別々の母音記号が指す音質の区別を、長さ記号を取り去る操作と対照した。"
+            }
+          ],
+          "limitations": "各話者に共通の持続時間や、聞き分けを決める物理量の比率は表から求まらない。",
+          "blockRef": "L00-U04.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "linguistics2"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "聞いた音を単独で書けないときは、伝言の目的や次に来た人名も使います。翌日は食材の札と出迎えメモを一枚ずつ再現してください。"

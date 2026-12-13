@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U09.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U09.column",
+  "contentHash": "6b699c946d50665cff4b1a5df44b51261e244801ae34e5477af388df55aa62f4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions。取得した本文表示の行 7〜166 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "主語と be を入れ替える疑問と、一般動詞に do を補う疑問を照合。返事で何を省けるかの分析は教材独自の適用。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time。取得した本文表示の行 8〜108 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "do と does の選択が主語によるという規則を確認。複数の質問が重なった際の解釈を保証する資料ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L01-U09.column の不変部分を継承）。返事の do が受ける内容を問う旧作に対し、同じ質問内で二度使う do の役割を調べる。人を替えて使う本文から接続し、旧例・既習範囲を維持。 前回の所見　are が am に替わる反例で、単なる音のコピーと主語の一致を分けられる。省略された内容の復元を脳内処理の実証とする記載もない。 本文・配点等の継承元は scope-L01-U09.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。質問された述語を短答に補い、are が am になることで単純なコピー説を退ける論証に変更なし。British Council の語順の照合を継承し、今回の対照表の確認を心理処理の証拠とはしないため93点を維持。 旧審査 contexts-L01-U09.column の判断と指摘を継承。鍵を持つか使うかで同じ短答の解釈が変わる問いから、直前の述語の補完と応答者に合わせた一致を区別。are から am への変化が単純コピー説に反し、二つの質問が重なる限界や処理過程を実証していない点も明示。追加の Do you? の理解につながる。British Council の語順に関する照合は旧審査を継承し、省略の分析は講義での適用に限る従来の根拠が妥当。"
+}

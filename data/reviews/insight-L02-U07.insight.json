@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U07.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U07.insight",
+  "contentHash": "22f41e8a6d89a9ab7fcfa0962346514c4b1071b830c6ad8e952d62c18e22087f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyCompare",
+      "locator": "Comparative adjectives の Grammar explanation 冒頭、Than 節",
+      "check": "Comparative adjectives の Grammar explanation 冒頭および Than で二者の比較と相手の示し方を確認。到着時刻や平均速度の計算は教材で置いた条件による。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "出発だけ五分刻みで替え、到着が逆転する時刻と同着を再計算した。比較対象が同じでも待ち時間の含め方で判断が変わり、等距離や乗降条件の限界にも言及。時刻計算は読解の助けに限る。"
+}

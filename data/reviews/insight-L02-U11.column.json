@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U11.column",
+  "contentHash": "807c0490cb09bd98edaa7c0c7eb63a2af49257aa8f69f6fe264791839e5c1f45",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyChoice",
+      "locator": "検索で閲覧した本文抜粋、空行を除く。冒頭から Responding to alternative questions まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Cambridge の応答節では普通 yes のみで答えず、交通手段の問いでは有無で答えられる例がある。両方・どちらも不要という選択肢も本文で確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U11.column の不変部分を継承）。本編の時刻選択と旧列の可否だけで足りる応答の区別は旧版のまま。新作は or not を聞いたときに返答期限をどう推測するかに焦点を当て、選択肢の聞き分けを受付の場面で利用している。 前回の所見　在庫の有無と注文者の選択では必要な情報が異なる。文の長さや音調だけが応答を決めるという扱いを避けており、旧採点は妥当。 本文・配点等の継承元は scope-L02-U11.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。在庫の有無を答える問いと注文者が候補を選ぶ問いの区別を保つ。旧資料での肯否の応答例や音調だけでは決められないという限界も同一で、書誌状態の変更は採点に影響しない。 旧審査 contexts-L02-U11.column の判断と指摘を継承。集合先がどちらかを決める問いから、有無の返事だけで足りる場合を考えられる。在庫四通りと注文者の希望を切り分け、質問の長さを変えても選択を要する反例を示す。前版の資料照合を踏まえ、音調だけでは目的を決められない点も明示。"
+}

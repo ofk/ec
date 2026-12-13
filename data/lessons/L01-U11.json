@@ -2105,6 +2105,90 @@
         "basicPlace"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U11.insight",
+      "title": "二枚の案内から椅子を何脚数えられるか",
+      "category": "場所の表現と数量の推論",
+      "depth": "phenomenon",
+      "summaryQuestion": "「部屋に二脚」と「机のそばに二脚」を足して、四人を案内できるか。",
+      "requiredUnitRefs": [
+        "L01-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U11.goal.reading",
+        "L01-U11.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "「部屋に二脚」と「机のそばに二脚」を足して、四人を案内できるか。",
+          "answerRefs": [
+            "L01-U11.insight.mechanism",
+            "L01-U11.insight.evidence",
+            "L01-U11.insight.alternative",
+            "L01-U11.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U11.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U11.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U11.insight.connection",
+          "type": "connection",
+          "body": "集会の準備で二枚の報告が届きました。There are two chairs in the room.（部屋に椅子が二脚あります）。There are two chairs by the desk.（机のそばに椅子が二脚あります）。受け付けた人は紙に二つの「2」を書きました。この二枚を残したまま、二脚しかない配置と四脚ある配置の両方を描けるでしょうか。まずは同じ時刻の報告で、各場所の椅子を全部数えたとします。"
+        },
+        {
+          "id": "L01-U11.insight.mechanism",
+          "type": "mechanism",
+          "body": "平面図に部屋を四角で囲み、机のそばを丸で囲みます。机が部屋の奥にあり、丸が四角にすっぽり入るとき、丸の中に椅子を二脚描けば両方の報告が満たされます。逆に机を廊下の奥に置き、丸と四角を離してください。今度は片方に二脚描いただけではもう片方が空なので、合計四脚が必要です。数字の足し算をする前に、場所を指定する二つの表現が同じ一脚を選び得るかを調べる必要があります。"
+        },
+        {
+          "id": "L01-U11.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の存在文の解説では、ある場所に何かがあることを紹介でき、場所の表現の解説では、物がどこにあるかを前置詞句などで述べられます。これを使って二枚を読み直すと、in the room は部屋との関係、by the desk は机との関係で、数える範囲を決めています。二つの句のどちらにも、机が部屋の外にあるとは書いてありません。"
+        },
+        {
+          "id": "L01-U11.insight.alternative",
+          "type": "alternative",
+          "body": "二脚か四脚の二択と考えると、さらに一つ見落とします。机が入口にあり、丸が四角からはみ出す図を作ります。部屋の奥に一脚、部屋の中の机のそばに一脚、廊下側の机のそばに一脚。これでも報告はどちらも二脚です。重なった一脚だけを二度数えたので、二足す二から一を引くと、どちらかの場所で見た椅子は三脚だと分かります。どちらにも入らない場所の椅子は数えていません。"
+        },
+        {
+          "id": "L01-U11.insight.limitations",
+          "type": "limitations",
+          "body": "実際の依頼なら、同じ椅子を数えたか確かめるために、備品の番号を両方の報告に書き加えられます。時刻が違えば椅子が移動した可能性もあります。そばと呼べる距離や、空席かどうかも報告だけでは決まりません。この計算で数えたのは場所の条件に合う椅子で、四人分の席を確保できたという保証にはなりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U11.insight.claim1",
+          "statement": "存在文である物が場所にあることを述べられ、場所を表す前置詞句で位置を記述できる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicThere",
+              "locator": "Grammar explanation、Affirmative の存在と場所",
+              "relation": "存在を述べる用法と数量を伴う複数の例を確認した。報告の完全性は教材の仮定。"
+            },
+            {
+              "sourceRef": "basicPlace",
+              "locator": "Adverbials of place、Location",
+              "relation": "by や in で相対的位置を記す例を確認。範囲の図示と重複を取り除く算術は本章の応用。"
+            }
+          ],
+          "limitations": "二つの場所の範囲や重なり、完全な在庫数は、現場について追加した仮定に依存する。",
+          "blockRef": "L01-U11.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicThere",
+        "basicPlace"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

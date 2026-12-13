@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U06.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U06.insight",
+  "contentHash": "e27b2a3bb8f2f84094ae587ac7ca12438527701ef836c4b2ed5c96a51f8c846e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyPossess",
+      "locator": "British Council, Possessives: pronouns、冒頭の四列表、表示7〜15行",
+      "check": "British Council、Possessives: pronouns 冒頭の四列表で he の所有二欄と she の目的格、所有を示す二欄を確認。名詞前と単独の位置を比較した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "人を並べる向きの表現が行と列で揺れていた。",
+      "resolution": "人ごとに一行、その中の左右二欄との書き方に修正され、代名詞表と照合可能になった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "人称を替えたときに his の同形が her と hers に分かれ、さらに目的語の her を動かすと him になる二方向の検査がある。語末だけを見る説明に反例を置き、記憶内の語彙数は決められないとした。"
+}

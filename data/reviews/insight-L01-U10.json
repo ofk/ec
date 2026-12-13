@@ -1,0 +1,45 @@
+{
+  "id": "insight-L01-U10",
+  "schemaVersion": 1,
+  "entityId": "L01-U10",
+  "contentHash": "3613d20f23f434c5534e2439746f77787af189ba5a296b745a803c8be137141b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions。取得した本文表示の行 7〜166 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Wh-questions で主語と目的語への問い、when、where、why を肯否疑問に加える並びを確認。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time。取得した本文表示の行 8〜108 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "所在地や動作を問う do、does を含む例と、人を主語として尋ねる who の例が並び、教材の対比が可能。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U10 の照合記録「NGSL 1.2 原CSVの見出しと順位を learn 261、present 275、term 280 まで全20件照合し一致。語義の頻度への拡大なし。 変更のない箇所は旧審査 hear-L01-U10 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。where 86、who 44、what 51、when 46、why 154、how 93。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U10 の照合記録「変更のない箇所は旧審査 hear-L01-U10 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。指示を出す側、受けた側の双方に発話機会がある。日本語の動作説明と英語での了承を区別。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U10 の照合記録「変更のない箇所は旧審査 hear-L01-U10 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。対照表の疑問詞六つと、肯定・否定の命令文に対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。7場面21例で Which side is the line on? の前置詞、Who has enough experience ...? と How do you get ...? の語順が自然。whether の節内は we can の順になっている。",
+  "translation": "旧審査の記録。every member と other members の範囲、at night の時間帯と for two nights の長さ、once a week と at once の差を訳と注で区別。",
+  "scope": "追加時の差分審査（前回 verified-L01-U10 の不変部分を継承）。旧作が疑問詞の文中の役割を比べるのに対し、新作は質問に含めた既知情報と答えの粒度を扱う。本文の複数語から成る疑問の例を活用し、既存の検査の妥当性を損ねない。 前回の所見　鍵の持ち主を問い、何が必要かを尋ねる二つの型が原文と合う。場所や理由を別の疑問文で尋ねる試験も同じで旧評価は妥当。 本文・配点等の継承元は scope-L01-U10。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。中学校解説の対照表で疑問詞と肯定・否定の命令文、小学校解説で指示と応答を確認。既存の役割交替と各技能の出題条件を維持し、who 44、how 93、present 275 等は原CSVに一致。両指紋を再計算した。 旧審査 contexts-L01-U10 の判断と指摘を継承。列の位置、出席者、移動方法を問う場面に指示文を組み合わせた。whether や although の文には語順や譲歩の説明があり、主語を問う文と他の疑問文の対比を維持。",
+  "audio": "旧審査の記録。米語の見出しと導入例の合成原稿を照合。present は出席の形容詞で第1、experience は4音節で第2、although は第2に主強勢。実聴なしで同綴語の合成の読みは未確認。",
+  "assessment": "旧審査の記録。20語の想起・再訪・転移と試験の候補語・意味を照合。会員の所在と点呼の指示の使い分けを促し、各技能での疑問詞の組と命令・禁止の既存条件も残る。"
+}

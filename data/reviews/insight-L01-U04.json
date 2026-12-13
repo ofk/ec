@@ -1,0 +1,40 @@
+{
+  "id": "insight-L01-U04",
+  "schemaVersion": 1,
+  "entityId": "L01-U04",
+  "contentHash": "9b014ffc93be38adf80401d4876e529c6c3eb0d9f0125f42550e9d5d3990d691",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDouble",
+      "locator": "冒頭の二重目的語表と to/for の対照表。取得した本文表示の行 7〜40 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "二つの表で間接目的語の後に物を置く順序と、物の後に前置詞句を置く順序を確認した。to の一覧に give、send、show がある。表示7〜40行の指紋を再現。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U04 の照合記録「NGSL 1.2 原CSVで追加二十語の Lemma と SFI Rank を照合。become 141 から must 160 まで。live 153 は品詞や母音の違いを分けた順位ではない。 変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。give 77、show 110、send 323、card 781。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U04 の照合記録「変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。物を渡す相手、見せる相手に注目した説明を身近な事物の発話と比較した。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U04 の照合記録「変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。対照表の間接目的語＋名詞に対応。代名詞の型はこの課題の範囲外。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。We send each child a photo. や I can send you the list ... で、相手の直後に送る物が続く。Each child lives と They live の一致、turn it off の代名詞の位置、楽器の play の例も自然。",
+  "translation": "旧審査の記録。at the end of next week は送る時点、by the end of next week は返答の期限として区別した。遅れる可能性と連絡の必要性、関心の対象を受ける it も訳と語注に合う。",
+  "scope": "追加時の差分審査（前回 verified-L01-U04 の不変部分を継承）。授受動詞ごとの移動を問う旧作から焦点を変え、宛先と代理依頼の人物を独立に入れ替える。章の人と物を拾う目標、元の採点や物の移動の解釈には影響しない。 前回の所見　入館時の鍵やカード、送信する写真などで相手と物の順を守る課題は、原典の二目的語の表と対応する。見せる、送る、手渡すという行為の違いも評価に残り、受取確認を必須にしていない。 本文・配点等の継承元は scope-L01-U04。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。小学校解説付録3は身近な物を扱う応答、中学校解説139頁は間接目的語とその後の名詞という別の側面を支える。物を渡す・見せる・送る相手を区別する課題でこれを確認した。原表で give 77位、show 110位、send 323位。旧承認と提案の指紋を別々に照合し、代名詞の型まで試験を広げる変更はない。 旧審査 contexts-L01-U04 の判断と指摘を継承。旧 hear 版との指紋照合に加え、追加した七場面の語注と二十一解答を確認。写真や一覧を送る、映画の最後を見せる例で、受取手と物の位置を鍵とカード以外にも広げた。",
+  "audio": "旧審査の記録。二十語と七例の米語TTS原稿を確認。住む意味の live は /lɪv/、different は三音節、interest は二音節の表記。become は第二音節に強勢。実聴しておらず、live の単独再生がこの母音になるかは未確認。",
+  "assessment": "旧審査の記録。四技能で受取手と物、渡す・見せる・送るの違いを採点する仕様を維持。文中の相手と物を取り出す練習が追加された。追質問では訂正する情報にも注意が要る。"
+}

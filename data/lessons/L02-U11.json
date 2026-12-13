@@ -2684,6 +2684,84 @@
         "dailyChoice"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U11.insight",
+      "title": "二つ目の選択肢が「それとも、しない？」なら",
+      "category": "質問の語用論",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ参加の可否を聞くのに、or not を足すと返事を急かすように響くことがあるのはなぜか。",
+      "requiredUnitRefs": [
+        "L02-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U11.goal.listening",
+        "L02-U11.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "同じ参加の可否を聞くのに、or not を足すと返事を急かすように響くことがあるのはなぜか。",
+          "answerRefs": [
+            "L02-U11.insight.b1",
+            "L02-U11.insight.b2",
+            "L02-U11.insight.b3",
+            "L02-U11.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U11.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U11.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U11.insight.b0",
+          "type": "connection",
+          "body": "見学会の申し込みを手伝っています。Will you join us?（一緒に参加しますか）と尋ねると、相手は「予定表を見てから返事をします」と言いました。しばらく後で、係が Will you join us or not?（参加するんですか、それともしないんですか）と聞きました。参加するかしないかは、最初の質問でも聞けたはずです。後ろに二語を足したことで、何が増えたのでしょう。"
+        },
+        {
+          "id": "L02-U11.insight.b1",
+          "type": "mechanism",
+          "body": "この章で、時刻の候補を or（それとも）で並べて選びました。九時と十時なら、二つ目を聞いて初めて十時にも行けると分かるかもしれません。ところが参加という一つの行動に or not を続けた場合、後半で示すのは前半の否定です。ある人が当日参加したかを後から記録する欄なら、「参加」と「不参加」の二通りです。後半を付けても、その欄の種類が増えたわけではありません。"
+        },
+        {
+          "id": "L02-U11.insight.b2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、or not で選択肢を示す質問を、率直で、時にはいら立ちや待ちきれない気持ちを表す形として解説しています。ここで、当日の記録と受付の途中経過を分けます。受付には「まだ返事がない」という三つ目の状態があります。既に予想できる反対の選択肢までわざわざ発音すると、今ここでどちらかを選んでほしいのだ、と聞き手が推測できる場面があります。急かす印象をこの推測から説明するのが、ここで試す仮説です。"
+        },
+        {
+          "id": "L02-U11.insight.b3",
+          "type": "alternative",
+          "body": "仮に not という語が怒りの印なら、参加登録の仕組みを初めて説明するときにも同じ印象が生まれるはずです。例えば「参加するかどうかを金曜までに知らせてください」という意味の Please tell us by Friday whether you will join us or not. では、今日が月曜ならすぐ答えなくてよいと分かります。ただしこれは質問から依頼へと文の形も替えたので、締め切りの効果だけを取り出した比較ではありません。"
+        },
+        {
+          "id": "L02-U11.insight.b4",
+          "type": "limitations",
+          "body": "より厳密に比べるなら、冒頭の長い質問の録音を一つ用意して、初めて席を確認する場面と、何度も保留された後の場面の両方で聞いてもらいます。声の調子をそろえても急かされる感じが変わるなら、それまでの応答も判断材料です。この比較は実験案であり、受付係の感情を文末の二語から診断する方法ではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U11.insight.claim0",
+          "statement": "or not を伴う選択疑問は直接的で、いら立ちや性急な気持ちを示すこともあると解説されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyChoice",
+              "locator": "English Grammar Today, Questions: alternative questions、Different types of alternative question の or not?",
+              "relation": "用法とその解釈の限定を照合。返答保留と参加の記録を分ける分析、録音比較の案は教材の仮説。"
+            }
+          ],
+          "limitations": "発話者の感情を確定したり、二語の付加による因果効果を実測したりする資料ではない。",
+          "blockRef": "L02-U11.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyChoice"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

@@ -1110,6 +1110,84 @@
         "basicClause"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U12.insight",
+      "title": "返す指示を、耳でどこまで待つか",
+      "category": "語順と動詞のまとまり",
+      "depth": "phenomenon",
+      "summaryQuestion": "Give the list ... まで聞いた時点で、初めて渡すのか返すのかまで分かるだろうか。",
+      "requiredUnitRefs": [
+        "L00-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U12.goal.listening",
+        "L00-U12.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "Give the list ... まで聞いた時点で、初めて渡すのか返すのかまで分かるだろうか。",
+          "answerRefs": [
+            "L00-U12.insight.b1",
+            "L00-U12.insight.b2",
+            "L00-U12.insight.b3",
+            "L00-U12.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U12.insight.b1"
+      ],
+      "connectionRefs": [
+        "L00-U12.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U12.insight.b0",
+          "type": "connection",
+          "body": "合唱団の受付から名簿を借りました。読み上げ係が Check the list.（名簿を確認してください）と言い、続けて Give the list back.（名簿を返してください）と付け加えます。音声が途中で切れて、最後の back だけが届かなかったらどうでしょう。名簿を渡す仕事だと分かっても、元の持ち主に戻すという指示まで聞き取れたことにはなりません。"
+        },
+        {
+          "id": "L00-U12.insight.b1",
+          "type": "mechanism",
+          "body": "紙の上で、渡す動作の give、対象の the list、元の側への戻りを示す back を別々の札に書きます。今度は Give back the list.（名簿を返してください）という順に並べます。前と同じことが頼めます。二枚の札に離れて書かれた give と back が組み合わさって「返す」という一つの動作を表せます。その間に名簿が入っても、先に渡して次に戻すという二つの仕事になったわけではありません。"
+        },
+        {
+          "id": "L00-U12.insight.b2",
+          "type": "evidence",
+          "body": "British Council の動詞の型の説明は、動詞と短い語が組になった表現の一部で、対象を示す名詞をその組の後ろに置く形と、組の間に置く形の両方を示しています。そこで取り上げられるのも give と back の組です。この二通りから、意味の上で一緒に働く部品が、音の並びでも必ず隣り合うという見方は崩れます。"
+        },
+        {
+          "id": "L00-U12.insight.b3",
+          "type": "alternative",
+          "body": "それではどんな短い語でも、その前後に対象の札を置けるでしょうか。章で使った look at（〜を見る）で作る Look at the list.（名簿を見てください）では at が見る先を示します。この意味を保って Look the list at. と並べ替えることはできません。札が三枚あるという情報だけでは不十分です。at は後ろの the list と組み合わさって見る対象を導くので、back と同じ動かし方はできません。"
+        },
+        {
+          "id": "L00-U12.insight.b4",
+          "type": "limitations",
+          "body": "一方、名簿を借りていたという事情を知る係なら、音声が途切れても「返すのだろう」と見当を付けられます。その推測と、実際に戻す向きを指定する語を聞いたことは区別できます。聞き取り実験にするなら、名簿を今作った班と借りてきた班とで、同じ音声を最後まで聞く前の予想がどう分かれるか比べます。語順の記述から先回りして答える人の割合までは分かりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U12.insight.claim0",
+          "statement": "give と back が組になる用法では、目的語の名詞句を back の前に置く形と後ろに置く形とがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "British Council, Clause structure and verb patterns、Other patterns の two-part verbs、表示112行",
+              "relation": "名詞句と短い語の順序を入れ替えた二形式を確認。名簿の指示を途中まで聞く検査は教材の提案。"
+            }
+          ],
+          "limitations": "あらゆる短い語が同じ語順を許すという一般則や、聞き手が推測に成功する割合を示す記述ではない。",
+          "blockRef": "L00-U12.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "basicClause"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "動作、対象、順番をそれぞれ確かめます。段階試験に備え、別の人が作った初見の手順を読み、聞き、書き直し、声で引き継ぐ練習をしましょう。"

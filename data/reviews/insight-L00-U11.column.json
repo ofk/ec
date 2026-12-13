@@ -1,0 +1,29 @@
+{
+  "id": "insight-L00-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U11.column",
+  "contentHash": "0a734aecdea71797e17309306e7993674a73bbb7c4619659f44862e93f99a27a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech 冒頭と Example 中の Linking の行を改行結合した指紋。",
+      "check": "原典の Linking は語境界を越えた子音と母音の連結を傾向として記す。/n/ の所属を検査する具体例は教材側の分析であり、本章の音声そのものの測定値ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L00-U11.column の不変部分を継承）。既存の /n/ の所属を調べる列に対し、今度は単独形にない音が二つの母音の間で聞こえる仕組みが問い。操作指示と it の聞き分けは旧原稿のままで、練習した use を対照に使う。音声そのものの試聴や頻度測定は扱わない。 前回の所見　open の末尾に残る /n/ と new を外すと消える /n/ の違いを観察し、前後のどちらへ割り当てるかを語の置換で検査する。連結の傾向を全発話の規則や合成音声から推定した頻度に広げず、以前の留保を保つ。 本文・配点等の継承元は scope-L00-U11.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。open 語末と new 語頭の /n/ を語の置換で区別し、つなぐ頻度を合成音からは推定しない本文を再読。TeachingEnglish の照合は旧記録による。音声連結の扱いを今回の小学校解説でも確認し、元の反例と留保に基づく95点を維持。 旧審査 hear-L00-U11.column の判断と指摘を継承。前版 phrases-L00-U11.column（codex-daily）の出典照合・審査を継承。open の /n/ と new の /n/ が同じ原理だけで所属を決められない反例になっている。語を入れ替え、消える範囲を比べる検査を追加の use it にも応用できる。連結の頻度を合成音声から推定していない。 今回の聴解追加を照合。対象の語を保ち、操作語末の /n/ から /k/ への変更を比較できる。語と語の境界の検査に別例を加えている。"
+}

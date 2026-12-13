@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U05.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U05.insight",
+  "contentHash": "b8c34af10ad12a5ea1c65564ae8888ad2e2a99b50bb397effc0c848c10ef4086",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyCount",
+      "locator": "English Grammar Today, Nouns: countable and uncountable、Uncountable nouns と Quantity expressions (a bit/piece)",
+      "check": "English Grammar Today の Uncountable nouns で家具と荷物の分類、Quantity expressions で piece と furniture の組を確認。運搬票の記載基準は独自例。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "二脚が見えれば英語の名詞も常に直接数えられるという推測。",
+      "resolution": "一つの写真を保ったまま数を担う名詞を chairs と pieces で切り替えて検査している。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ写真を使って境界の可視性を固定し、chair と furniture を比較する。二種でも items なら数えられる反例で多様性説を検討し、梱包数と備品数の違いを残す。文法が指定する単位と業務上決める単位の区別が明確。"
+}

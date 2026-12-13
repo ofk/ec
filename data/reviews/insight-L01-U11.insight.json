@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U11.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U11.insight",
+  "contentHash": "4d7c0bb6af312d014c57a61625c63481efa430010a3cf0d48ad917d1f63b5203",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThere",
+      "locator": "Grammar explanation、Affirmative の存在と場所",
+      "check": "Grammar explanation の Affirmative で there is/are によって場所にある物を紹介できることを確認。"
+    },
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Adverbials of place、Location",
+      "check": "Adverbials of place の Location は前置詞句で位置を指定する。重なりの程度と椅子の総数は図と条件からの推論。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "図で二脚と四脚の配置を作り、入口で部分的に重なる三脚が二択説を崩す。時刻と全数の条件、場所の境界、空席かどうかの限界が明示され、足し算の一般則を文法書の結論に見せていない。"
+}

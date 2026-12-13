@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U02.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U02.insight",
+  "contentHash": "6ca64e47391e922aba778e6d3e9c6310deae5f7e75836a3d94e35587ad64bc16",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyFuture",
+      "locator": "Future forms: 'will', 'be going to' and present continuous、Grammar explanation の Present continuous、表示38〜47行",
+      "check": "British Council の Future forms の Present continuous で、他者と確認した手配を報告する説明と人の予定を尋ねる用法を照合。展示当番の意思は資料の測定対象外。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "予定なしという返答が必ず参加可能を意味するか。",
+      "resolution": "一人での休養も予定と捉える人を併記し、当番を引き受ける返事が別に要ると説明している。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 18,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "土曜が埋まっているかを未確定のまま尋ねられると予定表で説明した。家で休むつもりの返答を通じて、空きの有無から承諾や誘いを読み切れないと分かる。質問の解釈の個人差まで扱う一方、文脈の効果は作例での検討に限る。"
+}

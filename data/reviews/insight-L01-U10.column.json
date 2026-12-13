@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U10.column",
+  "contentHash": "1ef608e534dea03d989c333fcb367023de9927d5d74e15865807a4af6ef0a113",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions。取得した本文表示の行 7〜166 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "who、what、which で対象を問う場合は主語を残し、動作主を問う場合は疑問詞が主語の位置を占める例を再確認。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time。取得した本文表示の行 8〜108 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "主語を問う who の後に三人称単数の動詞が続き、do や does が現れない例を確認。who を使う全発話への一般化はしていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L01-U10.column の不変部分を継承）。旧作が疑問詞の文中の役割を比べるのに対し、新作は質問に含めた既知情報と答えの粒度を扱う。本文の複数語から成る疑問の例を活用し、既存の検査の妥当性を損ねない。 前回の所見　what にも予測を広げ、who なら常に do が不要という仮説を退ける。be の場合や聞き返しを別扱いにしており、通常の情報質問に限る説明を維持できる。 本文・配点等の継承元は scope-L01-U10.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。Jo を平叙文に戻し、主語を問う場合と目的語を問う場合を区別する検査は不変。be や聞き返しへの留保があり、今回確認した疑問詞の範囲だけで do の規則を一般化していない。British Council の旧照合と96点を引き継ぐ。 旧審査 contexts-L01-U10.column の判断と指摘を継承。疑問の答えを平叙文に戻して主語か目的語かを定める機序を who と what で検査。人なら do は不要という仮説を退け、be と聞き返しの適用範囲を明記。新しい Which trains leave ...? と How do you ...? にも当てはまる。British Council の主語・目的語の区別の照合は既存審査を継承し、従来の採点根拠を保てる。"
+}

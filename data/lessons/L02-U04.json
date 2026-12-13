@@ -2389,6 +2389,84 @@
         "dailyModal"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U04.insight",
+      "title": "許可を求める語と与える語",
+      "category": "会話の役割と助動詞",
+      "depth": "phenomenon",
+      "summaryQuestion": "Could I ...? と許可を求められて、なぜ Yes, you can. と形を替えて答えるのか。",
+      "requiredUnitRefs": [
+        "L02-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U04.goal.listening",
+        "L02-U04.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "Could I ...? と許可を求められて、なぜ Yes, you can. と形を替えて答えるのか。",
+          "answerRefs": [
+            "L02-U04.insight.b1",
+            "L02-U04.insight.b2",
+            "L02-U04.insight.b3",
+            "L02-U04.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U04.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U04.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U04.insight.b0",
+          "type": "connection",
+          "body": "図書室の机を借りたい人が、係に Can I use this desk?（この机を使ってもいいですか）と尋ねます。係は Yes, you can.（はい、使っていいですよ）と答えます。今度は、もう少し丁寧に Could I use this desk? と聞いてみます。机をその場で使ってよいと答える係まで、can を could に替える必要があるでしょうか。"
+        },
+        {
+          "id": "L02-U04.insight.b1",
+          "type": "mechanism",
+          "body": "章で使った Can you ...? は相手に作業を頼める形でした。ここでは I が使う人です。やり取りを二つの仕事に分けてみましょう。利用者は「私がこの机を使う」という候補を出して、可否を判断する余地を係に残します。係はその候補について、使ってよいと認めるかを決めます。質問を控えめに提示する仕事と、判断が済んだと明示する仕事とは向きが違います。短い答えでは use this desk が声に出なくても、その部分を引き継げれば同じ机についてやり取りできます。"
+        },
+        {
+          "id": "L02-U04.insight.b2",
+          "type": "evidence",
+          "body": "British Council の許可と義務の解説では、許可を求める側と与える側の両方に can を挙げています。could は、許可を求める場面では can より改まった丁寧な形ですが、そこで許可を与える形には入っていません。一方、さらに改まった may（〜してもよい）は双方に使えるとしています。単に丁寧さの段階を一つ上げ下げする仕組みでは、役割によって組み合わせが変わる理由が見えません。"
+        },
+        {
+          "id": "L02-U04.insight.b3",
+          "type": "alternative",
+          "body": "ここで You could use this desk. という答えを捨ててしまうのも早計です。「この机を使う手もありますよ」と別案を出せます。例えば当番に決める権限がなく、ほかの机が使えないので候補だけ示した場合です。続けて「ただ、予約係に確認してください」と言っても話は通ります。今この机の使用を正式に認めた直後なら、同じ確認がまだ要るのはなぜかと聞き返したくなります。"
+        },
+        {
+          "id": "L02-U04.insight.b4",
+          "type": "limitations",
+          "body": "一つの発言が提案と許可を兼ねる場面もあります。予約係本人が机を指して代案を勧めれば、聞き手が使ってよいと受け取ることもあるでしょう。どこまで認められたかを確かめるには、返事の一語に加え、答えた人に決定権があるか、ほかに確認を求められたかを見ます。形の選び方の記述から施設の規則までは決められません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U04.insight.claim0",
+          "statement": "許可を求める用法と許可を与える用法の両方に can と may が挙がり、could は求める側の用法として説明されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyModal",
+              "locator": "British Council, Modals: permission and obligation、Permission の can / could / may、表示29〜52行",
+              "relation": "三形式の丁寧さと、求める側・与える側の分類を対照した。係の権限を変える場面は教材の考察。"
+            }
+          ],
+          "limitations": "提案が間接的に許可と受け取られる可能性や、個々の係の権限を判定する資料ではない。",
+          "blockRef": "L02-U04.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyModal"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

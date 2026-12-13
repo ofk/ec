@@ -1,0 +1,46 @@
+{
+  "id": "insight-L02-U09",
+  "schemaVersion": 1,
+  "entityId": "L02-U09",
+  "contentHash": "172576eaff037b6b519ccb9aad17d5e9a5ad9b4e6f5f98922435d2ad9d08ab49",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L02-U09 の照合記録「NGSL 1.2 原CSVの security 541、instead 553、culture 568 など全27件が見出しと順位で一致。語義別の順位は示さない。 変更のない箇所は旧審査 hear-L02-U09 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。but 25、because 62、and 3。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "旧審査 contexts-L02-U09 の照合記録「変更のない箇所は旧審査 hear-L02-U09 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。基本表現を場面に応じて交わす目標が予定の提案・質問の土台になる。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "旧審査 contexts-L02-U09 の照合記録「変更のない箇所は旧審査 hear-L02-U09 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。重文・複文と接続詞が明記され、but と because を併用する筆記と、and の二つの働きの読み分けに合う。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "dailyLink",
+      "locator": "検索で閲覧した本文抜粋、空行を除く。Although/though と But or although?。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Cambridge の検索本文抜粋で Although/though から But or although? 末尾までの旧指紋を再現。but が同じ文法的種類の要素を結ぶと確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "既にL01-U10に出た although を新出語として扱っていた。",
+      "resolution": "L01-U10 の天気と電車の運行の対比を振り返る導入に変更した版を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。10場面30例で the air is clean and meets ... の主語の共有、投票した voted と賛成票を投じた voted for、instead と instead of taking の組み立てを確認。",
+  "translation": "旧審査の記録。会員の八割と賛成票を投じた六割の区別、注文の受け付けとフォームに記入できる住所の数、交通手段の選択理由を対応づけた。it が貿易や歩くことを受ける語注も妥当。",
+  "scope": "追加時の差分審査（前回 verified-L02-U09 の不変部分を継承）。旧作の but 節の位置と違い、望ましい二条件の間で何が対照になるのかを扱う。日程の提案に戻って and と選び分け、本文の接続詞の働きや旧審査は維持。 前回の所見　会える日と仕事があって断る日を but で対比し、理由を別に加える試験は同じ。although を既習扱いとした修正も保たれる。 本文・配点等の継承元は scope-L02-U09。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の場面に即した基本表現、中学校本文の重文・複文と接続詞を確認。予定の追加・対立・理由の範囲を問う課題に変更なし。原CSVの and 3、but 25、because 62 等と両版指紋を再計算して照合。 旧審査 contexts-L02-U09 の判断と指摘を継承。公演の準備や交通手段の相談で and、but、because により追加・対比・理由を伝える。L01-U10 での although の先行学習とも修正後に整合。",
+  "audio": "旧審査の記録。米語27見出しと導入文の原稿、IPA、音節数・強勢を確認。news は /nuz/、technology は4音節の第2、address は第2強勢の発音を採用。実聴なし。",
+  "assessment": "旧審査の記録。27語すべてを想起・再訪・転移の答えと試験候補に照合。徒歩で費用、電話で時間を節約する理由に応用でき、予定の追加・対立や理由の範囲の指示も維持。"
+}

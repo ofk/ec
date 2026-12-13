@@ -1,0 +1,41 @@
+{
+  "id": "insight-L00-U09",
+  "schemaVersion": 1,
+  "entityId": "L00-U09",
+  "contentHash": "fdbaa9d501cb3f01d3f0dab4e5cd5f849025133cd2972ad992dc2b0391c17e01",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（オ）文における基本的な区切り",
+      "check": "旧審査 hear-L00-U09 の照合記録「前版 codex-daily の照合を継承。外国語科の文における基本的な区切りに照らし、複数の語が指す一つの品を聞き取り、発話の単位として再現する活動がある。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 hear-L00-U09 の照合記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。new 79、file 835、the 1、up 52、some 53、other 54、out 55、good 56、people 57、year 58、take 59。順位は個別の語義の頻度を表さない。」"
+    },
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes, Typical word-class suffixes, Phrase classes の検索表示中の本文抜粋。指紋は複数品詞・接尾辞・主要部に関する各段落。",
+      "check": "更新されたCambridgeの記事の Phrase classes を照合。名詞句では名詞、動詞句では動詞が主要部になり、前に限定詞や形容詞、後ろに修飾語などを伴える。三段落の旧指紋が一致した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "筆記では元の札を転記でき、発話は二品とも新しいかが不明確だった。",
+      "resolution": "筆記は対象を袋と本に変えて二つの札を作らせる。発話では本だけが新しいと明示した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 phrases-L00-U09（codex-daily）の出典照合・審査を継承。the other file で二つの書類のもう一方を選び、up や out を続けて方向を示す。Some people need … では people を複数として扱う。 今回の聴解追加を照合。特定できる三品を独立した名詞句で読み上げ、最初の袋だけに new を添える。",
+  "translation": "旧審査の記録。the new file が上の階に行く例から屋外に行く例へ変わる。受取人・階・ファイルの関係が一致し、other を必ず古いという意味にしていない。 今回の聴解追加を照合。棚卸しの順は袋、本、ファイル。二番目の本や最後のファイルを新しいとは述べていない。",
+  "scope": "追加時の差分審査（前回 verified-L00-U09 の不変部分を継承）。旧作は強調位置と主要部を区別する。本作では主要部を copy に保ったまま、どちらの物の新旧が問題かを探る。主要部を確かめてから条件を聞く本編と両立し、旧採点を変更する要因はない。 前回の所見　ファイルや本を指定する語をまとめ、new がどちらの品にかかるかを確認する課題は、主要部の前に条件を付ける例に対応する。末尾に年を付けた場合も対象が file であることを保ち、旧試験の範囲に収まる。 本文・配点等の継承元は scope-L00-U09。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説の付録4で強勢と区切りを確認。the new file をまとめて聞き、指定された物の種類と条件を取り出す学習・試験は不変。NGSL 1.2 の公式統計版の案内と手元の原CSVを照合し、new 79、file 835 などの順位が一致。正規化後の新旧指紋も再計算した。 旧審査 hear-L00-U09 の判断と指摘を継承。file の前の条件と後ろの方向に注目し、the file from last year では後ろに資料の年を置ける。good が掛かる copy と資料本体を分けて捉えられる。 今回の聴解追加を照合。形容詞の直後にある名詞を確認し、次の the で新たなまとまりを追える。",
+  "audio": "旧審査の記録。前版の所見。「s3 と s4 で new を伴う名詞を交替。さらに物を指定した後で up と out を聞き分ける短い指示を確認。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 19件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s1 の一品、s4 の二品から三品に増やし、冠詞の回数と位置が原稿で対応。",
+  "assessment": "旧審査の記録。筆記では特定した袋と本の両方に new が必要。発話では二番目の本だけを new で指定する。届け先を交換する転移でも同じ位置に注意できる。 今回の聴解追加を照合。再訪では二番目の品、転移では一番目の品だけに条件が付く。物の同定と情報の区切りを聞く課題になった。"
+}

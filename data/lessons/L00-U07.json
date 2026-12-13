@@ -1553,6 +1553,84 @@
         "basicClause"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U07.insight",
+      "title": "相手を書かなくても成立する支援の申し出",
+      "category": "動詞の用法と文脈",
+      "depth": "phenomenon",
+      "summaryQuestion": "I can help. と聞いて手伝う人を名簿に載せられても、助けを受ける人の欄が埋まらないのはなぜか。",
+      "requiredUnitRefs": [
+        "L00-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U07.goal.reading",
+        "L00-U07.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "I can help. と聞いて手伝う人を名簿に載せられても、助けを受ける人の欄が埋まらないのはなぜか。",
+          "answerRefs": [
+            "L00-U07.insight.mechanism",
+            "L00-U07.insight.evidence",
+            "L00-U07.insight.alternative",
+            "L00-U07.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U07.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U07.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U07.insight.connection",
+          "type": "connection",
+          "body": "水曜にリーを手伝える人を募りました。返事は I can help.（私は手伝えます）。担当者が「リーを」と補って記録したところ、別の係は「誰を手伝えるとは言っていない」と言います。ところが募集の紙を「水曜の手伝い、作業は当日決定」に差し替えても、まったく同じ返事が使えます。最初の返事に Lee という名前が隠れていたのでしょうか。"
+        },
+        {
+          "id": "L00-U07.insight.mechanism",
+          "type": "mechanism",
+          "body": "本編の We help Ken.（私たちはケンを手伝います）では、help の後ろに人を示す語があり、手助けを受ける側を文の中で指定しています。これを We help.（私たちが手伝います）とすると、行動をする側とその内容は残ります。名簿に「手伝う側」「支援先」「日時」と欄を作ると、後の二欄が空いていても申し出自体を記録できます。動詞を使うのに必要な語の数と、係が最終的に欲しい情報の数は一致しません。"
+        },
+        {
+          "id": "L00-U07.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の動詞の型の解説は、対象を示す語句を動詞の後ろに置く使い方と、対象を置かずに使う型を区別し、両方に現れる動詞の一つに help を挙げます。対象を明示する場合にその語句を目的語と呼びます。I can help Lee.（私はリーを手伝えます）から Lee を外した返事が使えることには、動詞の用法の側にも裏付けがあります。"
+        },
+        {
+          "id": "L00-U07.insight.alternative",
+          "type": "alternative",
+          "body": "ここで「相手が一人に決まっていれば名前を省ける」という説明を試します。リーとケンが別々の机にいて、どちらの担当も空いています。参加者はまだどちらの机も見ていません。その人が I can help. と名乗り出た後に係がくじで担当を決めても、前の発言を訂正する必要はありません。一方、I can help Lee. と聞いた直後にケンの欄へ名前を書くなら、ケンの方でもよいかを確かめたくなります。"
+        },
+        {
+          "id": "L00-U07.insight.limitations",
+          "type": "limitations",
+          "body": "だからといって、最初の係の読みがいつも誤りというわけでもありません。リーの募集に直接答えたなら、その質問が支援先を絞ります。別の募集に差し替えると消える情報と、返事の音だけで残る情報を比べるのがここでの検査です。実際にどれほど多くの人が支援先を補うかを知るには、募集文だけを変え、返事を同じにして判断を集める必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U07.insight.claim1",
+          "statement": "help は目的語を伴う使い方と伴わない使い方の両方がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure and verb patterns、Transitive and intransitive verbs の両用動詞一覧",
+              "relation": "他動詞と自動詞の表、および両方の型を取る動詞に help があることが根拠。支援先をくじで決める場合は教材の思考実験。"
+            }
+          ],
+          "limitations": "文脈からどれだけ相手を補って読むかや、省略に関する特定の統語理論を実証する資料ではない。",
+          "blockRef": "L00-U07.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicClause"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "名前の数を数える前に、動詞を見つけて前後のまとまりを確認します。次回は主語を二人の名前から they に替えましょう。"

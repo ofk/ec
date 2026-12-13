@@ -2231,6 +2231,84 @@
         "basicPron"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U12.insight",
+      "title": "道具の説明に出てくる「あなた」",
+      "category": "人称代名詞と発話の相手",
+      "depth": "phenomenon",
+      "summaryQuestion": "You can use this tool here. と書かれた掲示を、別の人が読んでもよいのはなぜか。",
+      "requiredUnitRefs": [
+        "L01-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U12.goal.reading",
+        "L01-U12.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "You can use this tool here. と書かれた掲示を、別の人が読んでもよいのはなぜか。",
+          "answerRefs": [
+            "L01-U12.insight.mechanism",
+            "L01-U12.insight.evidence",
+            "L01-U12.insight.alternative",
+            "L01-U12.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U12.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U12.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U12.insight.connection",
+          "type": "connection",
+          "body": "あなたは工作室の見学者です。案内係が道具を手に取り、You can use this tool here.（ここではこの道具を使えます）と言います。翌日、同じ文が印刷された掲示の前に別の人が立ちました。昨日の見学者の名前に you を置き換えてメモしておいたら、掲示の読み方が変わります。では掲示にある you は、一体誰のことなのでしょうか。"
+        },
+        {
+          "id": "L01-U12.insight.mechanism",
+          "type": "mechanism",
+          "body": "二つの読み方を作ってみます。一つ目では、いま説明を受けている特定の人に道具の使い方を案内しています。二つ目では、この工作室を使うときに人が何をできるかを一般的に述べています。後者なら案内係が客の立場で利用するときにも同じ説明を当てはめられます。どちらの状況でも目の前にいる見学者は道具を使えそうです。その人が実際に使えたことを一度確かめただけでは、二つの読みは区別できません。"
+        },
+        {
+          "id": "L01-U12.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の Personal pronouns には、人一般を表す you の説明があり、その範囲には話す人も聞く人も入れられます。本編では Do you need this tool?（この道具が必要ですか）と一人に尋ねて、返事を待ちました。ここから質問の形だけ残し、作業手順を解説する冊子で「この作業にはこの道具が必要でしょうか」と問い、すぐ下に答えを書けば、同じ英文を多数の読者に向けても使えます。"
+        },
+        {
+          "id": "L01-U12.insight.alternative",
+          "type": "alternative",
+          "body": "では、印刷物の you は常に人一般を指すと決めてみましょう。受付で一人ずつ名前入りのカードを作り、キムのカードにだけ Kim, you can use this tool here.（キム、ここでこの道具を使えます）と印刷します。それを別の見学者が拾ったら、カードを読めても自分の許可証にはできません。逆に係員が口頭で工作室の一般的な規則を説明することもできます。紙か声かより、対象を個別に指定したかが区別の手掛かりになります。"
+        },
+        {
+          "id": "L01-U12.insight.limitations",
+          "type": "limitations",
+          "body": "掲示の前に立つ人が交替することだけでは、一人ずつ読者に語り掛ける書き方と、人一般について述べる書き方を完全には分けられません。しかも工作室の規則に講習を受けた人という条件があれば、その範囲に気付く必要もあります。疑わしい場合は、道具の指示先を確認するのに加えて、誰に当てはまる説明をしているのかを尋ね直せます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U12.insight.claim1",
+          "statement": "you は人一般について述べるために使われ、話者も聞き手もその範囲に含み得る。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicPron",
+              "locator": "Personal pronouns、you and they と冒頭の主語代名詞の表",
+              "relation": "you の一般的な指示の説明を確認した。記名カード、掲示、対面案内を比較するのは対象を絞る条件を調べる思考実験。"
+            }
+          ],
+          "limitations": "特定の掲示が利用許可を与えるか、誰がその制度に含まれるかは文法の説明からは決まらない。",
+          "blockRef": "L01-U12.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPron"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

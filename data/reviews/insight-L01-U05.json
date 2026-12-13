@@ -1,0 +1,45 @@
+{
+  "id": "insight-L01-U05",
+  "schemaVersion": 1,
+  "entityId": "L01-U05",
+  "contentHash": "cc69e046cfed7b10a26be68db21f86607f75d3aa3e14d6503ced12b4f32e61cd",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance。取得した本文表示の行 8〜45 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "原典の冒頭と Location に前置詞句で場所を示す用例と単独で場所を示す here がある。表示8〜45行の指紋を再現した。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "節の要素を並べた表に、put の後に花を表す語句と花瓶の中を表す語句を並べた例がある。物の後ろに置き先を言う練習に合う。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U05 の照合記録「NGSL 1.2 原CSVで十八語の Lemma と SFI Rank に一致。home 161、house 165、woman 169、keep 177、system 179。women は別順位として数えない。 変更のない箇所は旧審査 hear-L01-U05 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。put 139、on 17、in 7、shelf 2538。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U05 の照合記録「変更のない箇所は旧審査 hear-L01-U05 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。簡単な指示を伝えることを実際の棚と箱に置き換えられる設計。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U05 の照合記録「変更のない箇所は旧審査 hear-L01-U05 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。中学校の前置詞に対応し、物理的位置による使い分けが書く活動に現れる。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。keep my keys in this case が入れておく状態を表し、put と比較できる。A group of women sits は主語の中心 group に一致。let me hear には to を挟まない。include A in B は入れる対象と入れ先が明確。",
+  "translation": "旧審査の記録。建物の house と暮らす場所としての home の違いを訳に反映。カメラをケースに保管することと床に置くこと、機器で伝言を繰り返し聞けることを文脈に合わせて訳している。",
+  "scope": "追加時の差分審査（前回 verified-L01-U05 の不変部分を継承）。位置情報を省けるかを問う既存作に対し、新作は二つの場所がどの語に付くかを変えて対象と置き先を特定する。既存の put の必須部分や位置表現の評価基準は維持できる。 前回の所見　物を先に、置き先を次に指定し、箱の内側と棚の上を訂正する練習に合う二資料を確認。収納時の結果を伝えるための型に限定し、場所を示す語句のすべてを必須としない。 本文・配点等の継承元は scope-L01-U05。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。小学校解説付録3の指示と応答、中学校解説139頁の前置詞を確認。箱の中と棚の上を区別して置き方を直す練習が両者をつなぐ。原CSVで in 7位、on 17位、shelf 2538位。旧版と提案の指紋を照合し、場所指定や箱を閉じられるかを問う課題に影響がないと判断した。 旧審査 contexts-L01-U05 の判断と指摘を継承。旧 hear 版の場所指定から収納、椅子の配置へつながる。追加六場面の語注と想起・再訪・転移の十八解答を確認した。let の型はこの例で使う形に絞り、試験では配置を中心に据えている。",
+  "audio": "旧審査の記録。米語TTSの十八語と六例の原稿を確認。woman の /ˈwʊmən/ と複数形 women の /ˈwɪmɪn/ を区別。include、report、around、again は第二音節に強勢がある。実聴なし。",
+  "assessment": "旧審査の記録。鍵とカードについて箱の中と棚や箱の上を区別するアンカーを維持。読解の箱を閉じる条件、発話の誤解を訂正する条件が、単に物の名前だけで答えることを防ぐ。"
+}

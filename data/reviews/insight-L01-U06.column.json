@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U06.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U06.column",
+  "contentHash": "296cce024e3f8e300cfe62e9ec08c64426b0329a55b36e95159bb882ddb6cb14",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDef",
+      "locator": "聞き手の同定、初出と再言及、総称用法。取得した本文表示の行 9〜36 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "聞き手が特定できると話し手が判断する点、指さす少年の例、既出の人と動物の総称の違いを原典で確認した。"
+    },
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節。取得した本文表示の行 7〜129 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "主語の they と目的語の them を使い分ける例と対応表を照合。冠詞の選択と代名詞の文中の役割を同じ規則としていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L01-U06.column の不変部分を継承）。旧作の冠詞の選択と異なる代名詞の指示対象を扱う。班と鍵を指す文で誰が持つかを考えるので、本章の人称表現への接続と旧作の新旧情報の扱いを保てる。 前回の所見　机が一つなら最初の言及で特定でき、鍵が二本なら再言及だけでは足りない。原典が別に示す総称の用法を対象に広げず、個別の対象と集団を追うという前提・配点を維持できる。 本文・配点等の継承元は scope-L01-U06.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。机が一つなら初出、鍵が二本なら再言及という反例を両方使い、形容詞で候補を絞る練習に戻れる。今回確認した代名詞の項目と the の順位から定冠詞一般の法則を推定していない。総称を範囲外とする旧本文と basicDef・basicPron の証跡を継承し95点とする。 旧審査 contexts-L01-U06.column の判断と指摘を継承。初出でも机が一つなら指示でき、再登場でも鍵が二本なら候補が競合するという二方向の反例を備える。追加した the small box や the big table の形容詞も候補を絞る材料になる。教室や机上での個別対象に限り、総称に広げていない。旧 hear 版と本文・必要目標が同じで、同版の資料照合と採点根拠を維持できる。"
+}

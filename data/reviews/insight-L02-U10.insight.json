@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U10.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U10.insight",
+  "contentHash": "ae67de788ba0916de7740814e6baac139e10395b80c6b9ef3410522f501266aa",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyRequest",
+      "locator": "Please and thank you の Please と Thank you and thanks",
+      "check": "Cambridge の Please 節で飲食物に対する肯定の応答、Thank you and thanks で単独の謝意による受諾と No を添える辞退を確認。実際の申し出かお礼を言った段階かは会話の条件で分けた。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "お茶を注ぐ直前の返事と、手伝いの可否を聞いた後の礼を分け、anyway を除いて返事だけを変える統制が効いている。身振りや提供後では同じ判断にならないことも示し、応答の解釈率には踏み込まない。"
+}

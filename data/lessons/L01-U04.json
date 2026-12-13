@@ -2091,6 +2091,84 @@
         "basicDouble"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U04.insight",
+      "title": "カードの宛先と依頼主",
+      "category": "文型と意味役割",
+      "depth": "phenomenon",
+      "summaryQuestion": "ジョーのために送るカードは、必ずジョー宛てなのか。",
+      "requiredUnitRefs": [
+        "L01-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U04.goal.reading",
+        "L01-U04.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "ジョーのために送るカードは、必ずジョー宛てなのか。",
+          "answerRefs": [
+            "L01-U04.insight.mechanism",
+            "L01-U04.insight.evidence",
+            "L01-U04.insight.alternative",
+            "L01-U04.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U04.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U04.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U04.insight.connection",
+          "type": "connection",
+          "body": "受付にカードが一枚あり、ジョーとリーの名前が書いてあります。宛名の欄にはリー、用事を頼んだ人の欄にはジョー。係の私が I send Jo a card. と記録すると、ジョーに頼まれた仕事を正しく記録したことになるでしょうか。本章で動詞のすぐ後ろから「誰に」を拾った手順に戻れば、この書き方で送り先になるのはジョーです。"
+        },
+        {
+          "id": "L01-U04.insight.mechanism",
+          "type": "mechanism",
+          "body": "二人の役割が独立しているか調べる方法があります。一方だけを替えて、もう一方の記録をそのままにできるか試します。リーの住所に送る仕事を、今日はジョー、明日はサムに頼まれたとしましょう。宛先の行は二日とも I send a card to Lee.（リー宛てにカードを送ります）です。ジョーから頼まれた日に限って末尾に for Jo（ジョーのために、ここでは代理で）と加えると、一つの仕事の中に異なる二人が現れます。"
+        },
+        {
+          "id": "L01-U04.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の二つの目的語の表では、送る相手を物の後に回すときに to を使います。一方、食事を作る例では、その人のために作ることを for で示します。どちらも人を動詞のすぐ後に置いた形と並べられています。人の位置が同じだからといって、物を先にしたときに必要な小さな語まで一つに決まるわけではありません。"
+        },
+        {
+          "id": "L01-U04.insight.alternative",
+          "type": "alternative",
+          "body": "ここで「for があれば必ず依頼主」という予想を試しましょう。ジョーには内緒で、誕生日のために係が用意したカードも a card for Jo（ジョーのためのカード）と呼べます。本人は頼んでいません。また、封筒に入れるのを手伝うリーへそのカードを送るなら、当面の送り先と最後に受け取ってほしい人も分かれます。何をする人かを決めるには、カードそのものを説明しているのか、送る作業を説明しているのかも見分ける必要があります。"
+        },
+        {
+          "id": "L01-U04.insight.limitations",
+          "type": "limitations",
+          "body": "実際の送り状で for Jo の二語だけを見て、ジョーが代理を頼んだのか、贈り物の相手かを確定することはできません。今回の検査で分かるのは、送り先の欄に固定して残る情報がどれかということです。人が一人しか登場しない練習では重なって見えた二つの役割が、別々の人名を置いた瞬間に区別できるようになります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U04.insight.claim1",
+          "statement": "二つの目的語を取る型に対し、人を to または for の後に置く型があり、send は to の組にある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicDouble",
+              "locator": "Double object verbs 冒頭の二つの表と Common verbs with to",
+              "relation": "送信先と、ある人のためにする行為という二種類の関係を切り分けるための比較材料。"
+            }
+          ],
+          "limitations": "同じ文に二人を加える例は教材で構成。個々の前置詞の全語義や置き換え可能性を表が保証するわけではない。",
+          "blockRef": "L01-U04.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicDouble"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

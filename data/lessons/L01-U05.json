@@ -1908,6 +1908,99 @@
         "basicClause"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U05.insight",
+      "title": "箱を動かした後の置き場所",
+      "category": "空間表現",
+      "depth": "phenomenon",
+      "summaryQuestion": "Put the key in the box on the shelf. で、箱は初めから棚の上にあるのか。",
+      "requiredUnitRefs": [
+        "L01-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U05.goal.reading",
+        "L01-U05.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "Put the key in the box on the shelf. で、箱は初めから棚の上にあるのか。",
+          "answerRefs": [
+            "L01-U05.insight.mechanism",
+            "L01-U05.insight.evidence",
+            "L01-U05.insight.alternative",
+            "L01-U05.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U05.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U05.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U05.insight.connection",
+          "type": "connection",
+          "body": "棚の上には青い箱。机には開いた白い箱があり、鍵が一本入っています。そこへ Put the key in the box on the shelf. という伝言が来ました。一人は鍵を白い箱から出し、棚の青い箱へ移しました。もう一人は、白い箱に入っている鍵を取り出し、棚の板の上へ直接置きました。同じ語を最後まで聞いて、どうして置き場所が二つ生まれるのでしょうか。"
+        },
+        {
+          "id": "L01-U05.insight.mechanism",
+          "type": "mechanism",
+          "body": "まず動かす物と置き先を縦線で区切ります。the key ｜ in the box on the shelf なら「鍵を｜棚の上の箱に」です。最後の on the shelf がどの箱かを教えるため、棚にはすでに箱が必要です。ところが the key in the box ｜ on the shelf なら「箱の中の鍵を｜棚の上に」。今度は in the box がどの鍵かを教えます。作業前に決まっているのは、鍵が箱の中にあることです。"
+        },
+        {
+          "id": "L01-U05.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の節の構造の表には put の後ろで物と置き場所を述べる例があり、場所の解説には、物がある位置を示す前置詞のまとまりが載っています。この二つを組み合わせると、場所に関する情報が二つ続いても、その両方が作業の結果を指定する必要はありません。一つは作業を始める前に対象を探す手掛かりになれます。"
+        },
+        {
+          "id": "L01-U05.insight.alternative",
+          "type": "alternative",
+          "body": "「最後の場所がいつも置き先」と決めた場合の予測を検査しましょう。最初の机を片付け、鍵を係の手に持たせます。棚には青い箱が残り、床に別の箱を置きます。今なら「箱に入っている鍵」は見つからず、「棚の上の箱」は見つかります。語順が変わらないのに先ほどの一人目の読み方が有力になるはずです。反対に棚を空にし、机の箱だけに鍵を戻せば、二人目の読み方に必要な手掛かりがそろいます。"
+        },
+        {
+          "id": "L01-U05.insight.limitations",
+          "type": "limitations",
+          "body": "これは状況を入れ替えた予測です。読み上げるときの区切りや、箱に片付ける仕事が普段から多いかでも受け取り方は変わり得ます。二通りの分析が書けても、同じ人数がそれぞれを選ぶとは言えません。作業を発注する立場なら、鍵をまず指して対象を確定し、Put it in the blue box.（それを青い箱に入れて）と渡す方法があります。これなら棚の情報がどこに掛かったかを相手に推測させずに済みます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U05.insight.claim1",
+          "statement": "場所を表す前置詞句には、物がある位置を示す使い方と、移動の向きを示す使い方がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPlace",
+              "locator": "Adverbials of place の Location と Direction",
+              "relation": "同じ場所の語句を手掛かりに、開始時の位置と動作の結果を別々に記録する。"
+            }
+          ],
+          "limitations": "位置と方向の分類だけで、語句がどの名詞や動詞を説明するかは確定しない。",
+          "blockRef": "L01-U05.insight.evidence"
+        },
+        {
+          "id": "L01-U05.insight.claim2",
+          "statement": "put を含む節では対象と置き場所をともに述べる例がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure 冒頭の put の例",
+              "relation": "どこまでを動かす対象とし、どこからを置き場所とするかを比較する。"
+            }
+          ],
+          "limitations": "本章の二つの解釈が同じ自然さで選ばれるという実験結果ではない。",
+          "blockRef": "L01-U05.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPlace",
+        "basicClause"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

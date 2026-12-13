@@ -1069,6 +1069,84 @@
         "linguistics2"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U03.insight",
+      "title": "閉じた唇と二本の空気の道",
+      "category": "調音音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "ship の最後と Mia の最初は唇を閉じる。なぜ片方だけ閉じたまま響きを保てるのか。",
+      "requiredUnitRefs": [
+        "L00-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U03.goal.listening",
+        "L00-U03.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "ship の最後と Mia の最初は唇を閉じる。なぜ片方だけ閉じたまま響きを保てるのか。",
+          "answerRefs": [
+            "L00-U03.insight.mechanism",
+            "L00-U03.insight.evidence",
+            "L00-U03.insight.alternative",
+            "L00-U03.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U03.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U03.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U03.insight.connection",
+          "type": "connection",
+          "body": "船の模型を渡しながら A ship.（船が一隻）と言い、受取人の Mia（ミア）を呼びます。鏡の中で唇を見てみましょう。ship の /p/ に着いたところと、Mia の /m/ を言い始めたところを写真にすれば、どちらも口が閉じています。それでも、/m/ は唇を合わせたまま、しばらくハミングのように響かせられます。/p/ の終わりを同じように引き伸ばすと、どうして別の音が混じるのでしょうか。"
+        },
+        {
+          "id": "L00-U03.insight.mechanism",
+          "type": "mechanism",
+          "body": "唇は出口の一つです。舌の奥の上方には軟口蓋という動く部分があり、これを持ち上げて奥の壁に寄せると、鼻に抜ける道が閉じます。/p/ ではこの道を閉じ、さらに唇を合わせると、息の抜け道が両方とも閉じます。この姿勢で長く保てるのは閉鎖の時間です。唇を離したときの短い破裂を、同じ一回の閉鎖で鳴らし続けることはできません。"
+        },
+        {
+          "id": "L00-U03.insight.evidence",
+          "type": "evidence",
+          "body": "一方 /m/ では、軟口蓋が下がって鼻へ流れる道が開きます。声帯が振動して生まれた音が、口を閉じても外へ出られます。Anderson らの教科書の図3.9は、唇の接触を変えずに口の奥の仕切りを動かした二つの断面です。図3.11には声帯の振動を加えた両唇の鼻音が示されます。鏡の正面像をどれほど鮮明にしても、二つの図の違いの大事な部分は写りません。"
+        },
+        {
+          "id": "L00-U03.insight.alternative",
+          "type": "alternative",
+          "body": "「違うのは声帯の振動だけ」と考えると、さらに一つ予測が立ちます。唇を閉じ、振動のある音を作りさえすれば、いつでも /m/ のように続くはずです。ところが英語の /b/ も、基本の分類では声帯を振動させる両唇の子音です。bag（袋）の最初の /b/ だけを長く鳴らそうとすると、唇を開いて母音まで進むか、鼻へ逃がして /m/ に近づくかもしれません。振動と出口の選択は別々に指定する必要があります。"
+        },
+        {
+          "id": "L00-U03.insight.limitations",
+          "type": "limitations",
+          "body": "この区別は口の中の姿勢を取り出した説明です。連続した発話で /p/ と次の /m/ の間に目で分かる開閉が二度ある、とまでは予測しません。船の品名を一語で伝えるとき、最後の子音を目立たせようとして「プ」と母音を加えると、新たに口を開いて響かせる区間ができます。閉じる長さ、開いた瞬間の音、その後の母音を別々に聞けば、増えたのがどの部分かを問えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U03.insight.claim1",
+          "statement": "両唇で口を閉じる子音でも、軟口蓋の上下で鼻へ空気を通すかどうかが変わる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§3.4 図3.9、図3.11、§3.6 英語の閉鎖音と鼻音の表",
+              "relation": "口の閉鎖位置を固定して空気の経路と声帯の振動を区別する。"
+            }
+          ],
+          "limitations": "模式図による調音の記述であり、個別録音内での動作時刻を測った結果ではない。",
+          "blockRef": "L00-U03.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "linguistics2"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "語頭に閉鎖があるか、後半は同じかを順に確認します。翌日は pen、pin も混ぜ、どの位置の差が品名を変えたか説明してみましょう。"

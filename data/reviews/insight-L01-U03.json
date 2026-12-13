@@ -1,0 +1,51 @@
+{
+  "id": "insight-L01-U03",
+  "schemaVersion": 1,
+  "entityId": "L01-U03",
+  "contentHash": "1bd6d1a4317417a255234545a23881ec6f73123ad16eb2feed7b69710dce04fb",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節。取得した本文表示の行 7〜129 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "主語形と目的語形の表で it は同形、I と me や we と us は異形。目的語の例と合わせ表示7〜129行の指紋を照合した。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "他動詞の節の表で、主語と別の名詞句が動詞に続く配置を確認。個別の鍵を特定する根拠は会話から補う必要がある。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L01-U03 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank に十七語の記載が一致。write 121、try 125、leave 126、put 139、another 140。語形 tries は try と対応した。 変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。need 90、use 68、key 659、it 9。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 contexts-L01-U03 の照合記録「変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。身近な物についての必要や用途を述べる活動。二人以上で情報を補う余地がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "旧審査 contexts-L01-U03 の照合記録「変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。対照表の動詞に続く名詞・代名詞の二用法を対象とする。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "another の直後には単数名詞を置くという記述が例外のない規則に読めた。",
+      "resolution": "鍵・方法・レストランの三例に限定した説明に改め、解答の解説にも反映したことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。write your number と leave it で動詞ごとに目的語を判断する場面が自然。ask the same question と ask both teams for ... で尋ねる内容と相手の位置を比較できる。another は三例とも後ろに単数名詞がある。",
+  "translation": "旧審査の記録。カードそのものを置いていく指示と、そこに書く番号を訳し分けている。its own bag は各部品に対応した別の袋、a lot of points と a lot of time は個数と時間量に即して訳している。",
+  "scope": "追加時の差分審査（前回 verified-L01-U03 の不変部分を継承）。主語・目的語それぞれの it の形を扱った旧作と異なり、目的語がない型と it で特定する型を比べる。同じ番号を既知とする改訂後も、必要品と使用品を分ける章の評価は保てる。 前回の所見　鍵を必要とする人と使う人を比べ、直前の文に戻って it の対象を探す設計は原典の二つの表に対応する。語形だけでは対象の特定に足りず、カードや部品への転移でも同じ読み方を練習できる。 本文・配点等の継承元は scope-L01-U03。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。小学校解説PDF103頁、中学校解説139頁の主語・動詞に続く名詞と代名詞を、鍵を使う人と it の指示先を問う課題に照らした。保存CSVの key 659位、it 9位、try 125位が一致。新旧指紋を計算し、試す対象の例を明確にした旧審査後の説明がそのまま残ることを確認した。 旧審査 contexts-L01-U03 の判断と指摘を継承。旧 hear 版の鍵とペンの場面に、別の鍵を試す、番号を書く、部品を移す場面がつながる。六例の語注と各三活動、十八解答を照合。put の後の場所も用法として説明されている。",
+  "audio": "旧審査の記録。単語十七件と導入六件の米語TTS原稿・語形を確認。write は /raɪt/、another は三音節の第二に強勢、something は二音節の第一。音声の実聴なし。",
+  "assessment": "旧審査の記録。既存アンカーは必要とする人と使う人、名詞と it の照応を問う。追加語を試験範囲に含めても、この対照が採点の軸で、全語の習得を一つの課題から推定しない。"
+}

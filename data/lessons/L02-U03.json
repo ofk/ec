@@ -2323,6 +2323,84 @@
         "dailyState"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U03.insight",
+      "title": "is の後ろにもう一つの be",
+      "category": "文法と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "She is being kind. では、同じ動詞が二回出ているのに、なぜ一つに減らせないのか。",
+      "requiredUnitRefs": [
+        "L02-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U03.goal.reading",
+        "L02-U03.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "She is being kind. では、同じ動詞が二回出ているのに、なぜ一つに減らせないのか。",
+          "answerRefs": [
+            "L02-U03.insight.b1",
+            "L02-U03.insight.b2",
+            "L02-U03.insight.b3",
+            "L02-U03.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U03.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U03.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U03.insight.b0",
+          "type": "connection",
+          "body": "ゲームの決勝で、一人の選手が相手に操作の仕方を教えています。She is kind. は「彼女は親切な人だ」、She is being kind. はこの場面なら「今、彼女は親切にしている」。is も being も、もとをたどると be です。同じ語を二度使うのは「とても親切だ」と強調したいからでしょうか。まず、彼女に会ったのが初めてで、普段の人柄を知らない観客になったつもりで考えてみます。"
+        },
+        {
+          "id": "L02-U03.insight.b1",
+          "type": "mechanism",
+          "body": "この章の She is waiting.（彼女は待っている）を使って、形を二段に分けましょう。上の段では、主語が彼女で時点が現在なので is を置きます。下の段では何が進行中かを選び、wait（待つ）を waiting にします。ここに「親切に振る舞う」という行動を入れるなら、出発点は be kind。動詞の場所には既に be があるので、それを being にして kind を続けます。こうすると一つ目の be は進行形を組み立てる役、二つ目は振る舞いの中身を言う役だと見分けられます。"
+        },
+        {
+          "id": "L02-U03.insight.b2",
+          "type": "evidence",
+          "body": "British Council の状態動詞の解説は、be の項で、人の持ち味を述べる場合と、一時的にある振る舞いをしている場合を比べています。後者に進行形の例があります。冒頭のゲームは、この区別を一つの形容詞で確かめるための場面です。今見ている一手を評するだけなら、観客は選手の普段の態度を調べなくても発言できます。"
+        },
+        {
+          "id": "L02-U03.insight.b3",
+          "type": "alternative",
+          "body": "仮に being が親切さの強調なら、いつも信じられないほど親切な人を紹介する場合にこそ加えたくなります。ところが She is very kind.（彼女はとても親切な人だ）で、持ち味のまま程度を上げられます。一方、わずかな手助けでも、普段は相手に教えない人が今日は教えていると指摘できます。親切さの大きさと、どの振る舞いを見て言うかは別々に動かせます。"
+        },
+        {
+          "id": "L02-U03.insight.b4",
+          "type": "limitations",
+          "body": "もっとも一回の振る舞いから人柄を推し量ることはありますし、普段から親切な人の今の行動を褒めることもできます。進行形を選んだことだけで、普段は冷たいと決めつける根拠はありません。対戦後の記録なら、その日だけの行動を述べたのか、選手紹介に載せるような人物評を述べたのかをまず区別できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U03.insight.claim0",
+          "statement": "be は性質の叙述に加え、一時的な振る舞いを進行形で述べる用法もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyState",
+              "locator": "British Council, Stative verbs、Verbs that are sometimes stative の be、表示56〜59行",
+              "relation": "性質と一時的行動の対比を照合。同じ形容詞を保ち、強調の読みと比べる手順は教材の分析。"
+            }
+          ],
+          "limitations": "どの形容詞でも進行形にできることや、言及された人物の普段の態度を保証しない。",
+          "blockRef": "L02-U03.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyState"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

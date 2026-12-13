@@ -2590,6 +2590,84 @@
         "dailyCount"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U05.insight",
+      "title": "輪郭のある物も、数えない名前を持つ",
+      "category": "語彙と文法",
+      "depth": "phenomenon",
+      "summaryQuestion": "二脚の椅子を指して two chairs と言えるのに、家具に言い換えるとなぜ「一点、二点」と単位を添えるのか。",
+      "requiredUnitRefs": [
+        "L02-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U05.goal.reading",
+        "L02-U05.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "二脚の椅子を指して two chairs と言えるのに、家具に言い換えるとなぜ「一点、二点」と単位を添えるのか。",
+          "answerRefs": [
+            "L02-U05.insight.b1",
+            "L02-U05.insight.b2",
+            "L02-U05.insight.b3",
+            "L02-U05.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U05.insight.b1"
+      ],
+      "connectionRefs": [
+        "L02-U05.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U05.insight.b0",
+          "type": "connection",
+          "body": "二人分の飲み物を用意して、次は会場に椅子を運ぶことになりました。Two chairs, please.（椅子を二脚お願いします）は自然です。では椅子も机も置ける運搬票で、品名をまとめて「家具」に替えるとしたらどうでしょう。英語なら two pieces of furniture（家具二点）と書けます。椅子は一脚ずつはっきり分かれているのに、点数を示す pieces が現れます。"
+        },
+        {
+          "id": "L02-U05.insight.b1",
+          "type": "mechanism",
+          "body": "二脚を並べた写真を一枚用意し、写真を替えずに説明だけを変えてみます。chair（椅子）という名前なら、この一脚とあの一脚をそれぞれ chair と呼び、二つをまとめて chairs とできます。furniture（家具）という名前では、部屋に備える品をひとまとめに扱えます。標準的な英語のこの用法では、furniture 自体には数えるときの一つ分が指定されていません。そこで piece（ここでは一点）を立て、その語に数と複数の印を引き受けさせます。写真に見える境目と、文法の上で数を引き受ける語の位置とを切り分ける操作です。"
+        },
+        {
+          "id": "L02-U05.insight.b2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、集合として扱う家具や荷物を、水などの物質と同じく、普通は数詞を直接付けない名詞に分類しています。さらに家具一点を示す言い方を数量表現の例にしています。章の two cups of water（水二杯）と比べると、cups と pieces の位置が一致します。家具を実際に切って断片を作る作業は要りません。"
+        },
+        {
+          "id": "L02-U05.insight.b3",
+          "type": "alternative",
+          "body": "では「いろいろな種類を含む名前が数えられない」と予測できるでしょうか。二脚が同型の椅子でも家具二点と記録できます。逆に椅子と机が一つずつでも two items（品物二点）なら、異なる種類を一つの名前で数えています。内訳の多様さだけでは、何が数詞の直後に置けるかは予測できません。"
+        },
+        {
+          "id": "L02-U05.insight.b4",
+          "type": "limitations",
+          "body": "なお、組み立て前の棚が三つの箱に分かれていたら、荷造りの担当は三箱、備品の担当は一点と記すかもしれません。piece を置いて文法上の一単位を示しても、何を一点と認めるかは作業の目的にもよります。数を照合するには、目に見える個数、選んだ英語の名詞、台帳で採用した単位の三つをそろえる必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U05.insight.claim0",
+          "statement": "furniture は集合を表す不可算名詞として挙げられ、個別の一点を示す数量表現に piece を使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyCount",
+              "locator": "English Grammar Today, Nouns: countable and uncountable、Uncountable nouns と Quantity expressions (a bit/piece)",
+              "relation": "集合名の分類と家具を一点として表す例を照合。同じ二脚に異なる名称を付ける比較は独自の検査。"
+            }
+          ],
+          "limitations": "言語ごとの分類や運搬票で採用する実際の計数基準まで一律に決める記述ではない。",
+          "blockRef": "L02-U05.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyCount"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

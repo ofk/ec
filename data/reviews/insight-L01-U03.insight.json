@@ -1,0 +1,35 @@
+{
+  "id": "insight-L01-U03.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U03.insight",
+  "contentHash": "374c56bd881cce70355b43e96332f60a45c96c8fe97b844d3d3219a87167823b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicClause",
+      "locator": "Verb patterns の Transitive and intransitive verbs、両用動詞一覧",
+      "check": "Verb patterns の Transitive and intransitive verbs で write を両用動詞一覧に確認。番号の共有を固定する比較は章の適用例で、need に関する新たな一般則を原典に帰していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "役割が未定の場面だけでは、対象が既知という条件をそろえた比較が弱かった。",
+      "resolution": "同じ番号を読み書きし、翌日もその番号を特定して依頼する場面に著者が改稿した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "読み上げと書き取りの分担、翌日の電話で既知性をそろえ、言いかけを補えることと文として完結することを区別できる。書く係という訳は場面による。need 全般の用法まで拡張せず、独立した依頼に限定した。"
+}

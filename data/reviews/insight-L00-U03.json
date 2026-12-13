@@ -1,0 +1,41 @@
+{
+  "id": "insight-L00-U03",
+  "schemaVersion": 1,
+  "entityId": "L00-U03",
+  "contentHash": "7a81d1043ae4e3cb4a363e3fefc014220afa2b3e011a973a078dbd48292996a0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-basic / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 音声やリズム、英語と日本語の違い",
+      "check": "旧審査 hear-L00-U03 の照合記録「前版 codex-daily の照合を継承。第2章の発音と英語特有の音の扱いを確認。語頭の差を聞き分け、相手の取り違えに応じる練習は追加後も保持。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 hear-L00-U03 の照合記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。ship 1093、chip 1910、a 6、it 9、you 10、he 11、for 12、they 13、not 14、that 15。順位は個別の語義の頻度を表さない。」"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.4 Fricatives / Affricates, §3.6 IPA, §3.10 Syllables, §3.11 Stress。指紋はPDFの抽出テキスト中の摩擦・破擦の定義、meet/meat の例、音節核と強勢の定義を順に改行結合。",
+      "check": "§3.4 図3.10の説明で完全な閉鎖と狭い通路を比較し、Affricates で閉鎖を解くときの摩擦を確認。前回未再現だったPDFの五つの抽出行を結合した書誌指紋も今回再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "筆記の品名のみなら解説の二語をそのまま使えた。",
+      "resolution": "宛先の指定を加え、新しい for と既習の人名で別のラベルを作る設問へ更新。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 phrases-L00-U03（codex-daily）の出典照合・審査を継承。a ship と a chip の語頭の対立を保持。受取先の訂正では That box → It と Ben → He を別に追え、複数の Mia and Jo に続く They have との対比も成立。 今回の聴解追加を照合。三つの可算名詞に一つずつ a を添えて、各箱の中身を列挙している。",
+  "translation": "旧審査の記録。船の模型という状況で ship を用いることを補足。They have a chip in it. では所有者が二人、場所はその二人の箱、中身は電子部品と訳し分けた。 今回の聴解追加を照合。模型の船、チップ、ペンの順と各一つの数え方が一致。",
+  "scope": "追加時の差分審査（前回 verified-L00-U03 の不変部分を継承）。船の名を伝える同じ既習語でも、従来の語頭の閉鎖と摩擦に対し新作は語末と次の呼び名の両唇音を比べる。章の聴取と発話の評価条件や旧コラムの破擦音の分析は変わらない。 前回の所見　/ɪp/ を保ち、最初の閉鎖の有無で船の模型と電子部品を区別する練習が調音の説明に対応する。既習の pen を混ぜた聴取でも対象と順番を確かめる範囲は同じであり、音声の実測は含めていない。 本文・配点等の継承元は scope-L00-U03。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説付録3の身近な物の聞き取りと依頼への応答に対応。原CSVで ship 1093位、chip 1910位。品名に宛先を加えた旧指摘の解決も保たれ、語頭を聞き分ける課題を引き続き妥当とした。 旧審査 hear-L00-U03 の判断と指摘を継承。初めの閉鎖の有無を品名と結び付けた後、not の位置と受取人を照合して誤配を防ぐ。文具への転移は前章の母音の違いを再使用。 今回の聴解追加を照合。既習のペンを末尾に加え、冒頭二品を同じ /ɪp/ から区別させる。",
+  "audio": "旧審査の記録。前版の所見。「s2 では ch の音の初めに閉鎖。追加の He has a ship. と They have a chip in it. は異なる主語と末尾を伴うため、単純な音の比較には元の s1 と s2 を使える。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 19件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s2 の chip の閉鎖、s4 の ship の摩擦と pen の唇の閉鎖を確認。",
+  "assessment": "旧審査の記録。筆記は模型の品名とキム宛ての表示を組み合わせる。新設の for の使い方が役立ち、代名詞と宛先を別々に変える練習がある。 今回の聴解追加を照合。二番目の電子部品だけを技師に渡すには、通常聴解とは逆の順と三個目の内容を聞き分ける必要がある。"
+}

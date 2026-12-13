@@ -298,7 +298,13 @@ export function validate(
         error("PHO-01", l.id, goal.id, "想起・再訪の異なる音声と新しい転移用音声を確認");
     }
     const evidence = reviewTargets(l, p, sources);
+    if (full && requiredUnits("school").includes(l.id) && l.columns.length < 2)
+      error("COL-02", l.id, "columns", "学校範囲は異なる問いのコラムを2本以上");
+    const questions = new Set<string>();
     for (const c of l.columns) {
+      const key = c.summaryQuestion.normalize("NFKC").replace(/[\s。！？!?]/gu, "");
+      if (questions.has(key)) error("COL-01", c.id, "summaryQuestion", "同じ中心問を重複掲載");
+      questions.add(key);
       register(c.id);
       if (
         !c.requiredUnitRefs.includes(l.id) ||

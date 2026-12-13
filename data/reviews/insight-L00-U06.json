@@ -1,0 +1,41 @@
+{
+  "id": "insight-L00-U06",
+  "schemaVersion": 1,
+  "entityId": "L00-U06",
+  "contentHash": "32d75379b3706f33c20729e37edff2c66fbdaff5d1b9ca7e24a22fd3dcc25627",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 目標、基本表現の書き写しと語順",
+      "check": "旧審査 hear-L00-U06 の照合記録「前版 codex-daily の照合を継承。付録の身近な話題での誘い・依頼や応答を確認。作業の担当を伝える平叙文と相手の都合を尋ねるまとまりを併せて練習できる。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 hear-L00-U06 の照合記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。work 67、plan 232、we 16、go 31、so 32、all 33、if 34、one 35、would 36、about 37。順位は個別の語義の頻度を表さない。」"
+    },
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes, Typical word-class suffixes, Phrase classes の検索表示中の本文抜粋。指紋は複数品詞・接尾辞・主要部に関する各段落。",
+      "check": "新URLの Cambridge 原典で、book が名詞と動詞、fast が形容詞と副詞になる例と接尾辞に関する留保を照合。主要部を含む三段落の旧指紋が再現し、参照箇所は不変。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "筆記の We plan. 一文は元の例文と同形だった。",
+      "resolution": "主語を They と We に分けて二つの行動を報告する設定に直り、U03の追加例で彼らを示す形も紹介済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 phrases-L00-U06（codex-daily）の出典照合・審査を継承。a plan と We plan. に about the plan が加わり、同じ語が名詞になる別の位置を確認できる。Would you like to talk about …? は誘いとして自然。 今回の聴解追加を照合。We plan. と We go. は行動を二つに分けて短く伝える表現として成立する。",
+  "translation": "旧審査の記録。If you have one minute の条件と so の前の満室という事情を区別した訳。移動先を外から受付に変える転移も英語と一致。 今回の聴解追加を照合。ともに私たちの行動で、前半は計画、後半は移動。名札と取り違えない訳。",
+  "scope": "追加時の差分審査（前回 verified-L00-U06 の不変部分を継承）。本編の plan の品詞判定と旧作の a plan の検査から、同形の動詞を含む二つの仕事をどの班に結び付けるかに進む。旧作や音声、到達目標は不変で、学習の条件も増えない。 前回の所見　a plan と We plan. を聞き分け、about the plan にも名詞が現れると確かめる。更新した参照先の同じ記事で品詞を形だけでは決められない根拠が保たれ、担当を入れ替える二文の課題も維持できる。 本文・配点等の継承元は scope-L00-U06。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説付録3の依頼と応答、付録4の語順を意識した書く活動を、計画について話す誘いと担当を分ける二文に照らした。原CSVの work 67位、plan 232位から品詞別頻度は求めていない。指紋を照合し、They と We を使い分ける旧審査後の課題を維持できると判断した。 旧審査 hear-L00-U06 の判断と指摘を継承。初学段階では would を誘いの中で、if を相手に時間がある場合に限った依頼で使う。条件法一般の運用を求めていない。 今回の聴解追加を照合。go は同章の移動の提案で触れた語で、代名詞を使った主語と動詞の型に戻せる。",
+  "audio": "旧審査の記録。前版の所見。「We plan. の内容語に加え、話題を導く about の後部強勢と would の l を読まない記述を確認。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 17件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s2 と s3 で同じ plan の前にくる a と We を対照。新作は We を二度繰り返す。",
+  "assessment": "旧審査の記録。U03 で導入した They を使い、計画する人と働く人が異なる二文に組み替える。追加の誘いと場所の変更は動詞の形だけで品詞を決められないことも示す。 今回の聴解追加を照合。行為者が替わるかを問うので二つ目の短い主語も聞く必要がある。通常の We work. との違いも明瞭。"
+}

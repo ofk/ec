@@ -1,0 +1,29 @@
+{
+  "id": "insight-L00-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U05.column",
+  "contentHash": "b05970ffd6fbcfcedb18ce258c863487e33c9d7b7c78412cbc7337562110a888",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.4 Fricatives / Affricates, §3.6 IPA, §3.10 Syllables, §3.11 Stress。指紋はPDFの抽出テキスト中の摩擦・破擦の定義、meet/meat の例、音節核と強勢の定義を順に改行結合。",
+      "check": "§3.11 冒頭で強勢の複数の音声的特徴を確認。続く囲みは強勢または音節の間隔がそろうとする二分類に疑問を呈する。§3.10 の核の前後には子音の数の違いがあり、音節数だけから秒数を決められない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L00-U05.column の不変部分を継承）。本章の鉛筆の第二音節を取り出す。強勢間隔の規則性を問う旧作とは異なり、音節核の位置と記号の対応が焦点。紙と鉛筆の強勢を扱う技能評価も旧作の対照も不変。 前回の所見　品名を入れ替えて弱い部分の数を変えると、圧縮と厳密な等間隔を別々に検査できる。話速や語順の交絡も示し、手拍子の練習と音響測定の結果を混同しない説明が原典と対応する。 本文・配点等の継承元は scope-L00-U05.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。強い音節の間に挟まる弱い音の数を入れ替え、圧縮と等時性を分けている。今回確認した小学校解説のリズムの記述から等間隔を採点条件に加える根拠はない。本文・主張不変のため、旧審査の linguistics2 の照合範囲と抽出指紋未再現の留保を含め96点を維持する。 旧審査 hear-L00-U05.column の判断と指摘を継承。前版 phrases-L00-U05.column（codex-daily）の出典照合・審査を継承。弱い音節の圧縮と厳密な等時性を別の仮説とし、語順や話速などの交絡を挙げる。新しい or や but not で長さが変わっても強勢を確認でき、手拍子に合うことを英語の採点条件にしていない。 今回の聴解追加を照合。短い pin と組にすることで音節数が異なる。手拍子の間隔の均一さを正答条件にしていない。"
+}

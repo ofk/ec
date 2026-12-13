@@ -1038,6 +1038,84 @@
         "pinTrajectory"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U02.insight",
+      "title": "聞かずに七割当たる検査",
+      "category": "言語調査法",
+      "depth": "phenomenon",
+      "summaryQuestion": "pen と pin の聞き分けで正答率が七割なら、母音の違いを聞き取れたと言えるか。",
+      "requiredUnitRefs": [
+        "L00-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U02.goal.listening",
+        "L00-U02.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "pen と pin の聞き分けで正答率が七割なら、母音の違いを聞き取れたと言えるか。",
+          "answerRefs": [
+            "L00-U02.insight.mechanism",
+            "L00-U02.insight.evidence",
+            "L00-U02.insight.alternative",
+            "L00-U02.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U02.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L00-U02.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U02.insight.connection",
+          "type": "connection",
+          "body": "机にペンと留め針の絵を並べます。品名の声を聞くたびに絵を一枚選び、棚札の中央に E か I を書きます。百二十八問を終えたとき、隣の人は九十一問も正しく書けました。ところが答案を開くと、端から端まで E です。この人は一度も音を聞いていなかったかもしれません。"
+        },
+        {
+          "id": "L00-U02.insight.mechanism",
+          "type": "mechanism",
+          "body": "この奇妙な成績が生じる条件を作ってみましょう。百二十八問のうち pen が九十一問、pin が三十七問とします。音量をゼロにして毎回ペンの絵を取っても、九十一を百二十八で割った約七割一分が正解です。二枚から選ぶ検査なら偶然の当たりは半分、という予想には、どちらの札も同じ確率で選ぶといった条件が要ります。出題の偏りと選ぶ側の偏りが同じ向きなら、聞き分け以外の方法で得点を稼げます。"
+        },
+        {
+          "id": "L00-U02.insight.evidence",
+          "type": "evidence",
+          "body": "この内訳には出どころがあります。Scanlon と Wassink はシアトルで十八人に面接した聞き手 J 自身の発話から、鼻音の前に来る二群の母音を拾いました。一回の面接につき同じ語は三例までとし、pen 型が九十一例、pin 型が三十七例でした。ほかの単語も含む音の調査です。ここでは件数だけを借り、二つの品名に置き換えて自作の聞き取り検査を考えています。"
+        },
+        {
+          "id": "L00-U02.insight.alternative",
+          "type": "alternative",
+          "body": "偏りを見破るには正解を二行に分けます。全部 E ならペンの行では百パーセント、留め針ではゼロ。二行を同じ重みで平均すれば五割です。対してペンを七十例、留め針を二十一例当てた人なら、合計は同じ九十一でも、各行は約七十七パーセントと約五十七パーセントで平均は約六十七パーセント。こちらは、留め針が届いたときだけ品名を言い直してもらう回数も減らせそうです。"
+        },
+        {
+          "id": "L00-U02.insight.limitations",
+          "type": "limitations",
+          "body": "それでも音が聞こえた証拠はまだ足りません。ペンだけ毎回同じ人が読めば、声の主を選ぶ方法が残ります。各話者に両方を読んでもらい、順番を混ぜ、初めて聞く声でも行ごとの成績を調べたいところです。また絵を正しく取れて E と I だけ逆なら、耳から品物への対応と、品物から文字への対応のどこで取り違えたかを切り分けられます。原研究で調べた発音の差だけからは、この二段階の成否は決まりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U02.insight.claim1",
+          "statement": "J の発話から選ばれた鼻音前の母音は pen 型91例と pin 型37例である。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "pinTrajectory",
+              "locator": "§2.2 Methods 面接と標本、§2.3 Discussion 産出と知覚の区別",
+              "relation": "一人の話者による複数の語を抽出した件数を、仮想的な識別課題の内訳として使う。"
+            }
+          ],
+          "limitations": "原研究の数値は音声の産出例数。ここで作った聞き取りの正答率を原研究は報告していない。",
+          "blockRef": "L00-U02.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "pinTrajectory"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "文字名は綴りの伝達に使い、語中の音は単語を区別するために使います。明日、手元の文具を見て名前と綴りを別々に取り出してください。"

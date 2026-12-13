@@ -1844,6 +1844,84 @@
         "basicClause"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U03.insight",
+      "title": "書いたのは何かという空白",
+      "category": "動詞の意味と文型",
+      "depth": "phenomenon",
+      "summaryQuestion": "I write. で何を書いたかを言わずに済むなら、I need a key. でも鍵を黙っていてよいのか。",
+      "requiredUnitRefs": [
+        "L01-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U03.goal.reading",
+        "L01-U03.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "I write. で何を書いたかを言わずに済むなら、I need a key. でも鍵を黙っていてよいのか。",
+          "answerRefs": [
+            "L01-U03.insight.mechanism",
+            "L01-U03.insight.evidence",
+            "L01-U03.insight.alternative",
+            "L01-U03.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U03.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U03.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U03.insight.connection",
+          "type": "connection",
+          "body": "窓口で二人が仕事を分けます。一人は客に用件を尋ね、もう一人は番号を書きます。I write the number.（私が番号を書きます）から最後の二語を隠して I write.（私が書く係です）と言う場面を想像してください。では、本章の I need a key.（鍵が一本必要です）も、鍵を隠して I need. で用が足りるでしょうか。二人とも何を扱っているか知っている、という条件はそろえておきます。"
+        },
+        {
+          "id": "L01-U03.insight.mechanism",
+          "type": "mechanism",
+          "body": "動詞の後ろに物の名前が出てこない理由を二通り用意します。一つは、物は指定するが、直前に名前が出たので短い語で受け直す場合です。鍵を手にした相手に I need it.（それが必要です）と言えば、その鍵がないと困るという情報は残ります。もう一つは、何を対象としたかに立ち入らず、書くという活動を担当するとだけ述べる場合です。こちらはそもそも一つの番号を選ぶ必要がありません。"
+        },
+        {
+          "id": "L01-U03.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の動詞の型を扱う解説は、目的語を取る用法と取らない用法の双方がある語の中に write を挙げています。試しに、番号を書く人と品名を書く人の仕事内容を一言ずつ帳簿に載せるとします。どちらにも「書く」という同じ担当名が使えます。二人の対象が違っていてもこの報告は正しく、決まった一個の物を代名詞で指すのとは違う仕事をしています。"
+        },
+        {
+          "id": "L01-U03.insight.alternative",
+          "type": "alternative",
+          "body": "「何の話かを相手が知っていれば、動詞の後ろの語を外せる」と考え、同じ番号を二人が読み書きする場面で試します。一人が読み上げ、もう一人が書き取るとき、You read. I write.（あなたが読み、私が書きます）で役割を分けられます。翌日、番号を書いた紙を忘れて窓口に来てしまい、家にいる相手に電話します。「昨日の番号のことだけど」と切り出せば、何の話かはもう分かります。それでも、I need it.（その番号が必要です）と用件を伝えます。ここで it を外すと途中で発話が切れたように聞こえます。"
+        },
+        {
+          "id": "L01-U03.insight.limitations",
+          "type": "limitations",
+          "body": "発話が途中で切れても通じたことを、語の後ろが自由に空けられる証拠にすると、指さしや相手の先回りまで文法に数え込んでしまいます。確かめるなら、同じ番号をめぐる役割紹介と、その番号が必要だと伝える依頼を両方作り、身ぶりなしでも終わった文として聞こえるかを比べます。辞書の一つの訳から、どの場面にも使える省略の規則を引き出すことはできません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U03.insight.claim1",
+          "statement": "目的語を取る型と取らない型の両方を使える動詞に write が含まれる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicClause",
+              "locator": "Verb patterns の Transitive and intransitive verbs、両用動詞一覧",
+              "relation": "目的語が明示されない活動の報告と、目的語を代名詞で示す文を対比する。"
+            }
+          ],
+          "limitations": "別の動詞に同じ選択肢があるか、会話の途中でどこまで省けるかは一覧だけでは決まらない。",
+          "blockRef": "L01-U03.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicClause"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

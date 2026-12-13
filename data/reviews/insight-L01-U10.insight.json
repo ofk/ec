@@ -1,0 +1,29 @@
+{
+  "id": "insight-L01-U10.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U10.insight",
+  "contentHash": "07f7b2aafa4e6177f8b57f96c6060d508b9ae3a8009296d0850d3a513bca164c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Wh-questions、Questions with who, what, which の名詞を伴う例",
+      "check": "Questions and negatives の Wh-questions で犬や科目に用いる which / what と名詞の例を照合。受付で鍵を区別できる条件は会話に置いた仮定。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "後ろの語順を固定し、鍵や用語の種類と数を変える。二本とも銀色なら色の質問に正しく答えても受け渡せないという反例で、語の選択だけでは目的達成を保証しないことを示した。"
+}

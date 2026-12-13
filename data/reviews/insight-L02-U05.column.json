@@ -1,0 +1,29 @@
+{
+  "id": "insight-L02-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U05.column",
+  "contentHash": "206f777cbbfe00a6213e9d6c11c503f2ca684ce227e5ac8b8e7a3917158efc87",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyCount",
+      "locator": "検索で閲覧した本文抜粋、空行を除く。Measures and examples。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Measures and examples 節で、飲料注文の一杯分、砂糖の一さじや一個、食品の種類を確認。数える単位を分量と種類の二通りに分ける根拠になる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L02-U05.column の不変部分を継承）。水の量と器の数を分ける本編と、水の種類を数える既存列から、写真に写る二脚と名称の対応へ進む。名称だけで計数の場所が変わる例と既習の cups を結び、注文や採点の条件を変更していない。 前回の所見　瓶入りの水や産地を使う独自の反例で、カップの省略という仮説を吟味している。全ての不可算名詞の複数化や正確な計量には広げず旧得点が妥当。 本文・配点等の継承元は scope-L02-U05.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。水を測る回数と容器の個数を区別し、瓶や産地を使って cup の単純な省略説を検討する記述は同一。旧審査の単位・種類の根拠に変更はなく、見出し順位も複数化の根拠にしていない。 旧審査 contexts-L02-U05.column の判断と指摘を継承。水を運ぶ職員数と杯数を分ける例から、容器と測る回数を切り分けるコラムへ進める。旧審査資料の単位と種類の区別を踏まえ、瓶と産地を反例として単なる cup の省略説を検討。計量や自由な複数化への一般化に限界を設けた。"
+}

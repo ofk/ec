@@ -1,0 +1,34 @@
+{
+  "id": "insight-L01-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U01.column",
+  "contentHash": "94476e97f8be63127539a8a5cdd8726ec6add944a3c9f08d847807c4a21f2609",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "冒頭と Common ergative verbs（start, stop）。取得した本文表示の行 7〜45 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "自動詞の主語が他動詞の目的語に対応するという定義と二動詞の掲載を確認した。機器に自動停止機能があるかは例文から分からない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Other patterns の扉や湯を使う交替例と、その前にある sing の目的語の有無の二例を対照した。自他両用でも同じ交替を示すとは限らない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L01-U01.column の不変部分を継承）。同じ装置を使うが、操作主の省略を問う旧作と異なり、台数に応じた名詞と動詞の語尾が手掛かり。L00-U08の books と bags の音の規則にも戻れ、元の制御と変化の役割判定を維持する。 前回の所見　変化する対象が同一でも主語と目的語の位置は変わる。sing では目的語を外しても主語の役割が変わらないため、全動詞への拡張を防げる。停止原因の特定と構文の観察も分けたままである。 本文・配点等の継承元は scope-L01-U01.column。 書誌の確認状態のみを変更（ngsl、primaryGuide、juniorGuide）。今回の差分審査。装置の作動を述べる単文という教科上の位置づけを保つ。変化する物が文の中で位置を移す例と sing の対照、原因を断定しない結論を再読した。今回の解説・頻度の照合は動詞の自他の根拠を置き換えない。basicErg と basicClause の旧証跡を引き継ぎ94点とする。 旧審査 contexts-L01-U01.column の判断と指摘を継承。旧 lexical 版の本文と解放前提は同一。資料照合は同版を継承。fan が変化する物のまま文中の位置を移し、動詞形まで変わるという予測に、目的語を除いても主語の役割が残る sing を対置している。追加した may stop も観察と原因を分ける説明に合う。文の構造だけで手動か自動かを断定しない点を含め、従来の評価を維持した。"
+}

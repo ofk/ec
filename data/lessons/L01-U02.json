@@ -1989,6 +1989,84 @@
         "basicLink"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L01-U02.insight",
+      "title": "二枚の名札と一つの状態",
+      "category": "文の意味と構造",
+      "depth": "phenomenon",
+      "summaryQuestion": "I am a driver. と I am ready. は、後ろの語を替えると何を数えられるようになるのか。",
+      "requiredUnitRefs": [
+        "L01-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U02.goal.reading",
+        "L01-U02.goal.writing"
+      ],
+      "questions": [
+        {
+          "question": "I am a driver. と I am ready. は、後ろの語を替えると何を数えられるようになるのか。",
+          "answerRefs": [
+            "L01-U02.insight.mechanism",
+            "L01-U02.insight.evidence",
+            "L01-U02.insight.alternative",
+            "L01-U02.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U02.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U02.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U02.insight.connection",
+          "type": "connection",
+          "body": "乗り場に一人の担当者がいて、英語の札を二枚持っています。I am a driver.（私は運転手です）と I am ready.（私は準備ができています）。日本語の札を「運転手」「準備済み」に縮めれば、どちらも一人に付けられる表示です。ではもう一人が加わり、同じ役を担当し、同じように出発できるときは、札の英語のどこを複数用に作り直せばよいでしょうか。"
+        },
+        {
+          "id": "L01-U02.insight.mechanism",
+          "type": "mechanism",
+          "body": "二人で言う形を先に示します。We are drivers.（私たちは運転手です）と We are ready.（私たちは準備ができています）。どちらも人を指す最初の語と、その直後の be の形が替わります。その先では、一人の職業を言う a driver が drivers に替わるのに、ready の綴りはそのままです。この差を本章で使った短縮形のせいにはできません。初めから縮めていない例を並べても残ります。"
+        },
+        {
+          "id": "L01-U02.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の Link verbs では、be の後ろに名詞を中心とするまとまりが来る場合と、形容詞が来る場合を分けています。driver はどんな人の仲間かを示す名詞で、一人ずつ数えられます。ready は人について準備の状態を述べる形容詞です。二人とも準備ができたと伝えるのに、準備済みという性質を二個並べる必要はありません。英語ではこの位置の形容詞に、人数に合わせる語尾を付けずに済みます。"
+        },
+        {
+          "id": "L01-U02.insight.alternative",
+          "type": "alternative",
+          "body": "ここで「長く続く仕事だから名詞、一時的な状態だから形容詞」と考えると、誰かが一日だけ運転を担当する場合に困ります。その日限りでも、一人の運転手として名乗るなら a driver が使えます。反対に、いつ声が掛かっても動けるよう何時間も待っていても ready の形は変わりません。長さを変える検査と人数を変える検査では、異なる境界が見えてきます。"
+        },
+        {
+          "id": "L01-U02.insight.limitations",
+          "type": "limitations",
+          "body": "さらに、全員で一つの組を作るなら We are a team.（私たちは一つのチームです）とも言えます。複数の人を指す主語の後ろでも、数えたのが組なら一つです。最初の札で何が増えたかを正確に言えば、運転手として一人ずつ数えた人が増えたのです。主語の人数を見て文末に機械的に s を写すやり方では、最後の例を説明できません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U02.insight.claim1",
+          "statement": "be には名詞のまとまりと形容詞の両方が続き、同様の働きをする動詞すべてが両方を許すわけではない。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicLink",
+              "locator": "Link verbs 冒頭の名詞と形容詞の対照、形容詞のみを取る例の節",
+              "relation": "同じ位置で職業の名と状態の表現を入れ替え、数の変化に対する振る舞いを比較。"
+            }
+          ],
+          "limitations": "名詞か形容詞かで役割の継続時間を決めたり、すべての語義の型を決めたりはできない。",
+          "blockRef": "L01-U02.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicLink"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

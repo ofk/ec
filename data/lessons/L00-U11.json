@@ -948,6 +948,84 @@
         "connectedSpeech"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L00-U11.insight",
+      "title": "書かなかった w はどこから来たか",
+      "category": "音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "Do it. の二語の間に、書いていない w のような音が聞こえるのはなぜか。",
+      "requiredUnitRefs": [
+        "L00-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U11.goal.listening",
+        "L00-U11.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "Do it. の二語の間に、書いていない w のような音が聞こえるのはなぜか。",
+          "answerRefs": [
+            "L00-U11.insight.b1",
+            "L00-U11.insight.b2",
+            "L00-U11.insight.b3",
+            "L00-U11.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U11.insight.b1"
+      ],
+      "connectionRefs": [
+        "L00-U11.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U11.insight.b0",
+          "type": "connection",
+          "body": "工作の手順を見せた人が、相手に道具を渡して Do it.（やってみて）と言います。do（する）と it（それを）を別々に言うと、ドゥー、イットに近い二つの音です。続けると間にかすかな「ワ行の出だし」が聞こえることがあります。英語の w を書き落としたのでしょうか。それとも、二語の間を滑らかに移るだけでそんな音が生まれるのでしょうか。"
+        },
+        {
+          "id": "L00-U11.insight.b1",
+          "type": "mechanism",
+          "body": "声を出さず、鏡の前で口の形を変えてみます。do の終わりでは唇を丸めます。そこから it の初めの短い母音へ移ると、丸めた唇が開いていきます。次に we（私たち）の初めの /w/ を鏡の前で試すと、唇を丸めた構えから次の母音へ素早く移る様子が見えます。斜線は文字と区別して音を示す印です。二つの母音の境にできる短い移り変わりにも、この出だしと似た部分ができます。カタカナの「ウ」を一拍置いて同じことを試すと、今度は唇の動きの途中でもう一度止まる箇所ができるか比べられます。"
+        },
+        {
+          "id": "L00-U11.insight.b2",
+          "type": "evidence",
+          "body": "British Council の TeachingEnglish は、続けて発音するときの変化をいくつか区別し、二つの語の間に /w/ が現れる例を音の挿入として紹介しています。一方で、既にある語末の子音が次の母音に続く場合も挙げています。章で練習した Use it.（それを使って）なら、use を単独で言っても最後の /z/ が聞こえます。do を単独で言った末尾には、これに対応する独立した子音が見つかりません。"
+        },
+        {
+          "id": "L00-U11.insight.b3",
+          "type": "alternative",
+          "body": "そこで録音するとしたら、同じ人に Do it. と Use it. を、途中に休みを入れた場合と続けた場合とで言ってもらいます。二語の間にどんな子音でも新たに生まれるという説なら、休みを入れれば両方の子音が消えるはずです。ところが /z/ には前の語だけでも残る根拠があり、唇の移り変わりは途中で口を休めると途切れます。二つを一律には扱えません。"
+        },
+        {
+          "id": "L00-U11.insight.b4",
+          "type": "limitations",
+          "body": "それでも、切れ目なく形を変えた結果を聞き手が /w/ に近いと感じたのか、話し手が一つの子音として発音を組み立てたのかは別の問いです。鏡には舌の奥も映りません。音の長さや唇の動きが発話の速さとともにどう変わるかを測らずに、耳に聞こえた回数だけで心の中の音の数までは決められません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U11.insight.claim0",
+          "statement": "連続した発話では、語間に /w/ が現れる場合と既存の語末子音が次の母音へ連結する場合とが区別される。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "connectedSpeech",
+              "locator": "TeachingEnglish, Connected speech の Example、Intrusion と Linking",
+              "relation": "挿入と連結の記述を確認。唇の動きに着目した Do it. と Use it. の対照は独自の予測。"
+            }
+          ],
+          "limitations": "発話ごとの測定値や、話し手が独立した音として計画したかを報告する資料ではない。",
+          "blockRef": "L00-U11.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "connectedSpeech"
+      ],
+      "reviewStatus": "reviewed"
     }
   ],
   "summary": "空白が聞こえなくても、動作とその対象を取り出せます。次回は同じ物を名指す指示と、it を使う指示を続けて書き、自然につなげて読みます。"

@@ -2532,6 +2532,84 @@
         "dailyRequest"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L02-U10.insight",
+      "title": "お礼を言われたら、お茶を注いでよいか",
+      "category": "会話の順序と応答",
+      "depth": "phenomenon",
+      "summaryQuestion": "Thank you. を聞いたとき、相手が申し出を受けたかどうかを何から判断するのか。",
+      "requiredUnitRefs": [
+        "L02-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U10.goal.listening",
+        "L02-U10.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "Thank you. を聞いたとき、相手が申し出を受けたかどうかを何から判断するのか。",
+          "answerRefs": [
+            "L02-U10.insight.mechanism",
+            "L02-U10.insight.evidence",
+            "L02-U10.insight.alternative",
+            "L02-U10.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U10.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L02-U10.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U10.insight.connection",
+          "type": "connection",
+          "body": "会場の手伝いを頼んだ相手が Sorry, I can’t.（すみません、できません）と答え、頼んだ人が Thank you anyway.（それでも、ありがとう）と応じました。最後まで聞いたあなたは、手伝ってくれる人をもう一人探します。さて、今度は休憩の時間です。お茶を勧めたところ、相手から Thank you.（ありがとう）とだけ返ってきました。さっきと同じように、申し出は成立しなかったと考えて次の人に移ってよいでしょうか。"
+        },
+        {
+          "id": "L02-U10.insight.mechanism",
+          "type": "mechanism",
+          "body": "二人の間で、まだ決まっていないことを一つ挙げます。手伝いを頼んだ場面では「相手が来てくれるか」。これは相手の返事で決まり、その後に頼んだ側が礼を言いました。お茶の場面では「相手のカップに注ぐか」。Would you like some tea?（お茶はいかがですか）の直後は、まだ相手の選択を待っている所です。そこに置かれた一言には、気遣いに礼を言うことと、勧めを受けることの二つを同時に果たす余地があります。"
+        },
+        {
+          "id": "L02-U10.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today の Thank you and thanks の項では、申し出を受けるのに Thank you. だけで応じられる用法と、断るときの No, thank you.（いいえ、結構です）が扱われています。Please の項で飲み物を勧められたときの応答も確かめると、Yes, please.（はい、お願いします）も受ける側に入ります。礼の言葉が聞こえるかどうかだけで注ぐカップを選ぶと、どちら向きにも間違えます。"
+        },
+        {
+          "id": "L02-U10.insight.alternative",
+          "type": "alternative",
+          "body": "では、最初の例で不成立だと分かるのは、末尾の anyway（それでも）が決め手だったのでしょうか。頼まれた人の答えを OK.（いいですよ）に替え、頼んだ人に Thank you. と言ってもらいます。次は Sorry, I can’t. に戻し、最後を同じ Thank you. にそろえます。短く切り上げた印象にはなっても、断った人が急に手伝いに来ることにはなりません。お礼の一つ前で何が決まったかが効いています。"
+        },
+        {
+          "id": "L02-U10.insight.limitations",
+          "type": "limitations",
+          "body": "お茶を差し出されて首を横に振りながら礼を言った場合や、すでに注いでもらった後の場合には、同じ音を聞いても取るべき行動が変わります。用例から、全員が一言を同じように解釈する割合までは分かりません。自分が客なら、まだ注がれていない段階で Yes か No を先に添えると、気遣いへの感謝を残しながら、してほしいこともはっきり伝えられます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U10.insight.claim1",
+          "statement": "飲食物などの申し出には Yes, please. や Thank you. で応じることができ、No, thank you. は断る返事に使える。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "dailyRequest",
+              "locator": "Please and thank you の Please と Thank you and thanks",
+              "relation": "勧めへの肯定応答と、礼を添えて勧めを断る応答を確認した。手伝いを頼んだ人の礼と客の応答を比べたのは本稿の会話分析。"
+            }
+          ],
+          "limitations": "会話の位置、身振り、実際に物を受け取ったかを問わず同じ行動を求めるという意味ではない。",
+          "blockRef": "L02-U10.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "dailyRequest"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

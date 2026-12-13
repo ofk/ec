@@ -492,3 +492,19 @@ test("recap offers silent retrieval and links back to the right sense and the cu
   await expect(page).toHaveURL("/units/L00-U03/#review");
   await expect(page.locator("[data-required] details")).toHaveCount(0);
 });
+test("a new insight remains locked via a direct link and opens only after chapter credit", async ({
+  page,
+}) => {
+  await page.goto("/units/L00-U02/#L00-U02.insight");
+  const column = page.locator('[id="L00-U02.insight"]');
+  await expect(column.locator("details")).toHaveCount(0);
+  await expect(column.locator("[data-lock]")).toBeVisible();
+  page.once("dialog", (d) => d.accept());
+  await page.click("#skip");
+  await expect(column.locator("details")).not.toHaveAttribute("open", "");
+  await column.locator("summary").click();
+  await expect(column.getByText("根拠と限界")).toBeVisible();
+  await page.reload();
+  await expect(column.locator("summary")).toBeVisible();
+  await expect(column.getByText("根拠と限界")).toBeHidden();
+});

@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U12.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U12.insight",
+  "contentHash": "ff48063d50b5389eeb4d43cc757d69078bf7bd401f1f93d1db716d5a150a456a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyCulture",
+      "locator": "Council of Europe, Plurilingualism and pluriculturalism、冒頭第2・第3段落、表示131〜132行",
+      "check": "欧州評議会の Plurilingualism and pluriculturalism 冒頭で各言語・経験の関連と部分的な能力への評価を確認。二人の協働や表の効果の測定はその資料に帰していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初案の英語には水曜以外の六日の清掃時刻がなく、聞き手の表を復元できなかった。",
+      "resolution": "水曜以外は朝と明記し水曜の夕方を伝える二文になり、七日すべてを白紙の表に再現できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 18,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "掲示から空欄表、英語、聞き手の表へ移すたびに、全日共通の情報と水曜の例外を別に照合できる。曜日を消して見た目だけでは引き継げない理由を説明し、二人の例は原典の個人の能力観の応用と明示している。"
+}

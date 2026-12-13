@@ -1,0 +1,35 @@
+{
+  "id": "insight-L02-U01.insight",
+  "schemaVersion": 1,
+  "entityId": "L02-U01.insight",
+  "contentHash": "2a84cf17700702092436501abbb81846c2831af831c567a6274fb385ca1c5682",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyPast",
+      "locator": "Rules vs. Analogy in English Past Tenses、§§3.2–3.4 と §3.5.1、特に表示行741〜757、800〜813、855〜878",
+      "check": "Albright・Hayes の §§3.2–3.4 と §3.5.1 を照合。米国英語母語話者、事前評定20人と別群24人、七段階、r=.006、残差の尺度調整と補正前後の近い結果を確認。極端な刺激は対象語と別の比較用。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "仮の六点・三点や相関係数を実測の因果効果と読むおそれ。",
+      "resolution": "仮の値を明記し、相関を直線的な関係に限り、対象語の選別による範囲の制約も示す。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "交絡の予測を架空の二語から導き、別群の評定でほぼゼロの相関を確認し、直線補正の前後を比較する。刺激範囲の制限と語尾との相性が反例として働く。比較単位は語と明確で、群内の個人差や非線形の検討まで広げていない。"
+}

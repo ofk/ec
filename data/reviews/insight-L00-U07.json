@@ -1,0 +1,41 @@
+{
+  "id": "insight-L00-U07",
+  "schemaVersion": 1,
+  "entityId": "L00-U07",
+  "contentHash": "c50e3913b1b78cf6e5d135883913340ac34aa611e3dac7ada79e0afaf4b2f9c1",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 書くことア、語順への気付き",
+      "check": "旧審査 contexts-L00-U07 の照合記録「変更のない箇所は旧審査 hear-L00-U07 から継承。旧版の記録「前版 codex-daily の照合を継承。英語と日本語の語順を比較し、聞き慣れた型の英文を写して一箇所を置き換える。付録の言語材料と書く活動に関する記述に対応。」」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L00-U07 の照合記録「NGSL 1.2 公式の基本統計と補足語の案内、保存した原CSVの全二千八百九見出しを照合。Monday から Sunday は小文字でも順位表にない。補足語を含むNGSL全体との混同を避け、順位付き原CSVの対象外とした。 変更のない箇所は旧審査 hear-L00-U07 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。help 133、call 105、they 13、can 38、which 39、there 40、know 41、more 42、get 43、who 44。順位は個別の語義の頻度を表さない。」」"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns。取得した本文表示の行 7〜113 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Clause structure で主語を名詞句として扱い、主語が複数語になる例と他動詞の目的語の表を確認。help は目的語の有無の両方を許す一覧にある。指定行の指紋も再現。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "曜日をNGSL全体の見出し外と読める説明があった。",
+      "resolution": "公式の補足語の案内に照らし、順位付き原CSVに未収録と限定した選定理由を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。We call Jo と They call Jo で相手を固定して曜日と担当を変更。On Mondays は反復、on Wednesday or Thursday は選択肢、on Saturday and Sunday は両日と、前置詞と接続語の範囲も明確。",
+  "translation": "旧審査の記録。月曜と火曜の電話の発信者、毎週の手伝いの相手、集まる木曜と連絡する水曜を訳し分けた。金曜に仕事がある人の提案と土日とも会う例の違いを確認した。",
+  "scope": "追加時の差分審査（前回 verified-L00-U07 の不変部分を継承）。主語のまとまりを名前や位置で決めない旧作に対し、申し出から支援先をどこまで補えるかという別の問い。既存の We help Ken. を使うため同じ語順の学習に戻れ、旧審査の主語の検査と音声は変わらない。 前回の所見　二人の名前をまとめて They に替え、電話の担当と相手を分ける練習は原典の名詞句と他動詞の型に合う。曜日を加えた発話でも help の後に必ず人を補う条件は設けず、旧審査の範囲を保つ。 本文・配点等の継承元は scope-L00-U07。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説付録3の曜日の使用と付録4の語順に沿う書き写しを確認。連絡先の動詞だけを替える練習と曜日を指定する応答に対応する。NGSL公式の補足語の説明と保存CSV全件から、七曜日に統計表の順位がないことを再確認した。旧証跡で修正済みの選定理由が残り、書誌の状態変更に伴う採点変更は要らない。 旧審査 contexts-L00-U07 の判断と指摘を継承。旧 hear 版の担当と相手を特定する目標を保ち、連絡日と手伝う日に広げた。三場面の導入語注と九解答で全七曜日を確認。人名と同じく曜日も文中で大文字から始めることが用法にある。",
+  "audio": "旧審査の記録。追加七語と三例の米語TTS原稿を照合。Saturday が三音節で他の六語は二音節。いずれも第一音節に主強勢。Wednesday の /wɛnz/ と Thursday の /θɝz/ も整合。実聴なし。",
+  "assessment": "旧審査の記録。誰が誰に連絡するかを保ったまま、新作では曜日の組合せを変えられる。読みと聞き取りでは行為者と相手の根拠、作文では大文字と語順、発話では訂正への応答を引き続き評価する。"
+}
