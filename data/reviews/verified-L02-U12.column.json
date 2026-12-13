@@ -1,0 +1,29 @@
+{
+  "id": "verified-L02-U12.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U12.column",
+  "contentHash": "b22298bf90c215fac9c76d095ab1bf58456fbae8d08bc40d3f829f9fe990c0c4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyCulture",
+      "locator": "冒頭、二つの文化観の対比。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "欧州評議会本文は複数の文化が静的に並ぶ見方と、経験や知識を社会的な状況に応じて用いる見方を対照する。特定地域の勤務時刻を測った統計ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "個人の始業時刻を地域差に広げず、職種や時刻表という別の要因も検討する。概念を説明する資料と教材の仮想事例を区別しており、旧配点を引き継ぐ。 本文・配点等の継承元は scope-L02-U12.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。二人の通勤や始業の例から地域差を推定する問題を取り上げ、職種や時刻表による別説明も残る。旧資料の文化の捉え方と架空の時刻を区別した本文は同じで、見出し数の再集計も採点に影響しない。 旧審査 contexts-L02-U12.column の判断と指摘を継承。本人とジョーの通勤中の習慣を比べた後、二人の事実を地域差に広げる危険を考えられる。職種など複数の要因、公共の時刻表で習慣が似る可能性も扱う。旧版の欧州評議会の資料照合を引き継ぎ、始業時刻の実測とは区別する。"
+}

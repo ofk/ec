@@ -132,6 +132,28 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/dailyChoice.json":
+    "8b84e7d16be9c5d2d8695b484e918ff14c21619aab435930d41ed231e26f58d9",
+  "data/sources/dailyCount.json":
+    "99e2bb8fd219316472f654323bd8d3bf4a1c715d28871c7cbb12bfd83565dc14",
+  "data/sources/dailyCulture.json":
+    "85ec3ba4cc1b111f9821bd55dc838c1549a8227e77200f4b9fcb018fd5ccba38",
+  "data/sources/dailyFuture.json":
+    "145e545521c64c983ef7e85ba547b9a43458116d142043a64a581c40dce08b29",
+  "data/sources/dailyLink.json": "5f26e6e26e1e8f8ea9d4b681d6b6f4a52be7bcbbf8ee7b8a0eebdbbb382d8dda",
+  "data/sources/dailyModal.json":
+    "209656898946d7c83a2380e9febb318492172858702263e09f57775764714ae1",
+  "data/sources/dailyPast.json": "f608ea1f1de6b3c46947327a1fdf06e1e7a5f8caf9d24b5fa1c26faf8464f4dc",
+  "data/sources/dailyPossess.json":
+    "77acbc0809309e56e4ebc873fc252c1ef2d45f96d399e08247a6d303c5bb7532",
+  "data/sources/dailyRequest.json":
+    "6193f14c39283c1fe9ea81f2ac29a6d3416b89025156087757384201d90cbed2",
+  "data/sources/dailyState.json":
+    "2e9fde6881eaaadb017a83f4916aa9b12752315c92beb805218d8b7377860d80",
+  "data/sources/dailyAdverb.json":
+    "bbce27adb2223dd0e363e9852c6914b645a972a7a16383779f3c2f37ef6bbbd3",
+  "data/sources/dailyCompare.json":
+    "2321caa0160c90382e82b81fe15f59c090744381c0bfcee85110a06c5fc5a8c3",
   "data/sources/basicTime.json": "0fd0f0c34a8df8339408a67c84a42d3a1254abd09215d8725854d6a3592090de",
   "data/sources/basicVerb.json": "336c1e9fe931874b6ec277858f17bb965b0e84516bac97d58c1e5a5dfaca739b",
   "data/sources/basicWish.json": "bee5dbd06f00f6b8a66f4e232da099200cb2d0a8646c91ff8c65c640be52cabc",

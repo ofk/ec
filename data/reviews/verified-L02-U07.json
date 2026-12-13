@@ -1,0 +1,46 @@
+{
+  "id": "verified-L02-U07",
+  "schemaVersion": 1,
+  "entityId": "L02-U07",
+  "contentHash": "fb22be36a55e75d43242f213bc461f605b11627e535e649aa792e80b4650ed5c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L02-U07 の照合記録「NGSL 1.2 原CSVの Lemma と SFI Rank を二十八語すべて照合。raise 486、economic 493、charge 498、organization 512、happy 513。charged は charge の語形に含まれる。 変更のない箇所は旧審査 hear-L02-U07 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。fast 631、small 186、than 69。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "旧審査 contexts-L02-U07 の照合記録「変更のない箇所は旧審査 hear-L02-U07 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。be 動詞に形容詞を続ける文が土台で、比較の基準を加える前の構造に対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "旧審査 contexts-L02-U07 の照合記録「変更のない箇所は旧審査 hear-L02-U07 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。形容詞や副詞による比較表現に対し、箱の比較の読み分けと移動手段の速さを言い換える練習が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "dailyCompare",
+      "locator": "Grammar explanation の比較級形成から不規則形まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Grammar explanation の一音節で基本となる語尾と、Than の比較の基準を照合。本文表示24〜62行を行番号を除いて空行込みで LF 連結し、旧指紋に一致した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "再訪で his sister を姉と訳していたが、英文だけでは妹もあり得た。",
+      "resolution": "his older sister を含む再訪の英文に更新され、和訳の年齢関係と一致した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。charge に請求先と金額を順に続け、金額の差を a smaller amount で表している。a smaller piece of land は数える単位が piece。regard ... as more important than ... は比較される対象が明瞭。",
+  "translation": "旧審査の記録。写真に写る男の子と家の裏の庭で behind が説明する対象を区別した。claim を改善の事実と混同しない訳と説明がある。his older sister と「彼の姉」の対応を再確認した。",
+  "scope": "荷物の大小と到着の速さを別々に比べる課題は、一音節の形容詞の比較級を作り than で基準を示す原典と合う。動詞を修飾する fast の用法全体までこの形容詞資料で裏付けたとはしない。 本文・配点等の継承元は scope-L02-U07。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文PDF161頁の be と形容詞に、中学校本文149頁の比較表現を加える順序を確認。箱の大小と出発時刻をそろえた速さの比較で基準と向きが問われる。保存CSVで than 69位、small 186位、fast 631位。両指紋の照合でも、姉と明示した修正版や配点が維持されていた。 旧審査 contexts-L02-U07 の判断と指摘を継承。旧 hear 版からの差分で十一場面の語注と三十三解答を照合。箱の大きさを比べる small の形を金額・土地に転用し、品質や関係を述べる別の形容詞にも広げた。",
+  "audio": "旧審査の記録。追加二十八語と十一例の米語TTS原稿を確認。economic は四音節の第三、organization は五音節の第四、relationship は四音節の第二に主強勢。outside は第二強勢記号と主強勢記号の位置を区別できる。実聴なし。",
+  "assessment": "旧審査の記録。出発時刻をそろえて速さと箱の大きさを比較し、比較の向きと表現の根拠を採点する。追加した価格や土地は練習の場面であり、固定アンカーと配点は変わらない。"
+}

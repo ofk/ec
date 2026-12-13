@@ -1,0 +1,29 @@
+{
+  "id": "verified-L02-U04.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U04.column",
+  "contentHash": "aedf108f457db76d25e2baf3a00545af8967cafb92c6912b48b92c1f01d5ce6e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyModal",
+      "locator": "Prohibition から No obligation まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "公的な掲示における must not の禁止、don’t have to の義務なし、希望なら行ってもよい状況の例を確認。常に許可を含意するという主張にしていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "待つ義務を否定する場合と待たない義務を課す場合を正しく分け、許可が推測できることを独自の分析とする。推量への拡張もない。 本文・配点等の継承元は scope-L02-U04.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。待たない義務と待つ義務がない場合の区別は旧証跡どおり。許可を推測する会話上の期待と論理的な帰結を切り分け、推量の must も範囲外のままで、更新は得点に影響しない。 旧審査 contexts-L02-U04.column の判断と指摘を継承。試験の合格義務のような具体例から、待つ義務を否定する場合と待たない義務を課す場合の区別に進める。従来の資料で確認された禁止と義務なしの対比を保ち、許可を推測する会話上の期待を別扱いにした。推量の must を対象外としている。"
+}

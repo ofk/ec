@@ -1,0 +1,29 @@
+{
+  "id": "verified-L02-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U01.column",
+  "contentHash": "6c9cf76d8c16c8666cf7035e956d3bc41f0981e2a16bcad304f867659e52199f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyPast",
+      "locator": "§4.1.1 第1・2段落（実験間の差）。併せて Abstract を照合。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "要旨と§4.1.1を照合。81.5％は両実験を合算した規則形の産出割合。不規則形は第1実験8.7％、第2実験18.5％。第2実験の交互評定が手掛かりになった可能性を著者が論じる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "語幹の音に応じた予測の違いと、課題の順が産出に与える影響を分けた論証を維持できる。比較対象が特定のモデルであるとの限定も妥当。 本文・配点等の継承元は scope-L02-U01.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。visited と grew から規則の信頼度と似た語による予測を比べる展開は同じ。旧証跡の実験の産出率を教材の正答率や見出し順位と混同しておらず、元の得点を維持する。 旧審査 contexts-L02-U01.column の判断と指摘を継承。既出の visited と saw に stayed と grew が加わり、語尾による処理と既知の変化を手掛かりにする処理を考えられる。類似度と規則の信頼度の予測差、産出と評定の違い、交互評定の影響を分けた。旧版の資料照合を継承し、81.5%を学習者の正答率に転用していないと確認。"
+}

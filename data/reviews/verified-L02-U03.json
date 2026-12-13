@@ -1,0 +1,40 @@
+{
+  "id": "verified-L02-U03",
+  "schemaVersion": 1,
+  "entityId": "L02-U03",
+  "contentHash": "4dc62d4fde11c586d3e1f1b07603ad6d75bab60849841afa1e6dd1f00e72bd11",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "旧審査 contexts-L02-U03 の照合記録「NGSL 1.2 原CSVの見出し順位を追加25語すべて照合。among 376、win 377、political 394、require 402。個々の意味別の順位ではない。 変更のない箇所は旧審査 hear-L02-U03 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。know 41、wait 403、station 709。語義別順位を示す資料ではない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 英語 2（1）エ・（2）",
+      "check": "旧審査 contexts-L02-U03 の照合記録「変更のない箇所は旧審査 hear-L02-U03 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。身近な事柄の情報を整理して伝える目標に対し、待ち合わせの相手と場所を伝える。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 2（1）エ",
+      "check": "旧審査 contexts-L02-U03 の照合記録「変更のない箇所は旧審査 hear-L02-U03 から継承。旧版の記録「前版（codex-advanced）での出典照合を継承。動詞の時制及び相の現在進行形と、駅で誰を待つか記す筆記が対応。 今回は出典の変更なく、聴解追加による主張の拡張なし。」」"
+    },
+    {
+      "sourceRef": "dailyState",
+      "locator": "Grammar explanation の冒頭から think の対比まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Stative verbs の解説で know の通常の単純形と、文脈により状態・活動を切り替える語の例を確認。think の比較段落まで旧指紋を再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。We’re winning と won の進行・結果が自然。studying や creating の行動を、必要性をいう requires、仕事内容を述べる involves の単純形と比較できる。",
+  "translation": "旧審査の記録。at the moment を「今のところ」、in the final moments of play を「試合終了間際」とした。道案内は川に沿う動きと橋を渡る動きを分け、reach 後の場所を到着点とする。",
+  "scope": "駅を知る状態と待機の途中を区別する例が旧版同様に妥当。常にどちらか一形を取るという強い規則にしていない。 本文・配点等の継承元は scope-L02-U03。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校の場所を話す活動と中学校の現在進行形を照合。原CSVにある know 41位、wait 403位を使い、駅で待つ相手や場所を伝える設問なので前回の適用範囲を保てる。 旧審査 contexts-L02-U03 の判断と指摘を継承。既習の現在と過去に進行中の動作を加える。試合が続く例と音の制作は時点を指定でき、方針や仕事内容は通常の状態として表せる。",
+  "audio": "旧審査の記録。米語IPAを導入例と照合。political は4音節中の第2、create は2音節中の第2に主強勢。We’re と I’m の主語に対応する進行形を原稿で確認。実聴なし。",
+  "assessment": "旧審査の記録。9場面27問の想起・再訪・転移で場面と表現を替えた。4技能試験は駅で待つ人と場所を知る人を区別し、追加25語を既習の用法で選択できる。"
+}

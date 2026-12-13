@@ -1,0 +1,29 @@
+{
+  "id": "verified-L02-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L02-U08.column",
+  "contentHash": "7f6fe8b692d980b69cacf2bc8df85007510e08fb9bd184e87aeb1704f6cfba4a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "頻度副詞一覧から a lot の位置まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "一語の頻度表現の基本位置と、頻度を示す a lot の節末用法を照合。表示7〜31行の指紋を再現し、さらに別の時の表現を続ける例からも絶対的な語順としない点を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 21,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "often と a lot で意味が近くても基本の位置が異なる点を原典で確認。助動詞を含む整理と長さの仮説は教材の分析で、語数を原因と決めていない。旧審査の抜粋指紋に関する留保は今回の一致で解消した。 本文・配点等の継承元は scope-L02-U08.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。often の位置を一般動詞・be・助動詞で比べ、a lot の位置との差を語数だけでは説明できないとする。今回の学校資料の前置詞の項も頻度表も、この機序の根拠を変更しない。dailyAdverb の旧照合と抜粋指紋未再現の留保を残し、90点を維持する。 旧審査 contexts-L02-U08.column の判断と指摘を継承。追加の often rests から often meet と同じ語順を予測でき、be や助動詞を含む例で動きの有無だけでは足りないと分かる。a lot の節末配置と比べても、長さ・語数・種類の影響は切り分けられないという留保がある。旧 lexical 版と本文・前提は同一で、資料照合と採点根拠を継承した。旧記録の書誌抜粋指紋の再現未確認も残る。"
+}

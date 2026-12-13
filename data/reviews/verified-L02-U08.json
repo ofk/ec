@@ -1,0 +1,51 @@
+{
+  "id": "verified-L02-U08",
+  "schemaVersion": 1,
+  "entityId": "L02-U08",
+  "contentHash": "8e8368d4b6f2476fa959505aa168da45dd274fb22e96e4419e21b2d0d9ea5582",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma、SFI Rank",
+      "check": "旧審査 contexts-L02-U08 の照合記録「NGSL 1.2 原CSVで二十六語の Lemma と SFI Rank を照合。couple 514、accord 522、rest 528、kill 533、field 540。熟語自体の出現順位とは区別している。 変更のない箇所は旧審査 lexical-L02-U08 から継承。旧版の記録「固定CSVのファイル指紋を照合し、meet 135、often 288、near 427 を確認。新しい練習の既習語をこの章の新出語として加算していない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "第2章第10節 外国語 第2 英語 2（1）エ・（2）ア、イ",
+      "check": "旧審査 contexts-L02-U08 の照合記録「変更のない箇所は旧審査 lexical-L02-U08 から継承。旧版の記録「本文で意味のある場面による反復と、身近な情報を整理してやり取りする活動を確認。地図を示す連絡課題は、習慣と翌日の集合を分けて伝え、相手の聞き返しに答える。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 外国語 第2 英語 2（1）エ 文法事項 d 前置詞",
+      "check": "旧審査 contexts-L02-U08 の照合記録「変更のない箇所は旧審査 lexical-L02-U08 から継承。旧版の記録「本文に前置詞があることを確認。今回の near the station と at eight で集合場所と時刻を区別。特定の前置詞ごとの公式指定までは読み取らない。」」"
+    },
+    {
+      "sourceRef": "dailyAdverb",
+      "locator": "頻度副詞一覧から a lot の位置まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "How often の一覧と本動詞の前、be の後の基本位置、every で日を示す記述を確認。本文7〜31行の行番号を除き、空行と本文内リンク表示を残した LF 連結で旧指紋を再現。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "a couple から夫婦であることまでは分からなかった。",
+      "resolution": "再訪と転移でカップルと訳し、見出しの語義も修正した版を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "have an hour to kill の和訳では、時間をつぶせる能力の話にも読めた。",
+      "resolution": "次の予定まで一時間空いている意味に改め、列車や昼食を待つ場面とのつながりを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。The couple often rests by the road. で一組を単数扱いし、頻度と場所を示している。of his own accord は人称に応じて所有の形を変え、an hour to kill と kill time は共に予定の合間を過ごす用法。",
+  "translation": "旧審査の記録。by the road は道のそば、on the road は道中を含む。カップルの婚姻関係を断定しない訳と、一時間の空きがあるという状況を伝える訳を再確認。likely と certainly の確信の違いも伝わる。",
+  "scope": "駅での待ち合わせを普段の頻度と今日の時刻に分ける課題を原典と照合。meet の前と am の後に often を置く説明に合う。駅の近くと駅を区別する前置詞の意味は頻度資料からは判断しない。 本文・配点等の継承元は scope-L02-U08。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の身近な事柄をやり取りする課題、中学校本文PDF149頁の前置詞を再確認。地図を見て普段の集合と変更後の場所や時刻を伝える設計に対応する。保存原表で meet 135位、often 288位、near 427位。旧承認時の待ち時間の訳や追質問に変更がなく、個別の前置詞を公式指定扱いしていない。 旧審査 contexts-L02-U08 の判断と指摘を継承。旧 lexical 版の場所・時刻・頻度から、いつも休む場所、毎週金曜日の提供、列車を待つ間の習慣へ展開。十場面の語注と三十解答を照合。of ... own accord はまとまりに限定した語義。",
+  "audio": "旧審査の記録。二十六語と十例の米語TTS原稿を確認。opportunity は五音節で第三強勢、education は四音節で第三強勢。名詞 project は第一強勢で、accord は第二強勢。実聴なし。",
+  "assessment": "旧審査の記録。普段と変更後の時刻、駅の近くという場所を保つアンカーに、時刻の訂正と追質問がある。追加した時間表現をすべて出題する想定はなく、五時から九時までという試験条件を維持。"
+}
