@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U01",
+  "rightsRef": "author",
+  "title": "診断・英語の全体像・短い挨拶",
+  "prerequisites": [],
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "greet-reading",
+      "canDo": "英文の挨拶とその宛先を読み分ける",
+      "criterion": "発話者と相手を取り違えず、会話開始の意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "greet-listening",
+      "canDo": "文字を見ず挨拶の種類と呼ばれた相手を聞き取る",
+      "criterion": "一音節と二音節の違いを使い、語と宛先を答える"
+    },
+    {
+      "skill": "writing",
+      "id": "greet-writing",
+      "canDo": "相手に合わせた挨拶と宛名を書く",
+      "criterion": "挨拶を選び、コンマの後に相手の名前を置く"
+    },
+    {
+      "skill": "speaking",
+      "id": "greet-speaking",
+      "canDo": "相手の挨拶に、正しい呼び名を添えて応じる",
+      "criterion": "挨拶と宛先の両方を音声で相手に伝える"
+    }
+  ],
+  "senseRefs": [
+    "hello.arrival",
+    "hi.arrival"
+  ],
+  "constructionRefs": [
+    "address.after"
+  ],
+  "phonologyRefs": [
+    "greeting.beats"
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-004",
+      "objectiveRef": "greet-speaking",
+      "teachingRef": "greet-explain",
+      "practiceRef": "greet-reply",
+      "rationale": "呼びかけを受けて相手に挨拶を返す口頭対話。感謝・指示は別項目。"
+    }
+  ],
+  "exam": {
+    "id": "test-greet",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 18,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "greet-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Rio が書いた Hello, Pat! の目的と宛先を日本語で説明してください。",
+        "instructions": "挨拶と人名だけの初見メッセージ。差出人と宛先を入れ替える。",
+        "rubric": "目的2点、宛先3点。意味が等しい日本語を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "greet-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "人物候補を Kim と Leo と口頭で提示し、二音節の挨拶で後者を呼んで聞かせる。学習者には語と宛先を尋ねる。文字は見せない。",
+        "instructions": "台本を表示せず、明瞭な音声で二種を混ぜる。人名は候補の音を先に示す。",
+        "rubric": "語の聞き分け2点、相手の識別3点。名前は音でよい。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "greet-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "気心の知れた同僚 Mel に短くくだけた挨拶を、名前を添えて一行で書いてください。",
+        "instructions": "短いチャット。宛先と親しさを変え、両方の語を扱う。",
+        "rubric": "挨拶語の選択と綴り2点、宛先2点、区切り1点。末尾の記号は自由。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "greet-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "あなたは Alex。試験官は Jo と名乗り挨拶する。名前を添えて音声で返し、別の人 Lee が来たと告げられたらその人にも挨拶する。",
+        "instructions": "試験官が相手役を務め、呼びかけの後に相手を交代する追質問をする。声を聞いて判定。",
+        "rubric": "聞き取れる挨拶2点、相手の呼称2点、交代への応答1点。通じる発音差を許容。"
+      }
+    ]
+  }
+}

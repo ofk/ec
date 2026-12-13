@@ -30,3 +30,7 @@ mise run setup 成功（macOS arm64、Astro 7.5.1、Playwright Chromium 1259）�
 aed8a24 の後に ADR-0003。原 CSV の SHA-256 は 2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44。重複0、2,809 lemma の配置案あり。現行の小学校63・中学校79の基準項目は独自分解、全件 L04 以前に仮配置。語数・語義・領域の同一視は禁止。10段階50目標と120章の前提を検査。mise run gate は11件成功。mise run report は284エラーで終了1。CEFR の直接取得は403、公開閲覧で Conversation の行を照合。原資料の版・位置は data/sources を参照。英検や学校の外部本文は未収録。
 
 全課程の語義・構文・前提の個別確定、各評価、学校項目の実質的照合は未完。章ごとの凍結入力を作り、初章のみで検証する。量産不可。
+
+## Phase 3 初章の入力仕様
+
+739628b に続いて ADR-0004。L00-U01 のみ2語義・1構文・1音声目標と4技能の設問仕様を固定。mise run validate:preview はエラー0。Karpicke・Roediger (2008) の実験条件と Fig. 2 の記述、Wiktionary の英語発音・第一語義を照合し参照のみで記録。音声は生成後に検証する。

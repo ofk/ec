@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "formant",
+  "origin": "original",
+  "transformation": "original",
+  "license": "LicenseRef-Project-Local-TTS",
+  "attribution": "独自原稿を Norbert Landsteiner の meSpeak 2.0.2 (en-us) で合成",
+  "allowedTargets": [
+    "personal"
+  ],
+  "allowGitCloud": true,
+  "allowAIInput": false,
+  "allowRedistribution": false,
+  "verification": "verified",
+  "basis": "https://www.masswerk.at/mespeak/ の GPLv3 と rawdata 出力、GPLv3 §2 を参照。独自テキストを合成した波形のみ。エンジン・辞書・声の設定・第三者の録音を出力しない。公開権限は付さない。",
+  "dependencies": [
+    "author"
+  ]
+}

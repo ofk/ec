@@ -38,6 +38,9 @@ importers:
       jsonc-parser:
         specifier: 3.3.1
         version: 3.3.1
+      mespeak:
+        specifier: 2.0.2
+        version: 2.0.2
       oxfmt:
         specifier: 0.82.0
         version: 0.82.0(@astrojs/compiler-rs@0.5.3)
@@ -1471,6 +1474,9 @@ packages:
 
   mdn-data@2.27.1:
     resolution: {integrity: sha512-9Yubnt3e8A0OKwxYSXyhLymGW4sCufcLG6VdiDdUGVkPhpqLxlvP5vl1983gQjJl3tqbrM731mjaZaP68AgosQ==}
+
+  mespeak@2.0.2:
+    resolution: {integrity: sha512-vrSqilK/IXXpgPqyFQjuJLqwO6TYgVXd84hGj76F1jQ/DEBna4wjSntyTz/zlaH/6oJm8cRj50AkpKcLzQiuxQ==}
 
   micromark-util-character@2.1.1:
     resolution: {integrity: sha512-wv8tdUTJ3thSFFFJKtpYKOYiGP2+v96Hvk4Tu8KpCAsTMs6yi+nVmGh1syvSCsaxz45J6Jbw+9DD6g97+NV67Q==}
@@ -3374,6 +3380,8 @@ snapshots:
   mdn-data@2.0.28: {}
 
   mdn-data@2.27.1: {}
+
+  mespeak@2.0.2: {}
 
   micromark-util-character@2.1.1:
     dependencies:
