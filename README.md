@@ -72,7 +72,7 @@ L05以降は「振り返り」の「つまずいたら」から、最初の問�
 
 ## 点検者専用のファイル
 
-`mise run build` が作る `generated/audit-personal/index.html`（学校版は `generated/audit-school/index.html`） をローカルで開きます。別紙試験の台本を含むため、学習者に渡さないでください。範囲と種類で絞り込み、音声は最後まで聴いて原稿・発音と照らし合わせ、教材はリンク先の正本と原典を確認します。記号と所見、判定を入れて1件ずつ記録します。終了前に点検票を手元に書き出し、次回は同じ版のファイルを読み込みます。旧版の記録には変更前の教材を使います。点検票は手元で管理し、審査への転記は手動で行います。
+`mise run build` が作る `generated/audit-personal/index.html`（学校版は `generated/audit-school/index.html`）をローカルで開きます。別紙試験の台本を含むため、学習者に渡さないでください。範囲と種類で絞り込み、音声は最後まで聴いて原稿・発音と照らし合わせ、教材はリンク先の正本と原典を確認します。記号と所見、判定を入れて1件ずつ記録します。終了前に点検票を手元に書き出し、次回は同じ版のファイルを読み込みます。旧版の記録には変更前の教材を使います。点検票は手元で管理し、審査への転記は手動で行います。
 
 ## 検証と正本
 
@@ -82,7 +82,7 @@ L05以降は「振り返り」の「つまずいたら」から、最初の問�
 - `mise run verify:audio` では正本の全語彙・例文・復習・別紙聴解を再合成し、登録したSHA-256と保存した波形に照合します。単独で再生成する例は `mise exec -- node tools/synthesize.mjs data/lessons/L07-U10.json` です。出力先は `generated/audio/` で、正本と保存音声は上書きしません。発音の自然さや聞き取りやすさは別途試聴が必要です。
 - `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → verify:audio → build → test:e2e の順で、失敗時に停止します。
 - `mise run report` は完全版を検査し、不足があれば非ゼロで終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
-- `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文、`data/spiral/` が章をまたぐ復習、`data/spiral-reviews/` がその独立審査です。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。
+- `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文、`data/spiral/` が章をまたぐ復習、`data/spiral-reviews/` がその独立審査です。`data/school-reviews/` には学校基準の項目ごとに、扱う内容と直接評価できない範囲を記録しています。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。
 - [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) は Browne, Culligan & Phillips 作成、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) です。配布 CSV をそのまま保持し、派生した見出し語の章割当表にも同じ条件を適用します。語義・CEFR との対応は教材側の判断です。
 
 ## 利用者に提供するもの

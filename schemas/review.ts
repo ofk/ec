@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { id, digest, text } from "./model.ts";
+import { id, digest, text, unitId } from "./model.ts";
 export function independentReviewer({ author, reviewer }: { author: string; reviewer: string }) {
   const authors = new Set(author.split("/").map((name) => name.trim().toLowerCase()));
   return reviewer.split("/").every((name) => !authors.has(name.trim().toLowerCase()));
@@ -45,3 +45,16 @@ export const reviewRecord = z
   ])
   .refine(independentReviewer, "著者と評価者を分離");
 export type Review = z.infer<typeof reviewRecord>;
+export const schoolReview = z.strictObject({
+  id: unitId,
+  schemaVersion: z.literal(1),
+  baselineHash: digest,
+  contentHash: digest,
+  reviewRef: id,
+  reviewer: text,
+  reviewedAt: z.iso.date(),
+  method: z.enum(["independent-ai", "independent-human"]),
+  status: z.enum(["accepted", "revision"]),
+  items: z.array(z.strictObject({ itemRef: id, assessment: text })).min(1),
+});
+export type SchoolReview = z.infer<typeof schoolReview>;

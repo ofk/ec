@@ -26,7 +26,8 @@ import { inputProfile } from "./vocabulary-planning.ts";
 import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
 import { spiral, spiralReview } from "../schemas/spiral.ts";
 import { checkSpiral } from "./spiral.ts";
-import { reviewRecord } from "../schemas/review.ts";
+import { checkSchoolReviews } from "./school-reviews.ts";
+import { schoolReview, reviewRecord } from "../schemas/review.ts";
 import { reviewTargets, accepted } from "./reviews.ts";
 import { permitted } from "./validate.ts";
 import { z } from "zod";
@@ -96,7 +97,7 @@ for (const dir of ["data", "reference-data", "assets"]) {
     if (entry.isSymbolicLink()) throw Error("入力リンク禁止 " + path);
     if (
       !recognized.has(path) &&
-      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|spiral|spiral-reviews|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
+      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|spiral|spiral-reviews|school-reviews|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
         path,
       ) &&
       !/^assets\/[A-Za-z][A-Za-z0-9._-]*\.wav$/.test(path)
@@ -406,6 +407,13 @@ if (
     baseline.sourceRefs.some((s) => !sources.some((r) => r.id === s)))
 )
   issues.push(issue("CUR-03", "school", "manifest", "学校基準の変更・不足"));
+const reviewIndex = lessons.flatMap((l) => {
+  const p = plans.find((plan) => plan.id === l.id);
+  return p
+    ? reviewTargets(l, p, sources).map((t) => ({ ...t, accepted: accepted(reviews, t) }))
+    : [];
+});
+const mappingReviews = files("data/school-reviews", schoolReview);
 const detail = baseline
   ? coverage(
       plans,
@@ -418,6 +426,16 @@ const detail = baseline
     )
   : undefined;
 if (detail) {
+  const checked = checkSchoolReviews(
+    detail.school,
+    inputs["reference-data/school.json"],
+    mappingReviews,
+    reviewIndex,
+    reviews,
+    !preview,
+  );
+  issues.push(...checked.issues);
+  detail.school = checked.school;
   for (const p of plans)
     for (const m of p.schoolMappings) {
       const row = [...detail.school.primary, ...detail.school.junior].find(
@@ -490,12 +508,6 @@ function output(path: string, value: unknown) {
   mkdirSync(path.slice(0, path.lastIndexOf("/")), { recursive: true });
   writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
 }
-const reviewIndex = lessons.flatMap((l) => {
-  const p = plans.find((plan) => plan.id === l.id);
-  return p
-    ? reviewTargets(l, p, sources).map((t) => ({ ...t, accepted: accepted(reviews, t) }))
-    : [];
-});
 output(reportDir + "reviews/index.json", reviewIndex);
 output(
   reportDir + "reviews/history.json",

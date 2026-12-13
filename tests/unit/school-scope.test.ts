@@ -1,5 +1,7 @@
 import { readFileSync } from "node:fs";
 import { test, expect } from "vitest";
+import { plan } from "../../schemas/model.ts";
+import { prompt } from "../../tools/prompt.ts";
 import { school } from "../../schemas/catalog.ts";
 import { coverage } from "../../tools/coverage.ts";
 import { requiredUnits, validate } from "../../tools/validate.ts";
@@ -24,4 +26,13 @@ test("the school edition requires exactly five full levels without altering the 
     expect(issues.some((i) => i.code === "CUR-02")).toBe(true);
   }
   expect(coverage([], [], baseline).missingFinals).toHaveLength(10);
+});
+test("written punctuation belongs to writing even when common guidance repeats it across skills", () => {
+  const p = plan.parse(JSON.parse(readFileSync("data/curriculum/units/L01-U09.json", "utf8")));
+  for (const mode of ["qualification", "written"] as const) {
+    const text = prompt(p, "1", mode);
+    expect(text).toContain("解答者の句読点は作文でのみ採点する");
+    expect(text).toContain("観察できない動作は採点しない");
+    expect(text).toContain(p.exam.sections.find((s) => s.skill === "writing")!.rubric);
+  }
 });
