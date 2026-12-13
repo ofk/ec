@@ -663,3 +663,17 @@ if (routes.includes("units/L06-U05/index.html")) {
     expect(await answer.innerText()).toMatch(/early\.\n\nWe should discuss/);
   });
 }
+if (routes.includes("units/L07-U01/index.html")) {
+  test("upper course keeps the two parts of the article separate on a phone", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    await page.goto("/units/L07-U01/#L07-U01-processing");
+    const article = page.locator("#L07-U01-processing");
+    const first = article.locator("p").filter({ hasText: "A local paper credited" });
+    const second = article.locator("p").filter({ hasText: "Two volunteers had timed" });
+    await expect(first).toBeVisible();
+    await expect(first).not.toContainText("Two volunteers");
+    await expect(second).toBeVisible();
+    const boxes = await Promise.all([first.boundingBox(), second.boundingBox()]);
+    expect(boxes[1]!.y).toBeGreaterThan(boxes[0]!.y + boxes[0]!.height);
+  });
+}

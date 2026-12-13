@@ -1,0 +1,1838 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U07",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aTherefore",
+    "aConjAd",
+    "bPragmatics",
+    "aLogic",
+    "aSimpson",
+    "ngsl"
+  ],
+  "introduction": "試運転の報告を読んで、新しい装置を増設するか提案します。測定値は下がりましたが、それだけで装置に効果があったと言えるでしょうか。記事の中から、観測したこと、そこから導いた結論、二つをつなぐために必要な前提を一つずつ抜き出しましょう。",
+  "summary": "数字が正しくても、結論を支えるには何が足りませんでしたか。次に記事で therefore を見つけたら、前にある事実と矛盾せず、結論とは合わない状況を考えます。思いついたら、どの記録を取り寄せれば二つの説明を見分けられるかもメモしましょう。",
+  "words": [
+    {
+      "id": "L07-U07.focus.therefore",
+      "lemma": "therefore",
+      "pos": "副詞",
+      "forms": [
+        "therefore"
+      ],
+      "ipa": "/ˈðɛrˌfɔr/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U07-term-therefore",
+        "rightsRef": "formant",
+        "sha256": "086cf5604165dcdb2255e1241f582d9000a78130a57e5567b0d3ed364f944c03",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "したがって、そういうわけで",
+      "register": "論説や報告で、前に述べたことを根拠に結論を導きます。結論の文の冒頭にも、主語の後にも置けます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 525。語義別の順位ではありません。",
+      "pattern": "The new pump used less energy on Tuesday. It also ran for fewer hours. Therefore, we should compare energy use over equal periods before buying another pump.　火曜は新しいポンプのエネルギー消費量が少なくなりました。運転時間も短くなりました。したがって、もう一台買う前に、同じ長さの時間で消費量を比べるべきです。",
+      "exampleRef": "L07-U07.worked"
+    },
+    {
+      "id": "L07-U07.scene.barely",
+      "lemma": "barely",
+      "pos": "副詞",
+      "forms": [
+        "barely"
+      ],
+      "ipa": "/ˈbɛrli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U07-term-barely",
+        "rightsRef": "formant",
+        "sha256": "89611c11913fc2c3597f4647b6504c6abcf896fc3a91fac695ed51c8692aa418",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "かろうじて",
+      "register": "stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "selection": "NGSL 1.2 見出し順位 2626。語義別の順位ではありません。",
+      "pattern": "Why were the interior stairs barely visible?　屋内の階段がほとんど見えなかったのはなぜですか。",
+      "exampleRef": "L07-U07.usage.barely.example"
+    },
+    {
+      "id": "L07-U07.scene.stair",
+      "lemma": "stair",
+      "pos": "名詞",
+      "forms": [
+        "stair",
+        "stairs"
+      ],
+      "ipa": "/stɛr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U07-term-stair",
+        "rightsRef": "formant",
+        "sha256": "c609ba4cd72751ede7ac73163a693d228fd1014c4a4720346337d276163119d7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "階段の一段",
+      "register": "stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "selection": "NGSL 1.2 見出し順位 2630。語義別の順位ではありません。",
+      "pattern": "Why were the interior stairs barely visible?　屋内の階段がほとんど見えなかったのはなぜですか。",
+      "exampleRef": "L07-U07.usage.barely.example"
+    },
+    {
+      "id": "L07-U07.scene.interior",
+      "lemma": "interior",
+      "pos": "形容詞",
+      "forms": [
+        "interior"
+      ],
+      "ipa": "/ɪnˈtɪriɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U07-term-interior",
+        "rightsRef": "formant",
+        "sha256": "6af95c2ebc926d73a2146844d3db3e35ab5342cadc25ac5339fb557af8dbc5a1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "屋内の",
+      "register": "stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "selection": "NGSL 1.2 見出し順位 2636。語義別の順位ではありません。",
+      "pattern": "Why were the interior stairs barely visible?　屋内の階段がほとんど見えなかったのはなぜですか。",
+      "exampleRef": "L07-U07.usage.barely.example"
+    },
+    {
+      "id": "L07-U07.scene.invent",
+      "lemma": "invent",
+      "pos": "動詞",
+      "forms": [
+        "invent",
+        "invented",
+        "inventing"
+      ],
+      "ipa": "/ɪnˈvɛnt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U07-term-invent",
+        "rightsRef": "formant",
+        "sha256": "86970f8db4afdcc1ea250fef7441c04ba553e3b78f89754b4b1b919f3863b76d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "作り出す",
+      "register": "motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "selection": "NGSL 1.2 見出し順位 2627。語義別の順位ではありません。",
+      "pattern": "Did the director invent the romantic motivation for her return?　彼女が戻った動機を恋愛に結びつけたのは監督の創作ですか。",
+      "exampleRef": "L07-U07.usage.invent.example"
+    },
+    {
+      "id": "L07-U07.scene.motivation",
+      "lemma": "motivation",
+      "pos": "名詞",
+      "forms": [
+        "motivation"
+      ],
+      "ipa": "/ˌmoʊtəˈveɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U07-term-motivation",
+        "rightsRef": "formant",
+        "sha256": "149e86b2cb3c0108bf17ce6fcab54f597a02b0a8ad56406f1e4cedb2e803846e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "動機",
+      "register": "motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "selection": "NGSL 1.2 見出し順位 2633。語義別の順位ではありません。",
+      "pattern": "Did the director invent the romantic motivation for her return?　彼女が戻った動機を恋愛に結びつけたのは監督の創作ですか。",
+      "exampleRef": "L07-U07.usage.invent.example"
+    },
+    {
+      "id": "L07-U07.scene.romantic",
+      "lemma": "romantic",
+      "pos": "形容詞",
+      "forms": [
+        "romantic"
+      ],
+      "ipa": "/roʊˈmæntɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U07-term-romantic",
+        "rightsRef": "formant",
+        "sha256": "bc5a8f48d5b414335a3b2e75421ae2fee8a27a23309857784c1e1fd56f244411",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "恋愛に関する",
+      "register": "motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "selection": "NGSL 1.2 見出し順位 2634。語義別の順位ではありません。",
+      "pattern": "Did the director invent the romantic motivation for her return?　彼女が戻った動機を恋愛に結びつけたのは監督の創作ですか。",
+      "exampleRef": "L07-U07.usage.invent.example"
+    },
+    {
+      "id": "L07-U07.scene.tourism",
+      "lemma": "tourism",
+      "pos": "名詞",
+      "forms": [
+        "tourism"
+      ],
+      "ipa": "/ˈtʊrɪzəm/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U07-term-tourism",
+        "rightsRef": "formant",
+        "sha256": "3f1dd554326feb31123bae3b0a610723670fd0c34d8886df69c03ec2280e5f1a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "観光業",
+      "register": "pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "selection": "NGSL 1.2 見出し順位 2628。語義別の順位ではありません。",
+      "pattern": "Are you firmly convinced that tourism has more pros than cons?　観光業には短所より長所が多いと確信していますか。",
+      "exampleRef": "L07-U07.usage.tourism.example"
+    },
+    {
+      "id": "L07-U07.scene.pro",
+      "lemma": "pro",
+      "pos": "名詞",
+      "forms": [
+        "pro",
+        "pros"
+      ],
+      "ipa": "/proʊ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U07-term-pro",
+        "rightsRef": "formant",
+        "sha256": "d34cf6ef52c3aadda12fc5c8d21d00fb2e24cf170bdf702583a087494a60e4c6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "利点",
+      "register": "pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "selection": "NGSL 1.2 見出し順位 2629。語義別の順位ではありません。",
+      "pattern": "Are you firmly convinced that tourism has more pros than cons?　観光業には短所より長所が多いと確信していますか。",
+      "exampleRef": "L07-U07.usage.tourism.example"
+    },
+    {
+      "id": "L07-U07.scene.firmly",
+      "lemma": "firmly",
+      "pos": "副詞",
+      "forms": [
+        "firmly"
+      ],
+      "ipa": "/ˈfɝmli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U07-term-firmly",
+        "rightsRef": "formant",
+        "sha256": "18dc0ef1ef01408fb7eef4b885d51734fddd257e6883ee35af6f8c8efeb828e4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "固く",
+      "register": "pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "selection": "NGSL 1.2 見出し順位 2635。語義別の順位ではありません。",
+      "pattern": "Are you firmly convinced that tourism has more pros than cons?　観光業には短所より長所が多いと確信していますか。",
+      "exampleRef": "L07-U07.usage.tourism.example"
+    },
+    {
+      "id": "L07-U07.scene.hesitate",
+      "lemma": "hesitate",
+      "pos": "動詞",
+      "forms": [
+        "hesitate",
+        "hesitated"
+      ],
+      "ipa": "/ˈhɛzəteɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U07-term-hesitate",
+        "rightsRef": "formant",
+        "sha256": "fcff552436fa7340b7bde5a8f3b348e4df9ef7a5701a03fcae4552dbfc5d8b87",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ためらう",
+      "register": "hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2631。語義別の順位ではありません。",
+      "pattern": "Did you hesitate to shine the light because the guide was nowhere to be seen?　案内人の姿が見当たらず明かりを向けるのをためらったのですか。",
+      "exampleRef": "L07-U07.usage.hesitate.example"
+    },
+    {
+      "id": "L07-U07.scene.shine",
+      "lemma": "shine",
+      "pos": "動詞",
+      "forms": [
+        "shine",
+        "shone"
+      ],
+      "ipa": "/ʃaɪn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U07-term-shine",
+        "rightsRef": "formant",
+        "sha256": "48bd5294c51ffcb3fbfd21cb757cffd6a16985553c9111e966f7be99b8496059",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "照らす",
+      "register": "hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2632。語義別の順位ではありません。",
+      "pattern": "Did you hesitate to shine the light because the guide was nowhere to be seen?　案内人の姿が見当たらず明かりを向けるのをためらったのですか。",
+      "exampleRef": "L07-U07.usage.hesitate.example"
+    },
+    {
+      "id": "L07-U07.scene.nowhere",
+      "lemma": "nowhere",
+      "pos": "副詞",
+      "forms": [
+        "nowhere"
+      ],
+      "ipa": "/ˈnoʊwɛr/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U07-term-nowhere",
+        "rightsRef": "formant",
+        "sha256": "9cc887f0870598ec29234691c4ea5a7d8d69421c472bd251ff9cb4d6068dc205",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "どこにも〜ない",
+      "register": "hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2638。語義別の順位ではありません。",
+      "pattern": "Did you hesitate to shine the light because the guide was nowhere to be seen?　案内人の姿が見当たらず明かりを向けるのをためらったのですか。",
+      "exampleRef": "L07-U07.usage.hesitate.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U07.infer",
+      "form": "根拠を述べる一文。Therefore, ＋ 主語と動詞を含む結論の一文。",
+      "meaning": "therefore は前の内容と結論を結び付ける接続副詞です。後ろには出来事についての判断や、取るべき行動を置けます。この語があるだけで、二つの出来事の原因と結果の関係が証明されるわけではありません。",
+      "conditions": "まず、測ったことだけを書き写します。次に、そこから原因や行動を述べるにはどんな条件が要るかを一文で足します。条件の裏付けがないときは、結論を弱めるか、その条件を確かめる提案に替えます。",
+      "contrast": "The room was cold because the heater failed. は故障を寒さの原因と述べます。The room was cold. Therefore, we checked the heater. は寒さが点検の理由だったと述べるだけで、故障したかまでは分かりません。",
+      "exampleRef": "L07-U07.worked"
+    },
+    {
+      "id": "L07-U07.usage.barely",
+      "lexicalRefs": [
+        "L07-U07.scene.barely",
+        "L07-U07.scene.stair",
+        "L07-U07.scene.interior"
+      ],
+      "form": "We could barely see the interior stairs.",
+      "meaning": "屋内の階段はかろうじて見える程度でした。",
+      "conditions": "stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "contrast": "Why were the interior stairs barely visible?　屋内の階段がほとんど見えなかったのはなぜですか。",
+      "exampleRef": "L07-U07.usage.barely.example"
+    },
+    {
+      "id": "L07-U07.usage.invent",
+      "lexicalRefs": [
+        "L07-U07.scene.invent",
+        "L07-U07.scene.motivation",
+        "L07-U07.scene.romantic"
+      ],
+      "form": "The writer invented a romantic motivation for the journey.",
+      "meaning": "作家はその旅に恋愛上の動機を創作しました。",
+      "conditions": "motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "contrast": "Did the director invent the romantic motivation for her return?　彼女が戻った動機を恋愛に結びつけたのは監督の創作ですか。",
+      "exampleRef": "L07-U07.usage.invent.example"
+    },
+    {
+      "id": "L07-U07.usage.tourism",
+      "lexicalRefs": [
+        "L07-U07.scene.tourism",
+        "L07-U07.scene.pro",
+        "L07-U07.scene.firmly"
+      ],
+      "form": "I firmly believe that the pros of tourism outweigh the costs.",
+      "meaning": "私は観光業の利点が費用を上回ると固く信じています。",
+      "conditions": "pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "contrast": "Are you firmly convinced that tourism has more pros than cons?　観光業には短所より長所が多いと確信していますか。",
+      "exampleRef": "L07-U07.usage.tourism.example"
+    },
+    {
+      "id": "L07-U07.usage.hesitate",
+      "lexicalRefs": [
+        "L07-U07.scene.hesitate",
+        "L07-U07.scene.shine",
+        "L07-U07.scene.nowhere"
+      ],
+      "form": "I hesitated to shine the light inside. The owner was nowhere in sight.",
+      "meaning": "中に明かりを向けるのをためらいました。持ち主がどこにも見当たらなかったのです。",
+      "conditions": "hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "contrast": "Did you hesitate to shine the light because the guide was nowhere to be seen?　案内人の姿が見当たらず明かりを向けるのをためらったのですか。",
+      "exampleRef": "L07-U07.usage.hesitate.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U07.sound.logic",
+      "rule": "推論への切り替えが伝わるよう、前の文の終わりでいったん声を収めます。Therefore を一まとまりで発音し、ごく短く間を置いて、結論のうち大切な語を目立たせます。",
+      "contrast": "これは読み分けの練習です。声の区切りは一定ではなく、We should therefore ... のように一息で聞こえる場合もあります。therefore の位置を手掛かりに、どの判断を伝えているか文全体で確かめます。",
+      "exampleRef": "L07-U07.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U07.worked",
+      "en": "The new pump used less energy on Tuesday. It also ran for fewer hours. Therefore, we should compare energy use over equal periods before buying another pump.",
+      "ja": "火曜は新しいポンプのエネルギー消費量が少なくなりました。運転時間も短くなりました。したがって、もう一台買う前に、同じ長さの時間で消費量を比べるべきです。",
+      "analysis": "前の二文では消費量と時間が両方違います。Therefore を区切ってから equal に強勢を置くと、どんな比較を提案するかが伝わります。同じ仕事量かどうかも今後の確認点です。",
+      "audio": {
+        "id": "L07-U07-line-0",
+        "rightsRef": "formant",
+        "sha256": "b186e7cf9a70c138a29801bcea41855cab5fde0741f0892dcd2736e7ba59f52f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.infer"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "pump",
+          "gloss": "ポンプ"
+        },
+        {
+          "surface": "used",
+          "gloss": "使った"
+        },
+        {
+          "surface": "less",
+          "gloss": "より少ない"
+        },
+        {
+          "surface": "energy",
+          "gloss": "エネルギー"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Tuesday",
+          "gloss": "火曜日"
+        },
+        {
+          "surface": "It",
+          "gloss": "そのポンプが"
+        },
+        {
+          "surface": "also",
+          "gloss": "〜も"
+        },
+        {
+          "surface": "ran",
+          "gloss": "運転した"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間、〜について"
+        },
+        {
+          "surface": "fewer",
+          "gloss": "より少ない"
+        },
+        {
+          "surface": "hours",
+          "gloss": "時間"
+        },
+        {
+          "surface": "Therefore",
+          "senseRef": "L07-U07.focus.therefore"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜するべきだ"
+        },
+        {
+          "surface": "compare",
+          "gloss": "比較する"
+        },
+        {
+          "surface": "energy",
+          "gloss": "エネルギー"
+        },
+        {
+          "surface": "use",
+          "gloss": "使用量"
+        },
+        {
+          "surface": "over",
+          "gloss": "〜にわたって"
+        },
+        {
+          "surface": "equal",
+          "gloss": "同じ長さの"
+        },
+        {
+          "surface": "periods",
+          "gloss": "期間"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "buying",
+          "gloss": "買うこと"
+        },
+        {
+          "surface": "another",
+          "gloss": "もう一つの"
+        },
+        {
+          "surface": "pump",
+          "gloss": "ポンプ"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.listening.1",
+      "en": "The two scales disagree. Therefore, we need a third measurement before we report the weight.",
+      "ja": "二台のはかりで値が違います。したがって重さを報告する前に、三回目の測定が必要です。",
+      "analysis": "値の不一致と、それを踏まえて必要と考える行動が分かれています。",
+      "audio": {
+        "id": "L07-U07-line-1",
+        "rightsRef": "formant",
+        "sha256": "c9f0782211e0febbf66c5cfa7a1d378a4e16c298f42bc3d3ba1e744fc1811c81",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.infer"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "scales",
+          "gloss": "はかり"
+        },
+        {
+          "surface": "disagree",
+          "gloss": "値が一致しない"
+        },
+        {
+          "surface": "Therefore",
+          "gloss": "したがって、そういうわけで"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "third",
+          "gloss": "三回目の"
+        },
+        {
+          "surface": "measurement",
+          "gloss": "測定"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "report",
+          "gloss": "報告する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "weight",
+          "gloss": "重さ"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.listening.2",
+      "en": "After we replaced the carpet, fewer people complained about noise. The manager therefore wants the same carpet upstairs. But the music lessons next door ended that week.",
+      "ja": "じゅうたんを交換した後、騒音への苦情を言う人が減りました。そこで支配人は上の階にも同じじゅうたんを敷きたがっています。ところがその週に隣の音楽教室の授業が終わりました。",
+      "analysis": "判断を示す語が主語と動詞の間にあり、別の説明は最後に聞こえます。",
+      "audio": {
+        "id": "L07-U07-line-2",
+        "rightsRef": "formant",
+        "sha256": "df510ec38eefdc053fabe2df65796acbc2339dee47eff4fcb1f20ceab9cd20d4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.infer"
+      ],
+      "tokens": [
+        {
+          "surface": "After",
+          "gloss": "〜した後で"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "replaced",
+          "gloss": "交換した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "carpet",
+          "gloss": "じゅうたん"
+        },
+        {
+          "surface": "fewer",
+          "gloss": "より少ない"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "complained",
+          "gloss": "苦情を言った"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "noise",
+          "gloss": "騒音"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "manager",
+          "gloss": "支配人"
+        },
+        {
+          "surface": "therefore",
+          "gloss": "したがって、そういうわけで"
+        },
+        {
+          "surface": "wants",
+          "gloss": "欲しがっている"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "carpet",
+          "gloss": "じゅうたん"
+        },
+        {
+          "surface": "upstairs",
+          "gloss": "上の階に"
+        },
+        {
+          "surface": "But",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽の"
+        },
+        {
+          "surface": "lessons",
+          "gloss": "授業"
+        },
+        {
+          "surface": "next",
+          "gloss": "door と合わせて隣の"
+        },
+        {
+          "surface": "door",
+          "gloss": "next と合わせて隣の"
+        },
+        {
+          "surface": "ended",
+          "gloss": "終わった"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "week",
+          "gloss": "週"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.listening.3",
+      "en": "We counted cyclists for an hour at each entrance. The west entrance was busier. Therefore, we plan to add bike racks there. We did not count the bikes already parked outside.",
+      "ja": "各入り口で一時間ずつ自転車に乗る人を数えました。西口の方がにぎわっていました。そこでそちらに駐輪用のスタンドを増やす計画です。外に既に止めてあった自転車は数えていません。",
+      "analysis": "通行量が駐輪場所の不足に直結するかを確認するには、今の利用状況も要ります。",
+      "audio": {
+        "id": "L07-U07-line-3",
+        "rightsRef": "formant",
+        "sha256": "cc8460ebcc04941427a92c612533e7b6637cb8f2fe94356b513a404cf16dd728",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.infer"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "counted",
+          "gloss": "数えた"
+        },
+        {
+          "surface": "cyclists",
+          "gloss": "自転車に乗る人々"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間、〜について"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "hour",
+          "gloss": "時間"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "entrance",
+          "gloss": "入り口"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "west",
+          "gloss": "西の"
+        },
+        {
+          "surface": "entrance",
+          "gloss": "入り口"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "busier",
+          "gloss": "よりにぎわっていた"
+        },
+        {
+          "surface": "Therefore",
+          "gloss": "したがって、そういうわけで"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画する"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "add",
+          "gloss": "追加する"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車用の"
+        },
+        {
+          "surface": "racks",
+          "gloss": "スタンド"
+        },
+        {
+          "surface": "there",
+          "gloss": "そこに"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去形の否定を助ける"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定する"
+        },
+        {
+          "surface": "count",
+          "gloss": "数える"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bikes",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "already",
+          "gloss": "既に"
+        },
+        {
+          "surface": "parked",
+          "gloss": "駐車された"
+        },
+        {
+          "surface": "outside",
+          "gloss": "外に"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.listening.4",
+      "en": "The kitchen served more meals after we changed the menu. We therefore expected higher profits. Then the bills arrived. The new ingredients cost twice as much as the old ones.",
+      "ja": "献立を変えた後、厨房が出した食事の数が増えました。そこで私たちは利益が増えると見込んでいました。その後、請求書が届きました。新しい材料には以前の二倍の費用がかかりました。",
+      "analysis": "材料費の上昇は見込みを疑う理由です。収入と全費用をそろえないまま、減益したとは断言できません。",
+      "audio": {
+        "id": "L07-U07-line-4",
+        "rightsRef": "formant",
+        "sha256": "d22f9ac3d25be45aade54920259e0d2b9dea29bddee7e823ba3ffffa4128fbfa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.infer"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "kitchen",
+          "gloss": "厨房"
+        },
+        {
+          "surface": "served",
+          "gloss": "提供した"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "meals",
+          "gloss": "食事"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜した後で"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "menu",
+          "gloss": "献立"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "therefore",
+          "gloss": "したがって、そういうわけで"
+        },
+        {
+          "surface": "expected",
+          "gloss": "予想した"
+        },
+        {
+          "surface": "higher",
+          "gloss": "より高い"
+        },
+        {
+          "surface": "profits",
+          "gloss": "利益"
+        },
+        {
+          "surface": "Then",
+          "gloss": "その後"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bills",
+          "gloss": "請求書"
+        },
+        {
+          "surface": "arrived",
+          "gloss": "届いた"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "ingredients",
+          "gloss": "材料"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用がかかった"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二倍"
+        },
+        {
+          "surface": "as",
+          "gloss": "much の前後で比較を作る"
+        },
+        {
+          "surface": "much",
+          "gloss": "多く"
+        },
+        {
+          "surface": "as",
+          "gloss": "much の前後で比較を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "以前の"
+        },
+        {
+          "surface": "ones",
+          "gloss": "ここでは材料のこと"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.usage.barely.example",
+      "en": "We could barely see the interior stairs.",
+      "ja": "屋内の階段はかろうじて見える程度でした。",
+      "analysis": "stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "audio": {
+        "id": "L07-U07-line-5",
+        "rightsRef": "formant",
+        "sha256": "98614c651b0f8e0b960a7fa44f55b9ecd6bca793959b139a078411ad993c19e1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.usage.barely"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できた"
+        },
+        {
+          "surface": "barely",
+          "senseRef": "L07-U07.scene.barely"
+        },
+        {
+          "surface": "see",
+          "gloss": "目で見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "interior",
+          "senseRef": "L07-U07.scene.interior"
+        },
+        {
+          "surface": "stairs",
+          "senseRef": "L07-U07.scene.stair"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.usage.invent.example",
+      "en": "The writer invented a romantic motivation for the journey.",
+      "ja": "作家はその旅に恋愛上の動機を創作しました。",
+      "analysis": "motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "audio": {
+        "id": "L07-U07-line-6",
+        "rightsRef": "formant",
+        "sha256": "c322ef1f939be9ac3ff41c308134b8b1c3ca8b5d5502ce80293ea2c27e0af5ee",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.usage.invent"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "writer",
+          "gloss": "作家"
+        },
+        {
+          "surface": "invented",
+          "senseRef": "L07-U07.scene.invent"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "romantic",
+          "senseRef": "L07-U07.scene.romantic"
+        },
+        {
+          "surface": "motivation",
+          "senseRef": "L07-U07.scene.motivation"
+        },
+        {
+          "surface": "for",
+          "gloss": "動機を説明する対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "journey",
+          "gloss": "旅"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.usage.tourism.example",
+      "en": "I firmly believe that the pros of tourism outweigh the costs.",
+      "ja": "私は観光業の利点が費用を上回ると固く信じています。",
+      "analysis": "pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "audio": {
+        "id": "L07-U07-line-7",
+        "rightsRef": "formant",
+        "sha256": "afb2f126028f6fe27792efedff5688b880ac0521c1df2106ad14261da79f35ac",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.usage.tourism"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "firmly",
+          "senseRef": "L07-U07.scene.firmly"
+        },
+        {
+          "surface": "believe",
+          "gloss": "信じる"
+        },
+        {
+          "surface": "that",
+          "gloss": "信じる内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "pros",
+          "senseRef": "L07-U07.scene.pro"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "tourism",
+          "senseRef": "L07-U07.scene.tourism"
+        },
+        {
+          "surface": "outweigh",
+          "gloss": "上回る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "costs",
+          "gloss": "費用"
+        }
+      ]
+    },
+    {
+      "id": "L07-U07.usage.hesitate.example",
+      "en": "I hesitated to shine the light inside. The owner was nowhere in sight.",
+      "ja": "中に明かりを向けるのをためらいました。持ち主がどこにも見当たらなかったのです。",
+      "analysis": "hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "audio": {
+        "id": "L07-U07-line-8",
+        "rightsRef": "formant",
+        "sha256": "0d18aad8bd6b1b05d833c3519f589fd758dfcd20f712ae8dff46f5807d578c8d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U07.usage.hesitate"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "hesitated",
+          "senseRef": "L07-U07.scene.hesitate"
+        },
+        {
+          "surface": "to",
+          "gloss": "ためらう行動を示す"
+        },
+        {
+          "surface": "shine",
+          "senseRef": "L07-U07.scene.shine"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "light",
+          "gloss": "明かり"
+        },
+        {
+          "surface": "inside",
+          "gloss": "中へ"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "owner",
+          "gloss": "持ち主"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "nowhere",
+          "senseRef": "L07-U07.scene.nowhere"
+        },
+        {
+          "surface": "in",
+          "gloss": "sight と合わせて視界に"
+        },
+        {
+          "surface": "sight",
+          "gloss": "視界"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U07-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Every printed copy costs two dollars. Therefore, ten copies cost twenty dollars. 後半は追加の観測ですか。この計算に何を使いましたか。",
+      "answer": "一部二ドルという条件と部数からの推論です。",
+      "reason": "一律の単価を十倍しました。実際に十部を買って支払い額を確かめた報告ではありません。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「論理関係と論証の読解」の手掛かりを探します。",
+      "answer": "根拠を述べる一文。Therefore, ＋ 主語と動詞を含む結論の一文。",
+      "reason": "論説や報告で、前に述べたことを根拠に結論を導きます。結論の文の冒頭にも、主語の後にも置けます。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading",
+        "L07-U07-goal-listening",
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.scene.barely",
+        "L07-U07.scene.stair",
+        "L07-U07.scene.interior",
+        "L07-U07.scene.invent",
+        "L07-U07.scene.motivation",
+        "L07-U07.scene.romantic",
+        "L07-U07.scene.tourism",
+        "L07-U07.scene.pro",
+        "L07-U07.scene.firmly",
+        "L07-U07.scene.hesitate",
+        "L07-U07.scene.shine",
+        "L07-U07.scene.nowhere",
+        "L07-U07.infer",
+        "L07-U07.usage.barely",
+        "L07-U07.usage.invent",
+        "L07-U07.usage.tourism",
+        "L07-U07.usage.hesitate",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。火曜は新しいポンプのエネルギー消費量が少なくなりました。運転時間も短くなりました。したがって、もう一台買う前に、同じ長さの時間で消費量を比べるべきです。",
+      "answer": "The new pump used less energy on Tuesday. It also ran for fewer hours. Therefore, we should compare energy use over equal periods before buying another pump.",
+      "reason": "前の二文では消費量と時間が両方違います。Therefore を区切ってから equal に強勢を置くと、どんな比較を提案するかが伝わります。同じ仕事量かどうかも今後の確認点です。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading",
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07-completion",
+      "stage": "completion",
+      "prompt": "「一回しか計測していない。したがって再試行すべきだ」と二文で書きます。We measured it only once. ___, we should repeat the test. に Because と Therefore のどちらを入れますか。",
+      "answer": "Therefore",
+      "reason": "後半は提案を述べる独立した文です。because で根拠の節を始める組み立てとは異なります。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading",
+        "L07-U07-goal-writing"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "理由の一文を復唱し、実施済みかどうかを含めて結論を答えてください。",
+      "answer": "The two scales disagree. 三回目の測定が必要だという提案です。実施したとは言っていません。",
+      "reason": "値の不一致と、それを踏まえて必要と考える行動が分かれています。　音声を確認　The two scales disagree. Therefore, we need a third measurement before we report the weight.　二台のはかりで値が違います。したがって重さを報告する前に、三回目の測定が必要です。",
+      "objectiveRefs": [
+        "L07-U07-goal-listening",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ],
+      "sentenceRef": "L07-U07.listening.1"
+    },
+    {
+      "id": "L07-U07.usage.barely.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。屋内の階段はかろうじて見える程度でした。",
+      "answer": "We could barely see the interior stairs.",
+      "reason": "stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.barely",
+        "L07-U07.scene.barely",
+        "L07-U07.scene.stair",
+        "L07-U07.scene.interior"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.invent.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。作家はその旅に恋愛上の動機を創作しました。",
+      "answer": "The writer invented a romantic motivation for the journey.",
+      "reason": "motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.invent",
+        "L07-U07.scene.invent",
+        "L07-U07.scene.motivation",
+        "L07-U07.scene.romantic"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.tourism.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。私は観光業の利点が費用を上回ると固く信じています。",
+      "answer": "I firmly believe that the pros of tourism outweigh the costs.",
+      "reason": "pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.tourism",
+        "L07-U07.scene.tourism",
+        "L07-U07.scene.pro",
+        "L07-U07.scene.firmly"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.hesitate.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。中に明かりを向けるのをためらいました。持ち主がどこにも見当たらなかったのです。",
+      "answer": "I hesitated to shine the light inside. The owner was nowhere in sight.",
+      "reason": "hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.hesitate",
+        "L07-U07.scene.hesitate",
+        "L07-U07.scene.shine",
+        "L07-U07.scene.nowhere"
+      ]
+    },
+    {
+      "id": "L07-U07-processing",
+      "stage": "processing",
+      "prompt": "A factory tested a new way of packing glass. In March, fifty of the first thousand boxes arrived with broken glass. In April, after the change, only ten of the first thousand did. The factory therefore credited the new packing method with preventing most of the damage.\n\nA note at the end of the report says that in April the factory stopped shipping to distant islands. The first thousand boxes in each month included local deliveries, but their results were not listed separately. 経理部は包装の費用を増やすべきか検討中です。確認済みの差を数値で示し、報告末尾の情報が重要な理由と、先に依頼する集計を述べます。",
+      "answer": "最初の千箱で破損が五十箱から十箱へ減りました。四月には遠方の島への配送がなく、経路の影響も考えられます。両月の地元向けだけを取り出し、配送箱数と破損箱数を求めます。",
+      "reason": "therefore を含む文で包装方法に効果を帰しています。月全体の配送先の違いを見落とすと、同じ条件で包装だけを比べたかのように読み違えます。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07-audio-task-1",
+      "stage": "listening",
+      "prompt": "支配人の希望を述べ、何がその根拠を弱めているか説明してください。",
+      "answer": "上階にも同じじゅうたんを敷きたいと考えています。隣の音楽の授業が終わったことでも苦情の減少を説明できます。",
+      "reason": "判断を示す語が主語と動詞の間にあり、別の説明は最後に聞こえます。　音声を確認　After we replaced the carpet, fewer people complained about noise. The manager therefore wants the same carpet upstairs. But the music lessons next door ended that week.　じゅうたんを交換した後、騒音への苦情を言う人が減りました。そこで支配人は上の階にも同じじゅうたんを敷きたがっています。ところがその週に隣の音楽教室の授業が終わりました。",
+      "objectiveRefs": [
+        "L07-U07-goal-listening"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ],
+      "sentenceRef": "L07-U07.listening.2"
+    },
+    {
+      "id": "L07-U07-writing",
+      "stage": "writing",
+      "prompt": "催しへの参加者は昨年の二倍でした。今年は入場無料で会場も広くなりました。「無料化で参加者が二倍になった」という文の代わりに、英文で観測した変化を述べ、therefore で次に確かめたいことを導いてください。",
+      "answer": "Attendance doubled this year. We offered free entry and moved to a larger venue. Therefore, we should check whether the old venue had turned people away.",
+      "reason": "満員で入れなかった人が多ければ、広さの違いも候補になります。まず差を確かめ、理由を断定せず調査を提案します。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer"
+      ]
+    },
+    {
+      "id": "L07-U07-speaking",
+      "stage": "speaking",
+      "prompt": "新しい標識を置いた日の記録では道に迷う人が減りました。その日だけ案内係もいました。別の可能性を英語で述べ、「標識を外しますか」と聞かれたら、判断の前に試す比較を提案します。",
+      "answer": "The guides might have helped. I wouldn't remove the signs yet. Let's see how many people get lost on similar days with the signs but no guides.",
+      "reason": "案内係だけの効果とも限りません。標識を残し、案内係のいない日と比べる提案で、逆の断定も避けています。",
+      "objectiveRefs": [
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。火曜は新しいポンプのエネルギー消費量が少なくなりました。運転時間も短くなりました。したがって、もう一台買う前に、同じ長さの時間で消費量を比べるべきです。",
+      "answer": "The new pump used less energy on Tuesday. It also ran for fewer hours. Therefore, we should compare energy use over equal periods before buying another pump.",
+      "reason": "推論への切り替えが伝わるよう、前の文の終わりでいったん声を収めます。Therefore を一まとまりで発音し、ごく短く間を置いて、結論のうち大切な語を目立たせます。",
+      "objectiveRefs": [
+        "L07-U07-goal-listening",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ],
+      "sentenceRef": "L07-U07.worked"
+    },
+    {
+      "id": "L07-U07-audio-task-2",
+      "stage": "revisit",
+      "prompt": "計画と、数えたものと数えなかったものを区別し、追加したい調査を挙げます。",
+      "answer": "西口にスタンドを増やす計画です。通る人を数えましたが、駐輪済みの自転車は数えていません。空き台数も調べたいところです。",
+      "reason": "通行量が駐輪場所の不足に直結するかを確認するには、今の利用状況も要ります。　音声を確認　We counted cyclists for an hour at each entrance. The west entrance was busier. Therefore, we plan to add bike racks there. We did not count the bikes already parked outside.　各入り口で一時間ずつ自転車に乗る人を数えました。西口の方がにぎわっていました。そこでそちらに駐輪用のスタンドを増やす計画です。外に既に止めてあった自転車は数えていません。",
+      "objectiveRefs": [
+        "L07-U07-goal-listening",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ],
+      "sentenceRef": "L07-U07.listening.3"
+    },
+    {
+      "id": "L07-U07.usage.barely.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。屋内の階段がほとんど見えなかったのはなぜですか。",
+      "answer": "Why were the interior stairs barely visible?",
+      "reason": "最初の用例と比べましょう。We could barely see the interior stairs.　stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing"
+      ],
+      "targets": [
+        "L07-U07.usage.barely",
+        "L07-U07.scene.barely",
+        "L07-U07.scene.stair",
+        "L07-U07.scene.interior"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.invent.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼女が戻った動機を恋愛に結びつけたのは監督の創作ですか。",
+      "answer": "Did the director invent the romantic motivation for her return?",
+      "reason": "最初の用例と比べましょう。The writer invented a romantic motivation for the journey.　motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing"
+      ],
+      "targets": [
+        "L07-U07.usage.invent",
+        "L07-U07.scene.invent",
+        "L07-U07.scene.motivation",
+        "L07-U07.scene.romantic"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.tourism.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。観光業には短所より長所が多いと確信していますか。",
+      "answer": "Are you firmly convinced that tourism has more pros than cons?",
+      "reason": "最初の用例と比べましょう。I firmly believe that the pros of tourism outweigh the costs.　pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing"
+      ],
+      "targets": [
+        "L07-U07.usage.tourism",
+        "L07-U07.scene.tourism",
+        "L07-U07.scene.pro",
+        "L07-U07.scene.firmly"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.hesitate.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。案内人の姿が見当たらず明かりを向けるのをためらったのですか。",
+      "answer": "Did you hesitate to shine the light because the guide was nowhere to be seen?",
+      "reason": "最初の用例と比べましょう。I hesitated to shine the light inside. The owner was nowhere in sight.　hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "objectiveRefs": [
+        "L07-U07-goal-writing"
+      ],
+      "targets": [
+        "L07-U07.usage.hesitate",
+        "L07-U07.scene.hesitate",
+        "L07-U07.scene.shine",
+        "L07-U07.scene.nowhere"
+      ]
+    },
+    {
+      "id": "L07-U07-audio-task-3",
+      "stage": "transfer",
+      "prompt": "英語で食事の提供数の変化と利益の見込みを書きます。利益は減ったのか聞かれたら、分かっていない情報を挙げて口頭で答えます。",
+      "answer": "The kitchen served more meals, so we expected higher profits. I can't tell whether profits fell. We still need the total income and all the costs.",
+      "reason": "材料費の上昇は見込みを疑う理由です。収入と全費用をそろえないまま、減益したとは断言できません。　音声を確認　The kitchen served more meals after we changed the menu. We therefore expected higher profits. Then the bills arrived. The new ingredients cost twice as much as the old ones.　献立を変えた後、厨房が出した食事の数が増えました。そこで私たちは利益が増えると見込んでいました。その後、請求書が届きました。新しい材料には以前の二倍の費用がかかりました。",
+      "objectiveRefs": [
+        "L07-U07-goal-listening",
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ],
+      "sentenceRef": "L07-U07.listening.4"
+    },
+    {
+      "id": "L07-U07-transfer",
+      "stage": "transfer",
+      "prompt": "観光船の記録です。After we improved our online booking system, the average wait fell by ten minutes. We therefore plan to close the ticket office. The figure excludes anyone who bought a ticket in person. 窓口を閉める根拠として何が欠けるか英語で書き、提案を口頭で伝えます。「十分短縮した点も認めないのですか」と聞かれたら、対象を明示して返答します。",
+      "answer": "The average leaves out people who bought tickets in person. Therefore, we should ask them how they would book without the office. I accept the ten-minute drop for the group measured.",
+      "reason": "更新前後のオンライン予約者の記録から、集計対象外の人にも窓口が不要だとは言えません。比較で確認した変化そのものは否定しません。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading",
+        "L07-U07-goal-writing",
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.focus.therefore",
+        "L07-U07.infer",
+        "L07-U07.sound.logic"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.barely.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。写真では屋内の階段がほぼ見えません。建物が暗いと断定できますか。",
+      "answer": "The interior stairs barely show up in the photo. Does that prove the building is dark?",
+      "reason": "最初の用例と比べましょう。We could barely see the interior stairs.　stairs と複数にすると、連なる段をまとめて指せます。barely see は見えるか見えないかの境目を伝えます。",
+      "objectiveRefs": [
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.barely",
+        "L07-U07.scene.barely",
+        "L07-U07.scene.stair",
+        "L07-U07.scene.interior"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.invent.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。手紙には仕事が出てきます。編集者が恋愛上の動機を創作したと思う根拠は何ですか。",
+      "answer": "The letters mention work. What makes you think the editor invented a romantic motivation?",
+      "reason": "最初の用例と比べましょう。The writer invented a romantic motivation for the journey.　motivation for の後ろには説明したい行動が入ります。invented を使うと、書き手が説明を作り出したという判断も加わります。",
+      "objectiveRefs": [
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.invent",
+        "L07-U07.scene.invent",
+        "L07-U07.scene.motivation",
+        "L07-U07.scene.romantic"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.tourism.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。拡大に強く反対する前に観光業の利点を挙げましょう。",
+      "answer": "List the pros of tourism before you argue firmly against expansion.",
+      "reason": "最初の用例と比べましょう。I firmly believe that the pros of tourism outweigh the costs.　pros と cons は賛否を検討するときの利点と難点です。firmly は信念の強さを示し、費用の額は明らかにしません。",
+      "objectiveRefs": [
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.tourism",
+        "L07-U07.scene.tourism",
+        "L07-U07.scene.pro",
+        "L07-U07.scene.firmly"
+      ]
+    },
+    {
+      "id": "L07-U07.usage.hesitate.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ためらった後、座席の下を照らしました。鍵は見えません。何が結論づけられますか。",
+      "answer": "I hesitated, then shone the light under the seat. The key was nowhere in sight. What can we conclude?",
+      "reason": "最初の用例と比べましょう。I hesitated to shine the light inside. The owner was nowhere in sight.　hesitate to でためらう行動を示します。nowhere in sight が伝えるのは視界の範囲で、対象が存在しない証明にはなりません。",
+      "objectiveRefs": [
+        "L07-U07-goal-speaking"
+      ],
+      "targets": [
+        "L07-U07.usage.hesitate",
+        "L07-U07.scene.hesitate",
+        "L07-U07.scene.shine",
+        "L07-U07.scene.nowhere"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U07.column.1",
+      "title": "丸いシールからどこまで読めるか",
+      "category": "論理学",
+      "depth": "phenomenon",
+      "summaryQuestion": "「条件に合う物には印が付く」と分かったら、印のある物からその条件を満たしたと推論できるか。",
+      "requiredUnitRefs": [
+        "L07-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U07-goal-reading",
+        "L07-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "「条件に合う物には印が付く」と分かったら、印のある物からその条件を満たしたと推論できるか。",
+          "answerRefs": [
+            "L07-U07.column.1.p2",
+            "L07-U07.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U07.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U07.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U07.column.1.p1",
+          "type": "connection",
+          "body": "貸し衣装の返却作業を頼まれました。引き継ぎに If a coat has been cleaned, it has a round sticker.（クリーニングを済ませたコートには丸いシールが付いている）とあります。十七番のコートに丸いシールを見つけました。It has a round sticker. Therefore, it has been cleaned.（丸いシールがある。したがってクリーニング済みだ）。この報告を信頼して貸し出しの棚に戻せますか。"
+        },
+        {
+          "id": "L07-U07.column.1.p2",
+          "type": "mechanism",
+          "body": "コートの一覧に「クリーニング済み」と「丸いシール」の二つの欄を作り、条件に当たる物に丸を付けます。引き継ぎの文が全てのコートに例外なく当てはまるとして、禁止される並びはどれでしょうか。左に丸があるのに右に丸がない並びです。ところが、いま知っているのは十七番の右に丸があるということだけです。左が空欄でも、禁止された並びにはなりません。"
+        },
+        {
+          "id": "L07-U07.column.1.p3",
+          "type": "evidence",
+          "body": "論理学では「もし前の条件が満たされれば、後ろの条件も満たされる」という文の、後ろの部分を後件と呼びます。ウィルソンの推論の教科書は、後件が成り立つことから前の条件を結論にする誤りを、後件肯定として扱います。試しに、修理した服にも丸いシールを貼る店を考えてください。修理の直後でまだ洗っていない一着にシールがあっても、引き継ぎの文と矛盾しません。"
+        },
+        {
+          "id": "L07-U07.column.1.p4",
+          "type": "alternative",
+          "body": "では、実際に店の人が「十七番は洗いました」と言ったら、先ほどの推論は正しかったことになるでしょうか。十七番についての結論は事実に合いました。それでも、修理の例は残ります。前提を満たすとき結論が必ず成り立つかという検査と、今回たまたま事実と合ったかという検査は別です。逆に、洗った服だけに貼ると店の規則で確認できれば、別の前提を足したことになります。"
+        },
+        {
+          "id": "L07-U07.column.1.p5",
+          "type": "limitations",
+          "body": "元の一文からは、シールを頼りに貸し出せるとまでは言えません。必要なのは Do you use these stickers for any other purpose?（ほかの場合にもこのシールを貼りますか）という問いへの答えです。ここでは店が規則を完全に守ると仮定しました。貼り間違いや剥がれが起きる現場では、規則が両方向に使えるかと、その一着が規則どおり扱われたかも個別に確かめます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U07.column.1.c1",
+          "statement": "条件文の前件を認めて後件を導く形と、後件を認めて前件を導く形は異なり、後者は演繹的に妥当な形式ではない。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aLogic",
+              "locator": "Chapter Eleven §11.1、前件肯定と後件肯定の形式および対照表",
+              "relation": "二つの欄を使って禁止されない組を探し、前提を保ったまま結論が偽になる反例を作った。"
+            }
+          ],
+          "limitations": "前提が観測に合うかや、シールを手掛かりにした予測が何割当たるかは論理形式から判定できない。",
+          "blockRef": "L07-U07.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aLogic"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U07.column.2",
+      "title": "どちらの仕事も速くなったのに、全体は遅い",
+      "category": "統計学",
+      "depth": "phenomenon",
+      "summaryQuestion": "二種類の依頼で当日完了率がそれぞれ上がっても、全依頼をまとめた完了率が下がることがあるのか。",
+      "requiredUnitRefs": [
+        "L07-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U07-goal-reading",
+        "L07-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "二種類の依頼で当日完了率がそれぞれ上がっても、全依頼をまとめた完了率が下がることがあるのか。",
+          "answerRefs": [
+            "L07-U07.column.2.p2",
+            "L07-U07.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U07.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U07.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U07.column.2.p1",
+          "type": "connection",
+          "body": "修理店が作業台を増やしました。先月も今月も百件を引き受け、当日中に直せたのは先月八十四件、今月四十六件でした。The rate fell. Therefore, the new benches slowed us down.（割合が下がった。したがって、新しい作業台のせいで遅くなった）。技師は、軽い修理も大がかりな修理も以前よりその日のうちに終えられていると言います。帳簿に間違いがあるのでしょうか。"
+        },
+        {
+          "id": "L07-U07.column.2.p2",
+          "type": "mechanism",
+          "body": "先月は軽い修理が九十件、うち八十一件が当日完了で九割です。大がかりな修理は十件のうち三件で三割。合計は確かに八十四件です。今月は数の内訳が逆で、軽い修理は十件全てが当日完了、大がかりな修理は九十件のうち三十六件で四割でした。合計は四十六件です。それぞれ十ポイントも上がっているのに、全体では三十八ポイント下がっています。"
+        },
+        {
+          "id": "L07-U07.column.2.p3",
+          "type": "evidence",
+          "body": "このように、まとめたときと、もう一つの条件で分けて比べたときとで関連の向きが反対になる現象を、シンプソンのパラドックスといいます。ペンシルベニア州立大学の統計の教材にも、この向きの違いによる説明があります。修理店の架空の数字では、簡単な方が全体の九割を占める月と、難しい方が九割を占める月とで、どちらの完了率が全体に強く響くかが変わりました。"
+        },
+        {
+          "id": "L07-U07.column.2.p4",
+          "type": "alternative",
+          "body": "試しに、どちらの月も軽い修理五十件と大がかりな修理五十件だったとして、種類別の率をそのまま使います。先月なら四十五件と十五件、今月なら五十件と二十件です。構成を同じにすると、合計は六十件から七十件へ増えます。ただし、これは実績を訂正する計算ではありません。今月の実際の依頼のうち何件で当日中に修理を終えたかを知りたいなら、元の四十六件が必要です。"
+        },
+        {
+          "id": "L07-U07.column.2.p5",
+          "type": "limitations",
+          "body": "全体と種類別の二つの報告は両立します。では、台のおかげで速くなったのでしょうか。同じ種類の中でも手間の程度や作業人数は違うかもしれません。増設の効果を知りたければ、人員や修理の内訳もそろえて比べる提案ができます。どの集計で問いに答えているかを明示してから、therefore の後ろを読み直してください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U07.column.2.c1",
+          "statement": "二変数の関連は、第三の変数に条件を付けて比べた場合と全体をまとめた場合とで反対の方向になることがある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aSimpson",
+              "locator": "STAT 504 Lesson 5、Simpson’s paradox の見出しと定義",
+              "relation": "修理の種類ごとに一方の月が上回っても、実際の件数で重みを付けると逆転する例を作り、同数ならどうなるか検算した。"
+            }
+          ],
+          "limitations": "集計を分けるだけでは、作業台の増設による因果効果が分かるとは限らない。",
+          "blockRef": "L07-U07.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aSimpson"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

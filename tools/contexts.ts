@@ -58,6 +58,20 @@ export function checkUpper(
       l?.sentences.some((s) => s.en === listeningSample)
     )
       report.issues.push(issue("ASM-02", unitRef, "listening", "試験官用の原稿と指示・練習を分離"));
+    if (
+      l &&
+      unitRef >= "L07-" &&
+      !l.activities.some(
+        (a) =>
+          a.stage === "processing" &&
+          a.prompt.split(/\n\s*\n/).filter((paragraph) => /[A-Za-z]+\s+[A-Za-z]+/.test(paragraph))
+            .length >= 2,
+      )
+    ) {
+      report.issues.push(
+        issue("PED-01", unitRef, "processing", "B2以降の読解には複数の英文段落を用意する"),
+      );
+    }
     scripts.add(listeningSample);
   }
   return report;

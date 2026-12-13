@@ -123,7 +123,9 @@ const labels = {
             ))}
         </>
       )}
-      <p>{a.prompt}</p>
+      {a.prompt.split(/\n\s*\n/).map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
       {a.sentenceRef && (
         <audio
           controls

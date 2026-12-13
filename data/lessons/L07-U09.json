@@ -1,0 +1,1715 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucLimit",
+    "ucEvery",
+    "ucOnly",
+    "ucContrast",
+    "ucSome",
+    "ucOnlyStudy",
+    "ngsl"
+  ],
+  "introduction": "集計表の見出しに「全機種対応」とあります。下の注には only と every が一つずつ。制限されているのは、利用できる機種でしょうか、それとも一つの機種で使える機能でしょうか。説明を読む順番を決め、見出しをそのまま使えるか検討します。",
+  "summary": "全てと言える集合を先に書き、その中で例外を探せましたか。only が外す候補と、そもそも調査範囲に入っていないものを別々に並べます。聞いて迷ったら、候補を二つ挙げて、どちらを強く読むとどの対比になるかを確かめます。",
+  "words": [
+    {
+      "id": "L07-U09.focus.limit",
+      "lemma": "limit",
+      "pos": "動詞",
+      "forms": [
+        "limit",
+        "limits",
+        "limited",
+        "limiting"
+      ],
+      "ipa": "/ˈlɪmɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U09-term-limit",
+        "rightsRef": "formant",
+        "sha256": "2d1e2228fce0bbef119314c5d6f404b00a3ccf060f24b6fdf194df57ef9557cf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を制限する",
+      "register": "limit A to B で、A の上限や範囲を B に絞ります。技術的な説明で検査の対象を指定する場合にも、日常の予約で人数を決める場合にも使います。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 572。語義別の順位ではありません。",
+      "pattern": "We limited our study to three cameras. Every camera saved still images. Only the black camera saved video as well.　調査をカメラ三台に絞りました。どのカメラも静止画を保存しました。動画も保存したのは黒いカメラだけです。",
+      "exampleRef": "L07-U09.worked"
+    },
+    {
+      "id": "L07-U09.scene.catalog",
+      "lemma": "catalog",
+      "pos": "名詞",
+      "forms": [
+        "catalog",
+        "catalogs"
+      ],
+      "ipa": "/ˈkætəlɔɡ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U09-term-catalog",
+        "rightsRef": "formant",
+        "sha256": "29c90e1d9f5d5f10e80660f790893157162f2230a2baa199777fcdf265418b28",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "目録",
+      "register": "continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "selection": "NGSL 1.2 見出し順位 2651。語義別の順位ではありません。",
+      "pattern": "Do the guidelines require continuous updates to the catalog?　指針は目録を絶えず更新するよう求めていますか。",
+      "exampleRef": "L07-U09.usage.catalog.example"
+    },
+    {
+      "id": "L07-U09.scene.guideline",
+      "lemma": "guideline",
+      "pos": "名詞",
+      "forms": [
+        "guideline",
+        "guidelines"
+      ],
+      "ipa": "/ˈɡaɪdlaɪn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U09-term-guideline",
+        "rightsRef": "formant",
+        "sha256": "ee97274a14c9bac07d7b909de40454e3bb26ea869fe2c862c94cf7f4e85e44e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "指針",
+      "register": "continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "selection": "NGSL 1.2 見出し順位 2655。語義別の順位ではありません。",
+      "pattern": "Do the guidelines require continuous updates to the catalog?　指針は目録を絶えず更新するよう求めていますか。",
+      "exampleRef": "L07-U09.usage.catalog.example"
+    },
+    {
+      "id": "L07-U09.scene.continuous",
+      "lemma": "continuous",
+      "pos": "形容詞",
+      "forms": [
+        "continuous"
+      ],
+      "ipa": "/kənˈtɪnjuəs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U09-term-continuous",
+        "rightsRef": "formant",
+        "sha256": "69fba7b11d2983b868a969d805ec1035db0a5102e610cc24404812b2a784cbc7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "絶え間ない",
+      "register": "continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "selection": "NGSL 1.2 見出し順位 2652。語義別の順位ではありません。",
+      "pattern": "Do the guidelines require continuous updates to the catalog?　指針は目録を絶えず更新するよう求めていますか。",
+      "exampleRef": "L07-U09.usage.catalog.example"
+    },
+    {
+      "id": "L07-U09.scene.golden",
+      "lemma": "golden",
+      "pos": "形容詞",
+      "forms": [
+        "golden"
+      ],
+      "ipa": "/ˈɡoʊldən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U09-term-golden",
+        "rightsRef": "formant",
+        "sha256": "3cc79bb95cb70bdbcf102b8f116ffaf955536e93dc8bd9a70632fe6debfe06bd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "金色の",
+      "register": "consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "selection": "NGSL 1.2 見出し順位 2653。語義別の順位ではありません。",
+      "pattern": "Did the bird consume the golden berry in a single bite?　鳥は金色の実を一口で食べましたか。",
+      "exampleRef": "L07-U09.usage.golden.example"
+    },
+    {
+      "id": "L07-U09.scene.bite",
+      "lemma": "bite",
+      "pos": "名詞",
+      "forms": [
+        "bite",
+        "bites"
+      ],
+      "ipa": "/baɪt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U09-term-bite",
+        "rightsRef": "formant",
+        "sha256": "5376ca91ce2893b20d6b542ef7c62f7b1dd5c4e64954e9e191fb2d72143fac98",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一口",
+      "register": "consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "selection": "NGSL 1.2 見出し順位 2663。語義別の順位ではありません。",
+      "pattern": "Did the bird consume the golden berry in a single bite?　鳥は金色の実を一口で食べましたか。",
+      "exampleRef": "L07-U09.usage.golden.example"
+    },
+    {
+      "id": "L07-U09.scene.consume",
+      "lemma": "consume",
+      "pos": "動詞",
+      "forms": [
+        "consume",
+        "consumed"
+      ],
+      "ipa": "/kənˈsum/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U09-term-consume",
+        "rightsRef": "formant",
+        "sha256": "7daac0f129bf2fa806cbe6d3c95a129186e29a33e8b33c422c431712d2a5a729",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "食べる、消費する",
+      "register": "consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "selection": "NGSL 1.2 見出し順位 2659。語義別の順位ではありません。",
+      "pattern": "Did the bird consume the golden berry in a single bite?　鳥は金色の実を一口で食べましたか。",
+      "exampleRef": "L07-U09.usage.golden.example"
+    },
+    {
+      "id": "L07-U09.scene.knife",
+      "lemma": "knife",
+      "pos": "名詞",
+      "forms": [
+        "knife",
+        "knives"
+      ],
+      "ipa": "/naɪf/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U09-term-knife",
+        "rightsRef": "formant",
+        "sha256": "a4e288d29609d7247530cb5102c23b0a50b4d0eeb6225331f5dd7697e7c380ea",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ナイフ",
+      "register": "describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "selection": "NGSL 1.2 見出し順位 2657。語義別の順位ではありません。",
+      "pattern": "Would you call a kitchen knife a luxury?　台所のナイフをぜいたく品と呼びますか。",
+      "exampleRef": "L07-U09.usage.knife.example"
+    },
+    {
+      "id": "L07-U09.scene.luxury",
+      "lemma": "luxury",
+      "pos": "名詞",
+      "forms": [
+        "luxury"
+      ],
+      "ipa": "/ˈlʌkʃəri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U09-term-luxury",
+        "rightsRef": "formant",
+        "sha256": "2281c3a6fccfa56dc7ef2bf6526a1eb3f516ef4903bfd182c0d292408862a883",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ぜいたく品",
+      "register": "describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "selection": "NGSL 1.2 見出し順位 2660。語義別の順位ではありません。",
+      "pattern": "Would you call a kitchen knife a luxury?　台所のナイフをぜいたく品と呼びますか。",
+      "exampleRef": "L07-U09.usage.knife.example"
+    },
+    {
+      "id": "L07-U09.scene.biological",
+      "lemma": "biological",
+      "pos": "形容詞",
+      "forms": [
+        "biological"
+      ],
+      "ipa": "/ˌbaɪəˈlɑdʒɪkəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L07-U09-term-biological",
+        "rightsRef": "formant",
+        "sha256": "75725b73243e3763517e4a6d942034465d32c5d14f76c84e660efd43ef34ef6c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "生物学的な",
+      "register": "wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2658。語義別の順位ではありません。",
+      "pattern": "Does biological diversity increase wherever the river slows down?　川の流れが緩やかな所ではどこでも生物の多様性が増しますか。",
+      "exampleRef": "L07-U09.usage.biological.example"
+    },
+    {
+      "id": "L07-U09.scene.wherever",
+      "lemma": "wherever",
+      "pos": "接続詞",
+      "forms": [
+        "wherever"
+      ],
+      "ipa": "/wɛrˈɛvɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U09-term-wherever",
+        "rightsRef": "formant",
+        "sha256": "4a92da10c84233f75e169625a52d262c04c3f887d5e34a2abc8676e7c5ae6073",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜するどこでも",
+      "register": "wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2662。語義別の順位ではありません。",
+      "pattern": "Does biological diversity increase wherever the river slows down?　川の流れが緩やかな所ではどこでも生物の多様性が増しますか。",
+      "exampleRef": "L07-U09.usage.biological.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U09.qualify",
+      "form": "Only A ＋ 動詞 ＋ every B. ／ A ＋ 動詞 ＋ only B.",
+      "meaning": "every は、後ろの名詞が表す集まりの一つ一つを取り上げます。only は候補を絞ります。主語の直前にあれば、続く内容全体が当てはまる候補を主語の位置で絞ります。目的語の直前なら、何を対象にしたかを絞れます。",
+      "conditions": "Only Jo read every page. では、どのページも読んだ人を集めます。その欄にはジョーだけが入ります。ほかの人が途中まで読んだ可能性は残ります。誰についての、どこまでの達成かを一組で書きます。",
+      "contrast": "Jo read only the first page. なら、ジョーが読んだページは最初の一ページに限られます。ほかの読者の行動は分かりません。同じ only でも、外す候補は人とページで異なります。",
+      "exampleRef": "L07-U09.worked"
+    },
+    {
+      "id": "L07-U09.usage.catalog",
+      "lexicalRefs": [
+        "L07-U09.scene.catalog",
+        "L07-U09.scene.guideline",
+        "L07-U09.scene.continuous"
+      ],
+      "form": "The guidelines call for continuous access to the catalog.",
+      "meaning": "指針では目録を常に利用できるよう求めています。",
+      "conditions": "continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "contrast": "Do the guidelines require continuous updates to the catalog?　指針は目録を絶えず更新するよう求めていますか。",
+      "exampleRef": "L07-U09.usage.catalog.example"
+    },
+    {
+      "id": "L07-U09.usage.golden",
+      "lexicalRefs": [
+        "L07-U09.scene.golden",
+        "L07-U09.scene.bite",
+        "L07-U09.scene.consume"
+      ],
+      "form": "The bird consumed the golden fruit in three bites.",
+      "meaning": "鳥は金色の果実を三口で食べました。",
+      "conditions": "consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "contrast": "Did the bird consume the golden berry in a single bite?　鳥は金色の実を一口で食べましたか。",
+      "exampleRef": "L07-U09.usage.golden.example"
+    },
+    {
+      "id": "L07-U09.usage.knife",
+      "lexicalRefs": [
+        "L07-U09.scene.knife",
+        "L07-U09.scene.luxury"
+      ],
+      "form": "The article describes a silver knife as a luxury.",
+      "meaning": "記事は銀のナイフをぜいたく品として紹介しています。",
+      "conditions": "describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "contrast": "Would you call a kitchen knife a luxury?　台所のナイフをぜいたく品と呼びますか。",
+      "exampleRef": "L07-U09.usage.knife.example"
+    },
+    {
+      "id": "L07-U09.usage.biological",
+      "lexicalRefs": [
+        "L07-U09.scene.biological",
+        "L07-U09.scene.wherever"
+      ],
+      "form": "The team recorded biological diversity wherever a stream met the sea.",
+      "meaning": "調査班は川が海に注ぐ所ならどこでも生物の多様性を記録しました。",
+      "conditions": "wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "contrast": "Does biological diversity increase wherever the river slows down?　川の流れが緩やかな所ではどこでも生物の多様性が増しますか。",
+      "exampleRef": "L07-U09.usage.biological.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U09.sound.quantifier",
+      "rule": "Only the blue box was empty. と言うとき、赤い箱と比べるなら blue を、青い袋と比べるなら box を際立たせてみます。何と何が候補に挙がったかを先に思い出します。",
+      "contrast": "動詞の前にある only は、そのすぐ後の動作を限定するとは限りません。どこを強めたかを手掛かりに、後から挙がる物や数も含めて、候補のどこが取り替わるかを確かめます。",
+      "exampleRef": "L07-U09.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U09.worked",
+      "en": "We limited our study to three cameras. Every camera saved still images. Only the black camera saved video as well.",
+      "ja": "調査をカメラ三台に絞りました。どのカメラも静止画を保存しました。動画も保存したのは黒いカメラだけです。",
+      "analysis": "黒いカメラも静止画を保存した三台に含まれます。ほかの二台と色で比べるなら black が強調の候補です。残る二台で動画を保存しなかった理由はまだ不明です。",
+      "audio": {
+        "id": "L07-U09-line-0",
+        "rightsRef": "formant",
+        "sha256": "e1663b28eeb8d0a0bce1ffaec34856614ff862e73aee8aa5e069a614e6330ab5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.qualify"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "limited",
+          "senseRef": "L07-U09.focus.limit"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "study",
+          "gloss": "調査"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に、〜まで、動作を導く"
+        },
+        {
+          "surface": "three",
+          "gloss": "三台の"
+        },
+        {
+          "surface": "cameras",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "Every",
+          "gloss": "どの〜も"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "saved",
+          "gloss": "保存した"
+        },
+        {
+          "surface": "still",
+          "gloss": "静止した"
+        },
+        {
+          "surface": "images",
+          "gloss": "画像"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "black",
+          "gloss": "黒い"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "saved",
+          "gloss": "保存した"
+        },
+        {
+          "surface": "video",
+          "gloss": "動画"
+        },
+        {
+          "surface": "as",
+          "gloss": "well と合わせて〜も"
+        },
+        {
+          "surface": "well",
+          "gloss": "as well で〜も"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.listening.1",
+      "en": "We limited the check to the main hall. Only the side doors were locked.",
+      "ja": "確認したのは大ホールに限りました。鍵がかかっていたのは横の扉だけでした。",
+      "analysis": "確認範囲を最初に指定しています。side の対立候補は大ホールのほかの扉です。",
+      "audio": {
+        "id": "L07-U09-line-1",
+        "rightsRef": "formant",
+        "sha256": "dd8e3b38906ed96d8d87cf4f46344b8966fbf356b0c76e1f5939a25f282d48de",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.qualify"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "limited",
+          "gloss": "限定した"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検、点検する"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に、〜まで、動作を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "main",
+          "gloss": "主な"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "side",
+          "gloss": "横の"
+        },
+        {
+          "surface": "doors",
+          "gloss": "扉"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "locked",
+          "gloss": "鍵が掛かっている"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.listening.2",
+      "en": "Did you check all the cables? // Yes. Every cable carried sound, but only the two short ones carried a picture. We used the same screen each time.",
+      "ja": "一人目は「全てのケーブルを確かめましたか」。二人目は「はい。どれも音は伝えましたが、映像を伝えたのは短い二本だけです。毎回同じ画面を使いました」。",
+      "analysis": "二本に限ったのは映像の伝送です。同じ画面でも、長さ以外にケーブルの違いがある可能性が残ります。",
+      "audio": {
+        "id": "L07-U09-line-2",
+        "rightsRef": "formant",
+        "sha256": "eaa846024b38b71b02db990afccf08df51cf82d5a0bb91a97b27be0875aa851a",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.qualify"
+      ],
+      "tokens": [
+        {
+          "surface": "Did",
+          "gloss": "過去の質問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検、点検する"
+        },
+        {
+          "surface": "all",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "cables",
+          "gloss": "ケーブル"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "Every",
+          "gloss": "どの〜も"
+        },
+        {
+          "surface": "cable",
+          "gloss": "ケーブル"
+        },
+        {
+          "surface": "carried",
+          "gloss": "伝えた"
+        },
+        {
+          "surface": "sound",
+          "gloss": "音"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "two",
+          "gloss": "二本の"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "ones",
+          "gloss": "ここではケーブル"
+        },
+        {
+          "surface": "carried",
+          "gloss": "伝えた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "picture",
+          "gloss": "映像"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "used",
+          "gloss": "使った"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "time",
+          "gloss": "回"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.listening.3",
+      "en": "The red label says to wash only the cover. The blue label says to wash the cover only in cold water. Both covers are made of cotton.",
+      "ja": "赤い表示ではカバーだけを洗うようにとあります。青い表示ではカバーは冷水でのみ洗うようにとあります。カバーはどちらも綿です。",
+      "analysis": "only に続く the cover と in cold water を対比します。同じ生地だという情報で指示を補えません。",
+      "audio": {
+        "id": "L07-U09-line-3",
+        "rightsRef": "formant",
+        "sha256": "3dd0b5fd0a7e966613954d377d33b8e767a25590664bbf9ce39300a0f94f2db7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.qualify"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "label",
+          "gloss": "表示"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に、〜まで、動作を導く"
+        },
+        {
+          "surface": "wash",
+          "gloss": "洗う"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "cover",
+          "gloss": "カバー"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い"
+        },
+        {
+          "surface": "label",
+          "gloss": "表示"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に、〜まで、動作を導く"
+        },
+        {
+          "surface": "wash",
+          "gloss": "洗う"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "cover",
+          "gloss": "カバー"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "cold",
+          "gloss": "冷たい"
+        },
+        {
+          "surface": "water",
+          "gloss": "水"
+        },
+        {
+          "surface": "Both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "covers",
+          "gloss": "カバー"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "made",
+          "gloss": "of と合わせて〜でできた"
+        },
+        {
+          "surface": "of",
+          "gloss": "材料を示す"
+        },
+        {
+          "surface": "cotton",
+          "gloss": "綿"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.listening.4",
+      "en": "The new reader accepts only paper tickets. // That was true last year. Now it accepts every paper ticket and some cards. We limit card use to members.",
+      "ja": "一人目は「新しい読み取り機が受け付けるのは紙の券だけです」。二人目は「それは去年の話です。今は全ての紙の券と一部のカードを受け付けます。カードの利用は会員に限っています」。",
+      "analysis": "紙の券かカードかという区別と、誰が使えるかという区別は別です。会員であることだけで、どんなカードでも使えるとは保証できません。",
+      "audio": {
+        "id": "L07-U09-line-4",
+        "rightsRef": "formant",
+        "sha256": "3c8e8347452689b28f8dfa39fba88bf980ce636981091802554cd79853fdee7d",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.qualify"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "reader",
+          "gloss": "読み取り機"
+        },
+        {
+          "surface": "accepts",
+          "gloss": "受け付ける"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙の"
+        },
+        {
+          "surface": "tickets",
+          "gloss": "券"
+        },
+        {
+          "surface": "That",
+          "gloss": "それは"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "true",
+          "gloss": "正しい"
+        },
+        {
+          "surface": "last",
+          "gloss": "前の"
+        },
+        {
+          "surface": "year",
+          "gloss": "年"
+        },
+        {
+          "surface": "Now",
+          "gloss": "今は"
+        },
+        {
+          "surface": "it",
+          "gloss": "読み取り機は"
+        },
+        {
+          "surface": "accepts",
+          "gloss": "受け付ける"
+        },
+        {
+          "surface": "every",
+          "gloss": "どの〜も"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙の"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "券"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "some",
+          "gloss": "いくつかの"
+        },
+        {
+          "surface": "cards",
+          "gloss": "カード"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "limit",
+          "gloss": "限定する"
+        },
+        {
+          "surface": "card",
+          "gloss": "カードの"
+        },
+        {
+          "surface": "use",
+          "gloss": "利用"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に、〜まで、動作を導く"
+        },
+        {
+          "surface": "members",
+          "gloss": "会員"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.usage.catalog.example",
+      "en": "The guidelines call for continuous access to the catalog.",
+      "ja": "指針では目録を常に利用できるよう求めています。",
+      "analysis": "continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "audio": {
+        "id": "L07-U09-line-5",
+        "rightsRef": "formant",
+        "sha256": "c50d97602f8c1f97d146d66b3e95327ff70eefc3da7b34a854361ce3d940a5d0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.usage.catalog"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guidelines",
+          "senseRef": "L07-U09.scene.guideline"
+        },
+        {
+          "surface": "call",
+          "gloss": "for と合わせて求める"
+        },
+        {
+          "surface": "for",
+          "gloss": "求める内容を示す"
+        },
+        {
+          "surface": "continuous",
+          "senseRef": "L07-U09.scene.continuous"
+        },
+        {
+          "surface": "access",
+          "gloss": "利用"
+        },
+        {
+          "surface": "to",
+          "gloss": "利用対象を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "catalog",
+          "senseRef": "L07-U09.scene.catalog"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.usage.golden.example",
+      "en": "The bird consumed the golden fruit in three bites.",
+      "ja": "鳥は金色の果実を三口で食べました。",
+      "analysis": "consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "audio": {
+        "id": "L07-U09-line-6",
+        "rightsRef": "formant",
+        "sha256": "55c21645e786f2407b21543eba226813b38c0c9202420537a661338a21091127",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.usage.golden"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bird",
+          "gloss": "鳥"
+        },
+        {
+          "surface": "consumed",
+          "senseRef": "L07-U09.scene.consume"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "golden",
+          "senseRef": "L07-U09.scene.golden"
+        },
+        {
+          "surface": "fruit",
+          "gloss": "果実"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "bites",
+          "senseRef": "L07-U09.scene.bite"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.usage.knife.example",
+      "en": "The article describes a silver knife as a luxury.",
+      "ja": "記事は銀のナイフをぜいたく品として紹介しています。",
+      "analysis": "describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "audio": {
+        "id": "L07-U09-line-7",
+        "rightsRef": "formant",
+        "sha256": "8a3a5e6f98f4e719ebe31684969f6d678ddb2971c7956d670e701cf0561261a9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.usage.knife"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "article",
+          "gloss": "記事"
+        },
+        {
+          "surface": "describes",
+          "gloss": "説明する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "silver",
+          "gloss": "銀製の"
+        },
+        {
+          "surface": "knife",
+          "senseRef": "L07-U09.scene.knife"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "luxury",
+          "senseRef": "L07-U09.scene.luxury"
+        }
+      ]
+    },
+    {
+      "id": "L07-U09.usage.biological.example",
+      "en": "The team recorded biological diversity wherever a stream met the sea.",
+      "ja": "調査班は川が海に注ぐ所ならどこでも生物の多様性を記録しました。",
+      "analysis": "wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "audio": {
+        "id": "L07-U09-line-8",
+        "rightsRef": "formant",
+        "sha256": "c79bd557c0883310f4b20030e3cf896c93864ff4784855ae662e7631323923de",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U09.usage.biological"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "team",
+          "gloss": "調査班"
+        },
+        {
+          "surface": "recorded",
+          "gloss": "記録した"
+        },
+        {
+          "surface": "biological",
+          "senseRef": "L07-U09.scene.biological"
+        },
+        {
+          "surface": "diversity",
+          "gloss": "多様性"
+        },
+        {
+          "surface": "wherever",
+          "senseRef": "L07-U09.scene.wherever"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "stream",
+          "gloss": "小川"
+        },
+        {
+          "surface": "met",
+          "gloss": "合流した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sea",
+          "gloss": "海"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Only Ada tested both speakers. Pat tested the left one. 二文は矛盾しますか。",
+      "answer": "矛盾しません。二台とも試したのはエイダだけで、パットは左だけを試せます。",
+      "reason": "both があるため、only で人を絞る条件は「二台とも試した」です。片方だけの作業を除外していません。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「長めの技術記事・批判的読解」の手掛かりを探します。",
+      "answer": "Only A ＋ 動詞 ＋ every B. ／ A ＋ 動詞 ＋ only B.",
+      "reason": "limit A to B で、A の上限や範囲を B に絞ります。技術的な説明で検査の対象を指定する場合にも、日常の予約で人数を決める場合にも使います。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading",
+        "L07-U09-goal-listening",
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.scene.catalog",
+        "L07-U09.scene.guideline",
+        "L07-U09.scene.continuous",
+        "L07-U09.scene.golden",
+        "L07-U09.scene.bite",
+        "L07-U09.scene.consume",
+        "L07-U09.scene.knife",
+        "L07-U09.scene.luxury",
+        "L07-U09.scene.biological",
+        "L07-U09.scene.wherever",
+        "L07-U09.qualify",
+        "L07-U09.usage.catalog",
+        "L07-U09.usage.golden",
+        "L07-U09.usage.knife",
+        "L07-U09.usage.biological",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。調査をカメラ三台に絞りました。どのカメラも静止画を保存しました。動画も保存したのは黒いカメラだけです。",
+      "answer": "We limited our study to three cameras. Every camera saved still images. Only the black camera saved video as well.",
+      "reason": "黒いカメラも静止画を保存した三台に含まれます。ほかの二台と色で比べるなら black が強調の候補です。残る二台で動画を保存しなかった理由はまだ不明です。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading",
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09-completion",
+      "stage": "completion",
+      "prompt": "調べた範囲を部屋一つに限る文です。We limited the search ___ one room. に to と of のどちらを補いますか。",
+      "answer": "to",
+      "reason": "制限する対象 the search の後に、範囲の指定を to で続けます。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading",
+        "L07-U09-goal-writing"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二文を復唱し、正面の扉と比べて目立たせたい語を挙げます。小ホールの扉についても判断できますか。",
+      "answer": "We limited the check to the main hall. Only the side doors were locked. side を際立たせます。小ホールは不明です。",
+      "reason": "確認範囲を最初に指定しています。side の対立候補は大ホールのほかの扉です。　音声を確認　We limited the check to the main hall. Only the side doors were locked.　確認したのは大ホールに限りました。鍵がかかっていたのは横の扉だけでした。",
+      "objectiveRefs": [
+        "L07-U09-goal-listening",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ],
+      "sentenceRef": "L07-U09.listening.1"
+    },
+    {
+      "id": "L07-U09.usage.catalog.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。指針では目録を常に利用できるよう求めています。",
+      "answer": "The guidelines call for continuous access to the catalog.",
+      "reason": "continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.catalog",
+        "L07-U09.scene.catalog",
+        "L07-U09.scene.guideline",
+        "L07-U09.scene.continuous"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.golden.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。鳥は金色の果実を三口で食べました。",
+      "answer": "The bird consumed the golden fruit in three bites.",
+      "reason": "consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.golden",
+        "L07-U09.scene.golden",
+        "L07-U09.scene.bite",
+        "L07-U09.scene.consume"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.knife.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。記事は銀のナイフをぜいたく品として紹介しています。",
+      "answer": "The article describes a silver knife as a luxury.",
+      "reason": "describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.knife",
+        "L07-U09.scene.knife",
+        "L07-U09.scene.luxury"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.biological.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。調査班は川が海に注ぐ所ならどこでも生物の多様性を記録しました。",
+      "answer": "The team recorded biological diversity wherever a stream met the sea.",
+      "reason": "wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.biological",
+        "L07-U09.scene.biological",
+        "L07-U09.scene.wherever"
+      ]
+    },
+    {
+      "id": "L07-U09-processing",
+      "stage": "processing",
+      "prompt": "A review of an outdoor display claims that every message was easy to read. The test team used a set of twenty messages. Each contained a number and a place name. The team showed all twenty against a dark background, then repeated the test against a light background.\n\nOn the dark screen the readers identified every number and every name. On the light screen they identified every name but missed two numbers. The review counts a message as readable if readers can identify the place. It limits the discussion of numbers to the dark screen. 目的地と発車時刻の両方が必要なバス停にこの結論を使えますか。記事の判定基準、背景別の例外、どの箇所を再調査するかを説明します。",
+      "answer": "記事は地名だけで判定するため、その基準では全て合格です。暗い背景では数字も全て読めました。明るい背景では二件で数字を見落としたので、地名と時刻の両方を読む必要があるなら、明るい背景で実際の時刻を表示して確かめます。",
+      "reason": "記事が数字の検討を暗い背景に限った点に注目します。地名の成績だけを時刻にも当てはめたり、試した数字が全て時刻だったとみなしたりはできません。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09-audio-task-1",
+      "stage": "listening",
+      "prompt": "一人目が尋ねた範囲と、二人目が本数を限った機能を答えます。長さが原因だと断定できますか。",
+      "answer": "質問は全数を調べたかです。全て音を伝えましたが、映像は短い二本だけです。原因は未確定です。",
+      "reason": "二本に限ったのは映像の伝送です。同じ画面でも、長さ以外にケーブルの違いがある可能性が残ります。　音声を確認　Did you check all the cables? // Yes. Every cable carried sound, but only the two short ones carried a picture. We used the same screen each time.　一人目は「全てのケーブルを確かめましたか」。二人目は「はい。どれも音は伝えましたが、映像を伝えたのは短い二本だけです。毎回同じ画面を使いました」。",
+      "objectiveRefs": [
+        "L07-U09-goal-listening"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ],
+      "sentenceRef": "L07-U09.listening.2"
+    },
+    {
+      "id": "L07-U09-writing",
+      "stage": "writing",
+      "prompt": "作業記録には「新しい容器は三サイズとも積み重ねられた。ただし、ふたをした状態で試したのは小型だけ。小型はふた付きでも積めた」とあります。ふたの有無で範囲が違うと分かるように、試していない条件も明記して英語にします。",
+      "answer": "We stacked containers of all three sizes. We limited the test with lids to the small size. The small containers could be stacked with their lids on. We did not test the larger sizes with lids.",
+      "reason": "小型だけが成功したという表現では、ほかは試して失敗したと誤解されます。試行した範囲を先に限定します。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify"
+      ]
+    },
+    {
+      "id": "L07-U09-speaking",
+      "stage": "speaking",
+      "prompt": "地図の二種類の記号について、駅名はどちらでも読めたが、駅名の読み方を再生できたのは丸印だけでした。「丸印でないと駅名が読めない」と聞き取った同僚に英語で訂正し、「声を聞くには」と尋ねられたら案内します。",
+      "answer": "You can read the station names with either symbol. Only the circle lets you hear them. Choose the circle to hear the pronunciation.",
+      "reason": "見て読める範囲と音声を使える範囲を区別し、音声の方を強めます。",
+      "objectiveRefs": [
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。調査をカメラ三台に絞りました。どのカメラも静止画を保存しました。動画も保存したのは黒いカメラだけです。",
+      "answer": "We limited our study to three cameras. Every camera saved still images. Only the black camera saved video as well.",
+      "reason": "Only the blue box was empty. と言うとき、赤い箱と比べるなら blue を、青い袋と比べるなら box を際立たせてみます。何と何が候補に挙がったかを先に思い出します。",
+      "objectiveRefs": [
+        "L07-U09-goal-listening",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ],
+      "sentenceRef": "L07-U09.worked"
+    },
+    {
+      "id": "L07-U09-audio-task-2",
+      "stage": "revisit",
+      "prompt": "赤の表示に水温の制限を、青の表示にカバー以外を洗わない指示を転記できますか。それぞれ理由を挙げます。",
+      "answer": "どちらもできません。赤で限定したのは洗う物、青で限定したのは洗うときの水温です。",
+      "reason": "only に続く the cover と in cold water を対比します。同じ生地だという情報で指示を補えません。　音声を確認　The red label says to wash only the cover. The blue label says to wash the cover only in cold water. Both covers are made of cotton.　赤い表示ではカバーだけを洗うようにとあります。青い表示ではカバーは冷水でのみ洗うようにとあります。カバーはどちらも綿です。",
+      "objectiveRefs": [
+        "L07-U09-goal-listening",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ],
+      "sentenceRef": "L07-U09.listening.3"
+    },
+    {
+      "id": "L07-U09.usage.catalog.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。指針は目録を絶えず更新するよう求めていますか。",
+      "answer": "Do the guidelines require continuous updates to the catalog?",
+      "reason": "最初の用例と比べましょう。The guidelines call for continuous access to the catalog.　continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing"
+      ],
+      "targets": [
+        "L07-U09.usage.catalog",
+        "L07-U09.scene.catalog",
+        "L07-U09.scene.guideline",
+        "L07-U09.scene.continuous"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.golden.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。鳥は金色の実を一口で食べましたか。",
+      "answer": "Did the bird consume the golden berry in a single bite?",
+      "reason": "最初の用例と比べましょう。The bird consumed the golden fruit in three bites.　consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing"
+      ],
+      "targets": [
+        "L07-U09.usage.golden",
+        "L07-U09.scene.golden",
+        "L07-U09.scene.bite",
+        "L07-U09.scene.consume"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.knife.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。台所のナイフをぜいたく品と呼びますか。",
+      "answer": "Would you call a kitchen knife a luxury?",
+      "reason": "最初の用例と比べましょう。The article describes a silver knife as a luxury.　describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing"
+      ],
+      "targets": [
+        "L07-U09.usage.knife",
+        "L07-U09.scene.knife",
+        "L07-U09.scene.luxury"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.biological.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。川の流れが緩やかな所ではどこでも生物の多様性が増しますか。",
+      "answer": "Does biological diversity increase wherever the river slows down?",
+      "reason": "最初の用例と比べましょう。The team recorded biological diversity wherever a stream met the sea.　wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "objectiveRefs": [
+        "L07-U09-goal-writing"
+      ],
+      "targets": [
+        "L07-U09.usage.biological",
+        "L07-U09.scene.biological",
+        "L07-U09.scene.wherever"
+      ]
+    },
+    {
+      "id": "L07-U09-audio-task-3",
+      "stage": "transfer",
+      "prompt": "一人目の案内を二人目の情報で英語に書き直します。非会員の客からカードを使えるか聞かれたら英語で答えます。",
+      "answer": "The reader now accepts all paper tickets and some cards. Only members can use cards. If you're not a member, please use a paper ticket.",
+      "reason": "紙の券かカードかという区別と、誰が使えるかという区別は別です。会員であることだけで、どんなカードでも使えるとは保証できません。　音声を確認　The new reader accepts only paper tickets. // That was true last year. Now it accepts every paper ticket and some cards. We limit card use to members.　一人目は「新しい読み取り機が受け付けるのは紙の券だけです」。二人目は「それは去年の話です。今は全ての紙の券と一部のカードを受け付けます。カードの利用は会員に限っています」。",
+      "objectiveRefs": [
+        "L07-U09-goal-listening",
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ],
+      "sentenceRef": "L07-U09.listening.4"
+    },
+    {
+      "id": "L07-U09-transfer",
+      "stage": "transfer",
+      "prompt": "設備の記事です。All six lamps have a timer. Only three can be set by phone. The others have buttons. 追記には The three lamps with phone control also have buttons. A later test found that one of the six timers lost its settings overnight. とあります。六台全てに当てはまることと例外を英語で整理します。電話で設定できる機種は設定を失うかと聞かれたら、次に求める情報を口頭で示します。",
+      "answer": "All six lamps have timers and buttons. Three can also be set by phone. One timer lost its settings. Which lamp was it? We need to check whether it has phone control.",
+      "reason": "ボタンのある三台に、追記の別の三台を合わせます。設定を失った一台がどちらの組かは資料にありません。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading",
+        "L07-U09-goal-writing",
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.focus.limit",
+        "L07-U09.qualify",
+        "L07-U09.sound.quantifier"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.catalog.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。目録が一時間使えませんでした。常時利用に関する指針に沿っていますか。",
+      "answer": "The catalog was offline for an hour. Was that consistent with the guidelines on continuous access?",
+      "reason": "最初の用例と比べましょう。The guidelines call for continuous access to the catalog.　continuous が修飾する語を見ます。閲覧がいつでもできることと、内容が絶えず更新されることは別の条件です。",
+      "objectiveRefs": [
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.catalog",
+        "L07-U09.scene.catalog",
+        "L07-U09.scene.guideline",
+        "L07-U09.scene.continuous"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.golden.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。魚は金色の餌を二口で食べました。その色が好みだと言い切れますか。",
+      "answer": "The fish consumed the golden food in two bites. Does that prove it prefers that color?",
+      "reason": "最初の用例と比べましょう。The bird consumed the golden fruit in three bites.　consume はここでは食べる意味で、観察記録などで使える表現です。in three bites は三口で食べ終えたことを示します。",
+      "objectiveRefs": [
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.golden",
+        "L07-U09.scene.golden",
+        "L07-U09.scene.bite",
+        "L07-U09.scene.consume"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.knife.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。記事はどのナイフもぜいたく品としています。価格表はその説明を裏付けますか。",
+      "answer": "The article calls each knife a luxury. Does the price list support that description?",
+      "reason": "最初の用例と比べましょう。The article describes a silver knife as a luxury.　describe A as B では B が対象に与えた位置付けです。a luxury と数えると、個々のぜいたく品を指せます。",
+      "objectiveRefs": [
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.knife",
+        "L07-U09.scene.knife",
+        "L07-U09.scene.luxury"
+      ]
+    },
+    {
+      "id": "L07-U09.usage.biological.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。筆者は道路ができる所ではどこでも生物の多様性が下がると主張します。調査に含まれたのはどの場所ですか。",
+      "answer": "The author claims that biological diversity falls wherever roads are built. Which sites did the study include?",
+      "reason": "最初の用例と比べましょう。The team recorded biological diversity wherever a stream met the sea.　wherever は条件に合う場所を広く含めます。観察した地点の範囲を越えて使うときは結論の根拠を確かめます。",
+      "objectiveRefs": [
+        "L07-U09-goal-speaking"
+      ],
+      "targets": [
+        "L07-U09.usage.biological",
+        "L07-U09.scene.biological",
+        "L07-U09.scene.wherever"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U09.column.1",
+      "title": "「いくつか」は最後の一個を除くか",
+      "category": "語用論と推論",
+      "depth": "phenomenon",
+      "summaryQuestion": "Some of the lights came on. と報告した人は、一個以上点灯しなかったと証言したことになるか。",
+      "requiredUnitRefs": [
+        "L07-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U09-goal-reading",
+        "L07-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "Some of the lights came on. と報告した人は、一個以上点灯しなかったと証言したことになるか。",
+          "answerRefs": [
+            "L07-U09.column.1.p2",
+            "L07-U09.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U09.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U09.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U09.column.1.p1",
+          "type": "connection",
+          "body": "劇場の照明を八個とも点検します。舞台の奥から Some of the lights came on.（明かりがいくつかつきました）と聞こえました。点灯しなかった数を記録する欄に「一以上」と書きたくなるかもしれません。そこで、報告した人が客席から全体を見渡せた場合と、幕の後ろから二個だけ見えた場合を比べましょう。同じ一文でも記録の仕方は変わりますか。"
+        },
+        {
+          "id": "L07-U09.column.1.p2",
+          "type": "mechanism",
+          "body": "まず、点灯が確認できた数に注目します。二個しか見えなくても、その二個がつけば、少なくともいくつかついたと伝えられます。次に、八個全部ついたことまで知っている人なら、全てを確かめる点検で普通は all と言うだろうと推測してみます。それでも some を選んだのなら、全部ではないのかもしれません。この推測には、どこまで話し手が見たか、どんな報告が求められたかが入り込んでいます。"
+        },
+        {
+          "id": "L07-U09.column.1.p3",
+          "type": "evidence",
+          "body": "発言したことに加えて、状況から別のこともほのめかす働きを、ここでは会話の含意と呼びます。Davis の解説は、some から「全てではない」と読み取る場合を扱い、発言の続きを足したり状況を変えたりすることで、この読み取りを取り消せると説明しています。語の意味として「全てではない」と明言したときと違うかどうかを、照明の例でも調べられます。"
+        },
+        {
+          "id": "L07-U09.column.1.p4",
+          "type": "alternative",
+          "body": "幕の後ろの人が続けて Maybe all eight did. I can only see two from here.（八個ともついたのかもしれません。ここからは二個しか見えないのです）と言いました。先の報告と両立します。では、始めの一文を Some but not all of the lights came on.（いくつかつきましたが、全部ではありません）に替えたらどうでしょう。すぐ続けて「八個ともついたかも」と言うなら、今度は自分の判断を言い直したのか尋ねたくなります。"
+        },
+        {
+          "id": "L07-U09.column.1.p5",
+          "type": "limitations",
+          "body": "点検記録を預かる人は、推測だけを不点灯の個数として書き込めません。全体を見渡せたとしても、話し手が「一つでもついたか」と尋ねられただけなら、全数を答えない理由があります。How many did you check?（いくつ確かめましたか）と How many stayed dark?（いくつ消えたままでしたか）を分ければ、観察範囲と観察した例外の両方を取り戻せます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U09.column.1.c1",
+          "statement": "some から全てではないという含意を伝える場合があっても、その解釈は文の続きや知識の範囲に応じて取り消せる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucSome",
+              "locator": "Davis、§2 の例5、some を使う発話と明示・状況による含意の取り消し",
+              "relation": "照明を見られる範囲を変え、全てではないと明言した場合と比べ、記録できる数の範囲を考えた。"
+            }
+          ],
+          "limitations": "一語を聞いて何人がどの読みを選ぶかを測ったものではなく、点灯数は自作例の前提に依存する。",
+          "blockRef": "L07-U09.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucSome"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U09.column.2",
+      "title": "最後の名詞を聞く前に絵を選べるか",
+      "category": "心理言語学と視線計測",
+      "depth": "phenomenon",
+      "summaryQuestion": "only に続く候補を早く絞れるように見えるとき、さっき聞いた物をもう一度見たくなるだけという説明をどう調べるか。",
+      "requiredUnitRefs": [
+        "L07-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U09-goal-reading",
+        "L07-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "only に続く候補を早く絞れるように見えるとき、さっき聞いた物をもう一度見たくなるだけという説明をどう調べるか。",
+          "answerRefs": [
+            "L07-U09.column.2.p2",
+            "L07-U09.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U09.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U09.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U09.column.2.p1",
+          "type": "connection",
+          "body": "売り場で二人の買い物を当てるゲームです。Max bought a cap and a scarf. May only bought a …（マックスは帽子とマフラーを買いました。メイが買ったのは…だけです）。画面に帽子、猫、時計、鍵の四枚の絵が現れます。次の名詞の最初が /kæ/ と聞こえたら、cap（帽子）と cat（猫）のどちらに目が向きそうですか。二人の買い物を比べているなら、先に名前が出た帽子が有力そうです。"
+        },
+        {
+          "id": "L07-U09.column.2.p2",
+          "type": "mechanism",
+          "body": "ただ、直前に帽子の話が出たので、only がなくても帽子を見たのかもしれません。調べるには、二文目から only を外した組を作ります。さらに一文目の cap を belt（ベルト）に替えて、候補の絵がどれも一文目で聞いた物と一致しない組を作ります。二つの変更を独立に行うと四通りです。帽子が一度話題に上ったことの効果を、only があるときとないときで比較できます。"
+        },
+        {
+          "id": "L07-U09.column.2.p3",
+          "type": "evidence",
+          "body": "Kim らの第一実験では、米語を母語とする大学生二十四人の視線が調べられました。四枚の絵には、名前の初めの音が似ている二つの物が含まれました。先の文で目的の物に触れるか、次の文に only があるかを変え、どの絵に目が向くかを記録しました。only の有無の両方で、目的語の最後の名詞が目立つように発音されていました。"
+        },
+        {
+          "id": "L07-U09.column.2.p4",
+          "type": "alternative",
+          "body": "分析した早い時間帯には、直前に物の名前が出ていた効果が見られ、only の有無による効果の違いは明確ではありませんでした。ところが後の時間帯では、先の文で名前が出たことによる促進が、only のある文で特に認められました。いつでも単に同じ物が気になっただけだと、この違いを説明しにくくなります。どの時点での比較なのかを省いて、結論だけを伝えることはできません。"
+        },
+        {
+          "id": "L07-U09.column.2.p5",
+          "type": "limitations",
+          "body": "画面にある候補のうち、先の文に出たものが一つだから絞りやすいという条件を忘れないでください。マフラーの絵も出したら、同じ方法だけでは帽子に決まりません。目が向くことは正答を確定することとも違います。売り場の例は教材用です。実際の連絡で only が聞こえたときは、先に挙がった物を候補に残し、最後の音まで確かめます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U09.column.2.c1",
+          "statement": "先行する言及と only の有無を操作した視線課題では、早期に言及の効果があり、後の区間では両要因の交互作用が見られた。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucOnlyStudy",
+              "locator": "Kim ら §2.1–§2.3、実験1の四条件と視線の時間帯別の結果",
+              "relation": "直前の言及だけで説明できるかを調べるため、名詞の最初の音が似る二項目を含む四枚の絵と四条件を自作した。"
+            }
+          ],
+          "limitations": "絵で候補が限られた一つの実験。視線の変化は全ての聞き手が予測だけで答えを確定できることを示さない。",
+          "blockRef": "L07-U09.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucOnlyStudy"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

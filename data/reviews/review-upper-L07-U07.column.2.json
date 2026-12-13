@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L07-U07.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U07.column.2",
+  "contentHash": "c4a61799aee84e6fb35c8369464c38853c03edb40e09457f4ebf2f99a09ebe48",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aSimpson",
+      "locator": "STAT 504 Lesson 5 の Simpson’s paradox",
+      "check": "第三の変数で条件を付けると全体と逆方向の関連が現れ得る旨を確認。各月の完了数八十四と四十六、比率をそろえた場合の六十と七十を検算し、修理店の因果効果とは分けた。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "工場の説明と末尾の留保が同じ段落だった。",
+      "resolution": "末尾の情報から独立した段落として再検討できる。",
+      "blocking": false
+    },
+    {
+      "problem": "比較対象の千箱にも地元向けが含まれるか不明だった。",
+      "resolution": "両月とも最初の千箱に地元向けを含むと明記し、設問で求める比較指標と合わせた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "作業台の変更後に種類別で率が上がっても合計は悪化する仕組みを、件数を等しくする再計算で検査。実績と比較用の仮定を区別し種類をそろえても残る別の説明を示す。"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L07-U09",
+  "schemaVersion": 1,
+  "entityId": "L07-U09",
+  "contentHash": "e68b904bf430f969aae0a0ef429d8347e7c14854dc131c098488bd38da7d7127",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucLimit",
+      "locator": "Collins COBUILD limit 動詞5・6と to を伴う例",
+      "check": "程度や量の上限、範囲の制限の用法と、ツアー参加人数・調査する台数・利用者の限定を照合した。"
+    },
+    {
+      "sourceRef": "ucEvery",
+      "locator": "Cambridge English Grammar Today、All or every? 冒頭と個別に注目する説明",
+      "check": "every で集まりの成員を一つ一つ取るため、音を運んだケーブルの全数と映像も運んだ部分集合の差に使える。"
+    },
+    {
+      "sourceRef": "ucOnly",
+      "locator": "Cambridge English Grammar Today、Only の位置と焦点の節",
+      "check": "主語を限定するときは前に置くが、ほかの要素を焦点とするときには動詞の前にも置く。目的語直前に限るという教え方にはしていない。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch の Contrasting and Clarifying、例示前後の強勢の説明",
+      "check": "色を比べるときと物を比べるときで別の語を強める練習は、同じ文や応答内で対立部分を際立たせる説明から妥当。"
+    },
+    {
+      "sourceRef": "ucSome",
+      "locator": "Davis §2、例5の some と発話の続き、知識状態による取消し",
+      "check": "全てではないという読みが追加の発言で取り消せることを照明の点検に移した。実際に消えている個数までは some から確定しない。"
+    },
+    {
+      "sourceRef": "ucOnlyStudy",
+      "locator": "Kim ら 実験1の参加者、四枚の絵と音声条件、早い区間と遅い区間の結果",
+      "check": "24人、言及の有無と only の条件、目的語の強勢、早い区間での言及効果、遅い区間での交互作用を照合した。既出の絵が唯一という限定も保持。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 原データの頻度順位と指紋",
+      "check": "limit 572、continuous 2652、biological 2658 を含め11見出しを照合。catalog は目録、knives は knife の複数形として扱っている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "some cards を「いくつかの種類のカード」と訳すと、提示されたカード個体だけにも当てはまる発言を種類別の条件に絞りすぎる。",
+      "resolution": "訳が「一部のカード」となり、解説は紙の券かカードかと利用者の区分を分けることを確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Only the black camera saved video as well. によって全台が保存できた静止画の話と、動画も保存した一台を分けられる。洗濯表示では同じ cover を残し only の位置を動かして対象と水温を切り分けた。",
+  "translation": "同じ画面で試したケーブルで、全てに当てはまる音声と二本に限る映像を訳し分けた。カードは種類の限定を外し、会員であることとどのカードを使えるかを分けた。",
+  "scope": "読めた地名と読み落とした数字を記事の判定基準に戻す。量の限定の作用域を確認する本編、会話の含意、絵の候補を絞る時間経過で三つの異なる問いが成立する。",
+  "audio": "11語のIPA・強勢と台本9本の音声割当を照合。二本の対話に二つの音声指定があり、単独の発話での対比と質問への訂正を分ける。試聴は行っていない。",
+  "assessment": "全数検査と一部にのみ該当する結果を照合するほか、時刻の判読には何を再試験すべきかを求める。雨天の試験、ファイル処理、企業調査、部署ごとの参加率という章試験の状況や解答の転記はない。"
+}

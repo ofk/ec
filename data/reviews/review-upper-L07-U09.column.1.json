@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L07-U09.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U09.column.1",
+  "contentHash": "74a41ef747ba5fe5cd2cd24bc44c9442eed18e7873aa9076246193a26308b781",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucSome",
+      "locator": "Davis §2、例5の some と発話の続き、知識状態による取消し",
+      "check": "全てではないという読みが追加の発言で取り消せることを照明の点検に移した。実際に消えている個数までは some から確定しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "some cards を「いくつかの種類のカード」と訳すと、提示されたカード個体だけにも当てはまる発言を種類別の条件に絞りすぎる。",
+      "resolution": "訳が「一部のカード」となり、解説は紙の券かカードかと利用者の区分を分けることを確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "照明を見る位置と求められた報告内容を変え、不点灯数を記録できるかという判断で含意の取消しを検証する。全てではないと明示する文が対照になり、何人が実際にその読みを選ぶかに踏み込まない。"
+}

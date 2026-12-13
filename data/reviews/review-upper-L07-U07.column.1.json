@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L07-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U07.column.1",
+  "contentHash": "a11e54a74439ecc459db44321374eb42e04b8e982bfdfad5169d995e3ceb6358",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aLogic",
+      "locator": "Chapter Eleven §11.1、条件文の前件肯定と後件肯定の形式",
+      "check": "後件が満たされる仕組みを増やすことで前件を結論できない例が作れる。シールに別の用途がある例で、前提と結論の真偽を検査できる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "工場の説明と末尾の留保が同じ段落だった。",
+      "resolution": "末尾の情報から独立した段落として再検討できる。",
+      "blocking": false
+    },
+    {
+      "problem": "比較対象の千箱にも地元向けが含まれるか不明だった。",
+      "resolution": "両月とも最初の千箱に地元向けを含むと明記し、設問で求める比較指標と合わせた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "シールを貼る規則を二つの欄に置き、修理に使ったという反例で前件の真偽を検査する。たまたま結論が合った場合や規則の運用が揺れる場合を分ける点がよい。"
+}

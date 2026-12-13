@@ -72,3 +72,14 @@ test("the opening B1 unit reserves distinct retrieval, later use and review in t
     true,
   );
 });
+test("a single block or a detached Japanese question cannot stand in for two English paragraphs", () => {
+  const l = lesson.parse(json("data/lessons/L07-U01"));
+  const a = l.activities.find((a) => a.stage === "processing")!;
+  const errors = () =>
+    checkUpper(units, plans, [l], false, order).issues.filter((i) => i.field === "processing");
+  expect(errors()).toEqual([]);
+  a.prompt = a.prompt.replaceAll("\n", " ");
+  expect(errors()).toHaveLength(1);
+  a.prompt += "\n\nどのように判断しますか。";
+  expect(errors()).toHaveLength(1);
+});

@@ -1,0 +1,34 @@
+{
+  "id": "review-upper-L07-U08.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U08.column.1",
+  "contentHash": "d6a9f89e804da41fdf2a2db97cfec94b78e3af236dd9775df36c3432518e6392",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bNoun",
+      "locator": "Noun phrases: dependent words、Complements、Postmodifiers、claim の表",
+      "check": "名詞を補う内容の節と特定のための修飾部の違い、両者を続ける形を確認。作例で the team が共通でも相違が残る。"
+    },
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation、which/that、Omitting the relative pronoun",
+      "check": "対象を特定する関係節と目的語に対応する関係代名詞の省略に照合。先行名詞を主語で戻す例は区別されている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "目的語の every box を加えて修飾と内容の読みを対照し、that 直後の品詞だけを見ても使い分けられないことを示す。主語を補う場合と目的語を示さない用法の限界まで明瞭。"
+}
