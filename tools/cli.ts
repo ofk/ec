@@ -10,6 +10,7 @@ import { finalExam, finalReview } from "../schemas/final.ts";
 import { checkFinals, outputFinals, reviewFinals } from "./finals.ts";
 import { outline, lexicon, school, sequence, schoolVocabulary } from "../schemas/catalog.ts";
 import { checkContexts } from "./contexts.ts";
+import { inputProfile } from "./vocabulary-planning.ts";
 import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
 import { reviewRecord } from "../schemas/review.ts";
 import { reviewTargets, accepted } from "./reviews.ts";
@@ -298,6 +299,7 @@ output(reportDir + "coverage.json", {
   expectedUnits,
   missing,
   lexemes,
+  inputProfile: inputProfile(lessons, finals),
   contexts: contexts?.progress,
   ...detail,
 });

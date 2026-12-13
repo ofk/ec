@@ -1,5 +1,41 @@
 import { expect, test } from "vitest";
-import { schoolPlanning } from "../../tools/vocabulary-planning.ts";
+import { inputProfile, schoolPlanning } from "../../tools/vocabulary-planning.ts";
+
+test("input statistics count repeats, isolate unseen forms and keep test passages private", () => {
+  const report = inputProfile(
+    [
+      {
+        id: "L01-U01",
+        words: [{ lemma: "walk", forms: ["walk", "walked"] }],
+        sentences: [],
+        activities: [],
+      },
+      {
+        id: "L00-U01",
+        words: [{ lemma: "walk", forms: ["walk"] }],
+        sentences: [
+          { id: "a", tokens: ["Walk", "walk", "walked", "Jo"].map((surface) => ({ surface })) },
+          { id: "b", tokens: [{ surface: "walk" }] },
+        ],
+        activities: [{ sentenceRef: "a" }, { sentenceRef: "a" }],
+      },
+    ],
+    [
+      {
+        id: "final-L00",
+        levelRef: "L00",
+        reading: { passage: "Jo walked." },
+        listening: { passage: "Walk!" },
+      },
+    ],
+  );
+  expect(report.units[0].examples).toMatchObject({ total: 5, prior: 0, current: 3, unmatched: 2 });
+  expect(report.units[0].listening).toMatchObject({ total: 4, unmatchedRate: 0.5 });
+  expect(report.units[1].examples.unmatchedRate).toBeNull();
+  expect(report.finals[0].reading.unmatchedRate).toBe(1);
+  expect(report.finals[0].listening.prior).toBe(1);
+  expect(JSON.stringify(report)).not.toContain("Jo");
+});
 
 function unit(id: string, lemmas: string[], examples: string[] = []) {
   return {

@@ -1,4 +1,5 @@
 import type { Lesson } from "../schemas/model.ts";
+import type { FinalExam } from "../schemas/final.ts";
 
 export const primaryEnd = "L02-U12";
 export const juniorEnd = "L04-U12";
@@ -11,6 +12,63 @@ type Material = {
   words: Pick<Lesson["words"][number], "lemma" | "forms">[];
   sentences: { tokens: { surface: string }[] }[];
 };
+
+type Sample = Omit<Material, "sentences"> & {
+  activities: { sentenceRef?: string }[];
+  sentences: { id: string; tokens: { surface: string }[] }[];
+};
+type Paper = Pick<FinalExam, "id" | "levelRef"> &
+  Record<"reading" | "listening", { passage: string }>;
+
+// Never use future inflections, even when a lemma already occurs in an earlier chapter.
+export function inputProfile(lessons: Sample[], exams: Paper[]) {
+  const first = new Map<string, string>();
+  const ordered = lessons.toSorted((a, b) => a.id.localeCompare(b.id, "en"));
+  for (const l of ordered)
+    for (const w of l.words)
+      for (const form of w.forms) {
+        const key = form.toLowerCase();
+        if (!first.has(key)) first.set(key, l.id);
+      }
+  function count(tokens: string[], end: string, unit?: string) {
+    let prior = 0;
+    let current = 0;
+    for (const t of tokens) {
+      const introduced = first.get(t.toLowerCase());
+      if (!introduced || introduced > end) continue;
+      if (introduced === unit) current++;
+      else prior++;
+    }
+    const total = tokens.length;
+    const unmatched = total - prior - current;
+    return { total, prior, current, unmatched, unmatchedRate: total ? unmatched / total : null };
+  }
+  return {
+    scope:
+      "章の全例文と活動で音声参照された例文（部分集合、各例一度）。別紙試験は段階末までの登録語形と読解・聴解本文を照合し、本文を出力しない。延べ語数。大小文字を無視し、語注・固有名・短縮形でも登録のない表記は未一致。語義や習得を判定しない。",
+    units: ordered.map((l) => {
+      const refs = new Set(l.activities.map((a) => a.sentenceRef).filter(Boolean));
+      const all = l.sentences.flatMap((s) => s.tokens.map((t) => t.surface));
+      const heard = l.sentences
+        .filter((s) => refs.has(s.id))
+        .flatMap((s) => s.tokens.map((t) => t.surface));
+      return {
+        unitRef: l.id,
+        examples: count(all, l.id, l.id),
+        listening: count(heard, l.id, l.id),
+      };
+    }),
+    finals: exams.map((f) => {
+      const sample = (s: string) =>
+        count(s.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) ?? [], f.levelRef + "-U12");
+      return {
+        examRef: f.id,
+        reading: sample(f.reading.passage),
+        listening: sample(f.listening.passage),
+      };
+    }),
+  };
+}
 
 // Project the two school counts after all scheduled introductions have taken place.
 // Keep the earliest deadline or actual lesson for each spelling, including early moves.
