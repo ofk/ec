@@ -8,7 +8,8 @@
     "helloRef",
     "hiRef",
     "retrieval",
-    "primaryGuide"
+    "primaryGuide",
+    "vocatives"
   ],
   "introduction": "短い挨拶にも、音を語にまとめ、語順から相手を知り、場面に合う言葉を返すという仕事があります。ここでは会議に入ってきた二人のやり取りを使い、読み・聞き・書き・発話のどこまで自然にできるかを確かめます。",
   "summary": "挨拶を選び、相手を決める。名前を添えるときは相手の名を使います。翌日は名前を変えて、音から意味、意味から声の順に試してください。",
@@ -429,8 +430,8 @@
     {
       "id": "greet-apply",
       "stage": "transfer",
-      "prompt": "あなたは受付係です。案内係が呼んだ人を名札 Ben（ベン）と Kim（キム）から選び、その人には聞こえた語と音節数の違う挨拶で声をかけ、もう一人には元の語でチャットを送ってください。",
-      "answer": "名札はキム。キムへの一例は Hello, Kim!　ベンへの一例は Hi, Ben!",
+      "prompt": "あなたは受付係です。案内係の声を聞き、名札 Ben（ベン）と Kim（キム）から呼ばれた人を選びます。その人に、今聞こえた挨拶と音節数が違う語で声をかけ、もう一人には元の語でチャットを送ってください。",
+      "answer": "名札はベン。ベンには Hi, Ben! と声をかけ、キムには Hello, Kim! と書けます。",
       "reason": "声をかけた人と呼ばれた人の位置を整理し、場面が変わっても宛先を保てたかを確かめます。間違えたら例を見ずに役割から再構成します。",
       "objectiveRefs": [
         "greet-reading",
@@ -444,7 +445,7 @@
         "address.after",
         "greeting.beats"
       ],
-      "sentenceRef": "line-6"
+      "sentenceRef": "line-5"
     }
   ],
   "columns": [
@@ -539,6 +540,138 @@
           "blockRef": "memory-mechanism"
         }
       ]
+    },
+    {
+      "id": "names-in-dialogue",
+      "title": "呼びかけの位置と役割",
+      "category": "会話分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "二人しかいないのに、なぜ相手の名前を言うのか。",
+      "requiredUnitRefs": [
+        "L00-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "greet-reading",
+        "greet-speaking"
+      ],
+      "questions": [
+        {
+          "question": "二人しかいないのに、なぜ相手の名前を言うのか。",
+          "answerRefs": [
+            "address-block-1",
+            "address-block-2",
+            "address-block-4",
+            "address-block-5"
+          ]
+        },
+        {
+          "question": "呼びかけが冒頭か途中かはどう決まるか。",
+          "answerRefs": [
+            "address-block-3"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "address-block-1",
+        "address-block-3"
+      ],
+      "connectionRefs": [
+        "address-block-0"
+      ],
+      "blocks": [
+        {
+          "id": "address-block-0",
+          "type": "connection",
+          "body": "サムとミアが二人だけで話しているところを考えます。ミアの Hello.（こんにちは）に、サムが Hi, Mia!（ミア、やあ）と答えました。第三者がいなければ、Hi! だけでも誰に答えたかは分かります。では、この Mia は余分でしょうか。今度は三人目のベンを加えてみます。ベンとミアが同時に入ってきたとき、名前を添えると、どちらに先に応じたかがはっきりします。まず、相手を特定するための情報量は、場面にいる人の数や直前の会話によって変わると分かります。"
+        },
+        {
+          "id": "address-block-1",
+          "type": "mechanism",
+          "body": "二人のときにも名前が働く理由を探るには、発話を時間順に考えると便利です。Sam!（サム！）と先に呼べば、続きが来る前にサムは自分が聞き手に選ばれたと分かります。逆に Hello, Sam.（サム、こんにちは）では、挨拶の開始を聞いた後で、その挨拶が自分に向けられたと確かめます。すでに二人で話しているなら、わざわざ呼ぶことが、相手を個人として扱っているという合図にもなり得ます。同じ名前でも、注意を引きたいときと、直前の言葉に親しさを添えたいときとでは、置きたくなる位置が違うかもしれません。"
+        },
+        {
+          "id": "address-block-2",
+          "type": "evidence",
+          "body": "McCarthy と O’Keeffe は、親しい人同士のくだけた会話を収めた資料から呼びかけの例を100件選び、アイルランドのラジオ番組 Liveline の電話資料に現れた232件と比べました。ここでの単位は、文法上の一文よりも、ある人が続けて話す一回の発話です。日常会話では末尾が60件で最も多く、番組では冒頭が94件、末尾が71件でした。番組の94を日常会話の60と直接比べると、分母も位置も違ってしまいます。末尾だけを比べると、日常会話の60%に対して番組では約31%です。"
+        },
+        {
+          "id": "address-block-3",
+          "type": "mechanism",
+          "body": "どこからを冒頭と呼ぶかにも落とし穴があります。例えば「ええと、サム、相談なんだけど」と始めたとします。音の並びだけ見ればサムは途中です。「ええと」を本題に入る前の合図と捉えれば、呼びかけが本題の先頭になります。これは仕組みを示すために作った日本語の例です。研究では、日常会話で当初は途中と数えた22件のうち9件をこうした前置きのある冒頭として捉え直しました。すると冒頭は12件から21件へ、途中は13件へ移ります。発話そのものは同じでも、区切りを決める分析によって見える分布が変わります。"
+        },
+        {
+          "id": "address-block-4",
+          "type": "alternative",
+          "body": "番組で冒頭が目立つのは、視線が使えない電話だからでしょうか。それだけなら、同じ電話で話す司会者と参加者に似た傾向が出そうです。ところが番組の開始場面には、司会者が先に名前を呼び、参加者が返答の末尾で呼び返す型もありました。最初に発言権を渡す側と、受け取って応じる側の役割の違いでも、位置の偏りが生じ得ます。放送では聞いている大勢の人に対話の相手を知らせる必要もあります。この比較だけから、電話という条件の寄与だけを切り出すことはできません。"
+        },
+        {
+          "id": "address-block-5",
+          "type": "limitations",
+          "body": "日常会話の標本には同じ呼び名の採用数に上限があり、番組では資料内の全例を拾っています。調べたのは挨拶以外も含む呼びかけで、親しさを実験的に変えた研究でもありません。発話の末尾に名前を付ければ必ず親しく聞こえる、という規則は導けません。強く言った Sam! は注意にも叱責にもなります。次に二人だけの通話で挨拶をするときには、宛先を区別する必要と、関係をどう示したいかを別々に考えられます。ここでは同時代の使い方を比較しており、英語の呼びかけが歴史上どう変化したかは分かりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "address-claim-1",
+          "statement": "相手の特定以外に、二者の関係を示す機能があり得る。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "vocatives",
+              "locator": "§7, PDF p.31",
+              "relation": "著者による状況の分類と機能の解釈"
+            }
+          ],
+          "limitations": "名前の有無を操作した実験ではない。",
+          "blockRef": "address-block-1"
+        },
+        {
+          "id": "address-claim-2",
+          "statement": "二資料で呼びかけの位置の分布が違う。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "vocatives",
+              "locator": "§4, Fig. 2・7・8 (PDF pp.7, 15, 27)",
+              "relation": "抽出条件と位置別件数"
+            }
+          ],
+          "limitations": "ジャンルと抽出法が異なる。",
+          "blockRef": "address-block-2"
+        },
+        {
+          "id": "address-claim-3",
+          "statement": "前置きの後の9件を冒頭に再分類した。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "vocatives",
+              "locator": "§5.9, PDF pp.14–15",
+              "relation": "再分類前の本文と Fig. 2"
+            }
+          ],
+          "limitations": "区切りの分析に依存する。",
+          "blockRef": "address-block-3"
+        },
+        {
+          "id": "address-claim-4",
+          "statement": "司会者と参加者で名前を呼び合う位置が違う開始例がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "vocatives",
+              "locator": "PDF pp.27–28, Fig. 8 直後",
+              "relation": "開始場面の記述"
+            }
+          ],
+          "limitations": "すべての通話には一般化できない。",
+          "blockRef": "address-block-4"
+        }
+      ],
+      "sourceRefs": [
+        "vocatives"
+      ],
+      "reviewStatus": "pending"
     }
   ]
 }

@@ -77,16 +77,21 @@ test("qualification, no column state, reload, history and restore", async ({ pag
   await expect(page.locator("#save")).toBeHidden();
   await submit(page, await result(page));
   await page.goto(column);
-  const details = page.locator("[data-required] details");
+  const details = page.locator("#retrieve-after-success details");
+  const other = page.locator("#names-in-dialogue details");
+  await expect(page.locator("[data-required] details")).toHaveCount(2);
   await expect(details).toHaveCount(1);
   await expect(details).not.toHaveAttribute("open", "");
   await expect(page.locator("[data-status]")).toHaveText("章合格");
   const before = await snapshot(page);
   await details.locator("summary").click();
   await expect(details).toContainText(bodyText);
+  await other.locator("summary").click();
+  await expect(page.locator("[data-required] details[open]")).toHaveCount(2);
   expect(await snapshot(page)).toBe(before);
   expect(await page.evaluate(() => sessionStorage.length)).toBe(0);
   await page.reload();
+  await expect(page.locator("[data-required] details[open]")).toHaveCount(0);
   await expect(details).not.toHaveAttribute("open", "");
   await details.locator("summary").click();
   await page.goto("/progress/");
@@ -160,7 +165,8 @@ test("copy fallback, qualification vs school and external records", async ({ pag
 test("no JavaScript", async ({ browser }) => {
   const page = await browser.newPage({ javaScriptEnabled: false });
   await page.goto("http://127.0.0.1:4387" + column);
-  await expect(page.locator("[data-lock]")).toBeVisible();
+  await expect(page.locator("[data-lock]")).toHaveCount(2);
+  await expect(page.locator("[data-lock]").first()).toBeVisible();
   await expect(page.locator("[data-required] details")).toHaveCount(0);
   await page.close();
 });

@@ -46,3 +46,7 @@ b72dcc1 に続き ADR-0005。mise run gate で18件成功。試験結果の固�
 ## 初章の静的プレビュー
 
 5a370c1 に続いて ADR-0006。mise run build:preview で dist/preview に22 HTML・1 JS・8 WAV、2回分の生成物 SHA-256 一覧が cmp 一致。Astro 7 の自動バックグラウンド起動を避けるためローカル preview は --ignore-lock を使用。自動起動した自分のプロセスは astro preview stop で終了。mise run test:e2e:preview は Chromium 8件成功（全22経路、幅320/390/1280、文字100/150%、破損・復元、既読、未評価、履歴復元、開閉と保存の分離、JSなし、日付、外部記録）。実機は未検証。mise run build、mise exec -- pnpm build は各1で拒否。private/public も未許可27件を含み拒否。音声の人手確認・独立レビュー、全量と正式版 E2E は未実施。
+
+## 初章の根拠照合と追補
+
+1fe904d の後に2本目のコラム names-in-dialogue を追加。data/lessons/L00-U01.json の SHA-256 は 2fc39f7c2c4d7ca5e1e5ab016c407623f33f515f4ec51fddb24cf9dc63821bd4。作成者による照合（独立採点なし）。McCarthy・O’Keeffe の PDF §4・§5.9 と原図7で抽出法・再分類・電話資料の件数を確認。頻度から原因の断定を避け、資料の抽出法の差を明記。retrieve-after-success は PDF p.4 の図1と遅延再生の本文を再照合。転移課題で直前の音声と宛先を再使用していたため、聴解課題の別の発話に切り替えて異なる役割を要求。新録音での転移は未確認。mise run build:preview と test:e2e:preview 再実行、2本同時展開・再読込時の初期閉を含む8件成功。

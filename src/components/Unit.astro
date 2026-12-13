@@ -4,6 +4,16 @@ interface Props {
   lesson: Lesson;
   plan: Plan;
 }
+const confidence = {
+  attested: "文献で確認",
+  reconstructed: "再構",
+  established: "確立した知見",
+  supported_hypothesis: "資料と整合する仮説",
+  contested: "議論あり",
+  speculative: "推測",
+  counterfactual: "反実仮想",
+  pedagogical_analogy: "学習用の比喩",
+};
 const { lesson: l, plan: p } = Astro.props;
 const labels = {
   diagnosis: "初見の診断",
@@ -153,7 +163,7 @@ const labels = {
           <h4>根拠と限界</h4>
           {c.claims.map((claim) => (
             <p>
-              {claim.statement}（{claim.status}）{claim.limitations}{" "}
+              {claim.statement}（{confidence[claim.status]}）{claim.limitations}{" "}
               {claim.evidence.map((e) => (
                 <a href={"/sources/#" + e.sourceRef}>{e.locator}</a>
               ))}
