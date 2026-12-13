@@ -1,0 +1,23 @@
+{
+  "id": "L03-U01",
+  "schemaVersion": 1,
+  "author": "codex-scenes_a",
+  "reviewer": "codex-scenes_c",
+  "method": "independent-ai",
+  "reviewedAt": "2026-12-13",
+  "fingerprint": "c428b6ddf8f1f05a36c5eed49e3336af5bf482e35c4cd898d0c60fbfe12e71b5",
+  "status": "accepted",
+  "assessment": "部屋の位置や円内の画像の描写から詩の占めるページ数、機器の検索、在庫管理、平均年齢、生産の減少まで25例。旧文と異なる人や物、問いで、位置・程度・因果の解釈を確認できる。扉二枚を閉めてほしいという依頼と、検索機能を使うキーの説明を追加語注と照合した。",
+  "findings": [
+    {
+      "problem": "機器の key と担当を示す in charge of は、鍵や料金の請求という既習の意味だけでは読み取りにくい。",
+      "resolution": "各例に機器のキー、〜を担当してという語注を追加し、訳を再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "close の自動詞用法や search の動詞用法から、各文の役割が分かりにくい。",
+      "resolution": "依頼で扉を対象にする「閉める」と、function の種類を示す「検索」を語注で区別した。",
+      "blocking": false
+    }
+  ]
+}

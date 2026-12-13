@@ -682,6 +682,8 @@ if (find("backup-text")) {
         s.skips.length +
         " 件、復習 " +
         s.cards.length +
+        " 件、学習時間 " +
+        s.study.length +
         " 件、外部試験 " +
         s.external.length +
         " 件。現在の履歴を置き換えます。";

@@ -1,6 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { key } from "../../src/lib/progress.ts";
+import { key, empty, type Catalog } from "../../src/lib/progress.ts";
 import { settingsFromEnv } from "../../tools/build-settings.ts";
 const { profile, edition, outputKey } = settingsFromEnv();
 const manifest = JSON.parse(readFileSync("generated/output-" + outputKey + ".json", "utf8"));
@@ -530,3 +530,52 @@ test("study minutes survive reload without chapter credit, duplicate records or 
   await page.click("#study-log button");
   await expect(page.locator("#study-total")).toHaveText("未記録");
 });
+if (edition === "school") {
+  test("the last review stays in school and returns to the final reflection", async ({ page }) => {
+    expect(routes.filter((r) => r.startsWith("recap/"))).toHaveLength(60);
+    await page.goto("/units/L04-U12/#review");
+    await page.getByRole("link", { name: "学校課程の総復習へ" }).click();
+    await expect(page).toHaveURL("/recap/school-end/");
+    await expect(page.locator("[data-recap^='L04-U12.']").first()).toBeVisible();
+    await expect(page.locator("[data-recap] details[open]")).toHaveCount(0);
+    await page.getByRole("link", { name: "← 最終章の振り返り" }).click();
+    await expect(page).toHaveURL("/units/L04-U12/#review");
+  });
+  test("restoring all assessed chapters and five graded exams reaches school completion without reading columns", async ({
+    page,
+  }) => {
+    const catalog = JSON.parse(readFileSync("generated/progress-catalog.json", "utf8")) as Catalog;
+    const state = empty(catalog);
+    state.attempts = catalog.rules.map((r) => ({
+      assessmentId: r.exam,
+      attemptId: crypto.randomUUID(),
+      mode: "qualification",
+      method: "audio-ai",
+      scores: Array(20).fill(4),
+      at: "2026-01-01T00:00:00.000Z",
+    }));
+    state.finals = catalog.finals!.map((k) => ({
+      day: "2026-01-02",
+      minutes: null,
+      sheet: {
+        ...k,
+        reading: [5, 5, 5, 5, 0],
+        listening: [5, 5, 5, 5, 0],
+        speaking: [4, 4, 4, 4, 4],
+        writing: [4, 4, 4, 4, 4],
+      },
+    }));
+    await page.goto("/progress/");
+    await page.fill("#backup-text", JSON.stringify(state));
+    await page.click("#inspect");
+    await page.click("#replace");
+    await expect(page.locator("#school-result")).toContainText("義務教育の英語範囲を修了");
+    await expect(page.locator("#school-result")).toContainText("142/142");
+    await expect(page.locator("#unassessed")).toBeHidden();
+    await page.goto("/");
+    await expect(page.locator("#milestone")).toContainText("義務教育の英語範囲を修了");
+    await page.goto("/units/L04-U12/#columns");
+    await expect(page.locator("[data-required] details")).toHaveCount(2);
+    await expect(page.locator("[data-required] details[open]")).toHaveCount(0);
+  });
+}

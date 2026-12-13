@@ -5,8 +5,14 @@
   "reviewer": "codex-scenes_c",
   "method": "independent-ai",
   "reviewedAt": "2026-12-13",
-  "fingerprint": "41314d7eb72d39cdbea30d7dfdee432ad41c10bad6bdb76eab56b58771e57bd3",
+  "fingerprint": "683b2ec0eda400c69c7c832cac87cbd6716f8ab14571617beaa2eba6d4c6c88b",
   "status": "accepted",
-  "assessment": "人と場所、出発時と携行品、通学手段と理由の問いを分けて確認した。階と列、出席者と会員の区別、支援の有無についての whether を含む10例で、対象語の語義を変えずに新しい回答場面が作られている。",
-  "findings": []
+  "assessment": "人と場所、出発時と携行品、通学手段と理由の問いを分けて確認した。階と列、出席者と会員の区別、支援の有無についての whether を含む10例で、対象語の語義を変えずに新しい回答場面が作られている。第二例の出発時を尋ねる動詞と、続く携行品の問いを語注込みで再確認した。",
+  "findings": [
+    {
+      "problem": "leave の後に物が来ない問いで、置いていくという既習義だけでは解釈しにくい。",
+      "resolution": "出発するという注を付け、When が尋ねる時点を特定できる。",
+      "blocking": false
+    }
+  ]
 }

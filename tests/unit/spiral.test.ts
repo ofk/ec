@@ -93,3 +93,35 @@ test("each primary sense is retrieved once, including the bridge to L03", () => 
   expect(targets.toSorted()).toEqual(required.toSorted());
   expect(scheduled.get("L03-U01")!.some((r) => r.source === "L02-U12")).toBe(true);
 });
+test("every planned school sense has a different, signed context and audio within the five levels", () => {
+  const school = expectedUnits.slice(0, 60);
+  const groups = school.map((id) => spiral.parse(read("spiral/" + id)));
+  const syllabus = school.map((id) => plan.parse(read("curriculum/units/" + id)));
+  const units = school.map((id) => lesson.parse(read("lessons/" + id)));
+  const approved = school.map((id) => spiralReview.parse(read("spiral-reviews/" + id)));
+  const exams = Array.from({ length: 5 }, (_, i) =>
+    finalExam.parse(read("curriculum/finals/final-L0" + i)),
+  );
+  const res = checkSpiral(
+    groups,
+    approved,
+    syllabus,
+    units,
+    exams,
+    rightsList,
+    "personal",
+    asset,
+    true,
+  );
+  expect(res.issues).toEqual([]);
+  expect(res.coverage.required).toBe(2433);
+  expect(res.coverage.linked).toEqual(res.coverage.required);
+  expect(res.coverage.inLaterChapters + res.coverage.finalReview.senses).toBe(2433);
+  expect(res.coverage.missing).toEqual([]);
+  const sets = reviewSets(groups);
+  expect([...sets.keys()].toSorted()).toEqual([...school.slice(1), endReview]);
+  expect(sets.get(endReview)!.filter((e) => e.source === "L04-U12")).toHaveLength(
+    groups.at(-1)!.entries.length,
+  );
+  expect(res.coverage.schedule.every((r) => r.at === endReview || r.at > r.source)).toBe(true);
+});

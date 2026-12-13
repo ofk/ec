@@ -5,13 +5,18 @@
   "reviewer": "codex-scenes_c",
   "method": "independent-ai",
   "reviewedAt": "2026-12-13",
-  "fingerprint": "61e71bf158cfb771482f3972ec72c542eaeb5614dc68960d73aef0bc75832f51",
+  "fingerprint": "3478e73f24919e24ab0977285dd4d98e1664ed6519179122fe008deafa2a9138",
   "status": "accepted",
-  "assessment": "バスの行き先、始発電車、運転の可否と月額の問いで、移動手段から支払いまで語義が一貫している。無記名注文を店側から客側の視点に替えた場面も成立する。13例を見直し、最後の接続を再照合した。",
+  "assessment": "バスの行き先、始発電車、運転の可否と月額の問いで、移動手段から支払いまで語義が一貫している。無記名注文を店側から客側の視点に替えた場面も成立する。13例を見直し、最後の接続を再照合した。追加の語注では、第三例の列車を主語にする leaves が七時の出発を指すと確認した。",
   "findings": [
     {
       "problem": "当初はお金の問題と事実が必要なことの対照が見えにくかった。",
       "resolution": "事実の明白さと主な問題について意見が割れることを対置し、however の働きを語注と和訳でも確認できるようになった。",
+      "blocking": false
+    },
+    {
+      "problem": "既習の「置いていく」では、My train leaves at seven. の目的語を探してしまう。",
+      "resolution": "列車が出発する意味を補い、時刻の訳と一致させた。",
       "blocking": false
     }
   ]

@@ -1,8 +1,8 @@
 import type { Lesson, Plan, Rights, Target } from "../schemas/model.ts";
 import type { FinalExam } from "../schemas/final.ts";
 import type { Spiral, SpiralReview } from "../schemas/spiral.ts";
-import { expectedUnits, issue, sha, permitted, type Issue } from "./validate.ts";
-const units = expectedUnits.slice(0, 60);
+import { requiredUnits, issue, sha, permitted, type Issue } from "./validate.ts";
+const units = requiredUnits("school");
 export const endReview = "school-end";
 export function destination(id: string, index: number) {
   const pos = units.indexOf(id);
@@ -112,7 +112,7 @@ export function checkSpiral(
       if (new Set(forms).size !== forms.length || forms.some((f) => !words.includes(f)))
         error("VOC-03", "語注と語形を確認");
       for (const w of new Set(words)) {
-        if (!forms.includes(w) && (known.get(w) ?? "~") > (at === endReview ? units[59] : at))
+        if (!forms.includes(w) && (known.get(w) ?? "~") > (at === endReview ? units.at(-1)! : at))
           error("VOC-03", "復習時点にない表記に語注が必要 " + w);
       }
       if (!permitted(licenses, target, row.audio.rightsRef)) error("RGT-01", "音声の権利を確認");
@@ -137,9 +137,21 @@ export function checkSpiral(
   if (strict)
     for (const id of units)
       if (!count.has(id)) issues.push(issue("VOC-02", id, "spiral", "章をまたぐ復習が未定義"));
+  const terminal = schedule.filter((row) => row.at === endReview);
   return {
     issues,
-    coverage: { required: required.length, linked: claims.size, missing, schedule },
+    coverage: {
+      required: required.length,
+      linked: claims.size,
+      missing,
+      inLaterChapters: schedule.filter((row) => row.at !== endReview).flatMap((row) => row.targets)
+        .length,
+      finalReview: {
+        questions: terminal.length,
+        senses: terminal.flatMap((row) => row.targets).length,
+      },
+      schedule,
+    },
   };
 }
 type Entry = Spiral["entries"][number];

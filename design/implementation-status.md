@@ -1,5 +1,11 @@
 # 実装状態（2026-12-13）
 
+## 全語義の復習を学校範囲に収録（2026-12-13）
+
+前回 `e20402a`。[ADR-0022](decisions/0022-spiral.md) のL03・L04計24章に614問1,671語義を追加。再点検した11章32例で同綴別義等の語注34件を追加、独立再審査を実施。全941問で別の章2,287語義と末尾の総復習57問146語義を合わせ2,433/2,433語義。音声を再合成して照合（`generated/redoAudio3.log` と `generated/redoAudio4.log`）。開発時に検出した fit の語注重複を除去。復習のAI審査60/60、指摘欄57件、重大な未解決指摘0。
+
+学校版の検証・67テスト・2,626ページの生成成功、試聴票・履歴復元からの修了・総復習など4件をブラウザで検査（`generated/checkRecapEnd.log`、`generated/finalSchoolAll.log`）。併せて調べたところ、従来例文の音声19件に画面上の再生操作がなかった。移動先の静的検査を含め後続で対応。
+
 ## L01・L02の別文脈の復習（2026-12-13）
 
 前回 `f849e96`。[ADR-0022](decisions/0022-spiral.md) の24章262問・636語義を追加。L00と合わせて36章327問・762語義。独立AI審査で8件の指摘を修正後に確認。新しい音声は `mise exec -- node tools/synthesize.mjs data/spiral/L01-U01.json` のように1章ずつ再合成できる。36章327件で指紋一致（`generated/redoAudio01.log` と `generated/redoAudio2.log`）。連続した長い合成でmeSpeakが停止したため章ごとに別プロセスで再生成した。`mise run gate` 66件成功（`generated/recapPrimaryFinal.log`）。L03とL04は別バッチ。
