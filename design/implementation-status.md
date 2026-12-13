@@ -1,5 +1,72 @@
 # 実装状態（2026-12-13）
 
+## 義務教育範囲の再開地点
+
+2026-12-13。L00〜L04の60章すべてに本文・章試験・聴解音声・コラムがあり、5段階分の別紙試験を生成できる。**未完了**。必要な語彙量と書誌の正式確認が残るので、義務教育範囲の修了を保証しない。学習UIと既定ビルドの全量条件は変更していない。コミット前の起点は `e9038bb`、作業先は main。GitHub CI・push・公開・デプロイなし。
+
+| 検証対象           | 結果                                                                                                                                                                                                                                                           |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 章の正本           | 本文60、章別の固定試験仕様60、段階試験5、語義項目267、構文・表現71、音声規則60、例文364、活動936、コラム62、書誌86                                                                                                                                             |
+| 音声               | 章教材631（単語267、例文364）と別紙試験5。原稿、参照、WAV、 SHA-256 を検査。教材631件はChromiumで復号と信号を確認。発音の実聴は未実施                                                                                                                          |
+| 章仕様内の機械照合 | 語義267/267、構文71/71、音声60/60、技能目標240/240。全ての導入・説明・練習・再訪・転移・評価仕様を参照。外部の網羅性や学習者の得点を表す数ではない                                                                                                             |
+| 学校項目           | 小学校（外国語活動含む）62/63、中学78/79。現行の基準142件のうち未対応は primary-022 と junior-023。指導・練習・評価への参照で、個別学習者の習得判定は含まない                                                                                                  |
+| 学校の語数         | 小学校149/600で451不足、中学追加44/1,600で1,556不足。重複を除く見出し総数193。公式指定の単語一覧とはみなさない                                                                                                                                                 |
+| NGSL 1.2           | 全体185/2,809。L00の82/82は予定内。L04までの割当2,201のうち124は予定内、58は導入遅れ、2,019は未導入。L04より後の割当を先に教えた3語とリスト外8語は別扱い                                                                                                       |
+| 独立AI審査         | 現行の60章と62コラムの122件および段階試験5件が現版の指紋と一致。コラム90〜98点。現行記録の指摘欄は53件と段階試験10件、改訂前と同じ指摘を重複集計しない。現行122件の blocking は0。人による専門審査・音声実聴・実際の学習効果や難度校正は未実施                 |
+| 再確認             | 本文とコラムは過去版を含む271記録。149件は旧版の証跡で現行承認に算入しない。差分再確認では現行版への変更内容と前版の審査根拠を区別した。独立審査を通った章でも所引の外部資料自体は pending のまま。Anderson の一部の節や send/get など抜粋指紋の再現未確認あり |
+| コラム             | 単数と複数の歴史稿を含む。設計目安の1章2〜3本に対し60章で62本。追加候補は設計06を参照。読み終えることは進級条件にしない                                                                                                                                        |
+| 権利               | 独自教材、書誌、合成音声の利用条件は `data/rights/` を参照                                                                                                                                                                                                     |
+
+### コマンドと証跡
+
+- `mise run gate` は部分検証0エラー、整形・lint・型検査、単体と統合38件に成功。各コミットのフックでも実施した。
+- `mise run build:preview` は405ページを `dist/preview/` に生成。受験者と試験官用紙、音声、白紙の採点票は `generated/finals-preview/final-L00/` 〜 `final-L04/`。採点と閲覧は [README](../README.md) に記載。段階試験は対話相手を要し、結果はブラウザの履歴や段階修了判定に未接続。
+- `mise run test:e2e:preview` は19件成功。320、390、1280pxと150%文字拡大、既習スキップ、音声なし、振り返りの位置、コラムの解放と非保存・再読込、音声復号を確認。実行ログは `generated/completeSchoolPreview.log`、`generated/completeSchoolBrowser.log`。
+- `mise run verify` は整形・lint後の完全版検証で終了1。155件の内訳は未確定書誌 QA-01 が86、L05〜L09の欠章 CUR-01 が60、段階試験 ASM-01 が5、学校対応 CUR-03 が2、全章仕様 CUR-02 と語彙 VOC-01 が各1。後続の完全版テスト・ビルド・ブラウザ検査は未実行。完全版検証ログは `generated/fullSchool.log`。詳細は `reports/validation.json` と `reports/coverage.json`、審査は `reports/reviews/index.json` と `history.json`。レポートは検証のたびに再生成され、Git管理外。
+
+### 次の作業
+
+1. `reports/coverage.json` の `lexemes.byUnit` で L01-U01 から再開する。初回は未導入12語（over、any、after、thing、most、right、back、mean、even、here、many、such）と遅れ8語（find、day、where、should、need、much、how、may）。L02末の既習とL03以後の追加語を再集計しながら、L04-U12まで優先する。学校の語数にはNGSL以外の語も含み、分母は別管理。
+2. 章ごとに原資料、導入する用法、試験対象と語義を固定し、指紋と改訂理由を残す。語注を掲載しただけでは数えない。用例・注釈・音声・想起・再訪・転移・評価仕様を揃え、対象章と前後を再検証。音声のAI入力は禁止。現版の審査を引き継ぐ場合も、本文とコラムへの影響を別担当が確認したうえで再署名する。
+3. 書誌の原資料・取得範囲・ライセンス・指紋を個別に再確認。証拠抜きに checked へ変更しない。資料の変更でも審査対象の指紋は変わる。語数の2項目は実数と対応する教示・練習・評価の証拠が揃ってから確定する。試聴・試験の実施検証とコラム拡充を並行する。
+4. 義務教育の不足を解決した後に、残りの L05-U01〜L09-U12 と final-L05〜09 を同じ基準で進める。既定のビルドは完全版のまま。
+
+### 今回の実装と教材のローカル履歴
+
+[ADR-0012](decisions/0012-school-sequence.md) は独立した章別目標、[ADR-0013](decisions/0013-level-assessment.md) は段階試験の分離、[ADR-0014](decisions/0014-frequency-phrases.md) は高頻度語を含む表現の前倒し、[ADR-0015](decisions/0015-listening-evidence.md) は聴解の実質的な練習機会の検査を扱う。審査記録の扱いは [ADR-0007](decisions/0007-review.md) に従う。
+
+| コミット  | 判断記録 | 件名                                                                                     |
+| --------- | -------- | ---------------------------------------------------------------------------------------- |
+| `0924b42` | ADR-0012 | feat(curriculum): pin chapter targets and count distinct school vocabulary               |
+| `216e861` | ADR-0012 | content(curriculum): freeze objectives and exam tasks through A1                         |
+| `3440243` | ADR-0012 | content(curriculum): pin A2 chapter assessments and school references                    |
+| `eb17a21` | ADR-0012 | fix(curriculum): separate learning objectives from activity identifiers                  |
+| `5a16200` | ADR-0012 | content(school): add nine lessons on sounds, sentence structure and tense                |
+| `e12d6b0` | ADR-0012 | content(school): add thirteen lessons from vowel spelling to quantifiers                 |
+| `543ddc2` | ADR-0012 | content(school): teach word order, negation, time and verb patterns                      |
+| `4294df1` | ADR-0012 | content(L00): practise addressing a specific partner in a group                          |
+| `abd5972` | ADR-0012 | content(school): extend plural formation, practical interaction and aspect               |
+| `bddc9ad` | ADR-0012 | content(school): teach phrase structure, modality and the passive                        |
+| `0f699e5` | ADR-0012 | fix(lessons): align pencil count and contextual glosses with examples                    |
+| `8968304` | ADR-0012 | content(school): connect transfer, reported speech and perfect constructions             |
+| `f230797` | ADR-0012 | fix(school): separate practice tasks from assessment and clarify meanings                |
+| `c3fab73` | ADR-0012 | content(school): complete first pass of sixty chapter lessons and exam materials         |
+| `f4d2985` | ADR-0012 | fix(school): address peer review of exam prompts and listening explanations              |
+| `988e4d8` | ADR-0012 | fix(L04): disambiguate time, complements and delivery capacity                           |
+| `d632e4d` | ADR-0007 | test(review): bind independent findings to introductory and daily lessons                |
+| `ac948e0` | ADR-0007 | content(review): record evidence and revisions for three school levels                   |
+| `986f346` | ADR-0013 | feat(assessment): compile five separate four-skill level exams and validate marks        |
+| `50b5a50` | ADR-0007 | content(L00): trace competing plural endings and the history of feet                     |
+| `e6e1507` | ADR-0014 | content(L00): teach and assess the first eighty frequency lemmas in context              |
+| `de6b900` | ADR-0007 | content(L03): add spoken recall, review and unfamiliar listening tasks                   |
+| `237c1bb` | ADR-0007 | content(school): extend listening practice in L01 and the first half of L04              |
+| `c96d2cf` | ADR-0007 | content(L02): practise identifying requests, ownership and schedule changes by ear       |
+| `ae2cd59` | ADR-0015 | feat(validation): require audible retrieval, revisit and new transfer across sixty units |
+
+この実装履歴に続く進捗集計自体のコミットは `git log --oneline -- design/implementation-status.md` で確認する。
+
+## 以前の経過記録
+
 Phase 0 で仕様 0.6 全文を確認。main は履歴・ステージ済み変更なしで設計一式のみ。13 §2 の初期スナップショット規定を適用。Git 履歴と各 ADR の Validation を実行記録として辿る。
 
 ## 要求トレース
