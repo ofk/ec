@@ -1,5 +1,9 @@
 import {
   addAttempt,
+  addSitting,
+  sittingId,
+  attainment,
+  parseSitting,
   chapterPass,
   setSkipped,
   type Rule,
@@ -18,6 +22,7 @@ import {
   type Session,
   type Attempt,
 } from "./progress.ts";
+import { grade, type Sitting } from "./level-score.ts";
 const catalogs = import.meta.glob<Catalog>("../../generated/progress-catalog.json", {
   eager: true,
   import: "default",
@@ -106,7 +111,210 @@ if (skipRule) {
     if (write((d) => setSkipped(d, skipRule, !undo))) draw();
   };
 }
+function gradeLabel(s: ReturnType<typeof grade>) {
+  return (
+    (s.pass ? "試験合格" : "試験未合格") +
+    " · " +
+    s.total +
+    "/100点　" +
+    s.parts.map((p, i) => ["読", "聴", "書", "話"][i] + " " + p.score).join(" ／ ")
+  );
+}
+function drawLevels() {
+  const { levels, done, baseline, incomplete, covered } = attainment(state, catalog);
+  const finished = levels.filter((l) => l.complete).at(-1);
+  const next = levels.find((l) => !l.complete);
+  if (find("resume")) {
+    const last = state.visits.toSorted((a, b) => b.last.localeCompare(a.last))[0];
+    const active = levels.find((l) => l.id === last?.unit.slice(0, 3)) ?? next ?? levels.at(-1);
+    if (active) {
+      find("studying").textContent = (active.complete ? "復習中　" : "学習中　") + active.id;
+      find("cefr").textContent = active.cefr;
+      find("hints").textContent = active.hints;
+      const head = finished
+        ? "修了済み " + finished.id + " · " + finished.cefr + "（内部評価）。"
+        : "内部修了済みの段階はありません。";
+      find("milestone").textContent =
+        head +
+        (done ? "義務教育の英語範囲を修了（本教材内）。" : "") +
+        (next
+          ? next.id +
+            "　" +
+            next.goal +
+            "。" +
+            (next.passed === 12 && !next.examPass ? "別紙の段階試験に進めます。" : "")
+          : !done
+            ? "学校範囲の評価状況を学習記録で確認してください。"
+            : "");
+      const resume = find<HTMLAnchorElement>("resume");
+      const r =
+        catalog.rules.find((r) => r.unit === last?.unit) ??
+        catalog.rules.find((r) => !mastered(state, r)) ??
+        catalog.rules[0];
+      find("current").textContent = r.title ?? r.unit;
+      resume.href = "/units/" + r.unit + "/";
+      resume.textContent = last ? "続きから読む" : "学習を始める";
+      find("resume-label").textContent = last
+        ? "最後に開いた章　" + last.unit
+        : "学習する章　" + r.unit;
+    }
+  }
+  const label = (l: (typeof levels)[number]) =>
+    l.complete
+      ? "修了（内部評価）"
+      : l.passed +
+        "/12章合格 · " +
+        (l.examPass ? "段階試験合格" : l.attempts.length ? "段階試験の復習へ" : "段階試験未受験");
+  for (const a of all("[data-level-status]")) {
+    const level = levels.find((l) => l.id === a.dataset.levelStatus);
+    if (level) a.textContent = label(level) + " → 成績";
+  }
+  if (!find("level-results")) return;
+  const add = (parent: HTMLElement, tag: string, text: string) => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    parent.append(node);
+    return node;
+  };
+  find("school-result").textContent =
+    (done ? "義務教育の英語範囲を修了（本教材内）" : "義務教育の英語範囲は未修了") +
+    "。" +
+    (baseline
+      ? "対応する章の技能評価 " + covered + "/142項目。"
+      : "教材の対応に未確認の項目があります。") +
+    "5段階の修了と全項目の評価が必要です。";
+  const missing = find("missing-evidence");
+  missing.replaceChildren();
+  find("unassessed").hidden = !incomplete.length;
+  for (const unit of new Set(incomplete.map((m) => m.unit))) {
+    const r = catalog.rules.find((r) => r.unit === unit);
+    if (!r) continue;
+    const skills = new Set(
+      incomplete
+        .filter((m) => m.unit === unit)
+        .map((m) => ["読解", "聴解", "作文", "発話"][r.objectives.indexOf(m.objective)]),
+    );
+    const link = document.createElement("a");
+    link.href = "/exam/" + unit + "/";
+    link.textContent = unit + "　" + [...skills].join("・");
+    missing.append(link, document.createElement("br"));
+  }
+  const root = find("level-results");
+  root.replaceChildren();
+  for (const level of levels) {
+    if (!catalog.finals?.some((k) => k.id === level.exam)) continue;
+    const section = add(root, "section", "");
+    section.id = "result-" + level.id;
+    section.className = "panel";
+    add(section, "h3", level.id + "　" + level.cefr);
+    add(section, "p", label(level));
+    if (level.complete) add(section, "p", level.hints + "（参考）");
+    level.attempts.forEach((a, i) => {
+      const p = add(
+        section,
+        "p",
+        a.day +
+          "　" +
+          (i ? "再受験 " + i : "初回") +
+          "　" +
+          gradeLabel(a) +
+          (a.minutes ? " · " + a.minutes + "分" : ""),
+      );
+      const cancel = add(p, "button", "記録を取り消す");
+      cancel.onclick = () => {
+        if (
+          confirm(level.id + " " + a.day + " の受験記録を取り消しますか？") &&
+          write((d) => {
+            d.finals = d.finals.filter((x) => sittingId(x) !== sittingId(a));
+          })
+        )
+          draw();
+      };
+    });
+    const details = add(section, "details", "");
+    add(details, "summary", "試験の進め方");
+    add(
+      details,
+      "p",
+      "試験官と一緒に " +
+        level.exam +
+        " の別紙を使います。受験者は paper.txt に回答し、試験官が listen.wav を2回再生して発話の相手を務めます。採点には examiner.txt と marks.json を使います。",
+    );
+    const button = add(details, "button", "採点票を取り込む");
+    button.onclick = () => {
+      find<HTMLDetailsElement>("record-final").open = true;
+      find("exam-day").focus();
+    };
+  }
+  const lines = [7, 30].map((days) => {
+    const observations = catalog.rules
+      .flatMap((r) => retention(state, r))
+      .filter((o) => o.days === days);
+    const count = (s: string) => observations.filter((o) => o.status === s).length;
+    const measured = count("基準到達") + count("要再練習");
+    return (
+      days +
+      "日後　" +
+      (measured ? "基準到達 " + count("基準到達") + "/" + measured + "章" : "測定なし") +
+      " · 受験時期 " +
+      count("受験時期") +
+      "章 · 期限内に未測定 " +
+      count("未測定") +
+      "章"
+    );
+  });
+  find("retention-results").textContent =
+    "四技能の初回合格から計測し、各期間の最初の評価済み試験を集計します。" + lines.join("。");
+}
+if (find("exam-sheet")) {
+  const day = find<HTMLInputElement>("exam-day"),
+    minutes = find<HTMLInputElement>("exam-duration"),
+    sheet = area("exam-sheet"),
+    score = find("sheet-score"),
+    save = find("save-sheet");
+  day.max = today();
+  day.value = today();
+  let pending: Sitting | undefined;
+  function invalidate() {
+    pending = undefined;
+    score.textContent = "";
+    save.hidden = true;
+  }
+  for (const field of [day, minutes, sheet]) field.oninput = invalidate;
+  find("check-sheet").onclick = () => {
+    invalidate();
+    try {
+      const s = parseSitting(sheet.value, day.value, minutes.value, catalog);
+      score.textContent =
+        s.sheet.id + "　" + s.day + "　" + gradeLabel(grade(s.sheet, catalog.finals ?? []));
+      pending = s;
+      save.hidden = false;
+    } catch (err) {
+      score.textContent = err instanceof Error ? err.message : "採点票を確認してください。";
+    }
+  };
+  save.onclick = () => {
+    if (!pending) return;
+    const s = pending;
+    let added = false;
+    if (
+      write((d) => {
+        added = addSitting(d, s);
+      })
+    ) {
+      invalidate();
+      sheet.value = "";
+      minutes.value = "";
+      draw();
+      score.textContent = added
+        ? "保存しました。" + s.sheet.id + "　" + gradeLabel(grade(s.sheet, catalog.finals ?? []))
+        : "この採点票は同じ日に登録済みです。";
+    }
+  };
+}
+
 function draw() {
+  if (find("history") || find("resume") || all("[data-level-status]").length) drawLevels();
   if (skipPanel && skipRule) {
     const skipped = state.skips.some((s) => s.unit === skipRule.unit);
     skipPanel.hidden = !writable || (!skipped && mastered(state, skipRule));
@@ -388,6 +596,8 @@ if (find("backup-text")) {
       message.textContent =
         "試験 " +
         s.attempts.length +
+        " 件、段階試験 " +
+        s.finals.length +
         " 件、スキップ " +
         s.skips.length +
         " 件、復習 " +

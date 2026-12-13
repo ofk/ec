@@ -1,5 +1,11 @@
 # 実装状態（2026-12-13）
 
+## 四技能試験と端末の学習記録（2026-12-13）
+
+学校版の基盤は `a7d505e`。[ADR-0021](decisions/0021-level-records.md) により、試験官の採点票をCLI・ブラウザ共通の計算で判定。日付・任意の所要時間・初回／再受験を端末に保存。章の初回四技能合格から7日・30日後の有効な定着測定も別に集計する。学校の対応技能は合格した章で得点が付いたものを集計。スキップ等は章合格としつつ未測定の技能に加点しない。修了・資格フラグや試験の解答は配信しない。
+
+`mise run gate` 59件、`mise run build:school` 成功。学校版ブラウザ検査のうち成績・復元・スキップ等9件に成功（`generated/levelGate.log`、`generated/levelBuild.log`、`generated/levelBrowser.log`）。実試験の難度と学習効果のデータは未収集。
+
 ## 学校版の生成と検証（2026-12-13）
 
 起点は main の `b70fa8c`、開始時変更なし。[ADR-0020](decisions/0020-school-build.md) に沿い、学校版を独立して生成する。既定の120章と学校版60章で章数・必修・試験・権利・独立審査をそれぞれ検査。共通資料と指紋を保持する。`mise run gate` 57件、`mise run build:school` 2,566ページ成功（`generated/schoolScopeGate.log` と `generated/firstSchoolStandalone.log`）。`reports/school/` に学校用のレポートを分けた。修了連携、総復習、コラムと実測支援は後続。

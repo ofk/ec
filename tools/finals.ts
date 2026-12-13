@@ -1,4 +1,5 @@
 import type { BuildSettings } from "./build-settings.ts";
+import { grade } from "../src/lib/level-score.ts";
 import { mkdirSync, writeFileSync } from "node:fs";
 import type { Outline } from "../schemas/catalog.ts";
 import { marks, type FinalExam, type FinalReview } from "../schemas/final.ts";
@@ -109,29 +110,11 @@ export function reviewFinals(exams: FinalExam[], reviews: FinalReview[], full: b
   }
   return issues;
 }
-function identity(exam: FinalExam) {
+export function identity(exam: FinalExam) {
   return { id: exam.id, version: exam.version, fingerprint: sha(JSON.stringify(exam)) };
 }
 export function scoreFinal(exam: FinalExam, raw: unknown) {
-  const result = marks.parse(raw);
-  const key = identity(exam);
-  if (
-    result.id !== key.id ||
-    result.version !== key.version ||
-    result.fingerprint !== key.fingerprint
-  )
-    throw Error("試験・版・原稿の不一致");
-  const parts = skills.map((skill) => ({
-    skill,
-    score: result[skill].reduce<number>((a, b) => a + b, 0),
-  }));
-  const total = parts.reduce((s, p) => s + p.score, 0);
-  return {
-    ...key,
-    parts,
-    total,
-    pass: total >= exam.minimum && parts.every((p) => p.score * 4 >= exam.skillMinimum),
-  };
+  return grade(marks.parse(raw), [identity(exam)]);
 }
 export function examKit(exam: FinalExam) {
   const number = (rows: string[]) => rows.map((row, i) => i + 1 + ". " + row).join("\n");

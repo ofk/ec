@@ -438,3 +438,38 @@ for (let start = 0; start < recordings.length; start += 150) {
     },
   );
 }
+test("save and cancel an examiner sheet without awarding chapter or school credit", async ({
+  page,
+}) => {
+  const blank = JSON.parse(
+    readFileSync("generated/finals-" + outputKey + "/final-L00/marks.json", "utf8"),
+  );
+  await page.goto("/progress/");
+  await page.locator("#record-final summary").click();
+  await page.fill("#exam-sheet", JSON.stringify(blank));
+  await page.click("#check-sheet");
+  await expect(page.locator("#save-sheet")).toBeHidden();
+  const result = {
+    ...blank,
+    reading: [5, 5, 5, 0, 5],
+    listening: [5, 5, 5, 5, 0],
+    writing: [4, 4, 4, 4, 4],
+    speaking: [4, 4, 4, 4, 4],
+  };
+  await page.fill("#exam-sheet", JSON.stringify(result));
+  await page.click("#check-sheet");
+  await expect(page.locator("#sheet-score")).toContainText("80/100");
+  await expect(page.locator("#result-L00")).toContainText("未受験");
+  await page.click("#save-sheet");
+  await page.reload();
+  await expect(page.locator("#result-L00")).toContainText("0/12章合格 · 段階試験合格");
+  await expect(page.locator("#school-result")).toContainText("未修了");
+  await page.click("#export");
+  expect(JSON.parse(await page.inputValue("#backup-text")).finals).toHaveLength(1);
+  await page.goto(column);
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+  await page.goto("/progress/");
+  page.once("dialog", (d) => d.accept());
+  await page.locator("#result-L00 button").first().click();
+  await expect(page.locator("#result-L00")).toContainText("段階試験未受験");
+});

@@ -1,5 +1,47 @@
 <h1>学習記録</h1>
-<p>内部修了試験は未実装です。外部資格は下の自己記録だけに表示します。</p>
+<section id="finals">
+  <h2>段階の修了</h2>
+  <p>
+    各段階の12章と別紙の四技能試験に合格すると、その段階を修了します。内部評価であり、英検や学校の資格とは別です。
+  </p>
+  <p id="school-result" class="callout" role="status"></p>
+  <details id="unassessed">
+    <summary>評価が残る章を確認</summary>
+    <p>
+      スキップには技能の得点がなく、音声なしの章合格では聴解・発話が未評価です。対象の章試験を受けると不足を補えます。
+    </p>
+    <div id="missing-evidence"></div>
+  </details>
+  <div id="level-results"></div>
+  <details id="record-final" class="panel">
+    <summary>試験官の採点票を取り込む</summary>
+    <p>
+      試験官と別紙の試験を行い、採点した marks.json
+      の内容を貼り付けます。読解・聴解は各問0か5点、作文・発話は各観点0〜5点。合計80点以上かつ各技能15点以上が必要です。
+    </p>
+    <label>
+      受験日
+      <input type="date" id="exam-day" required />
+    </label>
+    <label>
+      実際の所要時間（分・任意）
+      <input id="exam-duration" type="number" min="1" max="1440" />
+    </label>
+    <label>
+      採点票のJSON
+      <textarea id="exam-sheet" rows="6" spellcheck="false"></textarea>
+    </label>
+    <button id="check-sheet" type="button">
+      得点を確認
+    </button>
+    <p role="status" id="sheet-score"></p>
+    <button id="save-sheet" type="button" hidden>
+      この受験を保存
+    </button>
+  </details>
+</section>
+<h2>章の成績と定着</h2>
+<p id="retention-results"></p>
 <div id="history"></div>
 <h2>外部試験の自己記録</h2>
 <ul id="external"></ul>

@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import type { Plan, Lesson, Source } from "../schemas/model.ts";
 import type { Outline } from "../schemas/catalog.ts";
 import { prompt } from "./prompt.ts";
-import { ruleOf } from "../src/lib/progress.ts";
+import { ruleOf, type Catalog } from "../src/lib/progress.ts";
 export function citationOf(source: Source) {
   const { id, title, authors, version, locator, retrievedAt } = source;
   // Link learners to the list's overview rather than starting a CSV download.
@@ -14,6 +14,8 @@ type Course = Pick<BuildSettings, "profile" | "edition"> & {
   outline: Outline;
   lessons: Lesson[];
   plans: Plan[];
+  finals: NonNullable<Catalog["finals"]>;
+  mapped: NonNullable<Catalog["mapped"]>;
   sources: ReturnType<typeof citationOf>[];
   school: { primary: number; junior: number; assessed: number };
 };
@@ -31,9 +33,21 @@ export function readCourse() {
   buildCourse = course;
   return course;
 }
-export function progressCatalog({ lessons, plans, outline }: Course) {
+export function progressCatalog({ lessons, plans, outline, finals, mapped }: Course): Catalog {
   return {
     version: outline.version,
+    finals,
+    mapped,
+    levels: outline.levels.map((l) => ({
+      id: l.id,
+      exam: l.assessmentId,
+      cefr: l.milestones.find((m) => m.type === "cefr_target")!.label,
+      hints: l.milestones
+        .filter((m) => m.type !== "cefr_target")
+        .map((m) => (m.type === "eiken_readiness_hint" ? "英検 " + m.label + " 受験目安" : m.label))
+        .join(" · "),
+      goal: l.objectives[3].canDo,
+    })),
     rules: plans.map((p) => {
       const l = lessons.find((row) => row.id === p.id)!;
       const scenes = l.constructions.filter((g) => g.lexicalRefs);

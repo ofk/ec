@@ -29,11 +29,13 @@ const position = lessons.findIndex((l) => l.id === unit);
 <Layout title={title} catalog={catalog} edition={edition}>
   {slug === "" && (
     <>
-      <p class="eyebrow">学習中　{initial.id}</p>
+      <p class="eyebrow" id="studying">
+        学習中　{initial.id}
+      </p>
       <h1>
-        {marks(initial)[0]} <small>目標</small>
+        <span id="cefr">{marks(initial)[0]}</span> <small>目標</small>
       </h1>
-      <p>{marks(initial).slice(1).join(" · ")}</p>
+      <p id="hints">{marks(initial).slice(1).join(" · ")}</p>
       <div class="hero">
         <p class="eyebrow" id="resume-label">
           最初のレッスン
@@ -56,9 +58,12 @@ const position = lessons.findIndex((l) => l.id === unit);
         </a>
       </div>
       <h2>次の節目</h2>
-      <p>
+      <p id="milestone">
         内部修了済みの段階はありません。{initial.id} では「
         {initial.objectives[3].canDo}」が目標です。
+      </p>
+      <p>
+        <a href="/progress/#finals">段階の成績と修了条件</a>
       </p>
       <a href="/course/">全{outline.levels.length}段階の目標を見る →</a>
     </>
@@ -79,6 +84,13 @@ const position = lessons.findIndex((l) => l.id === unit);
             </a>
           </h2>
           <p>{marks(l).slice(1).join(" · ")}</p>
+          {catalog.finals?.some((f) => f.id === l.assessmentId) && (
+            <p>
+              <a href={"/progress/#result-" + l.id} data-level-status={l.id}>
+                段階試験と成績
+              </a>
+            </p>
+          )}
           {levelPlan && (
             <>
               <ul>
@@ -105,8 +117,8 @@ const position = lessons.findIndex((l) => l.id === unit);
       <p>
         L02 は中学卒業時の運用目標の参考です。L04 の履修範囲は、小学校{" "}
         {school.primary} 項目・中学校 {school.junior} 項目のうち{" "}
-        {school.assessed}{" "}
-        項目に指導・練習・評価の対応があります。未確認分があり、修了判定は行いません。
+        {school.assessed} 項目に指導・練習・評価の対応があります。
+        <a href="/progress/#finals">自分の修了状況を確認</a>
       </p>
     </>
   )}
@@ -114,6 +126,15 @@ const position = lessons.findIndex((l) => l.id === unit);
   {lesson && plan && !prompt && !word && (
     <>
       <Unit lesson={lesson} plan={plan} />
+      {plan.id.endsWith("U12") && (
+        <section class="callout">
+          <h2>この段階のまとめ</h2>
+          <p>章の振り返りを終えたら、別紙の四技能試験に取り組みます。</p>
+          <a href={"/progress/#result-" + plan.id.slice(0, 3)}>
+            段階試験の進め方と成績
+          </a>
+        </section>
+      )}
       <nav>
         {position > 0 && (
           <a href={"/units/" + lessons[position - 1].id + "/"}>← 前章</a>

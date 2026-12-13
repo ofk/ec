@@ -1,3 +1,4 @@
+import { type ExamKey, type Sitting, validSheet, grade } from "./level-score.ts";
 import type { Plan } from "../../schemas/model.ts";
 import { readJson } from "../../tools/json.ts";
 export const key = "english-curriculum:state:v1";
@@ -6,15 +7,23 @@ type Mode = (typeof modes)[number];
 export const domains = ["reading", "listening", "writing", "speaking"] as const;
 export type Rule = {
   unit: string;
+  title?: string;
   exam: string;
   objectives: string[];
   blocks: string[];
   cards: string[];
 };
-export type Catalog = { version: string; rules: Rule[] };
+export type Catalog = {
+  version: string;
+  rules: Rule[];
+  finals?: ExamKey[];
+  levels?: { id: string; exam: string; cefr: string; hints: string; goal: string }[];
+  mapped?: { id: string; unit: string; objective: string }[];
+};
 export function ruleOf(p: Plan, blocks: string[]): Rule {
   return {
     unit: p.id,
+    title: p.title,
     exam: p.exam.id,
     objectives: domains.map(
       (skill) => p.exam.sections.find((s) => s.skill === skill)!.objectiveRef,
@@ -50,6 +59,7 @@ export type Progress = {
   curriculumVersion: string;
   scheduler: 1;
   attempts: Attempt[];
+  finals: Sitting[];
   skips: { unit: string; at: string }[];
   cards: Card[];
   visits: { unit: string; first: string; last: string; block: string; read: boolean }[];
@@ -61,6 +71,7 @@ export function empty(catalog: Catalog): Progress {
     curriculumVersion: catalog.version,
     scheduler: 1,
     attempts: [],
+    finals: [],
     skips: [],
     cards: [],
     visits: [],
@@ -189,8 +200,13 @@ export function restore(input: string, catalog: Catalog): Progress {
   // Older v1 backups predate chapter skips.
   if (obj && typeof obj === "object" && !Array.isArray(obj) && !Object.hasOwn(obj, "skips"))
     Object.assign(obj, { skips: [] });
-  shape(obj, "schemaVersion curriculumVersion scheduler attempts visits cards external skips");
-  const { attempts, visits, cards, external, skips, ...header } = obj;
+  if (obj && typeof obj === "object" && !Array.isArray(obj) && !Object.hasOwn(obj, "finals"))
+    Object.assign(obj, { finals: [] });
+  shape(
+    obj,
+    "schemaVersion curriculumVersion scheduler attempts visits cards external skips finals",
+  );
+  const { attempts, visits, cards, external, skips, finals, ...header } = obj;
   same(header, { schemaVersion: 1, curriculumVersion: catalog.version, scheduler: 1 });
   check(
     Array.isArray(attempts) &&
@@ -203,6 +219,11 @@ export function restore(input: string, catalog: Catalog): Progress {
   function unique(id: unknown) {
     check(!seen.has(id));
     seen.add(id);
+  }
+  check(Array.isArray(finals));
+  for (const record of finals) {
+    const validated = checkSitting(record, catalog);
+    unique(sittingId(validated));
   }
   for (const s of skips) {
     shape(s, "unit at");
@@ -303,4 +324,64 @@ export function retention(state: Progress, rule: Rule, now = Date.now()) {
           : "受験時期";
     return { days, from: new Date(from).toISOString(), status };
   });
+}
+export function checkSitting(value: unknown, catalog: Catalog): Sitting {
+  shape(value, "day minutes sheet");
+  const { day, minutes, sheet } = value;
+  check(typeof day === "string" && isDay(day));
+  check(
+    minutes === null ||
+      (typeof minutes === "number" && Number.isInteger(minutes) && minutes > 0 && minutes <= 1440),
+  );
+  return { day, minutes, sheet: validSheet(sheet, catalog.finals ?? []) };
+}
+export function parseSitting(input: string, day: string, minutes: string, catalog: Catalog) {
+  if (day > localDay(new Date())) throw Error("受験日が未来です。");
+  return checkSitting(
+    { day, minutes: minutes === "" ? null : Number(minutes), sheet: readJson(input, 4096) },
+    catalog,
+  );
+}
+export function sittingId(s: Sitting) {
+  return "final:" + s.day + ":" + s.sheet.id + ":" + domains.flatMap((k) => s.sheet[k]).join(",");
+}
+export function addSitting(state: Progress, s: Sitting) {
+  if (state.finals.some((other) => sittingId(other) === sittingId(s))) return false;
+  state.finals.push(s);
+  return true;
+}
+export function attainment(state: Progress, catalog: Catalog, day = localDay(new Date())) {
+  const levels = (catalog.levels ?? []).map((l) => {
+    const units = catalog.rules.filter((r) => r.unit.startsWith(l.id + "-"));
+    const passed = units.filter((r) => mastered(state, r)).length;
+    const attempts = state.finals
+      .filter((s) => s.day <= day && s.sheet.id === l.exam)
+      .sort((a, b) => a.day.localeCompare(b.day))
+      .map((s) => ({ ...s, ...grade(s.sheet, catalog.finals ?? []) }));
+    const examPass = attempts.some((s) => s.pass);
+    return { ...l, passed, attempts, examPass, complete: passed === 12 && examPass };
+  });
+  const map = catalog.mapped ?? [];
+  const incomplete = map.filter((m) => {
+    const r = catalog.rules.find((rule) => rule.unit === m.unit);
+    if (!r) return true;
+    const skill = r.objectives.indexOf(m.objective);
+    return (
+      skill < 0 ||
+      !state.attempts.some((a) => {
+        if (a.assessmentId !== r.exam || !(a.mode === "written" || a.mode === "qualification"))
+          return false;
+        const s = summarize(a, r);
+        return s.passed && (s.totals[skill] ?? 0) >= 15;
+      })
+    );
+  });
+  const baseline = map.length === 142 && new Set(map.map((m) => m.id)).size === 142;
+  const done =
+    baseline &&
+    !incomplete.length &&
+    ["L00", "L01", "L02", "L03", "L04"].every((id) =>
+      levels.some((l) => l.id === id && l.complete),
+    );
+  return { levels, incomplete, baseline, done, covered: map.length - incomplete.length };
 }

@@ -7,7 +7,7 @@ import {
   lstatSync,
 } from "node:fs";
 import { finalExam, finalReview } from "../schemas/final.ts";
-import { checkFinals, outputFinals, reviewFinals } from "./finals.ts";
+import { checkFinals, outputFinals, reviewFinals, identity } from "./finals.ts";
 import {
   outline,
   lexicon,
@@ -488,6 +488,19 @@ if (errors.length) {
         (r) => r.taught && r.practiced && r.assessed,
       ).length,
     },
+    finals: finals
+      .filter(
+        (f) =>
+          !reviewFinals(
+            [f],
+            examReviews.filter((r) => r.id === f.id),
+            true,
+          ).length,
+      )
+      .map(identity),
+    mapped: [...detail!.school.primary, ...detail!.school.junior]
+      .filter((row) => row.assessed && row.taught && row.practiced)
+      .map((row) => ({ id: row.id, unit: row.unitRef, objective: row.mapping!.objectiveRef })),
     plans: used,
     lessons,
     sources: sources
