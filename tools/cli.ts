@@ -6,6 +6,7 @@ import {
   writeFileSync,
   lstatSync,
 } from "node:fs";
+import { auditList, outputAudit } from "./audit.ts";
 import { finalExam, finalReview } from "../schemas/final.ts";
 import { checkFinals, outputFinals, reviewFinals, identity } from "./finals.ts";
 import {
@@ -534,5 +535,6 @@ if (errors.length) {
     edition,
   });
   outputFinals(finals, build, asset);
+  if (schoolOnly) outputAudit(auditList(lessons, recaps, finals, reviewIndex), build);
   output("generated/manifest.json", manifest);
 }
