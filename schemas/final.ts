@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { independentReviewer } from "./review.ts";
 import { audio, distinct, id, levelId, text, unitId, digest } from "./model.ts";
 const units = distinct(unitId, 2);
 const comprehension = {
@@ -54,5 +55,5 @@ export const finalReview = z
     assessment: text,
     findings: z.array(z.strictObject({ problem: text, resolution: text })),
   })
-  .refine((r) => r.author.trim() !== r.reviewer.trim(), "試験の著者と審査者を分離");
+  .refine(independentReviewer, "試験の著者と審査者を分離");
 export type FinalReview = z.infer<typeof finalReview>;

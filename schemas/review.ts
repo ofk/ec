@@ -1,5 +1,9 @@
 import { z } from "zod";
 import { id, digest, text } from "./model.ts";
+export function independentReviewer({ author, reviewer }: { author: string; reviewer: string }) {
+  const authors = new Set(author.split("/").map((name) => name.trim().toLowerCase()));
+  return reviewer.split("/").every((name) => !authors.has(name.trim().toLowerCase()));
+}
 const score = (max: number) => z.number().int().min(0).max(max);
 const common = {
   id,
@@ -39,5 +43,5 @@ export const reviewRecord = z
       rationale: text,
     }),
   ])
-  .refine((r) => r.reviewer.trim() !== r.author.trim(), "著者と評価者を分離");
+  .refine(independentReviewer, "著者と評価者を分離");
 export type Review = z.infer<typeof reviewRecord>;
