@@ -269,6 +269,19 @@ export function validate(
     );
     for (const stage of ["explanation", "retrieval", "revisit", "transfer"]) {
       const part = l.activities.filter((a) => a.stage === stage);
+      for (const goal of p.objectives) {
+        if (
+          !part.some(
+            (a) =>
+              a.objectiveRefs.includes(goal.id) &&
+              (goal.skill !== "listening" ||
+                stage === "explanation" ||
+                (a.sentenceRef && sentences.includes(a.sentenceRef))),
+          )
+        ) {
+          error("PED-01", goal.id, stage, "技能別の説明・想起・再訪・転移が不足");
+        }
+      }
       checkRefs(
         l.id,
         stage,
@@ -286,6 +299,34 @@ export function validate(
         .flatMap((a) => a.objectiveRefs),
       "PED-01",
     );
+    if (l.id >= "L05-") {
+      const readingGoal = p.objectives.find((o) => o.skill === "reading");
+      const shortTexts = ["retrieval", "revisit"].map(
+        (stage) =>
+          new Set(
+            l.activities
+              .filter(
+                (a) =>
+                  a.stage === stage &&
+                  !a.sentenceRef &&
+                  readingGoal &&
+                  a.objectiveRefs.includes(readingGoal.id),
+              )
+              .map(
+                (a) =>
+                  a.prompt
+                    .split(/[ぁ-んァ-ヶ一-龯]/u)[0]
+                    .toLowerCase()
+                    .match(/[a-z]+/g) ?? [],
+              )
+              .filter((words) => words.length > 1)
+              .map((words) => words.join(" ")),
+          ),
+      );
+      if (![...shortTexts[0]].some((text) => [...shortTexts[1]].some((other) => text !== other))) {
+        error("PED-01", l.id, "reading", "読解の想起・再訪に異なる英文が必要");
+      }
+    }
     for (const goal of p.objectives.filter((o) => o.skill === "listening")) {
       const samples = (stage: string) =>
         l.activities

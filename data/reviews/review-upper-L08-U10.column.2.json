@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L08-U10.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U10.column.2",
+  "contentHash": "5316af9c00839602b3cd4b62053fce6f4eeaf1ce8b3652ddb9f29b7beba390ea",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aReports",
+      "locator": "Cochrane Handbook §5.2.1・Box 5.2.b C42",
+      "check": "研究を集計単位とし、同じ研究の二次資料も実施手順を補う場合があることを確認。画面評価の人数を合算する前の照合に限定して応用した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "プールの訳の「その日の泳いだ人」が不自然だった。",
+      "resolution": "「その日に泳いだ人」へ更新した訳を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "同日に実施した調査だけでは、その日に視聴したかは分からなかった。",
+      "resolution": "水曜の再生記録と、その水曜に見たという回答の比較に修正。that day の根拠と回答の任意性を再検査した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "十人と八割の異なる表現を対応させ、資料が複数の場合と試用が複数の場合を分けた上で参加者の重なりまで再点検する。午前と午後だけでは区別できず、除外資料の情報を残す根拠もある。"
+}

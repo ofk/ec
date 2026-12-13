@@ -1305,6 +1305,19 @@
       ]
     },
     {
+      "id": "L07-U09-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Only the red team checked every shelf. 青チームは一棚も確認しなかったのですか。",
+      "answer": "そうとは限りません。",
+      "reason": "全棚を確認した班を赤に限っています。他の班も一部を確認した可能性があります。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading"
+      ],
+      "targets": [
+        "L07-U09.qualify"
+      ]
+    },
+    {
       "id": "L07-U09-processing",
       "stage": "processing",
       "prompt": "A review of an outdoor display claims that every message was easy to read. The test team used a set of twenty messages. Each contained a number and a place name. The team showed all twenty against a dark background, then repeated the test against a light background.\n\nOn the dark screen the readers identified every number and every name. On the light screen they identified every name but missed two numbers. The review counts a message as readable if readers can identify the place. It limits the discussion of numbers to the dark screen. 目的地と発車時刻の両方が必要なバス停にこの結論を使えますか。記事の判定基準、背景別の例外、どの箇所を再調査するかを説明します。",
@@ -1458,6 +1471,19 @@
         "L07-U09.usage.biological",
         "L07-U09.scene.biological",
         "L07-U09.scene.wherever"
+      ]
+    },
+    {
+      "id": "L07-U09-read-revisit",
+      "stage": "revisit",
+      "prompt": "The test included only large bags. Every bag passed. 小さい袋の結果は？",
+      "answer": "試験対象外なので不明です。",
+      "reason": "every の範囲は先に選ばれた大型の袋に限られます。",
+      "objectiveRefs": [
+        "L07-U09-goal-reading"
+      ],
+      "targets": [
+        "L07-U09.qualify"
       ]
     },
     {

@@ -1,0 +1,45 @@
+{
+  "id": "reading-L07-U07.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U07.column.2",
+  "contentHash": "f6050a4732922c2b73a036ed096867da0ebb8ea79b6f3f218e0cade035e1af31",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aSimpson",
+      "locator": "STAT 504 Lesson 5 の Simpson’s paradox",
+      "check": "第三の変数で条件を付けると全体と逆方向の関連が現れ得る旨を確認。各月の完了数八十四と四十六、比率をそろえた場合の六十と七十を検算し、修理店の因果効果とは分けた。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "工場の説明と末尾の留保が同じ段落だった。",
+      "resolution": "末尾の情報から独立した段落として再検討できる。",
+      "blocking": false
+    },
+    {
+      "problem": "比較対象の千箱にも地元向けが含まれるか不明だった。",
+      "resolution": "両月とも最初の千箱に地元向けを含むと明記し、設問で求める比較指標と合わせた。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "ベンチを置いた後の来訪増と、オンラインのみの注文集計を別の根拠として比較。Therefore 以下にある因果の主張と可能性への限定を区別できる。試験の図版・講習の事例を使わず、既存の推論のコラムと両立する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "作業台の変更後に種類別で率が上がっても合計は悪化する仕組みを、件数を等しくする再計算で検査。実績と比較用の仮定を区別し種類をそろえても残る別の説明を示す。"
+}

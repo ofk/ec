@@ -1,0 +1,71 @@
+{
+  "id": "reading-L08-U01",
+  "schemaVersion": 1,
+  "entityId": "L08-U01",
+  "contentHash": "5834cdcbbcc41e5df52e5207e7c2376c7fa8a0cacf7762b41329ce8aeede14b4",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aLead",
+      "locator": "Essential American の lead 動詞・活用・集団の指揮",
+      "check": "米発音 /lid/、過去・過去分詞 led、集団を率いる語義を再現した。人事など特定の決裁権までは語義に含めない。"
+    },
+    {
+      "sourceRef": "aYears",
+      "locator": "Dates の年を読む節、1908・2000・2003・2012年",
+      "check": "二千年代にも二分する読み方がある。2012年に別の読み方も載るため、二分法だけを必須の正答としない説明を確認した。"
+    },
+    {
+      "sourceRef": "aSince",
+      "locator": "時を表す始点・出来事、理由の節",
+      "check": "年の起点と接続詞の両用法を原典で確認。面接での功績の推測を別扱いにした。"
+    },
+    {
+      "sourceRef": "basicPerf",
+      "locator": "Present perfect、since の節、終了した時点の副詞と現在完了、継続形",
+      "check": "指定範囲の継続形の指紋を再現し、同じ解説の上段で開始後の継続と終了した時点での過去形を確認した。"
+    },
+    {
+      "sourceRef": "aPlural",
+      "locator": "§3.4.2 例27〜28と§4.1 例52〜54",
+      "check": "共同と各人に分ける読み、述語によって共同しか取れない例を再確認。設計分担の例で代名詞だけから件数を決めない。"
+    },
+    {
+      "sourceRef": "aRole",
+      "locator": "Home Office の Hints and Tips for Applying",
+      "check": "自分の果たした役割と影響を一人称単数で示す助言であり、共同作業を個人の実績に改変する根拠にはならない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "lead 241位、reckon 2701位〜sheep 2710位の11語全てと課程の語彙配当を突合した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "地図事業の終了日から本人が指揮を終えた日まで推定していた。",
+      "resolution": "事業終了まで指揮したという追加記述を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "展示の年二つが試験の聴解例と重なっていた。",
+      "resolution": "2016年から二年後の年を計算する課題に変更し、later の語注、和訳と2018年の答えを再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二つの班を率いた経験から在職期間すべての役職は推定できない。夜の授業では、終えた一年の担当と教えてきた期間を区別する。件数や期間を表す時制を保持して、試験の明示的な役割終了とは別の読みを要求する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "過去の指揮、現在完了の経験と継続が区別される。面接官の問い返しに対する夜勤班の説明が、班を率いていても採用者とは限らない状況を明確にする。",
+  "translation": "研修を主導した回数と所属期間、選考に関わる委員会と本人の区別を保持。chased us out の比喩も自然な移動として訳した。",
+  "scope": "地図の紙からデジタルへの移行で、担当範囲を誇張した採用メモを直せる。費用の記録か決定かを面接官に問い返す課題まである。",
+  "audio": "二つの twenty とそれに続く数、since と in、二話者の質問の受け渡しを台本と和訳、IPAで点検した。実際の音響は対象外。",
+  "assessment": "採用担当メモの修正、外部の展示委員会の資格に関する判断、予算の要件の確認を、試験の職務紹介や決裁者への質問と照合。共通する時制を使い別の情報を引き出す。"
+}

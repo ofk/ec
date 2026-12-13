@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L08-U10",
+  "schemaVersion": 1,
+  "entityId": "L08-U10",
+  "contentHash": "30bdcead75c1ab91f0a4db76fb1757244528066614a2a6dcc204c2e29b66ab54",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aSource",
+      "locator": "Cambridge American Dictionary、source 名詞の米発音と情報源の語義",
+      "check": "人にも物にも使える情報源の定義と読みを確認。日誌のほか署名のない手紙にも使う。"
+    },
+    {
+      "sourceRef": "aAccording",
+      "locator": "English Grammar Today、According to の挿入例・統計と報告・別の意味",
+      "check": "正式な出典の挿入、別の人の見解、何かに沿う用法を原典で確認。並べる基準を出所扱いしない説明に合う。"
+    },
+    {
+      "sourceRef": "ucBreak",
+      "locator": "Thought Groups and Pausing、語群の区切りと句読点",
+      "check": "意味ごとのまとまりと短い休止の関係を確認。小さな区切りの全てにコンマが対応するわけではない。"
+    },
+    {
+      "sourceRef": "aReports",
+      "locator": "Cochrane Handbook §5.2.1・Box 5.2.b C42",
+      "check": "研究を集計単位とし、同じ研究の二次資料も実施手順を補う場合があることを確認。画面評価の人数を合算する前の照合に限定して応用した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "source 623位、fragment 2784位〜faithfully 2791位の計9語を語彙配当と照合した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "プールの訳の「その日の泳いだ人」が不自然だった。",
+      "resolution": "「その日に泳いだ人」へ更新した訳を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "同日に実施した調査だけでは、その日に視聴したかは分からなかった。",
+      "resolution": "水曜の再生記録と、その水曜に見たという回答の比較に修正。that day の根拠と回答の任意性を再検査した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "出典の挿入を外すと主語と動詞がつながる。日誌の訪問回数と人の数、登録者の任意回答と全視聴者を分け、複数資料の比較を行える。",
+  "translation": "修正したプール利用人数、果樹だけを示す地図の凡例、二種類の論評に対する評価語の対応を確認した。",
+  "scope": "四十人の成功が三十回の成功と両立しにくい理由を、各試行が一人分、記録に漏れなし、判定基準一致という仮定付きで吟味する。",
+  "audio": "according to から資料名までのまとまりを台本で確認。名簿と写真の二人のやり取り、凡例への誘導、IPAと担当話者を確認し、録音は扱わない。",
+  "assessment": "件数と人数のずれ、予約の要否、字幕と要約の差を問う授業と、時間帯や出荷と製造の区別を扱う章試験を区別。事実と自分の提案に分ける必要性がある。"
+}

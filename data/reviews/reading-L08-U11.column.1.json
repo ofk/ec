@@ -1,0 +1,45 @@
+{
+  "id": "reading-L08-U11.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U11.column.1",
+  "contentHash": "458ea9b9d9049da538175462b77df689b5da9ebd5fd5f0ea454055e0789190fc",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bCharacteristics",
+      "locator": "WCAG 2.2 の達成基準1.3.3、Intent・Examples",
+      "check": "位置や色など感覚に頼る説明に別の情報も必要で、表示名を伴う Next の例がある。配置も併用できる点を含めて照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "T は表示が増えたと述べるだけで増分を一と確定する根拠がなかった。",
+      "resolution": "It goes up. とした新版を確認し、退室時の追加試験までに増分を決めない形とした。",
+      "blocking": false
+    },
+    {
+      "problem": "二つ目の固定具が予備であるとは限らない。",
+      "resolution": "a second holder と日本語の二つ目が一致した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "合鍵を試すという予告と、動画での車輪の動きと翌日行う試験を区別する。First、Then、As you saw が示す順と時点を読み取り、別紙の画面改修や発展の実演位置・提示時点とは異なる問い。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "位置指定が使えない配置と、使えるが選択先が変わる配置を対比。ラベルが重なる反例から対象も明示させ、実演での成功とページの適合性を区別する。"
+}

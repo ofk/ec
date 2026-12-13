@@ -1371,6 +1371,19 @@
       ]
     },
     {
+      "id": "L08-U03-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Assuming that power is available, we can use the lift. 電源の確保は確認済みですか。",
+      "answer": "確認済みかどうかはこの発言から分かりません。",
+      "reason": "Assuming that で電源を利用できる前提に立っています。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading"
+      ],
+      "targets": [
+        "L08-U03.constraint"
+      ]
+    },
+    {
       "id": "L08-U03-processing",
       "stage": "processing",
       "prompt": "The client asked for a quiet place to work during the festival. Our first proposal assumes that visitors will bring their own computers. It includes desks, power and a separate entrance, but no equipment for making calls.\n\nA staff member recalls that several visitors had to give interviews online last year. She has requested headsets and a space where conversations cannot be overheard. The client has approved the desks but has asked to see different arrangements before choosing the rest. 机を確保しただけで要望に応えたと報告できますか。端末と静かさについて、それぞれ誰の情報を何の根拠に使えるかを説明し、見積もりを固める前の確認を一つ英語で書きます。",
@@ -1509,6 +1522,19 @@
         "L08-U03.scene.shade",
         "L08-U03.scene.grain",
         "L08-U03.scene.situate"
+      ]
+    },
+    {
+      "id": "L08-U03-read-revisit",
+      "stage": "revisit",
+      "prompt": "We assume that two translators will join us. So far, one has replied. 返事をくれた人数と参加を見込む人数は？",
+      "answer": "返事は一人。二人は参加を見込む人数で、確約人数は不明です。",
+      "reason": "assume は前提、so far は現時点の報告です。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading"
+      ],
+      "targets": [
+        "L08-U03.constraint"
       ]
     },
     {

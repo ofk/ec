@@ -1,0 +1,40 @@
+{
+  "id": "reading-L07-U05.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U05.column.1",
+  "contentHash": "126305e7d0b55b83c62567fe01155f1d86ddc50073e834905d3124d3b4b4a307",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bCounter",
+      "locator": "Counterfactuals §3.2 Sobel Sequences、§3.3 Antecedent Strengthening",
+      "check": "条件の追加で反実条件文の判断が反転するように見える系列と、非単調性について見解が分かれる点を確認。引換券への置き換えと無関係な服の反例に整合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "第二コラムの旧題に If が付き、過去の仮定の節と結果節の両方に現れる共通部分を正確に示していなかった。",
+      "resolution": "タイトルが二例に共通する We'd cut に直り、時点と節を後から確かめる検査に一致することを再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "車を借りた場合の過去の結果と絵を保存した場合に現在できることを切り分ける。would have と could … now の時点を復元し、別紙の記録や列車、発展の短縮や仮定追加の答えを使わずに判断できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "到着時刻、紙の券、電子版と順に仮定を増やした際の見込みを検査。服の色という関係しない条件を対照に置き、条件追加が常に結論を反転させると一般化しない。"
+}

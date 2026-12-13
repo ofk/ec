@@ -1222,6 +1222,19 @@
       ]
     },
     {
+      "id": "L08-U09-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The specification says the stand must fold and should weigh less than a kilo. 必須なのはどちらですか。",
+      "answer": "折り畳めることです。一キロ未満は推奨です。",
+      "reason": "must と should が別々の動作にかかります。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading"
+      ],
+      "targets": [
+        "L08-U09.norm"
+      ]
+    },
+    {
       "id": "L08-U09-processing",
       "stage": "processing",
       "prompt": "The approved specification says that a lift must stop at every public floor on request. In the east wing it should announce the floor number in two languages. During quiet hours, spoken announcements must be turned off throughout the building.\n\nA supplier writes, “We can keep the lift silent at night by running it only between the ground floor and the top floor. The middle floor in the east wing is open to the public all night.” 夜も静かにする時間に含まれます。中間階から呼んでも止まらない案を認めますか。夜の放送と停止について、根拠となる規定を別々に示し、納入業者に英語で修正を求めてください。",
@@ -1359,6 +1372,19 @@
         "L08-U09.scene.royal",
         "L08-U09.scene.mayor",
         "L08-U09.scene.tournament"
+      ]
+    },
+    {
+      "id": "L08-U09-read-revisit",
+      "stage": "revisit",
+      "prompt": "Outdoor signs must be lit unless the gate is locked. The lettering should be white. 施錠中の点灯は禁止ですか。",
+      "answer": "点灯の義務が外れますが禁止とは書いていません。文字の色は推奨です。",
+      "reason": "unless が点灯義務の例外を作り、should は色についての別の条件です。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading"
+      ],
+      "targets": [
+        "L08-U09.norm"
       ]
     },
     {

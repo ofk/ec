@@ -1329,6 +1329,19 @@
       ]
     },
     {
+      "id": "L08-U06-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I take your point, but my concern is that the letters will blur. 相手の案を承認しましたか。",
+      "answer": "趣旨は理解しても、文字がぼやける懸念が残ります。",
+      "reason": "but の後ろがこの発言で伝えたい異論です。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading"
+      ],
+      "targets": [
+        "L08-U06.objection"
+      ]
+    },
+    {
       "id": "L08-U06-processing",
       "stage": "processing",
       "prompt": "The museum plans to replace the written instructions beside each machine with a short film. Its designer writes, “Visitors will see exactly how the parts move. There will be no need to read a long page before they can start.”\n\nA guide replies, “Watching the parts move would certainly help. My concern is that visitors who miss a step will have to watch the entire film again. Could we still show each step in writing?”\n\nThe designer says, “There isn't room for both a screen and a printed page. But the screen can display words as well as pictures.” 両者の関心が一致する点、一方が残したいもの、却下された組み合わせを区別します。両者に受け入れられそうな修正を英語で提案してください。",
@@ -1467,6 +1480,19 @@
         "L08-U06.scene.ownership",
         "L08-U06.scene.qualification",
         "L08-U06.scene.functional"
+      ]
+    },
+    {
+      "id": "L08-U06-read-revisit",
+      "stage": "revisit",
+      "prompt": "I'm not so sure. Could we retain the colors but add shapes as well? 提案から何を残し何を変えますか。",
+      "answer": "色は残し、形でも区別できるようにします。",
+      "reason": "疑問の形で別案を出しています。retain と add が対になります。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading"
+      ],
+      "targets": [
+        "L08-U06.objection"
       ]
     },
     {

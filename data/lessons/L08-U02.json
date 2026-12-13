@@ -1331,6 +1331,19 @@
       ]
     },
     {
+      "id": "L08-U02-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I solved the storage problem by archiving old drafts. Lee freed a second room. 二つ目の部屋を空けたのは本人ですか。",
+      "answer": "いいえ。二つ目の部屋を空けたのはリーです。",
+      "reason": "by 以下が本人の解決方法で、部屋を空けた動作の主語は Lee です。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading"
+      ],
+      "targets": [
+        "L08-U02.interview"
+      ]
+    },
+    {
       "id": "L08-U02-processing",
       "stage": "processing",
       "prompt": "At an interview, a candidate described a fault in a printer. “Every third label came out blank. I tried a fresh roll of paper, cleaned the glass and ran a test. The fault was still there. I traced it to one setting by comparing the printer with another machine that worked.”\n\nThe interviewer asked what happened next. “My colleague changed that setting. We printed thirty labels with no gaps. At the same time we switched back to the original roll. Nobody tried the new setting with the fresh roll.” 本人の手柄として記録できることと、同僚の作業を分けます。変更の効果を絞って調べるため、どの試験をどう追加しますか。",
@@ -1483,6 +1496,19 @@
         "L08-U02.usage.reasonably",
         "L08-U02.scene.reasonably",
         "L08-U02.scene.adjustment"
+      ]
+    },
+    {
+      "id": "L08-U02-read-revisit",
+      "stage": "revisit",
+      "prompt": "We solved the problem by sorting requests by date. I proposed the change, but Sam tested it. 本人とサムの貢献を分けます。",
+      "answer": "本人は日付順にする案を出し、サムが試しました。",
+      "reason": "最初の by が解決方法を、次の by が並べる基準を示します。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading"
+      ],
+      "targets": [
+        "L08-U02.interview"
       ]
     },
     {

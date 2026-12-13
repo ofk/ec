@@ -1,0 +1,61 @@
+{
+  "id": "reading-L07-U11",
+  "schemaVersion": 1,
+  "entityId": "L07-U11",
+  "contentHash": "87dc5e963e1dfde352fdc789ab733fec12aff96ac3760ef45898179a4ee0d740",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bOption",
+      "locator": "American Dictionary 名詞の定義と発音",
+      "check": "候補から選べるものを指す可算名詞で、検査法を一案ずつ数える本文の語義・語頭の主強勢と合う。"
+    },
+    {
+      "sourceRef": "bThan",
+      "locator": "Comparison: clauses 冒頭と Than-clauses",
+      "check": "比較後半の節、省略、代用動詞 do を確認。機械の例で did に過去のまま動詞を補う操作と整合。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Contrasting and Clarifying、導入と例に続く解説",
+      "check": "比較する二項がそれぞれ強くなり得る説明を確認。時間か案の違いかで強調位置を変える練習は自然。"
+    },
+    {
+      "sourceRef": "bPoints",
+      "locator": "Percentages and percentage points、率の差と割合の表記例",
+      "check": "百分率同士の差をポイントで表す場合と元の割合に対する変化を区別する例を確認。登録率の差5と10、相対的な伸び50％と25％の両方を再計算した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "option 860位と nerve 2676位から raw 2686位までの11語について順位と見出しを照合。nerve は度胸、fiction は創作の意味で使用。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "経路を聞く例で日曜の所要時間が平日より延びるだけの読みが残り、旧経路の推薦が一意でなかった。",
+      "resolution": "日曜も than the old one で比較相手を示す形に改訂。和訳と does を省く解説も照合。",
+      "blocking": false
+    },
+    {
+      "problem": "最初のコラムの果実の品種と収量の比較が転移の題材に近かった。",
+      "resolution": "工房での機械の整備前後と時間当たりの生産数で時点の違いに焦点を絞り、転移の株数の問題と区別した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "attracts の省略と人数比較、六月における現行費用と三月の旧案の比較を区別。時点を明示した新版では同月の比較ができない理由が一意。別紙の運賃や既存の節水・印刷例から独立し、時点を変える発展に整合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "does と did が受ける動作と時点をチェック。新旧の経路の日曜の差が明示され、同じ印刷機の別時点、二台のオーブンの別時点に読み分けが広がる。",
+  "translation": "誤りを見つけた数と余計な再確認、二つの地図の更新と電力の必要性を区別。altogether と different、raw と編集前の素材の結び付きも一貫。",
+  "scope": "比較の省略を補った後も時間や量の単位と選ぶ目的を点検する。テントの例で収容定員は明かさず、四人なら運搬で選べると示す。",
+  "audio": "option と determination の主強勢、比較する項の強調、日曜の比較を補った台本と各音声の割当を確認。実音声は試聴していない。",
+  "assessment": "音読と画面で元資料の事前知識が異なる点、園芸で株数と収量の両方が要る点を確認。試験の輸送量、会場の期間、保守費、研修方法と異なる題材で成立している。"
+}

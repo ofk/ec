@@ -1,0 +1,45 @@
+{
+  "id": "reading-L07-U10.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U10.column.2",
+  "contentHash": "159038875374c49a62d367708a75a38a7e24305dc8908f96f4c1678ba48cd3d8",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aIdentity",
+      "locator": "Lavan ら、参加者と手続、Results の図1・2の解説",
+      "check": "二人分各十五例を使う三組で、未視聴群の人数判断の中央値四、七、九と既視聴群の三を確認。著者らの検定に従い、群差は人数二組、同一人物をまとめる判断三組、別人を誤ってまとめる判断一組である点も一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "鳥の絵が城にあるとも柵にあるとも読めた。",
+      "resolution": "二文目で柵の上と明記し、絵を指す語の注を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "意見の変化を尋ねる課題に元の見解がなかった。",
+      "resolution": "坂のせいだと考えていた人がペースに見方を変えたと比較できる。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "投票への賛同に付く全員出席の条件と、異動などの措置に対する責任者と発言者の反対の立場を分離。added の動作主を文の主語と引用で明らかにした改稿で、試験の複数話者の主張を別件で再構成できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "異なる人を区別する判断と同じ人をまとめる判断を、色札を使って区別してから原研究の各指標を比較する。少ない組に分けるだけという説明も考慮し、合成音声への一般化を避けている。"
+}

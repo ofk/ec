@@ -1,0 +1,35 @@
+{
+  "id": "reading-L08-U05.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U05.column.2",
+  "contentHash": "1997ae6e85be45589a2603320cf0729bee6525dbeaab2f14a1d7520ff5b385d4",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSwitch",
+      "locator": "The Green Book、Sensitivity analysis and switching values",
+      "check": "前提の値を変え、当初の選好と別案の優劣が変わる境目を探す問いを確認。機械の架空の価格では十八回で等しく、追加費用があれば二十三回から購入有利。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "滑らかさと印刷品質の方向から比率までは確定せず、価格で優位な竹枠も重量制限次第と読める。比較構文と譲歩を別に読み、省略と費用を検討する発展や画像の別紙と整合する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一回当たりの費用が下がっても購入に切り替える境界は別と説明。十二・二十四回に加えて部品代が二十回の判断を反転させる検算も成立。金額以外の可否は別途要る。"
+}

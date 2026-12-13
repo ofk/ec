@@ -1247,6 +1247,19 @@
       ]
     },
     {
+      "id": "L08-U08-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We decided to invite the residents, didn't we? 返事の前に誰の認識が分かりますか。",
+      "answer": "質問者は招待を決めたとの認識です。相手の確認はまだです。",
+      "reason": "肯定文の後ろに否定の付加疑問を置いています。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading"
+      ],
+      "targets": [
+        "L08-U08.agreement"
+      ]
+    },
+    {
       "id": "L08-U08-processing",
       "stage": "processing",
       "prompt": "At the end of the planning meeting, the chair read out a draft. “We decided to open both galleries in the morning. The volunteers will unlock the doors, won't they?” The coordinator replied, “Only the side doors. The building manager has the key to the main entrance. I'll ask him to come early.”\n\nLater the manager wrote, “I can let the volunteers in at eight. I can't stay to welcome visitors.” An earlier note suggested opening the main entrance to visitors at eight, but nobody had replied to that suggestion. 「来館者は八時に正面から入れ、全ての開錠はボランティア」と書けますか。誰のどの返答で書き換えるか、残す決定と未確定の点を区別します。",
@@ -1386,6 +1399,19 @@
         "L08-U08.scene.compute",
         "L08-U08.scene.wipe",
         "L08-U08.scene.fade"
+      ]
+    },
+    {
+      "id": "L08-U08-read-revisit",
+      "stage": "revisit",
+      "prompt": "We haven't decided on a route, have we? No, but Kai will collect suggestions. 経路と担当のどちらが決まっていますか。",
+      "answer": "経路は未決定で、案を集めるのがカイです。",
+      "reason": "No は haven't decided を認め、その後に担当だけを述べます。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading"
+      ],
+      "targets": [
+        "L08-U08.agreement"
       ]
     },
     {

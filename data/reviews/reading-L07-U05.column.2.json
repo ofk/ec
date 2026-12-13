@@ -1,0 +1,45 @@
+{
+  "id": "reading-L07-U05.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U05.column.2",
+  "contentHash": "7b337979e868419ce901e12e01857fcc3bf92c86b38b52ba26bcbe816af0262a",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bContractions",
+      "locator": "Contractions with I, you, he, she, it, we, and they",
+      "check": "人称代名詞の後の ’d が had と would に対応することを確認。we'd の二通りの展開の根拠になる。"
+    },
+    {
+      "sourceRef": "bMixed",
+      "locator": "Third conditional と Mixed conditionals の Past/Present",
+      "check": "過去の仮定には過去完了、過去の結果には would have と過去分詞、現在の結果には would と原形を使う型を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "第二コラムの旧題に If が付き、過去の仮定の節と結果節の両方に現れる共通部分を正確に示していなかった。",
+      "resolution": "タイトルが二例に共通する We'd cut に直り、時点と節を後から確かめる検査に一致することを再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "車を借りた場合の過去の結果と絵を保存した場合に現在できることを切り分ける。would have と could … now の時点を復元し、別紙の記録や列車、発展の短縮や仮定追加の答えを使わずに判断できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "we'd の後の taken と live が区別を可能にし、cut の形は手掛かりを失わせる。条件節と結果節の時点まで広げて確認できる。どの構文でも一回目なら had とする聴取法への歯止めも明示した。"
+}

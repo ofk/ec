@@ -1,0 +1,45 @@
+{
+  "id": "reading-L07-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U07.column.1",
+  "contentHash": "f17a742268fab566f77ab15720df543cedcbf1dc0c7bcb811fe0b47b56133494",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aLogic",
+      "locator": "Chapter Eleven §11.1、条件文の前件肯定と後件肯定の形式",
+      "check": "後件が満たされる仕組みを増やすことで前件を結論できない例が作れる。シールに別の用途がある例で、前提と結論の真偽を検査できる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "工場の説明と末尾の留保が同じ段落だった。",
+      "resolution": "末尾の情報から独立した段落として再検討できる。",
+      "blocking": false
+    },
+    {
+      "problem": "比較対象の千箱にも地元向けが含まれるか不明だった。",
+      "resolution": "両月とも最初の千箱に地元向けを含むと明記し、設問で求める比較指標と合わせた。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "ベンチを置いた後の来訪増と、オンラインのみの注文集計を別の根拠として比較。Therefore 以下にある因果の主張と可能性への限定を区別できる。試験の図版・講習の事例を使わず、既存の推論のコラムと両立する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "シールを貼る規則を二つの欄に置き、修理に使ったという反例で前件の真偽を検査する。たまたま結論が合った場合や規則の運用が揺れる場合を分ける点がよい。"
+}

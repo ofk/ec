@@ -1,0 +1,45 @@
+{
+  "id": "reading-L08-U02.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U02.column.1",
+  "contentHash": "db01d54906e481c36f8c8fbc03236989aeb4994c0ae377b69fb5205b388e2f3d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bBy",
+      "locator": "By and time、By and the passive、By meaning ‘how to do something’",
+      "check": "手段を表す by と -ing 形、受け身で行為者を示す by、期限を示す使い方を確認。作例の visiting の二通りの働きに対応する。"
+    },
+    {
+      "sourceRef": "bVisiting",
+      "locator": "visiting、名詞の前に置く形容詞の定義",
+      "check": "大学などで期間を限って教える招聘者の意味と visiting professor の例を確認。訪問を表す動詞の用法と区別。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "別紙試験の solved the delay は解決する対象の示し方が不自然だった。",
+      "resolution": "solved the problem of delays by ... に改めた読解アンカーを確認。見出し語と手段の両方が自然に読める。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二つ目の部屋を空けた人を明示的に尋ねる新版と、依頼を日付順にした際に提案者と試験担当が異なる例を確認。by の方法・基準を区別し、別紙の処理順変更や発展の主語の曖昧さに持ち込まずに読める。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "by visiting professors の一つの曖昧さに絞り、定冠詞の位置だけを動かして教授が行為者か訪問相手かを検査する。どの読みが多いかの断定を避け、参加者への質問が役割を確かめる助けになる。"
+}

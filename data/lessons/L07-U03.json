@@ -1261,6 +1261,19 @@
       ]
     },
     {
+      "id": "L07-U03-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Crossing the bridge, the driver noticed that the lights remained red. 橋を渡ったのは誰ですか。",
+      "answer": "運転手です。",
+      "reason": "主節の主語 the driver が Crossing の意味上の主語でもあります。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading"
+      ],
+      "targets": [
+        "L07-U03.reduced"
+      ]
+    },
+    {
       "id": "L07-U03-processing",
       "stage": "processing",
       "prompt": "A team of volunteers took turns watching the entrance to a cave. The camera outside was fixed to a tree. It recorded a fox entering the cave at dusk. It could not show what happened inside.\n\nThe first draft read, “Looking into the cave, the camera caught a family of foxes.” An editor asked for the full field notes. The notes said, “Walking past the entrance at sunrise, two volunteers heard several calls. One of them saw a second fox looking into the cave.” 何匹いたかを確定する前に、誰が何を見聞きした記録なのかを整理してください。初稿の冒頭と、観察メモ末尾の looking がそれぞれ何を指すように読めるかも説明します。",
@@ -1415,6 +1428,19 @@
         "L07-U03.scene.trigger",
         "L07-U03.scene.pipe",
         "L07-U03.scene.destruction"
+      ]
+    },
+    {
+      "id": "L07-U03-read-revisit",
+      "stage": "revisit",
+      "prompt": "Watching the parade, the windows remained closed. 見物したのが住人ならどこが不自然ですか。",
+      "answer": "窓が見物したように読める点です。",
+      "reason": "Watching の主語として主節の the windows が選ばれます。住人を明示する必要があります。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading"
+      ],
+      "targets": [
+        "L07-U03.reduced"
       ]
     },
     {

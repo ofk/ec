@@ -1,0 +1,45 @@
+{
+  "id": "reading-L07-U10.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U10.column.1",
+  "contentHash": "a478656048aefd7f3f062420e5aad4a485ed546576c028cb71e1d93f5470a385",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aPresupposition",
+      "locator": "Presupposition 冒頭と§3 の例15",
+      "check": "know の補部が事実として扱われる傾向に対し、対となる否定発話で話し手がその内容を前提にしない場合を示せる。会議録で未確認とする作例に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "鳥の絵が城にあるとも柵にあるとも読めた。",
+      "resolution": "二文目で柵の上と明記し、絵を指す語の注を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "意見の変化を尋ねる課題に元の見解がなかった。",
+      "resolution": "坂のせいだと考えていた人がペースに見方を変えたと比較できる。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "投票への賛同に付く全員出席の条件と、異動などの措置に対する責任者と発言者の反対の立場を分離。added の動作主を文の主語と引用で明らかにした改稿で、試験の複数話者の主張を別件で再構成できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "知らないと知っていたを取り替えても残る前提を確認し、相反する可能性を両方保留する続きで例外を検討できる。前提が実在の確認を保証するとはしていない。"
+}

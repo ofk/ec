@@ -1,0 +1,45 @@
+{
+  "id": "reading-L08-U10.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U10.column.1",
+  "contentHash": "5ac6324932e5eb275def6ef0aa6b4ca06486642ebc3c72996af5acde61a8f7d3",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aAccording",
+      "locator": "English Grammar Today、According to の挿入例・統計と報告・別の意味",
+      "check": "正式な出典の挿入、別の人の見解、何かに沿う用法を原典で確認。並べる基準を出所扱いしない説明に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "プールの訳の「その日の泳いだ人」が不自然だった。",
+      "resolution": "「その日に泳いだ人」へ更新した訳を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "同日に実施した調査だけでは、その日に視聴したかは分からなかった。",
+      "resolution": "水曜の再生記録と、その水曜に見たという回答の比較に修正。that day の根拠と回答の任意性を再検査した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "挿入句が示す資料と訪問者の観察を分け、所蔵と展示、販売数と入場数の二対に別の説明が必要と確認。相手を特定しないまま欠席者数を引き算で求められない根拠があり、試験の時間帯の違いや既存二コラムと区別できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "分類基準と証言の出所を、句の削除と人から文書への交換で確認できる。手引きへの置き換えで解釈が変わる限界を示した。"
+}

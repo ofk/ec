@@ -1,0 +1,66 @@
+{
+  "id": "reading-L07-U12",
+  "schemaVersion": 1,
+  "entityId": "L07-U12",
+  "contentHash": "680c5e9c012af31da2c8fd381f0e287ed2c39c5a982b0a6638e2d7f1e1ec207a",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucClaim",
+      "locator": "Collins COBUILD claim 動詞1、that 節・発言と共に使う形",
+      "check": "主張を取り上げた人が真偽に確信を持たない場合があり、発言者を示すことは内容を誤りと断じることと別だと確認。"
+    },
+    {
+      "sourceRef": "ucParent",
+      "locator": "Dehé §1.1 p.5 報告動詞の例1.12とコメントの例1.13",
+      "check": "主語の後や述語の途中に報告者の発言を示す節を挟んだ実例を確認。主語と動詞のつながりに戻る読み方を支える。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "Hirschberg §3、例11に続く音域と速度の説明",
+      "check": "挿入句で音域が狭くなり速度が増す傾向を確認。声が常に低くなる、あるいはこの話し方が必須とは教えていない。"
+    },
+    {
+      "sourceRef": "ucPseudo",
+      "locator": "Smith の Pseudoreplication、定義、例3、推論上の問題と交絡の注意",
+      "check": "学校に教材を割り当てたとき、児童の数は独立に割り当てた学校の数にはならない。異なる工場で違う塗り方を試す作例でも割当と測定を区別した。"
+    },
+    {
+      "sourceRef": "basicArg",
+      "locator": "Purdue OWL の Toulmin Argument、claim・grounds・warrant の区別",
+      "check": "主張とそれを支える事実、両者を結び付ける想定を分ける説明を確認。どんな路面にも効果が及ぶとする台車の推薦を、石の上での観測に照らして検討する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 一覧の見出し・順位と指紋",
+      "check": "claim 501、hook 2690、vessel 2699 を含む八語を照合。液体としての liquid と形容詞の genuine が別の位置で使われる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験記録の loaded cart から満載とまでは判定できない。",
+      "resolution": "記録は荷物を積んだ状況とし、購入者側が必要とする満載条件から区別した。",
+      "blocking": false
+    },
+    {
+      "problem": "当地で砂ぼこりの嵐を経験していないことだけでは一般に洗浄効果が未確認とは言えない。",
+      "resolution": "設問と答えは当地でその嵐の後という条件に絞り、一般の効果は話から不明と明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "製造者が生地について主張する内容を主節から取り出し、平面という制約つきの貼付材の報告から曲面へ広げられないと判断する。挿入節と出典の帰属が一致し、試験の検索時間や工場比較、訂正を扱う既存コラムと別の検討材料を加える。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "the maker claims と as our editor notes のように、挿入部分を外しても主文が成立する。複数形の動詞で主語と報告者を聞き分ける課題も自然。",
+  "translation": "容量が満杯とは限らない積み荷、短い雨での性能、長雨で漏れた角、調べた大型と未確認の小型が言い分けられる。筆者が感じ取った幸福と周囲が見た動揺も分けた。",
+  "scope": "扇風機が主張の対象に入るかを確認させる。橋の予告の情報源の誤りと、工場間で比較可能な試験の単位は独立した二つの問い。",
+  "audio": "八つの語のIPA・強勢と台本八本の割当、二つの対話の交替位置を確認。挿入節の前後をつないで聞く練習と音域の説明が対応する。試聴は行っていない。",
+  "assessment": "カバーの報告を聞いてから記事に照らして反論し、未試験のサイズを留保する総合課題。章試験の検索結果、列車の時間帯、各店舗の待ち時間や新人の参加範囲を先に明かさない。"
+}

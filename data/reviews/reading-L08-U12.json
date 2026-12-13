@@ -1,0 +1,56 @@
+{
+  "id": "reading-L08-U12",
+  "schemaVersion": 1,
+  "entityId": "L08-U12",
+  "contentHash": "d177748ab93f38047594a13f322bf6bda3edd120fd18b63f3ded7573308d43a0",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucDeliver",
+      "locator": "Collins deliver 第1・第2語義と語形",
+      "check": "運んで届ける用法と、約束した成果を作って提供する用法の対比があり、図面、設計案、二経路版を引き受ける本編と研究成果の復習に後者が合う。"
+    },
+    {
+      "sourceRef": "ucVerbs",
+      "locator": "British Council Reporting verb + infinitive",
+      "check": "agree と promise の後に to 不定詞を取ることを確認。自らの班の担当を報告する形と検査を約束した応答に適合する。"
+    },
+    {
+      "sourceRef": "bSpeech",
+      "locator": "British Council Grammar explanation, Pronouns, demonstratives and adverbs of time and place",
+      "check": "発言の基準時と報告時で時制や代名詞、日時表現を調整する考え方を照合。会議参加者と実行者の異なる節に would を用い、tomorrow の書換えは必要な場合に限定している。"
+    },
+    {
+      "sourceRef": "ucPromise",
+      "locator": "Speech Acts §§3.3, 4.3",
+      "check": "約束に特徴的な未来の行動の引き受け、予測との区別に関する意図への着目と、意図だけでは十分でないという議論に合う。十時の出席はこの場の作例。"
+    },
+    {
+      "sourceRef": "ucTalk",
+      "locator": "Holler ら Study 2 図3・4後の本文と General Discussion",
+      "check": "質問応答以外の交替の平均差151ミリ秒と重複、質問応答での人数差の不明瞭さ、速い発話の選択、発言の競争と三人組先行の限界を照合した。個人が考える速さの測定とは扱っていない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 統計表 Lemma・SFI Rank",
+      "check": "CSVの指紋と deliver の1064位、alright 2801位ほか補助8語の順位を照合。found は設立する意味が本章の指定で、順位はこの意味特有の頻度としない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "昼食後の集計は合意に参加した全員でなくチェンが担当し、会場を開ける約束だけに警備員という条件が掛かる。修正版は試験の木曜の模型と本編の電話を分離。発話による引き受けや応答時間のコラムとも両立する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "agreed to check と agreed that the studio would deliver で、点検を引き受けた班と会議で提出担当になった制作室を区別できる。Did they set a date? への電話予定の返答は納期の確認に足りない自然なすれ違い。",
+  "translation": "図面の提出と寸法の点検、十時と午前の部、設計案と完成したスロープを区別し、them と it の指示先まで日本語の説明と整合する。found は founded の元の形として説明がある。",
+  "scope": "合意の間接話法から担当の確認、指名、相手への交替、期限を含む次の行動へ進む。約束の成立と交替時間の仕組みは異なる観点で、既習に接続しながら本編の採点には含めていない。",
+  "audio": "deliver の第2音節と補助語の発音表記、語・文音声ID、五つの会話の台本と二声の割当を確認。呼びかけと問いの後の返答で交替を追え、合成の間の長さは判定に用いない。実音声の聴取は対象外。",
+  "assessment": "試し刷りと配布の区別、館内図の代案、経路二つと休止の取り扱いが別問題として成立する。試験の模型実演の可否、仏語版の確認、試用会場・費用の折衝とは分離される。"
+}

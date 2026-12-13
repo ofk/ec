@@ -1,0 +1,55 @@
+{
+  "id": "reading-L08-U09.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U09.column.1",
+  "contentHash": "7302b978a2b05b6f3cd3cd0a2f883c02a34c317e794cf4a011b8648459c7b659",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucCaps",
+      "locator": "RFC 8174 §2 NEW、定義と規範文の説明",
+      "check": "全て大文字の場合の意味と、規範文で該当語自体の使用は必須でないという説明を確認した。小文字に独自の定義がある架空文書の本編との違いを明示。"
+    },
+    {
+      "sourceRef": "ucMay",
+      "locator": "RFC 2119 §§1〜3、§5 の任意な項目の扱い",
+      "check": "必須、禁止、推奨と選択可能な項目の相違を照合。選択機能の有無が異なる実装とのやり取りを双方向で検討する説明にも対応する。"
+    },
+    {
+      "sourceRef": "aDeductions",
+      "locator": "LearnEnglish Modals: deductions about the past、must have と過去分詞",
+      "check": "過去の出来事を確信して述べる推量を確認。時計の遅れの例では小文字の must を検索しただけで義務にできない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "come off は取り外す行為の義務か、取り外し可能な仕様の義務かが曖昧。",
+      "resolution": "be removable に改め、訳と語注、想起問題の模範応答を一致させた。",
+      "blocking": false
+    },
+    {
+      "problem": "look at の at と in daylight の in に別の関係の語注があった。",
+      "resolution": "前者は熟語の訳を補い、後者は日光の下という試験条件へ統一した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "折り畳みは必須、重量は推奨、施錠で外れるのは点灯義務と区別できる。例外を禁止に広げない読みを別の仕様で問う。領収書や申込書を扱う試験と異なり、既存コラムの用語検索・任意機能に伴う義務の説明も保たれる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "番号と日付をともに検査する例で、印のない規範文と印のように見える推量を切り分ける。独自の執筆規則で検索の効き方が変わるという留保もある。"
+}

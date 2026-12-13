@@ -1211,6 +1211,19 @@
       ]
     },
     {
+      "id": "L07-U04-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The seats are wet. Someone might have left the roof open. 観察と推測を分けます。",
+      "answer": "席がぬれているのが観察で、誰かが屋根を開けたままにしたのは推測です。",
+      "reason": "might have の後ろは過去に起きたかもしれない出来事です。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading"
+      ],
+      "targets": [
+        "L07-U04.certainty"
+      ]
+    },
+    {
       "id": "L07-U04-processing",
       "stage": "processing",
       "prompt": "A delivery van reached the theatre at noon. By the time we opened the cases, two costumes were damp. The driver blamed the rain, pointing out that the van had stood outside for an hour.\n\nA video, however, shows the cases under a roof throughout loading, and all four cases were dry on the outside when we signed for them. No one checked the costumes as they left the workshop. 運転手の説明の弱い点と、まだ排除できない点を区別し、工房で確かめたいことを述べてください。",
@@ -1349,6 +1362,19 @@
         "L07-U04.scene.whisper",
         "L07-U04.scene.species",
         "L07-U04.scene.presumably"
+      ]
+    },
+    {
+      "id": "L07-U04-read-revisit",
+      "stage": "revisit",
+      "prompt": "They must have sold the last ticket. Then I found two unsold tickets in the drawer. 最初の推論を弱める証拠は何ですか。",
+      "answer": "引き出しに売れ残りが二枚あったことです。",
+      "reason": "must have は強い確信を表しても、後から見つかった反例で覆ります。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading"
+      ],
+      "targets": [
+        "L07-U04.certainty"
       ]
     },
     {

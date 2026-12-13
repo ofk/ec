@@ -1177,6 +1177,19 @@
       ]
     },
     {
+      "id": "L08-U07-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "By the time the concert was cancelled, the musicians had tuned their instruments. 中止と調律はどちらが先ですか。",
+      "answer": "先に楽器を調律しています。",
+      "reason": "過去完了は中止が決まった時点までに既に済んでいたことを示します。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading"
+      ],
+      "targets": [
+        "L08-U07.incidentTime"
+      ]
+    },
+    {
       "id": "L08-U07-processing",
       "stage": "processing",
       "prompt": "At 13:00 the gallery staff stopped receiving sound from the main stage. A technician saw a normal signal at the stage at 13:06. By the time the technician reached the gallery at 13:12, the sound there had returned. The staff had not tried the upper floor.\n\nAt 13:18 an assistant on the upper floor reported that the speakers there were still silent. The first successful test on that floor was at 13:31. A draft report says, “Sound returned to the entire building at 13:06.” 速報の問題を指摘し、各場所について言える範囲で英文の訂正を出します。",
@@ -1301,6 +1314,19 @@
         "L08-U07.scene.organic",
         "L08-U07.scene.stain",
         "L08-U07.scene.tongue"
+      ]
+    },
+    {
+      "id": "L08-U07-read-revisit",
+      "stage": "revisit",
+      "prompt": "By the time sales resumed, we had restored the phones but not email. 販売再開時点で未復旧だったのは？",
+      "answer": "電子メールです。",
+      "reason": "had restored は電話に当たり、but not の後ろは同じ完了から外れます。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading"
+      ],
+      "targets": [
+        "L08-U07.incidentTime"
       ]
     },
     {

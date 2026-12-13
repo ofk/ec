@@ -1261,6 +1261,19 @@
       ]
     },
     {
+      "id": "L08-U05-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The smoother the surface, the better the print quality. 滑らかさと印刷品質が同じ割合で向上しますか。",
+      "answer": "良くなる方向は分かりますが割合は不明です。",
+      "reason": "二つの比較級は変化の向きを対応させ、比率までは指定しません。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading"
+      ],
+      "targets": [
+        "L08-U05.tradeoff"
+      ]
+    },
+    {
       "id": "L08-U05-processing",
       "stage": "processing",
       "prompt": "The design team tested three roof panels of equal size. The thicker the panel, the less noise reached the room below. The thin panel failed the sound test. Both the medium and thick panels met the studio's sound requirements.\n\nAlthough the thick panel gave the best result, it was too heavy for the existing frame. The medium panel would fit the frame, but the quote includes the cost of a new frame for every option. The thin panel alone fits our budget as quoted. 音の条件は変更できません。どの案にどんな見積もりを求めますか。厚さと音の関係、残る二案の扱い、今すぐ発注できるかを示します。",
@@ -1399,6 +1412,19 @@
         "L08-U05.scene.pregnancy",
         "L08-U05.scene.experimental",
         "L08-U05.scene.institutional"
+      ]
+    },
+    {
+      "id": "L08-U05-read-revisit",
+      "stage": "revisit",
+      "prompt": "Although the bamboo frame costs less, it exceeds the weight limit. 価格の優位だけで採用できますか。",
+      "answer": "重量上限を守る必要があるなら採用できません。",
+      "reason": "although で認める利点と、主節で示す制約の違反を分けます。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading"
+      ],
+      "targets": [
+        "L08-U05.tradeoff"
       ]
     },
     {

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L08",
+  "levelRef": "L08",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L08-goal-1",
+    "L08-goal-2",
+    "L08-goal-3",
+    "L08-goal-4",
+    "L08-goal-5"
+  ],
+  "minutes": 80,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "利用条件を照合し、設計の変更を交渉する",
+  "guide": "実在しない組織での四つの案件です。読解・聴解は日本語または英語で答えられます。記録にない事実を補わず、提案には根拠を示してください。ここで retrieve は番号などを取り出す、rule out は可能性を排除する、allocation は割り当て、provisional は仮の、reconcile は二つの記録を照合して食い違いを解く、walk-in は予約なしの来訪者、outage はサービスの停止、queue は処理待ちの列、pilot は小規模な試行です。",
+  "reading": {
+    "units": [
+      "L07-U09",
+      "L08-U03",
+      "L08-U04",
+      "L08-U05",
+      "L08-U07",
+      "L08-U09",
+      "L08-U10",
+      "L08-U12"
+    ],
+    "passage": "Workshop allocation — review before the pilot\n\nA. Terms agreed with the arts centre\nFor each workshop, every place except the two set aside for walk-ins may be booked in advance. Issuing a confirmation number guarantees that place to the customer. Anyone who has paid must be able to retrieve that number at either desk even if the link between the two buildings goes down. The centre will accept a short delay in publishing the total number of visitors. It will not accept two confirmations for the same place.\n\nB. Proposal from the software team\nWe suggest keeping a complete copy of the booking list at each desk. When the link is working, both copies would receive updates within a few seconds. During an outage, either desk could sell any place shown as free on its copy. Staff would take payment and print a confirmation immediately. Once the link was back, the system would reconcile the lists and mark the later of two conflicting sales as provisional. Staff would then offer that customer another workshop.\n\nThis approach would keep both desks selling throughout an outage. Splitting the available places between desks in advance would prevent one desk from selling a place already sold by the other, but it could leave a popular desk with nothing to offer while places remained at the other.\n\nC. Notes from a rehearsal\nBoth desks started with identical copies. With the link down, the east desk sold place 14 at 11.03. At 11.05 the west desk could not find that customer's number. The east desk sold the last place available for advance booking at 11.07 and displayed “Full”. Two walk-in places were still free. The west desk made no sales during this exercise.\n\nThe project lead concluded that the test had ruled out duplicate sales. She suggested releasing the new version as soon as the message about walk-in places was corrected.",
+    "items": [
+      [
+        "Aで許される遅れと、通信停止中にも求められる照会を区別してください。",
+        "来訪者総数の公表は少し遅れてよい。支払済みならどちらの窓口でも確認番号を取り出せる必要がある。"
+      ],
+      [
+        "Bで復旧後に仮扱いにしても解消できない契約上の問題を説明します。",
+        "同じ席に二つの確認番号を発行し得る。後から一方を取り消しても発行時に保証してしまう。"
+      ],
+      [
+        "事前に席を分ければ避けられる事態と、その代償は何ですか。",
+        "両窓口による同じ席の重複販売を防げる。一方だけに需要が集中すると他方に空きがあっても売れない。"
+      ],
+      [
+        "Cで実際に観測された照会と表示の問題を、時刻を添えて挙げます。",
+        "11時5分に西で東の顧客の番号を見つけられず、11時7分には当日枠が二席残るのに満席表示となった。"
+      ],
+      [
+        "責任者の結論を検証するにはどの状況が不足していますか。追加の試験を一つ示します。",
+        "西側が販売せず競合の機会がなかった。例えば通信停止中、両方の窓口から同じ席を売ろうとして確認の発行状況を調べる。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L08-U01",
+      "L08-U02",
+      "L08-U03",
+      "L08-U06",
+      "L08-U08",
+      "L08-U11",
+      "L08-U12"
+    ],
+    "passage": "You said you cut the waiting time for people collecting equipment. When you say you led the change, what did you do yourself? // I designed the screen that shows the next collection number. My colleague Ravi built the queue behind it. It was also his idea to separate returns from collections. // So if we took away the new screen, how much of that improvement would we lose? // I can't give you a fair estimate. We moved returns to a separate desk on the day the screen went live. The average wait fell from eleven minutes to six, but we changed two things together. // That's useful. How would you persuade a smaller branch to invest in a screen if it only had one desk? // I'd start by asking how often staff interrupt a collection to answer questions about whose turn it is. If that hardly ever happens, I'd spend the money elsewhere. Otherwise, I'd borrow a display for a week and count those interruptions again. // And if the count fell but people waited just as long? // I'd check whether the staff were using the extra time to explain how the equipment works. Fewer interruptions might still matter, but I wouldn't describe it as a shorter wait.",
+    "items": [
+      [
+        "最初の追質問の狙いと、本人と同僚の分担は何ですか。",
+        "主導したという説明の具体化。本人は次の番号を示す画面を設計し、ラビは待ち列の仕組みを作って返却を分ける案も出した。"
+      ],
+      [
+        "画面を外したらどうなるかという質問で、どの効果を切り分けようとしていますか。なぜ推定できませんか。",
+        "11分から6分への短縮のうち画面単独の効果。返却窓口の分離と同時に始めたため。"
+      ],
+      [
+        "小規模な支店で投資を見送る条件は何ですか。",
+        "順番の問い合わせで受け渡しが中断することがほとんどない場合。"
+      ],
+      [
+        "試行で使う機材・期間と比較する指標を示します。",
+        "一週間表示機器を借り、順番の問い合わせによる中断の回数を以前と比較する。"
+      ],
+      [
+        "最後の追質問で区別された二つの成果と、回答者が次に確かめる点は何ですか。",
+        "中断の減少と待ち時間短縮は別。空いた時間を機器の使い方の説明に使っているか調べる。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L08-audio-1",
+      "rightsRef": "formant",
+      "sha256": "4e2d96e6f7c937b09e979c04daddb792d24463d1539480756a1de1f393316147",
+      "voice": "meSpeak 2.0.2 en-us / en",
+      "variant": "話者の交替を模した合成音声",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L08-U03",
+      "L08-U04",
+      "L08-U05",
+      "L08-U06",
+      "L08-U07",
+      "L08-U09",
+      "L08-U10",
+      "L08-U12"
+    ],
+    "task": "次の三資料を踏まえ、担当者が実行できる設計メモを英語で書きます。各根拠の出所、選択理由、失敗時の対応、試行で測るものを明記します。\nA 契約　演奏会の曲目変更は承認から十分以内に館内の全表示板に反映する。未承認の曲目は表示しない。\nB 記録　先週は五台中一台が通信停止で前の曲目を二十五分間表示した。承認時刻の記録はない。\nC 運用　各表示板は二分ごとに新しい版を確認できる。担当者は承認済みの紙の曲目表を全表示板に五分で掲示できる。機器購入は不可。",
+    "model": "Under A, approval starts a ten-minute deadline for every board, and a draft must never reach the audience. I would record the approval time and release only the signed-off version. Using the two-minute checks available under C, each board should report the version it actually displays.\n\nB shows why regular checks alone are insufficient. One board showed an old program for 25 minutes, although we cannot calculate the delay from approval without a timestamp.\n\nIf any board has not confirmed the new version after four minutes, the duty manager should cover the screens with the approved paper program. The five-minute procedure in C leaves one minute to spare without new equipment. In a rehearsal, disconnect one board and measure the interval from approval to the last correct display. Confirm with the client that paper counts as a display before adopting this fallback.",
+    "checks": [
+      "Aの起点・期限・全台・承認の条件が正確である。",
+      "Bの実害と記録からは算出できない点を分ける。",
+      "Cの資源内で配信方法と受信の確認方法を説明する。",
+      "紙の扱いなどの前提、障害対応の担当と時刻、試行での測定を示す。",
+      "根拠の出所と提案の区別が段落・文のつながりから明瞭である。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L08-U02",
+      "L08-U03",
+      "L08-U05",
+      "L08-U06",
+      "L08-U08",
+      "L08-U11",
+      "L08-U12"
+    ],
+    "task": "来館者向けの音声ガイドを提案する会議です。全員に端末を貸すと一度に三十人しか案内できません。来館者の携帯を使えば台数制限はありませんが、携帯を持たない人もいます。通常の団体は四十人です。英語で選択理由を説明し、相手の異論を受けて案を調整し、試行の分担と合意を確かめます。",
+    "model": "I'd offer the guide on visitors' phones and reserve the thirty devices for anyone who needs one. That would usually let us serve a group of forty, provided at least ten people used their phones. I see the difficulty with the school visit. Could we split that group into two sessions of twenty and use the loan devices for both? We'd need time to collect and check them. Could you confirm the arrival times by Wednesday? I'll check the turnaround time on Tuesday. Shall we review both figures on Thursday before promising a schedule?",
+    "checks": [
+      "二案の利点と制約を人数に即して説明する。",
+      "新しい団体の条件を受け止める。",
+      "携帯なしで全員に対応できる案を示し実行条件も挙げる。",
+      "双方の担当と期限を具体化し相手の同意を確かめる。",
+      "異論への配慮と要点を伝える区切り・強調を使う。"
+    ],
+    "followUp": "最初の提案の後、The first group is a school party of forty. They aren't allowed to bring phones. How would you handle that? と伝える。案を聞き、We could change the arrival times, but who would check what, and by when? と問う。合意確認があれば可否を返す。"
+  }
+}

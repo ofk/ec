@@ -1,0 +1,45 @@
+{
+  "id": "reading-L08-U02.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U02.column.2",
+  "contentHash": "b4bfd1236bf9ba7a2b688b0dab7677c73434934a1a3c7066084638cf4de46ff8",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bMitTone",
+      "locator": "Intonation、Series の三項目",
+      "check": "初めの二つを上げ、末尾を下げる読み方の図に照合。列挙での発音練習に限定。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.4 例28、29と前後の解説",
+      "check": "列挙での継続上昇、例示を連想させる高い平坦部のある型についての記述と、後者には研究が少ないとの留保を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "別紙試験の solved the delay は解決する対象の示し方が不自然だった。",
+      "resolution": "solved the problem of delays by ... に改めた読解アンカーを確認。見出し語と手段の両方が自然に読める。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二つ目の部屋を空けた人を明示的に尋ねる新版と、依頼を日付順にした際に提案者と試験担当が異なる例を確認。by の方法・基準を区別し、別紙の処理順変更や発展の主語の曖昧さに持ち込まずに読める。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一つの列挙を閉じることと実際の検査の全てを述べたことの差に着目する。列挙の前置きとその後の補足を操作し、項目数と音調の結び付きを固定しない。一つの現象の練習と解説に範囲を限定した。"
+}

@@ -1354,6 +1354,19 @@
       ]
     },
     {
+      "id": "L08-U01-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I have led two teams since joining the firm. 勤務中ずっと責任者でしたか。",
+      "answer": "二つの班を率いた経験はありますが、全期間の役職は不明です。",
+      "reason": "since 以下が経験を数える期間で、空白がないとは言っていません。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading"
+      ],
+      "targets": [
+        "L08-U01.career"
+      ]
+    },
+    {
       "id": "L08-U01-processing",
       "stage": "processing",
       "prompt": "An applicant writes, “I have worked for a mapping company since 2015. As a survey assistant I visited sites with the field team. In 2019 I took charge of a project to replace our paper maps. The project ended in 2021, and I stayed in charge until then. Since then I have trained staff to use the digital maps. Our director approved all purchases, including the tablets I recommended.”\n\nA recruiter adds a note: “Responsible for field operations and purchasing since 2015.” 応募者自身の発言で裏付けられる情報だけで、採用担当のメモを二、三文の英語に直します。",
@@ -1507,6 +1520,19 @@
         "L08-U01.usage.universe",
         "L08-U01.scene.universe",
         "L08-U01.scene.storage"
+      ]
+    },
+    {
+      "id": "L08-U01-read-revisit",
+      "stage": "revisit",
+      "prompt": "I led the evening class for a year. I have taught there since 2017. 現在も教えていますか。主担当ですか。",
+      "answer": "今も教えています。現在の主担当かは不明です。",
+      "reason": "過去形で終えた一年の役割と、現在完了で続く勤務を分けます。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading"
+      ],
+      "targets": [
+        "L08-U01.career"
       ]
     },
     {

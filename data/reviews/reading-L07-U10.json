@@ -1,0 +1,66 @@
+{
+  "id": "reading-L07-U10",
+  "schemaVersion": 1,
+  "entityId": "L07-U10",
+  "contentHash": "728628de3bb1c28244e77e8f1098ff56c0d65637f0de40372a61b9d71b61b6cd",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aSpeaker",
+      "locator": "speaker noun (PERSON SPEAKING)",
+      "check": "発言している人の意であることを確認。音響機器と区別し、引用された人物と実際の発言者を対応させる。"
+    },
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising、Reporting verbs",
+      "check": "話の逐語再現と要約の違いと that 節による報告を確認。賛成した内容の一部と追加条件を別々に残す練習に応用した。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "Hirschberg、§3 と §5.3 話題・ターンの区切り",
+      "check": "話し終わりの音域や休止が手掛かりになり得ても、話題の境界と同じではない。前章と同一の原典の対象行を確認し、応答関係でも交替を確認する設計を支持する。"
+    },
+    {
+      "sourceRef": "aPresupposition",
+      "locator": "Presupposition 冒頭と§3 の例15",
+      "check": "know の補部が事実として扱われる傾向に対し、対となる否定発話で話し手がその内容を前提にしない場合を示せる。会議録で未確認とする作例に合う。"
+    },
+    {
+      "sourceRef": "aIdentity",
+      "locator": "Lavan ら、参加者と手続、Results の図1・2の解説",
+      "check": "二人分各十五例を使う三組で、未視聴群の人数判断の中央値四、七、九と既視聴群の三を確認。著者らの検定に従い、群差は人数二組、同一人物をまとめる判断三組、別人を誤ってまとめる判断一組である点も一致。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2、Lemma と SFI Rank",
+      "check": "speaker 1241、firstly 2665、castle 2673、veteran 2674、reflection 2675 等十語の順位と補助語の配当を照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "鳥の絵が城にあるとも柵にあるとも読めた。",
+      "resolution": "二文目で柵の上と明記し、絵を指す語の注を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "意見の変化を尋ねる課題に元の見解がなかった。",
+      "resolution": "坂のせいだと考えていた人がペースに見方を変えたと比較できる。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "投票への賛同に付く全員出席の条件と、異動などの措置に対する責任者と発言者の反対の立場を分離。added の動作主を文の主語と引用で明らかにした改稿で、試験の複数話者の主張を別件で再構成できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "会議の間接報告で話者自身の意見と他者からの伝聞を区別。噴水や製本の討議では問題点に同意しても解決案への同意とは限らない。",
+  "translation": "調理担当者の希望と二人の話者の質問・提案、絵を置く条件と分担を対応させた。鳥の絵のある柵、改めた判断の理由も修正後の語注・訳を点検した。",
+  "scope": "話者交替を根拠に意見を整理する。登場人物の移転を前提にする動詞の用法と、同じ声をまとめられるかという別の問いで記録者の誤りを掘り下げる。",
+  "audio": "二話者用の区切りと en-us / en の割当を確認。雨の道を替える提案と返答の条件を話者別に追える。合成音声が実際に区別できるかは未試聴。",
+  "assessment": "照明、演奏の風、製本で同意や条件を報告できる。試験は試行費用、授業の時間帯、配送、料金と別の対立関係を出すため、既習の発話の再生だけでは解けない。"
+}

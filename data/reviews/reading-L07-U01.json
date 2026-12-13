@@ -1,0 +1,66 @@
+{
+  "id": "reading-L07-U01",
+  "schemaVersion": 1,
+  "entityId": "L07-U01",
+  "contentHash": "f721a4223c15c92d175dbd0543fc2378d227cac69551a8ca89e3e2a72e679fec",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aAnalysis",
+      "locator": "American Dictionary の analysis 名詞と発音",
+      "check": "分析を示す意味と初めの二音節の母音、二音節目の主強勢を確認。母音を仮に入れ替えるコラムの出発点とも一致。"
+    },
+    {
+      "sourceRef": "aAnalyze",
+      "locator": "analyze 他動詞、American Dictionary の発音と語義",
+      "check": "他動詞の対象が analysis of に対応し、動詞の語頭に主強勢がある。名詞との母音の対照は確認できるが、単語ごとの識別成績を保証しない。"
+    },
+    {
+      "sourceRef": "aAction",
+      "locator": "Duke Lesson 1、Principle 1 と Principle 2",
+      "check": "動詞を名詞化して前の動作を受ける働きや、登場人物と動作を主語と動詞で示す工夫を確認。動作名詞をいつでも排除せず、担当を確かめるために文に戻す練習になっている。"
+    },
+    {
+      "sourceRef": "aRoles",
+      "locator": "Bruening §§2.2.1–2.2.3、例19、21–24",
+      "check": "受領を示す名詞に by で受け手を加える用例を、許容性に否定的な先行判断と対比。実在の文書を調べた論文に基づき、全名詞への拡張や使用頻度の主張を控えた。"
+    },
+    {
+      "sourceRef": "aIntell",
+      "locator": "Ghosh・Levis、Methods の Participants と Materials、Results の LD と WI、方向別の比較",
+      "check": "発音判定と文字入力による同定を分け、両群で母音誤りなしの両方向と一つの左移動に標準との差を認めず、一つの右移動で低下した結果を確認。群ごとの交互作用の違いや単語単位の結果にまで拡張していない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2、Lemma と SFI Rank",
+      "check": "analysis 756、cow 2551、strengthen 2552、undergo 2557、pride 2563 等十四語の配当を照合。whilst の同時性と制約下の行動も確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "読解で記事と根拠記録が一続きの段落だった。",
+      "resolution": "記録公表の文の後で段落を替え、見出しを評価するために再読する範囲を分けた。",
+      "blocking": false
+    },
+    {
+      "problem": "could undergo の可能性が訳で確定済みに読めた。",
+      "resolution": "計画が変更される可能性と、その際の範囲の変化を二段階で明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "by two interns を sales と analysis のどちらにも付けてみて、名詞化があっても行為者の特定に留保を要する場合を確認した。経理の分析と委員会による引用は一義的な対照。試験への答えを渡さずコラムの意味役割の検査に接続する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "作業班の分析を表す所有形と市長による発表を二つの文で明確に分けた。分析者が分からない図書館の例と、分析への不参加が明記された写真家の例で区別を試せる。",
+  "translation": "風速の測定者と時計の確認者、映像の提供者と分析者にずれがない。計画変更そのものの可能性と範囲が狭まる可能性の両方を修正後の訳で確認した。",
+  "scope": "会報の見出しを検証するため、新聞の主張と後続の記録を段落ごとに精読し、測定や発表と最初の発見の違いまで考えさせる。",
+  "audio": "動詞の語頭と名詞の第二音節に主強勢がある点を米音の表記と照合。分析と掲載の時期を対にした原稿で語の聞き分けを扱う。実音声の強勢位置は未確認。",
+  "assessment": "工房での試験、測定、公表を別の担当者に帰属させる転移。分析結果から決定者まで推測する誤りや依頼と提案を分ける章試験の材料は先取りしていない。"
+}

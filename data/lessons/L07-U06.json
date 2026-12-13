@@ -1311,6 +1311,19 @@
       ]
     },
     {
+      "id": "L07-U06-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The concert was recorded in a barn. It was the pianist who chose the location. 場所を選んだのは誰ですか。",
+      "answer": "ピアニストです。",
+      "reason": "受動文が録音場所を示し、分裂文の It was と who の間が選んだ人を示します。",
+      "objectiveRefs": [
+        "L07-U06-goal-reading"
+      ],
+      "targets": [
+        "L07-U06.focus"
+      ]
+    },
+    {
       "id": "L07-U06-processing",
       "stage": "processing",
       "prompt": "The old pool was built for the local swimming club. After a year of public meetings, it was opened to all residents. A magazine reported that the club had asked the town to open the pool and had agreed to cover all the extra costs.\n\nThe meeting notes tell a different story. It was a group of parents who asked for public access. The club offered to train new staff. It was the cost of training that the club agreed to cover. The town has yet to decide who will pay for longer opening hours. 雑誌の二つの主張をそれぞれ検証し、費用について誰が何を約束したかを明記します。冒頭の it と後半の二つの It の役割も分けます。",
@@ -1464,6 +1477,19 @@
         "L07-U06.scene.tissue",
         "L07-U06.scene.potato",
         "L07-U06.scene.belt"
+      ]
+    },
+    {
+      "id": "L07-U06-read-revisit",
+      "stage": "revisit",
+      "prompt": "The tower was restored in May. It was the east wall that was rebuilt in June. 六月に何を造り直しましたか。",
+      "answer": "東の壁です。",
+      "reason": "受動文で建物に注目し、分裂文でその一部を特定しています。",
+      "objectiveRefs": [
+        "L07-U06-goal-reading"
+      ],
+      "targets": [
+        "L07-U06.focus"
       ]
     },
     {

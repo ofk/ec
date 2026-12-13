@@ -1335,6 +1335,19 @@
       ]
     },
     {
+      "id": "L07-U02-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We interviewed the guide with a microphone. マイクを持つ人の候補は？",
+      "answer": "案内人が持つ読みと、取材側がマイクを使う読みがあります。",
+      "reason": "with 以下が guide を限定するか、取材の方法を示すかで変わります。",
+      "objectiveRefs": [
+        "L07-U02-goal-reading"
+      ],
+      "targets": [
+        "L07-U02.attachment"
+      ]
+    },
+    {
       "id": "L07-U02-processing",
       "stage": "processing",
       "prompt": "The report says, “We reviewed the complaints from the market.” The editor wonders whether the market was the source of the complaints or the place from which the team worked.\n\nThe team was working online from a rented office at the market that week. Every complaint in the report came from a customer of a different shop outside town. None concerned the market. What should the editor ask next? 二通りの読みを示し、どちらが有力かを後段から説明します。最後に、苦情が実際にどこから送られたかを英語で確認してください。",
@@ -1490,6 +1503,19 @@
         "L07-U02.scene.damn",
         "L07-U02.scene.humor",
         "L07-U02.scene.indication"
+      ]
+    },
+    {
+      "id": "L07-U02-read-revisit",
+      "stage": "revisit",
+      "prompt": "I found a record of the interview in the basement. 地下室が発見場所と決められますか。",
+      "answer": "地下室での面談を記した記録という読みもできます。",
+      "reason": "in 以下は found の場所にも interview の説明にもなります。",
+      "objectiveRefs": [
+        "L07-U02-goal-reading"
+      ],
+      "targets": [
+        "L07-U02.attachment"
       ]
     },
     {

@@ -1372,6 +1372,19 @@
       ]
     },
     {
+      "id": "L07-U11-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The rail option attracts more students than the bus option does. does で省かれた動作と比較の軸は？",
+      "answer": "学生を引き付ける動作です。引き付ける学生数を比較します。",
+      "reason": "does が attracts を受けています。利用料金の比較ではありません。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading"
+      ],
+      "targets": [
+        "L07-U11.evaluate"
+      ]
+    },
+    {
       "id": "L07-U11-processing",
       "stage": "processing",
       "prompt": "Our team is choosing how to check a hundred short reports. Both methods found all eight missing names in a trial. Reading the reports aloud took longer than checking them on screen did. However, the reader noticed three wrong dates that the person using the screen missed.\n\nThe two people checked the same reports, but only the reader had seen the original dates. The team needs to check dates as well as names. 時間の比較を省略のない二つの事実に分け、正確さでは何が同じで何が違うか示してください。再比較の前にそろえる条件も挙げます。",
@@ -1526,6 +1539,19 @@
         "L07-U11.usage.carpet",
         "L07-U11.scene.carpet",
         "L07-U11.scene.cluster"
+      ]
+    },
+    {
+      "id": "L07-U11-read-revisit",
+      "stage": "revisit",
+      "prompt": "It is June now. This option costs less than the old one did in March. 今月の二案の費用を比較できますか。",
+      "answer": "旧案の六月の費用がないのでできません。",
+      "reason": "did は過去の費用を受け、in March がその時点を示します。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading"
+      ],
+      "targets": [
+        "L07-U11.evaluate"
       ]
     },
     {

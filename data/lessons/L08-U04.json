@@ -1207,6 +1207,19 @@
       ]
     },
     {
+      "id": "L08-U04-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The component that counts the coins also sorts them by size. 枚数を調べる部品と硬貨を分ける部品は同じですか。",
+      "answer": "同じです。",
+      "reason": "関係節の counts と主節の sorts は同じ部品の二つの機能です。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading"
+      ],
+      "targets": [
+        "L08-U04.architecture"
+      ]
+    },
+    {
       "id": "L08-U04-processing",
       "stage": "processing",
       "prompt": "Test rig: sensor → control unit → warning lamp. Sensor → data recorder. The arrows show the route of each new reading. The control unit turns the lamp on when a value is high. The recorder keeps a separate history and has no direct connection to the lamp.\n\nDuring a trial, the lamp stayed dark. A technician found high readings in the recorder for exactly that period. A colleague said this proved that the lamp had failed and suggested replacing it. Draw the two paths and evaluate the suggestion. 確認したい点を一つ英語で付け加えます。",
@@ -1345,6 +1358,19 @@
         "L08-U04.usage.refugee",
         "L08-U04.scene.refugee",
         "L08-U04.scene.swear"
+      ]
+    },
+    {
+      "id": "L08-U04-read-revisit",
+      "stage": "revisit",
+      "prompt": "The component that the screen relies on gets power from the battery. 給電先と、その給電先に依存するものを区別します。",
+      "answer": "給電先は部品で、それに依存するのは画面です。",
+      "reason": "関係節の主語は screen で、on の目的語が先行詞です。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading"
+      ],
+      "targets": [
+        "L08-U04.architecture"
       ]
     },
     {

@@ -1,0 +1,50 @@
+{
+  "id": "reading-L07-U12.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U12.column.1",
+  "contentHash": "4c993d8ce2b5b618aa1c0045ba6df2c087bb9039ed3502b73404e4f69c5e7e35",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucParent",
+      "locator": "Dehé §1.1 p.5 報告動詞の例1.12とコメントの例1.13",
+      "check": "主語の後や述語の途中に報告者の発言を示す節を挟んだ実例を確認。主語と動詞のつながりに戻る読み方を支える。"
+    },
+    {
+      "sourceRef": "ucClaim",
+      "locator": "Collins COBUILD claim 動詞1、that 節・発言と共に使う形",
+      "check": "主張を取り上げた人が真偽に確信を持たない場合があり、発言者を示すことは内容を誤りと断じることと別だと確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験記録の loaded cart から満載とまでは判定できない。",
+      "resolution": "記録は荷物を積んだ状況とし、購入者側が必要とする満載条件から区別した。",
+      "blocking": false
+    },
+    {
+      "problem": "当地で砂ぼこりの嵐を経験していないことだけでは一般に洗浄効果が未確認とは言えない。",
+      "resolution": "設問と答えは当地でその嵐の後という条件に絞り、一般の効果は話から不明と明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "製造者が生地について主張する内容を主節から取り出し、平面という制約つきの貼付材の報告から曲面へ広げられないと判断する。挿入節と出典の帰属が一致し、試験の検索時間や工場比較、訂正を扱う既存コラムと別の検討材料を加える。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "開通の実績と会見の発言のどちらのみが正しい場合も作り、引用者の確信と現実の区別を具体化した。写真と録音で何を裏付けられるかが明確で、報道の実態に広げない。"
+}

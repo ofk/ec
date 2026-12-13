@@ -1,0 +1,45 @@
+{
+  "id": "reading-L07-U11.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U11.column.1",
+  "contentHash": "adc4b9c1ae43c3fde62a40ac0e0e5750107bcd05a39c1dcc2866db73b9f34569",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bThan",
+      "locator": "Comparison: clauses 冒頭と Than-clauses",
+      "check": "比較後半の節、省略、代用動詞 do を確認。機械の例で did に過去のまま動詞を補う操作と整合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "経路を聞く例で日曜の所要時間が平日より延びるだけの読みが残り、旧経路の推薦が一意でなかった。",
+      "resolution": "日曜も than the old one で比較相手を示す形に改訂。和訳と does を省く解説も照合。",
+      "blocking": false
+    },
+    {
+      "problem": "最初のコラムの果実の品種と収量の比較が転移の題材に近かった。",
+      "resolution": "工房での機械の整備前後と時間当たりの生産数で時点の違いに焦点を絞り、転移の株数の問題と区別した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "attracts の省略と人数比較、六月における現行費用と三月の旧案の比較を区別。時点を明示した新版では同月の比較ができない理由が一意。別紙の運賃や既存の節水・印刷例から独立し、時点を変える発展に整合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "整備前後の青い機械を区別し、赤の十個と比較する列だけで順位を逆転できる。補う動作が同じでも過去の時点を確定できず、条件の統一は別問題であることを示す。"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "reading-L08-U03",
+  "schemaVersion": 1,
+  "entityId": "L08-U03",
+  "contentHash": "027d0979b380ae2172d1c71e59dd590e1c388fd4f10815a2962203b57dfd02f9",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucAssume",
+      "locator": "Collins COBUILD assume 動詞1、語形と that 節",
+      "check": "正しいと思った内容と事実には食い違いがあり得る。見積もりに置いた条件と参加者の希望が違う会話で用いられる。"
+    },
+    {
+      "sourceRef": "ucAssuming",
+      "locator": "Collins COBUILD assuming 接続詞、that の有無",
+      "check": "可能な事態を考えて結論を導く用法。九時開場の条件や自動点灯の有無と、その条件なら可能なことを分けた。"
+    },
+    {
+      "sourceRef": "ucAlt",
+      "locator": "Meertens・Egger・Romero §1 の対照と §3.1 の下降調の例",
+      "check": "選択肢ごとの卓立と最後の下降を伴う例、諾否を問う形でも下降し得る例を原典と照合。語尾だけで決定しない説明は妥当。"
+    },
+    {
+      "sourceRef": "ucNeed",
+      "locator": "GOV.UK Service Manual の Researching users and their needs、Validating user needs、満たす機能への対応",
+      "check": "利用者の必要に調査による裏付けを求め、問題と解決方法を分ける手順を資料室の検索と再発見に移した。"
+    },
+    {
+      "sourceRef": "dailyChoice",
+      "locator": "Cambridge の Questions: alternative questions、Forming、Reduced、Responding",
+      "check": "or を使う問いの語順に加え、文脈による諾否の問いと、両方を選ぶ場合やどちらも選ばない応答を照合した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 原データの見出しと順位、配当表",
+      "check": "assume 870、flexible 2720、situate 2728 を含む九項目を照合した。abstract は形容詞、situated は位置を示す形で用いている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "会話を他人に聞かれない場所という要望を防音とすると、実装手段まで指定されたように読める。",
+      "resolution": "要望の解答が、ヘッドセットと会話をほかの人に聞かれない場所に変わった。",
+      "blocking": false
+    },
+    {
+      "problem": "In that case に空間の語注があり、補助例の We の注に不要な句点が付いていた。",
+      "resolution": "前者に「その場合」が加わり、後者も「私たちは」となった。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "電源の前提と実際の確認、返信数と参加を見込む人数を使い分け、前提を実績や確約に読み替えていない。修正版で未知の範囲が明確。アカウントと納期の試験、二択への応答やそこから外れる事例を扱うコラムとは別に読める。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "I assumed that と Assuming の視点の違いを、エレベーターの利用可否と自動点灯の試験で扱う。Neither. に続けた撤去の要望も自然で、二択の前提を崩す理由がある。",
+  "translation": "利用できる階、紙とリンク、受付に必要な五部を訳し分ける。職員の記憶と本人の要望を分け、会話が聞こえないために必要な設備を限定しすぎない。",
+  "scope": "試算が成立する前提から要件の確認へ進み、二択への返事の十分性と、選択の前に置いた想定の検証を別々のコラムにした。",
+  "audio": "九語の強勢とIPA、見本と四対話を含む八台本の役割・音声指定を照合。卓立する二箇所と選択肢の位置を説明し、試聴は行っていない。",
+  "assessment": "机だけでは十分かという初見資料、楽器搬入とリハーサル、遠隔参加と対面の組み方で前提を問い直す。章試験の支店のアカウント、報告の集約、保管期間と通知の時点の解答を含まない。"
+}

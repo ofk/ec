@@ -1,0 +1,1598 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aSource",
+    "aAccording",
+    "ucBreak",
+    "aReports",
+    "ngsl"
+  ],
+  "introduction": "二つの資料から説明用の一枚を作ります。表に並ぶ数が違っていても、一方が実人数、他方が延べ人数なら、両方とも正しい場合があります。出典を挟んで報告し、どの条件がそろえば数字を比べられるか、聞き手の疑問に答えましょう。",
+  "summary": "自分の要約から数値を一つ選び、誰がいつ何を数えたかを元の資料で確かめます。次は説明の途中で「もう一つの資料にもそう書いてありますか」と聞かれたつもりで、記載が一致する部分と自分の解釈を言い分けてください。",
+  "words": [
+    {
+      "id": "L08-U10.focus.source",
+      "lemma": "source",
+      "pos": "名詞",
+      "forms": [
+        "source",
+        "sources"
+      ],
+      "ipa": "/sɔrs/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U10-term-source",
+        "rightsRef": "formant",
+        "sha256": "34a80f2efee3b9a45d36538401e67c25c0f02e89021cd75ed34c79c9e10e563b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "情報源、出典",
+      "register": "統計表や関係者など、情報を得た先を指します。the source of the figure ならその数字の出所です。資料名だけで特定できないときは日付や版も示します。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 623。語義別の順位ではありません。",
+      "pattern": "The pool, according to the daily log, had ninety visits on Saturday. A second source lists sixty different swimmers that day.　日誌によると、土曜のプールの利用は延べ九十回でした。もう一つの資料ではその日に泳いだ人は実人数で六十人です。",
+      "exampleRef": "L08-U10.worked"
+    },
+    {
+      "id": "L08-U10.scene.fragment",
+      "lemma": "fragment",
+      "pos": "名詞",
+      "forms": [
+        "fragment",
+        "fragments"
+      ],
+      "ipa": "/ˈfræɡmənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U10-term-fragment",
+        "rightsRef": "formant",
+        "sha256": "962761b492888c8c9c122692d5c8ab5d931b6e1af5180e35a17e0239b8a86989",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "破片",
+      "register": "module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "selection": "NGSL 1.2 見出し順位 2784。語義別の順位ではありません。",
+      "pattern": "Does the chart give the density of the module or just one fragment?　図にあるのはユニットの密度ですか、それとも一片だけの密度ですか。",
+      "exampleRef": "L08-U10.usage.fragment.example"
+    },
+    {
+      "id": "L08-U10.scene.module",
+      "lemma": "module",
+      "pos": "名詞",
+      "forms": [
+        "module"
+      ],
+      "ipa": "/ˈmɑdʒul/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U10-term-module",
+        "rightsRef": "formant",
+        "sha256": "95b03fa7f8872ddc591d2f3d62b6d555f76d9bdfccab4fa3b5feb0f891f2625b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "構成単位",
+      "register": "module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "selection": "NGSL 1.2 見出し順位 2790。語義別の順位ではありません。",
+      "pattern": "Does the chart give the density of the module or just one fragment?　図にあるのはユニットの密度ですか、それとも一片だけの密度ですか。",
+      "exampleRef": "L08-U10.usage.fragment.example"
+    },
+    {
+      "id": "L08-U10.scene.density",
+      "lemma": "density",
+      "pos": "名詞",
+      "forms": [
+        "density"
+      ],
+      "ipa": "/ˈdɛnsəti/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U10-term-density",
+        "rightsRef": "formant",
+        "sha256": "25d4d7cec0e00173ff9318dea3d82c5427f21403956106fc2634003f79c02d0a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "密度",
+      "register": "module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "selection": "NGSL 1.2 見出し順位 2788。語義別の順位ではありません。",
+      "pattern": "Does the chart give the density of the module or just one fragment?　図にあるのはユニットの密度ですか、それとも一片だけの密度ですか。",
+      "exampleRef": "L08-U10.usage.fragment.example"
+    },
+    {
+      "id": "L08-U10.scene.listener",
+      "lemma": "listener",
+      "pos": "名詞",
+      "forms": [
+        "listener",
+        "listeners"
+      ],
+      "ipa": "/ˈlɪsənɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U10-term-listener",
+        "rightsRef": "formant",
+        "sha256": "b4a018c54d1050c4d93f472fbf4e92f862d768ef8736bde00072854e1ac6b7b1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "聞き手",
+      "register": "faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "selection": "NGSL 1.2 見出し順位 2785。語義別の順位ではありません。",
+      "pattern": "Did the listeners report both views on immigration faithfully?　聞き手は移住に関する両方の意見を忠実に伝えましたか。",
+      "exampleRef": "L08-U10.usage.listener.example"
+    },
+    {
+      "id": "L08-U10.scene.faithfully",
+      "lemma": "faithfully",
+      "pos": "副詞",
+      "forms": [
+        "faithfully"
+      ],
+      "ipa": "/ˈfeɪθfəli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U10-term-faithfully",
+        "rightsRef": "formant",
+        "sha256": "ce644022eb420fa5d85bccad1bd95681978db7ad4876feacc171204a9c0cad25",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "忠実に",
+      "register": "faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "selection": "NGSL 1.2 見出し順位 2791。語義別の順位ではありません。",
+      "pattern": "Did the listeners report both views on immigration faithfully?　聞き手は移住に関する両方の意見を忠実に伝えましたか。",
+      "exampleRef": "L08-U10.usage.listener.example"
+    },
+    {
+      "id": "L08-U10.scene.immigration",
+      "lemma": "immigration",
+      "pos": "名詞",
+      "forms": [
+        "immigration"
+      ],
+      "ipa": "/ˌɪməˈɡreɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U10-term-immigration",
+        "rightsRef": "formant",
+        "sha256": "cae01579fc0226746b4affed06ff89d8f7a928df36a4a3c1093f884276325752",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "外国からの移住",
+      "register": "faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "selection": "NGSL 1.2 見出し順位 2786。語義別の順位ではありません。",
+      "pattern": "Did the listeners report both views on immigration faithfully?　聞き手は移住に関する両方の意見を忠実に伝えましたか。",
+      "exampleRef": "L08-U10.usage.listener.example"
+    },
+    {
+      "id": "L08-U10.scene.ugly",
+      "lemma": "ugly",
+      "pos": "形容詞",
+      "forms": [
+        "ugly"
+      ],
+      "ipa": "/ˈʌɡli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U10-term-ugly",
+        "rightsRef": "formant",
+        "sha256": "4043e58551b2300178fe70c67575105111f71db72e40b0f95e2bf0a3f5e20083",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "見苦しい",
+      "register": "call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2789。語義別の順位ではありません。",
+      "pattern": "Which details made the scene seem tender rather than ugly?　どの細部によってその場面が見苦しくなく優しく見えたのでしょうか。",
+      "exampleRef": "L08-U10.usage.ugly.example"
+    },
+    {
+      "id": "L08-U10.scene.tender",
+      "lemma": "tender",
+      "pos": "形容詞",
+      "forms": [
+        "tender"
+      ],
+      "ipa": "/ˈtɛndɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U10-term-tender",
+        "rightsRef": "formant",
+        "sha256": "4692ad1b571b25f617433267f0ed25eb6195af429e3cc6e40bd5c39a899a50a2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "優しい",
+      "register": "call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2787。語義別の順位ではありません。",
+      "pattern": "Which details made the scene seem tender rather than ugly?　どの細部によってその場面が見苦しくなく優しく見えたのでしょうか。",
+      "exampleRef": "L08-U10.usage.ugly.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U10.synthesis",
+      "form": "主語, according to ＋ 出典, 動詞 …",
+      "meaning": "ある主張をどの資料や人に基づいて述べるかを示します。文頭に置く形もよくあります。ここでは話題のものを先に出し、情報源を短く挟んでから、その話題についての記載を続けます。",
+      "conditions": "二つのコンマの間を外し、残る主語と動詞で元の報告を作ります。次に、資料を開いてその主張を読み取れるかを点検します。自分が足した推論は次の文で I think や I would などを使って伝えます。",
+      "contrast": "The costs, according to the survey, fell. では調査に基づくと分かります。I think the costs fell. は自分の見方です。自分の意見の導入に according to me を使うのは避けます。",
+      "exampleRef": "L08-U10.worked"
+    },
+    {
+      "id": "L08-U10.usage.fragment",
+      "lexicalRefs": [
+        "L08-U10.scene.fragment",
+        "L08-U10.scene.module",
+        "L08-U10.scene.density"
+      ],
+      "form": "We measured the density of a fragment from the damaged module.",
+      "meaning": "破損したユニットの破片の密度を測りました。",
+      "conditions": "module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "contrast": "Does the chart give the density of the module or just one fragment?　図にあるのはユニットの密度ですか、それとも一片だけの密度ですか。",
+      "exampleRef": "L08-U10.usage.fragment.example"
+    },
+    {
+      "id": "L08-U10.usage.listener",
+      "lexicalRefs": [
+        "L08-U10.scene.listener",
+        "L08-U10.scene.faithfully",
+        "L08-U10.scene.immigration"
+      ],
+      "form": "One listener faithfully repeated the question about immigration.",
+      "meaning": "ある聞き手が外国からの移住についての質問を忠実に繰り返しました。",
+      "conditions": "faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "contrast": "Did the listeners report both views on immigration faithfully?　聞き手は移住に関する両方の意見を忠実に伝えましたか。",
+      "exampleRef": "L08-U10.usage.listener.example"
+    },
+    {
+      "id": "L08-U10.usage.ugly",
+      "lexicalRefs": [
+        "L08-U10.scene.ugly",
+        "L08-U10.scene.tender"
+      ],
+      "form": "One review called the scene ugly. Another called it tender.",
+      "meaning": "ある評はその場面を見苦しいとし、別の評は優しいとしました。",
+      "conditions": "call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "contrast": "Which details made the scene seem tender rather than ugly?　どの細部によってその場面が見苦しくなく優しく見えたのでしょうか。",
+      "exampleRef": "L08-U10.usage.ugly.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U10.sound.source",
+      "rule": "出典をひとかたまりにし、その前後に短い間を置いて読んでみます。according to の直後に長く間を置くと、肝心の資料名が離れてしまいます。",
+      "contrast": "会話で両側に必ず間が聞こえるとは限りません。according to を聞いたら数語先まで聞き、どこから最初の主語の動きや状態を示す文が再開するかを探します。",
+      "exampleRef": "L08-U10.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U10.worked",
+      "en": "The pool, according to the daily log, had ninety visits on Saturday. A second source lists sixty different swimmers that day.",
+      "ja": "日誌によると、土曜のプールの利用は延べ九十回でした。もう一つの資料ではその日に泳いだ人は実人数で六十人です。",
+      "analysis": "The pool の後に日誌という出典を挟み、had で文が再開します。visits と different swimmers を強調すると、同じ日に誰かが何度か訪れた可能性を説明できます。",
+      "audio": {
+        "id": "L08-U10-line-0",
+        "rightsRef": "formant",
+        "sha256": "611139becd69f39c8f474e9e79202de977b1383688feb0a9d6963182e9d3af6a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.synthesis"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "pool",
+          "gloss": "プール"
+        },
+        {
+          "surface": "according",
+          "gloss": "to と合わせて〜によると"
+        },
+        {
+          "surface": "to",
+          "gloss": "according と出典を結ぶ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "daily",
+          "gloss": "日ごとの"
+        },
+        {
+          "surface": "log",
+          "gloss": "記録、日誌"
+        },
+        {
+          "surface": "had",
+          "gloss": "〜があった"
+        },
+        {
+          "surface": "ninety",
+          "gloss": "九十"
+        },
+        {
+          "surface": "visits",
+          "gloss": "訪れた回数"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Saturday",
+          "gloss": "土曜"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、または〜につき"
+        },
+        {
+          "surface": "second",
+          "gloss": "二つ目の"
+        },
+        {
+          "surface": "source",
+          "senseRef": "L08-U10.focus.source"
+        },
+        {
+          "surface": "lists",
+          "gloss": "記載する"
+        },
+        {
+          "surface": "sixty",
+          "gloss": "六十"
+        },
+        {
+          "surface": "different",
+          "gloss": "互いに異なる"
+        },
+        {
+          "surface": "swimmers",
+          "gloss": "泳ぐ人たち"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.listening.1",
+      "en": "The bus, according to the timetable, stops here twice a day. The map shows the stop but gives no information about the service.",
+      "ja": "時刻表によると、バスは一日二回ここに停まります。地図には停留所が載っていますが運行情報は載っていません。",
+      "analysis": "The bus を受ける stops の手前までが出典です。地図には回数を含め運行情報がありません。",
+      "audio": {
+        "id": "L08-U10-line-1",
+        "rightsRef": "formant",
+        "sha256": "4484ff1fb13645e24da6605eeca1311581549f5cd87ed909145af967818e8c3e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.synthesis"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "according",
+          "gloss": "to と合わせて〜によると"
+        },
+        {
+          "surface": "to",
+          "gloss": "according と出典を結ぶ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "timetable",
+          "gloss": "時刻表"
+        },
+        {
+          "surface": "stops",
+          "gloss": "停車する"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここに"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二回"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、または〜につき"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "shows",
+          "gloss": "示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "stop",
+          "gloss": "停留所"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "gives",
+          "gloss": "載せている"
+        },
+        {
+          "surface": "no",
+          "gloss": "〜がない"
+        },
+        {
+          "surface": "information",
+          "gloss": "情報"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "service",
+          "gloss": "運行"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.listening.2",
+      "en": "The class, according to the register, has twelve students. // Why does the photo show thirteen people? // The teacher is in it too. I checked with the photographer.",
+      "ja": "一人目「名簿によると、クラスの生徒は十二人です」。二人目「写真にはどうして十三人写っているのですか」。一人目「先生も写っているからです。撮影者に確認しました」。",
+      "analysis": "名簿が数える students と写真の people を区別し、最後の発言から確認先を補います。",
+      "audio": {
+        "id": "L08-U10-line-2",
+        "rightsRef": "formant",
+        "sha256": "b08820eaef74ae4d91e0517f16a88c5e77a2dcb91d964bee114093d58e83092a",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.synthesis"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "class",
+          "gloss": "クラス"
+        },
+        {
+          "surface": "according",
+          "gloss": "to と合わせて〜によると"
+        },
+        {
+          "surface": "to",
+          "gloss": "according と出典を結ぶ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "register",
+          "gloss": "名簿"
+        },
+        {
+          "surface": "has",
+          "gloss": "〜がいる、ある"
+        },
+        {
+          "surface": "twelve",
+          "gloss": "十二"
+        },
+        {
+          "surface": "students",
+          "gloss": "生徒"
+        },
+        {
+          "surface": "Why",
+          "gloss": "どうして"
+        },
+        {
+          "surface": "does",
+          "gloss": "現在の疑問文を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "photo",
+          "gloss": "写真"
+        },
+        {
+          "surface": "show",
+          "gloss": "写している"
+        },
+        {
+          "surface": "thirteen",
+          "gloss": "十三"
+        },
+        {
+          "surface": "people",
+          "gloss": "人たち"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "teacher",
+          "gloss": "先生"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "it",
+          "gloss": "写真"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜も"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に確認する、〜を使って"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "photographer",
+          "gloss": "撮影者"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.listening.3",
+      "en": "The printer, according to the manual, can handle thirty pages a minute. Our test showed twenty. I would try again with smaller files.",
+      "ja": "説明書によると、プリンターは毎分三十ページを処理できます。私たちの試験では二十ページでした。私なら容量の小さいファイルで再度試します。",
+      "analysis": "Our test と I would を境に、情報源と文の役割が変わっています。",
+      "audio": {
+        "id": "L08-U10-line-3",
+        "rightsRef": "formant",
+        "sha256": "a1867630f8e3de94dd84c9b0f10537b597f3d6094e11b26e5c7e9513098f8240",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.synthesis"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "printer",
+          "gloss": "プリンター"
+        },
+        {
+          "surface": "according",
+          "gloss": "to と合わせて〜によると"
+        },
+        {
+          "surface": "to",
+          "gloss": "according と出典を結ぶ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "manual",
+          "gloss": "説明書"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "handle",
+          "gloss": "処理する"
+        },
+        {
+          "surface": "thirty",
+          "gloss": "三十"
+        },
+        {
+          "surface": "pages",
+          "gloss": "ページ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、または〜につき"
+        },
+        {
+          "surface": "minute",
+          "gloss": "分"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "test",
+          "gloss": "試験"
+        },
+        {
+          "surface": "showed",
+          "gloss": "示した"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would",
+          "gloss": "私なら〜する"
+        },
+        {
+          "surface": "try",
+          "gloss": "試す"
+        },
+        {
+          "surface": "again",
+          "gloss": "再度"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に確認する、〜を使って"
+        },
+        {
+          "surface": "smaller",
+          "gloss": "より小さい"
+        },
+        {
+          "surface": "files",
+          "gloss": "ファイル"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.listening.4",
+      "en": "The garden, according to the guide, has forty trees. // The map shows only twenty. Should we change the guide? // Check the key. The map shows fruit trees only.",
+      "ja": "一人目「案内書によると、庭には四十本の木があります」。二人目「地図では二十本だけです。案内書を直しますか」。一人目「凡例を見てください。地図にあるのは果樹だけです」。",
+      "analysis": "凡例を踏まえると、一方の対象は全体の一部です。残りが確かに二十本あるとはまだ分かりません。",
+      "audio": {
+        "id": "L08-U10-line-4",
+        "rightsRef": "formant",
+        "sha256": "4ff60bceb7d999afd79f1d49e2933e4fa0efd1ba1b7485b8d5cdd2618733cda1",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.synthesis"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "garden",
+          "gloss": "庭"
+        },
+        {
+          "surface": "according",
+          "gloss": "to と合わせて〜によると"
+        },
+        {
+          "surface": "to",
+          "gloss": "according と出典を結ぶ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内書"
+        },
+        {
+          "surface": "has",
+          "gloss": "〜がいる、ある"
+        },
+        {
+          "surface": "forty",
+          "gloss": "四十"
+        },
+        {
+          "surface": "trees",
+          "gloss": "木"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "shows",
+          "gloss": "示す"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十"
+        },
+        {
+          "surface": "Should",
+          "gloss": "〜すべきか"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "change",
+          "gloss": "変更する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内書"
+        },
+        {
+          "surface": "Check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "key",
+          "gloss": "地図の凡例"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "shows",
+          "gloss": "示す"
+        },
+        {
+          "surface": "fruit",
+          "gloss": "fruit trees で果樹"
+        },
+        {
+          "surface": "trees",
+          "gloss": "木"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.usage.fragment.example",
+      "en": "We measured the density of a fragment from the damaged module.",
+      "ja": "破損したユニットの破片の密度を測りました。",
+      "analysis": "module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "audio": {
+        "id": "L08-U10-line-5",
+        "rightsRef": "formant",
+        "sha256": "da3fc0ef17b41398c37f0b7ee9f5d7368e5b739e260129e07582192cc9146f3e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.usage.fragment"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "measured",
+          "gloss": "測った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "density",
+          "senseRef": "L08-U10.scene.density"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "fragment",
+          "senseRef": "L08-U10.scene.fragment"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から取った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "damaged",
+          "gloss": "破損した"
+        },
+        {
+          "surface": "module",
+          "senseRef": "L08-U10.scene.module"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.usage.listener.example",
+      "en": "One listener faithfully repeated the question about immigration.",
+      "ja": "ある聞き手が外国からの移住についての質問を忠実に繰り返しました。",
+      "analysis": "faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "audio": {
+        "id": "L08-U10-line-6",
+        "rightsRef": "formant",
+        "sha256": "94da602b62aa299fe929e790d4310969808fda249cd8612382565f93d73173cd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.usage.listener"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "ある一人の"
+        },
+        {
+          "surface": "listener",
+          "senseRef": "L08-U10.scene.listener"
+        },
+        {
+          "surface": "faithfully",
+          "senseRef": "L08-U10.scene.faithfully"
+        },
+        {
+          "surface": "repeated",
+          "gloss": "繰り返した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "question",
+          "gloss": "質問"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "immigration",
+          "senseRef": "L08-U10.scene.immigration"
+        }
+      ]
+    },
+    {
+      "id": "L08-U10.usage.ugly.example",
+      "en": "One review called the scene ugly. Another called it tender.",
+      "ja": "ある評はその場面を見苦しいとし、別の評は優しいとしました。",
+      "analysis": "call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "audio": {
+        "id": "L08-U10-line-7",
+        "rightsRef": "formant",
+        "sha256": "dcbc47cc159b3408074479a27c79c9ea341e4b3f4e6346fcfd4c6f2d7208324b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U10.usage.ugly"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "ある一つの"
+        },
+        {
+          "surface": "review",
+          "gloss": "評"
+        },
+        {
+          "surface": "called",
+          "gloss": "〜を…と評した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "scene",
+          "gloss": "場面"
+        },
+        {
+          "surface": "ugly",
+          "senseRef": "L08-U10.scene.ugly"
+        },
+        {
+          "surface": "Another",
+          "gloss": "別の評"
+        },
+        {
+          "surface": "called",
+          "gloss": "〜を…と評した"
+        },
+        {
+          "surface": "it",
+          "gloss": "その場面を"
+        },
+        {
+          "surface": "tender",
+          "senseRef": "L08-U10.scene.tender"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The survey, according to the editor, covers two towns. I think we should add a third. 編集者に帰せる部分を抜き出して言い直します。",
+      "answer": "The editor says the survey covers two towns.",
+      "reason": "三つ目を足す案の前で出典を示した文が終わり、話し手自身の提案に替わっています。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「複数資料の要約・根拠の提示」の手掛かりを探します。",
+      "answer": "主語, according to ＋ 出典, 動詞 …",
+      "reason": "統計表や関係者など、情報を得た先を指します。the source of the figure ならその数字の出所です。資料名だけで特定できないときは日付や版も示します。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading",
+        "L08-U10-goal-listening",
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.scene.fragment",
+        "L08-U10.scene.module",
+        "L08-U10.scene.density",
+        "L08-U10.scene.listener",
+        "L08-U10.scene.faithfully",
+        "L08-U10.scene.immigration",
+        "L08-U10.scene.ugly",
+        "L08-U10.scene.tender",
+        "L08-U10.synthesis",
+        "L08-U10.usage.fragment",
+        "L08-U10.usage.listener",
+        "L08-U10.usage.ugly",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。日誌によると、土曜のプールの利用は延べ九十回でした。もう一つの資料ではその日に泳いだ人は実人数で六十人です。",
+      "answer": "The pool, according to the daily log, had ninety visits on Saturday. A second source lists sixty different swimmers that day.",
+      "reason": "The pool の後に日誌という出典を挟み、had で文が再開します。visits と different swimmers を強調すると、同じ日に誰かが何度か訪れた可能性を説明できます。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading",
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10-completion",
+      "stage": "completion",
+      "prompt": "The library, ___ the annual report, added two reading rooms. に according to か according を補い、報告書の内容と分かるようにしてください。",
+      "answer": "according to",
+      "reason": "to を含めて資料名につなぎます。The library added two reading rooms. が報告の中身です。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading",
+        "L08-U10-goal-writing"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "出典を示す挿入句を復唱し、二つの資料で確認できることと片方だけの情報を分けます。",
+      "answer": "according to the timetable。ここに停留所があります。一日二回という回数は時刻表から分かります。",
+      "reason": "The bus を受ける stops の手前までが出典です。地図には回数を含め運行情報がありません。　音声を確認　The bus, according to the timetable, stops here twice a day. The map shows the stop but gives no information about the service.　時刻表によると、バスは一日二回ここに停まります。地図には停留所が載っていますが運行情報は載っていません。",
+      "objectiveRefs": [
+        "L08-U10-goal-listening",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ],
+      "sentenceRef": "L08-U10.listening.1"
+    },
+    {
+      "id": "L08-U10.usage.fragment.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。破損したユニットの破片の密度を測りました。",
+      "answer": "We measured the density of a fragment from the damaged module.",
+      "reason": "module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.usage.fragment",
+        "L08-U10.scene.fragment",
+        "L08-U10.scene.module",
+        "L08-U10.scene.density"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.listener.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ある聞き手が外国からの移住についての質問を忠実に繰り返しました。",
+      "answer": "One listener faithfully repeated the question about immigration.",
+      "reason": "faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.usage.listener",
+        "L08-U10.scene.listener",
+        "L08-U10.scene.faithfully",
+        "L08-U10.scene.immigration"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.ugly.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ある評はその場面を見苦しいとし、別の評は優しいとしました。",
+      "answer": "One review called the scene ugly. Another called it tender.",
+      "reason": "call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.usage.ugly",
+        "L08-U10.scene.ugly",
+        "L08-U10.scene.tender"
+      ]
+    },
+    {
+      "id": "L08-U10-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The museum, according to its website, owns forty prints. A visitor counted twelve on display. 数の差は矛盾ですか。",
+      "answer": "所蔵四十点と展示十二点なので両立します。",
+      "reason": "挿入句が所蔵数の出所を示し、目撃した展示数とは範囲が異なります。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading"
+      ],
+      "targets": [
+        "L08-U10.synthesis"
+      ]
+    },
+    {
+      "id": "L08-U10-processing",
+      "stage": "processing",
+      "prompt": "Two records concern the same trial of a new search tool. The project diary says that all fifty participants tried the tool, and that forty of them found a sample document. Participants could try again if they ran out of time. The diary gives no figures for individual attempts.\n\nThe test log counts each attempt separately. It lists sixty attempts during the trial, thirty marked as failures and the rest as successes. A slide for tomorrow reads, “The two reports agree that half the people failed to find the document.” 発表資料を点検します。何を共通の情報として残せますか。二資料が両立するかも考え、必要な確認を英語で伝えます。",
+      "answer": "Both records concern the same trial. According to the diary, forty people found the document. The log shows thirty successful attempts out of sixty. If each success belongs to just one person and the log covers all attempts, we need at least forty successes. Did the log miss some attempts, or did the records use different tests of success?",
+      "reason": "半数という値は試行回数の割合です。さらに、単位が違うから問題ないと片付けず、成功三十回で四十人の成功を説明できるかを調べます。一人ずつ別個に成功し、漏れがなく基準も同じという前提のどれかを確かめ直す必要があります。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10-audio-task-1",
+      "stage": "listening",
+      "prompt": "二つの数字を対応させます。説明を裏付けるため、一人目は何をしましたか。",
+      "answer": "生徒十二人と先生一人なら写真の十三人に合います。撮影者に確認しています。",
+      "reason": "名簿が数える students と写真の people を区別し、最後の発言から確認先を補います。　音声を確認　The class, according to the register, has twelve students. // Why does the photo show thirteen people? // The teacher is in it too. I checked with the photographer.　一人目「名簿によると、クラスの生徒は十二人です」。二人目「写真にはどうして十三人写っているのですか」。一人目「先生も写っているからです。撮影者に確認しました」。",
+      "objectiveRefs": [
+        "L08-U10-goal-listening"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ],
+      "sentenceRef": "L08-U10.listening.2"
+    },
+    {
+      "id": "L08-U10-writing",
+      "stage": "writing",
+      "prompt": "配信の集計には水曜の再生三百回、登録者調査にはその水曜に動画を見たという回答百人分があります。その調査への回答は任意でした。英語の報告に出典を挟み、一人平均三回見たと言ってよいか説明してください。",
+      "answer": "The video, according to the viewing log, was played three hundred times on Wednesday. In a voluntary survey of subscribers, a hundred said they watched it that day. Other people may have watched it too, so I wouldn't report three plays per viewer.",
+      "reason": "回答者のうち視聴した人数を、全視聴者数とみなす根拠がありません。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis"
+      ]
+    },
+    {
+      "id": "L08-U10-speaking",
+      "stage": "speaking",
+      "prompt": "施設の案内では一年中営業し、先週の掲示では日曜は予約客のみ受け入れるとあります。日曜に予約なしで来たい人に出典を挟んで英語で伝えます。「年中営業なのに」と言われたら、自分ならどう確認するか続けます。",
+      "answer": "The center, according to the guide, is open all year. Last week's notice says you need a booking on Sundays. Being open doesn't mean you can just walk in. I'd call to see if that rule still applies.",
+      "reason": "営業と予約条件を分け、先週の掲示が現在も有効か確認する提案を足します。",
+      "objectiveRefs": [
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。日誌によると、土曜のプールの利用は延べ九十回でした。もう一つの資料ではその日に泳いだ人は実人数で六十人です。",
+      "answer": "The pool, according to the daily log, had ninety visits on Saturday. A second source lists sixty different swimmers that day.",
+      "reason": "出典をひとかたまりにし、その前後に短い間を置いて読んでみます。according to の直後に長く間を置くと、肝心の資料名が離れてしまいます。",
+      "objectiveRefs": [
+        "L08-U10-goal-listening",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ],
+      "sentenceRef": "L08-U10.worked"
+    },
+    {
+      "id": "L08-U10-audio-task-2",
+      "stage": "revisit",
+      "prompt": "説明書、試験、話し手の提案に分け、原因が確かめられたか答えます。",
+      "answer": "説明書は毎分三十ページ、試験は毎分二十ページです。小さいファイルで試す提案はありますが、速度差の原因は未確認です。",
+      "reason": "Our test と I would を境に、情報源と文の役割が変わっています。　音声を確認　The printer, according to the manual, can handle thirty pages a minute. Our test showed twenty. I would try again with smaller files.　説明書によると、プリンターは毎分三十ページを処理できます。私たちの試験では二十ページでした。私なら容量の小さいファイルで再度試します。",
+      "objectiveRefs": [
+        "L08-U10-goal-listening",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ],
+      "sentenceRef": "L08-U10.listening.3"
+    },
+    {
+      "id": "L08-U10.usage.fragment.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。図にあるのはユニットの密度ですか、それとも一片だけの密度ですか。",
+      "answer": "Does the chart give the density of the module or just one fragment?",
+      "reason": "最初の用例と比べましょう。We measured the density of a fragment from the damaged module.　module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing"
+      ],
+      "targets": [
+        "L08-U10.usage.fragment",
+        "L08-U10.scene.fragment",
+        "L08-U10.scene.module",
+        "L08-U10.scene.density"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.listener.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。聞き手は移住に関する両方の意見を忠実に伝えましたか。",
+      "answer": "Did the listeners report both views on immigration faithfully?",
+      "reason": "最初の用例と比べましょう。One listener faithfully repeated the question about immigration.　faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing"
+      ],
+      "targets": [
+        "L08-U10.usage.listener",
+        "L08-U10.scene.listener",
+        "L08-U10.scene.faithfully",
+        "L08-U10.scene.immigration"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.ugly.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。どの細部によってその場面が見苦しくなく優しく見えたのでしょうか。",
+      "answer": "Which details made the scene seem tender rather than ugly?",
+      "reason": "最初の用例と比べましょう。One review called the scene ugly. Another called it tender.　call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "objectiveRefs": [
+        "L08-U10-goal-writing"
+      ],
+      "targets": [
+        "L08-U10.usage.ugly",
+        "L08-U10.scene.ugly",
+        "L08-U10.scene.tender"
+      ]
+    },
+    {
+      "id": "L08-U10-read-revisit",
+      "stage": "revisit",
+      "prompt": "The festival, according to the organizers, sold nine hundred passes. The gate log records six hundred entries. 三百人が欠席したと言えますか。",
+      "answer": "一人一枚、一回の入場などの対応が分からないため言えません。",
+      "reason": "販売枚数と入場記録は出所も数える単位も異なります。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading"
+      ],
+      "targets": [
+        "L08-U10.synthesis"
+      ]
+    },
+    {
+      "id": "L08-U10-audio-task-3",
+      "stage": "transfer",
+      "prompt": "見直しの依頼に英語で応じます。二つの数と出典を記し、なぜ一方をすぐに直さないのか説明し、次の調査を提案します。",
+      "answer": "The guide lists forty trees. The map, according to its key, shows only fruit trees, and we count twenty. Both figures could be right. Let's count the other trees before we change the guide.",
+      "reason": "凡例を踏まえると、一方の対象は全体の一部です。残りが確かに二十本あるとはまだ分かりません。　音声を確認　The garden, according to the guide, has forty trees. // The map shows only twenty. Should we change the guide? // Check the key. The map shows fruit trees only.　一人目「案内書によると、庭には四十本の木があります」。二人目「地図では二十本だけです。案内書を直しますか」。一人目「凡例を見てください。地図にあるのは果樹だけです」。",
+      "objectiveRefs": [
+        "L08-U10-goal-listening",
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ],
+      "sentenceRef": "L08-U10.listening.4"
+    },
+    {
+      "id": "L08-U10-transfer",
+      "stage": "transfer",
+      "prompt": "広報の原稿を確認します。Catalog: All twelve talks are available online. Access notes: Eight talks have captions. The remaining four have written summaries. 「全十二本を字幕で読める」と案内できるか、出典を挟んだ英文に直し、耳で聞かずに内容を全て確認したい人への返答を続けてください。",
+      "answer": "All twelve talks, according to the catalog, are online. The access notes list eight with captions and four with summaries. A summary may leave out details. I can ask whether full transcripts are available for those four.",
+      "reason": "配信の有無と文字で得られる範囲を分けます。要約で全容を把握できると約束せずに、全文の記録を確認します。",
+      "objectiveRefs": [
+        "L08-U10-goal-reading",
+        "L08-U10-goal-writing",
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.focus.source",
+        "L08-U10.synthesis",
+        "L08-U10.sound.source"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.fragment.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。二つの報告にある密度の値が違います。同じユニットの破片を調べたのでしょうか。",
+      "answer": "The two reports give different figures for density. Did they test fragments from the same module?",
+      "reason": "最初の用例と比べましょう。We measured the density of a fragment from the damaged module.　module は装置の一部分を構成する単位です。density of の直後で何を測ったのか、from でどこから試料を取ったのかを読みます。",
+      "objectiveRefs": [
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.usage.fragment",
+        "L08-U10.scene.fragment",
+        "L08-U10.scene.module",
+        "L08-U10.scene.density"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.listener.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。聞き手は移住に関する話者の言葉を忠実に引用しました。それでもどんな文脈が抜けている可能性がありますか。",
+      "answer": "A listener quoted the speaker on immigration faithfully. What context could still be missing?",
+      "reason": "最初の用例と比べましょう。One listener faithfully repeated the question about immigration.　faithfully は話者の言葉をどれほど忠実に再現したかに関わります。引用が正確でも、前後の条件を省くと立場を誤解させることがあります。",
+      "objectiveRefs": [
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.usage.listener",
+        "L08-U10.scene.listener",
+        "L08-U10.scene.faithfully",
+        "L08-U10.scene.immigration"
+      ]
+    },
+    {
+      "id": "L08-U10.usage.ugly.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。批評家は見苦しい口論の後に優しいひとときがあると書いています。二番目の評とはどう違いますか。",
+      "answer": "The critic describes an ugly argument followed by a tender moment. How does the second review differ?",
+      "reason": "最初の用例と比べましょう。One review called the scene ugly. Another called it tender.　call A B は A を B と評する言い方です。二つの評の書き手が同じ対象に注目しているか確かめます。",
+      "objectiveRefs": [
+        "L08-U10-goal-speaking"
+      ],
+      "targets": [
+        "L08-U10.usage.ugly",
+        "L08-U10.scene.ugly",
+        "L08-U10.scene.tender"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U10.column.1",
+      "title": "according to の後はすべて情報源か",
+      "category": "多義と情報の帰属",
+      "depth": "phenomenon",
+      "summaryQuestion": "書類を並べる作業で according to が二度現れたら、資料を二つ探すべきか。",
+      "requiredUnitRefs": [
+        "L08-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U10-goal-reading",
+        "L08-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "書類を並べる作業で according to が二度現れたら、資料を二つ探すべきか。",
+          "answerRefs": [
+            "L08-U10.column.1.p2",
+            "L08-U10.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U10.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U10.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U10.column.1.p1",
+          "type": "connection",
+          "body": "受付の記録です。According to the clerk, we sorted the forms according to date. 前半の the clerk は係員、後半の date は日付です。両方の手前に同じ二語が並びます。ここで問われている「誰の証言ですか」と「どう並べましたか」に、一度ずつ答えてみましょう。片方だけを知っている人は、もう片方も答えられますか。"
+        },
+        {
+          "id": "L08-U10.column.1.p2",
+          "type": "mechanism",
+          "body": "前半を取っても、日付を基準に用紙を分類したという作業の中身は残ります。反対に後半を取ると、係員の話では用紙を分類したと分かりますが、日付別なのか、地域別なのかは分かりません。文全体の出所を示す働きと、動作の方法を絞る働きが現れています。ここまでなら、人を導くと情報源、物を導くと方法だと分けたくなります。"
+        },
+        {
+          "id": "L08-U10.column.1.p3",
+          "type": "evidence",
+          "body": "ところが、ケンブリッジの文法解説では、外から得た意見や情報を示す according to の後ろに来るものとして、統計や報告書も挙げています。また、別の意味として、何かに応じて決まることや何かに沿って行うことも示しています。では、係員のところだけを the audit report（監査報告書）に替えたら、二つの働きの区別は消えるでしょうか。"
+        },
+        {
+          "id": "L08-U10.column.1.p4",
+          "type": "alternative",
+          "body": "監査報告書に分類の結果が書かれていれば、報告の根拠を求める人にその一節を示せます。一方、用紙をどう分けていたかを再現する人に渡すべきなのは、いまも日付という基準です。どちらも人を表さないのに役割が分かれます。さらに We sorted the forms according to the manual. と言えば、同じ書類の仲間でも、手引きに従って作業したという読みが自然です。"
+        },
+        {
+          "id": "L08-U10.column.1.p5",
+          "type": "limitations",
+          "body": "冒頭では係員に報告の出所を、日付に分類の基準を求めます。同じ句を見つけた回数だけ証言を数える方法は使えません。手引きのように情報も手順も載り得る資料なら、文脈が必要なこともあります。相手が Whose account is that? と尋ねているか、What rule did you follow? と尋ねているかを聞き直すと、先に示すべき一節が変わります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U10.column.1.c1",
+          "statement": "according to は情報の出所を示すほか、何かに応じて、あるいは何かに沿ってという意味にもなる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aAccording",
+              "locator": "According to の報告・統計を示す用法と、条件や一致を示す用法",
+              "relation": "自作した分類作業の一文から片方ずつ取り、失われる情報と残る情報を調べた。"
+            }
+          ],
+          "limitations": "人と物の対立や句の位置だけで文脈を問わず語義を選べるとは言えない。",
+          "blockRef": "L08-U10.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aAccording"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U10.column.2",
+      "title": "同じ結果を伝えた二通の報告",
+      "category": "資料批判・調査の単位",
+      "depth": "phenomenon",
+      "summaryQuestion": "二資料がともに「十人中八人」と書いている。二十人のうち十六人が成功したとまとめられるか。",
+      "requiredUnitRefs": [
+        "L08-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U10-goal-reading",
+        "L08-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "二資料がともに「十人中八人」と書いている。二十人のうち十六人が成功したとまとめられるか。",
+          "answerRefs": [
+            "L08-U10.column.2.p2",
+            "L08-U10.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U10.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U10.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U10.column.2.p1",
+          "type": "connection",
+          "body": "画面の表示を改良したチームで、試用の報告を二つ見つけました。開発者のメモには Eight out of ten people found the new button. とあります。広報担当の資料には Four in five users found the button in our ten-person test. とあります。どちらも新しいボタンを見つけた割合は八割です。十人分の結果が二つあれば、分母は二十人に増えるでしょうか。"
+        },
+        {
+          "id": "L08-U10.column.2.p2",
+          "type": "mechanism",
+          "body": "二枚の紙を置き、それぞれの下に、十人に試してもらった場面を絵にしてみます。別々の日に異なる十人ずつが参加していれば、絵は二枚で足ります。ところが広報担当が開発者の話を聞いて資料を作っただけなら、紙は二枚あっても絵は一枚だけです。数字の言い方が変わっていることも、別の観察が増えた証拠にはなりません。"
+        },
+        {
+          "id": "L08-U10.column.2.p3",
+          "type": "evidence",
+          "body": "コクランの研究レビューの手引きには、同じ研究が複数の資料で報告される場合も、一つの資料がいくつもの研究を記す場合もあるため、同じ研究の報告を結び付けるという指針があります。後から出た資料にも実施方法などの情報が残る場合があり、捨ててしまうことにも慎重です。この考え方を、ここでは画面を試した記録に当てはめます。"
+        },
+        {
+          "id": "L08-U10.column.2.p4",
+          "type": "alternative",
+          "body": "実は、開発者のメモには「午前」、広報の資料には「午後」とありました。別々の試用だと決められるでしょうか。午前の試用を午後に記事にしただけなら、時刻の差は説明できます。逆に、両方とも同じ午前に別会場で独立に試した可能性もあります。見出しの日付や執筆者が違っても、どの試用に基づいたかをたどり、実施記録や参加者の重なりを確認します。"
+        },
+        {
+          "id": "L08-U10.column.2.p5",
+          "type": "limitations",
+          "body": "今言えるのは二資料に八割という記載があることです。別々に実施された二回の試用と判明しても、同じ人が両方に参加していれば、延べ二十回と異なる二十人を区別します。一回の試用に戻ると分かったら、遅く出た方にだけ「ボタンの位置は事前に教えなかった」といった条件が記されていないかも見ます。分母に加えない資料にも、数字の意味を確かめる役割は残ります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U10.column.2.c1",
+          "statement": "研究をまとめる際には同じ研究の報告を関連付け、複数の報告をそのまま複数の研究と数えない。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aReports",
+              "locator": "§5.2.1、MECIR Box 5.2.b C42",
+              "relation": "一件の試用を二資料が報じる場合と、別の試用を報じる場合を比べ、人数を足せる条件を吟味した。"
+            }
+          ],
+          "limitations": "画面の試用や人数は作例であり、原典の指針だけで二つの報告が同じ試用に戻るかは決められない。",
+          "blockRef": "L08-U10.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aReports"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

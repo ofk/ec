@@ -1,0 +1,1793 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucDeliver",
+    "ucVerbs",
+    "bSpeech",
+    "ucPromise",
+    "ucTalk",
+    "ngsl"
+  ],
+  "introduction": "会議に出られなかった人が翌朝から作業を始めます。誰かの「できそうだ」を納品の約束にしていませんか。設計の利点と制約、どこまでを誰が引き受けたか、実際に動く前に確認したいことを計画にまとめます。",
+  "summary": "会議中の私を、欠席した人にも分かる名前や役割に戻しましたか。約束した人を主語にして読み上げ、相手が条件を訂正できるところで発言を譲ります。計画の中で実行することと、次に決めることを別々に点検してください。",
+  "words": [
+    {
+      "id": "L08-U12.focus.deliver",
+      "lemma": "deliver",
+      "pos": "動詞",
+      "forms": [
+        "deliver",
+        "delivers",
+        "delivered",
+        "delivering"
+      ],
+      "ipa": "/dɪˈlɪvɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U12-term-deliver",
+        "rightsRef": "formant",
+        "sha256": "ae7172b2759f83e3b9132fd15caaf495ecf940d62061e108902fd1b0e4ee119f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "約束した成果を提供する",
+      "register": "仕事の計画で deliver a report と言えば、求められた報告書を仕上げて渡すことを指せます。運搬の意味もあるので、何を約束した場面かを確認します。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1064。語義別の順位ではありません。",
+      "pattern": "We agreed that the studio would deliver the final drawings by noon. Pat, what did your team agree to do? // We agreed to check the measurements before lunch.　一人目「正午までに制作室が最終図面を提出することで合意しました。パット、あなたの班は何をすることになりましたか」。二人目「昼食前に寸法を点検すると引き受けました」。",
+      "exampleRef": "L08-U12.worked"
+    },
+    {
+      "id": "L08-U12.scene.alright",
+      "lemma": "alright",
+      "pos": "形容詞",
+      "forms": [
+        "alright"
+      ],
+      "ipa": "/ɔlˈraɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U12-term-alright",
+        "rightsRef": "formant",
+        "sha256": "95abd46e3ded1c1509a6e5f11e7687727da5222092da949550a480e24a424ad7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大丈夫な",
+      "register": "alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2801。語義別の順位ではありません。",
+      "pattern": "Is it alright to admit that I was lazy and now feel ashamed?　怠けていたことと今は恥ずかしく思っていることを認めても大丈夫ですか。",
+      "exampleRef": "L08-U12.usage.alright.example"
+    },
+    {
+      "id": "L08-U12.scene.lazy",
+      "lemma": "lazy",
+      "pos": "形容詞",
+      "forms": [
+        "lazy"
+      ],
+      "ipa": "/ˈleɪzi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U12-term-lazy",
+        "rightsRef": "formant",
+        "sha256": "4e529f984c52303c4ac97d811d836b1488089851e47399221f8ca7143a86208e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "怠けた",
+      "register": "alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2802。語義別の順位ではありません。",
+      "pattern": "Is it alright to admit that I was lazy and now feel ashamed?　怠けていたことと今は恥ずかしく思っていることを認めても大丈夫ですか。",
+      "exampleRef": "L08-U12.usage.alright.example"
+    },
+    {
+      "id": "L08-U12.scene.ashamed",
+      "lemma": "ashamed",
+      "pos": "形容詞",
+      "forms": [
+        "ashamed"
+      ],
+      "ipa": "/əˈʃeɪmd/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U12-term-ashamed",
+        "rightsRef": "formant",
+        "sha256": "e4231acda61879147103b227c9a7fc9c1e33122a9bef91b59c9244daf0121f5f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "恥じて",
+      "register": "alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2806。語義別の順位ではありません。",
+      "pattern": "Is it alright to admit that I was lazy and now feel ashamed?　怠けていたことと今は恥ずかしく思っていることを認めても大丈夫ですか。",
+      "exampleRef": "L08-U12.usage.alright.example"
+    },
+    {
+      "id": "L08-U12.scene.hunger",
+      "lemma": "hunger",
+      "pos": "名詞",
+      "forms": [
+        "hunger"
+      ],
+      "ipa": "/ˈhʌŋɡɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U12-term-hunger",
+        "rightsRef": "formant",
+        "sha256": "4140c1a9423cac8c7a3fcc7a3ff370ed2bf969164e3a927ead8590eae4503d03",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "空腹",
+      "register": "hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "selection": "NGSL 1.2 見出し順位 2804。語義別の順位ではありません。",
+      "pattern": "Did the break ease your hunger as well as your thirst?　休憩で喉の渇きだけでなく空腹も和らぎましたか。",
+      "exampleRef": "L08-U12.usage.hunger.example"
+    },
+    {
+      "id": "L08-U12.scene.thirst",
+      "lemma": "thirst",
+      "pos": "名詞",
+      "forms": [
+        "thirst"
+      ],
+      "ipa": "/θɝst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U12-term-thirst",
+        "rightsRef": "formant",
+        "sha256": "dd2755a47f838a544be7dba4ea4d43ca34e4718ff52479ae3e196577277c319f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "喉の渇き",
+      "register": "hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "selection": "NGSL 1.2 見出し順位 2809。語義別の順位ではありません。",
+      "pattern": "Did the break ease your hunger as well as your thirst?　休憩で喉の渇きだけでなく空腹も和らぎましたか。",
+      "exampleRef": "L08-U12.usage.hunger.example"
+    },
+    {
+      "id": "L08-U12.scene.insure",
+      "lemma": "insure",
+      "pos": "動詞",
+      "forms": [
+        "insure",
+        "insured"
+      ],
+      "ipa": "/ɪnˈʃʊr/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U12-term-insure",
+        "rightsRef": "formant",
+        "sha256": "e268f80081c552813a658ce21c647c867ceef6e836e4e6b3b10ecbfe2905c9bd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "保険をかける",
+      "register": "設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "selection": "NGSL 1.2 見出し順位 2805。語義別の順位ではありません。",
+      "pattern": "Did you insure the equipment before you founded the travel blog?　旅行ブログを立ち上げる前に機材に保険をかけましたか。",
+      "exampleRef": "L08-U12.usage.insure.example"
+    },
+    {
+      "id": "L08-U12.scene.found",
+      "lemma": "found",
+      "pos": "動詞",
+      "forms": [
+        "found",
+        "founded"
+      ],
+      "ipa": "/faʊnd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U12-term-found",
+        "rightsRef": "formant",
+        "sha256": "994c0bb6438eab17e80af2767c701202a7f385eeacd171b41ebc57960aff6daf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "設立する",
+      "register": "設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "selection": "NGSL 1.2 見出し順位 2807。語義別の順位ではありません。",
+      "pattern": "Did you insure the equipment before you founded the travel blog?　旅行ブログを立ち上げる前に機材に保険をかけましたか。",
+      "exampleRef": "L08-U12.usage.insure.example"
+    },
+    {
+      "id": "L08-U12.scene.blog",
+      "lemma": "blog",
+      "pos": "名詞",
+      "forms": [
+        "blog"
+      ],
+      "ipa": "/blɑɡ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U12-term-blog",
+        "rightsRef": "formant",
+        "sha256": "90ca9b5dd755fd82693c8c2ee47eb4ac0c4648f6534c4ed80251b8218bf3727b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ブログ",
+      "register": "設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "selection": "NGSL 1.2 見出し順位 2808。語義別の順位ではありません。",
+      "pattern": "Did you insure the equipment before you founded the travel blog?　旅行ブログを立ち上げる前に機材に保険をかけましたか。",
+      "exampleRef": "L08-U12.usage.insure.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U12.agreementReport",
+      "form": "担当者 ＋ agreed to ＋ 動詞の原形 … ／ We agreed that ＋ 担当者 ＋ would ＋ 動詞の原形 …",
+      "meaning": "まず担当者が自分で引き受けた仕事を述べる形です。次の形なら合意した側と実際に行う側を別々に示せます。would はここでは会議をした過去の時点から見てその先の行動を表します。",
+      "conditions": "I will … と言った人を確かめます。発言を報告するだけなら said that に続けます。相手が提案に同意して引き受けたと確認できる場合に agreed を使います。日時がずれないよう tomorrow は必要なら曜日や日付に直します。",
+      "contrast": "We agreed to test it. は私たちが試すと引き受けたという報告です。We agreed that the supplier would test it. なら、話し合いで試験担当としたのは納入業者です。業者がその合意に加わっていたかは別途確かめます。",
+      "exampleRef": "L08-U12.worked"
+    },
+    {
+      "id": "L08-U12.usage.alright",
+      "lexicalRefs": [
+        "L08-U12.scene.alright",
+        "L08-U12.scene.lazy",
+        "L08-U12.scene.ashamed"
+      ],
+      "form": "Are you alright? I feel ashamed of calling you lazy.",
+      "meaning": "大丈夫ですか。あなたを怠け者と言ったことを恥じています。",
+      "conditions": "alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "contrast": "Is it alright to admit that I was lazy and now feel ashamed?　怠けていたことと今は恥ずかしく思っていることを認めても大丈夫ですか。",
+      "exampleRef": "L08-U12.usage.alright.example"
+    },
+    {
+      "id": "L08-U12.usage.hunger",
+      "lexicalRefs": [
+        "L08-U12.scene.hunger",
+        "L08-U12.scene.thirst"
+      ],
+      "form": "During the long meeting, I felt both hunger and thirst.",
+      "meaning": "長い会議中に空腹と喉の渇きの両方を感じました。",
+      "conditions": "hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "contrast": "Did the break ease your hunger as well as your thirst?　休憩で喉の渇きだけでなく空腹も和らぎましたか。",
+      "exampleRef": "L08-U12.usage.hunger.example"
+    },
+    {
+      "id": "L08-U12.usage.insure",
+      "lexicalRefs": [
+        "L08-U12.scene.insure",
+        "L08-U12.scene.found",
+        "L08-U12.scene.blog"
+      ],
+      "form": "We founded a company and insured the cameras we use for our blog.",
+      "meaning": "会社を設立し、ブログに使うカメラに保険をかけました。",
+      "conditions": "設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "contrast": "Did you insure the equipment before you founded the travel blog?　旅行ブログを立ち上げる前に機材に保険をかけましたか。",
+      "exampleRef": "L08-U12.usage.insure.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U12.sound.meeting",
+      "rule": "発言を譲る練習です。自分の文を意味の切れ目まで言い、次の人の名前や役割を呼んで答えを求めます。問いを最後まで発音したら、続けて自分で答えず、相手が話し始められる間を置きます。",
+      "contrast": "会話によっては前の人の最後に次の人の声が重なります。合成音声の間を長さの手本にせず、問いかけと次の人の返答の対応を聞き取ります。相手が続けたいようなら、もう一度発言を譲ります。",
+      "exampleRef": "L08-U12.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U12.worked",
+      "en": "We agreed that the studio would deliver the final drawings by noon. Pat, what did your team agree to do? // We agreed to check the measurements before lunch.",
+      "ja": "一人目「正午までに制作室が最終図面を提出することで合意しました。パット、あなたの班は何をすることになりましたか」。二人目「昼食前に寸法を点検すると引き受けました」。",
+      "analysis": "最初の we は会議で合意した側、次の we はパットの班です。最初の人は do まで言い切って間を置き、指名したパットに発言を譲れます。点検の資料が最終図面かどうかは明示されていません。",
+      "audio": {
+        "id": "L08-U12-line-0",
+        "rightsRef": "formant",
+        "sha256": "20f4b8e66ecb060f0d1cc2e15e3941d9f4bc5fc2e7fcc6fba93834f715adbb72",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.agreementReport"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "合意した"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "studio",
+          "gloss": "制作室"
+        },
+        {
+          "surface": "would",
+          "gloss": "過去から見たその先の行動を表す"
+        },
+        {
+          "surface": "deliver",
+          "senseRef": "L08-U12.focus.deliver"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "final",
+          "gloss": "最終の"
+        },
+        {
+          "surface": "drawings",
+          "gloss": "図面"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        },
+        {
+          "surface": "Pat",
+          "gloss": "パットという名前"
+        },
+        {
+          "surface": "what",
+          "gloss": "何を"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "agree",
+          "gloss": "合意する"
+        },
+        {
+          "surface": "to",
+          "gloss": "後に動詞の原形を置いて動作を示す"
+        },
+        {
+          "surface": "do",
+          "gloss": "する"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "合意した"
+        },
+        {
+          "surface": "to",
+          "gloss": "後に動詞の原形を置いて動作を示す"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検する、確かめる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "measurements",
+          "gloss": "寸法"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜より前に"
+        },
+        {
+          "surface": "lunch",
+          "gloss": "昼食"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.listening.1",
+      "en": "The designers agreed to deliver two models. Did they set a date? // They said they would call us on Friday.",
+      "ja": "一人目「設計担当者は模型二つの納品を引き受けました。日付も決めましたか」。二人目「金曜に電話すると言っていました」。",
+      "analysis": "date の後に相手が答える時間を取ります。返答にある日付は call に掛かり、納期と決められません。",
+      "audio": {
+        "id": "L08-U12-line-1",
+        "rightsRef": "formant",
+        "sha256": "3c771b0912794530ae5ef180c5539a99521bda6890d619fe7a857514b040ffb5",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.agreementReport"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "designers",
+          "gloss": "設計担当者"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "合意した"
+        },
+        {
+          "surface": "to",
+          "gloss": "後に動詞の原形を置いて動作を示す"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "約束した成果を提供する"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "models",
+          "gloss": "模型"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "they",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "set",
+          "gloss": "決めた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "They",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "they",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "would",
+          "gloss": "過去から見たその先の行動を表す"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちに"
+        },
+        {
+          "surface": "on",
+          "gloss": "日や曜日、表示する場所を示す"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜日"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.listening.2",
+      "en": "I can deliver a list of speakers by ten. // Is that a firm commitment? // Yes, for the morning sessions. Lee, can you cover the afternoon? // I need to check with the hosts first.",
+      "ja": "一人目「十時までに講演者一覧を提出できます」。二人目「確約ですか」。一人目「はい、午前の部については。リー、午後を担当できますか」。二人目「先に主催者に確かめる必要があります」。",
+      "analysis": "十時は提出期限、午前と午後は一覧の収録範囲です。最後の返答はまだ引き受けるという答えではありません。",
+      "audio": {
+        "id": "L08-U12-line-2",
+        "rightsRef": "formant",
+        "sha256": "37b2d4eff8c8db24214cbbba5422030e5d07bdd5b82a2087d47886d1593778eb",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.agreementReport"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "約束した成果を提供する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "speakers",
+          "gloss": "講演者"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十時"
+        },
+        {
+          "surface": "Is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "firm",
+          "gloss": "確固とした"
+        },
+        {
+          "surface": "commitment",
+          "gloss": "確約"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜については"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "morning",
+          "gloss": "午前の"
+        },
+        {
+          "surface": "sessions",
+          "gloss": "講演の部"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "リーという名前"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "cover",
+          "gloss": "担当する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "afternoon",
+          "gloss": "午後"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "to",
+          "gloss": "後に動詞の原形を置いて動作を示す"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検する、確かめる"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に、〜がある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "hosts",
+          "gloss": "主催者"
+        },
+        {
+          "surface": "first",
+          "gloss": "先に"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.listening.3",
+      "en": "We agreed that the builder would deliver the new ramp in June. // In June? The builder promised to deliver a design in June. // You're right. We haven't set a date for the ramp itself.",
+      "ja": "一人目「施工者が六月に新しいスロープを納めることで合意しました」。二人目「六月にですか。施工者が六月に納めると約束したのは設計案です」。一人目「そうですね。スロープそのものの日程は決めていません」。",
+      "analysis": "二人目の問い返しを受けて、一人目が合意内容を訂正しています。設計案を完成品と取り違えないようにします。",
+      "audio": {
+        "id": "L08-U12-line-3",
+        "rightsRef": "formant",
+        "sha256": "44427a9e1f43363d711d5588193f1d042287cbbca83a236a0cd947bbadca3eab",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.agreementReport"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "合意した"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "builder",
+          "gloss": "施工者"
+        },
+        {
+          "surface": "would",
+          "gloss": "過去から見たその先の行動を表す"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "約束した成果を提供する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "ramp",
+          "gloss": "スロープ"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        },
+        {
+          "surface": "In",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "builder",
+          "gloss": "施工者"
+        },
+        {
+          "surface": "promised",
+          "gloss": "約束した"
+        },
+        {
+          "surface": "to",
+          "gloss": "後に動詞の原形を置いて動作を示す"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "約束した成果を提供する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "design",
+          "gloss": "設計案"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        },
+        {
+          "surface": "You're",
+          "gloss": "you are の短縮形"
+        },
+        {
+          "surface": "right",
+          "gloss": "正しい"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "have not の短縮形、未完了を示す"
+        },
+        {
+          "surface": "set",
+          "gloss": "決めた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜については"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "ramp",
+          "gloss": "スロープ"
+        },
+        {
+          "surface": "itself",
+          "gloss": "それ自体"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.listening.4",
+      "en": "We agreed to let visitors choose a route on the new display. What did your team promise? // We'll deliver a version with two routes by Friday, but we still need the new opening times. // I'll send them by noon on Thursday. Will you test both routes? // Yes, before we deliver it.",
+      "ja": "一人目「新しい表示装置で来客が経路を選べるようにすると決めました。そちらの班は何を約束しましたか」。二人目「金曜までに二つの経路を選べる版を納めますが、新しい開館時刻がまだ必要です」。一人目「木曜の正午までに送ります。両経路とも試験しますか」。二人目「はい、納品前に」。",
+      "analysis": "them は開館時刻、it は二経路版です。木曜正午は開発側が必要とした情報を送る期限です。開発側には試験を終えてから納める順序があります。",
+      "audio": {
+        "id": "L08-U12-line-4",
+        "rightsRef": "formant",
+        "sha256": "2500303ba5406d974c23ad44042dde9c47539b07a41289eed2ead4b3338c4ffc",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.agreementReport"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "合意した"
+        },
+        {
+          "surface": "to",
+          "gloss": "後に動詞の原形を置いて動作を示す"
+        },
+        {
+          "surface": "let",
+          "gloss": "〜させる"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来客"
+        },
+        {
+          "surface": "choose",
+          "gloss": "選ぶ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "route",
+          "gloss": "経路"
+        },
+        {
+          "surface": "on",
+          "gloss": "日や曜日、表示する場所を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "display",
+          "gloss": "表示装置"
+        },
+        {
+          "surface": "What",
+          "gloss": "何を"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "promise",
+          "gloss": "約束する"
+        },
+        {
+          "surface": "We'll",
+          "gloss": "we will の短縮形、今後の行動を述べる"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "約束した成果を提供する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "version",
+          "gloss": "版"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に、〜がある"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "routes",
+          "gloss": "経路"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜日"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "opening",
+          "gloss": "開館の"
+        },
+        {
+          "surface": "times",
+          "gloss": "時刻"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形、引き受けを表す"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        },
+        {
+          "surface": "on",
+          "gloss": "日や曜日、表示する場所を示す"
+        },
+        {
+          "surface": "Thursday",
+          "gloss": "木曜日"
+        },
+        {
+          "surface": "Will",
+          "gloss": "今後の行動を尋ねる"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "test",
+          "gloss": "試験する"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "routes",
+          "gloss": "経路"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜より前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "約束した成果を提供する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.usage.alright.example",
+      "en": "Are you alright? I feel ashamed of calling you lazy.",
+      "ja": "大丈夫ですか。あなたを怠け者と言ったことを恥じています。",
+      "analysis": "alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "audio": {
+        "id": "L08-U12-line-5",
+        "rightsRef": "formant",
+        "sha256": "ef33efad13ba54cd41572a8d6e80fdf14157cdc5907181df70ddf5f4992db024",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.usage.alright"
+      ],
+      "tokens": [
+        {
+          "surface": "Are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "alright",
+          "senseRef": "L08-U12.scene.alright"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "feel",
+          "gloss": "感じる"
+        },
+        {
+          "surface": "ashamed",
+          "senseRef": "L08-U12.scene.ashamed"
+        },
+        {
+          "surface": "of",
+          "gloss": "恥じる対象を示す"
+        },
+        {
+          "surface": "calling",
+          "gloss": "〜と呼ぶこと"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "lazy",
+          "senseRef": "L08-U12.scene.lazy"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.usage.hunger.example",
+      "en": "During the long meeting, I felt both hunger and thirst.",
+      "ja": "長い会議中に空腹と喉の渇きの両方を感じました。",
+      "analysis": "hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "audio": {
+        "id": "L08-U12-line-6",
+        "rightsRef": "formant",
+        "sha256": "a73ebf6afa090392d978feabd56c4c31f87908d91e1c23259815da21367a56d1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.usage.hunger"
+      ],
+      "tokens": [
+        {
+          "surface": "During",
+          "gloss": "〜の間に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "long",
+          "gloss": "長い"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "felt",
+          "gloss": "感じた"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "hunger",
+          "senseRef": "L08-U12.scene.hunger"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "thirst",
+          "senseRef": "L08-U12.scene.thirst"
+        }
+      ]
+    },
+    {
+      "id": "L08-U12.usage.insure.example",
+      "en": "We founded a company and insured the cameras we use for our blog.",
+      "ja": "会社を設立し、ブログに使うカメラに保険をかけました。",
+      "analysis": "設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "audio": {
+        "id": "L08-U12-line-7",
+        "rightsRef": "formant",
+        "sha256": "5208fb6f019ae4243ae329bf70fade444bd022efea5fca2e6c93352a2ed0c57b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U12.usage.insure"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "founded",
+          "senseRef": "L08-U12.scene.found"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "company",
+          "gloss": "会社"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "insured",
+          "senseRef": "L08-U12.scene.insure"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cameras",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用に"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "blog",
+          "senseRef": "L08-U12.scene.blog"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The chair said that the lab could deliver a sample. The lab wasn't at the meeting. 試作品の提供を引き受けたのは誰ですか。",
+      "answer": "この記録では引き受けた人は確認できません。",
+      "reason": "議長が可能だと述べただけです。研究室は会議にいませんでした。事前の合意の有無も不明です。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「B2総合・面接/文書/会議」の手掛かりを探します。",
+      "answer": "担当者 ＋ agreed to ＋ 動詞の原形 … ／ We agreed that ＋ 担当者 ＋ would ＋ 動詞の原形 …",
+      "reason": "仕事の計画で deliver a report と言えば、求められた報告書を仕上げて渡すことを指せます。運搬の意味もあるので、何を約束した場面かを確認します。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading",
+        "L08-U12-goal-listening",
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.scene.alright",
+        "L08-U12.scene.lazy",
+        "L08-U12.scene.ashamed",
+        "L08-U12.scene.hunger",
+        "L08-U12.scene.thirst",
+        "L08-U12.scene.insure",
+        "L08-U12.scene.found",
+        "L08-U12.scene.blog",
+        "L08-U12.agreementReport",
+        "L08-U12.usage.alright",
+        "L08-U12.usage.hunger",
+        "L08-U12.usage.insure",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「正午までに制作室が最終図面を提出することで合意しました。パット、あなたの班は何をすることになりましたか」。二人目「昼食前に寸法を点検すると引き受けました」。",
+      "answer": "We agreed that the studio would deliver the final drawings by noon. Pat, what did your team agree to do? // We agreed to check the measurements before lunch.",
+      "reason": "最初の we は会議で合意した側、次の we はパットの班です。最初の人は do まで言い切って間を置き、指名したパットに発言を譲れます。点検の資料が最終図面かどうかは明示されていません。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading",
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12-completion",
+      "stage": "completion",
+      "prompt": "事務局は会議に参加し、事務局自身が結果を送ると引き受けました。The office agreed ___ send the results. に to と that のどちらを入れますか。",
+      "answer": "to",
+      "reason": "send の動作主は事務局です。that を使えば The office agreed that it would send the results. のように言えます。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading",
+        "L08-U12-goal-writing"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "一人目の最後の質問を英語で復唱し、相手に発言を譲ります。金曜に何が予定されていますか。",
+      "answer": "Did they set a date? 金曜に電話する予定です。",
+      "reason": "date の後に相手が答える時間を取ります。返答にある日付は call に掛かり、納期と決められません。　音声を確認　The designers agreed to deliver two models. Did they set a date? // They said they would call us on Friday.　一人目「設計担当者は模型二つの納品を引き受けました。日付も決めましたか」。二人目「金曜に電話すると言っていました」。",
+      "objectiveRefs": [
+        "L08-U12-goal-listening",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ],
+      "sentenceRef": "L08-U12.listening.1"
+    },
+    {
+      "id": "L08-U12.usage.alright.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。大丈夫ですか。あなたを怠け者と言ったことを恥じています。",
+      "answer": "Are you alright? I feel ashamed of calling you lazy.",
+      "reason": "alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.usage.alright",
+        "L08-U12.scene.alright",
+        "L08-U12.scene.lazy",
+        "L08-U12.scene.ashamed"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.hunger.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。長い会議中に空腹と喉の渇きの両方を感じました。",
+      "answer": "During the long meeting, I felt both hunger and thirst.",
+      "reason": "hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.usage.hunger",
+        "L08-U12.scene.hunger",
+        "L08-U12.scene.thirst"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.insure.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。会社を設立し、ブログに使うカメラに保険をかけました。",
+      "answer": "We founded a company and insured the cameras we use for our blog.",
+      "reason": "設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.usage.insure",
+        "L08-U12.scene.insure",
+        "L08-U12.scene.found",
+        "L08-U12.scene.blog"
+      ]
+    },
+    {
+      "id": "L08-U12-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We agreed that Chen would count the visitors after lunch. 誰がいつ人数を数えますか。",
+      "answer": "チェンが昼食後に来訪者を数えます。",
+      "reason": "合意した全員が作業するのではなく、that 以下が担当者と時点を指定しています。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading"
+      ],
+      "targets": [
+        "L08-U12.agreementReport"
+      ]
+    },
+    {
+      "id": "L08-U12-processing",
+      "stage": "processing",
+      "prompt": "Monday's planning notes say, “The new visitor guide will use large type. Kim agreed to deliver a print sample by Wednesday. The shop offered to display a copy if the manager approved the use of the window. The manager was away.”\n\nOn Tuesday, the manager wrote, “I can offer a table, but the window is reserved for the book sale.” Kim added, “I'll still have the sample ready on time. Please ask the shop whether the sample would fit on that table.”\n\nA draft for the newsletter reads, “On Wednesday everyone can pick up a copy at the shop.” 文案に裏付けはありますか。責任者の変更案と試し刷りの計画をまとめて、広報に英語で返し、残る確認先と質問を示します。",
+      "answer": "Kim agreed to deliver a print sample by Wednesday. The manager offered a table instead of the window. We have no agreement to give out copies. Could the shop confirm whether the sample would fit on the table?",
+      "reason": "試し刷り一部の準備と、全員への配布開始は区別します。窓の使用許可は出ていません。台を使えるという申し出があっても、そこに置ける大きさかは未確認です。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12-audio-task-1",
+      "stage": "listening",
+      "prompt": "どの返答が約束の範囲を決めますか。順に誰が誰に発言を譲ったかと、午後について分かったことを示します。",
+      "answer": "二人目のリーが確約かを尋ね、一人目は午前の部に限って引き受けました。続いて一人目がリーに午後の部を依頼しました。リーには主催者への確認が必要です。",
+      "reason": "十時は提出期限、午前と午後は一覧の収録範囲です。最後の返答はまだ引き受けるという答えではありません。　音声を確認　I can deliver a list of speakers by ten. // Is that a firm commitment? // Yes, for the morning sessions. Lee, can you cover the afternoon? // I need to check with the hosts first.　一人目「十時までに講演者一覧を提出できます」。二人目「確約ですか」。一人目「はい、午前の部については。リー、午後を担当できますか」。二人目「先に主催者に確かめる必要があります」。",
+      "objectiveRefs": [
+        "L08-U12-goal-listening"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ],
+      "sentenceRef": "L08-U12.listening.2"
+    },
+    {
+      "id": "L08-U12-writing",
+      "stage": "writing",
+      "prompt": "写真展の打合せで編集部は作家名の一覧を提出すると約束しました。印刷所は一覧の到着から三日で校正用の冊子を提供すると約束しました。一覧提出日は未定です。英語で双方の合意を記し、開幕に間に合うかを調べるため、次にいつ何を問い合わせるかを添えます。",
+      "answer": "The editors agreed to deliver a list of artists. The printer agreed to deliver a proof three days after receiving it. I'll ask the editors today when they can send the list and check the opening date with the gallery.",
+      "reason": "三日間の起点は会議の日ではありません。問い合わせる時期はこれからの計画として、合意した時期と分けます。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport"
+      ]
+    },
+    {
+      "id": "L08-U12-speaking",
+      "stage": "speaking",
+      "prompt": "設計担当です。窓口を探す時間を短くするため、館内案内を色分けする案を出し、相手に発言を譲ります。「白黒印刷しかできない」と言われたら別の案に変えてください。「その案で。明日の午前に見本をお願いします」に、担当と期限を確認して応じます。",
+      "answer": "Colors could help visitors find the right desk faster. What do you think? Then let's number the desks and use the same numbers on the map. Does that work? Good. We've agreed to use numbers. I'll deliver a sample tomorrow morning.",
+      "reason": "相手の意見を求めて話を止め、印刷条件を聞いてから案を直します。見本の期限と、採用する表示方式の合意を区別します。",
+      "objectiveRefs": [
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「正午までに制作室が最終図面を提出することで合意しました。パット、あなたの班は何をすることになりましたか」。二人目「昼食前に寸法を点検すると引き受けました」。",
+      "answer": "We agreed that the studio would deliver the final drawings by noon. Pat, what did your team agree to do? // We agreed to check the measurements before lunch.",
+      "reason": "発言を譲る練習です。自分の文を意味の切れ目まで言い、次の人の名前や役割を呼んで答えを求めます。問いを最後まで発音したら、続けて自分で答えず、相手が話し始められる間を置きます。",
+      "objectiveRefs": [
+        "L08-U12-goal-listening",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ],
+      "sentenceRef": "L08-U12.worked"
+    },
+    {
+      "id": "L08-U12-audio-task-2",
+      "stage": "revisit",
+      "prompt": "言い直しを反映し、六月の予定と、まだ日程のないものを英語で伝えます。",
+      "answer": "The builder agreed to deliver a design in June. There is no date for the ramp itself yet.",
+      "reason": "二人目の問い返しを受けて、一人目が合意内容を訂正しています。設計案を完成品と取り違えないようにします。　音声を確認　We agreed that the builder would deliver the new ramp in June. // In June? The builder promised to deliver a design in June. // You're right. We haven't set a date for the ramp itself.　一人目「施工者が六月に新しいスロープを納めることで合意しました」。二人目「六月にですか。施工者が六月に納めると約束したのは設計案です」。一人目「そうですね。スロープそのものの日程は決めていません」。",
+      "objectiveRefs": [
+        "L08-U12-goal-listening",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ],
+      "sentenceRef": "L08-U12.listening.3"
+    },
+    {
+      "id": "L08-U12.usage.alright.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。怠けていたことと今は恥ずかしく思っていることを認めても大丈夫ですか。",
+      "answer": "Is it alright to admit that I was lazy and now feel ashamed?",
+      "reason": "最初の用例と比べましょう。Are you alright? I feel ashamed of calling you lazy.　alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing"
+      ],
+      "targets": [
+        "L08-U12.usage.alright",
+        "L08-U12.scene.alright",
+        "L08-U12.scene.lazy",
+        "L08-U12.scene.ashamed"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.hunger.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。休憩で喉の渇きだけでなく空腹も和らぎましたか。",
+      "answer": "Did the break ease your hunger as well as your thirst?",
+      "reason": "最初の用例と比べましょう。During the long meeting, I felt both hunger and thirst.　hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing"
+      ],
+      "targets": [
+        "L08-U12.usage.hunger",
+        "L08-U12.scene.hunger",
+        "L08-U12.scene.thirst"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.insure.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。旅行ブログを立ち上げる前に機材に保険をかけましたか。",
+      "answer": "Did you insure the equipment before you founded the travel blog?",
+      "reason": "最初の用例と比べましょう。We founded a company and insured the cameras we use for our blog.　設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "objectiveRefs": [
+        "L08-U12-goal-writing"
+      ],
+      "targets": [
+        "L08-U12.usage.insure",
+        "L08-U12.scene.insure",
+        "L08-U12.scene.found",
+        "L08-U12.scene.blog"
+      ]
+    },
+    {
+      "id": "L08-U12-read-revisit",
+      "stage": "revisit",
+      "prompt": "Mo agreed to open the hall if a guard was present. We agreed to send the invitations today. 条件付きの合意はどちらですか。",
+      "answer": "モーが会場を開ける方です。警備員がいることが条件です。",
+      "reason": "if が一つ目の合意の条件を示します。today は招待状を送る時点です。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading"
+      ],
+      "targets": [
+        "L08-U12.agreementReport"
+      ]
+    },
+    {
+      "id": "L08-U12-audio-task-3",
+      "stage": "transfer",
+      "prompt": "一人目を運営、二人目を開発の代表とします。会話を聞いて、期限と順序を含む二行の英語の作業メモにし、運営から開発に確認する問いを声に出します。",
+      "answer": "The organizer agreed to send the new opening times by noon on Thursday. The developers agreed to test both routes and deliver the two-route version by Friday. Will you finish both tests before delivery?",
+      "reason": "them は開館時刻、it は二経路版です。木曜正午は開発側が必要とした情報を送る期限です。開発側には試験を終えてから納める順序があります。　音声を確認　We agreed to let visitors choose a route on the new display. What did your team promise? // We'll deliver a version with two routes by Friday, but we still need the new opening times. // I'll send them by noon on Thursday. Will you test both routes? // Yes, before we deliver it.　一人目「新しい表示装置で来客が経路を選べるようにすると決めました。そちらの班は何を約束しましたか」。二人目「金曜までに二つの経路を選べる版を納めますが、新しい開館時刻がまだ必要です」。一人目「木曜の正午までに送ります。両経路とも試験しますか」。二人目「はい、納品前に」。",
+      "objectiveRefs": [
+        "L08-U12-goal-listening",
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ],
+      "sentenceRef": "L08-U12.listening.4"
+    },
+    {
+      "id": "L08-U12-transfer",
+      "stage": "transfer",
+      "prompt": "最後の経路案内の会話を聞き直してください。旧案には The quickest route should appear first. とあります。新しい施設記録は The lift on the short route is closed on Friday. The long route has no steps. です。短い経路には階段もあります。開発側から、速さを優先する判断の利点と利用上の制約を比較し、会議で決まった分担と次の試験の実行計画を英語で提出します。「休止中は短い経路を消したい」と言われたら、独断で変更を決めず、反対理由か代案を示して合意を求めてください。",
+      "answer": "Showing the fastest route first may save time, but some visitors need a route without stairs. The organizer agreed to send the opening times by noon on Thursday. We agreed to deliver both routes by Friday. We'll test both before delivery, including the Friday lift notice. Hiding one route would change the agreement. Could we offer the long route first on Friday and mark the stairs on the other one?",
+      "reason": "最短距離が最速とは決まりません。先に表示する順番は旧案の推奨です。開館情報、二経路の試験と納品の約束を保持し、表示の変更は新たな提案にしました。",
+      "objectiveRefs": [
+        "L08-U12-goal-reading",
+        "L08-U12-goal-writing",
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.focus.deliver",
+        "L08-U12.agreementReport",
+        "L08-U12.sound.meeting"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.alright.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。仲間が「怠け者と呼んで恥じています」と言いました。全て平気なふりをせずに返事をしましょう。",
+      "answer": "A teammate says, “I'm ashamed I called you lazy.” Reply without pretending everything is alright.",
+      "reason": "最初の用例と比べましょう。Are you alright? I feel ashamed of calling you lazy.　alright はくだけた綴りで、改まった文章では all right と二語に分けるのが無難です。ashamed of の後に自分が恥じる行動を置けます。",
+      "objectiveRefs": [
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.usage.alright",
+        "L08-U12.scene.alright",
+        "L08-U12.scene.lazy",
+        "L08-U12.scene.ashamed"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.hunger.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。研修中に空腹と喉の渇きを訴える声がありました。日程をどう変えますか。",
+      "answer": "People reported hunger and thirst during the workshop. What would you change about the schedule?",
+      "reason": "最初の用例と比べましょう。During the long meeting, I felt both hunger and thirst.　hunger と thirst はここでは体の状態を表す名詞です。both A and B で二つの報告を同じ重みで伝えます。",
+      "objectiveRefs": [
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.usage.hunger",
+        "L08-U12.scene.hunger",
+        "L08-U12.scene.thirst"
+      ]
+    },
+    {
+      "id": "L08-U12.usage.insure.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。動画ブログの運営のためスタジオを設立しました。カメラに保険をかけた理由を説明しましょう。",
+      "answer": "You founded a studio to run a video blog. Explain why you chose to insure the cameras.",
+      "reason": "最初の用例と比べましょう。We founded a company and insured the cameras we use for our blog.　設立する found の過去形は founded です。見つける find の過去形 found とは区別します。insure の直後は保険の対象です。",
+      "objectiveRefs": [
+        "L08-U12-goal-speaking"
+      ],
+      "targets": [
+        "L08-U12.usage.insure",
+        "L08-U12.scene.insure",
+        "L08-U12.scene.found",
+        "L08-U12.scene.blog"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U12.column.1",
+      "title": "同じ未来を述べても約束にならないとき",
+      "category": "発話行為と議事録",
+      "depth": "phenomenon",
+      "summaryQuestion": "本人が I'll be at the studio at ten. と言ったら、十時に来る約束をしたと書いてよいか。",
+      "requiredUnitRefs": [
+        "L08-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U12-goal-reading",
+        "L08-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "本人が I'll be at the studio at ten. と言ったら、十時に来る約束をしたと書いてよいか。",
+          "answerRefs": [
+            "L08-U12.column.1.p2",
+            "L08-U12.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U12.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U12.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U12.column.1.p1",
+          "type": "connection",
+          "body": "鍵の受け渡しを決める会議です。Aki, can you be there when the piano arrives?（アキ、ピアノが届くときに立ち会えますか）に対し、本人が I'll be at the studio at ten.（十時にはスタジオにいます）と答えました。ピアノが届くのは十時と全員が確認済みです。議事録に Aki said she'd be at the studio at ten. と書くか、Aki promised to be there at ten. と書くか、決められますか。"
+        },
+        {
+          "id": "L08-U12.column.1.p2",
+          "type": "mechanism",
+          "body": "二つの報告に登場する人物、時刻、場所はそろっています。ところが、十時になってアキが現れなかったときの問いを考えると違いが出ます。見込みが外れた理由を聞くのと、引き受けたのにどうして来なかったのかと聞くのとでは、後者だけが引き受けたという前提を置いています。報告する動詞を選ぶと、その人が発言によって何をしたのかにも踏み込みます。"
+        },
+        {
+          "id": "L08-U12.column.1.p3",
+          "type": "evidence",
+          "body": "スタンフォード哲学百科事典の発話行為の解説は、約束の特徴的な目的を、将来の行動を自分で引き受けることとして紹介します。予測か約束かの違いを、話し手がどう受け取ってほしいと示すかで説明する考え方も扱います。同時に、自分の中でそのつもりだったというだけでは足りない問題も指摘しています。"
+        },
+        {
+          "id": "L08-U12.column.1.p4",
+          "type": "alternative",
+          "body": "アキが同じ一文を、通勤経路を入力すると明日の訪問先を予想できる道具の実演で言ったとします。表示を読み上げているだけなら、十時にそこにいるという予想はできますが、時間どおりに来ることを誰かに引き受けたとは限りません。反対に、会議で相手が So we can count on you?（ではお願いできますね）と尋ね直し、アキが Yes, I'll take care of it. と受ければ、実演との違いがよりはっきりします。"
+        },
+        {
+          "id": "L08-U12.column.1.p5",
+          "type": "limitations",
+          "body": "最初の依頼への返事は約束としても理解できますが、未来を表す形だけに頼って担当を割り当てるのは危ういでしょう。引き受けたか不明なら、まず said で発言を残して確認を取ります。約束したことが確認できても、実際の到着や、鍵を持っていることまでは保証されません。この区別は会議の記録のためのもので、契約上の効力を判定するものではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U12.column.1.c1",
+          "statement": "約束の特徴的な目的には将来の行動の引き受けがあり、陳述文で予測と約束をどう区別するかには、意図に注目する説明とその限界がある。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "ucPromise",
+              "locator": "Speech Acts §§3.3、4.3",
+              "relation": "同じ未来の内容を伝える二場面を設け、約束と記録するために何を加えて確認できるか検討した。"
+            }
+          ],
+          "limitations": "意図による説明は理論の一つであり、作例で発話した人の心中や責任の有無を決定する証拠ではない。",
+          "blockRef": "L08-U12.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucPromise"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U12.column.2",
+      "title": "三人の会議で返事が早くなる仕組み",
+      "category": "会話分析・標本の選び方",
+      "depth": "phenomenon",
+      "summaryQuestion": "話す人が交替するまでの時間が短ければ、一人一人が返事を作るのも早くなったと言えるか。",
+      "requiredUnitRefs": [
+        "L08-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U12-goal-reading",
+        "L08-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "話す人が交替するまでの時間が短ければ、一人一人が返事を作るのも早くなったと言えるか。",
+          "answerRefs": [
+            "L08-U12.column.2.p2",
+            "L08-U12.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U12.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U12.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U12.column.2.p1",
+          "type": "connection",
+          "body": "本編では、問いを最後まで言って発言を譲る練習をしました。ここで設計者が一人話し終えるたびに、次の声が聞こえるまでの時間を測ってみます。設計者の相手を一人から二人に増やしても、両者がそれぞれ考える速さは変わらないとします。測った時間の平均も変わらないでしょうか。"
+        },
+        {
+          "id": "L08-U12.column.2.p2",
+          "type": "mechanism",
+          "body": "単純な例を作ります。ある発言への返事の準備が、甲なら終わりの〇・二秒後、乙なら〇・八秒後に整います。次の発言では甲と乙が逆です。甲だけが相手なら二回の平均は〇・五秒、乙だけでも同じです。二人とも自由に返事ができて、早く準備できた人から話すなら、二回とも〇・二秒で次の声が聞こえます。二人の速さを変えずに平均が縮みました。記録には、後から話すつもりだった人が考え終わるまでの時間が入りません。たとえその人の答えが一番詳しくても、最初の声だけを測る方法では分からないのです。"
+        },
+        {
+          "id": "L08-U12.column.2.p3",
+          "type": "evidence",
+          "body": "ホラーらは、このように一番早い応答が記録されることに注目しました。実験室で収録した二人と三人の会話の分析では、質問と返答以外の話者交替で、三人のほうが平均で百五十一ミリ秒短いという差がありました。そこには、前の人が言い終える前に次の人が話す重なりも関わっています。重なった場合は、先に話し始めた分が負の時間になります。"
+        },
+        {
+          "id": "L08-U12.column.2.p4",
+          "type": "alternative",
+          "body": "ところが、質問から返答への交替では、人数による明確な差が確認されませんでした。Pat, what did you decide? と指名されれば、ほかの人が先に準備できても、パットを待つことがあります。単純な例でも、二回とも甲を指名すれば平均は〇・五秒です。また、実際の参加者が発言の機会を逃さないよう急ぐ可能性もあり、早い人の記録しか残らない効果だけで全てを説明したとは言えません。"
+        },
+        {
+          "id": "L08-U12.column.2.p5",
+          "type": "limitations",
+          "body": "元の研究では三人での会話が常に先でした。疲れなど順序の影響をさらに分ける余地があります。短い間を記録しても、一人一人が早くなったかは分かりません。設計者が知りたいのが特定の担当者の判断なら、早い返事が他の人から来たときも、担当者を指名し直して答える機会を渡せます。どれだけ待つかを研究の平均から決める必要はありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U12.column.2.c1",
+          "statement": "質問応答以外の交替では三人組の平均が二人組より151ミリ秒短く、重なりがより多かった。質問応答では同様の明瞭な差がなかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucTalk",
+              "locator": "Study 2 図3〜4と直後の統計・実施順、General Discussion",
+              "relation": "自作の二回の計算で、早い応答だけが記録される場合と指名して返事を待つ場合の違いを検査した。"
+            }
+          ],
+          "limitations": "順序の影響や実際に急いだ効果を分け切れず、観察された差を個人の準備の速さの変化と解釈できない。",
+          "blockRef": "L08-U12.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucTalk"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

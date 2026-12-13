@@ -1,0 +1,40 @@
+{
+  "id": "reading-L07-U08.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U08.column.2",
+  "contentHash": "79464ec61aab686f3949061caf81070bbf6be1e2d3d2f28d5b24cd16f972afc2",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bNoEvidence",
+      "locator": "BMJ 311:485、冒頭の統計結果の誤読と結びの段落",
+      "check": "情報がない場合と値はあるが差を認めなかった場合の見分け、推定に残る不確かさを確認。ごみの計量は標本の実験と切り分け、自作の反例を計算した。"
+    },
+    {
+      "sourceRef": "bEvidence",
+      "locator": "evidence、B2の不可算名詞と that を伴う例",
+      "check": "信じる理由を与える情報や資料を表す名詞であり、内容を表す that 節が続く。内容の真偽について確定と断定しない本編に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "床の変位の証拠では内容を示す節、六月の証拠では collected の対象として受ける関係節を区別。主節で対象期間を確定し、夜勤の別紙に転移可能。発展は同じ主語と動詞を残した比較に進み、新しい検証がある。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "no の位置を変えたときの主張を分け、十グラム単位の丸めに対し増減両方の反例が成立。二十グラムの差なら排除できることも示し、対象二個を越える一般化や原論文との混同を避ける。"
+}

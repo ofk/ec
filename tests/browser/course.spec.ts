@@ -677,3 +677,25 @@ if (routes.includes("units/L07-U01/index.html")) {
     expect(boxes[1]!.y).toBeGreaterThan(boxes[0]!.y + boxes[0]!.height);
   });
 }
+if (routes.includes("units/L08-U12/index.html")) {
+  test("upper course reading practice has separate hidden answers and distinct written prompts", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    for (const unit of ["L05-U01", "L06-U11", "L07-U01", "L08-U12", "L09-U12"]) {
+      if (!routes.includes("units/" + unit + "/index.html")) continue;
+      await page.goto("/units/" + unit + "/#" + unit + "-read-retrieval");
+      const first = page.locator("#" + unit + "-read-retrieval");
+      const second = page.locator("#" + unit + "-read-revisit");
+      await expect(first.locator("details strong")).toBeHidden();
+      await first.locator("summary").click();
+      await expect(first.locator("details strong")).toBeVisible();
+      await expect(second.locator("details strong")).toBeHidden();
+      expect(await first.locator("p").first().innerText()).not.toBe(
+        await second.locator("p").first().innerText(),
+      );
+      await second.locator("summary").click();
+      await expect(second.locator("details strong")).toBeVisible();
+    }
+  });
+}

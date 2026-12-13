@@ -1114,6 +1114,19 @@
       ]
     },
     {
+      "id": "L07-U12-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The fabric, the maker claims, dries in minutes. 誰の主張で、何が乾きますか。",
+      "answer": "製造者の主張で、乾くのは生地です。",
+      "reason": "挿入された the maker claims を外して主語と述語をつなぎます。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading"
+      ],
+      "targets": [
+        "L07-U12.critique"
+      ]
+    },
+    {
       "id": "L07-U12-processing",
       "stage": "processing",
       "prompt": "A magazine recommends a new set of wheels for delivery carts. The wheels, the writer claims, make a loaded cart easier to push on any surface. The article quotes drivers who now use less effort to move heavy boxes across a smooth floor.\n\nThe full test record describes the same drivers pushing the same load over loose stones. Four needed more effort with the new wheels and the rest noticed no change. Empty carts were not included in either test. 購入担当者は石の多い通路で満載の台車を使います。どの記述を優先して読みますか。記事に残せる内容と、購入前に求める比較を説明します。",
@@ -1251,6 +1264,19 @@
         "L07-U12.scene.genuine",
         "L07-U12.scene.happiness",
         "L07-U12.scene.panic"
+      ]
+    },
+    {
+      "id": "L07-U12-read-revisit",
+      "stage": "revisit",
+      "prompt": "The patch, as the author notes, worked on flat surfaces alone. 曲面でも使えるという根拠になりますか。",
+      "answer": "なりません。筆者が述べたのは平面に限られた結果です。",
+      "reason": "挿入節で出所を、alone で成功条件を確かめます。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading"
+      ],
+      "targets": [
+        "L07-U12.critique"
       ]
     },
     {

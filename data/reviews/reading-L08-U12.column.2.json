@@ -1,0 +1,35 @@
+{
+  "id": "reading-L08-U12.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U12.column.2",
+  "contentHash": "6144ee9dbefce62c959e54b7153834ce1bb1d144777bab293485c4e1a91d99a9",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucTalk",
+      "locator": "Holler ら Study 2 図3・4後の本文と General Discussion",
+      "check": "質問応答以外の交替の平均差151ミリ秒と重複、質問応答での人数差の不明瞭さ、速い発話の選択、発言の競争と三人組先行の限界を照合した。個人が考える速さの測定とは扱っていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "昼食後の集計は合意に参加した全員でなくチェンが担当し、会場を開ける約束だけに警備員という条件が掛かる。修正版は試験の木曜の模型と本編の電話を分離。発話による引き受けや応答時間のコラムとも両立する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "交替を二人分の平均と最初の声の平均に分けて計算でき、甲を指名すると結果が変わる。平均差を質問応答へ拡張せず、負の時間、競争、実施順も扱い、二回の計算例で実測の大きさまで説明していない。担当者の指名に戻る接続が具体的。"
+}

@@ -1312,6 +1312,19 @@
       ]
     },
     {
+      "id": "L07-U10-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The first speaker wants a vote. The second agrees only if everyone is present. 二人の意向と条件の違いは？",
+      "answer": "二人目の賛成には全員出席という条件があります。一人目は投票を求めています。",
+      "reason": "only if の条件を落とすと、二人とも直ちに投票したいかのように読めます。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading"
+      ],
+      "targets": [
+        "L07-U10.attribute"
+      ]
+    },
+    {
       "id": "L07-U10-processing",
       "stage": "processing",
       "prompt": "At a meeting about the town square, Jo argues that removing the fountain would create enough space for a market. Pat agrees that the market needs more space but says the fountain attracts visitors.\n\nJo then suggests moving two benches instead. The chair welcomes this idea and asks Pat to get a price for the work. Pat agrees to make the call. A draft headline says, “Both speakers back the removal of the fountain.” どこが不正確でしょうか。二人の立場と、電話をかける返事が示す範囲を英語で要約します。",
@@ -1451,6 +1464,19 @@
         "L07-U10.scene.exhaust",
         "L07-U10.scene.veteran",
         "L07-U10.scene.reflection"
+      ]
+    },
+    {
+      "id": "L07-U10-read-revisit",
+      "stage": "revisit",
+      "prompt": "Our speaker reported that the director opposed the move. The speaker then added, “I support it.” 二人の立場は？",
+      "answer": "責任者は反対で、発言者は賛成です。",
+      "reason": "reported that の中の立場と、引用で示した本人の意見を分けます。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading"
+      ],
+      "targets": [
+        "L07-U10.attribute"
       ]
     },
     {

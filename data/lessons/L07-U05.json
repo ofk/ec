@@ -1215,6 +1215,19 @@
       ]
     },
     {
+      "id": "L07-U05-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "If we had hired a van, we would have saved a day. 実際に節約できたという報告ですか。",
+      "answer": "いいえ。車を借りた場合の過去の仮定です。",
+      "reason": "had hired と would have saved が、実際とは違う過去を作ります。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading"
+      ],
+      "targets": [
+        "L07-U05.counterfactual"
+      ]
+    },
+    {
       "id": "L07-U05-processing",
       "stage": "processing",
       "prompt": "We bought an extra freezer in April. In June we had enough space to store all the fruit. The manager says, “Otherwise, we would have sold half the fruit that week, and the shelves would be empty now.”\n\nThe team also had an offer to rent storage space from a farm. Nobody checked whether it was still available in June. 購入を見送った場合の店長の予測を二時点に分けます。売った量を実績として報告できるか、店長の見込みを変え得る未確認事項は何かも答えてください。",
@@ -1367,6 +1380,19 @@
         "L07-U05.scene.racial",
         "L07-U05.scene.composition",
         "L07-U05.scene.regardless"
+      ]
+    },
+    {
+      "id": "L07-U05-read-revisit",
+      "stage": "revisit",
+      "prompt": "If I had kept the sketches, I could show them to you now. どの時点の選択がどの時点の結果に響きますか。",
+      "answer": "過去に保存しなかったことが今見せられないことにつながります。",
+      "reason": "条件節は過去完了、結果は now が示す現在です。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading"
+      ],
+      "targets": [
+        "L07-U05.counterfactual"
       ]
     },
     {

@@ -1,0 +1,50 @@
+{
+  "id": "reading-L08-U01.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U01.column.2",
+  "contentHash": "ba433569f8842b5c07daa31381e2526fb2219e3e060fb20dce18638fb9362744",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aPlural",
+      "locator": "§3.4.2 例27〜28と§4.1 例52〜54",
+      "check": "共同と各人に分ける読み、述語によって共同しか取れない例を再確認。設計分担の例で代名詞だけから件数を決めない。"
+    },
+    {
+      "sourceRef": "aRole",
+      "locator": "Home Office の Hints and Tips for Applying",
+      "check": "自分の果たした役割と影響を一人称単数で示す助言であり、共同作業を個人の実績に改変する根拠にはならない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "地図事業の終了日から本人が指揮を終えた日まで推定していた。",
+      "resolution": "事業終了まで指揮したという追加記述を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "展示の年二つが試験の聴解例と重なっていた。",
+      "resolution": "2016年から二年後の年を計算する課題に変更し、later の語注、和訳と2018年の答えを再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二つの班を率いた経験から在職期間すべての役職は推定できない。夜の授業では、終えた一年の担当と教えてきた期間を区別する。件数や期間を表す時制を保持して、試験の明示的な役割終了とは別の読みを要求する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "仕様書の数の予測から共同作業と個人の寄与に分け、一人称で同じ一件を指す反例を示す。助言の有効性を採用確率に広げず、第一稿と異なる現象を扱う。"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "reading-L08-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U07.column.1",
+  "contentHash": "6118de0bbf23d4e211340f53907b4f3d1caf69ef5d4079ca656b21ce3e63aa9b",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aUntil",
+      "locator": "Until as a preposition の意味と by の対比",
+      "check": "ある時点までの継続と期限の違いを確認。until の句で終了後の状態を保証しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "運休中としか分からないエレベーターを故障と決めていた。",
+      "resolution": "out of service を利用停止として、知った時刻と停止時刻、原因を分離した応答を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "調律と中止で過去の基準より前の完了を読み、販売の再開時点で電話とメールの復旧の範囲を読む。表示の復旧時刻を問う試験と切り分け、過去完了や部分復旧と点検時間の説明に支障がない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "運転の継続と基準時までの回復を、直前の一時点と連続した記録の二通りで検討。始動時刻や六時十分の利用まで推測しない結論が適切。"
+}

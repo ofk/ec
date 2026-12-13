@@ -1383,6 +1383,19 @@
       ]
     },
     {
+      "id": "L07-U08-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We found evidence that the floor had moved. 何が起きたという根拠ですか。",
+      "answer": "床が動いたという内容です。",
+      "reason": "that 以下には主語と述語がそろい、証拠が支える内容を示します。",
+      "objectiveRefs": [
+        "L07-U08-goal-reading"
+      ],
+      "targets": [
+        "L07-U08.abstract"
+      ]
+    },
+    {
       "id": "L07-U08-processing",
       "stage": "processing",
       "prompt": "A notice at the pool makes the claim that our new ticket system brings more families to the pool. The staff counted family tickets on four Saturday mornings. They sold more tickets on each of those mornings than on the corresponding Saturday morning last year.\n\nThe new system allows people to buy tickets for future visits. The old one did not. Staff did not count how many families actually entered the building. どこまでを裏付けられますか。比較の時期と単位を示し、掲示のままでは問題になる理由を二つ挙げてください。",
@@ -1538,6 +1551,19 @@
         "L07-U08.scene.complexity",
         "L07-U08.scene.surprisingly",
         "L07-U08.scene.extract"
+      ]
+    },
+    {
+      "id": "L07-U08-read-revisit",
+      "stage": "revisit",
+      "prompt": "The evidence that Mia collected covers June alone. 広く年間の傾向を主張できますか。",
+      "answer": "この根拠だけではできません。",
+      "reason": "that は collected の目的語に当たります。証拠の範囲は主節で六月に限られます。",
+      "objectiveRefs": [
+        "L07-U08-goal-reading"
+      ],
+      "targets": [
+        "L07-U08.abstract"
       ]
     },
     {

@@ -1,0 +1,45 @@
+{
+  "id": "reading-L08-U01.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U01.column.1",
+  "contentHash": "e43e6453101429ec01d121951206f8b30608f69a0f1f27206d976eb4f805527d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aSince",
+      "locator": "時を表す始点・出来事、理由の節",
+      "check": "年の起点と接続詞の両用法を原典で確認。面接での功績の推測を別扱いにした。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "地図事業の終了日から本人が指揮を終えた日まで推定していた。",
+      "resolution": "事業終了まで指揮したという追加記述を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "展示の年二つが試験の聴解例と重なっていた。",
+      "resolution": "2016年から二年後の年を計算する課題に変更し、later の語注、和訳と2018年の答えを再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二つの班を率いた経験から在職期間すべての役職は推定できない。夜の授業では、終えた一年の担当と教えてきた期間を区別する。件数や期間を表す時制を保持して、試験の明示的な役割終了とは別の読みを要求する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "時の起点が因果や功績を含むかを、質問の変更と功績を否定する続きで検査できる。例文からの可能性に絞り、頻度や話者の意図を断定しない。"
+}

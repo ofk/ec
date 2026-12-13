@@ -1,0 +1,50 @@
+{
+  "id": "reading-L07-U03.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U03.column.2",
+  "contentHash": "fbbae6c0d4f59ba48b84443019c7d21f81a7152ef340fa654e0d9e825ff999cd",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucLength",
+      "locator": "Turk ICPhS 1999、二音節語の設定、§2.1.2–4、図5と§3",
+      "check": "記録対象のうち報告した米語話者は二人。核と末尾子音の長さを分けた測定で後者の相対伸長が大きく、最後の音節より前では強調の影響の可能性もある。自作数値は実験データと区別した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "形を戻す手順が全ての分詞節に While と進行形を当てはめるように読めた。",
+      "resolution": "過去の同時進行を表す -ing に限定し、受け身の Asked を別の例で確かめる形になった。",
+      "blocking": false
+    },
+    {
+      "problem": "第1コラムで一つの写真と二つの説明の数え方が混ざっていた。",
+      "resolution": "写真の説明二通りに一貫して言及する文に修正された。",
+      "blocking": false
+    },
+    {
+      "problem": "補助6の再訪で、何に使ったか明示のない公費の使途まで評価していた。",
+      "resolution": "管理を怠った判断が賢明かどうかを問う形に絞った修正を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "橋を渡る運転手と赤のままの信号を分け、窓が見物したように読める文では住人を補う必要に気づける。分詞節の意味上の主語と状態の持続を扱い、地図・試作品の試験や既存の謝意・音の長さのコラムとは焦点が異なる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "母音だけの伸長と末尾子音の相対伸長を分け、二音節語の測定結果に当てた。自作の二割・三割の比較で絶対量との違いも検査。練習に置いた一音節語への直接の一般化と話者数の限界を明記している。"
+}

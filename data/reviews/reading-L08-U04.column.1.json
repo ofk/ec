@@ -1,0 +1,40 @@
+{
+  "id": "reading-L08-U04.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U04.column.1",
+  "contentHash": "0a115efb647b4886836b3c72c3fa28e12fd4bd5c87e21a652a41a95dcba27d61",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRel",
+      "locator": "British Council、Two kinds of relative clause の1と2",
+      "check": "that が特定する働き、主語や目的語を関係節に重複させない注意、which が状況を受ける例を確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "時計が二経路に送る話とベル停止時のカメラの問いが試験の読解例に近かった。",
+      "resolution": "直列接続からベルを外すための必要条件に変更。which の受け先、直接接続の語注・問い・応答と、十分条件にはならない理由を再点検した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "硬貨を数え分類する同じ部品に改稿して温度と熱の混同を解消。画面が依存するものと電池から電力を得るものの関係では that 節に主語が残る。主語と前置詞の目的語をそれぞれ復元でき、旧コラムと両立する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "関係節の受け先を機器と出来事に置き換え、交換後という時系列を足すだけでは解けない反例を示す。指示先と装置の事実を分けられる。"
+}

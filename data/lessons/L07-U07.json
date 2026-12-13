@@ -1424,6 +1424,19 @@
       ]
     },
     {
+      "id": "L07-U07-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We added benches. Visits rose. Therefore, benches attracted more people. どこで観測から因果の判断に移りますか。",
+      "answer": "Therefore からです。",
+      "reason": "設置と増加だけでは天候など別の要因を除けません。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading"
+      ],
+      "targets": [
+        "L07-U07.infer"
+      ]
+    },
+    {
       "id": "L07-U07-processing",
       "stage": "processing",
       "prompt": "A factory tested a new way of packing glass. In March, fifty of the first thousand boxes arrived with broken glass. In April, after the change, only ten of the first thousand did. The factory therefore credited the new packing method with preventing most of the damage.\n\nA note at the end of the report says that in April the factory stopped shipping to distant islands. The first thousand boxes in each month included local deliveries, but their results were not listed separately. 経理部は包装の費用を増やすべきか検討中です。確認済みの差を数値で示し、報告末尾の情報が重要な理由と、先に依頼する集計を述べます。",
@@ -1579,6 +1592,19 @@
         "L07-U07.scene.hesitate",
         "L07-U07.scene.shine",
         "L07-U07.scene.nowhere"
+      ]
+    },
+    {
+      "id": "L07-U07-read-revisit",
+      "stage": "revisit",
+      "prompt": "Only online orders were counted. Therefore, the total may be too low. 過少集計の推測はどんな場合に成り立ちますか。",
+      "answer": "ほかの経路でも対象になる注文があった場合です。",
+      "reason": "Only が集計範囲を絞り、may が結論を可能性にとどめます。",
+      "objectiveRefs": [
+        "L07-U07-goal-reading"
+      ],
+      "targets": [
+        "L07-U07.infer"
       ]
     },
     {

@@ -1,0 +1,66 @@
+{
+  "id": "reading-L07-U07",
+  "schemaVersion": 1,
+  "entityId": "L07-U07",
+  "contentHash": "0d0edfa8f826221e3c4e605934fe8b0d5e55896d9870d8f83254dd4162cf587b",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aTherefore",
+      "locator": "Cambridge American Dictionary、therefore 副詞の定義と用例",
+      "check": "先行する理由を受ける用法と発音を確認。主語と動詞の間で区切らず用いる例もある。結論が妥当かは語義の外で調べる。"
+    },
+    {
+      "sourceRef": "aConjAd",
+      "locator": "Using Conjunctive Adverbs、冒頭と therefore、句読法",
+      "check": "接続副詞として複数の文にまたがる内容を結ぶ説明と、独立節同士の句読法を確認。章では二文に分けた冒頭の Therefore にコンマを添えて練習する。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "Hirschberg、§3 と §5.3 の話題の境・休止",
+      "check": "話題の転換で休止や音域が手掛かりになり得る一方で、構文と音調の対応には揺れがある。特定の therefore に必ず間が入るとはせず、読みの試行として区別している。"
+    },
+    {
+      "sourceRef": "aLogic",
+      "locator": "Chapter Eleven §11.1、条件文の前件肯定と後件肯定の形式",
+      "check": "後件が満たされる仕組みを増やすことで前件を結論できない例が作れる。シールに別の用途がある例で、前提と結論の真偽を検査できる。"
+    },
+    {
+      "sourceRef": "aSimpson",
+      "locator": "STAT 504 Lesson 5 の Simpson’s paradox",
+      "check": "第三の変数で条件を付けると全体と逆方向の関連が現れ得る旨を確認。各月の完了数八十四と四十六、比率をそろえた場合の六十と七十を検算し、修理店の因果効果とは分けた。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2、Lemma と SFI Rank",
+      "check": "therefore 525、barely 2626、stair 2630、interior 2636、nowhere 2638 等十三語の配当を照合。pro を利点とする用法にもずれなし。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "工場の説明と末尾の留保が同じ段落だった。",
+      "resolution": "末尾の情報から独立した段落として再検討できる。",
+      "blocking": false
+    },
+    {
+      "problem": "比較対象の千箱にも地元向けが含まれるか不明だった。",
+      "resolution": "両月とも最初の千箱に地元向けを含むと明記し、設問で求める比較指標と合わせた。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "ベンチを置いた後の来訪増と、オンラインのみの注文集計を別の根拠として比較。Therefore 以下にある因果の主張と可能性への限定を区別できる。試験の図版・講習の事例を使わず、既存の推論のコラムと両立する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "独立した文頭と文中に therefore を置き分け、重さを報告する前の再測定や運転時間をそろえる提案を自然に導ける。",
+  "translation": "ポンプの消費量と運転時間、騒音の苦情の減少と隣の活動、自転車の通過台数と駐輪の有無を区別。食事の提供数と利益の見込みも混同していない。",
+  "scope": "二段落の包装記事で、地元向け配送を両月の比較範囲から抜き出す提案を検証。論理上の十分性と集計の構成比を別々のコラムで掘り下げた。",
+  "audio": "前文から判断へ移る読みと文中の弱い切れ目を区別し、台本から前提と結論を取り出せる。実音源の間の長さは評価に含めていない。",
+  "assessment": "観光船の転移は集計から除かれた人の手段まで考えさせる。章試験は画像と研修、朝の運行、機器の変更、会費と宣伝に基づき再検討し、例文をそのまま答えにできない。"
+}

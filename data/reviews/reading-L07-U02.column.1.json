@@ -1,0 +1,40 @@
+{
+  "id": "reading-L07-U02.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U02.column.1",
+  "contentHash": "f6107b9e35fd7f268a6df048550b089780b5185c6158109708e1e4b5860398c6",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bComplement",
+      "locator": "§6.13、例7と8の間の補部と動詞の型",
+      "check": "put が名詞句と前置詞句を伴う例を確認。削除後に残った前置詞句を別の役割へ割り当てる操作は作例の分析として妥当。"
+    },
+    {
+      "sourceRef": "bAttachment",
+      "locator": "§6.17、図6.22・6.23の解説",
+      "check": "同じ前置詞句が動詞句または目的語の名詞句を修飾し、別の読みになる例を確認。教示で両候補を残す根拠になる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "マイクを持つ案内人と取材の道具の二つの読み、面談場所と発見場所の二つの読みが成立。別紙のカメラのような後続の絞り込みがなく、前置詞句の係り先が未確定なまま扱える。発展の等位や必須要素とは別の判断。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "句の削除で文が残っても、別の句の再解釈があれば補部の不必要性を示せない。代名詞に替えてその逃げ道を塞ぐ検査が有効で、最終位置だけでは二つの作業を区別できない場合まで明示する。"
+}

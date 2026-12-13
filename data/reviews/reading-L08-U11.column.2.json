@@ -1,0 +1,45 @@
+{
+  "id": "reading-L08-U11.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U11.column.2",
+  "contentHash": "fcf01431c44459ba4b49884028514290352c216e17cce7db2042d49ae6cc4bd0",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bTemporalStudy",
+      "locator": "実験1の条件、Subjects and design、Scoring、Prediction 1・2の結果",
+      "check": "経験の少ない学生136人、同時群、順次4群等8群、説明3回の条件を確認。要点再生と問題解決で別に比較し、同時群が他の全群を上回ったのは問題解決。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "T は表示が増えたと述べるだけで増分を一と確定する根拠がなかった。",
+      "resolution": "It goes up. とした新版を確認し、退室時の追加試験までに増分を決めない形とした。",
+      "blocking": false
+    },
+    {
+      "problem": "二つ目の固定具が予備であるとは限らない。",
+      "resolution": "a second holder と日本語の二つ目が一致した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "合鍵を試すという予告と、動画での車輪の動きと翌日行う試験を区別する。First、Then、As you saw が示す順と時点を読み取り、別紙の画面改修や発展の実演位置・提示時点とは異なる問い。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "説明回数の仮説を同じ回数の条件で検査し、再生と問題解決を分離。仕切りが遅れた場合を予測させる自作課題を、実験結果や心的過程の直接観察と取り違えていない。"
+}

@@ -1449,6 +1449,19 @@
       ]
     },
     {
+      "id": "L07-U01-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The sponsor presented an analysis of sales by two interns. 研修生が分析したと確定しますか。",
+      "answer": "確定しません。研修生による売上を分析した可能性もあります。",
+      "reason": "by two interns が analysis と sales のどちらに付くかで役割が変わります。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading"
+      ],
+      "targets": [
+        "L07-U01.nominal"
+      ]
+    },
+    {
       "id": "L07-U01-processing",
       "stage": "processing",
       "prompt": "A local paper credited a museum director with discovering a link between ticket prices and the length of visits. The museum later released the records behind the story.\n\nTwo volunteers had timed each visit, and an economist had compared those times with ticket prices. The director's presentation of the economist's analysis drew a large audience. Nothing in the records says who first noticed the link. 新聞の記述をどこまで裏付けられますか。時間の測定・比較・発表を英語の短い文に戻し、見出しから外すべき情報を説明してください。",
@@ -1618,6 +1631,19 @@
         "L07-U01.usage.diversity",
         "L07-U01.scene.diversity",
         "L07-U01.scene.allege"
+      ]
+    },
+    {
+      "id": "L07-U01-read-revisit",
+      "stage": "revisit",
+      "prompt": "The board quoted our accountant's analysis of unpaid bills. 請求書を分析した人と引用した側を示します。",
+      "answer": "経理担当者が分析し、委員会が引用しました。",
+      "reason": "所有形の人が分析の主体で、quoted の主語は別です。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading"
+      ],
+      "targets": [
+        "L07-U01.nominal"
       ]
     },
     {

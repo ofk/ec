@@ -1,0 +1,50 @@
+{
+  "id": "reading-L07-U04.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U04.column.2",
+  "contentHash": "4faa24a134b8ad28d1f2615ab2644726beb7d85cf7fcc84a36ba18aca93ca3fc",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aBayes",
+      "locator": "Penn State STAT 414、Lesson 6 冒頭と 6.1 An Example",
+      "check": "製造割合と製造元を条件とした不良率から逆向きの条件付き確率を問う箇所を確認。注文数の異なる窓口で十枚と四十枚、同じ取扱量なら十枚と五枚の計算を再検算。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "助動詞コードから動の字が意味と語注に残っていた。",
+      "resolution": "品詞を助動詞、意味を〜かもしれないとする生成結果を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "配達員の説明と録画の証拠が一段落だった。",
+      "resolution": "録画以降を独立した段落とし、照合する範囲を分けた。",
+      "blocking": false
+    },
+    {
+      "problem": "当日の朝の別場面で声が録音された可能性があった。",
+      "resolution": "リハーサルの録音と英文・和訳・語注で特定して欠席説を再検討できる。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "座席の観測から屋根の閉め忘れまで推測させず、開けたままにした可能性だけを扱う改稿を確認。再訪は既存の目撃課題を避け、売れ残りという反例が must have の強い推測にも影響する場合を読む構成となった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "欠損の割合だけで出所を判断できない理由を、合計と逆向きの分母の違いから追える。全体に占める比率から上がっても相手より小さい点や、抽出前に修正される例も適切。数値は助動詞の確率に持ち込んでいない。"
+}

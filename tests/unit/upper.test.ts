@@ -97,3 +97,23 @@ test("each B1 reading objective has two different short texts for recall and lat
     expect(passages[0]).not.toBe(passages[1]);
   }
 });
+test("reading cannot borrow listening credit, reuse the first passage or lose its revisit", () => {
+  const id = "L05-U01";
+  const unit = lesson.parse(json("data/lessons/" + id));
+  const check = () =>
+    validate(plans, [unit], [], [], "personal", false, () => undefined).filter(
+      (i) => i.code === "PED-01",
+    );
+  const first = unit.activities.find((a) => a.id === id + "-read-retrieval")!;
+  const later = unit.activities.find((a) => a.id === id + "-read-revisit")!;
+  expect(check()).toEqual([]);
+  later.prompt = first.prompt.split("。")[0] + "。もう一度考えます。";
+  expect(check().some((i) => i.field === "reading")).toBe(true);
+  later.prompt = "この音声を聞いてください。";
+  later.sentenceRef = unit.sentences[0].id;
+  expect(check().some((i) => i.field === "reading")).toBe(true);
+  later.objectiveRefs = [plans[60].objectives.find((o) => o.skill === "writing")!.id];
+  expect(check().some((i) => i.entityId.endsWith("goal-reading") && i.field === "revisit")).toBe(
+    true,
+  );
+});
