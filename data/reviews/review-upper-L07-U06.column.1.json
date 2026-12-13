@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L07-U06.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U06.column.1",
+  "contentHash": "a646f4045d2910c5b93d71c4ffb3abce6f56d17f837e0c4ab1a73420fe4e093e",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finalePassive",
+      "locator": "British Council の Grammar explanation と How we make the passive",
+      "check": "be と過去分詞、文頭の注目点、行為者が未知・明白・述べたくない場合を確認。行為者の名前を出さないだけで意図的な隠蔽としない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "駅の転移で台本と模範応答の順序が逆だが、説明はどちらのことか曖昧だった。",
+      "resolution": "返答では駅全体から伝えると明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "雑誌の the extra cost では研修費だけを指す読みが残った。",
+      "resolution": "all the extra costs となり、開場延長の未決定の費用との食い違いを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "new instrument maker に対し新人と訳して経験まで限定した。",
+      "resolution": "新しく加わった人という訳に直した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "受動を選んだことと行為者を伏せたことを切り分け、署名だけの場合と行為を記した取材メモの場合で予測を検証した。作業者と決定者の違いも含め、意図を文だけから判定する限界が具体的。"
+}

@@ -1,0 +1,1606 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aMight",
+    "aDeductions",
+    "aHave",
+    "aBayes",
+    "ngsl"
+  ],
+  "introduction": "備品の数が合わず、同僚から「昨日の担当者が間違えたに違いない」と言われました。足りないのは現物でしょうか、記録でしょうか。相手の言い分を検討し、別の説明を見つけたら、それぞれを見分けられる証拠を一つ求めます。",
+  "summary": "報告を読み直し、過去に起きたことの候補を表す箇所だけに印を付けます。その仮説が違っていたら、どんな記録が残るでしょう。次は仮説を一つ減らせる証拠を選び、その証拠が見つかる前と後で、自分の説明を英語で録音して比べてください。",
+  "words": [
+    {
+      "id": "L07-U04.focus.might",
+      "lemma": "might",
+      "pos": "助動詞",
+      "forms": [
+        "might"
+      ],
+      "ipa": "/maɪt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U04-term-might",
+        "rightsRef": "formant",
+        "sha256": "0f91648800b6e56ee90771d00da7959abd46211add627e72629ea3ae46e0a681",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜かもしれない",
+      "register": "会話でも報告書でも、いくつかある可能性の一つを挙げるときに使います。直後には動詞の原形が来ます。否定の might not は「〜しないかもしれない」です。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 159。語義別の順位ではありません。",
+      "pattern": "Two chairs are missing from the hall. The cleaners might have moved them, but the hall was open to visitors all day.　ホールから椅子が二脚なくなっています。清掃員が移動したのかもしれませんが、ホールは一日中来訪者に開放されていました。",
+      "exampleRef": "L07-U04.worked"
+    },
+    {
+      "id": "L07-U04.scene.flag",
+      "lemma": "flag",
+      "pos": "名詞",
+      "forms": [
+        "flag",
+        "flags"
+      ],
+      "ipa": "/flæɡ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U04-term-flag",
+        "rightsRef": "formant",
+        "sha256": "9d2feeda2c3b40d1a3cf3ee663440ac59f2d3339e9e91159331c9b76a7d6aa83",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "旗",
+      "register": "at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "selection": "NGSL 1.2 見出し順位 2590。語義別の順位ではありません。",
+      "pattern": "Who carried the flag at the rear of the ski group?　スキーの一行の最後尾で誰が旗を持っていましたか。",
+      "exampleRef": "L07-U04.usage.flag.example"
+    },
+    {
+      "id": "L07-U04.scene.rear",
+      "lemma": "rear",
+      "pos": "名詞",
+      "forms": [
+        "rear"
+      ],
+      "ipa": "/rɪr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U04-term-rear",
+        "rightsRef": "formant",
+        "sha256": "25e9db33dcd41301c86fed32678dd73a711e30edab4eddbe6b896d43baf96f81",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "後方",
+      "register": "at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "selection": "NGSL 1.2 見出し順位 2596。語義別の順位ではありません。",
+      "pattern": "Who carried the flag at the rear of the ski group?　スキーの一行の最後尾で誰が旗を持っていましたか。",
+      "exampleRef": "L07-U04.usage.flag.example"
+    },
+    {
+      "id": "L07-U04.scene.ski",
+      "lemma": "ski",
+      "pos": "名詞",
+      "forms": [
+        "ski"
+      ],
+      "ipa": "/ski/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U04-term-ski",
+        "rightsRef": "formant",
+        "sha256": "7de34626443b8407aab82012b83b036c37c4fcffd419f92922d9e16496971a52",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "スキー",
+      "register": "at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "selection": "NGSL 1.2 見出し順位 2594。語義別の順位ではありません。",
+      "pattern": "Who carried the flag at the rear of the ski group?　スキーの一行の最後尾で誰が旗を持っていましたか。",
+      "exampleRef": "L07-U04.usage.flag.example"
+    },
+    {
+      "id": "L07-U04.scene.magic",
+      "lemma": "magic",
+      "pos": "名詞",
+      "forms": [
+        "magic"
+      ],
+      "ipa": "/ˈmædʒɪk/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U04-term-magic",
+        "rightsRef": "formant",
+        "sha256": "48a66288804f5c3f56b7c8b60f8d1c70b0be45be60731a131b89b23e5fe3da9f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "手品",
+      "register": "magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "selection": "NGSL 1.2 見出し順位 2592。語義別の順位ではありません。",
+      "pattern": "Can you solve the mystery behind this magic trick?　この手品の仕掛けの謎が解けますか。",
+      "exampleRef": "L07-U04.usage.magic.example"
+    },
+    {
+      "id": "L07-U04.scene.mystery",
+      "lemma": "mystery",
+      "pos": "名詞",
+      "forms": [
+        "mystery"
+      ],
+      "ipa": "/ˈmɪstəri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U04-term-mystery",
+        "rightsRef": "formant",
+        "sha256": "60c0fd059d9754321abaff236ef6ba6f7e2d327859969ec48d5cba2e05589f9e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "謎",
+      "register": "magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "selection": "NGSL 1.2 見出し順位 2593。語義別の順位ではありません。",
+      "pattern": "Can you solve the mystery behind this magic trick?　この手品の仕掛けの謎が解けますか。",
+      "exampleRef": "L07-U04.usage.magic.example"
+    },
+    {
+      "id": "L07-U04.scene.whisper",
+      "lemma": "whisper",
+      "pos": "動詞",
+      "forms": [
+        "whisper",
+        "whispered"
+      ],
+      "ipa": "/ˈwɪspɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U04-term-whisper",
+        "rightsRef": "formant",
+        "sha256": "8c6e0290419a8ab64d1fa075df2d1ed81a0006a6a0f8488094981673c04bf09c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ささやく",
+      "register": "presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "selection": "NGSL 1.2 見出し順位 2595。語義別の順位ではありません。",
+      "pattern": "She whispered the name of a species, presumably the one in the photo.　彼女は種の名をささやきました。おそらく写真に写っている種でしょう。",
+      "exampleRef": "L07-U04.usage.whisper.example"
+    },
+    {
+      "id": "L07-U04.scene.species",
+      "lemma": "species",
+      "pos": "名詞",
+      "forms": [
+        "species"
+      ],
+      "ipa": "/ˈspiʃiz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U04-term-species",
+        "rightsRef": "formant",
+        "sha256": "f4e7262b82f6e1d327c706686f1297af0a6106618bda216d9dfdfe5c9bfdd8b5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "生物の種",
+      "register": "presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "selection": "NGSL 1.2 見出し順位 2598。語義別の順位ではありません。",
+      "pattern": "She whispered the name of a species, presumably the one in the photo.　彼女は種の名をささやきました。おそらく写真に写っている種でしょう。",
+      "exampleRef": "L07-U04.usage.whisper.example"
+    },
+    {
+      "id": "L07-U04.scene.presumably",
+      "lemma": "presumably",
+      "pos": "副詞",
+      "forms": [
+        "presumably"
+      ],
+      "ipa": "/prɪˈzuməbli/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U04-term-presumably",
+        "rightsRef": "formant",
+        "sha256": "23fc7aa256c0d50c29d8c0b77a60950c4ea306b3d958d3bee36e4724ebcbe524",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "おそらく",
+      "register": "presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "selection": "NGSL 1.2 見出し順位 2600。語義別の順位ではありません。",
+      "pattern": "She whispered the name of a species, presumably the one in the photo.　彼女は種の名をささやきました。おそらく写真に写っている種でしょう。",
+      "exampleRef": "L07-U04.usage.whisper.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U04.certainty",
+      "form": "主語 ＋ might have ＋ 過去分詞。根拠が強いと考える話し手は must have ＋ 過去分詞も使う。",
+      "meaning": "ここでの have と過去分詞を合わせた形を完了不定詞と呼びます。今、過去に起きた可能性を検討しています。might を must に替えると、その推論に話し手が強い確信を持っていると伝わります。",
+      "conditions": "まず、記録にある出来事を過去形で書きます。そこにない過去の出来事を仮に補うときは、might に原形の have を続け、その出来事を表す動詞を過去分詞にします。別の仮説でも同じ記録になるかを確かめます。",
+      "contrast": "A page might be missing.（今、一ページ抜けているかもしれない）と A page might have fallen out.（一ページ抜け落ちたのかもしれない）では、状態を調べる時点と、推測する出来事の時点が違います。",
+      "exampleRef": "L07-U04.worked"
+    },
+    {
+      "id": "L07-U04.usage.flag",
+      "lexicalRefs": [
+        "L07-U04.scene.flag",
+        "L07-U04.scene.rear",
+        "L07-U04.scene.ski"
+      ],
+      "form": "A red flag marked the rear of the ski team.",
+      "meaning": "赤い旗がスキーチームの最後尾の目印でした。",
+      "conditions": "at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "contrast": "Who carried the flag at the rear of the ski group?　スキーの一行の最後尾で誰が旗を持っていましたか。",
+      "exampleRef": "L07-U04.usage.flag.example"
+    },
+    {
+      "id": "L07-U04.usage.magic",
+      "lexicalRefs": [
+        "L07-U04.scene.magic",
+        "L07-U04.scene.mystery"
+      ],
+      "form": "The final trick in the magic show remains a mystery.",
+      "meaning": "手品のショーの最後の芸は今でも謎です。",
+      "conditions": "magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "contrast": "Can you solve the mystery behind this magic trick?　この手品の仕掛けの謎が解けますか。",
+      "exampleRef": "L07-U04.usage.magic.example"
+    },
+    {
+      "id": "L07-U04.usage.whisper",
+      "lexicalRefs": [
+        "L07-U04.scene.whisper",
+        "L07-U04.scene.species",
+        "L07-U04.scene.presumably"
+      ],
+      "form": "The guide whispered, presumably to avoid disturbing a rare species of bird.",
+      "meaning": "案内人がささやいたのは、おそらく珍しい種類の鳥を驚かせないためでしょう。",
+      "conditions": "presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "contrast": "She whispered the name of a species, presumably the one in the photo.　彼女は種の名をささやきました。おそらく写真に写っている種でしょう。",
+      "exampleRef": "L07-U04.usage.whisper.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U04.sound.certainty",
+      "rule": "have を弱く短く /əv/ と言うと、might と過去分詞の間で一拍を取りにくくなります。might、弱い have、次の動詞の強い部分をひとまとまりで復唱します。",
+      "contrast": "have がはっきり /hæv/ と聞こえるのを待たず、次に過去分詞が来るか確かめます。自分でも強い形と弱い形を言い比べ、つづるときには have を残します。",
+      "exampleRef": "L07-U04.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U04.worked",
+      "en": "Two chairs are missing from the hall. The cleaners might have moved them, but the hall was open to visitors all day.",
+      "ja": "ホールから椅子が二脚なくなっています。清掃員が移動したのかもしれませんが、ホールは一日中来訪者に開放されていました。",
+      "analysis": "今の状態が are missing、過去の説明の一つが might have moved です。have を短く言い、moved に耳を向けます。来訪者にも機会はあったので、人を一組に絞るには情報が足りません。",
+      "audio": {
+        "id": "L07-U04-line-0",
+        "rightsRef": "formant",
+        "sha256": "8c32d176cc6dde6cb691a73651f820700da6a9f03b6bb327ada38aac08cd1de3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.certainty"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "chairs",
+          "gloss": "椅子"
+        },
+        {
+          "surface": "are",
+          "gloss": "今の状態を示す"
+        },
+        {
+          "surface": "missing",
+          "gloss": "見当たらない"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cleaners",
+          "gloss": "清掃員たち"
+        },
+        {
+          "surface": "might",
+          "senseRef": "L07-U04.focus.might"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "moved",
+          "gloss": "動かした"
+        },
+        {
+          "surface": "them",
+          "gloss": "その二脚を"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた、開放された"
+        },
+        {
+          "surface": "to",
+          "gloss": "相手や行き先を示す"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来訪者たち"
+        },
+        {
+          "surface": "all",
+          "gloss": "丸ごとの"
+        },
+        {
+          "surface": "day",
+          "gloss": "一日"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.listening.1",
+      "en": "A visitor might have taken the wrong coat. Both coats were dark blue.",
+      "ja": "来訪者がコートを間違えて持っていったのかもしれません。どちらも濃い青でした。",
+      "analysis": "taken の前に短い have が入ります。色は次の文で事実として報告されています。",
+      "audio": {
+        "id": "L07-U04-line-1",
+        "rightsRef": "formant",
+        "sha256": "023ec7f54630bee3c815be2a7d6fb8cf3905390073fcdb00a3c40c06e9e98a66",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.certainty"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "ある"
+        },
+        {
+          "surface": "visitor",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "might",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "taken",
+          "gloss": "持っていった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "間違った"
+        },
+        {
+          "surface": "coat",
+          "gloss": "コート"
+        },
+        {
+          "surface": "Both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "coats",
+          "gloss": "コート"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "dark",
+          "gloss": "濃い"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.listening.2",
+      "en": "At first I thought the printer must have run out of ink. Then I saw the test page. The letters were clear, so I might have sent the job to the wrong printer.",
+      "ja": "初めは印刷機のインクが切れたに違いないと思いました。その後テスト印刷の紙を見ました。文字が鮮明だったので、別の印刷機に誤って印刷を指示したのかもしれません。",
+      "analysis": "初めの強い推量の後で、鮮明に印刷できたという観察が入ります。最後は確信を抑えています。",
+      "audio": {
+        "id": "L07-U04-line-2",
+        "rightsRef": "formant",
+        "sha256": "f8afcb83d383f8481d1f2bafb8b35c40c2e4d0d8f11416ea2b5cea93bb064f34",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.certainty"
+      ],
+      "tokens": [
+        {
+          "surface": "At",
+          "gloss": "first と合わせて初めは"
+        },
+        {
+          "surface": "first",
+          "gloss": "at と合わせて初めは"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "考えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "printer",
+          "gloss": "印刷機"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜に違いない"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "run",
+          "gloss": "out of と合わせて使い切った"
+        },
+        {
+          "surface": "out",
+          "gloss": "run と of の間で不足を表す"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、録音した対象を示す"
+        },
+        {
+          "surface": "ink",
+          "gloss": "インク"
+        },
+        {
+          "surface": "Then",
+          "gloss": "その後"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "saw",
+          "gloss": "見た"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "test",
+          "gloss": "試しの"
+        },
+        {
+          "surface": "page",
+          "gloss": "ページ"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "letters",
+          "gloss": "文字"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "clear",
+          "gloss": "鮮明な"
+        },
+        {
+          "surface": "so",
+          "gloss": "それで"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "might",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "sent",
+          "gloss": "送った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "job",
+          "gloss": "印刷の指示"
+        },
+        {
+          "surface": "to",
+          "gloss": "相手や行き先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "間違った"
+        },
+        {
+          "surface": "printer",
+          "gloss": "印刷機"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.listening.3",
+      "en": "The gate might be open now. A runner might have left it open after practice, but we have no picture of the gate after five.",
+      "ja": "今、門が開いているかもしれません。走者が練習後に開けたままにしたのかもしれませんが、五時以降の門の写真はありません。",
+      "analysis": "左の表現は今どうか、右は誰かが何をしたのかです。最後の have は「持っている」の意味です。",
+      "audio": {
+        "id": "L07-U04-line-3",
+        "rightsRef": "formant",
+        "sha256": "e33573d8505aabdff14952f413f3f612cbf6eb059a0b753b4cfcc5b1dd93b9df",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.certainty"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        },
+        {
+          "surface": "might",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた、開放された"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "A",
+          "gloss": "ある"
+        },
+        {
+          "surface": "runner",
+          "gloss": "走者"
+        },
+        {
+          "surface": "might",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "left",
+          "gloss": "〜をそのままにした"
+        },
+        {
+          "surface": "it",
+          "gloss": "その門を"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた、開放された"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "practice",
+          "gloss": "練習"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "no",
+          "gloss": "一つもない"
+        },
+        {
+          "surface": "picture",
+          "gloss": "写真"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、録音した対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "five",
+          "gloss": "五時"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.listening.4",
+      "en": "I thought the singer had missed the rehearsal because her name was absent from the list. A recording of that morning's rehearsal includes her voice. The list might have been incomplete.",
+      "ja": "名簿に名前がなかったので、その歌手はリハーサルを欠席したと思いました。当日朝のリハーサルの録音には彼女の声が入っています。名簿に漏れがあったのかもしれません。",
+      "analysis": "リハーサルの録音にある声は欠席説を疑う材料です。録音中のどこで声が聞こえるかや、最後まで参加したかは示されていません。",
+      "audio": {
+        "id": "L07-U04-line-4",
+        "rightsRef": "formant",
+        "sha256": "ba9b258edb3e99c787807f2671200d12e9681afabf6d746d344748f525f13ebc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.certainty"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "考えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "singer",
+          "gloss": "歌手"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去のある時点より前を示す"
+        },
+        {
+          "surface": "missed",
+          "gloss": "欠席した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rehearsal",
+          "gloss": "リハーサル"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "name",
+          "gloss": "名前"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "absent",
+          "gloss": "載っていない"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "list",
+          "gloss": "名簿"
+        },
+        {
+          "surface": "A",
+          "gloss": "ある"
+        },
+        {
+          "surface": "recording",
+          "gloss": "録音"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、録音した対象を示す"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "morning's",
+          "gloss": "朝の"
+        },
+        {
+          "surface": "rehearsal",
+          "gloss": "リハーサル"
+        },
+        {
+          "surface": "includes",
+          "gloss": "含んでいる"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "voice",
+          "gloss": "声"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "list",
+          "gloss": "名簿"
+        },
+        {
+          "surface": "might",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "have",
+          "gloss": "過去の推量を作る、または持っている"
+        },
+        {
+          "surface": "been",
+          "gloss": "be の過去分詞"
+        },
+        {
+          "surface": "incomplete",
+          "gloss": "不完全な"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.usage.flag.example",
+      "en": "A red flag marked the rear of the ski team.",
+      "ja": "赤い旗がスキーチームの最後尾の目印でした。",
+      "analysis": "at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "audio": {
+        "id": "L07-U04-line-5",
+        "rightsRef": "formant",
+        "sha256": "126c1b53d55aa29060e3afbcb042da8ff1d948c27facbe81e39094e8f4b962ed",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.usage.flag"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "flag",
+          "senseRef": "L07-U04.scene.flag"
+        },
+        {
+          "surface": "marked",
+          "gloss": "目印となった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rear",
+          "senseRef": "L07-U04.scene.rear"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ski",
+          "senseRef": "L07-U04.scene.ski"
+        },
+        {
+          "surface": "team",
+          "gloss": "チーム"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.usage.magic.example",
+      "en": "The final trick in the magic show remains a mystery.",
+      "ja": "手品のショーの最後の芸は今でも謎です。",
+      "analysis": "magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "audio": {
+        "id": "L07-U04-line-6",
+        "rightsRef": "formant",
+        "sha256": "17fabdf4cd42782ecb2e2e11a4f375e11408bf0e2005f110f17ea4d6d331989f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.usage.magic"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "final",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "trick",
+          "gloss": "技"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜での"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "magic",
+          "senseRef": "L07-U04.scene.magic"
+        },
+        {
+          "surface": "show",
+          "gloss": "ショー"
+        },
+        {
+          "surface": "remains",
+          "gloss": "今も〜である"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "mystery",
+          "senseRef": "L07-U04.scene.mystery"
+        }
+      ]
+    },
+    {
+      "id": "L07-U04.usage.whisper.example",
+      "en": "The guide whispered, presumably to avoid disturbing a rare species of bird.",
+      "ja": "案内人がささやいたのは、おそらく珍しい種類の鳥を驚かせないためでしょう。",
+      "analysis": "presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "audio": {
+        "id": "L07-U04-line-7",
+        "rightsRef": "formant",
+        "sha256": "5edea4c86c28aef750c488d28c8481db84c24a445a646112a3e163286e41b28e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U04.usage.whisper"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "whispered",
+          "senseRef": "L07-U04.scene.whisper"
+        },
+        {
+          "surface": "presumably",
+          "senseRef": "L07-U04.scene.presumably"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "avoid",
+          "gloss": "避ける"
+        },
+        {
+          "surface": "disturbing",
+          "gloss": "驚かせること"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "rare",
+          "gloss": "珍しい"
+        },
+        {
+          "surface": "species",
+          "senseRef": "L07-U04.scene.species"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "bird",
+          "gloss": "鳥"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Our guide must have left before dawn. これだけで、話し手が出発を目撃したと判断できますか。",
+      "answer": "判断できません。夜明け前に出発したと強く推測しています。",
+      "reason": "must have left は過去の出来事への確信を示します。何を根拠にしたかは別の情報です。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「助動詞・推量・確信度」の手掛かりを探します。",
+      "answer": "主語 ＋ might have ＋ 過去分詞。根拠が強いと考える話し手は must have ＋ 過去分詞も使う。",
+      "reason": "会話でも報告書でも、いくつかある可能性の一つを挙げるときに使います。直後には動詞の原形が来ます。否定の might not は「〜しないかもしれない」です。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading",
+        "L07-U04-goal-listening",
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.scene.flag",
+        "L07-U04.scene.rear",
+        "L07-U04.scene.ski",
+        "L07-U04.scene.magic",
+        "L07-U04.scene.mystery",
+        "L07-U04.scene.whisper",
+        "L07-U04.scene.species",
+        "L07-U04.scene.presumably",
+        "L07-U04.certainty",
+        "L07-U04.usage.flag",
+        "L07-U04.usage.magic",
+        "L07-U04.usage.whisper",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。ホールから椅子が二脚なくなっています。清掃員が移動したのかもしれませんが、ホールは一日中来訪者に開放されていました。",
+      "answer": "Two chairs are missing from the hall. The cleaners might have moved them, but the hall was open to visitors all day.",
+      "reason": "今の状態が are missing、過去の説明の一つが might have moved です。have を短く言い、moved に耳を向けます。来訪者にも機会はあったので、人を一組に絞るには情報が足りません。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading",
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-completion",
+      "stage": "completion",
+      "prompt": "昨日、一部を誤って捨てた可能性を残します。We might ___ some of the notes away yesterday. に throw、have thrown、have threw のどれを入れますか。",
+      "answer": "have thrown",
+      "reason": "話題にしているのは過去の一回の出来事です。have の後ろには throw の過去分詞 thrown が必要です。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading",
+        "L07-U04-goal-writing"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "可能性を表す語から過去分詞までを復唱し、確かな共通点を一つ答えます。",
+      "answer": "might have taken。二着とも濃い青でした。",
+      "reason": "taken の前に短い have が入ります。色は次の文で事実として報告されています。　音声を確認　A visitor might have taken the wrong coat. Both coats were dark blue.　来訪者がコートを間違えて持っていったのかもしれません。どちらも濃い青でした。",
+      "objectiveRefs": [
+        "L07-U04-goal-listening",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ],
+      "sentenceRef": "L07-U04.listening.1"
+    },
+    {
+      "id": "L07-U04.usage.flag.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。赤い旗がスキーチームの最後尾の目印でした。",
+      "answer": "A red flag marked the rear of the ski team.",
+      "reason": "at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.usage.flag",
+        "L07-U04.scene.flag",
+        "L07-U04.scene.rear",
+        "L07-U04.scene.ski"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.magic.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。手品のショーの最後の芸は今でも謎です。",
+      "answer": "The final trick in the magic show remains a mystery.",
+      "reason": "magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.usage.magic",
+        "L07-U04.scene.magic",
+        "L07-U04.scene.mystery"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.whisper.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。案内人がささやいたのは、おそらく珍しい種類の鳥を驚かせないためでしょう。",
+      "answer": "The guide whispered, presumably to avoid disturbing a rare species of bird.",
+      "reason": "presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.usage.whisper",
+        "L07-U04.scene.whisper",
+        "L07-U04.scene.species",
+        "L07-U04.scene.presumably"
+      ]
+    },
+    {
+      "id": "L07-U04-processing",
+      "stage": "processing",
+      "prompt": "A delivery van reached the theatre at noon. By the time we opened the cases, two costumes were damp. The driver blamed the rain, pointing out that the van had stood outside for an hour.\n\nA video, however, shows the cases under a roof throughout loading, and all four cases were dry on the outside when we signed for them. No one checked the costumes as they left the workshop. 運転手の説明の弱い点と、まだ排除できない点を区別し、工房で確かめたいことを述べてください。",
+      "answer": "屋外にいたのは車です。積み込みは屋根の下で、受領時に箱の外側も乾いており、雨が衣装に直接当たったとは言いにくい状況です。途中で箱が開いた可能性などは残ります。工房で梱包時に衣装が乾いていたかを確認します。",
+      "reason": "衣装の状態の最初の記録は開封時です。車の置き場所から、中身がいつ湿ったかまでは分かりません。工房出発前の状態で別の説明を検討できます。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-audio-task-1",
+      "stage": "listening",
+      "prompt": "話し手の初めの判断を弱めた証拠は何ですか。最後の判断はどの程度確かですか。",
+      "answer": "テスト印刷の文字が鮮明でした。送信先の間違いはまだ候補の一つです。",
+      "reason": "初めの強い推量の後で、鮮明に印刷できたという観察が入ります。最後は確信を抑えています。　音声を確認　At first I thought the printer must have run out of ink. Then I saw the test page. The letters were clear, so I might have sent the job to the wrong printer.　初めは印刷機のインクが切れたに違いないと思いました。その後テスト印刷の紙を見ました。文字が鮮明だったので、別の印刷機に誤って印刷を指示したのかもしれません。",
+      "objectiveRefs": [
+        "L07-U04-goal-listening"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ],
+      "sentenceRef": "L07-U04.listening.2"
+    },
+    {
+      "id": "L07-U04-writing",
+      "stage": "writing",
+      "prompt": "倉庫で箱を数えると二十個あり、昨日の記録では十八個です。追加の納品は予定されていませんでした。昨日の数え間違い以外の仮説を過去の推量で表し、それを検討できる質問を添えてください。",
+      "answer": "We counted twenty boxes today, two more than yesterday's record shows. Someone might have returned two boxes. Did we accept any returns overnight?",
+      "reason": "返品を受けたという仮説と、記録で確かめた個数を区別します。予定外の動きなら受け取り履歴を調べられます。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-speaking",
+      "stage": "speaking",
+      "prompt": "公演の途中で観客が席を離れました。「退屈だったに違いない」と言う同僚に、別の説明を提案します。「その後、同じ席に戻ってきました」と聞いたら、考えをどう更新するか伝えてください。",
+      "answer": "They might have needed a short break. If they came back, a brief break sounds more likely to me. We still don't know how they felt about the show.",
+      "reason": "戻ったという事実は一時的な離席と整合しますが、観客の気持ちまで決める材料にはなりません。",
+      "objectiveRefs": [
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。ホールから椅子が二脚なくなっています。清掃員が移動したのかもしれませんが、ホールは一日中来訪者に開放されていました。",
+      "answer": "Two chairs are missing from the hall. The cleaners might have moved them, but the hall was open to visitors all day.",
+      "reason": "have を弱く短く /əv/ と言うと、might と過去分詞の間で一拍を取りにくくなります。might、弱い have、次の動詞の強い部分をひとまとまりで復唱します。",
+      "objectiveRefs": [
+        "L07-U04-goal-listening",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ],
+      "sentenceRef": "L07-U04.worked"
+    },
+    {
+      "id": "L07-U04-audio-task-2",
+      "stage": "revisit",
+      "prompt": "現在の状態の推測と、それより前の行動の推測を英語の動詞を含む部分で言い分けます。何が足りませんか。",
+      "answer": "might be open、might have left it open の順です。五時以降の写真がありません。",
+      "reason": "左の表現は今どうか、右は誰かが何をしたのかです。最後の have は「持っている」の意味です。　音声を確認　The gate might be open now. A runner might have left it open after practice, but we have no picture of the gate after five.　今、門が開いているかもしれません。走者が練習後に開けたままにしたのかもしれませんが、五時以降の門の写真はありません。",
+      "objectiveRefs": [
+        "L07-U04-goal-listening",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ],
+      "sentenceRef": "L07-U04.listening.3"
+    },
+    {
+      "id": "L07-U04.usage.flag.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。スキーの一行の最後尾で誰が旗を持っていましたか。",
+      "answer": "Who carried the flag at the rear of the ski group?",
+      "reason": "最初の用例と比べましょう。A red flag marked the rear of the ski team.　at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing"
+      ],
+      "targets": [
+        "L07-U04.usage.flag",
+        "L07-U04.scene.flag",
+        "L07-U04.scene.rear",
+        "L07-U04.scene.ski"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.magic.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この手品の仕掛けの謎が解けますか。",
+      "answer": "Can you solve the mystery behind this magic trick?",
+      "reason": "最初の用例と比べましょう。The final trick in the magic show remains a mystery.　magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing"
+      ],
+      "targets": [
+        "L07-U04.usage.magic",
+        "L07-U04.scene.magic",
+        "L07-U04.scene.mystery"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.whisper.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼女は種の名をささやきました。おそらく写真に写っている種でしょう。",
+      "answer": "She whispered the name of a species, presumably the one in the photo.",
+      "reason": "最初の用例と比べましょう。The guide whispered, presumably to avoid disturbing a rare species of bird.　presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "objectiveRefs": [
+        "L07-U04-goal-writing"
+      ],
+      "targets": [
+        "L07-U04.usage.whisper",
+        "L07-U04.scene.whisper",
+        "L07-U04.scene.species",
+        "L07-U04.scene.presumably"
+      ]
+    },
+    {
+      "id": "L07-U04-audio-task-3",
+      "stage": "transfer",
+      "prompt": "初めの説を弱める証拠と代わりの説明を英語で書きます。その歌手が最後までいたか聞かれたら根拠つきで答えます。",
+      "answer": "Her voice is on the recording. The list might have been incomplete. We can't tell whether she stayed until the end. We only know her voice was recorded that morning.",
+      "reason": "リハーサルの録音にある声は欠席説を疑う材料です。録音中のどこで声が聞こえるかや、最後まで参加したかは示されていません。　音声を確認　I thought the singer had missed the rehearsal because her name was absent from the list. A recording of that morning's rehearsal includes her voice. The list might have been incomplete.　名簿に名前がなかったので、その歌手はリハーサルを欠席したと思いました。当日朝のリハーサルの録音には彼女の声が入っています。名簿に漏れがあったのかもしれません。",
+      "objectiveRefs": [
+        "L07-U04-goal-listening",
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ],
+      "sentenceRef": "L07-U04.listening.4"
+    },
+    {
+      "id": "L07-U04-transfer",
+      "stage": "transfer",
+      "prompt": "作業場の記録です。The paint on the bench was still wet at four. We had planned to finish painting by noon. The room felt unusually cold. 実際に塗り終えた時刻に関する仮説と、室温に関する仮説を英語で書いて同僚に伝えます。「昼に完了したという作業記録が見つかった」と言われたら、どちらを優先して調べるか答えます。",
+      "answer": "We might have finished painting late. The cold might also have slowed the drying process. Given the new record, I'd check the temperature first and compare the drying time in a warmer room.",
+      "reason": "予定だけでは遅れも候補です。完了記録を受けて仮説の優先順位を変えます。室温の影響が確定したとは言っていません。",
+      "objectiveRefs": [
+        "L07-U04-goal-reading",
+        "L07-U04-goal-writing",
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.focus.might",
+        "L07-U04.certainty",
+        "L07-U04.sound.certainty"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.flag.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。スキーバスの後ろにはまだ旗が付いています。全員戻ったと考えてよいですか。",
+      "answer": "The flag is still at the rear of the ski bus. Does that mean everyone is back?",
+      "reason": "最初の用例と比べましょう。A red flag marked the rear of the ski team.　at the rear of で隊列や車両の後ろの位置を示します。ski は後ろに置いた名詞の用途や種類を限定します。",
+      "objectiveRefs": [
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.usage.flag",
+        "L07-U04.scene.flag",
+        "L07-U04.scene.rear",
+        "L07-U04.scene.ski"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.magic.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。鏡で手品の説明はつくかもしれませんが、音はまだ謎です。ほかに何を確かめますか。",
+      "answer": "A mirror might explain the magic trick, but the sound is still a mystery. What else would you check?",
+      "reason": "最初の用例と比べましょう。The final trick in the magic show remains a mystery.　magic trick は手品の一つの技です。remain a mystery は説明がまだつかないことを述べ、解明は不可能とまでは言いません。",
+      "objectiveRefs": [
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.usage.magic",
+        "L07-U04.scene.magic",
+        "L07-U04.scene.mystery"
+      ]
+    },
+    {
+      "id": "L07-U04.usage.whisper.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。池の近くで彼らはささやきました。珍しい種がそこで巣を作るからでしょうか。理由をどう確かめますか。",
+      "answer": "They whispered near the pond, presumably because a rare species nests there. How could we check their reason?",
+      "reason": "最初の用例と比べましょう。The guide whispered, presumably to avoid disturbing a rare species of bird.　presumably の置き場所を見ます。一つ目は声を落とした理由、二つ目は何を指す名前かについての推測です。",
+      "objectiveRefs": [
+        "L07-U04-goal-speaking"
+      ],
+      "targets": [
+        "L07-U04.usage.whisper",
+        "L07-U04.scene.whisper",
+        "L07-U04.scene.species",
+        "L07-U04.scene.presumably"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U04.column.1",
+      "title": "教えてくれたのか、くれなかったのか",
+      "category": "語用論",
+      "depth": "phenomenon",
+      "summaryQuestion": "You might have warned me. を聞いて、相手が注意を促した可能性が残るのはどんな場面か。",
+      "requiredUnitRefs": [
+        "L07-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U04-goal-reading",
+        "L07-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "You might have warned me. を聞いて、相手が注意を促した可能性が残るのはどんな場面か。",
+          "answerRefs": [
+            "L07-U04.column.1.p2",
+            "L07-U04.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U04.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U04.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U04.column.1.p1",
+          "type": "connection",
+          "body": "舞台裏の床に塗りたての場所があります。そこを踏んでしまった人が仲間に You might have warned me. と言いました。warn は危険などを知らせて注意を促す動詞です。これまでの練習を生かせば、「君が注意してくれたかもしれない」と読めます。ところが相手が Sorry, I should have.（ごめん、そうすべきだった）と返しました。なぜでしょうか。"
+        },
+        {
+          "id": "L07-U04.column.1.p2",
+          "type": "mechanism",
+          "body": "二人で昨日の会話を思い出しているとしましょう。一人は何かを聞いた記憶がありますが、誰の声かは分かりません。「君が注意してくれたのかも。別の人だったかも」と言えば、警告した人を捜すことができます。この場面では、相手が注意してくれたと分かっても先の言葉を撤回する必要はありません。いくつかの候補の一つが正しかったと確かめられただけです。"
+        },
+        {
+          "id": "L07-U04.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの文法解説には、might have に過去分詞を続けて非難を表す用法もあります。今度は、仲間が床を塗った本人で、通りかかった自分に何も言わなかったと知っている場面を想像します。「ひとこと注意してくれてもよかったのに」と、実際にしたことと、してほしかったことの隔たりを示せます。冒頭の謝罪は、この期待に応えなかったという指摘を受け入れたものと読めます。"
+        },
+        {
+          "id": "L07-U04.column.1.p4",
+          "type": "alternative",
+          "body": "では You が先頭なら常に非難になるでしょうか。声の主を捜す場面でも You のままでした。今度は相手が「実は注意したよ」と当時の録音を聞かせてくれたとします。声の主を捜すときは手掛かりが増えます。非難していた人は「何も言わなかった」という前提を見直す必要が出てきます。後から同じ証拠を足して何を直すことになるか、読みごとに試せます。"
+        },
+        {
+          "id": "L07-U04.column.1.p5",
+          "type": "limitations",
+          "body": "ここで取り上げた二つの会話は、文法解説にある用法を比べるための作例です。実際に注意を促しても、遅すぎたり声が小さすぎたりして非難が残る場面もあるでしょう。発話だけを抜き出して、警告の有無を決めつけることはできません。誰が警告したかが議題なのか、十分に警告しなかったことに腹を立てているのかを前後の発言で確かめてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U04.column.1.c1",
+          "statement": "might は可能性を表し、might have に過去分詞を続けて不満や非難を表す用法もある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aMight",
+              "locator": "弱い可能性の説明と非難を示す might have の節",
+              "relation": "警告の有無について新たな証拠が出た場合、どちらの解釈でどの前提を見直すか比べた。"
+            }
+          ],
+          "limitations": "同じ例を聞いた人が非難と取る割合や地域差は扱えない。",
+          "blockRef": "L07-U04.column.1.p3"
+        },
+        {
+          "id": "L07-U04.column.1.c2",
+          "statement": "過去の出来事が起きた可能性を表すのに might have と過去分詞を使える。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aDeductions",
+              "locator": "Grammar explanation、might have / may have",
+              "relation": "声の主を捜しているという設定で推量の読みを確認した。"
+            }
+          ],
+          "limitations": "声の主が誰かは助動詞だけでは確定しない。",
+          "blockRef": "L07-U04.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aMight",
+        "aDeductions"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U04.column.2",
+      "title": "間違いの多い窓口を疑ってよいか",
+      "category": "確率・条件付き確率",
+      "depth": "phenomenon",
+      "summaryQuestion": "記入漏れの割合が高い窓口ほど、目の前の記入漏れのある用紙を受け付けた可能性も高いのか。",
+      "requiredUnitRefs": [
+        "L07-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U04-goal-reading",
+        "L07-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "記入漏れの割合が高い窓口ほど、目の前の記入漏れのある用紙を受け付けた可能性も高いのか。",
+          "answerRefs": [
+            "L07-U04.column.2.p2",
+            "L07-U04.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U04.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U04.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U04.column.2.p1",
+          "type": "connection",
+          "body": "二つの窓口で注文を受け付けています。北口で受けた注文の一割、南口で受けた注文の五％に記入漏れがあります。昨日の記入漏れのある用紙をよく混ぜて一枚引きました。It might have come from the north desk.（北口から来た用紙かもしれない）。この発言を「南口より北口の方が有力だ」と一歩進めてよいでしょうか。"
+        },
+        {
+          "id": "L07-U04.column.2.p2",
+          "type": "mechanism",
+          "body": "まず分かっている割合を言い直します。北口が扱った用紙だけを集めたときに、そのうち一割に記入漏れがありました。今回、集めたのはどちらの窓口の分も含む、記入漏れのある用紙だけです。そのうち北口が扱ったものは何枚でしょう。比べたい割合は分母が違います。二つの条件をひっくり返しても、同じ数字を使い続けることはできません。"
+        },
+        {
+          "id": "L07-U04.column.2.p3",
+          "type": "evidence",
+          "body": "ペンシルベニア州立大学の確率の教材は、この向きの入れ替えを、製品の出所を調べる問題で説明しています。ここでは架空の用紙に戻り、全ての用紙がどちらかの窓口を一度だけ通るとします。北口が百枚、南口が八百枚を扱った日なら、記入漏れは北口が十枚、南口が四十枚です。集めた五十枚のうち北口から来た用紙は十枚、つまり五分の一にとどまります。"
+        },
+        {
+          "id": "L07-U04.column.2.p4",
+          "type": "alternative",
+          "body": "それなら北口を疑う材料は全くないのでしょうか。九百枚全てを混ぜて引けば、北口の確率は九分の一です。記入漏れがあると知ったことで、九分の一から五分の一に上がりました。北口の可能性を高める証拠があっても、南口の方が依然として有力です。逆に両方が百枚ずつを扱った日なら、記入漏れ十五枚のうち北口が十枚で、今度は北口が有力になります。"
+        },
+        {
+          "id": "L07-U04.column.2.p5",
+          "type": "limitations",
+          "body": "冒頭の二つの割合だけでは、どちらが有力かまでは決まりません。窓口ごとの取扱件数を尋ね、用紙をどう選んだか確かめてください。南口だけが先に記入漏れを直していたら、引ける用紙の内訳も変わります。また、ここで求めた数値は作例の条件から計算したもので、英語の might に特定の確率が割り当てられているわけではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U04.column.2.c1",
+          "statement": "製造元を条件とする不良率から、不良を条件とする製造元の確率を求める例では、各製造元の生産割合も利用する。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aBayes",
+              "locator": "Lesson 6 冒頭、§6.1 An Example、製造元別の比率と不良品からの逆算",
+              "relation": "注文用紙に置き換え、取扱比率を替えると、有力と判断する窓口が逆転する条件を計算した。"
+            }
+          ],
+          "limitations": "作例は一様に一枚を選ぶ場合。実際の窓口の記録や、助動詞に対応する確率を示さない。",
+          "blockRef": "L07-U04.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aBayes"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L07-U04",
+  "schemaVersion": 1,
+  "entityId": "L07-U04",
+  "contentHash": "8773eb0504f8afca9bab504b351d9fe4f62b98d68c5e3c787f2f535b25cd844c",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aMight",
+      "locator": "Might、弱い可能性と非難の節",
+      "check": "過去分詞とともに使った不満や非難の用法を確認。警告を受けた記憶の有無を場面の手掛かりにし、二人称を非難の必要十分な印にはしていない。"
+    },
+    {
+      "sourceRef": "aDeductions",
+      "locator": "Grammar explanation、must have、might have / may have 等",
+      "check": "過去の推測で must と might の確信度を使い分け、過去分詞で述べる点を照合。推量の解釈を支え、目撃した事実と推測を区別する。"
+    },
+    {
+      "sourceRef": "aHave",
+      "locator": "US strong、weak の米音欄",
+      "check": "強形と二つの弱形を確認。短い /əv/ を練習する選択は妥当で、いつでも同じ長さで聞こえると保証していない。"
+    },
+    {
+      "sourceRef": "aBayes",
+      "locator": "Penn State STAT 414、Lesson 6 冒頭と 6.1 An Example",
+      "check": "製造割合と製造元を条件とした不良率から逆向きの条件付き確率を問う箇所を確認。注文数の異なる窓口で十枚と四十枚、同じ取扱量なら十枚と五枚の計算を再検算。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "might 159、flag 2590、magic 2592、rear 2596、species 2598、presumably 2600 等九語の順位と配当を照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "助動詞コードから動の字が意味と語注に残っていた。",
+      "resolution": "品詞を助動詞、意味を〜かもしれないとする生成結果を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "配達員の説明と録画の証拠が一段落だった。",
+      "resolution": "録画以降を独立した段落とし、照合する範囲を分けた。",
+      "blocking": false
+    },
+    {
+      "problem": "当日の朝の別場面で声が録音された可能性があった。",
+      "resolution": "リハーサルの録音と英文・和訳・語注で特定して欠席説を再検討できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "might have moved は来訪者も利用した日の候補を示す。現在の門の状態と放置した過去の行動を分け、must have と might have の使い分けにもつなげられる。",
+  "translation": "might の語義欄、インクが切れたという推測、リハーサルの録音と出席の推量を再読。過去の行動と現在考えていることの区別を維持している。",
+  "scope": "箱の外側と衣装の状態の違いを踏まえ、見届けられていない時間に別の説明を置ける。判断を弱める根拠と仮説を排除する根拠を区別する。",
+  "audio": "短い have が続く might have taken と現在の推量を聞き分ける。印刷やリハーサルの例で証拠を追加できる台本を点検。実音声は未試聴。",
+  "assessment": "作業場で予定と実際の完了記録を区別し、寒さの説明に優先順位を移す。時計、店の入口、領収書、返信元の試験場面は先取りしていない。"
+}

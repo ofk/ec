@@ -1,0 +1,1638 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bOtherwise",
+    "bMixed",
+    "bWould",
+    "bContractions",
+    "bCounter",
+    "ngsl"
+  ],
+  "introduction": "店の引っ越しを振り返ります。「あのとき決めておかなかったら、今でも困っていた」と言う人と、当日の損失額を尋ねる人がいます。過去の一つの選択を変えたと仮定し、当日に起きていたことと今の状態を別々に伝えてみましょう。",
+  "summary": "実際の行動と、選ばなかった方の結果を別々に書けましたか。would の後をもう一度聞き、過去ならいつ起きたことか、現在なら何が続いているのかを示します。次は前提を一つだけ動かし、結論がまだ言えるか確かめます。",
+  "words": [
+    {
+      "id": "L07-U05.focus.otherwise",
+      "lemma": "otherwise",
+      "pos": "接続詞",
+      "forms": [
+        "otherwise"
+      ],
+      "ipa": "/ˈʌðɚwaɪz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U05-term-otherwise",
+        "rightsRef": "formant",
+        "sha256": "daa45eff6d4239968e29a87b69b869b369b7623c2ae80063208d855fbc0b332a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "そうでなければ",
+      "register": "助言に従わない場合の結果や、過去の行動を取らなかった場合の成り行きを示せます。直前のどの部分を「そう」と受けるのかを確かめます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1056。語義別の順位ではありません。",
+      "pattern": "We booked a van in advance. Otherwise, we would've missed the move yesterday and would still be in the old shop now.　前もってバンを予約しました。そうしなければ昨日の引っ越しに間に合わず、今も古い店にいるところです。",
+      "exampleRef": "L07-U05.worked"
+    },
+    {
+      "id": "L07-U05.scene.bless",
+      "lemma": "bless",
+      "pos": "動詞",
+      "forms": [
+        "bless",
+        "blessed"
+      ],
+      "ipa": "/blɛs/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U05-term-bless",
+        "rightsRef": "formant",
+        "sha256": "2b6a2d78761439de8a1b9a4b296408861ca1a318df968ef56f529079a86c83e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "祝福する",
+      "register": "a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "selection": "NGSL 1.2 見出し順位 2601。語義別の順位ではありません。",
+      "pattern": "Would the priest bless a bunch of grapes at the festival?　祭りでは司祭が一房のブドウを祝福するでしょうか。",
+      "exampleRef": "L07-U05.usage.bless.example"
+    },
+    {
+      "id": "L07-U05.scene.bunch",
+      "lemma": "bunch",
+      "pos": "名詞",
+      "forms": [
+        "bunch"
+      ],
+      "ipa": "/bʌntʃ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U05-term-bunch",
+        "rightsRef": "formant",
+        "sha256": "a5eb925f5097decb2ba36c0ffe5c9de94900152227cd8f666dd9e6940def4f98",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ひと束",
+      "register": "a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "selection": "NGSL 1.2 見出し順位 2612。語義別の順位ではありません。",
+      "pattern": "Would the priest bless a bunch of grapes at the festival?　祭りでは司祭が一房のブドウを祝福するでしょうか。",
+      "exampleRef": "L07-U05.usage.bless.example"
+    },
+    {
+      "id": "L07-U05.scene.amendment",
+      "lemma": "amendment",
+      "pos": "名詞",
+      "forms": [
+        "amendment"
+      ],
+      "ipa": "/əˈmɛndmənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U05-term-amendment",
+        "rightsRef": "formant",
+        "sha256": "d3d839446f24833eec5209d11c959a6a570a25fe97fb8ce3437d1eb1e28f9bdc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "改正案",
+      "register": "jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "selection": "NGSL 1.2 見出し順位 2603。語義別の順位ではありません。",
+      "pattern": "Would the jury have more time if the amendment passed?　改正案が通ったら審査員団の時間は増えますか。",
+      "exampleRef": "L07-U05.usage.amendment.example"
+    },
+    {
+      "id": "L07-U05.scene.jury",
+      "lemma": "jury",
+      "pos": "名詞",
+      "forms": [
+        "jury"
+      ],
+      "ipa": "/ˈdʒʊri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U05-term-jury",
+        "rightsRef": "formant",
+        "sha256": "1b02793e5e5833282b7288a5bd3bf65fccac8d3ec12ccf826296c67a24b607ae",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "審査員団",
+      "register": "jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "selection": "NGSL 1.2 見出し順位 2605。語義別の順位ではありません。",
+      "pattern": "Would the jury have more time if the amendment passed?　改正案が通ったら審査員団の時間は増えますか。",
+      "exampleRef": "L07-U05.usage.amendment.example"
+    },
+    {
+      "id": "L07-U05.scene.cooperation",
+      "lemma": "cooperation",
+      "pos": "名詞",
+      "forms": [
+        "cooperation"
+      ],
+      "ipa": "/koʊˌɑpəˈreɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L07-U05-term-cooperation",
+        "rightsRef": "formant",
+        "sha256": "c66a22d42e96ba9e8661c8a6094da36f3b6affd57c9b92d1da5df4622c6e4a07",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "協力",
+      "register": "cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "selection": "NGSL 1.2 見出し順位 2606。語義別の順位ではありません。",
+      "pattern": "Could the team have finished the search without the cooperation of civilians?　一般市民の協力なしに捜索を終えられたでしょうか。",
+      "exampleRef": "L07-U05.usage.cooperation.example"
+    },
+    {
+      "id": "L07-U05.scene.civilian",
+      "lemma": "civilian",
+      "pos": "名詞",
+      "forms": [
+        "civilian",
+        "civilians"
+      ],
+      "ipa": "/səˈvɪljən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U05-term-civilian",
+        "rightsRef": "formant",
+        "sha256": "18a5fa8bd3bb29c805d7c6a86532f8dd7e37bc1fe3cebb839c25427324c9af4b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一般市民",
+      "register": "cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "selection": "NGSL 1.2 見出し順位 2607。語義別の順位ではありません。",
+      "pattern": "Could the team have finished the search without the cooperation of civilians?　一般市民の協力なしに捜索を終えられたでしょうか。",
+      "exampleRef": "L07-U05.usage.cooperation.example"
+    },
+    {
+      "id": "L07-U05.scene.racial",
+      "lemma": "racial",
+      "pos": "形容詞",
+      "forms": [
+        "racial"
+      ],
+      "ipa": "/ˈreɪʃəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U05-term-racial",
+        "rightsRef": "formant",
+        "sha256": "c17fb6544b283ea9a3f5aa6f0aebfdedf56e5d8489a4046b69e8cdf75326d352",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "人種に関する",
+      "register": "regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "selection": "NGSL 1.2 見出し順位 2613。語義別の順位ではありません。",
+      "pattern": "Would you use that sample regardless of its racial composition?　人種構成にかかわらずその標本を使いますか。",
+      "exampleRef": "L07-U05.usage.racial.example"
+    },
+    {
+      "id": "L07-U05.scene.composition",
+      "lemma": "composition",
+      "pos": "名詞",
+      "forms": [
+        "composition"
+      ],
+      "ipa": "/ˌkɑmpəˈzɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U05-term-composition",
+        "rightsRef": "formant",
+        "sha256": "746312ca3d9e2ffcec701c8468d6b6cf6c5ff3e5d83dc49ac9fd9d94cf29debc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "構成",
+      "register": "regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "selection": "NGSL 1.2 見出し順位 2608。語義別の順位ではありません。",
+      "pattern": "Would you use that sample regardless of its racial composition?　人種構成にかかわらずその標本を使いますか。",
+      "exampleRef": "L07-U05.usage.racial.example"
+    },
+    {
+      "id": "L07-U05.scene.regardless",
+      "lemma": "regardless",
+      "pos": "副詞",
+      "forms": [
+        "regardless"
+      ],
+      "ipa": "/rɪˈɡɑrdləs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U05-term-regardless",
+        "rightsRef": "formant",
+        "sha256": "68d7c73fb32e9d68f3c4a2b3651aab7eb341b1d684f0355ba64ff2c499122b33",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "かかわらず",
+      "register": "regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "selection": "NGSL 1.2 見出し順位 2610。語義別の順位ではありません。",
+      "pattern": "Would you use that sample regardless of its racial composition?　人種構成にかかわらずその標本を使いますか。",
+      "exampleRef": "L07-U05.usage.racial.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U05.counterfactual",
+      "form": "If ＋ 主語 ＋ had ＋ 過去分詞, 主語 ＋ would have ＋ 過去分詞 ／ would ＋ 原形 ... now",
+      "meaning": "実際と違う過去を仮定し、そのとき起きたはずの結果に would have と過去分詞を使います。同じ仮定で、今ならどうかを述べるときは would と原形を使えます。条件と結果で時点の違う形を混合条件文と呼びます。",
+      "conditions": "前の事実を otherwise が受けたら「その行動を取らなかったら」と言い換えます。結果がいつのことか、yesterday や now に印を付けます。次にどこまでが話し手の見込みか、実際の記録を別にして確かめます。",
+      "contrast": "We paid on time.（期限内に支払った）は事実です。Otherwise, we would have paid a fee.（そうでなければ手数料を払っていたはずだ）は別の選択をした場合の見込みです。",
+      "exampleRef": "L07-U05.worked"
+    },
+    {
+      "id": "L07-U05.usage.bless",
+      "lexicalRefs": [
+        "L07-U05.scene.bless",
+        "L07-U05.scene.bunch"
+      ],
+      "form": "The priest blessed a bunch of flowers.",
+      "meaning": "司祭が花束を祝福しました。",
+      "conditions": "a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "contrast": "Would the priest bless a bunch of grapes at the festival?　祭りでは司祭が一房のブドウを祝福するでしょうか。",
+      "exampleRef": "L07-U05.usage.bless.example"
+    },
+    {
+      "id": "L07-U05.usage.amendment",
+      "lexicalRefs": [
+        "L07-U05.scene.amendment",
+        "L07-U05.scene.jury"
+      ],
+      "form": "The proposed amendment would give the jury an extra day.",
+      "meaning": "その改正案が通れば審査員団にもう一日与えられます。",
+      "conditions": "jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "contrast": "Would the jury have more time if the amendment passed?　改正案が通ったら審査員団の時間は増えますか。",
+      "exampleRef": "L07-U05.usage.amendment.example"
+    },
+    {
+      "id": "L07-U05.usage.cooperation",
+      "lexicalRefs": [
+        "L07-U05.scene.cooperation",
+        "L07-U05.scene.civilian"
+      ],
+      "form": "The search depended on cooperation between soldiers and civilians.",
+      "meaning": "捜索には兵士と一般市民の協力が欠かせませんでした。",
+      "conditions": "cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "contrast": "Could the team have finished the search without the cooperation of civilians?　一般市民の協力なしに捜索を終えられたでしょうか。",
+      "exampleRef": "L07-U05.usage.cooperation.example"
+    },
+    {
+      "id": "L07-U05.usage.racial",
+      "lexicalRefs": [
+        "L07-U05.scene.racial",
+        "L07-U05.scene.composition",
+        "L07-U05.scene.regardless"
+      ],
+      "form": "Use the same questions regardless of the racial composition of the group.",
+      "meaning": "集団の人種構成にかかわらず同じ質問を使ってください。",
+      "conditions": "regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "contrast": "Would you use that sample regardless of its racial composition?　人種構成にかかわらずその標本を使いますか。",
+      "exampleRef": "L07-U05.usage.racial.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U05.sound.counterfactual",
+      "rule": "would have は会話で would've /ˈwʊdəv/ と短くまとまります。have の母音は弱くなっても、後ろに過去分詞が続くかを聞き取ります。",
+      "contrast": "まず would've と続く一語を一息で言い、次に would have に戻してみます。would have time now のように have の後ろが名詞なら「今は時間があるだろう」です。have の音だけで過去の結果に決めません。",
+      "exampleRef": "L07-U05.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U05.worked",
+      "en": "We booked a van in advance. Otherwise, we would've missed the move yesterday and would still be in the old shop now.",
+      "ja": "前もってバンを予約しました。そうしなければ昨日の引っ越しに間に合わず、今も古い店にいるところです。",
+      "analysis": "otherwise はバンを予約しなかった場合を導きます。would've missed に yesterday が対応し、would still be の状態は now と結び付きます。どちらも実際の失敗の報告ではありません。",
+      "audio": {
+        "id": "L07-U05-line-0",
+        "rightsRef": "formant",
+        "sha256": "c4673a0498bf60ad4b54d4588de117690c0abeebe68bb9762fd24241d5a8e179",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.counterfactual"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "booked",
+          "gloss": "予約した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "van",
+          "gloss": "荷物を運ぶ車"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に、〜で、advance と続けて前もって"
+        },
+        {
+          "surface": "advance",
+          "gloss": "in と合わせて前もって"
+        },
+        {
+          "surface": "Otherwise",
+          "senseRef": "L07-U05.focus.otherwise"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "would've",
+          "gloss": "would have の縮約、過去の仮定の結果"
+        },
+        {
+          "surface": "missed",
+          "gloss": "間に合わなかった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "move",
+          "gloss": "引っ越し"
+        },
+        {
+          "surface": "yesterday",
+          "gloss": "昨日"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "would",
+          "gloss": "仮定の結果を示す"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜にいる、進行形を作る"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に、〜で、advance と続けて前もって"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "前の"
+        },
+        {
+          "surface": "shop",
+          "gloss": "店"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.listening.1",
+      "en": "We asked for a second key. Otherwise, I would've waited outside all morning.",
+      "ja": "私たちは合鍵を頼みました。そうしなければ、私は午前中ずっと外で待っていたでしょう。",
+      "analysis": "would've の後に過去分詞 waited が続きます。実際に頼んだことと、待っていたはずだという話を分けます。",
+      "audio": {
+        "id": "L07-U05-line-1",
+        "rightsRef": "formant",
+        "sha256": "7bb6e50adc3919ea8bb8811c42fea7a7272216d50519f079ac9c731b52343a85",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.counterfactual"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "asked",
+          "gloss": "for と合わせて頼んだ"
+        },
+        {
+          "surface": "for",
+          "gloss": "依頼の対象、〜のための"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "second",
+          "gloss": "二つ目の"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "Otherwise",
+          "gloss": "そうでなければ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would've",
+          "gloss": "would have の縮約、過去の仮定の結果"
+        },
+        {
+          "surface": "waited",
+          "gloss": "待った"
+        },
+        {
+          "surface": "outside",
+          "gloss": "外で"
+        },
+        {
+          "surface": "all",
+          "gloss": "〜の間ずっと"
+        },
+        {
+          "surface": "morning",
+          "gloss": "午前"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.listening.2",
+      "en": "I accepted the job in June. Otherwise, I would've moved away that summer. I would be living in another city now.",
+      "ja": "六月にその仕事を引き受けました。そうでなければ、その夏に引っ越し、今は別の都市に住んでいたでしょう。",
+      "analysis": "that summer が would've moved に、now が would be living にかかります。",
+      "audio": {
+        "id": "L07-U05-line-2",
+        "rightsRef": "formant",
+        "sha256": "1d2685454a3fda9dc54392405e8668f4ecfb282cbb51c600f64afd16f52f1a5e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.counterfactual"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "accepted",
+          "gloss": "引き受けた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "job",
+          "gloss": "仕事"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に、〜で、advance と続けて前もって"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        },
+        {
+          "surface": "Otherwise",
+          "gloss": "そうでなければ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would've",
+          "gloss": "would have の縮約、過去の仮定の結果"
+        },
+        {
+          "surface": "moved",
+          "gloss": "引っ越した"
+        },
+        {
+          "surface": "away",
+          "gloss": "離れて、よそへ"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "summer",
+          "gloss": "夏"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would",
+          "gloss": "仮定の結果を示す"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜にいる、進行形を作る"
+        },
+        {
+          "surface": "living",
+          "gloss": "暮らしている"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に、〜で、advance と続けて前もって"
+        },
+        {
+          "surface": "another",
+          "gloss": "別の"
+        },
+        {
+          "surface": "city",
+          "gloss": "都市"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.listening.3",
+      "en": "If we had kept the extra room, we would have space for the piano now. We gave it up last year.",
+      "ja": "余分な部屋を確保し続けていれば、今ピアノを置く場所があるのですが。去年、その部屋を手放しました。",
+      "analysis": "space は名詞です。would have space は何かを持っている状態なので、過去の結果を表す would have と過去分詞の組ではありません。",
+      "audio": {
+        "id": "L07-U05-line-3",
+        "rightsRef": "formant",
+        "sha256": "716c3846f57318291f31aef88e1022a4b3fe40168725aca6d6354d102bcff96d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.counterfactual"
+      ],
+      "tokens": [
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去を仮定する完了形を作る"
+        },
+        {
+          "surface": "kept",
+          "gloss": "持ち続けた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "extra",
+          "gloss": "余分な、追加の"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "would",
+          "gloss": "仮定の結果を示す"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ、〜がある"
+        },
+        {
+          "surface": "space",
+          "gloss": "空間、場所"
+        },
+        {
+          "surface": "for",
+          "gloss": "依頼の対象、〜のための"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "piano",
+          "gloss": "ピアノ"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "gave",
+          "gloss": "up と合わせて手放した"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "up",
+          "gloss": "gave と合わせて手放した"
+        },
+        {
+          "surface": "last",
+          "gloss": "昨〜、前の"
+        },
+        {
+          "surface": "year",
+          "gloss": "年"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.listening.4",
+      "en": "The team ordered extra paint. Otherwise, we would've stopped work on Friday. We would still be painting today. In fact, we finished on Saturday.",
+      "ja": "班は塗料を追加注文しました。そうしなければ金曜に作業を中断し、今日もまだ塗っているところです。実際は土曜に仕上がりました。",
+      "analysis": "otherwise で始まる見込みが次の文にも続き、In fact で実際の結果に戻ります。",
+      "audio": {
+        "id": "L07-U05-line-4",
+        "rightsRef": "formant",
+        "sha256": "6d6853d404826133e4883f5838e2d79cd6113f941382694798bacbdff4ae1e30",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.counterfactual"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "ordered",
+          "gloss": "注文した"
+        },
+        {
+          "surface": "extra",
+          "gloss": "余分な、追加の"
+        },
+        {
+          "surface": "paint",
+          "gloss": "塗料"
+        },
+        {
+          "surface": "Otherwise",
+          "gloss": "そうでなければ"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "would've",
+          "gloss": "would have の縮約、過去の仮定の結果"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "中断した"
+        },
+        {
+          "surface": "work",
+          "gloss": "作業"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜日"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "would",
+          "gloss": "仮定の結果を示す"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜にいる、進行形を作る"
+        },
+        {
+          "surface": "painting",
+          "gloss": "塗っている"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "In",
+          "gloss": "〜に、〜で、advance と続けて前もって"
+        },
+        {
+          "surface": "fact",
+          "gloss": "in と合わせて実際には"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "finished",
+          "gloss": "終えた"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜曜日に"
+        },
+        {
+          "surface": "Saturday",
+          "gloss": "土曜日"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.usage.bless.example",
+      "en": "The priest blessed a bunch of flowers.",
+      "ja": "司祭が花束を祝福しました。",
+      "analysis": "a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "audio": {
+        "id": "L07-U05-line-5",
+        "rightsRef": "formant",
+        "sha256": "a4f3caa5ea2b979ba1a6f795fd00fcb9afdb1a0808cafcbba07a5f828bfc963e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.usage.bless"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "priest",
+          "gloss": "司祭"
+        },
+        {
+          "surface": "blessed",
+          "senseRef": "L07-U05.scene.bless"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "bunch",
+          "senseRef": "L07-U05.scene.bunch"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "flowers",
+          "gloss": "花"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.usage.amendment.example",
+      "en": "The proposed amendment would give the jury an extra day.",
+      "ja": "その改正案が通れば審査員団にもう一日与えられます。",
+      "analysis": "jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "audio": {
+        "id": "L07-U05-line-6",
+        "rightsRef": "formant",
+        "sha256": "fec890eb494d0cafd629bf4524332f672cc478bdc22f1f1a05e78dea25a6583c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.usage.amendment"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "proposed",
+          "gloss": "提案された"
+        },
+        {
+          "surface": "amendment",
+          "senseRef": "L07-U05.scene.amendment"
+        },
+        {
+          "surface": "would",
+          "gloss": "〜することになる"
+        },
+        {
+          "surface": "give",
+          "gloss": "与える"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "jury",
+          "senseRef": "L07-U05.scene.jury"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "extra",
+          "gloss": "追加の"
+        },
+        {
+          "surface": "day",
+          "gloss": "一日"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.usage.cooperation.example",
+      "en": "The search depended on cooperation between soldiers and civilians.",
+      "ja": "捜索には兵士と一般市民の協力が欠かせませんでした。",
+      "analysis": "cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "audio": {
+        "id": "L07-U05-line-7",
+        "rightsRef": "formant",
+        "sha256": "e339089a7450735dbc924724161d2ac3f9574c69718a5142b4c6831879b3416f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.usage.cooperation"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "search",
+          "gloss": "捜索"
+        },
+        {
+          "surface": "depended",
+          "gloss": "on と合わせて〜にかかっていた"
+        },
+        {
+          "surface": "on",
+          "gloss": "依存する先を示す"
+        },
+        {
+          "surface": "cooperation",
+          "senseRef": "L07-U05.scene.cooperation"
+        },
+        {
+          "surface": "between",
+          "gloss": "〜の間の"
+        },
+        {
+          "surface": "soldiers",
+          "gloss": "兵士"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "civilians",
+          "senseRef": "L07-U05.scene.civilian"
+        }
+      ]
+    },
+    {
+      "id": "L07-U05.usage.racial.example",
+      "en": "Use the same questions regardless of the racial composition of the group.",
+      "ja": "集団の人種構成にかかわらず同じ質問を使ってください。",
+      "analysis": "regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "audio": {
+        "id": "L07-U05-line-8",
+        "rightsRef": "formant",
+        "sha256": "569d0f14f1a3eb073af9c2b7122f35567790f51ed1384a4d7a10658c899436ab",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U05.usage.racial"
+      ],
+      "tokens": [
+        {
+          "surface": "Use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "questions",
+          "gloss": "質問"
+        },
+        {
+          "surface": "regardless",
+          "senseRef": "L07-U05.scene.regardless"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "racial",
+          "senseRef": "L07-U05.scene.racial"
+        },
+        {
+          "surface": "composition",
+          "senseRef": "L07-U05.scene.composition"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "group",
+          "gloss": "集団"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We chose the shorter route. Otherwise, we would've arrived after dark. 実際に暗くなってから着いたと読めますか。",
+      "answer": "いいえ。暗くなってから着くというのは、短い道を選ばなかった場合の見込みです。",
+      "reason": "otherwise から先が別の選択の話です。実際の到着時刻は示されていません。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「条件文・仮定・反実仮想」の手掛かりを探します。",
+      "answer": "If ＋ 主語 ＋ had ＋ 過去分詞, 主語 ＋ would have ＋ 過去分詞 ／ would ＋ 原形 ... now",
+      "reason": "助言に従わない場合の結果や、過去の行動を取らなかった場合の成り行きを示せます。直前のどの部分を「そう」と受けるのかを確かめます。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading",
+        "L07-U05-goal-listening",
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.scene.bless",
+        "L07-U05.scene.bunch",
+        "L07-U05.scene.amendment",
+        "L07-U05.scene.jury",
+        "L07-U05.scene.cooperation",
+        "L07-U05.scene.civilian",
+        "L07-U05.scene.racial",
+        "L07-U05.scene.composition",
+        "L07-U05.scene.regardless",
+        "L07-U05.counterfactual",
+        "L07-U05.usage.bless",
+        "L07-U05.usage.amendment",
+        "L07-U05.usage.cooperation",
+        "L07-U05.usage.racial",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。前もってバンを予約しました。そうしなければ昨日の引っ越しに間に合わず、今も古い店にいるところです。",
+      "answer": "We booked a van in advance. Otherwise, we would've missed the move yesterday and would still be in the old shop now.",
+      "reason": "otherwise はバンを予約しなかった場合を導きます。would've missed に yesterday が対応し、would still be の状態は now と結び付きます。どちらも実際の失敗の報告ではありません。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading",
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-completion",
+      "stage": "completion",
+      "prompt": "昨夜鍵を渡していなければ、今も入れないところだと言います。If I hadn't given her the key last night, she ___ still be outside now. 空所は would と would have のどちらですか。",
+      "answer": "would",
+      "reason": "結果は今の状態で be は原形です。過去の状態なら would have been のように過去分詞を使えます。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading",
+        "L07-U05-goal-writing"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "縮まった二語を戻し、仮定した結果を英文で復唱してください。",
+      "answer": "Otherwise, I would have waited outside all morning.",
+      "reason": "would've の後に過去分詞 waited が続きます。実際に頼んだことと、待っていたはずだという話を分けます。　音声を確認　We asked for a second key. Otherwise, I would've waited outside all morning.　私たちは合鍵を頼みました。そうしなければ、私は午前中ずっと外で待っていたでしょう。",
+      "objectiveRefs": [
+        "L07-U05-goal-listening",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ],
+      "sentenceRef": "L07-U05.listening.1"
+    },
+    {
+      "id": "L07-U05.usage.bless.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。司祭が花束を祝福しました。",
+      "answer": "The priest blessed a bunch of flowers.",
+      "reason": "a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.bless",
+        "L07-U05.scene.bless",
+        "L07-U05.scene.bunch"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.amendment.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その改正案が通れば審査員団にもう一日与えられます。",
+      "answer": "The proposed amendment would give the jury an extra day.",
+      "reason": "jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.amendment",
+        "L07-U05.scene.amendment",
+        "L07-U05.scene.jury"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.cooperation.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。捜索には兵士と一般市民の協力が欠かせませんでした。",
+      "answer": "The search depended on cooperation between soldiers and civilians.",
+      "reason": "cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.cooperation",
+        "L07-U05.scene.cooperation",
+        "L07-U05.scene.civilian"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.racial.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。集団の人種構成にかかわらず同じ質問を使ってください。",
+      "answer": "Use the same questions regardless of the racial composition of the group.",
+      "reason": "regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.racial",
+        "L07-U05.scene.racial",
+        "L07-U05.scene.composition",
+        "L07-U05.scene.regardless"
+      ]
+    },
+    {
+      "id": "L07-U05-processing",
+      "stage": "processing",
+      "prompt": "We bought an extra freezer in April. In June we had enough space to store all the fruit. The manager says, “Otherwise, we would have sold half the fruit that week, and the shelves would be empty now.”\n\nThe team also had an offer to rent storage space from a farm. Nobody checked whether it was still available in June. 購入を見送った場合の店長の予測を二時点に分けます。売った量を実績として報告できるか、店長の見込みを変え得る未確認事項は何かも答えてください。",
+      "answer": "六月のその週に果物の半分を売り、今は棚が空になっていただろうと予測しています。半分は仮定上の量です。六月に農場の保管場所を借りられたかは未確認です。",
+      "reason": "otherwise は冷凍庫を買って保管場所を確保した流れを受けます。would have sold と would be で時点が変わり、後段は購入しなくても保管場所があった可能性を残します。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-audio-task-1",
+      "stage": "listening",
+      "prompt": "実際の選択、その夏に起きていたこと、今の暮らしについての予想を順に答えます。",
+      "answer": "仕事を引き受けました。断っていたら、その夏に引っ越し、今は別の都市に住んでいただろうと話しています。",
+      "reason": "that summer が would've moved に、now が would be living にかかります。　音声を確認　I accepted the job in June. Otherwise, I would've moved away that summer. I would be living in another city now.　六月にその仕事を引き受けました。そうでなければ、その夏に引っ越し、今は別の都市に住んでいたでしょう。",
+      "objectiveRefs": [
+        "L07-U05-goal-listening"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ],
+      "sentenceRef": "L07-U05.listening.2"
+    },
+    {
+      "id": "L07-U05-writing",
+      "stage": "writing",
+      "prompt": "去年、空き教室を残したので冬に練習を続けられ、今も公演の準備ができます。この事実を書き、教室を残さなかった場合に予想する冬の結果と今の状態を英語で添えてください。",
+      "answer": "We kept a spare room last year, so we could practice in winter and can prepare for the show now. Otherwise, we would have stopped practicing in winter and would have no place to prepare now.",
+      "reason": "冬の動作に stopped、今の状態に have no place を使います。別の場所はないと見込む一例です。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-speaking",
+      "stage": "speaking",
+      "prompt": "農園の係として、先週植物を屋内へ移したと報告します。外に置いたままなら先週と今どうだったか英語で話し、「寒さで全部枯れたはずですか」と問われたらそこまでは分からないと答えます。",
+      "answer": "We moved the plants inside last week. Otherwise, the cold would've damaged them, and they would be weaker now. I don't know if we would have lost them all.",
+      "reason": "damaged と weaker で当時の変化と今の状態を分けます。全部という強い主張には留保します。",
+      "objectiveRefs": [
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。前もってバンを予約しました。そうしなければ昨日の引っ越しに間に合わず、今も古い店にいるところです。",
+      "answer": "We booked a van in advance. Otherwise, we would've missed the move yesterday and would still be in the old shop now.",
+      "reason": "would have は会話で would've /ˈwʊdəv/ と短くまとまります。have の母音は弱くなっても、後ろに過去分詞が続くかを聞き取ります。",
+      "objectiveRefs": [
+        "L07-U05-goal-listening",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ],
+      "sentenceRef": "L07-U05.worked"
+    },
+    {
+      "id": "L07-U05-audio-task-2",
+      "stage": "revisit",
+      "prompt": "実際にしたことと、have の直後の語から分かる今の仮定を区別してください。",
+      "answer": "昨年部屋を手放しました。確保し続けていれば、今はピアノを置く場所があるという仮定です。",
+      "reason": "space は名詞です。would have space は何かを持っている状態なので、過去の結果を表す would have と過去分詞の組ではありません。　音声を確認　If we had kept the extra room, we would have space for the piano now. We gave it up last year.　余分な部屋を確保し続けていれば、今ピアノを置く場所があるのですが。去年、その部屋を手放しました。",
+      "objectiveRefs": [
+        "L07-U05-goal-listening",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ],
+      "sentenceRef": "L07-U05.listening.3"
+    },
+    {
+      "id": "L07-U05.usage.bless.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。祭りでは司祭が一房のブドウを祝福するでしょうか。",
+      "answer": "Would the priest bless a bunch of grapes at the festival?",
+      "reason": "最初の用例と比べましょう。The priest blessed a bunch of flowers.　a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing"
+      ],
+      "targets": [
+        "L07-U05.usage.bless",
+        "L07-U05.scene.bless",
+        "L07-U05.scene.bunch"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.amendment.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。改正案が通ったら審査員団の時間は増えますか。",
+      "answer": "Would the jury have more time if the amendment passed?",
+      "reason": "最初の用例と比べましょう。The proposed amendment would give the jury an extra day.　jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing"
+      ],
+      "targets": [
+        "L07-U05.usage.amendment",
+        "L07-U05.scene.amendment",
+        "L07-U05.scene.jury"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.cooperation.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。一般市民の協力なしに捜索を終えられたでしょうか。",
+      "answer": "Could the team have finished the search without the cooperation of civilians?",
+      "reason": "最初の用例と比べましょう。The search depended on cooperation between soldiers and civilians.　cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing"
+      ],
+      "targets": [
+        "L07-U05.usage.cooperation",
+        "L07-U05.scene.cooperation",
+        "L07-U05.scene.civilian"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.racial.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。人種構成にかかわらずその標本を使いますか。",
+      "answer": "Would you use that sample regardless of its racial composition?",
+      "reason": "最初の用例と比べましょう。Use the same questions regardless of the racial composition of the group.　regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "objectiveRefs": [
+        "L07-U05-goal-writing"
+      ],
+      "targets": [
+        "L07-U05.usage.racial",
+        "L07-U05.scene.racial",
+        "L07-U05.scene.composition",
+        "L07-U05.scene.regardless"
+      ]
+    },
+    {
+      "id": "L07-U05-audio-task-3",
+      "stage": "transfer",
+      "prompt": "英語で実際の作業の経緯をメモし、追加注文しなかった場合の二つの結果を口頭で説明してください。",
+      "answer": "The team ordered extra paint and finished on Saturday. Without it, they would have stopped on Friday and would still be painting today.",
+      "reason": "otherwise で始まる見込みが次の文にも続き、In fact で実際の結果に戻ります。　音声を確認　The team ordered extra paint. Otherwise, we would've stopped work on Friday. We would still be painting today. In fact, we finished on Saturday.　班は塗料を追加注文しました。そうしなければ金曜に作業を中断し、今日もまだ塗っているところです。実際は土曜に仕上がりました。",
+      "objectiveRefs": [
+        "L07-U05-goal-listening",
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ],
+      "sentenceRef": "L07-U05.listening.4"
+    },
+    {
+      "id": "L07-U05-transfer",
+      "stage": "transfer",
+      "prompt": "町の映画祭の記録です。We chose the outdoor screen. Otherwise, we would have turned people away on opening night. We would still be dealing with complaints. The cinema across town offered extra seats, but the offer came after the festival. 実際の選択と別案なら生じた二時点の結果を英語で書きます。もう一つの映画館を使えたはずだと言われたら、時期を示して返答してください。",
+      "answer": "We chose the outdoor screen. Without it, we would have turned people away on opening night and would still be dealing with complaints. The other cinema offered seats too late to help.",
+      "reason": "別の映画館からの申し出が遅かったことを記録で確かめます。それだけで苦情が必ず来たと証明したことにはなりません。",
+      "objectiveRefs": [
+        "L07-U05-goal-reading",
+        "L07-U05-goal-writing",
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.focus.otherwise",
+        "L07-U05.counterfactual",
+        "L07-U05.sound.counterfactual"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.bless.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。司祭が一束ずつ祝福するなら式にはどれくらいかかるでしょうか。",
+      "answer": "If the priest blessed each bunch separately, how long would the ceremony take?",
+      "reason": "最初の用例と比べましょう。The priest blessed a bunch of flowers.　a bunch of の後に個々の花や実を複数で置きます。束の数を数えるときは bunch のほうに注目します。",
+      "objectiveRefs": [
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.bless",
+        "L07-U05.scene.bless",
+        "L07-U05.scene.bunch"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.amendment.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。改正案によって映画の審査員団の選び方がどう変わるか説明しましょう。",
+      "answer": "Explain how the amendment would change the way we select the film jury.",
+      "reason": "最初の用例と比べましょう。The proposed amendment would give the jury an extra day.　jury はこの場面では作品を審査する集団。would は提案が通った場合の帰結で、実施の確定は読み取れません。",
+      "objectiveRefs": [
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.amendment",
+        "L07-U05.scene.amendment",
+        "L07-U05.scene.jury"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.cooperation.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。協力が進んだら一般市民はどんな作業を引き受けられますか。",
+      "answer": "If cooperation improved, which tasks could civilians take on?",
+      "reason": "最初の用例と比べましょう。The search depended on cooperation between soldiers and civilians.　cooperation between で協力する双方を示します。civilians はここでは兵士と区別して使っています。",
+      "objectiveRefs": [
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.cooperation",
+        "L07-U05.scene.cooperation",
+        "L07-U05.scene.civilian"
+      ]
+    },
+    {
+      "id": "L07-U05.usage.racial.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。筆者は人種構成にかかわらず一つの規則を当てはめています。集団間で結果はどう変わり得ますか。",
+      "answer": "The author applies one rule regardless of racial composition. How might the results vary across groups?",
+      "reason": "最初の用例と比べましょう。Use the same questions regardless of the racial composition of the group.　regardless of の後に、判断の際に変えても決定には影響しない条件を置きます。各集団で結果が同じだとは述べていません。",
+      "objectiveRefs": [
+        "L07-U05-goal-speaking"
+      ],
+      "targets": [
+        "L07-U05.usage.racial",
+        "L07-U05.scene.racial",
+        "L07-U05.scene.composition",
+        "L07-U05.scene.regardless"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U05.column.1",
+      "title": "条件を増やすと、予想はもっと確かになるか",
+      "category": "条件文の意味論",
+      "depth": "phenomenon",
+      "summaryQuestion": "一度は納得できた反実の説明に条件を付け足すと、同じ結論がいっそう確かになるのか。",
+      "requiredUnitRefs": [
+        "L07-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U05-goal-reading",
+        "L07-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "一度は納得できた反実の説明に条件を付け足すと、同じ結論がいっそう確かになるのか。",
+          "answerRefs": [
+            "L07-U05.column.1.p2",
+            "L07-U05.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U05.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U05.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U05.column.1.p1",
+          "type": "connection",
+          "body": "取りに行った荷物を店で受け取れずに帰りました。受付が五時に閉まるのに、着いたのは五時十分だったからです。If I had arrived earlier, I would have collected the parcel.（もっと早く着いていたら荷物を受け取れていたのに）と話しました。ここで earlier は四時五十分としておきます。話し手は紙の引換券を持っていて、荷物も用意できていました。ここまでなら、どんな結論を予想しますか。"
+        },
+        {
+          "id": "L07-U05.column.1.p2",
+          "type": "mechanism",
+          "body": "実際の状況から、到着時刻だけを動かして考えました。今度は If I had arrived earlier but left my ticket at home（早く着いていたが紙の引換券を家に置いてきていたら）とします。この店では券の提示が必要で、この時点では代わりの手段を想定しません。最初の条件に合う人だけを残し、その中でさらに条件を増やしたはずなのに、予想は「受け取れない」に替わります。先ほど時刻だけを動かしたとき、引換券は持ったままと考えていたからです。"
+        },
+        {
+          "id": "L07-U05.column.1.p3",
+          "type": "evidence",
+          "body": "スタンフォード哲学百科事典の反実条件文の項目では、条件を繰り返し足すと判断が反転していく例を、ソーベル系列という名前で紹介しています。仮定に条件を加えても元の結論が保たれる、という推論に対する難問です。先ほどの店でも続けてみます。紙の引換券を忘れても、同じ券の電子版を見せればよい制度でした。四時五十分に着き、紙は家に置き、電子版を見せたとします。受け取りの見込みはまた戻ります。"
+        },
+        {
+          "id": "L07-U05.column.1.p4",
+          "type": "alternative",
+          "body": "「条件が具体的になれば、結論はいつでも不安定になる」ということでしょうか。店の規則を明記し直します。閉店前で荷物があり、紙か電子版の券を提示した人には必ず渡すとします。ここまで満たす人について、さらに「青い服を着た」と言ってみます。服の色で受付を変えない限り、結論は変わりません。どんな条件でも付け足せば逆転する、という説明も合いません。"
+        },
+        {
+          "id": "L07-U05.column.1.p5",
+          "type": "limitations",
+          "body": "最初の見込みには「ほかは同じなら」という背景がありました。その背景を変える条件を後から足せば、同じ結論をそのまま引き継げるとは限りません。この現象をどう説明するかについては、原典でも理論の違いを残しています。本編の otherwise に戻り、過去の選択を一つ変えるとき、変わらないと見込んだ前提を一つ言ってみてください。そこが相手にとっても同じかを尋ねられます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U05.column.1.c1",
+          "statement": "反実条件文では、条件を次々に付け加えることで判断が反転するように見える系列が論じられている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bCounter",
+              "locator": "Counterfactuals §3.2 Sobel Sequences と §3.3 Counterfactual Fallacies の Antecedent Strengthening",
+              "relation": "時刻と紙の券を組み合わせた場面と、条件を増やしても予想が保たれる規則を対照した。"
+            }
+          ],
+          "limitations": "この振る舞いを意味の仕組みと文脈のどちらに求めるかまで、作例から決めることはできない。",
+          "blockRef": "L07-U05.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bCounter"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U05.column.2",
+      "title": "We'd cut だけで聞き取りを終えられるか",
+      "category": "英語の縮約と時制",
+      "depth": "phenomenon",
+      "summaryQuestion": "短い 'd を had と would に戻すとき、すぐ後ろの動詞の形だけで足りるか。",
+      "requiredUnitRefs": [
+        "L07-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U05-goal-reading",
+        "L07-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "短い 'd を had と would に戻すとき、すぐ後ろの動詞の形だけで足りるか。",
+          "answerRefs": [
+            "L07-U05.column.2.p2",
+            "L07-U05.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U05.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U05.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U05.column.2.p1",
+          "type": "connection",
+          "body": "本編の would've は would have を短くした形でした。今度は、主語のすぐ後ろが短くなった文を扱います。If we'd taken the job, we'd live here now.（あの仕事を引き受けていたら、今ここに住んでいるだろうに）。二つの we'd を両方とも we would に戻してみましょう。次に、両方とも we had に戻します。どこで、この章の条件文の形から外れますか。"
+        },
+        {
+          "id": "L07-U05.column.2.p2",
+          "type": "mechanism",
+          "body": "taken は take の過去分詞で、would の直後に置く原形ではありません。live は「住む」の原形で、過去分詞なら lived です。最初は we had taken、次は we would live とすると、過去の選択の仮定と現在の状態についての見込みに合います。この方法なら、短い音そのものに違いを探すより、その後の語を待つ方がよさそうです。"
+        },
+        {
+          "id": "L07-U05.column.2.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの文法資料は、代名詞に付く 'd に had と would の両方を挙げています。ブリティッシュ・カウンシルの解説では、過去の仮定を表す節には過去完了を、そこから生じたと考える現在の状態には would と原形を使う型を示しています。ここで厄介なのは、過去分詞と原形が同じ形の動詞です。cut（切る、削る）を使って、次の語を聞く方法を試してみましょう。"
+        },
+        {
+          "id": "L07-U05.column.2.p4",
+          "type": "alternative",
+          "body": "We'd cut the price.（価格を下げていた／下げるだろう）だけでは二通り残ります。If we'd cut the price last week, we'd have sold more.（先週値下げしていたら、もっと売れていただろう）なら最初は had です。We'd cut the price now if we had ordered more last month.（先月もっと仕入れていたら、今値下げするところだ）なら最初は would です。最初に聞こえる we'd cut は同じでも、前後の時と、仮定を述べる側か結果を述べる側かが違います。"
+        },
+        {
+          "id": "L07-U05.column.2.p5",
+          "type": "limitations",
+          "body": "この二つの文では、直後の動詞だけでは決められず、条件の節と時点を照合すると候補を絞れました。これは本編の条件文の型の中で行った検査です。どこにも条件が書かれていない発言や、別の構文で使う 'd にまで、初めなら had、二回目なら would という順番を当てはめることはできません。聞き取りに迷ったら、時を表す語まで含めて一度長い形で返してみましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U05.column.2.c1",
+          "statement": "代名詞に付く縮約形 'd は had にも would にも対応する。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bContractions",
+              "locator": "Contractions with I, you, he, she, it, we, and they の表",
+              "relation": "直後の動詞の形だけで判断しにくい環境を、原形と過去分詞が同じ動詞で作った。"
+            }
+          ],
+          "limitations": "どちらの読みがよく使われるか、発音に区別がないかを調べた資料ではない。",
+          "blockRef": "L07-U05.column.2.p3"
+        },
+        {
+          "id": "L07-U05.column.2.c2",
+          "statement": "過去の想定に過去完了を用い、想定した過去の結果には would have と過去分詞、現在の結果には would と原形を組み合わせる型がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bMixed",
+              "locator": "Third conditional および Mixed conditionals の Past/Present",
+              "relation": "動詞の時間の対応と条件・結果の分担から縮約を戻した。"
+            }
+          ],
+          "limitations": "条件文のすべてを二つの型に限定してはいない。",
+          "blockRef": "L07-U05.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bContractions",
+        "bMixed"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

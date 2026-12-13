@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L07-U06.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U06.column.2",
+  "contentHash": "f853ad6b1c3862e9813d8ccfb9d89ac8b2ed6099cc0bd8ae700b7951ae350e6f",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucCleftStudy",
+      "locator": "Bourgoin ら §6 Conclusion、LLC–1 の資料選定と分析結果",
+      "check": "分裂文の統語的に取り出した名詞句が常に最も目立つという仮説を支持せず、両部分が既出情報の組合せも報告。二つの山を二箇所の訂正と常に同一視しない根拠になる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "駅の転移で台本と模範応答の順序が逆だが、説明はどちらのことか曖昧だった。",
+      "resolution": "返答では駅全体から伝えると明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "雑誌の the extra cost では研修費だけを指す読みが残った。",
+      "resolution": "all the extra costs となり、開場延長の未決定の費用との食い違いを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "new instrument maker に対し新人と訳して経験まで限定した。",
+      "resolution": "新しく加わった人という訳に直した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "誰が誰に電話したかという二つの候補と直前の問いを動かし、分裂文の焦点以外にも音の目立ちがある条件を分析。既出二項の組合せという別解をコーパスの結論で支え、自作の電話の効果は測っていないと区別した。"
+}
