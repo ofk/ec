@@ -314,8 +314,9 @@ if (exam) {
       find("score").textContent = describe(pending) + "　保存しました。";
       const rule = catalog.rules.find((r) => r.exam === exam)!;
       const back = document.createElement("a");
-      back.href = "/units/" + rule.unit + "/";
-      back.textContent = mastered(state, rule) ? "章に戻る・コラムを読む" : "章を復習する";
+      const passed = mastered(state, rule);
+      back.href = "/units/" + rule.unit + "/" + (passed ? "#review" : "");
+      back.textContent = passed ? "章に戻る・コラムを読む" : "章を復習する";
       find("score").append(" ", back);
       find("save").hidden = true;
       pending = undefined;

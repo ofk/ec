@@ -21,6 +21,14 @@ async function submit(page: Page, data: unknown, save = true) {
   await page.click("#calc");
   if (save) await page.click("#save");
 }
+async function followColumnLink(page: Page) {
+  await page.getByRole("link", { name: "章に戻る・コラムを読む" }).click();
+  await expect(page).toHaveURL(unit + "#review");
+  const heading = page.getByRole("heading", { name: "振り返り", exact: true });
+  await expect(heading).toBeInViewport({ ratio: 1 });
+  await expect(heading).toBeFocused();
+  await expect(page.locator("#columns")).toBeInViewport();
+}
 const snapshot = (page: Page) => page.evaluate((k) => localStorage.getItem(k), key);
 for (const width of [320, 390, 1280]) {
   test("static routes, text zoom and no external dependencies " + width, async ({ page }) => {
@@ -76,6 +84,7 @@ test("qualification, no column state, reload, history and restore", async ({ pag
   await submit(page, data, false);
   await expect(page.locator("#save")).toBeHidden();
   await submit(page, await result(page));
+  await followColumnLink(page);
   await page.goto(column);
   const details = page.locator("#retrieve-after-success details");
   const other = page.locator("#names-in-dialogue details");
@@ -168,7 +177,7 @@ test("written mode offers a text-only pass without crediting voice or starting r
   await page.click("#save");
   await expect(page.locator("[data-status]")).toHaveText("章合格（音声なし）");
   await expect(page.locator("#skip")).toBeHidden();
-  await page.getByText("章に戻る・コラムを読む").click();
+  await followColumnLink(page);
   await expect(page.locator("[data-required] details")).toHaveCount(2);
   await expect(page.locator("[data-required] details[open]")).toHaveCount(0);
   await page.goto("/progress/");
@@ -207,6 +216,7 @@ test("mode changes clear unsaved results and reject responses from a different e
   await submit(page, below);
   await expect(page.locator("#score")).toContainText("39 / 50");
   await expect(page.locator("[data-status]")).toHaveText("未合格");
+  await expect(page.getByRole("link", { name: "章を復習する" })).toHaveAttribute("href", unit);
   await page.goto(column);
   await expect(page.locator("[data-required] details")).toHaveCount(0);
 });
