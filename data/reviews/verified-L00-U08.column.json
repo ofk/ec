@@ -1,0 +1,34 @@
+{
+  "id": "verified-L00-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U08.column",
+  "contentHash": "a2da00b0d61e4f85ca19dae76a45783537509b6e7701abf0c863d69b996fdd1d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "pluralGuide",
+      "locator": "Morphology §1.3.1, p.35。規則複数の有声・無声と歯擦音の二つの説明段落の抽出行をLF結合した指紋。",
+      "check": "p.35の有声・無声による条件と歯擦音に対する別扱いを照合。bag と rock の対照や bus の例が教材の手順に対応する。"
+    },
+    {
+      "sourceRef": "lexicalProductivity",
+      "locator": "§7.4 冒頭の規則性と新語の複数形を扱う二段落を改行結合した指紋。",
+      "check": "§7.4の二段落で歯擦音後に母音を伴う語尾と架空の飲料名への適用を確認。説明のために作られた例であり、心内処理の方式を識別した実験ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "架空の品名を初めて数える例で、末尾音の有声性と歯擦音の扱いを分けて考えられる。似た既知語を手本にする別説明も残し、実験案を結果とせず、歴史や不規則形への一般化を避けるため95点を維持する。 本文・配点等の継承元は scope-L00-U08.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。books と bags の語尾を対照し、buses の歯擦音を別に考える手順は数量を増やしても同じ。今回の書誌は個数を使う背景に関わる。発音の二資料は旧照合を継承し、新語への予測を実測値扱いせず類似語による説明も残す本文に95点を維持する。 旧審査 contexts-L00-U08.column の判断と指摘を継承。新しい pens・pencils の /z/ を、books と bags の有声性の違いから予測できる。bus の歯擦音を先に扱う必要と、新語への予測で類似語説を除けない限界も明確。比較は実験案で、結果を報告するものではない。旧 hear 版と本文・前提が同一のため、変更のない資料の照合と配点を継承した。"
+}

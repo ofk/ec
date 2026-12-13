@@ -132,6 +132,29 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/footChildren.json":
+    "3191e686f6ddaeb576c1114969db61dd6a4b43b91d96e5d1518e4159ffc71290",
+  "data/sources/footCognate.json":
+    "b7ea16d5d031a2e5cbf5483700ee828517f7bf94580527411847e6832edb2dc3",
+  "data/sources/footForms.json": "5812424bb29a712cb8360433e655a1ba123818b2bc8096520c61e4defef98ca8",
+  "data/sources/footOrder.json": "23a84641df78e52a9d6672c878c3f385915d694ecadb9d9b955a4ba8e94939e8",
+  "data/sources/footPersistence.json":
+    "a913c6a8901f27ab0e995cf7c32d0c7e93ada64ecb4a9381a3e1897a195a9fdf",
+  "data/sources/footVowel.json": "806a18fda28c916ddd24f9bbbbef57abebb933a9c521ba28ea7443e9fb926819",
+  "data/sources/lexicalProductivity.json":
+    "9449c4a7cbfcb0d9be6b07ba0d591a346562ee837f289c6208e6532f1c8941a1",
+  "data/sources/meBooks.json": "8a7636d45bf7d7d6cae3bc63a721a1a8a2f3b0a69894337b0d8fdc446c5a8c65",
+  "data/sources/meNasal.json": "ee523f8a4e0238c06d7cdf0ef9f63a96c4ae98ff11208fc8d16dea8eeafd57d7",
+  "data/sources/meNorse.json": "89a4911b02041948376e48608ed3840eeab827877fcb9b4c43f676c4d04ec68b",
+  "data/sources/mePlural.json": "44ca99c0734c1a77ea709f55fb17a29fe8bae100eda4331124cb1faf28caacb3",
+  "data/sources/oeMasculine.json":
+    "4440cb96df47d7cd3ac420e84dea0c55823b9a156b08c41793eaaa03e36cb705",
+  "data/sources/oeNeuter.json": "d4a79d6480f518cd12202525ba7a97cd8c4bafe5e11e380b25b1e1b487478398",
+  "data/sources/oeNorthern.json":
+    "caaf0a11a6a268543914ce05dbd38b63af05a0ee582912b2098b5697223dfc35",
+  "data/sources/oeSchwa.json": "de48dede53a74143120f4994857cca44f49f61de62f6d8a1b377ecb00ae4f4e3",
+  "data/sources/pluralGuide.json":
+    "3ebcc2e69929cfe41117bef45fd6929bfafbcc2a394201cd137b21a64eda7d96",
   "data/sources/connectedSpeech.json":
     "b65d41315c9d6fa270abd6e346271ec3503f30a07f632f06e23415566f274b42",
   "data/sources/getEntry.json": "a980a4ebf9378d6d017bf66a268629682613dfb76af682082205e23d72aa3a01",

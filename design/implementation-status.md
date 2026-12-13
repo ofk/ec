@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## 複数形の発音と歴史の原資料（2026-12-13）
+
+音声学等の更新は `d7cd314`。L00-U08の16資料について、古英語の語形変化表・史料の用例・比較研究・現代の規則・子どもの産出研究等の該当箇所と指紋を2回独立に照合。PDFは取得方法により行番号や文字化けが異なるため、検索結果の対象頁から再現した。歴史コラムの19主張では年代順と資料数、観察と推定、接触・頻度の寄与の不確実性を照合。章と2コラムを再審査し、コラムは95・98点。書誌は86/86（ファイル13、Web抽出箇所73）。利用した部分の検証であり、全文精読・第三者素材の利用許諾を意味しない。 `mise run gate` は53件合格（`generated/ref08Gate.log`）。
+
 ## 発音・品詞・送受信を扱う8章の照合（2026-12-13）
 
 L02の書誌は `47ad410`。これまで再現に課題のあった[音声学の資料](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/)はPDFのWeb抽出行1653・1667・1870・3163・3260、母音の音響研究は67〜69・124〜126で一致。行番号を除きtrim、NFC、LF結合。品詞の資料は[同一記事の確認できたURL](https://dictionary.cambridge.org/uk/grammar/british-grammar/phrase)を採用。[send](https://dictionary.cambridge.org/dictionary/english/send) と [get](https://dictionary.cambridge.org/dictionary/english/get) は旧抜粋の指紋が復元できず、同一語義を示す定義1行の範囲を明記して再計算。連結の資料も含め、新たに確定した6資料の指紋を別担当が独立に再現。L00-U02〜U06・U09〜U11と8コラムの承認を更新。確認済み70/86。 `mise run gate` は53件合格（`generated/ref0Gate.log`）。
