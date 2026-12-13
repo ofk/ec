@@ -541,10 +541,34 @@ if (edition === "school") {
     await page.getByRole("link", { name: "← 最終章の振り返り" }).click();
     await expect(page).toHaveURL("/units/L04-U12/#review");
   });
-  test("restoring all assessed chapters and five graded exams reaches school completion without reading columns", async ({
+}
+const editionLevels = { course: 10, preview: 0, school: 5, b1: 7, b2: 9 }[edition];
+if (editionLevels > 0) {
+  for (const [last, end] of [
+    ["L06-U12", "b1-end"],
+    ["L08-U12", "b2-end"],
+    ["L09-U12", "c1-end"],
+  ]) {
+    if (Number(last[2]) >= editionLevels) continue;
+    test("the cumulative review at " + last + " stays inside the group", async ({ page }) => {
+      const review = "/units/" + last + "/#review";
+      await page.goto(review);
+      await page.locator('a[href="/recap/' + end + '/"]').click();
+      await expect(page).toHaveURL("/recap/" + end + "/");
+      await expect(page.locator('[data-recap^="' + last + '."]').first()).toBeVisible();
+      await expect(page.locator("[data-recap] details[open]")).toHaveCount(0);
+      await page.getByRole("link", { name: "← 最終章の振り返り" }).click();
+      await expect(page).toHaveURL(review);
+    });
+  }
+  test("restoring all assessed chapters and graded exams completes every included level without reading columns", async ({
     page,
   }) => {
     const catalog = JSON.parse(readFileSync("generated/progress-catalog.json", "utf8")) as Catalog;
+    expect(catalog.rules).toHaveLength(editionLevels * 12);
+    expect(catalog.finals).toHaveLength(editionLevels);
+    for (const prefix of ["units/", "exam/"])
+      expect(routes.filter((r) => r.startsWith(prefix))).toHaveLength(editionLevels * 12);
     const state = empty(catalog);
     state.attempts = catalog.rules.map((r) => ({
       assessmentId: r.exam,
@@ -571,6 +595,8 @@ if (edition === "school") {
     await page.click("#replace");
     await expect(page.locator("#school-result")).toContainText("義務教育の英語範囲を修了");
     await expect(page.locator("#school-result")).toContainText("142/142");
+    for (let i = 0; i < editionLevels; i++)
+      await expect(page.locator("#result-L0" + i)).toContainText("修了（内部評価）");
     await expect(page.locator("#unassessed")).toBeHidden();
     await page.goto("/");
     await expect(page.locator("#milestone")).toContainText("義務教育の英語範囲を修了");

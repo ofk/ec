@@ -1,0 +1,29 @@
+{
+  "id": "review-upper-L06-U11.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U11.column.2",
+  "contentHash": "12cff0c698dc55f3cf7d667c4ba6e421c4148043aa0c2b8d516b300626353655",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bDeadline",
+      "locator": "Materials and methods の参加者・提示手順、Effect of deadlines on response time and accuracy の四条件比較",
+      "check": "800ミリ秒で範囲をそろえた反応時間の平均602・519・525、正答率96・90・90％と、全体での94・90・90％、補正後の判定の違いを確認。自由回答だけの回と締め切りありの回の自由回答枠を混同していない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "四件と三件の平均を再計算し、比較範囲をそろえる理由を一つの実験で検証。反応時間の差と正答率の比較の有意性を分け、先行練習の影響や英語課題への外挿を留保する。得点を上げる手法とは主張しない。"
+}

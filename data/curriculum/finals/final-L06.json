@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L06",
+  "levelRef": "L06",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L06-goal-1",
+    "L06-goal-2",
+    "L06-goal-3",
+    "L06-goal-4",
+    "L06-goal-5"
+  ],
+  "minutes": 55,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "担当者の交代に備えて不具合の調査を引き継ぐ",
+  "guide": "別々のサービスについての報告です。報告者が見た事実と、今後確認する点を区別します。語注　issue は調査する問題の記録、calendar は予定表、view は表示の仕方、repeat はここでは繰り返し、entry は登録した予定、laptop はノートパソコン、duplicate は重複したもの、receipt は受領確認、attachment は添付ファイル、draft は下書き、reset は元に戻す操作、series は一連の予定、sign out は利用を終了することです。実在の個人情報は使いません。",
+  "reading": {
+    "units": [
+      "L05-U01",
+      "L06-U01",
+      "L06-U04",
+      "L06-U05",
+      "L06-U06",
+      "L06-U11",
+      "L06-U12"
+    ],
+    "passage": "Issue 81 — Does the calendar lose an entry?\nThe first report came from a visitor who had changed the date of a class. I tried the same thing on my phone but could not make the problem happen. This morning we worked through it together on the visitor's laptop.\nStart in the week view. Add a class on Monday and set it to repeat every week. Now choose just the second class in the series. Move it to Tuesday and save. The second class disappears from Monday, as expected, but Tuesday stays empty until you switch to the month view. There you can see it on Tuesday. Go back to the week view and it is there as well. We tried these steps three times with the same result.\nMoving a class that does not repeat worked normally. We have not tried moving the whole series. The visitor wondered whether the size of the screen was responsible. I used a different account on my phone, so the size is not the only difference. Please leave the issue open.",
+    "items": [
+      [
+        "どの端末でどの表示から始めると現象を再現できましたか。",
+        "訪問者のノート型パソコンで週表示から始める。"
+      ],
+      [
+        "月曜の予定はどう登録し、そのうち何を変更しますか。",
+        "毎週の繰り返しに設定し、二回目だけを火曜に移して保存する。"
+      ],
+      [
+        "移動直後、想定どおりだった点と予想外の点は何ですか。",
+        "月曜から消えるのは想定どおりだが、火曜に現れない。"
+      ],
+      [
+        "登録内容が消去されたと言い切れない根拠を二つ示してください。",
+        "月表示にすると火曜日にあり、週表示へ戻しても火曜に残る。"
+      ],
+      [
+        "画面の大きさが原因だと特定できない理由と、まだ試していない移動の方法を挙げてください。",
+        "携帯ではアカウントも違うため画面サイズだけを比較できない。繰り返し全体の移動は未確認。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L06-U02",
+      "L06-U03",
+      "L06-U05",
+      "L06-U07",
+      "L06-U09",
+      "L06-U12"
+    ],
+    "passage": "Here's the latest on the duplicate receipts. On Monday, we thought customers were paying twice. We checked with the payment team. Each customer paid only once, but some got two emails. I said there were fifty cases yesterday. Sorry, that was fifteen, not fifty. We've checked twelve of those cases so far. In each one, the customer went back to the order page before the first receipt arrived. That may be important, but we haven't shown that it causes the second email. Please ask Jo to check the other three cases. I'll try going back to the page myself. Let's compare notes after lunch.",
+    "items": [
+      [
+        "支払いの回数と、利用者に届いたものを分けて説明してください。",
+        "支払いは一度だけだったが、メールが二通届いた人がいた。"
+      ],
+      [
+        "訂正後の件数と、そのうち確認した件数を数字で書いてください。",
+        "全15件、確認済み12件。"
+      ],
+      [
+        "確認済みの事例に共通する利用者の操作と、そのタイミングは何ですか。",
+        "最初の受領確認が届く前に注文ページに戻った。"
+      ],
+      [
+        "その操作と二通目との関係で、何が未解決ですか。",
+        "ページに戻ることが二通目を引き起こすかどうか。"
+      ],
+      [
+        "ジョーと話者は、昼食後に報告し合うまでにそれぞれ何をしますか。",
+        "ジョーは残り三件を確認し、話者は自分でページに戻る操作を試す。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L06-audio-1",
+      "rightsRef": "formant",
+      "sha256": "174e4fd33857899dc68ef0ea3455aece0de2ff9443a6439ebb0ee6273717a651",
+      "voice": "meSpeak 2.0.2 en-us",
+      "variant": "米語の合成音声",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L06-U04",
+      "L06-U06",
+      "L06-U07",
+      "L06-U08",
+      "L06-U10",
+      "L06-U12"
+    ],
+    "task": "次の記録から担当者向けに英語の Issue を書きます。添付ファイルを一つ付けたメッセージを下書きとして保存。いったんサインアウトしてから再度入って開く。本文と添付が残るはずだが、三回のうち二回は本文だけが残った。下書きをすぐ開き直すと三回とも両方あった。利用者は添付のファイル名が長すぎたのではと考えているが、試したのは同じ一つのファイルだけ。比較すべき条件を一つ提案します。",
+    "model": "Save a message with one attachment as a draft. Sign out, sign in again and open the draft. I expected to see both the text and the attachment. The text was there, but the attachment was missing in two of three tests. When I reopened the draft immediately without signing out, both appeared in all three tests. The user suspects the file name was too long. We used only one file, so we cannot tell yet. Repeat the same steps after shortening just the file name.",
+    "checks": [
+      "保存から再度開くまで、追試できる順序で示す。",
+      "期待した二要素と実際に欠けた対象を分ける。",
+      "二条件について成功または失敗の数を分母とともに正しく述べる。",
+      "ファイル名の長さに関する仮説を事実にせず、条件を比較できる再試行を提案する。",
+      "結果と次の提案の境目が伝わる語順・時制・語彙を使う。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L06-U02",
+      "L06-U05",
+      "L06-U06",
+      "L06-U08",
+      "L06-U09",
+      "L06-U11",
+      "L06-U12"
+    ],
+    "task": "交代する同僚に英語で説明します。絞り込み画面で青と緑を選び、Reset を押したところ、両方の選択が消えるはずが緑だけが残りました。青だけで試すと選択が消えます。緑だけの試験はまだです。説明後は同僚の理解を確かめ、勘違いがあれば言い換えて直し、次の作業を合意してください。",
+    "model": "I selected blue and green and pressed Reset. Both colors should have cleared, but green stayed selected. Blue cleared when I tried it alone. Does that match your notes? No, I haven't tested green on its own. It stayed selected when both colors were on. Could you test green alone and tell me what happens? Let's compare our results at four.",
+    "checks": [
+      "色と操作を相手が再現できる形で示す。",
+      "期待と結果、青だけで試した結果を明確に分ける。",
+      "緑単独で試したという誤解を別の表現で訂正する。",
+      "担当・未確認の条件・結果を共有する時点を合意する。",
+      "重要な色や単独と同時の違いを聞き取りやすく伝える。"
+    ],
+    "followUp": "説明の後に言う。So you tried green alone and it stayed selected, right? 訂正を受けて What should I check next? と続け、妥当な提案なら Yes, I can do that. When shall we compare results? と尋ねる。"
+  }
+}

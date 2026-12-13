@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L06-U12.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U12.column.1",
+  "contentHash": "a16d031945b015e006ba5e9e55f6e2f4586e74e7ddebd084dd3af8535a4b686c",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucBreath",
+      "locator": "PubMed PMID 20588052、抄録の Methods、Results、Conclusion のみ",
+      "check": "十六人が二つの文章を音読し六問に応答。吸気位置は気流に基づく。自発発話側で文法上不適切な息継ぎが多く、一息のまとまりが長いという結果まで確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "抄録だけを参照した ucBreath の閲覧範囲が sections だった。",
+      "resolution": "abstract に改めた書誌で、抄録中の人数、課題、結果だけを事実の根拠としていることを再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "補助8の投票結果が明示されず、特定の話題が投票方法から導かれるように読めた。",
+      "resolution": "選んだ議題を明示し、その後の資料準備を結果としている。新しい in も投票の場を指す語注になった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "文法的な切れ目から吸気位置が外れる場合に一息が短くなるとの予測を、二課題の結果に照らして反証した。抄録の確認範囲だけを使い、発話に説明を足したという自作の仮説や速度の代替説明を独立に扱っている。"
+}

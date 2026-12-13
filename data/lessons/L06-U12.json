@@ -1,0 +1,1861 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucIssue",
+    "basicTime",
+    "bImperative",
+    "ucSteps",
+    "ucBreak",
+    "ucBreath",
+    "ucBiscuit",
+    "ngsl"
+  ],
+  "introduction": "道具の予約を引き継ぐ時間です。今までに試した人の記録と口頭の補足が食い違って見えます。問題を再現できるか、次の確認を誰にどう頼むか、自分なら何を確かめてから席を交代するか考えます。",
+  "summary": "引き継ぎを聞いた人が、どの操作を試し、どんな結果なら誰に何を頼めばよいか分かりますか。数を聞き落としたらそこだけ聞き返し、条件を逆に取ったら条件の節と依頼を分けます。新しい報告を一つ選び、前に迷った所を自力で直せるか確かめます。",
+  "words": [
+    {
+      "id": "L06-U12.focus.issue",
+      "lemma": "issue",
+      "pos": "名詞",
+      "forms": [
+        "issue",
+        "issues"
+      ],
+      "ipa": "/ˈɪʃu/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U12-term-issue",
+        "rightsRef": "formant",
+        "sha256": "dc1558bbd2fe8be3325f0fd65611d8034e53d7dd022874853837da640ec1fec0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "対処する問題、課題",
+      "register": "an issue with の後に、問題のある物や作業を置きます。職場で調べるべき点を伝えるときにも使います。ここでは雑誌の号を表す意味は使いません。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 218。語義別の順位ではありません。",
+      "pattern": "We had an issue with the tool list. A drill was missing. If you can't find it on the new list, please tell Jo.　道具の一覧に問題がありました。ドリルが載っていませんでした。新しい一覧で見つからなければ、ジョーに知らせてください。",
+      "exampleRef": "L06-U12.worked"
+    },
+    {
+      "id": "L06-U12.scene.boost",
+      "lemma": "boost",
+      "pos": "動詞",
+      "forms": [
+        "boost",
+        "boosted"
+      ],
+      "ipa": "/bust/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U12-term-boost",
+        "rightsRef": "formant",
+        "sha256": "b0e9ade21ced291bfcfff91c2051f698bfe602218f63e0f1aa4ce4ab6974b5dc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "押し上げる",
+      "register": "boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "selection": "NGSL 1.2 見出し順位 2539。語義別の順位ではありません。",
+      "pattern": "Could a tourism boom boost spending on park maintenance?　観光ブームで公園の維持費は増えるでしょうか。",
+      "exampleRef": "L06-U12.usage.boost.example"
+    },
+    {
+      "id": "L06-U12.scene.boom",
+      "lemma": "boom",
+      "pos": "名詞",
+      "forms": [
+        "boom"
+      ],
+      "ipa": "/bum/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U12-term-boom",
+        "rightsRef": "formant",
+        "sha256": "07829bb3611f8b52dc6ee445297561ec0330fca4fea79cd140ba79b6e1c22314",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "急成長",
+      "register": "boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "selection": "NGSL 1.2 見出し順位 2545。語義別の順位ではありません。",
+      "pattern": "Could a tourism boom boost spending on park maintenance?　観光ブームで公園の維持費は増えるでしょうか。",
+      "exampleRef": "L06-U12.usage.boost.example"
+    },
+    {
+      "id": "L06-U12.scene.maintenance",
+      "lemma": "maintenance",
+      "pos": "名詞",
+      "forms": [
+        "maintenance"
+      ],
+      "ipa": "/ˈmeɪntənəns/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U12-term-maintenance",
+        "rightsRef": "formant",
+        "sha256": "a2917ab0d6621dbe5ef54a73225dae34c6498bb86d18d8967c420223a5304194",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "保守",
+      "register": "boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "selection": "NGSL 1.2 見出し順位 2548。語義別の順位ではありません。",
+      "pattern": "Could a tourism boom boost spending on park maintenance?　観光ブームで公園の維持費は増えるでしょうか。",
+      "exampleRef": "L06-U12.usage.boost.example"
+    },
+    {
+      "id": "L06-U12.scene.tail",
+      "lemma": "tail",
+      "pos": "名詞",
+      "forms": [
+        "tail"
+      ],
+      "ipa": "/teɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U12-term-tail",
+        "rightsRef": "formant",
+        "sha256": "eb4fc2ec626e49ea606e9871e8fd1169d29c6ffdc8eac95aa175fd044f861a69",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "しっぽ",
+      "register": "knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "selection": "NGSL 1.2 見出し順位 2540。語義別の順位ではありません。",
+      "pattern": "Does the wooden pot have a handle shaped like a tail?　その木製の鉢の取っ手はしっぽの形ですか。",
+      "exampleRef": "L06-U12.usage.tail.example"
+    },
+    {
+      "id": "L06-U12.scene.wooden",
+      "lemma": "wooden",
+      "pos": "形容詞",
+      "forms": [
+        "wooden"
+      ],
+      "ipa": "/ˈwʊdən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U12-term-wooden",
+        "rightsRef": "formant",
+        "sha256": "126a1c614f355dad04dc0a082de0a6dffc4888fc87a2cbb3cb7654e0817ddb51",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "木製の",
+      "register": "knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "selection": "NGSL 1.2 見出し順位 2544。語義別の順位ではありません。",
+      "pattern": "Does the wooden pot have a handle shaped like a tail?　その木製の鉢の取っ手はしっぽの形ですか。",
+      "exampleRef": "L06-U12.usage.tail.example"
+    },
+    {
+      "id": "L06-U12.scene.pot",
+      "lemma": "pot",
+      "pos": "名詞",
+      "forms": [
+        "pot"
+      ],
+      "ipa": "/pɑt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U12-term-pot",
+        "rightsRef": "formant",
+        "sha256": "eaef7054b50b3d331ff0d5ab6ca9a04c8828db5194bf45c063d313b4f2fe6845",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "鉢",
+      "register": "knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "selection": "NGSL 1.2 見出し順位 2550。語義別の順位ではありません。",
+      "pattern": "Does the wooden pot have a handle shaped like a tail?　その木製の鉢の取っ手はしっぽの形ですか。",
+      "exampleRef": "L06-U12.usage.tail.example"
+    },
+    {
+      "id": "L06-U12.scene.possession",
+      "lemma": "possession",
+      "pos": "名詞",
+      "forms": [
+        "possession"
+      ],
+      "ipa": "/pəˈzɛʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U12-term-possession",
+        "rightsRef": "formant",
+        "sha256": "ddcb5fd0ade62f0ee8eac4129977e6d3866c4fa856aeaec598a35ee006cc2d1e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "所有物",
+      "register": "curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "selection": "NGSL 1.2 見出し順位 2541。語義別の順位ではありません。",
+      "pattern": "Which possession inspired this curious tale?　どの持ち物からこの不思議な物語が生まれましたか。",
+      "exampleRef": "L06-U12.usage.possession.example"
+    },
+    {
+      "id": "L06-U12.scene.curious",
+      "lemma": "curious",
+      "pos": "形容詞",
+      "forms": [
+        "curious"
+      ],
+      "ipa": "/ˈkjʊriəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U12-term-curious",
+        "rightsRef": "formant",
+        "sha256": "38aad8d6209f714d461708fba68fcd4fab58741034225a35abba7e149713c680",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不思議な",
+      "register": "curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "selection": "NGSL 1.2 見出し順位 2543。語義別の順位ではありません。",
+      "pattern": "Which possession inspired this curious tale?　どの持ち物からこの不思議な物語が生まれましたか。",
+      "exampleRef": "L06-U12.usage.possession.example"
+    },
+    {
+      "id": "L06-U12.scene.tale",
+      "lemma": "tale",
+      "pos": "名詞",
+      "forms": [
+        "tale",
+        "tales"
+      ],
+      "ipa": "/teɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U12-term-tale",
+        "rightsRef": "formant",
+        "sha256": "eb4fc2ec626e49ea606e9871e8fd1169d29c6ffdc8eac95aa175fd044f861a69",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "物語",
+      "register": "curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "selection": "NGSL 1.2 見出し順位 2546。語義別の順位ではありません。",
+      "pattern": "Which possession inspired this curious tale?　どの持ち物からこの不思議な物語が生まれましたか。",
+      "exampleRef": "L06-U12.usage.possession.example"
+    },
+    {
+      "id": "L06-U12.scene.abortion",
+      "lemma": "abortion",
+      "pos": "名詞",
+      "forms": [
+        "abortion"
+      ],
+      "ipa": "/əˈbɔrʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U12-term-abortion",
+        "rightsRef": "formant",
+        "sha256": "cd409749859c97842eabc303fef96052bd1e87dd161860286b944249f5392575",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "人工妊娠中絶",
+      "register": "democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "selection": "NGSL 1.2 見出し順位 2542。語義別の順位ではありません。",
+      "pattern": "Was the vote on abortion democratic? Some members were absent and consequently had no say.　中絶に関する投票は民主的でしたか。欠席したため発言の機会がなかった会員もいます。",
+      "exampleRef": "L06-U12.usage.abortion.example"
+    },
+    {
+      "id": "L06-U12.scene.democratic",
+      "lemma": "democratic",
+      "pos": "形容詞",
+      "forms": [
+        "democratic"
+      ],
+      "ipa": "/ˌdɛməˈkrætɪk/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U12-term-democratic",
+        "rightsRef": "formant",
+        "sha256": "49cad1536d1d8587d455fa5d0d12beb33560ecebd5d283d415107d9e46fd8e1f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "民主的な",
+      "register": "democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "selection": "NGSL 1.2 見出し順位 2547。語義別の順位ではありません。",
+      "pattern": "Was the vote on abortion democratic? Some members were absent and consequently had no say.　中絶に関する投票は民主的でしたか。欠席したため発言の機会がなかった会員もいます。",
+      "exampleRef": "L06-U12.usage.abortion.example"
+    },
+    {
+      "id": "L06-U12.scene.consequently",
+      "lemma": "consequently",
+      "pos": "副詞",
+      "forms": [
+        "consequently"
+      ],
+      "ipa": "/ˈkɑnsəkwəntli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U12-term-consequently",
+        "rightsRef": "formant",
+        "sha256": "3e8c62dc49e0aab6df3f78f7cdc1020c844ff3015fd97eaca433c44f1688bb23",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "その結果",
+      "register": "democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "selection": "NGSL 1.2 見出し順位 2549。語義別の順位ではありません。",
+      "pattern": "Was the vote on abortion democratic? Some members were absent and consequently had no say.　中絶に関する投票は民主的でしたか。欠席したため発言の機会がなかった会員もいます。",
+      "exampleRef": "L06-U12.usage.abortion.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U12.handover",
+      "form": "起きたことを述べる文。If ＋ 主語 ＋ 現在形, please ＋ 動詞の原形。",
+      "meaning": "過去の出来事と、これから結果を見て行うことを分けます。これからの条件もここでは現在形で表します。please に続く動作を頼まれているのは聞き手です。",
+      "conditions": "障害の記録では、試したこと、期待した動き、実際に起きたことを分け、再び起きたかを添えます。交代の人に、次にどんな結果が出たら何をしてほしいのかを一組で伝えます。",
+      "contrast": "If it stops, please call me. は止まった場合の依頼です。It stopped, so I called you. なら、止まって電話も済んだという報告です。前者だけでは、止まったとも電話があったとも言えません。",
+      "exampleRef": "L06-U12.worked"
+    },
+    {
+      "id": "L06-U12.usage.boost",
+      "lexicalRefs": [
+        "L06-U12.scene.boost",
+        "L06-U12.scene.boom",
+        "L06-U12.scene.maintenance"
+      ],
+      "form": "The building boom boosted demand for maintenance.",
+      "meaning": "建設の急成長で保守の需要が増えました。",
+      "conditions": "boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "contrast": "Could a tourism boom boost spending on park maintenance?　観光ブームで公園の維持費は増えるでしょうか。",
+      "exampleRef": "L06-U12.usage.boost.example"
+    },
+    {
+      "id": "L06-U12.usage.tail",
+      "lexicalRefs": [
+        "L06-U12.scene.tail",
+        "L06-U12.scene.wooden",
+        "L06-U12.scene.pot"
+      ],
+      "form": "The cat knocked over a wooden pot with its tail.",
+      "meaning": "猫がしっぽで木製の鉢を倒しました。",
+      "conditions": "knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "contrast": "Does the wooden pot have a handle shaped like a tail?　その木製の鉢の取っ手はしっぽの形ですか。",
+      "exampleRef": "L06-U12.usage.tail.example"
+    },
+    {
+      "id": "L06-U12.usage.possession",
+      "lexicalRefs": [
+        "L06-U12.scene.possession",
+        "L06-U12.scene.curious",
+        "L06-U12.scene.tale"
+      ],
+      "form": "He told a curious tale about his oldest possession.",
+      "meaning": "彼は一番古い持ち物について不思議な話をしました。",
+      "conditions": "curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "contrast": "Which possession inspired this curious tale?　どの持ち物からこの不思議な物語が生まれましたか。",
+      "exampleRef": "L06-U12.usage.possession.example"
+    },
+    {
+      "id": "L06-U12.usage.abortion",
+      "lexicalRefs": [
+        "L06-U12.scene.abortion",
+        "L06-U12.scene.democratic",
+        "L06-U12.scene.consequently"
+      ],
+      "form": "The class chose abortion as a topic in a democratic vote. Consequently, the teacher prepared materials on both sides of the issue.",
+      "meaning": "クラスは民主的な投票で人工妊娠中絶を議題に選び、その結果、先生はこの問題について両方の立場の資料を用意しました。",
+      "conditions": "democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "contrast": "Was the vote on abortion democratic? Some members were absent and consequently had no say.　中絶に関する投票は民主的でしたか。欠席したため発言の機会がなかった会員もいます。",
+      "exampleRef": "L06-U12.usage.abortion.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U12.sound.handover",
+      "rule": "長い報告では一つの出来事を言い終えた所や、条件を言い終えた所が息継ぎの候補です。if とすぐ後に続く主語の間で息が切れるなら、前の文の終わりに戻って切り直します。",
+      "contrast": "聞く側は長い間があっても、if が聞こえたら、誰に何を頼むかが続くかを待ちます。息継ぎだけで文の終わりを決めないようにします。",
+      "exampleRef": "L06-U12.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U12.worked",
+      "en": "We had an issue with the tool list. A drill was missing. If you can't find it on the new list, please tell Jo.",
+      "ja": "道具の一覧に問題がありました。ドリルが載っていませんでした。新しい一覧で見つからなければ、ジョーに知らせてください。",
+      "analysis": "missing は一覧に載っていなかったという報告です。新しい方を確かめるのは聞き手です。new list と言った所でいったん区切ってから、知らせる相手まで一息で伝えます。",
+      "audio": {
+        "id": "L06-U12-line-0",
+        "rightsRef": "formant",
+        "sha256": "6efe4b10ab8a48112fcffd31ceacdd9467eb78d0ccacab8561c38a9eb0ade251",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.handover"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは、私たちが"
+        },
+        {
+          "surface": "had",
+          "gloss": "抱えていた"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "issue",
+          "senseRef": "L06-U12.focus.issue"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に関して"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "tool",
+          "gloss": "道具の"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "drill",
+          "gloss": "ドリル"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "missing",
+          "gloss": "抜けている、見当たらない"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが"
+        },
+        {
+          "surface": "can't",
+          "gloss": "〜できない"
+        },
+        {
+          "surface": "find",
+          "gloss": "見つける"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、それを"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に載って、または作動状態に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "tell",
+          "gloss": "知らせる"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "ジョー"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.listening.1",
+      "en": "We found an issue with the labels. If the price is missing, please keep the label.",
+      "ja": "値札に問題が見つかりました。値段が抜けていたら、その値札を取っておいてください。",
+      "analysis": "missing までで条件がそろいます。keep の対象は値札です。",
+      "audio": {
+        "id": "L06-U12-line-1",
+        "rightsRef": "formant",
+        "sha256": "f8ff98737a7f2e7e8d57555f7029b1bc3620c81fb039be1a8b099de67a38bb18",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.handover"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは、私たちが"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "issue",
+          "gloss": "問題"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に関して"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "labels",
+          "gloss": "値札"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "price",
+          "gloss": "値段"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "missing",
+          "gloss": "抜けている、見当たらない"
+        },
+        {
+          "surface": "please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "keep",
+          "gloss": "取っておく"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "label",
+          "gloss": "値札"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.listening.2",
+      "en": "The last bus left early yesterday. Please check the sign at the stop. If it still says six fifteen, please ask the driver about the new time.",
+      "ja": "昨日、最終バスは早く出ました。停留所の表示を確かめてください。まだ六時十五分と書いてあれば、運転手に新しい時刻を尋ねてください。",
+      "analysis": "表示の時刻は、これから確認する新しい発車時刻とは限りません。please が二度あり、後の依頼だけに条件があります。",
+      "audio": {
+        "id": "L06-U12-line-2",
+        "rightsRef": "formant",
+        "sha256": "746f19b7c2e12ffd54cabf299c891ba957dc123c0640a64f74253e47626e5a3d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.handover"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "last",
+          "gloss": "最終の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "left",
+          "gloss": "出発した"
+        },
+        {
+          "surface": "early",
+          "gloss": "早く"
+        },
+        {
+          "surface": "yesterday",
+          "gloss": "昨日"
+        },
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "sign",
+          "gloss": "表示"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "stop",
+          "gloss": "停留所"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、それを"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ、依然として"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "six",
+          "gloss": "六時"
+        },
+        {
+          "surface": "fifteen",
+          "gloss": "十五分"
+        },
+        {
+          "surface": "please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "time",
+          "gloss": "時刻"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.listening.3",
+      "en": "The oven was cold when I arrived. I turned it on, and it got warm. If it gets cold again before lunch, please move the bread to the other oven.",
+      "ja": "私が着いたとき、オーブンは冷えていました。電源を入れると温まりました。昼食前にまた冷えたら、パンをもう一台のオーブンに移してください。",
+      "analysis": "got と gets の時制が違います。again は初めの状態に戻る可能性を示し、二度目に冷えたという報告にはなりません。",
+      "audio": {
+        "id": "L06-U12-line-3",
+        "rightsRef": "formant",
+        "sha256": "addebeceaf15827896888f17a7a7d0d8797dca824db80ef07b973b4d8eb4a2e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.handover"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "oven",
+          "gloss": "オーブン"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "cold",
+          "gloss": "冷えた"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜したとき"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は、私が"
+        },
+        {
+          "surface": "arrived",
+          "gloss": "着いた"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は、私が"
+        },
+        {
+          "surface": "turned",
+          "gloss": "on と合わせて電源を入れた"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、それを"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に載って、または作動状態に"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜して"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、それを"
+        },
+        {
+          "surface": "got",
+          "gloss": "〜になった"
+        },
+        {
+          "surface": "warm",
+          "gloss": "温かい"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、それを"
+        },
+        {
+          "surface": "gets",
+          "gloss": "〜になる"
+        },
+        {
+          "surface": "cold",
+          "gloss": "冷えた"
+        },
+        {
+          "surface": "again",
+          "gloss": "もう一度、また"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "lunch",
+          "gloss": "昼食"
+        },
+        {
+          "surface": "please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "move",
+          "gloss": "移す"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "bread",
+          "gloss": "パン"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "other",
+          "gloss": "もう一方の"
+        },
+        {
+          "surface": "oven",
+          "gloss": "オーブン"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.listening.4",
+      "en": "I checked the booking screen again. Only the blue bikes are available. The five red bikes are still out. If anyone wants a red bike, please offer a blue one instead.",
+      "ja": "予約画面をもう一度確かめました。空いているのは青い自転車だけです。赤の五台はまだ貸し出し中です。赤を希望する人には代わりに青を勧めてください。",
+      "analysis": "まだ戻っていない台数と代わりに出せる色を取り違えないようにします。客には交代相手に対する依頼をそのまま伝えず、選べる案を示します。",
+      "audio": {
+        "id": "L06-U12-line-4",
+        "rightsRef": "formant",
+        "sha256": "c6d11d0fe3438d9b4f8742a5caf69c4ff99f367e07a3a8be8ebdd1ee891dc5d4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.handover"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は、私が"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "booking",
+          "gloss": "予約の"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        },
+        {
+          "surface": "again",
+          "gloss": "もう一度、また"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い、青の"
+        },
+        {
+          "surface": "bikes",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "available",
+          "gloss": "利用できる"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "five",
+          "gloss": "五台の"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い、赤の"
+        },
+        {
+          "surface": "bikes",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ、依然として"
+        },
+        {
+          "surface": "out",
+          "gloss": "貸し出し中で"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "anyone",
+          "gloss": "誰かが"
+        },
+        {
+          "surface": "wants",
+          "gloss": "望む"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い、赤の"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "offer",
+          "gloss": "勧める"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い、青の"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは自転車一台"
+        },
+        {
+          "surface": "instead",
+          "gloss": "代わりに"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.usage.boost.example",
+      "en": "The building boom boosted demand for maintenance.",
+      "ja": "建設の急成長で保守の需要が増えました。",
+      "analysis": "boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "audio": {
+        "id": "L06-U12-line-5",
+        "rightsRef": "formant",
+        "sha256": "06e6277455d73e97dfe829ca333d69936e4df1f8f604cf368551dcd27eb71763",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.usage.boost"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "building",
+          "gloss": "建設の"
+        },
+        {
+          "surface": "boom",
+          "senseRef": "L06-U12.scene.boom"
+        },
+        {
+          "surface": "boosted",
+          "senseRef": "L06-U12.scene.boost"
+        },
+        {
+          "surface": "demand",
+          "gloss": "需要"
+        },
+        {
+          "surface": "for",
+          "gloss": "対象を示す"
+        },
+        {
+          "surface": "maintenance",
+          "senseRef": "L06-U12.scene.maintenance"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.usage.tail.example",
+      "en": "The cat knocked over a wooden pot with its tail.",
+      "ja": "猫がしっぽで木製の鉢を倒しました。",
+      "analysis": "knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "audio": {
+        "id": "L06-U12-line-6",
+        "rightsRef": "formant",
+        "sha256": "809fae19f3555d8a5fe648b28d33c2903cf3f90f1be757424cd6fe708df0b742",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.usage.tail"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cat",
+          "gloss": "猫"
+        },
+        {
+          "surface": "knocked",
+          "gloss": "ぶつけた"
+        },
+        {
+          "surface": "over",
+          "gloss": "倒れた状態に"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "wooden",
+          "senseRef": "L06-U12.scene.wooden"
+        },
+        {
+          "surface": "pot",
+          "senseRef": "L06-U12.scene.pot"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜を使って"
+        },
+        {
+          "surface": "its",
+          "gloss": "その動物の"
+        },
+        {
+          "surface": "tail",
+          "senseRef": "L06-U12.scene.tail"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.usage.possession.example",
+      "en": "He told a curious tale about his oldest possession.",
+      "ja": "彼は一番古い持ち物について不思議な話をしました。",
+      "analysis": "curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "audio": {
+        "id": "L06-U12-line-7",
+        "rightsRef": "formant",
+        "sha256": "8a33fe202081d1a08f8da3c3d9bdd66812edd560548a456f4968fe614a3cd43b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.usage.possession"
+      ],
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": "彼。"
+        },
+        {
+          "surface": "told",
+          "gloss": "語った"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "curious",
+          "senseRef": "L06-U12.scene.curious"
+        },
+        {
+          "surface": "tale",
+          "senseRef": "L06-U12.scene.tale"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "oldest",
+          "gloss": "最も古い"
+        },
+        {
+          "surface": "possession",
+          "senseRef": "L06-U12.scene.possession"
+        }
+      ]
+    },
+    {
+      "id": "L06-U12.usage.abortion.example",
+      "en": "The class chose abortion as a topic in a democratic vote. Consequently, the teacher prepared materials on both sides of the issue.",
+      "ja": "クラスは民主的な投票で人工妊娠中絶を議題に選び、その結果、先生はこの問題について両方の立場の資料を用意しました。",
+      "analysis": "democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "audio": {
+        "id": "L06-U12-line-8",
+        "rightsRef": "formant",
+        "sha256": "d04a217975fa93121d025a6f2b38558dbbce59dad5b80396a9859d06aa4fac18",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U12.usage.abortion"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "class",
+          "gloss": "クラス"
+        },
+        {
+          "surface": "chose",
+          "gloss": "選んだ"
+        },
+        {
+          "surface": "abortion",
+          "senseRef": "L06-U12.scene.abortion"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "topic",
+          "gloss": "議題"
+        },
+        {
+          "surface": "in",
+          "gloss": "投票などの場で"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "democratic",
+          "senseRef": "L06-U12.scene.democratic"
+        },
+        {
+          "surface": "vote",
+          "gloss": "投票"
+        },
+        {
+          "surface": "Consequently",
+          "senseRef": "L06-U12.scene.consequently"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "teacher",
+          "gloss": "先生"
+        },
+        {
+          "surface": "prepared",
+          "gloss": "用意した"
+        },
+        {
+          "surface": "materials",
+          "gloss": "資料"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "both",
+          "gloss": "双方の"
+        },
+        {
+          "surface": "sides",
+          "gloss": "立場"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "issue",
+          "gloss": "議題"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "If the cart is empty, please put a box in it. この連絡だけで、今、台車に箱がないと報告できますか。",
+      "answer": "できません。空だった場合に箱を載せるよう頼んでいます。",
+      "reason": "is empty は if の範囲内にあります。今の状態を確かめたという記述はありません。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「B1総合・初見Issue/口頭報告」の手掛かりを探します。",
+      "answer": "起きたことを述べる文。If ＋ 主語 ＋ 現在形, please ＋ 動詞の原形。",
+      "reason": "an issue with の後に、問題のある物や作業を置きます。職場で調べるべき点を伝えるときにも使います。ここでは雑誌の号を表す意味は使いません。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading",
+        "L06-U12-goal-listening",
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.scene.boost",
+        "L06-U12.scene.boom",
+        "L06-U12.scene.maintenance",
+        "L06-U12.scene.tail",
+        "L06-U12.scene.wooden",
+        "L06-U12.scene.pot",
+        "L06-U12.scene.possession",
+        "L06-U12.scene.curious",
+        "L06-U12.scene.tale",
+        "L06-U12.scene.abortion",
+        "L06-U12.scene.democratic",
+        "L06-U12.scene.consequently",
+        "L06-U12.handover",
+        "L06-U12.usage.boost",
+        "L06-U12.usage.tail",
+        "L06-U12.usage.possession",
+        "L06-U12.usage.abortion",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。道具の一覧に問題がありました。ドリルが載っていませんでした。新しい一覧で見つからなければ、ジョーに知らせてください。",
+      "answer": "We had an issue with the tool list. A drill was missing. If you can't find it on the new list, please tell Jo.",
+      "reason": "missing は一覧に載っていなかったという報告です。新しい方を確かめるのは聞き手です。new list と言った所でいったん区切ってから、知らせる相手まで一息で伝えます。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading",
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-completion",
+      "stage": "completion",
+      "prompt": "次の試行で赤いランプが光ったら手を挙げるよう頼みます。If the red light ___, please raise your hand. に flashes と flashed のどちらを入れますか。",
+      "answer": "flashes",
+      "reason": "次に光るかを見る条件を現在形で表します。the red light は単数です。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading",
+        "L06-U12-goal-writing"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "何が欠けていたら何をするか、条件と依頼を英語で復唱します。",
+      "answer": "If the price is missing, please keep the label.",
+      "reason": "missing までで条件がそろいます。keep の対象は値札です。　音声を確認　We found an issue with the labels. If the price is missing, please keep the label.　値札に問題が見つかりました。値段が抜けていたら、その値札を取っておいてください。",
+      "objectiveRefs": [
+        "L06-U12-goal-listening",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ],
+      "sentenceRef": "L06-U12.listening.1"
+    },
+    {
+      "id": "L06-U12.usage.boost.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。建設の急成長で保守の需要が増えました。",
+      "answer": "The building boom boosted demand for maintenance.",
+      "reason": "boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.boost",
+        "L06-U12.scene.boost",
+        "L06-U12.scene.boom",
+        "L06-U12.scene.maintenance"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.tail.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。猫がしっぽで木製の鉢を倒しました。",
+      "answer": "The cat knocked over a wooden pot with its tail.",
+      "reason": "knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.tail",
+        "L06-U12.scene.tail",
+        "L06-U12.scene.wooden",
+        "L06-U12.scene.pot"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.possession.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼は一番古い持ち物について不思議な話をしました。",
+      "answer": "He told a curious tale about his oldest possession.",
+      "reason": "curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.possession",
+        "L06-U12.scene.possession",
+        "L06-U12.scene.curious",
+        "L06-U12.scene.tale"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.abortion.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。クラスは民主的な投票で人工妊娠中絶を議題に選び、その結果、先生はこの問題について両方の立場の資料を用意しました。",
+      "answer": "The class chose abortion as a topic in a democratic vote. Consequently, the teacher prepared materials on both sides of the issue.",
+      "reason": "democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.abortion",
+        "L06-U12.scene.abortion",
+        "L06-U12.scene.democratic",
+        "L06-U12.scene.consequently"
+      ]
+    },
+    {
+      "id": "L06-U12-processing",
+      "stage": "processing",
+      "prompt": "Issue report. I booked one seat for Friday and got two tickets. I tried again for Saturday and got one ticket. A note on the desk says that everyone gets a second ticket on Fridays. That ticket is for a guest. Please check the date on each ticket. If both tickets are for the same person, please tell the box office. 受付の人は、金曜だけ二枚出たと聞いて、すぐに窓口に連絡しようとしました。その前に何を確かめますか。一枚のはずという予想をどう直しますか。",
+      "answer": "日付と、二枚が同じ人用かを確かめます。金曜は同行者用が一枚出るので、枚数だけなら二枚が予定通りです。同じ人用が二枚なら窓口に知らせます。",
+      "reason": "別の日の結果をそのまま基準にはできません。日付の確認は必ず行う依頼で、if の後で窓口への連絡条件を付けています。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-audio-task-1",
+      "stage": "listening",
+      "prompt": "すぐ行う確認と、その結果によって頼まれていることを、時刻も含めて答えます。時刻を聞き落とした場合の聞き返し方も示します。",
+      "answer": "まず表示を確認します。六時十五分のままなら、運転手に新しい時刻を聞きます。Did you say six fifteen?",
+      "reason": "表示の時刻は、これから確認する新しい発車時刻とは限りません。please が二度あり、後の依頼だけに条件があります。　音声を確認　The last bus left early yesterday. Please check the sign at the stop. If it still says six fifteen, please ask the driver about the new time.　昨日、最終バスは早く出ました。停留所の表示を確かめてください。まだ六時十五分と書いてあれば、運転手に新しい時刻を尋ねてください。",
+      "objectiveRefs": [
+        "L06-U12-goal-listening"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ],
+      "sentenceRef": "L06-U12.listening.2"
+    },
+    {
+      "id": "L06-U12-writing",
+      "stage": "writing",
+      "prompt": "点検表では交換済みの電球に丸を付けます。昨日、交換した三個にも印がありませんでした。担当者に、今日の作業後に表を必ず確認し、印がなければ電球を再交換する前に一度尋ねてほしいと英語で書きます。",
+      "answer": "We put a circle next to each light bulb we replace. Yesterday three new bulbs had no marks on the list. Please check the list after work today. If a mark is missing, please ask me before you replace the bulb again.",
+      "reason": "印がないことと作業が済んでいないことを分ければ、同じものを取り替え直すのを防げます。確認と相談のどちらに条件が付くかも明示します。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-speaking",
+      "stage": "speaking",
+      "prompt": "録音係です。試しに一曲かけると、左からだけ音が出ました。次の人に右の音量を確認し、音量がゼロなら上げて試してほしいと英語で頼んでください。「右のスピーカーは壊れていますか」と聞かれたら、観察した範囲で答えます。",
+      "answer": "I played a song and heard sound only on the left. Please check the volume on the right. If it's at zero, please turn it up and try again. I don't know yet if the speaker is broken.",
+      "reason": "問題が起きた側を述べます。音量が原因とも故障とも決めず、どの設定なら変えてほしいのかを伝えます。",
+      "objectiveRefs": [
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。道具の一覧に問題がありました。ドリルが載っていませんでした。新しい一覧で見つからなければ、ジョーに知らせてください。",
+      "answer": "We had an issue with the tool list. A drill was missing. If you can't find it on the new list, please tell Jo.",
+      "reason": "長い報告では一つの出来事を言い終えた所や、条件を言い終えた所が息継ぎの候補です。if とすぐ後に続く主語の間で息が切れるなら、前の文の終わりに戻って切り直します。",
+      "objectiveRefs": [
+        "L06-U12-goal-listening",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ],
+      "sentenceRef": "L06-U12.worked"
+    },
+    {
+      "id": "L06-U12-audio-task-2",
+      "stage": "revisit",
+      "prompt": "既に起きた温度の変化と、これから起きたら対応する変化を分けて答えてください。",
+      "answer": "既に冷えた状態から温まりました。昼食前にまた冷えたらパンを別のオーブンに移します。",
+      "reason": "got と gets の時制が違います。again は初めの状態に戻る可能性を示し、二度目に冷えたという報告にはなりません。　音声を確認　The oven was cold when I arrived. I turned it on, and it got warm. If it gets cold again before lunch, please move the bread to the other oven.　私が着いたとき、オーブンは冷えていました。電源を入れると温まりました。昼食前にまた冷えたら、パンをもう一台のオーブンに移してください。",
+      "objectiveRefs": [
+        "L06-U12-goal-listening",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ],
+      "sentenceRef": "L06-U12.listening.3"
+    },
+    {
+      "id": "L06-U12.usage.boost.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。観光ブームで公園の維持費は増えるでしょうか。",
+      "answer": "Could a tourism boom boost spending on park maintenance?",
+      "reason": "最初の用例と比べましょう。The building boom boosted demand for maintenance.　boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing"
+      ],
+      "targets": [
+        "L06-U12.usage.boost",
+        "L06-U12.scene.boost",
+        "L06-U12.scene.boom",
+        "L06-U12.scene.maintenance"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.tail.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その木製の鉢の取っ手はしっぽの形ですか。",
+      "answer": "Does the wooden pot have a handle shaped like a tail?",
+      "reason": "最初の用例と比べましょう。The cat knocked over a wooden pot with its tail.　knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing"
+      ],
+      "targets": [
+        "L06-U12.usage.tail",
+        "L06-U12.scene.tail",
+        "L06-U12.scene.wooden",
+        "L06-U12.scene.pot"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.possession.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。どの持ち物からこの不思議な物語が生まれましたか。",
+      "answer": "Which possession inspired this curious tale?",
+      "reason": "最初の用例と比べましょう。He told a curious tale about his oldest possession.　curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing"
+      ],
+      "targets": [
+        "L06-U12.usage.possession",
+        "L06-U12.scene.possession",
+        "L06-U12.scene.curious",
+        "L06-U12.scene.tale"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.abortion.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。中絶に関する投票は民主的でしたか。欠席したため発言の機会がなかった会員もいます。",
+      "answer": "Was the vote on abortion democratic? Some members were absent and consequently had no say.",
+      "reason": "最初の用例と比べましょう。The class chose abortion as a topic in a democratic vote. Consequently, the teacher prepared materials on both sides of the issue.　democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "objectiveRefs": [
+        "L06-U12-goal-writing"
+      ],
+      "targets": [
+        "L06-U12.usage.abortion",
+        "L06-U12.scene.abortion",
+        "L06-U12.scene.democratic",
+        "L06-U12.scene.consequently"
+      ]
+    },
+    {
+      "id": "L06-U12-audio-task-3",
+      "stage": "transfer",
+      "prompt": "自転車の貸し出し係に、今の画面の状態を英語で書き残します。赤を希望する客が来たときの応対を英語で実演してください。",
+      "answer": "Only blue bikes are available. All five red bikes are out. Would you like a blue bike instead?",
+      "reason": "まだ戻っていない台数と代わりに出せる色を取り違えないようにします。客には交代相手に対する依頼をそのまま伝えず、選べる案を示します。　音声を確認　I checked the booking screen again. Only the blue bikes are available. The five red bikes are still out. If anyone wants a red bike, please offer a blue one instead.　予約画面をもう一度確かめました。空いているのは青い自転車だけです。赤の五台はまだ貸し出し中です。赤を希望する人には代わりに青を勧めてください。",
+      "objectiveRefs": [
+        "L06-U12-goal-listening",
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ],
+      "sentenceRef": "L06-U12.listening.4"
+    },
+    {
+      "id": "L06-U12-transfer",
+      "stage": "transfer",
+      "prompt": "先ほどの自転車の音声は、次の記録の後に届いた補足です。Issue report. I saw five red bikes on the stand. The screen showed none available. I expected all five to be free. Later I found five blue bikes on the stand as well. Please check the colors on the return slips. If the slips show five red bikes, please ask the manager to check the screen. 返却票には赤が五台とありました。二つの報告と返却票から交代メモを英語で作ります。「画面の故障ですか」と聞かれたら、次の対応を含めて口頭で返してください。",
+      "answer": "We expected five red bikes to be available. The screen still shows all five as out. Only blue bikes are available. The slips show five red bikes. I don't know if the screen is wrong. Please ask the manager to check it.",
+      "reason": "赤が戻ったという紙の記録と、まだ貸し出し中という画面の記録が違います。連絡の条件を満たしたので責任者に確認を頼めます。どの記録が正しいかまでは確定しません。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading",
+        "L06-U12-goal-writing",
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.focus.issue",
+        "L06-U12.handover",
+        "L06-U12.sound.handover"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.boost.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。住宅ブームで保守用具の売上も増えたのですか、それとも塗料だけですか。",
+      "answer": "Did the housing boom boost sales of maintenance tools or just sales of paint?",
+      "reason": "最初の用例と比べましょう。The building boom boosted demand for maintenance.　boom は活況そのもの、boost はそれが何かを増やす動きです。何の需要かは demand for で続けます。",
+      "objectiveRefs": [
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.boost",
+        "L06-U12.scene.boost",
+        "L06-U12.scene.boom",
+        "L06-U12.scene.maintenance"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.tail.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。犬のしっぽが届かない所に木製の鉢を移してください。",
+      "answer": "Move the wooden pot out of reach of the dog's tail.",
+      "reason": "最初の用例と比べましょう。The cat knocked over a wooden pot with its tail.　knock over はぶつかって倒すことです。wooden は鉢の材質、with 以下は何が当たったかを示します。",
+      "objectiveRefs": [
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.tail",
+        "L06-U12.scene.tail",
+        "L06-U12.scene.wooden",
+        "L06-U12.scene.pot"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.possession.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。自分の元に戻ってきた品について不思議な話をしてください。",
+      "answer": "Tell a curious tale about a possession that came back to you.",
+      "reason": "最初の用例と比べましょう。He told a curious tale about his oldest possession.　curious は話の変わった性質に注目します。tale と tail は同じ発音なので、聞くときは told や動物の名前も手掛かりにします。",
+      "objectiveRefs": [
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.possession",
+        "L06-U12.scene.possession",
+        "L06-U12.scene.curious",
+        "L06-U12.scene.tale"
+      ]
+    },
+    {
+      "id": "L06-U12.usage.abortion.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。記事は中絶をめぐる採決の民主的な手続きに疑問を呈し、読者から投票資格の範囲を問う声が上がりました。どう答えますか。",
+      "answer": "The article questions the democratic process behind a vote on abortion. Consequently, readers ask who could vote. How would you answer?",
+      "reason": "最初の用例と比べましょう。The class chose abortion as a topic in a democratic vote. Consequently, the teacher prepared materials on both sides of the issue.　democratic が説明するのは決め方です。consequently は先の出来事と後の結果を結び、議題についての賛否までは示しません。",
+      "objectiveRefs": [
+        "L06-U12-goal-speaking"
+      ],
+      "targets": [
+        "L06-U12.usage.abortion",
+        "L06-U12.scene.abortion",
+        "L06-U12.scene.democratic",
+        "L06-U12.scene.consequently"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U12.column.1",
+      "title": "息を吸った所で条件は終わるか",
+      "category": "実験音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "読み上げる人とその場で答える人で、息継ぎの位置を同じように文法の区切りに使ってよいか。",
+      "requiredUnitRefs": [
+        "L06-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U12-goal-reading",
+        "L06-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "読み上げる人とその場で答える人で、息継ぎの位置を同じように文法の区切りに使ってよいか。",
+          "answerRefs": [
+            "L06-U12.column.1.p2",
+            "L06-U12.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U12.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U12.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U12.column.1.p1",
+          "type": "connection",
+          "body": "If the number on the back of the card is wrong, please bring the card to my desk.（カードの裏の番号が間違っていたら、私の机までカードを持ってきてください）という依頼です。wrong の後で息を吸う人の話なら、その直前までで条件を書き取れます。ところが別の人は the back の直後で息を吸いました。そこでメモを二つに分けてみましょう。最初の部分には、何がどうなったら、という判断がまだありません。後半は of the card で始まり、前半とのつながりが残っています。"
+        },
+        {
+          "id": "L06-U12.column.1.p2",
+          "type": "mechanism",
+          "body": "条件の終わりに合わせて息を吸うつもりでいても、話し始めてから「どの番号かも言わなくては」と説明を足したらどうでしょう。If the number is wrong で済む予定だった所に on the back of the card が割り込みます。先の長さが分かる読み上げより、その場で答える方が、文法の区切りにうまく合わない息継ぎが増えるかもしれません。ここから「それなら、一息で話す時間も短くなる」と予測する人もいるでしょう。"
+        },
+        {
+          "id": "L06-U12.column.1.p3",
+          "type": "evidence",
+          "body": "Wang らの研究の抄録には、十六人が二つの文章を読み、六つの質問に答えたとあります。息を吸った位置の特定には空気の流れの信号が使われました。発話の間に音が聞こえない箇所を余さず息継ぎと数える方法とは区別が必要です。その場で答える課題では、読み上げに比べて文法上不適切と判定された息継ぎの位置が多く、一息で話すまとまりの持続時間はかえって長くなっていました。"
+        },
+        {
+          "id": "L06-U12.column.1.p4",
+          "type": "alternative",
+          "body": "ここで二つの予測を別々に採点できます。区切りが合いにくいという予測は結果に合います。いつも早めに話を切り上げるからだという説明には、時間の結果が合いません。ただし、長く話したのは語を多く足したからでしょうか。同じ語数でもゆっくり言えば長くなります。区別するには、息継ぎ二回の間に何音節を何秒で言ったかも調べる必要があります。"
+        },
+        {
+          "id": "L06-U12.column.1.p5",
+          "type": "limitations",
+          "body": "説明を足したという筋は、カードの例で私たちが立てた仮説です。抄録から参加者ごとの言い直しの経緯は分かりません。読み手が必ず文法に沿うとも言えません。息継ぎを聞いた所でいったんメモを切っても、その前に条件を満たすかどうかを決められる表現がそろったかを見直します。今回なら is wrong が来るまで鉛筆を止められません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U12.column.1.c1",
+          "statement": "十六人の音読と自発発話を比べる研究で、後者の方が文法上不適切と判定された息継ぎが多く、息継ぎ間のまとまりは長く続いた。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucBreath",
+              "locator": "PubMed PMID 20588052、Abstract の Methods と Results",
+              "relation": "呼吸の位置を文法の境と同一視できるかという問いと、区切りが合わないなら短くなるという予測を分けた。"
+            }
+          ],
+          "limitations": "抄録で確認した二課題の比較で、特定のカードの説明を足したことが原因という証拠はない。",
+          "blockRef": "L06-U12.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucBreath"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U12.column.2",
+      "title": "質問しなかったら案内係は消えるか",
+      "category": "語用論と条件文",
+      "depth": "phenomenon",
+      "summaryQuestion": "if の後に来る内容が成り立たないときにも、残りを事実として引き継げるのはどんな場合か。",
+      "requiredUnitRefs": [
+        "L06-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U12-goal-reading",
+        "L06-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "if の後に来る内容が成り立たないときにも、残りを事実として引き継げるのはどんな場合か。",
+          "answerRefs": [
+            "L06-U12.column.2.p2",
+            "L06-U12.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U12.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U12.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U12.column.2.p1",
+          "type": "connection",
+          "body": "博物館の受付で、交代する前の人がこんなことを言いました。If you have any questions, our guide is in Room Four.（質問があれば、案内係は四番の部屋にいますよ）。あなたには今のところ質問がありません。そこで、部屋ごとに職員の居場所を記す表に案内係の名前を書いてよいでしょうか。「もし質問があれば」という条件の成立を待たないと、居場所は分からないのでしょうか。"
+        },
+        {
+          "id": "L06-U12.column.2.p2",
+          "type": "mechanism",
+          "body": "後半を変えずに、前半だけを If the tour has already started（見学会がもう始まっているなら）に替えます。開始前は受付にいて、開始後は四番の部屋に移る担当だとしましょう。見学会が始まったか分からなければ、この情報で居場所は決まりません。一方、初めの人が教えたのは、普段からそこにいる係の居場所で、質問があるかどうかは、その情報があなたの役に立つ場面を指定するだけだと読むのが自然です。"
+        },
+        {
+          "id": "L06-U12.column.2.p3",
+          "type": "evidence",
+          "body": "Goebel は論文の冒頭で、条件が成り立つ範囲に主張を限る例と、条件が成り立つかどうかにかかわらず後半が事実だと伝わる例を並べています。後者は案内の例に近い働きで、研究上は、ある有名なお菓子の例にちなんで「ビスケット条件文」と呼ばれます。同じ if を使えるのに、聞き手は後半をどこまで事実とみなすのでしょう。そこが説明を要する点です。"
+        },
+        {
+          "id": "L06-U12.column.2.p4",
+          "type": "alternative",
+          "body": "案内係の例でも別の仕組みを考えてみましょう。質問がある人は来場前にそれを登録し、一件でも登録があった会に限って案内係が四番の部屋に待機する制度です。あなたが今回の唯一の来場者で、登録の有無が係の配置を左右するなら、同じ英文を聞いても、まだ登録状況が分からない同僚は表を埋められません。「質問」に関する条件なら必ず案内の前置きになる、という考えはうまくいきません。"
+        },
+        {
+          "id": "L06-U12.column.2.p5",
+          "type": "limitations",
+          "body": "元の受付が常駐制なら、いま質問がなくても係の居場所を書けます。予約に応じた配置なら、入口で制度を確かめる必要があります。この比較は、話し手が本当のことを伝え、表を書く間に係が移動しないと仮定しています。また、後半が please call という依頼なら、そもそも実行済みの事実を報告していません。居場所の説明と依頼をまず分けてから、if の役割を考えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U12.column.2.c1",
+          "statement": "仮定の範囲に限った主張と、条件の成否にかかわらず主節の内容が成り立つと伝わる条件文との対比がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucBiscuit",
+              "locator": "Goebel §1、pp. 377–378、例1〜4の直後の対比",
+              "relation": "案内係の配置が質問の有無に依存する仕組みを仮定し、同じ発話でも後半をそのまま転記できるか検討した。"
+            }
+          ],
+          "limitations": "二通りの受付は自作で、依存関係の有無だけで全ての条件文を分類できるという理論を確定していない。",
+          "blockRef": "L06-U12.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucBiscuit"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

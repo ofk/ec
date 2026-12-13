@@ -1,0 +1,55 @@
+{
+  "id": "review-upper-L06-U11",
+  "schemaVersion": 1,
+  "entityId": "L06-U11",
+  "contentHash": "d2b52672efa099add26253544b38116d1cc00a13084bc6c5892ada96d1de86fb",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bImprove",
+      "locator": "improve、動詞の定義と米音",
+      "check": "自分の速度や得点などが良くなる使い方、何かを良くする使い方を確認。発音の後半に主強勢がある。"
+    },
+    {
+      "sourceRef": "bUnexpected",
+      "locator": "only to do something、idiom の定義",
+      "check": "意外な結果の表現と照合。必要が生じた場合の達成判定は辞書にない自作例での検討と区別。"
+    },
+    {
+      "sourceRef": "bOnly",
+      "locator": "only adverb (NOT MORE)",
+      "check": "活動などをある範囲に限定する意味を確認。第一コラムで戻った用事を確認一つに限る読みと整合。"
+    },
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Infinitive of purpose",
+      "check": "何のためにという問いに答える用法を確認。目的を述べた文だけで達成を主張していない。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "Sentence stress の定義と Example、In the classroom",
+      "check": "話し手が何を伝えたいかで強勢の中心が変わり得る。速度と飛ばした行を対照する例は練習用に限定している。"
+    },
+    {
+      "sourceRef": "bDeadline",
+      "locator": "Materials and methods の参加者・提示手順、Effect of deadlines on response time and accuracy の四条件比較",
+      "check": "800ミリ秒で範囲をそろえた反応時間の平均602・519・525、正答率96・90・90％と、全体での94・90・90％、補正後の判定の違いを確認。自由回答だけの回と締め切りありの回の自由回答枠を混同していない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "improve 508位と creature 2526位から sake 2537位までの見出し順位を原表と照合。fancy は形容詞、chat は名詞の一義に絞っている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "tried と only to の並びが、試みと実際の結果を同じ台本の中で示す。I had skipped の時点も自然。追加の語では for the sake of の目的と participation の参加者・参加先の区別が明示されている。",
+  "translation": "飛ばした行とそれに気付いた時点、誤りが増えたのか得点が上がったのかを訳し分ける。歌詞を間違えた事実から速く歌えたとは推定しない。",
+  "scope": "繰り返した課題での時間と項目数を比べ、次に点検する点を選ぶ。議場や詩の語彙は別の例文から使い直し、専門知識を前提にしない。",
+  "audio": "improve と participation の主強勢、二種類の変化を目立たせる練習、台本と復習・単語を含む音声割当を点検。実音声の試聴はしていない。",
+  "assessment": "住所の誤りは初回にどの箇所かが不明。梱包で中身とラベルを別に確認する転移が成立する。試験は日付、正答、地名を使い、目的と結果の読み、速度と精度の独立した説明が要る。"
+}

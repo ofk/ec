@@ -1,0 +1,39 @@
+{
+  "id": "review-upper-L06-U11.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U11.column.1",
+  "contentHash": "77d0ad0c5ee21fd2001db9aa56120b64faa908ba034d55ec6076b40ffb584f5d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bOnly",
+      "locator": "only adverb (NOT MORE)",
+      "check": "活動などをある範囲に限定する意味を確認。第一コラムで戻った用事を確認一つに限る読みと整合。"
+    },
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Infinitive of purpose",
+      "check": "何のためにという問いに答える用法を確認。目的を述べた文だけで達成を主張していない。"
+    },
+    {
+      "sourceRef": "bUnexpected",
+      "locator": "only to do something、idiom の定義",
+      "check": "意外な結果の表現と照合。必要が生じた場合の達成判定は辞書にない自作例での検討と区別。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "only to の解釈に絞る。用事を一つに絞る場合と、再確認の必要が生じた場合の双方で未達成を許し、発見なら矛盾する反例まである。意外な結果を直ちに作業完了と読む誤りをよく捕らえた。"
+}

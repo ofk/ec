@@ -1,0 +1,1701 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aBecause",
+    "aSentenceStress",
+    "basicArg",
+    "aNegReason",
+    "aNonresponse",
+    "ngsl"
+  ],
+  "introduction": "不便だという声を受け、次の試行に賛成かどうかを伝えます。相手がすぐ決めたいのは、どこまで変えるかです。手元の記録を見て、例を一つ選びます。なぜその提案に結び付くのか、どこから先は別の調査が要るのかも考えてください。",
+  "summary": "理由を聞いた人が、何をどこまで試せばよいか言い返せましたか。話が広がりすぎたら対象を限定する語を、理由が弱ければ観察と提案を結ぶ一文を加えます。翌日は別の提案で、今度は聞き手として聞き返す部分を一つ選びます。",
+  "words": [
+    {
+      "id": "L06-U10.focus.support",
+      "lemma": "support",
+      "pos": "動詞",
+      "forms": [
+        "support",
+        "supports",
+        "supported",
+        "supporting"
+      ],
+      "ipa": "/səˈpɔrt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U10-term-support",
+        "rightsRef": "formant",
+        "sha256": "faa0cfac0271bed88409092b83c427d662a39d85493f8c3692d0ca328f4fe117",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "提案などに賛成する",
+      "register": "会議や意見書でどの案に賛成か表せます。動詞のすぐ後ろに提案や計画を置きます。資金や作業を引き受けるという約束まで含めるには、具体的な行動も伝えます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 272。語義別の順位ではありません。",
+      "pattern": "I support a quiet room for the reading club because the music next door is loud on Fridays.　金曜は隣の音楽が大きいので、読書クラブ用に静かな部屋を設ける案に賛成です。",
+      "exampleRef": "L06-U10.worked"
+    },
+    {
+      "id": "L06-U10.scene.poet",
+      "lemma": "poet",
+      "pos": "名詞",
+      "forms": [
+        "poet",
+        "poets"
+      ],
+      "ipa": "/ˈpoʊət/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U10-term-poet",
+        "rightsRef": "formant",
+        "sha256": "598edeae7bf6a31680691f2ae60459356fc77d37ce6e6a54e8821460f3b70020",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "詩人",
+      "register": "introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "selection": "NGSL 1.2 見出し順位 2515。語義別の順位ではありません。",
+      "pattern": "Was the ceremony for the poet or the scholar?　式典は詩人と学者のどちらのためでしたか。",
+      "exampleRef": "L06-U10.usage.poet.example"
+    },
+    {
+      "id": "L06-U10.scene.scholar",
+      "lemma": "scholar",
+      "pos": "名詞",
+      "forms": [
+        "scholar",
+        "scholars"
+      ],
+      "ipa": "/ˈskɑlɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U10-term-scholar",
+        "rightsRef": "formant",
+        "sha256": "c10aa24ffaf5286c3b380ade83662f381d264f3093466436f375c846d60d9680",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "学者",
+      "register": "introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "selection": "NGSL 1.2 見出し順位 2522。語義別の順位ではありません。",
+      "pattern": "Was the ceremony for the poet or the scholar?　式典は詩人と学者のどちらのためでしたか。",
+      "exampleRef": "L06-U10.usage.poet.example"
+    },
+    {
+      "id": "L06-U10.scene.ceremony",
+      "lemma": "ceremony",
+      "pos": "名詞",
+      "forms": [
+        "ceremony"
+      ],
+      "ipa": "/ˈsɛrəmoʊni/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U10-term-ceremony",
+        "rightsRef": "formant",
+        "sha256": "0592dd432f80fe75d9dbcd9845e80e89c8792de0d63314f3fbbb04195a486108",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "式典",
+      "register": "introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "selection": "NGSL 1.2 見出し順位 2517。語義別の順位ではありません。",
+      "pattern": "Was the ceremony for the poet or the scholar?　式典は詩人と学者のどちらのためでしたか。",
+      "exampleRef": "L06-U10.usage.poet.example"
+    },
+    {
+      "id": "L06-U10.scene.fortune",
+      "lemma": "fortune",
+      "pos": "名詞",
+      "forms": [
+        "fortune"
+      ],
+      "ipa": "/ˈfɔrtʃən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U10-term-fortune",
+        "rightsRef": "formant",
+        "sha256": "d715d9b7c2edf157e7ca3bf8cbab77f7256283cb53cfcacb4c1006a7ef1ef29a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大金",
+      "register": "a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "selection": "NGSL 1.2 見出し順位 2516。語義別の順位ではありません。",
+      "pattern": "His stake was worth a fortune before prices fell dramatically.　価格が大幅に下がる前は彼の持ち分には莫大な価値がありました。",
+      "exampleRef": "L06-U10.usage.fortune.example"
+    },
+    {
+      "id": "L06-U10.scene.stake",
+      "lemma": "stake",
+      "pos": "名詞",
+      "forms": [
+        "stake"
+      ],
+      "ipa": "/steɪk/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U10-term-stake",
+        "rightsRef": "formant",
+        "sha256": "f5aa682eb2c44af2806371f9db418490fd9b5b1db3fde620a7811d0186a88d58",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "持ち分",
+      "register": "a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "selection": "NGSL 1.2 見出し順位 2525。語義別の順位ではありません。",
+      "pattern": "His stake was worth a fortune before prices fell dramatically.　価格が大幅に下がる前は彼の持ち分には莫大な価値がありました。",
+      "exampleRef": "L06-U10.usage.fortune.example"
+    },
+    {
+      "id": "L06-U10.scene.dramatically",
+      "lemma": "dramatically",
+      "pos": "副詞",
+      "forms": [
+        "dramatically"
+      ],
+      "ipa": "/drəˈmætɪkli/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U10-term-dramatically",
+        "rightsRef": "formant",
+        "sha256": "9a3ed72de1b46083911b304fe5114d79477743c697f26d599957000c4784216d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大幅に",
+      "register": "a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "selection": "NGSL 1.2 見出し順位 2524。語義別の順位ではありません。",
+      "pattern": "His stake was worth a fortune before prices fell dramatically.　価格が大幅に下がる前は彼の持ち分には莫大な価値がありました。",
+      "exampleRef": "L06-U10.usage.fortune.example"
+    },
+    {
+      "id": "L06-U10.scene.pile",
+      "lemma": "pile",
+      "pos": "名詞",
+      "forms": [
+        "pile"
+      ],
+      "ipa": "/paɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U10-term-pile",
+        "rightsRef": "formant",
+        "sha256": "c791a1bd703827b61cdb853016ccb9741624b53316a710ebddc79862b7ee25fb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "山積みのもの",
+      "register": "pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "selection": "NGSL 1.2 見出し順位 2518。語義別の順位ではありません。",
+      "pattern": "Did the pigs leave a pile of straw after eating the grain in the mixture?　豚は混ざった中の穀物を食べたあと、わらの山を残しましたか。",
+      "exampleRef": "L06-U10.usage.pile.example"
+    },
+    {
+      "id": "L06-U10.scene.pig",
+      "lemma": "pig",
+      "pos": "名詞",
+      "forms": [
+        "pig",
+        "pigs"
+      ],
+      "ipa": "/pɪɡ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U10-term-pig",
+        "rightsRef": "formant",
+        "sha256": "f4bba9f722aaf39666750918fd0bc1acb45c14ba5e0f6f2cde98fde4c5cb764b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "豚",
+      "register": "pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "selection": "NGSL 1.2 見出し順位 2519。語義別の順位ではありません。",
+      "pattern": "Did the pigs leave a pile of straw after eating the grain in the mixture?　豚は混ざった中の穀物を食べたあと、わらの山を残しましたか。",
+      "exampleRef": "L06-U10.usage.pile.example"
+    },
+    {
+      "id": "L06-U10.scene.mixture",
+      "lemma": "mixture",
+      "pos": "名詞",
+      "forms": [
+        "mixture"
+      ],
+      "ipa": "/ˈmɪkstʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U10-term-mixture",
+        "rightsRef": "formant",
+        "sha256": "c9dd9edca6fd9d29f14a8ac10cbe0d326b3ce12a9c41952052420408ed800d13",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "混ぜたもの",
+      "register": "pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "selection": "NGSL 1.2 見出し順位 2520。語義別の順位ではありません。",
+      "pattern": "Did the pigs leave a pile of straw after eating the grain in the mixture?　豚は混ざった中の穀物を食べたあと、わらの山を残しましたか。",
+      "exampleRef": "L06-U10.usage.pile.example"
+    },
+    {
+      "id": "L06-U10.scene.automatically",
+      "lemma": "automatically",
+      "pos": "副詞",
+      "forms": [
+        "automatically"
+      ],
+      "ipa": "/ˌɔtəˈmætɪkli/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L06-U10-term-automatically",
+        "rightsRef": "formant",
+        "sha256": "15f7a03ac039f923327ffb00a79e615cbe877398bc93c933e6039baeec9131df",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "自動的に",
+      "register": "否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2521。語義別の順位ではありません。",
+      "pattern": "Does a shorter working day automatically reduce psychological stress?　一日の労働時間が短くなれば心理的なストレスも自動的に減りますか。",
+      "exampleRef": "L06-U10.usage.automatically.example"
+    },
+    {
+      "id": "L06-U10.scene.psychological",
+      "lemma": "psychological",
+      "pos": "形容詞",
+      "forms": [
+        "psychological"
+      ],
+      "ipa": "/ˌsaɪkəˈlɑdʒɪkəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L06-U10-term-psychological",
+        "rightsRef": "formant",
+        "sha256": "67e16b9271456430fa789e06f6671e324adb9e26e0adcdfb508ac5596d92d1d7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "心理的な",
+      "register": "否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2523。語義別の順位ではありません。",
+      "pattern": "Does a shorter working day automatically reduce psychological stress?　一日の労働時間が短くなれば心理的なストレスも自動的に減りますか。",
+      "exampleRef": "L06-U10.usage.automatically.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U10.stance",
+      "form": "I support ＋ 提案 ＋ because ＋ 主語と動詞。対象を絞る表現を提案の中に添える。",
+      "meaning": "because に続く節が、どうしてその案に賛成するかを示します。提案に for this group（このグループ向けに）などを添え、どこまで賛成なのかを理由に合わせます。",
+      "conditions": "記録から出来事を一つ選びます。困っている人や場所を特定し、その人や場所に変更が役立つのはなぜかを一言で補います。試していない所への効果まで約束しないようにします。",
+      "contrast": "because the room was noisy なら「部屋が騒がしかったので」と理由を文で説明します。because of the noise は「騒音のため」と名詞を続けます。of の有無だけを替えて同じ語順にはできません。",
+      "exampleRef": "L06-U10.worked"
+    },
+    {
+      "id": "L06-U10.usage.poet",
+      "lexicalRefs": [
+        "L06-U10.scene.poet",
+        "L06-U10.scene.scholar",
+        "L06-U10.scene.ceremony"
+      ],
+      "form": "A scholar introduced the poet at the ceremony.",
+      "meaning": "式典で一人の学者がその詩人を紹介しました。",
+      "conditions": "introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "contrast": "Was the ceremony for the poet or the scholar?　式典は詩人と学者のどちらのためでしたか。",
+      "exampleRef": "L06-U10.usage.poet.example"
+    },
+    {
+      "id": "L06-U10.usage.fortune",
+      "lexicalRefs": [
+        "L06-U10.scene.fortune",
+        "L06-U10.scene.stake",
+        "L06-U10.scene.dramatically"
+      ],
+      "form": "The value of her stake rose dramatically. She made a fortune.",
+      "meaning": "彼女の持ち分の価値は大幅に上がり、彼女は大金を得ました。",
+      "conditions": "a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "contrast": "His stake was worth a fortune before prices fell dramatically.　価格が大幅に下がる前は彼の持ち分には莫大な価値がありました。",
+      "exampleRef": "L06-U10.usage.fortune.example"
+    },
+    {
+      "id": "L06-U10.usage.pile",
+      "lexicalRefs": [
+        "L06-U10.scene.pile",
+        "L06-U10.scene.pig",
+        "L06-U10.scene.mixture"
+      ],
+      "form": "The pig found a pile of grain and straw. It ate only the grain in the mixture.",
+      "meaning": "豚が穀物とわらの山を見つけ、混ざった中の穀物だけを食べました。",
+      "conditions": "pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "contrast": "Did the pigs leave a pile of straw after eating the grain in the mixture?　豚は混ざった中の穀物を食べたあと、わらの山を残しましたか。",
+      "exampleRef": "L06-U10.usage.pile.example"
+    },
+    {
+      "id": "L06-U10.usage.automatically",
+      "lexicalRefs": [
+        "L06-U10.scene.automatically",
+        "L06-U10.scene.psychological"
+      ],
+      "form": "A higher score does not automatically remove psychological pressure.",
+      "meaning": "得点が上がっても心理的な重圧が自動的になくなるわけではありません。",
+      "conditions": "否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "contrast": "Does a shorter working day automatically reduce psychological stress?　一日の労働時間が短くなれば心理的なストレスも自動的に減りますか。",
+      "exampleRef": "L06-U10.usage.automatically.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U10.sound.reason",
+      "rule": "理由の節で伝え直したい語に、いちばん目立つ高さの動きを置いてみます。この中心の強勢を核強勢と呼びます。例えば午前と午後の違いを伝えるなら、時間を示す語を際立たせます。",
+      "contrast": "最後の語がいつも中心とは限りません。相手が何を取り違えているかを想像し、その一語を訂正するつもりで理由の節だけを読み直します。",
+      "exampleRef": "L06-U10.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U10.worked",
+      "en": "I support a quiet room for the reading club because the music next door is loud on Fridays.",
+      "ja": "金曜は隣の音楽が大きいので、読書クラブ用に静かな部屋を設ける案に賛成です。",
+      "analysis": "for の先が対象、because の先が理由です。いつ困るのかが質問なら Fridays を際立たせます。ほかの曜日にも騒がしいかは分かりません。",
+      "audio": {
+        "id": "L06-U10-line-0",
+        "rightsRef": "formant",
+        "sha256": "266507647fa2e5d3454e983c66bbac7719936577099432d712a6026078eb9d69",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.stance"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "support",
+          "senseRef": "L06-U10.focus.support"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある、頻度を表すときは〜につき"
+        },
+        {
+          "surface": "quiet",
+          "gloss": "静かな"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜を求めて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "reading",
+          "gloss": "読書"
+        },
+        {
+          "surface": "club",
+          "gloss": "クラブ"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽"
+        },
+        {
+          "surface": "next",
+          "gloss": "door と合わせて隣で"
+        },
+        {
+          "surface": "door",
+          "gloss": "next door で隣の"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "loud",
+          "gloss": "音が大きい"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Fridays",
+          "gloss": "毎週金曜日"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.listening.1",
+      "en": "I support a shorter meeting because the last train leaves at nine.",
+      "ja": "終電が九時に出るので、会議を短くする案に賛成です。",
+      "analysis": "列車の種類や会議の長さでなく、出発時刻を訂正します。",
+      "audio": {
+        "id": "L06-U10-line-1",
+        "rightsRef": "formant",
+        "sha256": "8d0879f3ef80164015f930f6ba7c0a6e9b1b039cad56cc317738e7190d6a8fd7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.stance"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "support",
+          "gloss": "提案などに賛成する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある、頻度を表すときは〜につき"
+        },
+        {
+          "surface": "shorter",
+          "gloss": "より短い"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "train",
+          "gloss": "列車"
+        },
+        {
+          "surface": "leaves",
+          "gloss": "出発する"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜時に"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九時"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.listening.2",
+      "en": "I support a phone service for the island because the mail boat comes only twice a week. The town already has a phone service.",
+      "ja": "郵便船が週に二度しか来ないので、島に電話サービスを設ける案に賛成です。町にはもうあります。",
+      "analysis": "for the island で対象を取り、only twice a week を一組にして聞きます。",
+      "audio": {
+        "id": "L06-U10-line-2",
+        "rightsRef": "formant",
+        "sha256": "68536ffda8a074c8955ea150494ede40bca91eda69770a73f0179b2ec524a4c4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.stance"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "support",
+          "gloss": "提案などに賛成する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある、頻度を表すときは〜につき"
+        },
+        {
+          "surface": "phone",
+          "gloss": "電話"
+        },
+        {
+          "surface": "service",
+          "gloss": "サービス"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜を求めて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "island",
+          "gloss": "島"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mail",
+          "gloss": "郵便"
+        },
+        {
+          "surface": "boat",
+          "gloss": "船"
+        },
+        {
+          "surface": "comes",
+          "gloss": "来る"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある、頻度を表すときは〜につき"
+        },
+        {
+          "surface": "week",
+          "gloss": "週"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "town",
+          "gloss": "町"
+        },
+        {
+          "surface": "already",
+          "gloss": "すでに"
+        },
+        {
+          "surface": "has",
+          "gloss": "備えている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある、頻度を表すときは〜につき"
+        },
+        {
+          "surface": "phone",
+          "gloss": "電話"
+        },
+        {
+          "surface": "service",
+          "gloss": "サービス"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.listening.3",
+      "en": "We support the new route because it avoids the hill. It takes longer, but the walk is easier.",
+      "ja": "坂を通らずに済むので、新しい経路に賛成です。時間はかかりますが、歩くのは楽です。",
+      "analysis": "理由の中心は坂を避けることです。後ろの easier から、楽になるのは歩くことだと確認します。",
+      "audio": {
+        "id": "L06-U10-line-3",
+        "rightsRef": "formant",
+        "sha256": "c7b2ada131449f8a82a588ca736e2d111c6948cd92047d734003c2f1c1911ba8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.stance"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "support",
+          "gloss": "提案などに賛成する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "route",
+          "gloss": "経路"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "it",
+          "gloss": "その道、または所要時間を示す主語"
+        },
+        {
+          "surface": "avoids",
+          "gloss": "避ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "hill",
+          "gloss": "坂"
+        },
+        {
+          "surface": "It",
+          "gloss": "その道、または所要時間を示す主語"
+        },
+        {
+          "surface": "takes",
+          "gloss": "時間がかかる"
+        },
+        {
+          "surface": "longer",
+          "gloss": "より長く"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "walk",
+          "gloss": "歩くこと"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "easier",
+          "gloss": "より楽な"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.listening.4",
+      "en": "I support a water station near the far field because six players walked back to the main building for water. We checked only the first game.",
+      "ja": "六人の選手が水を求めて本館まで歩いて戻ったので、奥の競技場の近くに給水所を設ける案に賛成です。調べたのは第一試合だけです。",
+      "analysis": "六人という観察が遠い場所への提案を支えます。試合を一つ見ただけで一日の利用者数までは決まりません。",
+      "audio": {
+        "id": "L06-U10-line-4",
+        "rightsRef": "formant",
+        "sha256": "c30603ce0bb1f361a6ad3ea6d432a82ad25a40f505e48ba351dad8c1f093008d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.stance"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "support",
+          "gloss": "提案などに賛成する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある、頻度を表すときは〜につき"
+        },
+        {
+          "surface": "water",
+          "gloss": "水、給水"
+        },
+        {
+          "surface": "station",
+          "gloss": "拠点"
+        },
+        {
+          "surface": "near",
+          "gloss": "近くに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "far",
+          "gloss": "奥の"
+        },
+        {
+          "surface": "field",
+          "gloss": "競技場"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "six",
+          "gloss": "六人の"
+        },
+        {
+          "surface": "players",
+          "gloss": "選手たち"
+        },
+        {
+          "surface": "walked",
+          "gloss": "歩いた"
+        },
+        {
+          "surface": "back",
+          "gloss": "戻って"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜まで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "main",
+          "gloss": "主要な"
+        },
+        {
+          "surface": "building",
+          "gloss": "建物"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜を求めて"
+        },
+        {
+          "surface": "water",
+          "gloss": "水、給水"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "checked",
+          "gloss": "調べた"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "game",
+          "gloss": "試合"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.usage.poet.example",
+      "en": "A scholar introduced the poet at the ceremony.",
+      "ja": "式典で一人の学者がその詩人を紹介しました。",
+      "analysis": "introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "audio": {
+        "id": "L06-U10-line-5",
+        "rightsRef": "formant",
+        "sha256": "899e3415df4a1b6d7a802fa7bd0633d63abb086b4a926bac0c52bd0c00ee538c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.usage.poet"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "scholar",
+          "senseRef": "L06-U10.scene.scholar"
+        },
+        {
+          "surface": "introduced",
+          "gloss": "紹介した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "poet",
+          "senseRef": "L06-U10.scene.poet"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜の場で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ceremony",
+          "senseRef": "L06-U10.scene.ceremony"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.usage.fortune.example",
+      "en": "The value of her stake rose dramatically. She made a fortune.",
+      "ja": "彼女の持ち分の価値は大幅に上がり、彼女は大金を得ました。",
+      "analysis": "a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "audio": {
+        "id": "L06-U10-line-6",
+        "rightsRef": "formant",
+        "sha256": "cf7ea2296fa90236c9966bda83eefe5997d818ed5afd45aa0db42285ee4757b7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.usage.fortune"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "value",
+          "gloss": "価値"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "stake",
+          "senseRef": "L06-U10.scene.stake"
+        },
+        {
+          "surface": "rose",
+          "gloss": "上がった"
+        },
+        {
+          "surface": "dramatically",
+          "senseRef": "L06-U10.scene.dramatically"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "made",
+          "gloss": "ここでは稼いだ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "fortune",
+          "senseRef": "L06-U10.scene.fortune"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.usage.pile.example",
+      "en": "The pig found a pile of grain and straw. It ate only the grain in the mixture.",
+      "ja": "豚が穀物とわらの山を見つけ、混ざった中の穀物だけを食べました。",
+      "analysis": "pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "audio": {
+        "id": "L06-U10-line-7",
+        "rightsRef": "formant",
+        "sha256": "2a154bbf0187e8fbff3b62cb00e9b068e8aded78c7ce435b33f660c25c4fd94d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.usage.pile"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "pig",
+          "senseRef": "L06-U10.scene.pig"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "pile",
+          "senseRef": "L06-U10.scene.pile"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "grain",
+          "gloss": "穀物"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "straw",
+          "gloss": "わら"
+        },
+        {
+          "surface": "It",
+          "gloss": "その豚は"
+        },
+        {
+          "surface": "ate",
+          "gloss": "食べた"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "grain",
+          "gloss": "穀物"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mixture",
+          "senseRef": "L06-U10.scene.mixture"
+        }
+      ]
+    },
+    {
+      "id": "L06-U10.usage.automatically.example",
+      "en": "A higher score does not automatically remove psychological pressure.",
+      "ja": "得点が上がっても心理的な重圧が自動的になくなるわけではありません。",
+      "analysis": "否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "audio": {
+        "id": "L06-U10-line-8",
+        "rightsRef": "formant",
+        "sha256": "e09079b0f8251423eefbac022491e083d2e38f46ecbebd6f4016679c06db1b60",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U10.usage.automatically"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "higher",
+          "gloss": "より高い"
+        },
+        {
+          "surface": "score",
+          "gloss": "得点"
+        },
+        {
+          "surface": "does",
+          "gloss": "否定を作る助動詞"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "automatically",
+          "senseRef": "L06-U10.scene.automatically"
+        },
+        {
+          "surface": "remove",
+          "gloss": "取り除く"
+        },
+        {
+          "surface": "psychological",
+          "senseRef": "L06-U10.scene.psychological"
+        },
+        {
+          "surface": "pressure",
+          "gloss": "重圧"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I support a later lunch because our class ends at one. 一時なのは昼食ですか。",
+      "answer": "授業の終了です。",
+      "reason": "because 以下は理由です。昼食を何時にしたいかを具体的にはまだ述べていません。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「短い意見と根拠・作文」の手掛かりを探します。",
+      "answer": "I support ＋ 提案 ＋ because ＋ 主語と動詞。対象を絞る表現を提案の中に添える。",
+      "reason": "会議や意見書でどの案に賛成か表せます。動詞のすぐ後ろに提案や計画を置きます。資金や作業を引き受けるという約束まで含めるには、具体的な行動も伝えます。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading",
+        "L06-U10-goal-listening",
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.scene.poet",
+        "L06-U10.scene.scholar",
+        "L06-U10.scene.ceremony",
+        "L06-U10.scene.fortune",
+        "L06-U10.scene.stake",
+        "L06-U10.scene.dramatically",
+        "L06-U10.scene.pile",
+        "L06-U10.scene.pig",
+        "L06-U10.scene.mixture",
+        "L06-U10.scene.automatically",
+        "L06-U10.scene.psychological",
+        "L06-U10.stance",
+        "L06-U10.usage.poet",
+        "L06-U10.usage.fortune",
+        "L06-U10.usage.pile",
+        "L06-U10.usage.automatically",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。金曜は隣の音楽が大きいので、読書クラブ用に静かな部屋を設ける案に賛成です。",
+      "answer": "I support a quiet room for the reading club because the music next door is loud on Fridays.",
+      "reason": "for の先が対象、because の先が理由です。いつ困るのかが質問なら Fridays を際立たせます。ほかの曜日にも騒がしいかは分かりません。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading",
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10-completion",
+      "stage": "completion",
+      "prompt": "「机が小さすぎるので」を続けます。I support this change ___ the desks are too small. に because と because of のどちらを入れますか。",
+      "answer": "because",
+      "reason": "後ろに the desks are too small という主語と動詞を含む節があります。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading",
+        "L06-U10-goal-writing"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "理由の節を英語で復唱します。相手が十時だと思っていたら、どこを強めますか。",
+      "answer": "because the last train leaves at nine.　nine を強めます。",
+      "reason": "列車の種類や会議の長さでなく、出発時刻を訂正します。　音声を確認　I support a shorter meeting because the last train leaves at nine.　終電が九時に出るので、会議を短くする案に賛成です。",
+      "objectiveRefs": [
+        "L06-U10-goal-listening",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ],
+      "sentenceRef": "L06-U10.listening.1"
+    },
+    {
+      "id": "L06-U10.usage.poet.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。式典で一人の学者がその詩人を紹介しました。",
+      "answer": "A scholar introduced the poet at the ceremony.",
+      "reason": "introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.poet",
+        "L06-U10.scene.poet",
+        "L06-U10.scene.scholar",
+        "L06-U10.scene.ceremony"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.fortune.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼女の持ち分の価値は大幅に上がり、彼女は大金を得ました。",
+      "answer": "The value of her stake rose dramatically. She made a fortune.",
+      "reason": "a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.fortune",
+        "L06-U10.scene.fortune",
+        "L06-U10.scene.stake",
+        "L06-U10.scene.dramatically"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.pile.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。豚が穀物とわらの山を見つけ、混ざった中の穀物だけを食べました。",
+      "answer": "The pig found a pile of grain and straw. It ate only the grain in the mixture.",
+      "reason": "pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.pile",
+        "L06-U10.scene.pile",
+        "L06-U10.scene.pig",
+        "L06-U10.scene.mixture"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.automatically.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。得点が上がっても心理的な重圧が自動的になくなるわけではありません。",
+      "answer": "A higher score does not automatically remove psychological pressure.",
+      "reason": "否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.automatically",
+        "L06-U10.scene.automatically",
+        "L06-U10.scene.psychological"
+      ]
+    },
+    {
+      "id": "L06-U10-processing",
+      "stage": "processing",
+      "prompt": "On two wet mornings we watched people leave the station. At the north exit, nine people stopped in the doorway to open their umbrellas. Others had to wait behind them. At the south exit, the roof extends over the path and people opened their umbrellas outside. I support a trial of a small roof at the north exit. Which exit should we study after dark? We have not watched either exit at night. 試行を支持する理由と、夜も同じ対策が有効か判断できるかを説明します。",
+      "answer": "北口では傘を開く人が出口をふさぎました。南口のように外まで屋根があれば、戸口を離れて傘を開ける可能性があります。夜の観察はなく、同じ効果は未確認です。",
+      "reason": "二つの出口の違いは試す理由になります。通行人数などほかの違いがあるかもしれず、屋根だけの効果を確かめた記録ではありません。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10-audio-task-1",
+      "stage": "listening",
+      "prompt": "提案の対象と、理由の中の頻度を答えます。町も同じ状態ですか。",
+      "answer": "島が対象です。郵便船は週二回です。町にはすでに電話サービスがあります。",
+      "reason": "for the island で対象を取り、only twice a week を一組にして聞きます。　音声を確認　I support a phone service for the island because the mail boat comes only twice a week. The town already has a phone service.　郵便船が週に二度しか来ないので、島に電話サービスを設ける案に賛成です。町にはもうあります。",
+      "objectiveRefs": [
+        "L06-U10-goal-listening"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ],
+      "sentenceRef": "L06-U10.listening.2"
+    },
+    {
+      "id": "L06-U10-writing",
+      "stage": "writing",
+      "prompt": "昼休みに充電場所を待つ人を四人見ました。昼に限ってもう一台の充電器を試す提案を支持し、夕方の必要性は未確認と二文で書きます。",
+      "answer": "I support a second charger at lunchtime because four people were waiting to charge their phones. We have no information about the evening.",
+      "reason": "時間を提案の側にも明記し、理由の人数と、調べていない時間を分けます。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance"
+      ]
+    },
+    {
+      "id": "L06-U10-speaking",
+      "stage": "speaking",
+      "prompt": "地域の会合で、雨の中で待つ客がいたので店前の屋根の延長に賛成だと伝えます。「雪の日のためですか」と聞かれたら、観察したのは雨の日だと訂正します。",
+      "answer": "I support a longer roof because customers had to wait in the rain. I saw them in the rain. I haven't checked what happens in the snow.",
+      "reason": "雨を指す語に強い拍を置き、希望を述べる範囲と見た事実を分けます。",
+      "objectiveRefs": [
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。金曜は隣の音楽が大きいので、読書クラブ用に静かな部屋を設ける案に賛成です。",
+      "answer": "I support a quiet room for the reading club because the music next door is loud on Fridays.",
+      "reason": "理由の節で伝え直したい語に、いちばん目立つ高さの動きを置いてみます。この中心の強勢を核強勢と呼びます。例えば午前と午後の違いを伝えるなら、時間を示す語を際立たせます。",
+      "objectiveRefs": [
+        "L06-U10-goal-listening",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ],
+      "sentenceRef": "L06-U10.worked"
+    },
+    {
+      "id": "L06-U10-audio-task-2",
+      "stage": "revisit",
+      "prompt": "理由を英語で言い直し、時間の短縮が目的かを答えます。",
+      "answer": "Because it avoids the hill.　時間はむしろ長くなります。",
+      "reason": "理由の中心は坂を避けることです。後ろの easier から、楽になるのは歩くことだと確認します。　音声を確認　We support the new route because it avoids the hill. It takes longer, but the walk is easier.　坂を通らずに済むので、新しい経路に賛成です。時間はかかりますが、歩くのは楽です。",
+      "objectiveRefs": [
+        "L06-U10-goal-listening",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ],
+      "sentenceRef": "L06-U10.listening.3"
+    },
+    {
+      "id": "L06-U10.usage.poet.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。式典は詩人と学者のどちらのためでしたか。",
+      "answer": "Was the ceremony for the poet or the scholar?",
+      "reason": "最初の用例と比べましょう。A scholar introduced the poet at the ceremony.　introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing"
+      ],
+      "targets": [
+        "L06-U10.usage.poet",
+        "L06-U10.scene.poet",
+        "L06-U10.scene.scholar",
+        "L06-U10.scene.ceremony"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.fortune.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。価格が大幅に下がる前は彼の持ち分には莫大な価値がありました。",
+      "answer": "His stake was worth a fortune before prices fell dramatically.",
+      "reason": "最初の用例と比べましょう。The value of her stake rose dramatically. She made a fortune.　a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing"
+      ],
+      "targets": [
+        "L06-U10.usage.fortune",
+        "L06-U10.scene.fortune",
+        "L06-U10.scene.stake",
+        "L06-U10.scene.dramatically"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.pile.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。豚は混ざった中の穀物を食べたあと、わらの山を残しましたか。",
+      "answer": "Did the pigs leave a pile of straw after eating the grain in the mixture?",
+      "reason": "最初の用例と比べましょう。The pig found a pile of grain and straw. It ate only the grain in the mixture.　pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing"
+      ],
+      "targets": [
+        "L06-U10.usage.pile",
+        "L06-U10.scene.pile",
+        "L06-U10.scene.pig",
+        "L06-U10.scene.mixture"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.automatically.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。一日の労働時間が短くなれば心理的なストレスも自動的に減りますか。",
+      "answer": "Does a shorter working day automatically reduce psychological stress?",
+      "reason": "最初の用例と比べましょう。A higher score does not automatically remove psychological pressure.　否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "objectiveRefs": [
+        "L06-U10-goal-writing"
+      ],
+      "targets": [
+        "L06-U10.usage.automatically",
+        "L06-U10.scene.automatically",
+        "L06-U10.scene.psychological"
+      ]
+    },
+    {
+      "id": "L06-U10-audio-task-3",
+      "stage": "transfer",
+      "prompt": "大会の係に提案と根拠を英語で書き、観察の範囲と次に調べたい点を口頭で伝えます。",
+      "answer": "I support a water station by the far field because six players had to go back for water. We watched only the first game. Can we check the next one too?",
+      "reason": "六人という観察が遠い場所への提案を支えます。試合を一つ見ただけで一日の利用者数までは決まりません。　音声を確認　I support a water station near the far field because six players walked back to the main building for water. We checked only the first game.　六人の選手が水を求めて本館まで歩いて戻ったので、奥の競技場の近くに給水所を設ける案に賛成です。調べたのは第一試合だけです。",
+      "objectiveRefs": [
+        "L06-U10-goal-listening",
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ],
+      "sentenceRef": "L06-U10.listening.4"
+    },
+    {
+      "id": "L06-U10-transfer",
+      "stage": "transfer",
+      "prompt": "会場から We opened a second line for people with tickets. Their wait fell from ten minutes to four. We did not measure the wait for people buying tickets. と届きました。次回も続ける案について、対象と数値を英語でメモし、購入者の列でも試せるか口頭で答えます。",
+      "answer": "I support a second line for ticket holders because their wait fell from ten minutes to four. We could try it for buyers too, but we need to measure their wait.",
+      "reason": "短縮が記録された列を特定し、別の列での試行は提案にとどめます。待ち時間の変化の原因を一つに決めつけていません。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading",
+        "L06-U10-goal-writing",
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.focus.support",
+        "L06-U10.stance",
+        "L06-U10.sound.reason"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.poet.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。式典では詩人と学者の両方に講演を依頼しましょう。",
+      "answer": "Invite both poets and scholars to speak at the ceremony.",
+      "reason": "最初の用例と比べましょう。A scholar introduced the poet at the ceremony.　introduce の前後を入れ替えると、誰が誰を紹介したかが逆になります。at は紹介が行われた場を示します。",
+      "objectiveRefs": [
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.poet",
+        "L06-U10.scene.poet",
+        "L06-U10.scene.scholar",
+        "L06-U10.scene.ceremony"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.fortune.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。持ち分の価値は大幅に上がりましたが、費用を引いても本当に大もうけしたでしょうか。",
+      "answer": "The value of my stake rose dramatically, but did I really make a fortune after costs?",
+      "reason": "最初の用例と比べましょう。The value of her stake rose dramatically. She made a fortune.　a stake は出資して保有する分です。dramatically は変化の大きさを表し、正確な増加率は示しません。",
+      "objectiveRefs": [
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.fortune",
+        "L06-U10.scene.fortune",
+        "L06-U10.scene.stake",
+        "L06-U10.scene.dramatically"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.pile.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。豚が山を崩しました。混ざった穀物とわらはまだ分けられますか。",
+      "answer": "A pig scattered the pile. Can we still separate the mixture of grain and straw?",
+      "reason": "最初の用例と比べましょう。The pig found a pile of grain and straw. It ate only the grain in the mixture.　pile は積み上がった形、mixture は複数の材料が混ざっている状態に注目します。",
+      "objectiveRefs": [
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.pile",
+        "L06-U10.scene.pile",
+        "L06-U10.scene.pig",
+        "L06-U10.scene.mixture"
+      ]
+    },
+    {
+      "id": "L06-U10.usage.automatically.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。チームが大きくなれば自然に心理的な重圧が軽くなるか、どう確認しますか。",
+      "answer": "How would you check whether a larger team automatically reduces psychological pressure?",
+      "reason": "最初の用例と比べましょう。A higher score does not automatically remove psychological pressure.　否定文の not automatically は、別の条件を調べる余地を残します。効果が一切ないと言い切る表現ではありません。",
+      "objectiveRefs": [
+        "L06-U10-goal-speaking"
+      ],
+      "targets": [
+        "L06-U10.usage.automatically",
+        "L06-U10.scene.automatically",
+        "L06-U10.scene.psychological"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U10.column.1",
+      "title": "賛成票と理由を別々に数える",
+      "category": "否定の意味と作用域",
+      "depth": "phenomenon",
+      "summaryQuestion": "I didn't support the plan because it was cheap. と書いた人を反対側の人数に入れてよいか。",
+      "requiredUnitRefs": [
+        "L06-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U10-goal-reading",
+        "L06-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "I didn't support the plan because it was cheap. と書いた人を反対側の人数に入れてよいか。",
+          "answerRefs": [
+            "L06-U10.column.1.p2",
+            "L06-U10.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U10.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U10.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U10.column.1.p1",
+          "type": "connection",
+          "body": "会議で二つの案を比べました。安い方は歩く距離も短い案です。会議の後、係が一人分のメモを読み上げました。I didn't support the plan because it was cheap. ここから「安い案だから賛成しなかった」と記録しました。すると本人は「私はその案に賛成した」と言います。どこまでが否定されているかを変えて、どちらの発言も嘘ではない読み方を作れるでしょうか。"
+        },
+        {
+          "id": "L06-U10.column.1.p2",
+          "type": "mechanism",
+          "body": "否定が意味の上で届く範囲を作用域と呼びます。一つの読みでは「賛成しなかった」という判断が先にあり、安いことはその判断をした理由です。安すぎて質が心配だった人なら話が通ります。もう一つの読みでは「安いから賛成した」という理由の結び付きに異議を唱えています。賛成したことを認めた上で、「距離が短いからだ」と続けられます。同じ否定の形を置いても、退ける説明が異なります。"
+        },
+        {
+          "id": "L06-U10.column.1.p3",
+          "type": "evidence",
+          "body": "Bender と Kathol は、主節に否定があり、because で理由を続けた文について、主節だけを否定する読みと、理由と結果の結び付きに否定が及ぶ読みを説明しています。さらに推論のつながりを否定する場合にも触れます。ここでは実際に賛成した動機を尋ねる場面に絞り、最初の二つを借ります。論文は声の調子が区別を助けることにも言及しますが、投票の例は教材用に作ったものです。"
+        },
+        {
+          "id": "L06-U10.column.1.p4",
+          "type": "alternative",
+          "body": "文末の cheap を強く読めば本人の票が分かる、という予想も試せます。「値段が高すぎて反対したのか」と聞かれ、逆に安すぎるのが心配だったと訂正するときも、安さが賛成の理由だったと誤解された人がその理由を退けるときも、金額の安さを表す語に注意を向けられます。もっと確かな手掛かりは I supported it because the walk was shorter.（歩く距離が短いから賛成しました）という続きです。最初の読みとは両立しません。"
+        },
+        {
+          "id": "L06-U10.column.1.p5",
+          "type": "limitations",
+          "body": "最初の一文だけから反対の人数は決まりません。賛成しなかったと確認できても、棄権という選択肢があれば反対票とは限らないからです。Did you support it?（賛成しましたか）と What was your reason?（理由は何でしたか）を分けて聞き、記録も分けます。声だけで聞き分ける精度はこの対照からは測れません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U10.column.1.c1",
+          "statement": "否定の及ぶ範囲により、主節が成り立たない理由を示す読みと、因果の結び付きを退ける読みなどが生じ得る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aNegReason",
+              "locator": "§1 Semantics of Just Because Sentences、例4の前後の否定の作用域",
+              "relation": "賛否の判断と動機の記録を別にし、後から別の動機を提示することで読みを検査した。"
+            }
+          ],
+          "limitations": "論文の分析を投票の自作例に当てはめた。特定の語を強調すれば投票行動を確定できるという結果ではない。",
+          "blockRef": "L06-U10.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aNegReason"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U10.column.2",
+      "title": "回答者全員の声は全員の声か",
+      "category": "調査方法と主張の範囲",
+      "depth": "phenomenon",
+      "summaryQuestion": "全員に尋ねて、返事が全て賛成なら、全員の支持が得られたと書けるか。",
+      "requiredUnitRefs": [
+        "L06-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U10-goal-reading",
+        "L06-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "全員に尋ねて、返事が全て賛成なら、全員の支持が得られたと書けるか。",
+          "answerRefs": [
+            "L06-U10.column.2.p2",
+            "L06-U10.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U10.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U10.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U10.column.2.p1",
+          "type": "connection",
+          "body": "夜の練習を一時間延ばす提案に、クラブの二十人全員へ意見を求めました。返ってきたメールは八通で、一人一通です。八人とも賛成です。ここで I support a longer session because everyone agreed.（みんなが賛成したので、練習時間の延長を支持します）という報告を読みます。everyone には、何人分の根拠が必要でしょう。案内を送った名簿と返信の名簿を並べて考えます。"
+        },
+        {
+          "id": "L06-U10.column.2.p2",
+          "type": "mechanism",
+          "body": "everyone who replied（返事をくれた全員）と everyone in the club（クラブの全員）では、反対例を探す範囲が違います。前者なら八通を点検し、反対がなければ足ります。後者で確かめる必要があるのは二十人です。まだ根拠がない十二人も全て賛成なら支持者は二十人、全て反対なら八人です。同じ八通から出発しても、全体で過半数かどうかさえ二通りの筋書きが作れます。"
+        },
+        {
+          "id": "L06-U10.column.2.p3",
+          "type": "evidence",
+          "body": "カナダ統計局は、調査への回答が得られない場合と、一部の質問だけ回答が欠ける場合を分けています。答えなかった人と答えた人の特徴が違えば、結果に偏りが生じ得ると説明します。ここで延長の相談を練習の終了直後に送ったとします。早い列車で帰る人は移動中で、返事が翌朝になるかもしれません。そうなると回答の早さが、終了時刻についての希望と関係する可能性が出ます。"
+        },
+        {
+          "id": "L06-U10.column.2.p4",
+          "type": "alternative",
+          "body": "逆に、返事が遅れたのは全員に偶然別の用事があっただけで、希望には関係がないかもしれません。欠けた数が同じでも、返事をしやすい人の特徴が違えば、偏り方まで同じとは言えません。翌朝に同じ問いを送り直し、早く届いた八通と後から届いた回答で賛成の割合に差があるかを比べる方法があります。それでも最後まで返信しなかった人の希望は残ります。"
+        },
+        {
+          "id": "L06-U10.column.2.p5",
+          "type": "limitations",
+          "body": "八人の意見を理由に試行を提案することはできます。Eight members supported a longer session.（八人が時間の延長を支持しました）と書けば、全員の支持を主張せずに済みます。どの程度の賛成なら採用するかはクラブで決めることです。人数の集計と、今の根拠でどんな決定を許すかを分ける必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U10.column.2.c1",
+          "statement": "回答が得られず、その人たちの特徴が回答者と異なる場合には結果が偏る可能性がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aNonresponse",
+              "locator": "3.5.3 Non-sampling error の Non-response error、Total と Partial",
+              "relation": "同じ八通を保ったまま残り十二人の希望を変え、全体の賛否の取り得る範囲を調べた。"
+            }
+          ],
+          "limitations": "全員に依頼した架空のクラブの数値であり、未回答の人が延長に反対したことを示す資料ではない。",
+          "blockRef": "L06-U10.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aNonresponse"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

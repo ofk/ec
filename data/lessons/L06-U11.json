@@ -1,0 +1,1803 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U11",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bImprove",
+    "bUnexpected",
+    "bOnly",
+    "finalePurpose",
+    "aSentenceStress",
+    "bDeadline",
+    "ngsl"
+  ],
+  "introduction": "音読を二度録音しました。二度目の方が滑らかに聞こえます。さて、何が良くなったと記録しますか。読み終わるまでの時間と、読み飛ばした語を別々に調べます。狙った効果と実際の結果が違ったときの報告を練習しましょう。",
+  "summary": "試す前の予想と、試した後の事実を一つずつ読み返します。時間が縮んでも誤りが残ったら、次はその箇所をどう確認しますか。明日は長さや難しさが近い別の文で同じ方法を試し、時間と誤りの両方を記録して比べましょう。",
+  "words": [
+    {
+      "id": "L06-U11.focus.improve",
+      "lemma": "improve",
+      "pos": "動詞",
+      "forms": [
+        "improve",
+        "improves",
+        "improved",
+        "improving"
+      ],
+      "ipa": "/ɪmˈpruv/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U11-term-improve",
+        "rightsRef": "formant",
+        "sha256": "84679c014fc99c5cc3169fb87b85fefcb14fb71d167d9ae6ef269cff66458b29",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "良くなる、改善する",
+      "register": "練習の報告で、良くなったものを主語にして My speed improved.（速度が上がった）と言えます。後ろに目的語を置くと、その物事を良くするという意味にもなります。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 508。語義別の順位ではありません。",
+      "pattern": "My speed improved. I finished the page faster, only to discover that I had skipped a whole line.　速度は上がりました。そのページを前より速く読めたのに、丸一行飛ばしていたと分かりました。",
+      "exampleRef": "L06-U11.worked"
+    },
+    {
+      "id": "L06-U11.scene.creature",
+      "lemma": "creature",
+      "pos": "名詞",
+      "forms": [
+        "creature",
+        "creatures"
+      ],
+      "ipa": "/ˈkritʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U11-term-creature",
+        "rightsRef": "formant",
+        "sha256": "74723bc8f412f8902254528c3406f45a910688993351a64b8f5e3a687fe2def3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "生き物",
+      "register": "creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "selection": "NGSL 1.2 見出し順位 2526。語義別の順位ではありません。",
+      "pattern": "How did these creatures evolve before they made clothing?　衣類を作る以前にこれらの生き物はどう進化しましたか。",
+      "exampleRef": "L06-U11.usage.creature.example"
+    },
+    {
+      "id": "L06-U11.scene.evolve",
+      "lemma": "evolve",
+      "pos": "動詞",
+      "forms": [
+        "evolve",
+        "evolved"
+      ],
+      "ipa": "/ɪˈvɑlv/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U11-term-evolve",
+        "rightsRef": "formant",
+        "sha256": "005a8142175390646d13fb6dc635a131e410f71645128c62b45da5b4d036158c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "進化する",
+      "register": "creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "selection": "NGSL 1.2 見出し順位 2536。語義別の順位ではありません。",
+      "pattern": "How did these creatures evolve before they made clothing?　衣類を作る以前にこれらの生き物はどう進化しましたか。",
+      "exampleRef": "L06-U11.usage.creature.example"
+    },
+    {
+      "id": "L06-U11.scene.clothing",
+      "lemma": "clothing",
+      "pos": "名詞",
+      "forms": [
+        "clothing"
+      ],
+      "ipa": "/ˈkloʊðɪŋ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U11-term-clothing",
+        "rightsRef": "formant",
+        "sha256": "df9f03bbab1d196b9ea674c6bfc4e777b8705105b178cf251cb04c97e6ba0838",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "衣類",
+      "register": "creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "selection": "NGSL 1.2 見出し順位 2535。語義別の順位ではありません。",
+      "pattern": "How did these creatures evolve before they made clothing?　衣類を作る以前にこれらの生き物はどう進化しましたか。",
+      "exampleRef": "L06-U11.usage.creature.example"
+    },
+    {
+      "id": "L06-U11.scene.partnership",
+      "lemma": "partnership",
+      "pos": "名詞",
+      "forms": [
+        "partnership"
+      ],
+      "ipa": "/ˈpɑrtnɚʃɪp/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U11-term-partnership",
+        "rightsRef": "formant",
+        "sha256": "6067a66ae3a6a187a5eccf7e2994685c4384c983d07a1948c7519ffad251f706",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "提携",
+      "register": "clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "selection": "NGSL 1.2 見出し順位 2527。語義別の順位ではありません。",
+      "pattern": "Which clause limits participation in the partnership?　提携への参加を制限しているのはどの条項ですか。",
+      "exampleRef": "L06-U11.usage.partnership.example"
+    },
+    {
+      "id": "L06-U11.scene.participation",
+      "lemma": "participation",
+      "pos": "名詞",
+      "forms": [
+        "participation"
+      ],
+      "ipa": "/pɑrˌtɪsəˈpeɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L06-U11-term-participation",
+        "rightsRef": "formant",
+        "sha256": "98182e05afe33a0ba67fb09f2c69b0390382850d07f7130f236eaf479242d35b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "参加",
+      "register": "clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "selection": "NGSL 1.2 見出し順位 2528。語義別の順位ではありません。",
+      "pattern": "Which clause limits participation in the partnership?　提携への参加を制限しているのはどの条項ですか。",
+      "exampleRef": "L06-U11.usage.partnership.example"
+    },
+    {
+      "id": "L06-U11.scene.clause",
+      "lemma": "clause",
+      "pos": "名詞",
+      "forms": [
+        "clause"
+      ],
+      "ipa": "/klɔz/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U11-term-clause",
+        "rightsRef": "formant",
+        "sha256": "19628d0d73ad4f0a274fd9f23f7032c98bc577429df5105d92c081a95ae4d5d1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "条項",
+      "register": "clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "selection": "NGSL 1.2 見出し順位 2529。語義別の順位ではありません。",
+      "pattern": "Which clause limits participation in the partnership?　提携への参加を制限しているのはどの条項ですか。",
+      "exampleRef": "L06-U11.usage.partnership.example"
+    },
+    {
+      "id": "L06-U11.scene.penalty",
+      "lemma": "penalty",
+      "pos": "名詞",
+      "forms": [
+        "penalty",
+        "penalties"
+      ],
+      "ipa": "/ˈpɛnəlti/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U11-term-penalty",
+        "rightsRef": "formant",
+        "sha256": "feaad939e6af463cec7721cb7eee6246e96c3f493d13ad3bb7a285321aa60655",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "罰則",
+      "register": "penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "selection": "NGSL 1.2 見出し順位 2530。語義別の順位ではありません。",
+      "pattern": "Will the vote on penalties take place in this chamber?　罰則の採決はこの議場で行われますか。",
+      "exampleRef": "L06-U11.usage.penalty.example"
+    },
+    {
+      "id": "L06-U11.scene.chamber",
+      "lemma": "chamber",
+      "pos": "名詞",
+      "forms": [
+        "chamber"
+      ],
+      "ipa": "/ˈtʃeɪmbɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U11-term-chamber",
+        "rightsRef": "formant",
+        "sha256": "a1ec75a267e65904f961e2c97888bfd1ba235b2ce5f7f5b1bbaf7d6da6c5a2e6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "議場",
+      "register": "penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "selection": "NGSL 1.2 見出し順位 2531。語義別の順位ではありません。",
+      "pattern": "Will the vote on penalties take place in this chamber?　罰則の採決はこの議場で行われますか。",
+      "exampleRef": "L06-U11.usage.penalty.example"
+    },
+    {
+      "id": "L06-U11.scene.fancy",
+      "lemma": "fancy",
+      "pos": "形容詞",
+      "forms": [
+        "fancy"
+      ],
+      "ipa": "/ˈfænsi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U11-term-fancy",
+        "rightsRef": "formant",
+        "sha256": "5851ae59420bb9c00f0c921417fe9f6280598bf43821384ab3637c43a818fa49",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "凝った",
+      "register": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "selection": "NGSL 1.2 見出し順位 2532。語義別の順位ではありません。",
+      "pattern": "Why rent a fancy room just for the sake of a chat about poetry?　詩についておしゃべりするだけのために、なぜ豪華な部屋を借りるのでしょうか。",
+      "exampleRef": "L06-U11.usage.fancy.example"
+    },
+    {
+      "id": "L06-U11.scene.poetry",
+      "lemma": "poetry",
+      "pos": "名詞",
+      "forms": [
+        "poetry"
+      ],
+      "ipa": "/ˈpoʊətri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U11-term-poetry",
+        "rightsRef": "formant",
+        "sha256": "3325a565c1d7a5a115e6eea30f439e211e769ca8a6050f0add18e4eddbdbc630",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "詩",
+      "register": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "selection": "NGSL 1.2 見出し順位 2533。語義別の順位ではありません。",
+      "pattern": "Why rent a fancy room just for the sake of a chat about poetry?　詩についておしゃべりするだけのために、なぜ豪華な部屋を借りるのでしょうか。",
+      "exampleRef": "L06-U11.usage.fancy.example"
+    },
+    {
+      "id": "L06-U11.scene.chat",
+      "lemma": "chat",
+      "pos": "名詞",
+      "forms": [
+        "chat"
+      ],
+      "ipa": "/tʃæt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U11-term-chat",
+        "rightsRef": "formant",
+        "sha256": "a51a8d6074cae32983795bb9a7f2eae84d6952a31f5c8cab23d7c7060304bf19",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "おしゃべり",
+      "register": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "selection": "NGSL 1.2 見出し順位 2534。語義別の順位ではありません。",
+      "pattern": "Why rent a fancy room just for the sake of a chat about poetry?　詩についておしゃべりするだけのために、なぜ豪華な部屋を借りるのでしょうか。",
+      "exampleRef": "L06-U11.usage.fancy.example"
+    },
+    {
+      "id": "L06-U11.scene.sake",
+      "lemma": "sake",
+      "pos": "名詞",
+      "forms": [
+        "sake"
+      ],
+      "ipa": "/seɪk/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U11-term-sake",
+        "rightsRef": "formant",
+        "sha256": "af619242d3a0a6d667e46ce492555d477a7167a929c8b62c3cb6b7843a195093",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ため",
+      "register": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "selection": "NGSL 1.2 見出し順位 2537。語義別の順位ではありません。",
+      "pattern": "Why rent a fancy room just for the sake of a chat about poetry?　詩についておしゃべりするだけのために、なぜ豪華な部屋を借りるのでしょうか。",
+      "exampleRef": "L06-U11.usage.fancy.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U11.monitor",
+      "form": "主語 ＋ 過去形の動詞 ..., only to ＋ 動詞の原形 ...",
+      "meaning": "先にしたことを述べ、only to の後に、予想に反して起きた結果を続けます。「〜したのに、結局…」と、実際に起きたことを二つに分けられます。",
+      "conditions": "前の行動に「何のために」と問います。その答えなら目的です。後で実際に判明し、しかも意外だと報告している事柄なら、結果を表す読み方を試します。",
+      "contrast": "I listened again to check the name.（名前を確認するためにもう一度聞いた）では確認できたかは不明です。I listened again, only to hear the same noise.（聞き直したのに同じ雑音が聞こえただけだった）なら結果まで分かります。",
+      "exampleRef": "L06-U11.worked"
+    },
+    {
+      "id": "L06-U11.usage.creature",
+      "lexicalRefs": [
+        "L06-U11.scene.creature",
+        "L06-U11.scene.evolve",
+        "L06-U11.scene.clothing"
+      ],
+      "form": "In this story, sea creatures evolved on land and began to make clothing.",
+      "meaning": "この物語では海の生き物が陸上で進化し、衣類を作り始めました。",
+      "conditions": "creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "contrast": "How did these creatures evolve before they made clothing?　衣類を作る以前にこれらの生き物はどう進化しましたか。",
+      "exampleRef": "L06-U11.usage.creature.example"
+    },
+    {
+      "id": "L06-U11.usage.partnership",
+      "lexicalRefs": [
+        "L06-U11.scene.partnership",
+        "L06-U11.scene.participation",
+        "L06-U11.scene.clause"
+      ],
+      "form": "One clause in the partnership agreement requires student participation.",
+      "meaning": "提携協定のある条項では学生の参加が必要です。",
+      "conditions": "clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "contrast": "Which clause limits participation in the partnership?　提携への参加を制限しているのはどの条項ですか。",
+      "exampleRef": "L06-U11.usage.partnership.example"
+    },
+    {
+      "id": "L06-U11.usage.penalty",
+      "lexicalRefs": [
+        "L06-U11.scene.penalty",
+        "L06-U11.scene.chamber"
+      ],
+      "form": "The council discussed the new penalty in a quiet chamber.",
+      "meaning": "議会は静かな議場で新しい罰則を議論しました。",
+      "conditions": "penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "contrast": "Will the vote on penalties take place in this chamber?　罰則の採決はこの議場で行われますか。",
+      "exampleRef": "L06-U11.usage.penalty.example"
+    },
+    {
+      "id": "L06-U11.usage.fancy",
+      "lexicalRefs": [
+        "L06-U11.scene.fancy",
+        "L06-U11.scene.poetry",
+        "L06-U11.scene.chat",
+        "L06-U11.scene.sake"
+      ],
+      "form": "We meet for the sake of poetry and a chat. We need no fancy equipment.",
+      "meaning": "詩とおしゃべりを楽しむために集まります。凝った機材は要りません。",
+      "conditions": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "contrast": "Why rent a fancy room just for the sake of a chat about poetry?　詩についておしゃべりするだけのために、なぜ豪華な部屋を借りるのでしょうか。",
+      "exampleRef": "L06-U11.usage.fancy.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U11.sound.feedback",
+      "rule": "速度と正確さの一方だけが上がったなら、faster（より速く）と more mistakes（より多くの誤り）のように変化を伝える語をそれぞれ目立たせ、二つに分けて言います。",
+      "contrast": "早く言えば速度の改善が伝わるわけではありません。聞く側は、時間を聞いた所で一度区切り、正解数か誤りの数かを聞いてから変化の向きを判断します。",
+      "exampleRef": "L06-U11.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U11.worked",
+      "en": "My speed improved. I finished the page faster, only to discover that I had skipped a whole line.",
+      "ja": "速度は上がりました。そのページを前より速く読めたのに、丸一行飛ばしていたと分かりました。",
+      "analysis": "faster と a whole line を目立たせて比べます。飛ばしたのは読んでいた最中で、発見したのは後です。速く読めた事実だけで、二度目の方が正確だったとは判断できません。",
+      "audio": {
+        "id": "L06-U11-line-0",
+        "rightsRef": "formant",
+        "sha256": "456f7758174eeb848e61ad482ca617063ae553770a946741e9c5ff47a046ec1b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.monitor"
+      ],
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "speed",
+          "gloss": "速度"
+        },
+        {
+          "surface": "improved",
+          "senseRef": "L06-U11.focus.improve"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "finished",
+          "gloss": "読み終えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "page",
+          "gloss": "ページ"
+        },
+        {
+          "surface": "faster",
+          "gloss": "より速く"
+        },
+        {
+          "surface": "only",
+          "gloss": "to と合わせて意外な結果を導く"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "discover",
+          "gloss": "気づく"
+        },
+        {
+          "surface": "that",
+          "gloss": "気づいた内容を導く"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の時点より先に済んだことを示す"
+        },
+        {
+          "surface": "skipped",
+          "gloss": "飛ばした"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "whole",
+          "gloss": "丸ごとの"
+        },
+        {
+          "surface": "line",
+          "gloss": "行"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.listening.1",
+      "en": "I tried to speak more clearly, only to make the same mistake twice.",
+      "ja": "もっとはっきり話そうとしたのに、同じ誤りを二度してしまいました。",
+      "analysis": "初めの tried to の後は試みたことです。only to から後がその結果です。",
+      "audio": {
+        "id": "L06-U11-line-1",
+        "rightsRef": "formant",
+        "sha256": "aecd3a9e1d4d75f59980bf5e26d08133d63d967a984a54039236522bfbae7d93",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.monitor"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "tried",
+          "gloss": "試みた、やってみた"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "speak",
+          "gloss": "話す"
+        },
+        {
+          "surface": "more",
+          "gloss": "もっと"
+        },
+        {
+          "surface": "clearly",
+          "gloss": "はっきりと"
+        },
+        {
+          "surface": "only",
+          "gloss": "to と合わせて意外な結果を導く"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "make",
+          "gloss": "mistake と合わせて間違える"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "mistake",
+          "gloss": "誤り"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.listening.2",
+      "en": "I copied the names in one minute and made two mistakes. I tried again, only to make three mistakes in the same amount of time.",
+      "ja": "一分で名前を書き写し、二か所間違えました。やり直したのに同じ時間で三か所間違えました。",
+      "analysis": "three が数えるのは mistakes です。the same amount of time は初回の一分を指します。",
+      "audio": {
+        "id": "L06-U11-line-2",
+        "rightsRef": "formant",
+        "sha256": "37158344c80dec72be85064c75c57b3702482b88dbb1858fcf8e9123b2a74221",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.monitor"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "copied",
+          "gloss": "書き写した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "names",
+          "gloss": "複数の名前"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の時間で"
+        },
+        {
+          "surface": "one",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "minute",
+          "gloss": "分"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "made",
+          "gloss": "誤りをした"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "mistakes",
+          "gloss": "複数の誤り"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "tried",
+          "gloss": "試みた、やってみた"
+        },
+        {
+          "surface": "again",
+          "gloss": "もう一度"
+        },
+        {
+          "surface": "only",
+          "gloss": "to と合わせて意外な結果を導く"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "make",
+          "gloss": "mistake と合わせて間違える"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "mistakes",
+          "gloss": "複数の誤り"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の時間で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "amount",
+          "gloss": "量"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間、回"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.listening.3",
+      "en": "I spent a minute checking each answer. My score improved, but I ran out of time on the last question.",
+      "ja": "一問ずつ一分かけて答えを確認しました。点は上がりましたが、最後の問題で時間が切れました。",
+      "analysis": "each は一つずつを表します。but の前が成果、後が時間の問題です。",
+      "audio": {
+        "id": "L06-U11-line-3",
+        "rightsRef": "formant",
+        "sha256": "b4d73c9e76ce0b7795346805e73804b018497b11cbba5e25b3ee228d4870d4b7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.monitor"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "spent",
+          "gloss": "時間をかけた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "minute",
+          "gloss": "分"
+        },
+        {
+          "surface": "checking",
+          "gloss": "確認することに"
+        },
+        {
+          "surface": "each",
+          "gloss": "一つ一つの"
+        },
+        {
+          "surface": "answer",
+          "gloss": "答え"
+        },
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "score",
+          "gloss": "得点"
+        },
+        {
+          "surface": "improved",
+          "gloss": "良くなる、改善する"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "ran",
+          "gloss": "run の過去形、out of と続けて使い切った"
+        },
+        {
+          "surface": "out",
+          "gloss": "ran と of とで使い切る"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間、回"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜のところで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "question",
+          "gloss": "問題"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.listening.4",
+      "en": "I sang the song twice. I got every word right the first time. I tried to sing faster, only to mix up two words at the end.",
+      "ja": "その歌を二度歌いました。初回は歌詞を全て正しく歌えました。速く歌おうとしたのに、最後に二語を取り違えました。",
+      "analysis": "tried は意図を示します。only to の後で取り違えは分かりますが、所要時間の記録はありません。",
+      "audio": {
+        "id": "L06-U11-line-4",
+        "rightsRef": "formant",
+        "sha256": "2957c79c53b5c2847ce511db31143fbfecf4d31a488a31a0bcb01dcab61d8879",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.monitor"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "sang",
+          "gloss": "歌った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "song",
+          "gloss": "歌"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "got",
+          "gloss": "right と合わせて正しくできた"
+        },
+        {
+          "surface": "every",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "word",
+          "gloss": "単語"
+        },
+        {
+          "surface": "right",
+          "gloss": "正しく"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間、回"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "tried",
+          "gloss": "試みた、やってみた"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "sing",
+          "gloss": "歌う"
+        },
+        {
+          "surface": "faster",
+          "gloss": "より速く"
+        },
+        {
+          "surface": "only",
+          "gloss": "to と合わせて意外な結果を導く"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "mix",
+          "gloss": "up と合わせて取り違える"
+        },
+        {
+          "surface": "up",
+          "gloss": "mix と合わせて取り違える"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "words",
+          "gloss": "複数の単語"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜の時点に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "end",
+          "gloss": "終わり"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.usage.creature.example",
+      "en": "In this story, sea creatures evolved on land and began to make clothing.",
+      "ja": "この物語では海の生き物が陸上で進化し、衣類を作り始めました。",
+      "analysis": "creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "audio": {
+        "id": "L06-U11-line-5",
+        "rightsRef": "formant",
+        "sha256": "cb131b9465d1fdd923a6830eb99aa4730a57181eee4fe6065333e94441dceec9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.usage.creature"
+      ],
+      "tokens": [
+        {
+          "surface": "In",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "this",
+          "gloss": "この。"
+        },
+        {
+          "surface": "story",
+          "gloss": "物語"
+        },
+        {
+          "surface": "sea",
+          "gloss": "海の"
+        },
+        {
+          "surface": "creatures",
+          "senseRef": "L06-U11.scene.creature"
+        },
+        {
+          "surface": "evolved",
+          "senseRef": "L06-U11.scene.evolve"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の面に"
+        },
+        {
+          "surface": "land",
+          "gloss": "陸地"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "began",
+          "gloss": "始めた"
+        },
+        {
+          "surface": "to",
+          "gloss": "後続する動作を導く"
+        },
+        {
+          "surface": "make",
+          "gloss": "作る"
+        },
+        {
+          "surface": "clothing",
+          "senseRef": "L06-U11.scene.clothing"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.usage.partnership.example",
+      "en": "One clause in the partnership agreement requires student participation.",
+      "ja": "提携協定のある条項では学生の参加が必要です。",
+      "analysis": "clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "audio": {
+        "id": "L06-U11-line-6",
+        "rightsRef": "formant",
+        "sha256": "6f3c7d2b5f43f8bf09aef4941f1cbd5314ea5767546d4ff35b8bc755f3c6dc13",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.usage.partnership"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "ある一つの"
+        },
+        {
+          "surface": "clause",
+          "senseRef": "L06-U11.scene.clause"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "partnership",
+          "senseRef": "L06-U11.scene.partnership"
+        },
+        {
+          "surface": "agreement",
+          "gloss": "協定"
+        },
+        {
+          "surface": "requires",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "student",
+          "gloss": "学生の"
+        },
+        {
+          "surface": "participation",
+          "senseRef": "L06-U11.scene.participation"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.usage.penalty.example",
+      "en": "The council discussed the new penalty in a quiet chamber.",
+      "ja": "議会は静かな議場で新しい罰則を議論しました。",
+      "analysis": "penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "audio": {
+        "id": "L06-U11-line-7",
+        "rightsRef": "formant",
+        "sha256": "fc6a7ab1f7dac4e67a9fd6e769d45b49d2548192d55b00b684829c306e0bb499",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.usage.penalty"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "council",
+          "gloss": "議会"
+        },
+        {
+          "surface": "discussed",
+          "gloss": "議論した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい。"
+        },
+        {
+          "surface": "penalty",
+          "senseRef": "L06-U11.scene.penalty"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "quiet",
+          "gloss": "静かな"
+        },
+        {
+          "surface": "chamber",
+          "senseRef": "L06-U11.scene.chamber"
+        }
+      ]
+    },
+    {
+      "id": "L06-U11.usage.fancy.example",
+      "en": "We meet for the sake of poetry and a chat. We need no fancy equipment.",
+      "ja": "詩とおしゃべりを楽しむために集まります。凝った機材は要りません。",
+      "analysis": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "audio": {
+        "id": "L06-U11-line-8",
+        "rightsRef": "formant",
+        "sha256": "6229b8b81e842091131783738f8aac57c626365538ae4b164a178c6f1b1e3f8e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U11.usage.fancy"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "meet",
+          "gloss": "集まる"
+        },
+        {
+          "surface": "for",
+          "gloss": "目的を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sake",
+          "senseRef": "L06-U11.scene.sake"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "poetry",
+          "senseRef": "L06-U11.scene.poetry"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "chat",
+          "senseRef": "L06-U11.scene.chat"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "no",
+          "gloss": "少しも〜ない"
+        },
+        {
+          "surface": "fancy",
+          "senseRef": "L06-U11.scene.fancy"
+        },
+        {
+          "surface": "equipment",
+          "gloss": "機材"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U11-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I checked the list again to find my name. 私の名前が見つかったと記録できますか。",
+      "answer": "できません。探す目的までは分かります。",
+      "reason": "to find my name は何のために確認したかに答えます。見つからなかったと続けることもできます。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「自立学習の診断と反復ループ」の手掛かりを探します。",
+      "answer": "主語 ＋ 過去形の動詞 ..., only to ＋ 動詞の原形 ...",
+      "reason": "練習の報告で、良くなったものを主語にして My speed improved.（速度が上がった）と言えます。後ろに目的語を置くと、その物事を良くするという意味にもなります。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading",
+        "L06-U11-goal-listening",
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.scene.creature",
+        "L06-U11.scene.evolve",
+        "L06-U11.scene.clothing",
+        "L06-U11.scene.partnership",
+        "L06-U11.scene.participation",
+        "L06-U11.scene.clause",
+        "L06-U11.scene.penalty",
+        "L06-U11.scene.chamber",
+        "L06-U11.scene.fancy",
+        "L06-U11.scene.poetry",
+        "L06-U11.scene.chat",
+        "L06-U11.scene.sake",
+        "L06-U11.monitor",
+        "L06-U11.usage.creature",
+        "L06-U11.usage.partnership",
+        "L06-U11.usage.penalty",
+        "L06-U11.usage.fancy",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。速度は上がりました。そのページを前より速く読めたのに、丸一行飛ばしていたと分かりました。",
+      "answer": "My speed improved. I finished the page faster, only to discover that I had skipped a whole line.",
+      "reason": "faster と a whole line を目立たせて比べます。飛ばしたのは読んでいた最中で、発見したのは後です。速く読めた事実だけで、二度目の方が正確だったとは判断できません。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading",
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11-completion",
+      "stage": "completion",
+      "prompt": "練習したのに、また同じ誤りをしたと報告します。I practiced all week, only ___ the same mistake again. 空所は to make と making のどちらですか。",
+      "answer": "to make",
+      "reason": "練習に反する意外な結果を only to と動詞の原形で続けます。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading",
+        "L06-U11-goal-writing"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "予想外の結果を導く二語から最後までを英語で復唱し、回数を答えます。",
+      "answer": "only to make the same mistake twice。二度です。",
+      "reason": "初めの tried to の後は試みたことです。only to から後がその結果です。　音声を確認　I tried to speak more clearly, only to make the same mistake twice.　もっとはっきり話そうとしたのに、同じ誤りを二度してしまいました。",
+      "objectiveRefs": [
+        "L06-U11-goal-listening",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ],
+      "sentenceRef": "L06-U11.listening.1"
+    },
+    {
+      "id": "L06-U11.usage.creature.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。この物語では海の生き物が陸上で進化し、衣類を作り始めました。",
+      "answer": "In this story, sea creatures evolved on land and began to make clothing.",
+      "reason": "creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.creature",
+        "L06-U11.scene.creature",
+        "L06-U11.scene.evolve",
+        "L06-U11.scene.clothing"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.partnership.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。提携協定のある条項では学生の参加が必要です。",
+      "answer": "One clause in the partnership agreement requires student participation.",
+      "reason": "clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.partnership",
+        "L06-U11.scene.partnership",
+        "L06-U11.scene.participation",
+        "L06-U11.scene.clause"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.penalty.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。議会は静かな議場で新しい罰則を議論しました。",
+      "answer": "The council discussed the new penalty in a quiet chamber.",
+      "reason": "penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.penalty",
+        "L06-U11.scene.penalty",
+        "L06-U11.scene.chamber"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.fancy.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。詩とおしゃべりを楽しむために集まります。凝った機材は要りません。",
+      "answer": "We meet for the sake of poetry and a chat. We need no fancy equipment.",
+      "reason": "for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.fancy",
+        "L06-U11.scene.fancy",
+        "L06-U11.scene.poetry",
+        "L06-U11.scene.chat",
+        "L06-U11.scene.sake"
+      ]
+    },
+    {
+      "id": "L06-U11-processing",
+      "stage": "processing",
+      "prompt": "I typed the same five addresses twice. The first time, I finished in ninety seconds with one mistake. The second time, I checked each house number before moving on. I expected a perfect copy, only to find a mistake in a street name. This time I finished in two minutes. 速さと誤りの個数はどう変わりましたか。次回どこを確認しますか。今回の方法で直ったと断言できない点も示してください。",
+      "answer": "九十秒から二分へと遅くなり、報告された誤りは一つのままです。次は通りの名前も確かめます。初回に間違えた箇所は不明で、番地の誤りが直ったとは言えません。",
+      "reason": "expected の後ろは予想です。only to find が実際に見つけた誤りを示します。初回は個数しか述べていません。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11-audio-task-1",
+      "stage": "listening",
+      "prompt": "二度目の所要時間と、誤りの数の変化を答えてください。",
+      "answer": "一分のままで、誤りは二つから三つに増えました。",
+      "reason": "three が数えるのは mistakes です。the same amount of time は初回の一分を指します。　音声を確認　I copied the names in one minute and made two mistakes. I tried again, only to make three mistakes in the same amount of time.　一分で名前を書き写し、二か所間違えました。やり直したのに同じ時間で三か所間違えました。",
+      "objectiveRefs": [
+        "L06-U11-goal-listening"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ],
+      "sentenceRef": "L06-U11.listening.2"
+    },
+    {
+      "id": "L06-U11-writing",
+      "stage": "writing",
+      "prompt": "案内文を初回と同じ時間で書きました。今回は住所を覚えているつもりで書き始めたのに、建物名をまた忘れました。予想外の結果を不定詞で表し、次は何を照合するかも書いてください。",
+      "answer": "It took me the same amount of time. I thought I knew the address. I started writing, only to forget the building name again. Next time I'll check it against the map.",
+      "reason": "所要時間を先に述べ、予想と実際を対比します。次の照合対象を建物名に絞ります。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor"
+      ]
+    },
+    {
+      "id": "L06-U11-speaking",
+      "stage": "speaking",
+      "prompt": "案内放送の練習です。読み終えた時間は短くなりましたが、乗り場の番号を言い忘れました。英語で報告し、「速くなったなら十分ですか」と聞かれたら番号の重要性と次の対策を伝えます。",
+      "answer": "I finished faster, but I left out the platform number. No. People need that number. I'll mark it before I read.",
+      "reason": "faster と platform number をそれぞれ強く読み、聞き手が必要とする情報を対策に結び付けます。",
+      "objectiveRefs": [
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。速度は上がりました。そのページを前より速く読めたのに、丸一行飛ばしていたと分かりました。",
+      "answer": "My speed improved. I finished the page faster, only to discover that I had skipped a whole line.",
+      "reason": "速度と正確さの一方だけが上がったなら、faster（より速く）と more mistakes（より多くの誤り）のように変化を伝える語をそれぞれ目立たせ、二つに分けて言います。",
+      "objectiveRefs": [
+        "L06-U11-goal-listening",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ],
+      "sentenceRef": "L06-U11.worked"
+    },
+    {
+      "id": "L06-U11-audio-task-2",
+      "stage": "revisit",
+      "prompt": "一分は何の時間ですか。改善した点と残る問題を挙げてください。",
+      "answer": "各問の答えを確認する時間です。点は上がりましたが、最後の問題で時間が切れました。",
+      "reason": "each は一つずつを表します。but の前が成果、後が時間の問題です。　音声を確認　I spent a minute checking each answer. My score improved, but I ran out of time on the last question.　一問ずつ一分かけて答えを確認しました。点は上がりましたが、最後の問題で時間が切れました。",
+      "objectiveRefs": [
+        "L06-U11-goal-listening",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ],
+      "sentenceRef": "L06-U11.listening.3"
+    },
+    {
+      "id": "L06-U11.usage.creature.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。衣類を作る以前にこれらの生き物はどう進化しましたか。",
+      "answer": "How did these creatures evolve before they made clothing?",
+      "reason": "最初の用例と比べましょう。In this story, sea creatures evolved on land and began to make clothing.　creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing"
+      ],
+      "targets": [
+        "L06-U11.usage.creature",
+        "L06-U11.scene.creature",
+        "L06-U11.scene.evolve",
+        "L06-U11.scene.clothing"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.partnership.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。提携への参加を制限しているのはどの条項ですか。",
+      "answer": "Which clause limits participation in the partnership?",
+      "reason": "最初の用例と比べましょう。One clause in the partnership agreement requires student participation.　clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing"
+      ],
+      "targets": [
+        "L06-U11.usage.partnership",
+        "L06-U11.scene.partnership",
+        "L06-U11.scene.participation",
+        "L06-U11.scene.clause"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.penalty.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。罰則の採決はこの議場で行われますか。",
+      "answer": "Will the vote on penalties take place in this chamber?",
+      "reason": "最初の用例と比べましょう。The council discussed the new penalty in a quiet chamber.　penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing"
+      ],
+      "targets": [
+        "L06-U11.usage.penalty",
+        "L06-U11.scene.penalty",
+        "L06-U11.scene.chamber"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.fancy.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。詩についておしゃべりするだけのために、なぜ豪華な部屋を借りるのでしょうか。",
+      "answer": "Why rent a fancy room just for the sake of a chat about poetry?",
+      "reason": "最初の用例と比べましょう。We meet for the sake of poetry and a chat. We need no fancy equipment.　for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "objectiveRefs": [
+        "L06-U11-goal-writing"
+      ],
+      "targets": [
+        "L06-U11.usage.fancy",
+        "L06-U11.scene.fancy",
+        "L06-U11.scene.poetry",
+        "L06-U11.scene.chat",
+        "L06-U11.scene.sake"
+      ]
+    },
+    {
+      "id": "L06-U11-audio-task-3",
+      "stage": "transfer",
+      "prompt": "正確さの変化を英語で書き、速さについて分からない点と、次の試し方を口頭で伝えてください。",
+      "answer": "I got every word right, then mixed up two words. I don't know if I actually sang faster. I'll time both attempts next time.",
+      "reason": "tried は意図を示します。only to の後で取り違えは分かりますが、所要時間の記録はありません。　音声を確認　I sang the song twice. I got every word right the first time. I tried to sing faster, only to mix up two words at the end.　その歌を二度歌いました。初回は歌詞を全て正しく歌えました。速く歌おうとしたのに、最後に二語を取り違えました。",
+      "objectiveRefs": [
+        "L06-U11-goal-listening",
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ],
+      "sentenceRef": "L06-U11.listening.4"
+    },
+    {
+      "id": "L06-U11-transfer",
+      "stage": "transfer",
+      "prompt": "梱包の作業記録です。We packed five boxes in six minutes and forgot one label. We checked the labels on the next five boxes, only to find that one box was empty. We took six minutes again. 時間と二種類の失敗を英語で報告し、次の五箱で何を測って確かめるか提案します。「二度目はラベルを全部貼りましたか」と問われたら、書いてある範囲で答えます。",
+      "answer": "Both rounds took six minutes. We missed a label, then found an empty box. Let's time the next five boxes and check the contents and labels. We checked the labels, but the record doesn't say whether we put them all on.",
+      "reason": "二回とも五箱が単位です。確認したという行動とラベルが全てそろったという結果は分けて扱います。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading",
+        "L06-U11-goal-writing",
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.focus.improve",
+        "L06-U11.monitor",
+        "L06-U11.sound.feedback"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.creature.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。寒い土地で進化した生き物を描きましょう。衣類は必要でしょうか。",
+      "answer": "Draw a creature that evolved in the cold. Would it need clothing?",
+      "reason": "最初の用例と比べましょう。In this story, sea creatures evolved on land and began to make clothing.　creature は一体ずつ数えます。clothing は身につけるものをまとめた言い方なので、ここでは複数の品でも s を付けません。",
+      "objectiveRefs": [
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.creature",
+        "L06-U11.scene.creature",
+        "L06-U11.scene.evolve",
+        "L06-U11.scene.clothing"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.partnership.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。小企業も参加できるよう提携協定に条項を加えましょう。",
+      "answer": "Add a clause to the partnership agreement to allow participation by small firms.",
+      "reason": "最初の用例と比べましょう。One clause in the partnership agreement requires student participation.　clause は協定の一部です。何への参加かは participation in、誰による参加かは participation by で示せます。",
+      "objectiveRefs": [
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.partnership",
+        "L06-U11.scene.partnership",
+        "L06-U11.scene.participation",
+        "L06-U11.scene.clause"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.penalty.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。支払い遅延への罰則について議場で何が語られたか報告してください。",
+      "answer": "Report what was said in the chamber about the penalty for late payment.",
+      "reason": "最初の用例と比べましょう。The council discussed the new penalty in a quiet chamber.　penalty for の後には罰則の対象となる行為を置きます。in the chamber はこの例では議論の場所です。",
+      "objectiveRefs": [
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.penalty",
+        "L06-U11.scene.penalty",
+        "L06-U11.scene.chamber"
+      ]
+    },
+    {
+      "id": "L06-U11.usage.fancy.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。詩について静かにおしゃべりするために、豪華な夕食をやめませんか。",
+      "answer": "For the sake of a quiet chat about poetry, could we skip the fancy dinner?",
+      "reason": "最初の用例と比べましょう。We meet for the sake of poetry and a chat. We need no fancy equipment.　for the sake of で大切にする目的を示します。a chat はひとしきりの会話、poetry は詩という分野を見ています。",
+      "objectiveRefs": [
+        "L06-U11-goal-speaking"
+      ],
+      "targets": [
+        "L06-U11.usage.fancy",
+        "L06-U11.scene.fancy",
+        "L06-U11.scene.poetry",
+        "L06-U11.scene.chat",
+        "L06-U11.scene.sake"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U11.column.1",
+      "title": "「確認するためだけに」と「確認する羽目に」",
+      "category": "構文の意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "only to が続いたら、その後の内容は実際に起きた結果だと記録してよいのか。",
+      "requiredUnitRefs": [
+        "L06-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U11-goal-reading",
+        "L06-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "only to が続いたら、その後の内容は実際に起きた結果だと記録してよいのか。",
+          "answerRefs": [
+            "L06-U11.column.1.p2",
+            "L06-U11.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U11.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U11.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U11.column.1.p1",
+          "type": "connection",
+          "body": "次の文から作業報告を作ります。I went back only to check the number.（番号を確認するためだけに戻った）。ここまで読んだとき、担当者が戻ったことは記録できます。では、もう確認を済ませたと書いてもよいでしょうか。本編で「結局こうなった」という結果を only to で表したことを思い出してください。今回もそのまま使えるでしょうか。"
+        },
+        {
+          "id": "L06-U11.column.1.p2",
+          "type": "mechanism",
+          "body": "戻った理由を尋ねられたとします。別の品を取りに行ったのか、挨拶をしたかったのか。そこで冒頭の答えを使えば、「確認以外に用はなかった」と候補を絞れます。to check the number は「何のために」の答えになり、only はその目的を一つに絞る働きをしています。ここに But the office was locked, so I couldn't check it.（でも事務室に鍵がかかっていて、確認できなかった）と続けても矛盾しません。"
+        },
+        {
+          "id": "L06-U11.column.1.p3",
+          "type": "evidence",
+          "body": "英語の学習辞典には、only が活動などの範囲を限定する説明と、only to の後に意外な出来事を続ける説明があります。では、同じ人が前日に番号を確認したとしましょう。I went back for my bag, only to have to check the number again.（かばんを取りに戻ったら、結局また番号を確認しなければならなくなった）。戻った目的はかばんです。予想外に生じたのは再確認の必要です。形が重なるのに、限定の対象を探すだけでは出来事の順序を説明しにくくなります。"
+        },
+        {
+          "id": "L06-U11.column.1.p4",
+          "type": "alternative",
+          "body": "ここで「結果なら何でも実施済み」とする仮説も点検しましょう。後者に「結局、確認できなかった」と続けたら矛盾しますか。必要が生じたところで事務室が閉まっていたのなら、「必要だった」と「できなかった」は両立します。対して I went back, only to find the wrong number on the form.（戻ったら、用紙に間違った番号が書かれているのを見つけた）なら、間違いを見つけていないと続けると、今度はその発見と食い違います。"
+        },
+        {
+          "id": "L06-U11.column.1.p5",
+          "type": "limitations",
+          "body": "結果を読むときも、何を事実として述べたのかを動詞ごと拾う必要があります。チェック表に「戻った」「確認する必要が生じた」「確認を済ませた」と三つ欄を作ってください。目的を述べた文だけなら最初の一つ、かばんを取りに行った報告なら最初の二つに印を付けられます。コンマや聞こえた間だけで読みを決めず、作業の完了が大切なら Did you check it?（確認しましたか）と確かめましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U11.column.1.c1",
+          "statement": "副詞 only には、述べた人や量、活動などに範囲を限定する使い方がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bOnly",
+              "locator": "only adverb (NOT MORE) の定義",
+              "relation": "限定する対象が目的の一つである場合を、複数の用事を候補にした作例で検討した。"
+            }
+          ],
+          "limitations": "自作の報告文を特定の文脈でどう解釈した人が多いかは示さない。",
+          "blockRef": "L06-U11.column.1.p3"
+        },
+        {
+          "id": "L06-U11.column.1.c2",
+          "statement": "to 不定詞は何のための行動かを表せる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "finalePurpose",
+              "locator": "Infinitive of purpose",
+              "relation": "目的だけを述べた後に未達成を告げられる例を作った。"
+            }
+          ],
+          "limitations": "only が付く全ての例の判別法は示していない。",
+          "blockRef": "L06-U11.column.1.p3"
+        },
+        {
+          "id": "L06-U11.column.1.c3",
+          "statement": "only to に動詞を続け、意外なことが生じたと表す用法がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bUnexpected",
+              "locator": "only to do something の定義",
+              "relation": "予想外に必要になったことと、達成したことを別の欄に割り当てた。"
+            }
+          ],
+          "limitations": "結果の一部に義務が含まれる場合の達成判定は、自作の対比からの推論である。",
+          "blockRef": "L06-U11.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bOnly",
+        "finalePurpose",
+        "bUnexpected"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U11.column.2",
+      "title": "制限時間で速くなったのは、誰のどの答えか",
+      "category": "認知心理学・測定",
+      "depth": "phenomenon",
+      "summaryQuestion": "時間制限のある課題で反応が速かったとき、遅い答えを集計できなくなっただけという説明をどう調べるか。",
+      "requiredUnitRefs": [
+        "L06-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U11-goal-reading",
+        "L06-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "時間制限のある課題で反応が速かったとき、遅い答えを集計できなくなっただけという説明をどう調べるか。",
+          "answerRefs": [
+            "L06-U11.column.2.p2",
+            "L06-U11.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U11.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U11.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U11.column.2.p1",
+          "type": "connection",
+          "body": "本編の比較を少し変えます。点が左へ動くか右へ動くかを見てキーを押す練習です。自由に答えたときの所要時間が、四百、六百、七百、千五百ミリ秒だったとします。平均は八百ミリ秒です。次は八百ミリ秒で受付を締め切ります。反応を一つも速めなくても、記録できた三件だけの平均は約五百六十七ミリ秒です。タイマーを入れただけで練習が成功したように見えませんか。"
+        },
+        {
+          "id": "L06-U11.column.2.p2",
+          "type": "mechanism",
+          "body": "この例では、制限時間を設けると比べる対象まで変わります。締め切りで記録に残らない遅い反応があるなら、まず制限のない方でも同じ範囲の時間だけを集めてみます。さきほどの数字なら、どちらの平均も約五百六十七ミリ秒です。この方法でなお平均が違えば、同じ反応の列から遅い分を機械的に除いただけという説明では足りなくなります。"
+        },
+        {
+          "id": "L06-U11.column.2.p3",
+          "type": "evidence",
+          "body": "Karşılar らの研究では、参加者は点の集団の動きを見て左右を答えました。締め切りのない回の課題と、八百または千ミリ秒の締め切りがある課題などを比較しています。反応時間を八百ミリ秒までにそろえた解析で、自由回答だけの回の平均は六百二ミリ秒、短い締め切りでは五百十九ミリ秒、長い方では五百二十五ミリ秒でした。いずれの制限下の平均も、自由回答だけの回より有意に短いという報告です。"
+        },
+        {
+          "id": "L06-U11.column.2.p4",
+          "type": "alternative",
+          "body": "では短時間で同じ質の答えが出たのでしょうか。八百ミリ秒未満の答えに絞った正答率の平均は、自由回答だけの回が九六％、制限のある二条件がいずれも九〇％でした。しかも、遅い答えも含めて集計し直すと、自由回答だけの回は九四％になり、複数の比較を行うための補正後は、そこから二つの制限条件への差は統計的に有意とは言えませんでした。含める答えを変えると、数値も、差について言えることも変わります。"
+        },
+        {
+          "id": "L06-U11.column.2.p5",
+          "type": "limitations",
+          "body": "冒頭の四件は仕組みを見るための架空の記録です。研究では自由回答だけの回が先にあり、集計範囲をそろえても慣れの影響まで消えるわけではありません。点の方向の判断を英語の聞き取りと同じ速さで行えるとも言えません。自分の練習には「何件中、時間内に何件答え、そのうち何件正しかったか」と残してみてください。速度の変化が、遅かった答えの消失だけで生じ得るかを点検できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U11.column.2.c1",
+          "statement": "点の運動方向を判断する実験で、反応時間を八百ミリ秒までにそろえても、締め切りのある二条件は自由回答だけの回より平均反応時間が短かった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bDeadline",
+              "locator": "Materials and methods の Participants と Stimuli and procedure、Effect of deadlines on response time and accuracy の時間制限をそろえた解析と全件の解析",
+              "relation": "遅いデータが落ちる作用だけを仮定した架空の四件と、実際の時限課題を対比した。"
+            }
+          ],
+          "limitations": "先に自由回答の回を行う構成で、英語の練習法の効率を検証したものではない。",
+          "blockRef": "L06-U11.column.2.p3"
+        },
+        {
+          "id": "L06-U11.column.2.c2",
+          "statement": "自由回答だけの回と締め切り二条件の正答率の差は、八百ミリ秒未満に絞る場合と全件で、補正後の有意性の判定が異なった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bDeadline",
+              "locator": "Effect of deadlines on response time and accuracy の正答率に関する四条件の分析と Holm-Bonferroni 補正",
+              "relation": "集計の範囲によって速度だけでなく正確さの比較も変わる例とした。"
+            }
+          ],
+          "limitations": "有意差を認めない結果を、正答率の一致や速さと正確さに関係がないことの証明にはできない。",
+          "blockRef": "L06-U11.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bDeadline"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
