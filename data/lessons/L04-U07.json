@@ -1,0 +1,698 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L04-U07",
+  "sourceRefs": [
+    "basicVerb",
+    "ngsl",
+    "juniorGuide"
+  ],
+  "introduction": "撮影会の準備で機材を貸し、確認作業を任せます。貸してよいと言った人、点検を望んだ人、実際に手を動かす人を別の欄に記入してみましょう。",
+  "summary": "人の前の動詞で許可・希望・指示・依頼を区別します。人の後ろでは let なら原形、want・tell・ask なら to と原形の組です。",
+  "words": [
+    {
+      "id": "L04-U07.let.permit",
+      "lemma": "let",
+      "pos": "動詞",
+      "ipa": "/lɛt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "let",
+        "lets",
+        "letting"
+      ],
+      "meaning": "人が何かするのを許す。",
+      "pattern": "let me check",
+      "exampleRef": "L04-U07.s1",
+      "register": "会話の申し出にも用います。過去も let。",
+      "selection": "NGSL 1.2 見出し順位 174。語義別の順位は不明。「作業を任せる人と許可を区別する」課題に使う。",
+      "audio": {
+        "id": "L04-U07-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a8a31dfc637c5d5532a9db52bde80954ff314f1b113fcc782be8bd6c925d69b8"
+      }
+    },
+    {
+      "id": "L04-U07.want.desire",
+      "lemma": "want",
+      "pos": "動詞",
+      "ipa": "/wɑnt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "want",
+        "wants",
+        "wanted",
+        "wanting"
+      ],
+      "meaning": "人に〜してほしいと思う。",
+      "pattern": "want him to check",
+      "exampleRef": "L04-U07.s2",
+      "register": "本人に言うと強い希望に聞こえる場合があります。",
+      "selection": "NGSL 1.2 見出し順位 76。語義別の順位は不明。「作業を任せる人と許可を区別する」課題に使う。",
+      "audio": {
+        "id": "L04-U07-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4178642e3d0fb4d4ad4c6c97213c793926b1eefc4521eaa6d496fab7f19892c9"
+      }
+    },
+    {
+      "id": "L04-U07.tell.direct",
+      "lemma": "tell",
+      "pos": "動詞",
+      "ipa": "/tɛl/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "tell",
+        "tells",
+        "told",
+        "telling"
+      ],
+      "meaning": "人に〜するように言う。",
+      "pattern": "tell me to check",
+      "exampleRef": "L04-U07.s5",
+      "register": "ここでは指示。頼み事なら ask が使えます。",
+      "selection": "NGSL 1.2 見出し順位 103。語義別の順位は不明。「作業を任せる人と許可を区別する」課題に使う。",
+      "audio": {
+        "id": "L04-U07-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "746a106e0da9a8a9f195f3659f448a2d865c05755e6d8d2bc88432d04e3eff88"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U07.control",
+      "form": "let ＋ 人 ＋ 原形 ／ want・tell・ask ＋ 人 ＋ to ＋ 原形",
+      "meaning": "let は許可し、want は希望し、tell は指示し、ask は依頼します。後ろの動詞の動作主は途中の「人」です。",
+      "conditions": "人称代名詞なら I を me、he を him のように目的格にします。I let him go. と I told him to go. では行く人は同じですが、許可と指示が異なります。",
+      "contrast": "I want to go. なら行きたいのは私。I want you to go. なら行ってほしい相手はあなた。命令が届いたかどうかも別問題です。",
+      "exampleRef": "L04-U07.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U07.sound.bare",
+      "rule": "to は強調しないとき子音の前で /tə/ になり得ます。me check と me to check を交互に、後者だけ短く舌先で /t/ を作ります。",
+      "contrast": "短い to は聞き落としやすいので、最初の動詞と照合します。let の末尾の /t/ は人の前に来ます。",
+      "exampleRef": "L04-U07.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U07.s1",
+      "en": "Will you let me check the camera?",
+      "ja": "私にカメラを点検させてくれますか。",
+      "analysis": "you が許可する側で、me が点検する側。check の前に to はありません。",
+      "constructionRefs": [
+        "L04-U07.control"
+      ],
+      "tokens": [
+        {
+          "surface": "Will",
+          "gloss": "〜してくれますか"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "let",
+          "senseRef": "L04-U07.let.permit"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検する"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        }
+      ],
+      "audio": {
+        "id": "L04-U07-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bfc867c80f251f2c7963e9606d5ec2744039d6c2fa27e4ce8a63e6ca14d92ec4"
+      }
+    },
+    {
+      "id": "L04-U07.s2",
+      "en": "I want him to check the light.",
+      "ja": "彼に照明を点検してほしいんです。",
+      "analysis": "want が私の希望を示します。him と to check を続けて読みます。",
+      "constructionRefs": [
+        "L04-U07.control"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "want",
+          "senseRef": "L04-U07.want.desire"
+        },
+        {
+          "surface": "him",
+          "gloss": "彼に"
+        },
+        {
+          "surface": "to",
+          "gloss": "不定詞の目印"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検する"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "light",
+          "gloss": "照明"
+        }
+      ],
+      "audio": {
+        "id": "L04-U07-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "965b31bdd0a73d68229577e0f9152ff676fe0e77699e9e1065d1b3a718ed0e9f"
+      }
+    },
+    {
+      "id": "L04-U07.s3",
+      "en": "I let Kim use the camera. I asked Ben to bring it back at five.",
+      "ja": "キムにカメラの使用を許し、ベンには五時に返しに来るよう頼みました。",
+      "analysis": "let の直後は使う人、asked の直後は返す人。it はカメラです。",
+      "constructionRefs": [
+        "L04-U07.control"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "let",
+          "senseRef": "L04-U07.let.permit"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "asked",
+          "gloss": "頼んだ"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名"
+        },
+        {
+          "surface": "to",
+          "gloss": "不定詞の目印"
+        },
+        {
+          "surface": "bring",
+          "gloss": "持って来る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "back",
+          "gloss": "返す方向に"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜時に"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        }
+      ],
+      "audio": {
+        "id": "L04-U07-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ae5318652203a0c8eeb1c52a908aa4200ad93a444eda69c1043999324a6bfb2a"
+      }
+    },
+    {
+      "id": "L04-U07.s4",
+      "en": "We told Mia to test the camera. We let her keep it until noon.",
+      "ja": "ミアにカメラを試すように言い、正午まで持っていてよいと伝えました。",
+      "analysis": "Mia と her は同じ人。試用は指示、保管は許可です。",
+      "constructionRefs": [
+        "L04-U07.control"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "told",
+          "senseRef": "L04-U07.tell.direct"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名"
+        },
+        {
+          "surface": "to",
+          "gloss": "不定詞の目印"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "let",
+          "senseRef": "L04-U07.let.permit"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女に"
+        },
+        {
+          "surface": "keep",
+          "gloss": "保持する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜まで"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        }
+      ],
+      "audio": {
+        "id": "L04-U07-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6a584cddd9691cbd9c2d25d017907b913621393e49da3ddda9039bf009c72ecb"
+      }
+    },
+    {
+      "id": "L04-U07.s5",
+      "en": "Let me check the light. Tell me to start.",
+      "ja": "私に照明を点検させてください。始めるよう合図してください。",
+      "analysis": "両方とも me が次の動作をします。後半だけ to が入ります。",
+      "constructionRefs": [
+        "L04-U07.control"
+      ],
+      "tokens": [
+        {
+          "surface": "Let",
+          "senseRef": "L04-U07.let.permit"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "check",
+          "gloss": "点検する"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "light",
+          "gloss": "照明"
+        },
+        {
+          "surface": "Tell",
+          "senseRef": "L04-U07.tell.direct"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "to",
+          "gloss": "不定詞の目印"
+        },
+        {
+          "surface": "start",
+          "gloss": "始める"
+        }
+      ],
+      "audio": {
+        "id": "L04-U07-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "493af42ff4246af7840977e7c703dfe25976e3537b5e1c8e67e4b6dbccd76eec"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U07-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I told him to wait. は待つ許可ですか。",
+      "answer": "待つよう指示したという報告です。",
+      "reason": "tell の過去形 told が指示を表します。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading"
+      ],
+      "targets": [
+        "L04-U07.tell.direct",
+        "L04-U07.control"
+      ]
+    },
+    {
+      "id": "L04-U07-explanation",
+      "stage": "explanation",
+      "prompt": "作業を任せる人と許可を区別するときに、何を先に判断しますか。",
+      "answer": "人称代名詞なら I を me、he を him のように目的格にします。I let him go. と I told him to go. では行く人は同じですが、許可と指示が異なります。",
+      "reason": "I want to go. なら行きたいのは私。I want you to go. なら行ってほしい相手はあなた。命令が届いたかどうかも別問題です。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading",
+        "L04-U07-goal-listening",
+        "L04-U07-goal-writing",
+        "L04-U07-goal-speaking"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.want.desire",
+        "L04-U07.tell.direct",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    },
+    {
+      "id": "L04-U07-worked",
+      "stage": "worked",
+      "prompt": "I let Kim use the camera. I asked Ben to bring it back at five.　文を区切り、意味を追います。",
+      "answer": "キムにカメラの使用を許し、ベンには五時に返しに来るよう頼みました。",
+      "reason": "let の直後は使う人、asked の直後は返す人。it はカメラです。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.control"
+      ]
+    },
+    {
+      "id": "L04-U07-completion",
+      "stage": "completion",
+      "prompt": "I let her ___ it. I asked her ___ it. に use を入れ、必要なら一語補います。",
+      "answer": "use ／ to use",
+      "reason": "let は原形、ask はここでは to が必要です。",
+      "objectiveRefs": [
+        "L04-U07-goal-writing"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.control"
+      ]
+    },
+    {
+      "id": "L04-U07-retrieval",
+      "stage": "retrieval",
+      "prompt": "「彼に試させて」「彼に試してほしい」「彼に試すよう言って」を何も見ずに書いて発音します。",
+      "answer": "Let him try. I want him to try. Tell him to try.",
+      "reason": "許可を求める最初の文だけ him と try が隣接します。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading",
+        "L04-U07-goal-writing",
+        "L04-U07-goal-speaking"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.want.desire",
+        "L04-U07.tell.direct",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    },
+    {
+      "id": "L04-U07-processing",
+      "stage": "processing",
+      "prompt": "I want you to test it. I told Ben to wait. を読んで、試す人、待つ人、試してほしいと望む人を整理します。",
+      "answer": "試すのは聞き手、待つのはベン、希望の持ち主は私。",
+      "reason": "want と told の直後を見ます。ベンが実際に待ったかは不明です。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading"
+      ],
+      "targets": [
+        "L04-U07.want.desire",
+        "L04-U07.tell.direct",
+        "L04-U07.control"
+      ]
+    },
+    {
+      "id": "L04-U07-listening",
+      "stage": "listening",
+      "prompt": "音声だけで、何をするよう言われ、何時まで何を許されたか答えます。",
+      "answer": "We told Mia to test the camera. We let her keep it until noon.　ミアにカメラを試すように言い、正午まで持っていてよいと伝えました。",
+      "reason": "Mia と her は同じ人。試用は指示、保管は許可です。 短い to は聞き落としやすいので、最初の動詞と照合します。let の末尾の /t/ は人の前に来ます。",
+      "sentenceRef": "L04-U07.s4",
+      "objectiveRefs": [
+        "L04-U07-goal-listening"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.tell.direct",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    },
+    {
+      "id": "L04-U07-writing",
+      "stage": "writing",
+      "prompt": "機材の引き継ぎに「サムに照明を使わせた。片付けはリーに頼んだ」と書きます。片付けるは put it away。",
+      "answer": "I let Sam use the light. I asked Lee to put it away.",
+      "reason": "許可と依頼の動詞を変え、代名詞 it を put と away の間に置きます。",
+      "objectiveRefs": [
+        "L04-U07-goal-writing"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.control"
+      ]
+    },
+    {
+      "id": "L04-U07-speaking",
+      "stage": "speaking",
+      "prompt": "担当者にカメラの点検許可を求め、Who do you want to help you? と聞かれたら助手を一人指名します。",
+      "answer": "Will you let me check the camera? — I want Kim to help me.",
+      "reason": "自分と助手を区別し、Kim の後に弱い to を添えます。",
+      "objectiveRefs": [
+        "L04-U07-goal-speaking"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.want.desire",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    },
+    {
+      "id": "L04-U07-repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、to の有無と弱形に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Let me check the light. Tell me to start.　私に照明を点検させてください。始めるよう合図してください。",
+      "reason": "to は強調しないとき子音の前で /tə/ になり得ます。me check と me to check を交互に、後者だけ短く舌先で /t/ を作ります。",
+      "sentenceRef": "L04-U07.s5",
+      "objectiveRefs": [
+        "L04-U07-goal-listening",
+        "L04-U07-goal-speaking"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.tell.direct",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    },
+    {
+      "id": "L04-U07-revisit",
+      "stage": "revisit",
+      "prompt": "許可、指示、希望の順に、私がベンに帰宅を許したこと、ミアに残るよう言ったこと、二人に翌日来てほしいことを口頭で復元します。",
+      "answer": "I let Ben go home. I told Mia to stay. I want them to come tomorrow.",
+      "reason": "三文目は them で両者を受けます。後二文の to を確認します。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading",
+        "L04-U07-goal-writing",
+        "L04-U07-goal-speaking"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.want.desire",
+        "L04-U07.tell.direct",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    },
+    {
+      "id": "L04-U07-transfer",
+      "stage": "transfer",
+      "prompt": "調理の場に移り、彼に包丁を使う許可を出し、彼に何を切ってほしいか、助手に何を運ぶよう言ったかを報告します。",
+      "answer": "I let him use the knife. I want him to cut the bread. I told my helper to bring the plates.",
+      "reason": "use と cut の前の音の違いを聞き返します。命令した相手と希望を述べただけの相手を区別します。",
+      "objectiveRefs": [
+        "L04-U07-goal-reading",
+        "L04-U07-goal-writing",
+        "L04-U07-goal-speaking"
+      ],
+      "targets": [
+        "L04-U07.let.permit",
+        "L04-U07.want.desire",
+        "L04-U07.tell.direct",
+        "L04-U07.control",
+        "L04-U07.sound.bare"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U07.column",
+      "title": "「誰に」と「誰が」が同じ場所に現れるとき",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "I told him to go. の him は、なぜ行く人なのに he ではないのでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U07-goal-reading"
+      ],
+      "questions": [
+        {
+          "question": "I told him to go. の him は、なぜ行く人なのに he ではないのでしょうか。",
+          "answerRefs": [
+            "L04-U07.connection",
+            "L04-U07.mechanism",
+            "L04-U07.evidence",
+            "L04-U07.alternative",
+            "L04-U07.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U07.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U07.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U07.connection",
+          "type": "connection",
+          "body": "撮影会で I told him to go.（私は彼に行くよう言った）と記録したとします。聞き手の質問が「言われたのは誰？」でも「行くことになっていたのは誰？」でも、答えは彼です。ところが英語で書くと、彼を示す語は一度だけ。しかも He goes.（彼が行く）で使う形が見当たりません。"
+        },
+        {
+          "id": "L04-U07.mechanism",
+          "type": "mechanism",
+          "body": "まず二種類の関係を区別します。語形の上では him は told の後ろの目的語の位置に来ます。一方、意味を復元するには、何をするよう命じたのかを考えます。to go の内部には行く人の名前がありません。この文の型では指示を受けた相手をその動作の担い手として読みます。後ろの go は独立した現在形を作らないので、相手が彼一人でも goes にはなりません。語形を決める関係と動作の担当を決める関係に分ければ矛盾が解けます。"
+        },
+        {
+          "id": "L04-U07.evidence",
+          "type": "evidence",
+          "body": "British Council の Verbs followed by the infinitive は tell や want と名詞に続く to 不定詞の用例を、let や make に名詞と原形が続く型から区別しています。また want については直後に to 不定詞を置く型も示します。ここではその分類をもとに三つの文を比較できます。"
+        },
+        {
+          "id": "L04-U07.alternative",
+          "type": "alternative",
+          "body": "単に「二つ目の動詞の前にいる人が動く」とだけ覚えたらどうなるでしょう。I want him to go.（彼に行ってほしい）から him を取ると I want to go.（私が行きたい）になり、希望の中身が変わります。一方 I told him to go. の him だけを取っても、同じ使い方のまま私自身に指示を出す文にはなりません。誰に伝えるかを組み込む tell と、希望の中身を直接続けられる want の違いが表れます。"
+        },
+        {
+          "id": "L04-U07.limitations",
+          "type": "limitations",
+          "body": "この比較は文の読み方を示すためのものです。彼が動作の担当者と分かっても、実際に行ったという証拠にはなりません。さらに、希望を持つのに相手との接触は不要です。本人には知らせていない希望でも want を使えます。貸出台帳を読むときも、指示の記録だけで返却済みの欄に印を付けることはできません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U07.claim",
+          "statement": "tell と want の後には名詞句と to 不定詞を置く型があり、let は名詞句と原形を取る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicVerb",
+              "locator": "冒頭の二構文と verb + noun + to + infinitive",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "型の区別だけでは意味役割の対応や履行の有無は決まらない。",
+          "blockRef": "L04-U07.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicVerb"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

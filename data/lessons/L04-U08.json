@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L04-U08",
+  "sourceRefs": [
+    "basicTime",
+    "basicWish",
+    "ngsl",
+    "juniorGuide"
+  ],
+  "introduction": "予約の変更を連絡したいのに、連絡先が分かりません。実行する手順と、条件が違えばできることを切り分け、相手に過度な期待を持たせない報告を作ります。",
+  "summary": "いつ行うか、なぜか、条件が整うか、今の事実をどう変えて考えたか。時間を表す語と動詞の形を照合します。",
+  "words": [
+    {
+      "id": "L04-U08.would.hypothetical",
+      "lemma": "would",
+      "pos": "助動詞",
+      "ipa": "/wʊd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "would"
+      ],
+      "meaning": "仮にそうなら〜するだろう。",
+      "pattern": "I would call",
+      "exampleRef": "L04-U08.s5",
+      "register": "助言にも使えます。",
+      "selection": "NGSL 1.2 見出し順位 36。語義別の順位は不明。「現実の対策と仮の代案を比べる」課題に使う。",
+      "audio": {
+        "id": "L04-U08-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c622852a3657e026417120d333de6b7ebabd5952cdbbc83aea3e14bc78c4bc0d"
+      }
+    },
+    {
+      "id": "L04-U08.could.potential",
+      "lemma": "could",
+      "pos": "助動詞",
+      "ipa": "/kʊd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "could"
+      ],
+      "meaning": "その条件なら〜できる。",
+      "pattern": "I could call",
+      "exampleRef": "L04-U08.s4",
+      "register": "この用法では過去の能力を報告していません。",
+      "selection": "NGSL 1.2 見出し順位 66。語義別の順位は不明。「現実の対策と仮の代案を比べる」課題に使う。",
+      "audio": {
+        "id": "L04-U08-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "298f32106b78ac493e792f7b11101a8a7996f230c5673f1a3e0a37eec5c6acf2"
+      }
+    },
+    {
+      "id": "L04-U08.if.unreal",
+      "lemma": "if",
+      "pos": "接続詞",
+      "ipa": "/ɪf/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "if"
+      ],
+      "meaning": "仮に〜なら。実現可能性のある条件にも使う。",
+      "pattern": "if I had",
+      "exampleRef": "L04-U08.s4",
+      "register": "条件の部分を後ろに回すこともできます。",
+      "selection": "NGSL 1.2 見出し順位 34。語義別の順位は不明。「現実の対策と仮の代案を比べる」課題に使う。",
+      "audio": {
+        "id": "L04-U08-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e8b45ce50ea11cf147e56b89d1bd652292b1ac965df917962f1fd03a6ea3bbf0"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U08.conditional",
+      "form": "when・because・if ＋ 主語 ＋ 動詞 ／ If ＋ 主語 ＋ 過去形, 主語 ＋ would・could ＋ 原形",
+      "meaning": "when は時、because は理由、if は条件を示します。現在の事実に反する想定を過去形で置き、would でその場合に取る行動、could で可能になることを述べられます。",
+      "conditions": "これから満たせる条件や予定の時を表す節では通常、現在形を使います。今の事実に反する想定には If I were you（私があなたなら）も使えます。",
+      "contrast": "I wish I knew. は「知っていたらなあ」という今の願いです。I knew it yesterday. は「昨日は知っていた」という過去の報告です。",
+      "exampleRef": "L04-U08.s4"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U08.sound.conditionalBeat",
+      "rule": "長めの条件を先に置くとき、節末で音のまとまりを一度結び、次の主語から新しいまとまりを始めます。",
+      "contrast": "If I だけで区切ると何を仮定したかが残ります。無音を長く入れる必要はありません。",
+      "exampleRef": "L04-U08.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U08.s1",
+      "en": "When the office opens, I will call.",
+      "ja": "事務所が開いたら電話します。",
+      "analysis": "開く時を予定の基準にします。opens は現在形。",
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ],
+      "tokens": [
+        {
+          "surface": "When",
+          "gloss": "〜するとき"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "office",
+          "gloss": "事務所"
+        },
+        {
+          "surface": "opens",
+          "gloss": "開く"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜するつもり"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "037f6bb13ed5754090f4ea63752b73b0c2e44aee0506ff263666808e109f5cfa"
+      }
+    },
+    {
+      "id": "L04-U08.s2",
+      "en": "If I find his number, I will call him.",
+      "ja": "彼の番号が分かったら、彼に電話します。",
+      "analysis": "番号が見つかるかは未定。find の実現を条件にした予定です。",
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ],
+      "tokens": [
+        {
+          "surface": "If",
+          "senseRef": "L04-U08.if.unreal"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "find",
+          "gloss": "見つける"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "number",
+          "gloss": "電話番号"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜するつもり"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "him",
+          "gloss": "彼に"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d4dc638318c817f4d7fbaebcf4bd382bf180f80b67ea5c2591b4971184691157"
+      }
+    },
+    {
+      "id": "L04-U08.s3",
+      "en": "I will go tomorrow because the office is closed.",
+      "ja": "事務所が閉まっているので明日行きます。",
+      "analysis": "閉まっていることを理由として提示します。",
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜するつもり"
+        },
+        {
+          "surface": "go",
+          "gloss": "行く"
+        },
+        {
+          "surface": "tomorrow",
+          "gloss": "明日"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "office",
+          "gloss": "事務所"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉まっている"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e4b90e4be96c9dffb6987235e6edeba89f07740542e822edbcdafd601f7a6d62"
+      }
+    },
+    {
+      "id": "L04-U08.s4",
+      "en": "I don't know his number. If I had it, I could call now.",
+      "ja": "彼の番号が分かりません。分かれば今電話できるのに。",
+      "analysis": "先に事実を明示します。had は now と両立し、it は番号です。",
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "don't",
+          "gloss": "〜しない"
+        },
+        {
+          "surface": "know",
+          "gloss": "知る"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "number",
+          "gloss": "電話番号"
+        },
+        {
+          "surface": "If",
+          "senseRef": "L04-U08.if.unreal"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "had",
+          "gloss": "あれば"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "could",
+          "senseRef": "L04-U08.could.potential"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2a5432800771dc9672a2b23698a3daf2dd347b6100bea11b6f63fbdd9f3c11fe"
+      }
+    },
+    {
+      "id": "L04-U08.s5",
+      "en": "If I were you, I would ask the manager.",
+      "ja": "私なら責任者に尋ねます。",
+      "analysis": "自分を相手の立場に移す仮定の後、取る行動を述べます。",
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ],
+      "tokens": [
+        {
+          "surface": "If",
+          "senseRef": "L04-U08.if.unreal"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だとしたら"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would",
+          "senseRef": "L04-U08.would.hypothetical"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "manager",
+          "gloss": "管理者"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "beed1b0d95ecba0c0ae511a25de94617c808afd3a45a6b4643d9344de5012a03"
+      }
+    },
+    {
+      "id": "L04-U08.s6",
+      "en": "I wish I knew his email address. If I had it, I would send a message now.",
+      "ja": "彼のメールアドレスが分かればなあ。手元にあれば今メッセージを送るのに。",
+      "analysis": "knew は今かなわない願いの内容。it はアドレスです。",
+      "constructionRefs": [
+        "L04-U08.conditional"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "wish",
+          "gloss": "〜ならなあと思う"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "knew",
+          "gloss": "知っていれば"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "email",
+          "gloss": "メール"
+        },
+        {
+          "surface": "address",
+          "gloss": "アドレス"
+        },
+        {
+          "surface": "If",
+          "senseRef": "L04-U08.if.unreal"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "had",
+          "gloss": "あれば"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would",
+          "senseRef": "L04-U08.would.hypothetical"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "message",
+          "gloss": "メッセージ"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ],
+      "audio": {
+        "id": "L04-U08-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1d5a3e7c9c15d8234eba1b74e4df9be90e90dfba84e7d3350961611ab195ce14"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U08-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "If I had a key, I could go in now. の had は昨日の話ですか。",
+      "answer": "今、鍵があると仮定した話です。",
+      "reason": "now と could go が、今の可能性を考えている手掛かりです。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading"
+      ],
+      "targets": [
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional"
+      ]
+    },
+    {
+      "id": "L04-U08-explanation",
+      "stage": "explanation",
+      "prompt": "現実の対策と仮の代案を比べるときに、何を先に判断しますか。",
+      "answer": "これから満たせる条件や予定の時を表す節では通常、現在形を使います。今の事実に反する想定には If I were you（私があなたなら）も使えます。",
+      "reason": "I wish I knew. は「知っていたらなあ」という今の願いです。I knew it yesterday. は「昨日は知っていた」という過去の報告です。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading",
+        "L04-U08-goal-listening",
+        "L04-U08-goal-writing",
+        "L04-U08-goal-speaking"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    },
+    {
+      "id": "L04-U08-worked",
+      "stage": "worked",
+      "prompt": "I don't know his number. If I had it, I could call now.　文を区切り、意味を追います。",
+      "answer": "彼の番号が分かりません。分かれば今電話できるのに。",
+      "reason": "先に事実を明示します。had は now と両立し、it は番号です。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading"
+      ],
+      "targets": [
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional"
+      ]
+    },
+    {
+      "id": "L04-U08-completion",
+      "stage": "completion",
+      "prompt": "明日の開店を見込んで When it ___, I will call.、私ならと助言して If I ___ you, I would call. を完成させます。",
+      "answer": "opens ／ were",
+      "reason": "時の節と相手の立場に立つ想定を区別します。",
+      "objectiveRefs": [
+        "L04-U08-goal-writing"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional"
+      ]
+    },
+    {
+      "id": "L04-U08-retrieval",
+      "stage": "retrieval",
+      "prompt": "空き部屋がない。あれば休憩できる、私はそこで待つだろうと、二つの帰結を同じ条件から書き、区切って読みます。",
+      "answer": "We have no free room. If we had one, we could rest. If we had one, I would wait there.",
+      "reason": "one で部屋を受け、できることと行動の選択を分けます。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading",
+        "L04-U08-goal-writing",
+        "L04-U08-goal-speaking"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    },
+    {
+      "id": "L04-U08-processing",
+      "stage": "processing",
+      "prompt": "If I get a key, I will go in. I am here because I need my bag. で事実として示された理由と、未定の条件を説明します。",
+      "answer": "かばんが必要なのでここにいます。鍵が手に入るかどうかはまだ分かりません。",
+      "reason": "because と if が文の情報の扱いを変えます。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading"
+      ],
+      "targets": [
+        "L04-U08.if.unreal",
+        "L04-U08.conditional"
+      ]
+    },
+    {
+      "id": "L04-U08-listening",
+      "stage": "listening",
+      "prompt": "見本を隠して聞き、今足りない情報と、それがあった場合に取る行動を復元します。",
+      "answer": "I wish I knew his email address. If I had it, I would send a message now.　彼のメールアドレスが分かればなあ。手元にあれば今メッセージを送るのに。",
+      "reason": "knew は今かなわない願いの内容。it はアドレスです。 If I だけで区切ると何を仮定したかが残ります。無音を長く入れる必要はありません。",
+      "sentenceRef": "L04-U08.s6",
+      "objectiveRefs": [
+        "L04-U08-goal-listening"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    },
+    {
+      "id": "L04-U08-writing",
+      "stage": "writing",
+      "prompt": "今は彼の住所が分からない。分かれば手紙を送れるのに。分かればなあとも添えます。",
+      "answer": "I don't know his address. If I knew it, I could send a letter. I wish I knew it.",
+      "reason": "現在の不知を明示してから、仮定と願いの両方で knew を使います。",
+      "objectiveRefs": [
+        "L04-U08-goal-writing"
+      ],
+      "targets": [
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional"
+      ]
+    },
+    {
+      "id": "L04-U08-speaking",
+      "stage": "speaking",
+      "prompt": "相手に鍵が見つかったら電話すると伝え、What would you do first if you were me? と聞かれたら助言します。",
+      "answer": "If I find the key, I will call you. — If I were you, I would ask at the desk first.",
+      "reason": "電話は条件付きの約束、窓口に尋ねるのは相手への助言です。",
+      "objectiveRefs": [
+        "L04-U08-goal-speaking"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    },
+    {
+      "id": "L04-U08-repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、仮定節末の区切りに注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "If I were you, I would ask the manager.　私なら責任者に尋ねます。",
+      "reason": "長めの条件を先に置くとき、節末で音のまとまりを一度結び、次の主語から新しいまとまりを始めます。",
+      "sentenceRef": "L04-U08.s5",
+      "objectiveRefs": [
+        "L04-U08-goal-listening",
+        "L04-U08-goal-speaking"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    },
+    {
+      "id": "L04-U08-revisit",
+      "stage": "revisit",
+      "prompt": "例を隠し、「受付が開いたら」「受付が閉じているので」「開いていれば聞けるのに」「私なら待つ」を文にします。",
+      "answer": "When the desk opens, I will ask. I will wait because it is closed. If it were open, I could ask. If I were you, I would wait.",
+      "reason": "同じ受付でも時、理由、想像、助言の四通りに整理できます。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading",
+        "L04-U08-goal-writing",
+        "L04-U08-goal-speaking"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    },
+    {
+      "id": "L04-U08-transfer",
+      "stage": "transfer",
+      "prompt": "道案内で、地図がない現状、あればできること、手に入れたらすることを相手に伝えます。What would you do with a phone? と聞かれたら、電話もない想定で補います。",
+      "answer": "I have no map. If I had one, I could show you the way. If I get one, I will show you. — If I had a phone, I would call the hotel.",
+      "reason": "had と get の差で、想像と実際の対応を分けます。条件の後から音を立て直します。",
+      "objectiveRefs": [
+        "L04-U08-goal-reading",
+        "L04-U08-goal-writing",
+        "L04-U08-goal-speaking"
+      ],
+      "targets": [
+        "L04-U08.would.hypothetical",
+        "L04-U08.could.potential",
+        "L04-U08.if.unreal",
+        "L04-U08.conditional",
+        "L04-U08.sound.conditionalBeat"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U08.column",
+      "title": "「今」を含む文で had を使える理由",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "If I had it, I could call now. の had と昨日の had は、同じ過去形なのになぜ異なる時間に結び付くのでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U08-goal-reading"
+      ],
+      "questions": [
+        {
+          "question": "If I had it, I could call now. の had と昨日の had は、同じ過去形なのになぜ異なる時間に結び付くのでしょうか。",
+          "answerRefs": [
+            "L04-U08.connection",
+            "L04-U08.mechanism",
+            "L04-U08.evidence",
+            "L04-U08.alternative",
+            "L04-U08.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U08.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U08.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U08.connection",
+          "type": "connection",
+          "body": "I had the key yesterday.（昨日は鍵を持っていた）と If I had the key, I could go in now.（鍵があれば今入れるのに）を並べます。形だけを見ればどちらの had も過去形です。ところが二番目を聞いて昨日なくした鍵を探し始めたら、話がかみ合わないかもしれません。まだ一度も鍵を受け取っていない人でも言えるからです。"
+        },
+        {
+          "id": "L04-U08.mechanism",
+          "type": "mechanism",
+          "body": "ここでは「どの時点について話すか」と「何を事実として引き受けるか」を別の問いにします。一番目では過去に時点を移して所持を報告します。二番目では時点は今に置いたまま、所持という条件だけを変えて入室の可否を考えます。英語の過去形を、時間についても、いま採用している事実からの隔たりについても使える形と捉えてみます。どちらに使ったかを考えるには、if の外の could と now にも目を向ける必要があります。"
+        },
+        {
+          "id": "L04-U08.evidence",
+          "type": "evidence",
+          "body": "British Council の Verbs in time clauses and 'if' clauses は、未来に関する条件に現在形を使う場合と、現在の状況と異なる想定に過去形を使う場合を区別します。Wishes and hypotheses では wish の後でも現在の状況を変えたいときに過去形が現れ、現在・未来の想定には would や could が使われます。隔たりという整理は、この二つの記述を関連付けるための見方です。"
+        },
+        {
+          "id": "L04-U08.alternative",
+          "type": "alternative",
+          "body": "「if が過去形を要求する」と考えると、If I get the key tomorrow, I will call.（明日鍵を手に入れたら電話する）の get が説明できません。逆に I wish I had the key now.（今鍵があればなあ）には if 自体がありません。条件を導く語だけを見て決める説明より、状況をどう提示したかを見る方がこの組を説明できます。"
+        },
+        {
+          "id": "L04-U08.limitations",
+          "type": "limitations",
+          "body": "ただし想像してみることと絶対に不可能と断言することには差があります。将来の案を控えめな仮定として話すこともできます。また、鍵を持っていたという過去の報告だけから、今は持っていないとも言えません。相手が今入れるかを判断する必要があるなら、現在の所持を直接確認しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U08.claim",
+          "statement": "現在の事実と異なる想定や願いで過去形を使え、未来の時や条件を表す節では現在形を用いることがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicTime",
+              "locator": "Talking about the future と Making hypotheses",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicWish",
+              "locator": "Wishes と Hypotheses の現在・未来の用法",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "形式と機能の対応を示す説明であり、実現の確率や発話者の信念を測るものではない。",
+          "blockRef": "L04-U08.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicTime",
+        "basicWish"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

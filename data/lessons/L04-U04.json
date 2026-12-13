@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "finaleReport"
+  ],
+  "introduction": "受付を交代します。「いつ開くか聞いた」と「もう開いていると伝えた」は違う報告です。相手、質問、回答の三つを取り違えずに引き継ぎましょう。",
+  "summary": "外側で誰が誰に何をしたか、内側でどんな内容かを復元し、情報を得たかどうかも分けましょう。",
+  "words": [
+    {
+      "id": "L04-U04.ask.inquire",
+      "lemma": "ask",
+      "forms": [
+        "ask",
+        "asks",
+        "asked",
+        "asking"
+      ],
+      "ipa": "/æsk/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "尋ねる",
+      "pos": "動詞",
+      "register": "すぐ後に相手を置けます。",
+      "pattern": "ask me when it starts",
+      "selection": "NGSL 1.2 見出し順位 134。語義別の順位は不明。問い合わせ内容と確定事項を引き継ぐために選んだ語。",
+      "exampleRef": "L04-U04.line0",
+      "audio": {
+        "id": "L04-U04-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "631980f464170a0a192f62d1ef0eabb795fb0a84c7f32a261ad001d20590c6da"
+      }
+    },
+    {
+      "id": "L04-U04.sure.certain",
+      "lemma": "sure",
+      "forms": [
+        "sure"
+      ],
+      "ipa": "/ʃʊr/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "確信している",
+      "pos": "形容詞",
+      "register": "be sure that の後ろで内容を述べます。",
+      "pattern": "I am sure that it is open.",
+      "selection": "NGSL 1.2 見出し順位 279。語義別の順位は不明。問い合わせ内容と確定事項を引き継ぐために選んだ語。",
+      "exampleRef": "L04-U04.line1",
+      "audio": {
+        "id": "L04-U04-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a6a6770a96272633ef89a205368498cb2cf04cdd6674604a2ac5d42fc6eeb232"
+      }
+    },
+    {
+      "id": "L04-U04.tell.report",
+      "lemma": "tell",
+      "forms": [
+        "tell",
+        "tells",
+        "told",
+        "telling"
+      ],
+      "ipa": "/tɛl/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "人に伝える",
+      "pos": "動詞",
+      "register": "伝える相手を明示し、過去形は told。",
+      "pattern": "tell Jo that it is open",
+      "selection": "NGSL 1.2 見出し順位 103。語義別の順位は不明。問い合わせ内容と確定事項を引き継ぐために選んだ語。",
+      "exampleRef": "L04-U04.line3",
+      "audio": {
+        "id": "L04-U04-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "746a106e0da9a8a9f195f3659f448a2d865c05755e6d8d2bc88432d04e3eff88"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U04.indirect",
+      "form": "ask 人 when 主語 ＋ 動詞 ／ tell 人 that 文 ／ be sure that 文",
+      "meaning": "相手を先に、話の内容を後に置けます。I know that ... は「…と知っている」、I am sure that ... は「…と確信している」。後者は自分の判断です。",
+      "conditions": "I know where the key is. は「鍵がどこにあるか知っている」。Where is the key? と直接尋ねるときと違い、内側は the key is の順です。",
+      "contrast": "I told Jo that ... はジョーに情報を伝え、I asked Jo when ... はジョーに時を尋ねました。told、asked だけでは相手の返事は分かりません。",
+      "exampleRef": "L04-U04.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U04.sound.embedTune",
+      "rule": "asked の後の相手と when 以下を区別し、報告全体を終えるところで声を下げる読みを試します。",
+      "contrast": "when で声を上げ直して直接質問を始める読みと比べます。調子が変わっても埋め込む文は主語から動詞の順です。",
+      "exampleRef": "L04-U04.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U04.line0",
+      "en": "Jo asked me when the class started.",
+      "ja": "ジョーは私に授業がいつ始まったか尋ねました。",
+      "analysis": "me が質問相手です。when の後は the class started の順で、時刻の答えはありません。",
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "asked",
+          "senseRef": "L04-U04.ask.inquire"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "when",
+          "gloss": "いつ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "class",
+          "gloss": "授業"
+        },
+        {
+          "surface": "started",
+          "gloss": "始まった"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U04.indirect"
+      ],
+      "audio": {
+        "id": "L04-U04-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "df51231b1534ef7d8c049d3ea85ce48d3a2764c741fe77f86d592677a1ce65d9"
+      }
+    },
+    {
+      "id": "L04-U04.line1",
+      "en": "I am sure that the door is open.",
+      "ja": "ドアが開いていると確信しています。",
+      "analysis": "sure の後ろで確信の中身を説明しています。誰かに伝えたかは不明です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "am",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "sure",
+          "senseRef": "L04-U04.sure.certain"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を示す節を導く語"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた状態の"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U04.indirect"
+      ],
+      "audio": {
+        "id": "L04-U04-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "89cc033a8442dae04a7a75725d152ea0745142e04fa296fe9c2db782457c1880"
+      }
+    },
+    {
+      "id": "L04-U04.line2",
+      "en": "Mia asked Kim where the bus was.",
+      "ja": "ミアはキムにバスがどこにあったか尋ねました。",
+      "analysis": "相手は Kim、where からは質問の中身。the bus の後の was まで聞き取ります。",
+      "tokens": [
+        {
+          "surface": "Mia",
+          "gloss": "人名"
+        },
+        {
+          "surface": "asked",
+          "senseRef": "L04-U04.ask.inquire"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "where",
+          "gloss": "どこ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U04.indirect"
+      ],
+      "audio": {
+        "id": "L04-U04-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "70e274d1b61c6be7e0fd6102f999bbd0af6bddf94c3c7a74a47a13a65407c0af"
+      }
+    },
+    {
+      "id": "L04-U04.line3",
+      "en": "I told Lee that the bus was late.",
+      "ja": "私はリーにバスが遅れていると伝えました。",
+      "analysis": "told の後の Lee は相手です。that の後は伝えた情報。I know that the bus is late. なら「バスが遅れていると知っている」、I know where it is. なら「どこにあるか知っている」です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "told",
+          "senseRef": "L04-U04.tell.report"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を示す節を導く語"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "late",
+          "gloss": "遅れている"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U04.indirect"
+      ],
+      "audio": {
+        "id": "L04-U04-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "40cabb12dfc5fb93ebcf6ea4ba6202185dee491283edca845c8d10f51e8d9191"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I asked Ann when the tour started. で出発時刻が確定したと言えるか。",
+      "answer": "言えない。アンにいつツアーが始まったか尋ねたことだけ分かる。",
+      "reason": "asked が示すのは質問行為です。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading"
+      ],
+      "targets": [
+        "L04-U04.indirect"
+      ]
+    },
+    {
+      "id": "L04-U04-explanation",
+      "stage": "explanation",
+      "prompt": "問い合わせ内容と確定事項を引き継ぐとき、何に注目するか。",
+      "answer": "I told Lee that the bus was late. 私はリーにバスが遅れていると伝えました。",
+      "reason": "told の後の Lee は相手です。that の後は伝えた情報。I know that the bus is late. なら「バスが遅れていると知っている」、I know where it is. なら「どこにあるか知っている」です。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading",
+        "L04-U04-goal-listening",
+        "L04-U04-goal-writing",
+        "L04-U04-goal-speaking"
+      ],
+      "targets": [
+        "L04-U04.ask.inquire",
+        "L04-U04.sure.certain",
+        "L04-U04.tell.report",
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ]
+    },
+    {
+      "id": "L04-U04-worked",
+      "stage": "worked",
+      "prompt": "Jo asked me when the class started. を区切って意味を取る。",
+      "answer": "ジョーは私に授業がいつ始まったか尋ねました。",
+      "reason": "me が質問相手です。when の後は the class started の順で、時刻の答えはありません。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading"
+      ],
+      "targets": [
+        "L04-U04.indirect"
+      ]
+    },
+    {
+      "id": "L04-U04-completion",
+      "stage": "completion",
+      "prompt": "「私は駅がどこか知っている」になるように I know where (is / the station) を並べる。",
+      "answer": "I know where the station is.",
+      "reason": "外側が知識の報告です。場所を表す語に主語、動詞と続けます。",
+      "objectiveRefs": [
+        "L04-U04-goal-writing"
+      ],
+      "targets": [
+        "L04-U04.indirect"
+      ]
+    },
+    {
+      "id": "L04-U04-retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、尋ねる／確信している／人に伝える に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "ask、sure、tell。ask 人 when 主語 ＋ 動詞 ／ tell 人 that 文 ／ be sure that 文。asked の後の相手と when 以下を区別し、報告全体を終えるところで声を下げる読みを試します。",
+      "reason": "I told Jo that ... はジョーに情報を伝え、I asked Jo when ... はジョーに時を尋ねました。told、asked だけでは相手の返事は分かりません。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading",
+        "L04-U04-goal-listening",
+        "L04-U04-goal-writing",
+        "L04-U04-goal-speaking"
+      ],
+      "targets": [
+        "L04-U04.ask.inquire",
+        "L04-U04.sure.certain",
+        "L04-U04.tell.report",
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ]
+    },
+    {
+      "id": "L04-U04-processing",
+      "stage": "processing",
+      "prompt": "I know that the room is ready. I asked Sam when the guests would arrive. 会場の状態と、まだ答えが示されていない点を挙げる。",
+      "answer": "部屋の準備はできている。客の到着時刻をサムに尋ねたが、答えは書かれていない。",
+      "reason": "know that の後が既知の内容で、asked Sam when の後が質問です。would arrive は後で到着することを過去から述べています。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading"
+      ],
+      "targets": [
+        "L04-U04.indirect"
+      ]
+    },
+    {
+      "id": "L04-U04-listening",
+      "stage": "listening",
+      "prompt": "質問した側とされた側、何についてどんな情報を求めたかを聞き分ける。",
+      "answer": "ミアがキムにバスの場所を尋ねた。",
+      "reason": "asked の直後が相手で、where が場所を示します。",
+      "objectiveRefs": [
+        "L04-U04-goal-listening"
+      ],
+      "targets": [
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ],
+      "sentenceRef": "L04-U04.line2"
+    },
+    {
+      "id": "L04-U04-writing",
+      "stage": "writing",
+      "prompt": "「郵便が届いたと確信している。そうトムに伝えた。彼はいつ届いたのか私に尋ねた」と書く。郵便は the mail、届くは arrive。",
+      "answer": "I am sure that the mail arrived. I told Tom that the mail arrived. He asked me when it arrived.",
+      "reason": "確信には sure、情報の相手は Tom、質問の相手は me。when の後は it arrived です。",
+      "objectiveRefs": [
+        "L04-U04-goal-writing"
+      ],
+      "targets": [
+        "L04-U04.indirect"
+      ]
+    },
+    {
+      "id": "L04-U04-speaking",
+      "stage": "speaking",
+      "prompt": "「出口がどこか知っている」と申し出て、相手に場所を聞かれたら右だと教える。",
+      "answer": "I know where the exit is. — Where is it? — It is on the right.",
+      "reason": "報告は the exit is の順で一度声を下げ、続く相手の質問では is it の順にします。",
+      "objectiveRefs": [
+        "L04-U04-goal-speaking"
+      ],
+      "targets": [
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ]
+    },
+    {
+      "id": "L04-U04-repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「ミアはキムにバスがどこにあったか尋ねました。」を文字を見ずに復唱する。",
+      "answer": "Mia asked Kim where the bus was.",
+      "reason": "相手は Kim、where からは質問の中身。the bus の後の was まで聞き取ります。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L04-U04-goal-speaking"
+      ],
+      "targets": [
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ],
+      "sentenceRef": "L04-U04.line2"
+    },
+    {
+      "id": "L04-U04-revisit",
+      "stage": "revisit",
+      "prompt": "数分後、ask、sure、tell の意味と使い方を思い出し、「ドアが開いていると確信しています。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "ask me when it starts（尋ねる）、I am sure that it is open.（確信している）、tell Jo that it is open（人に伝える）。I am sure that the door is open.",
+      "reason": "sure の後ろで確信の中身を説明しています。誰かに伝えたかは不明です。 when で声を上げ直して直接質問を始める読みと比べます。調子が変わっても埋め込む文は主語から動詞の順です。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading",
+        "L04-U04-goal-listening",
+        "L04-U04-goal-writing",
+        "L04-U04-goal-speaking"
+      ],
+      "targets": [
+        "L04-U04.ask.inquire",
+        "L04-U04.sure.certain",
+        "L04-U04.tell.report",
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ]
+    },
+    {
+      "id": "L04-U04-transfer",
+      "stage": "transfer",
+      "prompt": "会議で「ベンにいつ投票が始まるか聞いて。私は今日だと確信している」と伝える。皆に知らせるか聞かれたら、今日だと伝えてほしいと頼む。投票は the vote。",
+      "answer": "Ask Ben when the vote starts. I am sure that it starts today. — Should I tell everyone? — Yes, tell them that it starts today.",
+      "reason": "when the vote starts までつないで声を下げます。時刻を問い合わせ、日付を確信し、その内容の伝達を依頼しています。",
+      "objectiveRefs": [
+        "L04-U04-goal-reading",
+        "L04-U04-goal-listening",
+        "L04-U04-goal-writing",
+        "L04-U04-goal-speaking"
+      ],
+      "targets": [
+        "L04-U04.ask.inquire",
+        "L04-U04.sure.certain",
+        "L04-U04.tell.report",
+        "L04-U04.indirect",
+        "L04-U04.sound.embedTune"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U04.column",
+      "title": "尋ねたことを伝えると、疑問の形はどこへ行くか",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "場所を求める意味は同じなのに、報告に組み込むと is の位置が変わるのはなぜか。",
+      "requiredUnitRefs": [
+        "L04-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U04-goal-reading",
+        "L04-U04-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "場所を求める意味は同じなのに、報告に組み込むと is の位置が変わるのはなぜか。",
+          "answerRefs": [
+            "L04-U04.block0",
+            "L04-U04.block1",
+            "L04-U04.block2",
+            "L04-U04.block3",
+            "L04-U04.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U04.block1"
+      ],
+      "connectionRefs": [
+        "L04-U04.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U04.block0",
+          "type": "connection",
+          "body": "Where is the bus?「バスはどこですか」と I know where the bus is.「バスがどこにあるか知っています」。where はどちらも場所に関係しますが、前者を言われれば場所を答え、後者なら「では教えてください」と頼むかもしれません。後者の話し手は場所を問いかける代わりに、自分が何を知っているかを述べています。この違いを、内側と外側の形を別々に決めることで追ってみます。"
+        },
+        {
+          "id": "L04-U04.block1",
+          "type": "mechanism",
+          "body": "まず外側を I know the answer.「私は答えを知っている」にします。答えの部分を「バスがどこにあるか」に交換すると、知っている内容を入れる位置に、場所の情報を求める節が入ります。その節では where の後で the bus と is を通常の主語と動詞の順にします。授業の例でも Jo asked me の後に「授業がいつ始まったか」を入れています。質問したという情報は既に asked にあります。読み手自身が今時刻を答えるよう求められているとは限りません。"
+        },
+        {
+          "id": "L04-U04.block2",
+          "type": "evidence",
+          "body": "Cambridge の間接話法の解説は、疑問詞を含む質問を報告するとき、疑問文の倒置を持ち込まずに主語と動詞の順で示すと説明しています。さらに、疑問詞が中の主語そのものを務める場合も例示します。文法記述の対象は英語での報告の組み立て方です。冒頭に想定した聞き手の返答は、違いを捉えるための場面設定で、実際の返答の比率を調べた結果ではありません。"
+        },
+        {
+          "id": "L04-U04.block3",
+          "type": "alternative",
+          "body": "「最後が疑問符なら is を前に置く」と覚えたらどうなるでしょう。Do you know where the bus is?「バスがどこにあるか分かりますか」では、文全体は質問です。前に出るのは外側の do で、中の the bus is は変わりません。逆に Who came?「誰が来たのですか」と I asked who came.「誰が来たか尋ねた」では、who 自体が来た人なので並びは同じです。語順が動いたかだけでも判定できません。"
+        },
+        {
+          "id": "L04-U04.block4",
+          "type": "limitations",
+          "body": "実用上は、まず発話全体として相手に答えを求めるのか、報告するのかを確認し、次に小さな文の主語を探すのが有効です。発言をそのまま引用して質問を再現する場合には、引用内に元の質問の語順が残ります。今回の並べ替えは直接引用には適用しません。実際の発話で声を上げるかどうかや、場所を遠回しに教えてほしい含みまでをこの構造だけからは決められません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U04.claim",
+          "statement": "Cambridge は疑問詞のある質問の間接話法で平叙文の語順を示し、疑問詞自体が主語の例も扱う。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleReport",
+              "locator": "Indirect speech: reporting questions と Indirect speech: typical errors",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "引用の形式、声の調子、場面で生じる依頼の含みまではこの記述から確定できない。",
+          "blockRef": "L04-U04.block2"
+        }
+      ],
+      "sourceRefs": [
+        "finaleReport"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

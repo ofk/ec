@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L04-U09",
+  "sourceRefs": [
+    "basicPerf",
+    "ngsl",
+    "juniorGuide"
+  ],
+  "introduction": "集配所で仕分け担当と受け取り待ちの人が交代の相談をします。時計の時刻をそのまま比べると、長く待った人を逆にしてしまいます。比較の終点をそろえましょう。",
+  "summary": "起点は since、経過は for、長さを尋ねるなら How long。現在までの動作を have been と動詞の -ing 形で示し、時間差を longer の前に置きます。",
+  "words": [
+    {
+      "id": "L04-U09.since.start",
+      "lemma": "since",
+      "pos": "前置詞",
+      "ipa": "/sɪns/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "since"
+      ],
+      "meaning": "〜を起点にして今まで。",
+      "pattern": "since noon",
+      "exampleRef": "L04-U09.s2",
+      "register": "時点を指定するときの用法。",
+      "selection": "NGSL 1.2 見出し順位 191。語義別の順位は不明。「待ち時間と継続中の作業を比較する」課題に使う。",
+      "audio": {
+        "id": "L04-U09-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cac58df435590359b7314892ea775c156d3c6e5c4e2041dd473379d3086b1fd9"
+      }
+    },
+    {
+      "id": "L04-U09.long.duration",
+      "lemma": "long",
+      "pos": "副詞",
+      "ipa": "/lɔŋ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "long",
+        "longer",
+        "longest"
+      ],
+      "meaning": "長い時間。longer はより長く。",
+      "pattern": "how long",
+      "exampleRef": "L04-U09.s1",
+      "register": "比較相手は than で導きます。",
+      "selection": "NGSL 1.2 見出し順位 115。語義別の順位は不明。「待ち時間と継続中の作業を比較する」課題に使う。",
+      "audio": {
+        "id": "L04-U09-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0fbd97c4d8d1868a144229d3b93d00c2548564c7c44c344befb45443e09a60f2"
+      }
+    },
+    {
+      "id": "L04-U09.wait.await",
+      "lemma": "wait",
+      "pos": "動詞",
+      "ipa": "/weɪt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "wait",
+        "waits",
+        "waited",
+        "waiting"
+      ],
+      "meaning": "待つ。",
+      "pattern": "have been waiting",
+      "exampleRef": "L04-U09.s1",
+      "register": "待つ対象を言うなら wait for the bus のようにします。",
+      "selection": "NGSL 1.2 見出し順位 403。語義別の順位は不明。「待ち時間と継続中の作業を比較する」課題に使う。",
+      "audio": {
+        "id": "L04-U09-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0b8ca2657494c7426ac18c9d381abd093ab8fcd4a1b6062cd4c31c05539013a7"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U09.duration",
+      "form": "have・has been ＋ 動詞の -ing 形 ＋ since 起点 ／ for 期間",
+      "meaning": "以前から今に及ぶ動作を、その継続に注目して伝えます。How long have you been waiting? は開始時刻と期間のどちらでも答えられます。",
+      "conditions": "一人の第三者なら has、I や複数なら have。It is two now. で今を示してから since noon を for two hours に換算します。",
+      "contrast": "waited yesterday は昨日の出来事。am waiting は今の様子。have been waiting はそこまでの経過を視野に入れます。",
+      "exampleRef": "L04-U09.s2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U09.sound.beenWeak",
+      "rule": "have been は切り離さず /həv bɪn/ のように小さくつなぎ、続く waiting の初めと時間の語に重みを移します。",
+      "contrast": "been の母音には発音差があります。have の後に余分な母音を挟むと waiting までが長くなります。",
+      "exampleRef": "L04-U09.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U09.s1",
+      "en": "How long have you been waiting?",
+      "ja": "どれくらいお待ちですか。",
+      "analysis": "尋ねたい長さを先頭にして、have を主語の前に移します。",
+      "constructionRefs": [
+        "L04-U09.duration"
+      ],
+      "tokens": [
+        {
+          "surface": "How",
+          "gloss": "どれほど"
+        },
+        {
+          "surface": "long",
+          "senseRef": "L04-U09.long.duration"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L04-U09.wait.await"
+        }
+      ],
+      "audio": {
+        "id": "L04-U09-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f230583abfff18f4661fd1beadcacdc3f31bc4c7024c37abaed25e7619aa63df"
+      }
+    },
+    {
+      "id": "L04-U09.s2",
+      "en": "It is three now. I have been waiting since noon.",
+      "ja": "今は三時です。私は正午から待っています。",
+      "analysis": "同日の午後とすると経過は三時間。noon は長さではありません。",
+      "constructionRefs": [
+        "L04-U09.duration"
+      ],
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": "それ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L04-U09.wait.await"
+        },
+        {
+          "surface": "since",
+          "senseRef": "L04-U09.since.start"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        }
+      ],
+      "audio": {
+        "id": "L04-U09-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a431827717926408e55efac3dfebf9313057d6613c7df92835cdbb92c86c793f"
+      }
+    },
+    {
+      "id": "L04-U09.s3",
+      "en": "Mia has been working for two hours. I have been working for three hours.",
+      "ja": "ミアは二時間、私は三時間働き続けています。",
+      "analysis": "同じ今までの長さです。has と have を主語で選びます。",
+      "constructionRefs": [
+        "L04-U09.duration"
+      ],
+      "tokens": [
+        {
+          "surface": "Mia",
+          "gloss": "人名"
+        },
+        {
+          "surface": "has",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "working",
+          "gloss": "働いている"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "hours",
+          "gloss": "時間（複数）"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "working",
+          "gloss": "働いている"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "hours",
+          "gloss": "時間（複数）"
+        }
+      ],
+      "audio": {
+        "id": "L04-U09-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cc138212b795ca5f2f1b892fadfef41aafb0691a7f679880901d147398d23ddc"
+      }
+    },
+    {
+      "id": "L04-U09.s4",
+      "en": "It is six now. I have been sorting mail since four. Ben has been waiting since five.",
+      "ja": "今は六時です。私は四時から郵便を仕分けし、ベンは五時から待っています。",
+      "analysis": "仕分けは二時間、待機は一時間。同じ午後なら差は一時間です。",
+      "constructionRefs": [
+        "L04-U09.duration"
+      ],
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": "それ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "sorting",
+          "gloss": "仕分けしている"
+        },
+        {
+          "surface": "mail",
+          "gloss": "郵便物"
+        },
+        {
+          "surface": "since",
+          "senseRef": "L04-U09.since.start"
+        },
+        {
+          "surface": "four",
+          "gloss": "四"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名"
+        },
+        {
+          "surface": "has",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L04-U09.wait.await"
+        },
+        {
+          "surface": "since",
+          "senseRef": "L04-U09.since.start"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        }
+      ],
+      "audio": {
+        "id": "L04-U09-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "40df900598049a2a89ecbba447fec8fa5609ae72006c429eda6792005780ac18"
+      }
+    },
+    {
+      "id": "L04-U09.s5",
+      "en": "I have been waiting an hour longer than you.",
+      "ja": "私はあなたより一時間長く待っています。",
+      "analysis": "an hour は差の大きさで、私の待ち時間全体はまだ分かりません。",
+      "constructionRefs": [
+        "L04-U09.duration"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る助動詞"
+        },
+        {
+          "surface": "been",
+          "gloss": "beの過去分詞"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L04-U09.wait.await"
+        },
+        {
+          "surface": "an",
+          "gloss": "一"
+        },
+        {
+          "surface": "hour",
+          "gloss": "時間"
+        },
+        {
+          "surface": "longer",
+          "senseRef": "L04-U09.long.duration"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        }
+      ],
+      "audio": {
+        "id": "L04-U09-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "602590ae95a9654cc592ac60f4b8945b8630e9239a8cb330ddfcf332def1e5b9"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "since two と for two hours は午後五時の時点で同じですか。",
+      "answer": "午後二時からなら三時間なので異なります。",
+      "reason": "since の後は時計の一点です。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.duration"
+      ]
+    },
+    {
+      "id": "L04-U09-explanation",
+      "stage": "explanation",
+      "prompt": "待ち時間と継続中の作業を比較するときに、何を先に判断しますか。",
+      "answer": "一人の第三者なら has、I や複数なら have。It is two now. で今を示してから since noon を for two hours に換算します。",
+      "reason": "waited yesterday は昨日の出来事。am waiting は今の様子。have been waiting はそこまでの経過を視野に入れます。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading",
+        "L04-U09-goal-listening",
+        "L04-U09-goal-writing",
+        "L04-U09-goal-speaking"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    },
+    {
+      "id": "L04-U09-worked",
+      "stage": "worked",
+      "prompt": "It is three now. I have been waiting since noon.　文を区切り、意味を追います。",
+      "answer": "今は三時です。私は正午から待っています。",
+      "reason": "同日の午後とすると経過は三時間。noon は長さではありません。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.wait.await",
+        "L04-U09.duration"
+      ]
+    },
+    {
+      "id": "L04-U09-completion",
+      "stage": "completion",
+      "prompt": "She ___ been waiting ___ an hour. の空所を埋めます。",
+      "answer": "has ／ for",
+      "reason": "主語は三人称単数で、an hour は長さです。",
+      "objectiveRefs": [
+        "L04-U09-goal-writing"
+      ],
+      "targets": [
+        "L04-U09.wait.await",
+        "L04-U09.duration"
+      ]
+    },
+    {
+      "id": "L04-U09-retrieval",
+      "stage": "retrieval",
+      "prompt": "今は午後四時。自分は一時から、相手は二時間待っています。経過と差を見ずに書いて言います。",
+      "answer": "It is four now. I have been waiting since one. You have been waiting for two hours. I have been waiting an hour longer than you.",
+      "reason": "三時間から二時間を引きます。have been を短くし、差を強く読みます。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading",
+        "L04-U09-goal-writing",
+        "L04-U09-goal-speaking"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    },
+    {
+      "id": "L04-U09-processing",
+      "stage": "processing",
+      "prompt": "It is five now. We have been working since two. Lee has been working for four hours. で、全員午後に始めたとして、リーの起点と時間差を求めます。",
+      "answer": "リーは一時からで、私たちより一時間長く働いています。",
+      "reason": "五時の四時間前が一時。私たちは二時からの三時間です。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.duration"
+      ]
+    },
+    {
+      "id": "L04-U09-listening",
+      "stage": "listening",
+      "prompt": "同じ日の午後の報告です。音だけで作業と待機の開始時刻、今の時刻、どちらがどれだけ長いかを答えます。",
+      "answer": "It is six now. I have been sorting mail since four. Ben has been waiting since five.　今は六時です。私は四時から郵便を仕分けし、ベンは五時から待っています。",
+      "reason": "仕分けは二時間、待機は一時間。同じ午後なら差は一時間です。 been の母音には発音差があります。have の後に余分な母音を挟むと waiting までが長くなります。",
+      "sentenceRef": "L04-U09.s4",
+      "objectiveRefs": [
+        "L04-U09-goal-listening"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    },
+    {
+      "id": "L04-U09-writing",
+      "stage": "writing",
+      "prompt": "今は午後六時。ミアは午後二時から、私は二時間仕分け中です。差も含めて業務メモにします。",
+      "answer": "It is six now. Mia has been sorting mail since two. I have been sorting mail for two hours. Mia has been working two hours longer than I have.",
+      "reason": "ミアは四時間、私は二時間です。最後の I have の後ろは繰り返しを省きます。",
+      "objectiveRefs": [
+        "L04-U09-goal-writing"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.duration"
+      ]
+    },
+    {
+      "id": "L04-U09-speaking",
+      "stage": "speaking",
+      "prompt": "今は五時。四時から待つ自分が、相手に待ち時間を尋ねます。Since two. と答えられたら差を確認します。",
+      "answer": "How long have you been waiting? — I have been waiting since four. It is five now. Have you been waiting two hours longer than I have?",
+      "reason": "相手は三時間、自分は一時間。疑問文は Have を前に出します。",
+      "objectiveRefs": [
+        "L04-U09-goal-speaking"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    },
+    {
+      "id": "L04-U09-repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、have been の連続に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "I have been waiting an hour longer than you.　私はあなたより一時間長く待っています。",
+      "reason": "have been は切り離さず /həv bɪn/ のように小さくつなぎ、続く waiting の初めと時間の語に重みを移します。",
+      "sentenceRef": "L04-U09.s5",
+      "objectiveRefs": [
+        "L04-U09-goal-listening",
+        "L04-U09-goal-speaking"
+      ],
+      "targets": [
+        "L04-U09.long.duration",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    },
+    {
+      "id": "L04-U09-revisit",
+      "stage": "revisit",
+      "prompt": "午後三時から二人で待ち、今は五時。二通りで長さを復元し、私だけ二時に来た場合の差を述べます。",
+      "answer": "We have been waiting since three. We have been waiting for two hours. → I have been waiting an hour longer than you.",
+      "reason": "共通の起点なら we。起点を変えたら比較が必要です。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading",
+        "L04-U09-goal-writing",
+        "L04-U09-goal-speaking"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    },
+    {
+      "id": "L04-U09-transfer",
+      "stage": "transfer",
+      "prompt": "六時から走るあなたと、三十分待つ私。現在は朝七時です。wait と run を使って伝え、どちらが長いか比べます。",
+      "answer": "It is seven now. You have been running since six. I have been waiting for thirty minutes. You have been running thirty minutes longer than I have been waiting.",
+      "reason": "一時間を六十分に換算します。二つの動作が異なるので比較の後半も発音します。",
+      "objectiveRefs": [
+        "L04-U09-goal-reading",
+        "L04-U09-goal-writing",
+        "L04-U09-goal-speaking"
+      ],
+      "targets": [
+        "L04-U09.since.start",
+        "L04-U09.long.duration",
+        "L04-U09.wait.await",
+        "L04-U09.duration",
+        "L04-U09.sound.beenWeak"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U09.column",
+      "title": "進行中なのはどの部分か",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "I have been waiting. の been は、なぜ have と waiting の間に必要なのでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U09-goal-reading"
+      ],
+      "questions": [
+        {
+          "question": "I have been waiting. の been は、なぜ have と waiting の間に必要なのでしょうか。",
+          "answerRefs": [
+            "L04-U09.connection",
+            "L04-U09.mechanism",
+            "L04-U09.evidence",
+            "L04-U09.alternative",
+            "L04-U09.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U09.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U09.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U09.connection",
+          "type": "connection",
+          "body": "窓口で I am waiting.（待っているところです）と伝えた場合、たった今来た人でも同じことが言えます。そこで I have been waiting for an hour.（一時間待ち続けています）にすると、担当者は現在の様子に加えて、そこに至る時間の長さを知ります。am は形を変えたのでしょうか、それとも消えたのでしょうか。"
+        },
+        {
+          "id": "L04-U09.mechanism",
+          "type": "mechanism",
+          "body": "二つの組を重ねてみます。まず進行形では、be の仲間と waiting を組にし、待つ動作の途中に視点を置きます。次に完了形では have の仲間に過去分詞を続け、今の時点からそこまでの経過を捉えます。この二つを一緒に使うと、進行形の先頭にあった be が、完了形の要求する過去分詞の位置に来ます。そこで be の過去分詞 been が現れます。現在の主語に合わせて変わる役は外側の have に移り、She has been waiting.（彼女はずっと待っています）でも been は変わりません。"
+        },
+        {
+          "id": "L04-U09.evidence",
+          "type": "evidence",
+          "body": "British Council の Present perfect は、現在完了進行形の構成とともに、今も続いていることを際立たせる用法を示します。また、好みなどの状態を表す動詞には通常、進行形を使わないとしています。形を二つの組に分けて考えたとき、動作の途中を取り出すという内側の組がどこでも同じように使えるわけではないと分かります。"
+        },
+        {
+          "id": "L04-U09.alternative",
+          "type": "alternative",
+          "body": "「長い期間なら必ず進行形」という説明と比べましょう。I have known her for ten years.（彼女とは十年来の知り合いです）では期間が長くても、知っているという状態をそのまま提示できます。一方、待つ動作なら、まだ五分でも進行形と組み合わせられます。長さだけを判定基準にすると両方を取り違えます。"
+        },
+        {
+          "id": "L04-U09.limitations",
+          "type": "limitations",
+          "body": "さらに、窓口が開いて呼び出された瞬間に、それまでの待ち時間を振り返ることもできます。進行の形は動作の経過を見せますが、今後も待つか、途中に席を外したかまでは記録しません。時間差を算出する演習では、同じ時点まで継続しているという条件も使っています。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U09.claim",
+          "statement": "現在完了進行形は have・has、been、動詞の -ing 形を組み合わせ、動作の継続を強調する。状態動詞では通常、現在完了形を用いる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPerf",
+              "locator": "Present perfect continuous",
+              "relation": "資料の説明と分類を照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "動作の終わりや中断の有無を機械的には判定できない。",
+          "blockRef": "L04-U09.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPerf"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

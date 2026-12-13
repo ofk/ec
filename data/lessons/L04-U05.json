@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "finalePurpose"
+  ],
+  "introduction": "初めて借りる自転車です。何がしたくてここへ来たか、誰にどの操作を教わればよいか、伝えてみましょう。",
+  "summary": "何がしたいか、何のためか、どのやり方かを切り分け、それぞれの動作を誰がするか伝えましょう。",
+  "words": [
+    {
+      "id": "L04-U05.how.method",
+      "lemma": "how",
+      "forms": [
+        "how"
+      ],
+      "ipa": "/haʊ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "どのように",
+      "pos": "副詞",
+      "register": "how to で動作の方法を示せます。",
+      "pattern": "how to ride",
+      "selection": "NGSL 1.2 見出し順位 93。語義別の順位は不明。初めての人に操作方法を教えるために選んだ語。",
+      "exampleRef": "L04-U05.line0",
+      "audio": {
+        "id": "L04-U05-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ced2024b4858b28df9ee480356a183aec9cd0e2c16507f2c9ceabb3c9b8a446c"
+      }
+    },
+    {
+      "id": "L04-U05.learn.acquire",
+      "lemma": "learn",
+      "forms": [
+        "learn",
+        "learns",
+        "learned",
+        "learning"
+      ],
+      "ipa": "/lɝn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "学んで身につける",
+      "pos": "動詞",
+      "register": "学ぶ本人が主語です。",
+      "pattern": "learn how to ride",
+      "selection": "NGSL 1.2 見出し順位 261。語義別の順位は不明。初めての人に操作方法を教えるために選んだ語。",
+      "exampleRef": "L04-U05.line0",
+      "audio": {
+        "id": "L04-U05-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "606315fea455b5da6bf967edb51379ba39bf4f710336edd66cd3078f9a03759b"
+      }
+    },
+    {
+      "id": "L04-U05.teach.instruct",
+      "lemma": "teach",
+      "forms": [
+        "teach",
+        "teaches",
+        "taught",
+        "teaching"
+      ],
+      "ipa": "/tiːtʃ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "教える",
+      "pos": "動詞",
+      "register": "教わる相手をすぐ後ろに置きます。過去形は taught。",
+      "pattern": "teach me how to ride",
+      "selection": "NGSL 1.2 見出し順位 539。語義別の順位は不明。初めての人に操作方法を教えるために選んだ語。",
+      "exampleRef": "L04-U05.line1",
+      "audio": {
+        "id": "L04-U05-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0f39aaaea36ffd8476bf97bc4b7ae8ae81d4c55646e5a487e4a6c7e5845f701f"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U05.infinitive",
+      "form": "want to 動詞 ／ come to 動詞 ／ learn how to 動詞 ／ teach 人 how to 動詞 ／ It is easy for 人 to 動詞",
+      "meaning": "to と動詞の原形で動作をまとめます。want to ride は「乗りたい」、come to ride は「乗るために来る」、how to ride は「乗り方」です。",
+      "conditions": "I want to learn how to ride. は「乗り方を学びたい」。Teach me how to ride. は「私に乗り方を教えて」です。教わる人が me で、乗る人も私です。",
+      "contrast": "It is easy for me to ride. なら「私には乗るのが簡単だ」。冒頭の It は特定の乗り物を指さず、後ろで評価対象を示します。",
+      "exampleRef": "L04-U05.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U05.sound.infWeak",
+      "rule": "how to ride の to を短い /tə/ にし、ride に拍を置きます。",
+      "contrast": "単独で対比する /tuː/ と、次の子音につなぐ /tə/ を比べましょう。短くても動詞との組を保ちます。",
+      "exampleRef": "L04-U05.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U05.line0",
+      "en": "I came to learn how to ride a bike.",
+      "ja": "私は自転車の乗り方を学ぶために来ました。",
+      "analysis": "来た目的が to learn、学ぶ内容が how to ride a bike。乗るのは私です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "came",
+          "gloss": "来た"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形と組んで不定詞を作る"
+        },
+        {
+          "surface": "learn",
+          "senseRef": "L04-U05.learn.acquire"
+        },
+        {
+          "surface": "how",
+          "senseRef": "L04-U05.how.method"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形と組んで不定詞を作る"
+        },
+        {
+          "surface": "ride",
+          "gloss": "乗る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U05.infinitive"
+      ],
+      "audio": {
+        "id": "L04-U05-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e275e0ad0f9eb4fccbcc7478f89d18917543643a281cc8adfa8ea53a8f11053b"
+      }
+    },
+    {
+      "id": "L04-U05.line1",
+      "en": "Kim taught me how to stop.",
+      "ja": "キムは私に止まり方を教えてくれました。",
+      "analysis": "教える側は Kim、止まる方法を習った側は me です。",
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "taught",
+          "senseRef": "L04-U05.teach.instruct"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "how",
+          "senseRef": "L04-U05.how.method"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形と組んで不定詞を作る"
+        },
+        {
+          "surface": "stop",
+          "gloss": "止まる"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U05.infinitive"
+      ],
+      "audio": {
+        "id": "L04-U05-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3478f8da06a2a603b442ac57f13945d291bd42d61014d120890e78a3616ae5cf"
+      }
+    },
+    {
+      "id": "L04-U05.line2",
+      "en": "I came to teach Lee how to swim.",
+      "ja": "私はリーに泳ぎ方を教えるために来ました。",
+      "analysis": "to teach が来た目的。泳ぎ方を習う人は Lee です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "came",
+          "gloss": "来た"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形と組んで不定詞を作る"
+        },
+        {
+          "surface": "teach",
+          "senseRef": "L04-U05.teach.instruct"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "how",
+          "senseRef": "L04-U05.how.method"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形と組んで不定詞を作る"
+        },
+        {
+          "surface": "swim",
+          "gloss": "泳ぐ"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U05.infinitive"
+      ],
+      "audio": {
+        "id": "L04-U05-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "431e3a236683fb2ec9f7c374e95f200ab38d40fa72b91f0025d55d7d6d5b0ae7"
+      }
+    },
+    {
+      "id": "L04-U05.line3",
+      "en": "It is hard for Sam to ride a bike.",
+      "ja": "サムには自転車に乗るのが難しいです。",
+      "analysis": "hard は「難しい」。for Sam で誰にとってかを指定し、to ride 以下が評価する動作です。",
+      "tokens": [
+        {
+          "surface": "It",
+          "gloss": "形式上の主語"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "hard",
+          "gloss": "難しい"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜にとって"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形と組んで不定詞を作る"
+        },
+        {
+          "surface": "ride",
+          "gloss": "乗る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U05.infinitive"
+      ],
+      "audio": {
+        "id": "L04-U05-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ba8a28dc30c058fda9e13ecb1c33f84ecf296aae08226fc34dbb0c3951bf579b"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I came to learn. と I want to learn. で、すでに来たと報告しているのはどちらか。",
+      "answer": "前者。後者は学びたいという希望です。",
+      "reason": "to learn の役割は前の came と want で変わります。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading"
+      ],
+      "targets": [
+        "L04-U05.infinitive"
+      ]
+    },
+    {
+      "id": "L04-U05-explanation",
+      "stage": "explanation",
+      "prompt": "初めての人に操作方法を教えるとき、何に注目するか。",
+      "answer": "It is hard for Sam to ride a bike. サムには自転車に乗るのが難しいです。",
+      "reason": "hard は「難しい」。for Sam で誰にとってかを指定し、to ride 以下が評価する動作です。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading",
+        "L04-U05-goal-listening",
+        "L04-U05-goal-writing",
+        "L04-U05-goal-speaking"
+      ],
+      "targets": [
+        "L04-U05.how.method",
+        "L04-U05.learn.acquire",
+        "L04-U05.teach.instruct",
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ]
+    },
+    {
+      "id": "L04-U05-worked",
+      "stage": "worked",
+      "prompt": "I came to learn how to ride a bike. を区切って意味を取る。",
+      "answer": "私は自転車の乗り方を学ぶために来ました。",
+      "reason": "来た目的が to learn、学ぶ内容が how to ride a bike。乗るのは私です。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading"
+      ],
+      "targets": [
+        "L04-U05.infinitive"
+      ]
+    },
+    {
+      "id": "L04-U05-completion",
+      "stage": "completion",
+      "prompt": "「ジェンはトムに料理の仕方を教えた」になるように Jen taught (how / cook / Tom / to) を整える。",
+      "answer": "Jen taught Tom how to cook.",
+      "reason": "習った側の Tom、教わった手順の how to cook の順です。",
+      "objectiveRefs": [
+        "L04-U05-goal-writing"
+      ],
+      "targets": [
+        "L04-U05.infinitive"
+      ]
+    },
+    {
+      "id": "L04-U05-retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、どのように／学んで身につける／教える に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "how、learn、teach。want to 動詞 ／ come to 動詞 ／ learn how to 動詞 ／ teach 人 how to 動詞 ／ It is easy for 人 to 動詞。how to ride の to を短い /tə/ にし、ride に拍を置きます。",
+      "reason": "It is easy for me to ride. なら「私には乗るのが簡単だ」。冒頭の It は特定の乗り物を指さず、後ろで評価対象を示します。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading",
+        "L04-U05-goal-listening",
+        "L04-U05-goal-writing",
+        "L04-U05-goal-speaking"
+      ],
+      "targets": [
+        "L04-U05.how.method",
+        "L04-U05.learn.acquire",
+        "L04-U05.teach.instruct",
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ]
+    },
+    {
+      "id": "L04-U05-processing",
+      "stage": "processing",
+      "prompt": "Mia went to the pool to learn how to swim. どこに行ったか、何のためか、知りたい手順は何か。",
+      "answer": "行き先はプール、目的は学ぶこと、内容は泳ぎ方。",
+      "reason": "to the pool は場所、to learn は目的、how to swim は方法です。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading"
+      ],
+      "targets": [
+        "L04-U05.infinitive"
+      ]
+    },
+    {
+      "id": "L04-U05-listening",
+      "stage": "listening",
+      "prompt": "来た人の目的と、何をする方法を誰が習うのか答える。",
+      "answer": "話し手は教えに来た。リーが泳ぎ方を習う。",
+      "reason": "短い to の後で teach が聞こえ、その後の Lee が教わる側です。",
+      "objectiveRefs": [
+        "L04-U05-goal-listening"
+      ],
+      "targets": [
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ],
+      "sentenceRef": "L04-U05.line2"
+    },
+    {
+      "id": "L04-U05-writing",
+      "stage": "writing",
+      "prompt": "「私は編み物をしたい。姉が私に編み方を教えた。今は私には編むのは簡単だ」と三文で書く。編むは knit。",
+      "answer": "I want to knit. My sister taught me how to knit. It is easy for me to knit now.",
+      "reason": "希望、教えた相手と方法、誰にとっての評価かを順に分けます。",
+      "objectiveRefs": [
+        "L04-U05-goal-writing"
+      ],
+      "targets": [
+        "L04-U05.infinitive"
+      ]
+    },
+    {
+      "id": "L04-U05-speaking",
+      "stage": "speaking",
+      "prompt": "自転車店で止まり方を教えてほしいと頼む。どちらの自転車か聞かれたら黒い方と答える。",
+      "answer": "Can you teach me how to stop? — Which bike do you want to use? — The black one, please.",
+      "reason": "me で教わる人を示し、to を短くして stop に拍を置きます。",
+      "objectiveRefs": [
+        "L04-U05-goal-speaking"
+      ],
+      "targets": [
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ]
+    },
+    {
+      "id": "L04-U05-repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「私はリーに泳ぎ方を教えるために来ました。」を文字を見ずに復唱する。",
+      "answer": "I came to teach Lee how to swim.",
+      "reason": "to teach が来た目的。泳ぎ方を習う人は Lee です。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L04-U05-goal-speaking"
+      ],
+      "targets": [
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ],
+      "sentenceRef": "L04-U05.line2"
+    },
+    {
+      "id": "L04-U05-revisit",
+      "stage": "revisit",
+      "prompt": "数分後、how、learn、teach の意味と使い方を思い出し、「キムは私に止まり方を教えてくれました。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "how to ride（どのように）、learn how to ride（学んで身につける）、teach me how to ride（教える）。Kim taught me how to stop.",
+      "reason": "教える側は Kim、止まる方法を習った側は me です。 単独で対比する /tuː/ と、次の子音につなぐ /tə/ を比べましょう。短くても動詞との組を保ちます。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading",
+        "L04-U05-goal-listening",
+        "L04-U05-goal-writing",
+        "L04-U05-goal-speaking"
+      ],
+      "targets": [
+        "L04-U05.how.method",
+        "L04-U05.learn.acquire",
+        "L04-U05.teach.instruct",
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ]
+    },
+    {
+      "id": "L04-U05-transfer",
+      "stage": "transfer",
+      "prompt": "工房で木を切る方法を習いに来たと説明する。何を手伝えばいいか聞かれたら、道具の持ち方を教えてほしいと頼む。木材は wood、道具は tool。",
+      "answer": "I came to learn how to cut wood. — How can I help? — Please teach me how to hold the tool.",
+      "reason": "来た目的、学ぶ操作、具体的な依頼と絞ります。cut、hold の前の to は短く読みます。",
+      "objectiveRefs": [
+        "L04-U05-goal-reading",
+        "L04-U05-goal-listening",
+        "L04-U05-goal-writing",
+        "L04-U05-goal-speaking"
+      ],
+      "targets": [
+        "L04-U05.how.method",
+        "L04-U05.learn.acquire",
+        "L04-U05.teach.instruct",
+        "L04-U05.infinitive",
+        "L04-U05.sound.infWeak"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U05.column",
+      "title": "三つの to をたどって、習う人を探す",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "to が繰り返される一文で、行き先、目的、学ぶ中身をどう区別するか。",
+      "requiredUnitRefs": [
+        "L04-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U05-goal-reading",
+        "L04-U05-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "to が繰り返される一文で、行き先、目的、学ぶ中身をどう区別するか。",
+          "answerRefs": [
+            "L04-U05.block0",
+            "L04-U05.block1",
+            "L04-U05.block2",
+            "L04-U05.block3",
+            "L04-U05.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U05.block1"
+      ],
+      "connectionRefs": [
+        "L04-U05.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U05.block0",
+          "type": "connection",
+          "body": "Mia went to the pool to learn how to swim.「ミアは泳ぎ方を学ぶためにプールへ行った」には to が三回現れます。どれも短く聞こえると、出た順に日本語の「へ」「ために」を振りたくなります。試しに場所を省いた Mia went to learn how to swim.「ミアは泳ぎ方を学びに行った」でも、最初の to を「へ」と訳せるでしょうか。場所を示す役割は、語順で何番目かでは決まりません。"
+        },
+        {
+          "id": "L04-U05.block1",
+          "type": "mechanism",
+          "body": "まず後ろを見ると、the pool は場所を名指す名詞のまとまりで、learn と swim は動詞の原形です。次に前に戻ります。「なぜ行ったのか」には to learn how to swim 全体が答えになります。その中で「何を学ぶのか」に答えるのは how to swim です。内側の泳ぎ方を外側の学ぶ目的に組み込めるため、二つの動詞が続いても、行く目的が二つ並んでいるわけではありません。"
+        },
+        {
+          "id": "L04-U05.block2",
+          "type": "evidence",
+          "body": "British Council の不定詞の説明では、後ろに不定詞を置ける動詞に want を挙げ、目的を表す不定詞は理由を尋ねる問いへの答えとして示しています。さらに難しさなどの評価で for によって誰について述べるかを示す例もあります。本章で行き先、目的、方法に分けたのは、こうした使い分けを自作の一文で試すためです。資料がこのプールの例を分析したという意味ではありません。"
+        },
+        {
+          "id": "L04-U05.block3",
+          "type": "alternative",
+          "body": "「一文に出てくる行動は、最初の人が全部行う」と仮定して、I came to teach Lee how to swim.「私はリーに泳ぎ方を教えに来た」を読み直しましょう。来た人も教える人も私ですが、習う側はリーです。私自身が泳ぎを練習したとは言えません。teach のすぐ後に教わる人が明示されることで、その先の方法を誰が習うかが変わります。語の数を数える方法では、この交代が捉えられません。"
+        },
+        {
+          "id": "L04-U05.block4",
+          "type": "limitations",
+          "body": "一方、I came to teach.「教えに来た」は、何を誰に教えるかを残したままでも言えます。文の構造が分かっても、人が省かれていれば相手を一意に復元できません。また学びに行ったことから、帰る頃に泳げるようになったとは言えません。申し込みのときは目的と参加者、実施後の連絡では結果も、別の情報として記録するのが安全です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U05.claim",
+          "statement": "British Council は不定詞を続けられる動詞に want を含め、目的を示す場合を扱い、評価する例では for に続く人を明示する。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finalePurpose",
+              "locator": "Verbs with to-infinitives、Infinitive of purpose、Adjectives with to-infinitives",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "出典は用途の例示であり、複数の動作の担い手を常に決める一般則や学習結果は示さない。",
+          "blockRef": "L04-U05.block2"
+        }
+      ],
+      "sourceRefs": [
+        "finalePurpose"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

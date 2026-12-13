@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U06",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "finaleGerund"
+  ],
+  "introduction": "仕事の連絡をいつ読むか、同僚と習慣を比べます。今読んでいる途中なのか、読むという活動の話なのかも区別しましょう。",
+  "summary": "何を、いつ、という条件まで活動に含め、「楽しい」「避ける」などの評価や態度と結び付けましょう。",
+  "words": [
+    {
+      "id": "L04-U06.enjoy.like",
+      "lemma": "enjoy",
+      "forms": [
+        "enjoy",
+        "enjoys",
+        "enjoyed",
+        "enjoying"
+      ],
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "syllables": 2,
+      "stress": "後ろに強勢。",
+      "meaning": "楽しむ",
+      "pos": "動詞",
+      "register": "動作を続けるときは -ing 形にします。",
+      "pattern": "enjoy reading",
+      "selection": "NGSL 1.2 見出し順位 504。語義別の順位は不明。作業習慣の利点と避けたい行動を述べるために選んだ語。",
+      "exampleRef": "L04-U06.line1",
+      "audio": {
+        "id": "L04-U06-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4083fc96750ac528a967a79a1d5929586c0d677cc8089176f3320b0551c6448f"
+      }
+    },
+    {
+      "id": "L04-U06.avoid.prevent",
+      "lemma": "avoid",
+      "forms": [
+        "avoid",
+        "avoids",
+        "avoided",
+        "avoiding"
+      ],
+      "ipa": "/əˈvɔɪd/",
+      "syllables": 2,
+      "stress": "後ろに強勢。",
+      "meaning": "意識して避ける",
+      "pos": "動詞",
+      "register": "避ける対象をすぐ後ろに置きます。",
+      "pattern": "avoid reading at night",
+      "selection": "NGSL 1.2 見出し順位 851。語義別の順位は不明。作業習慣の利点と避けたい行動を述べるために選んだ語。",
+      "exampleRef": "L04-U06.line2",
+      "audio": {
+        "id": "L04-U06-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "20fa3a4d45f9d9c522184ade3f0de89700d57e3c94b6bdaf974bde7786c4afc6"
+      }
+    },
+    {
+      "id": "L04-U06.reading.activity",
+      "lemma": "reading",
+      "forms": [
+        "reading"
+      ],
+      "ipa": "/ˈriːdɪŋ/",
+      "syllables": 2,
+      "stress": "最初に強勢。",
+      "meaning": "読むこと",
+      "pos": "動名詞",
+      "register": "read の -ing 形。何を読むかも後ろに続けられます。",
+      "pattern": "reading messages",
+      "selection": "NGSL 1.2 の順位外。作業習慣の利点と避けたい行動を述べるために選んだ語。",
+      "exampleRef": "L04-U06.line0",
+      "audio": {
+        "id": "L04-U06-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f0e4f3c0f78c4ea075c73a8d9d4467e4d5687cd5f5567226f9fbc00ffd7e5629"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U06.gerund",
+      "form": "動詞の -ing 形 ＋ 内容 ＋ is ... ／ enjoy・avoid ＋ 動詞の -ing 形 …",
+      "meaning": "Reading messages は「メッセージを読むこと」。動作を名詞のようにまとめるこの用法を動名詞と呼びます。活動全体を主語にしたり、楽しむ対象や避ける対象にしたりできます。",
+      "conditions": "I enjoy reading. は「私は読書を楽しむ」、I avoid reading at night. は「私は夜に読むのを避ける」。どちらも動作を続けるときは -ing 形を選びます。",
+      "contrast": "I am reading. では am と reading が組になって今読んでいることを表します。Reading is fun. の is は「読むこと」とその評価をつなぎます。",
+      "exampleRef": "L04-U06.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U06.sound.gerundStress",
+      "rule": "Reading short messages before work までが主語です。work まで一息で言ってから評価に移ります。",
+      "contrast": "Reading だけで強く止まる読みと、活動の内容と時をまとめた読みを比較しましょう。必ず無音を入れる必要はありません。",
+      "exampleRef": "L04-U06.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U06.line0",
+      "en": "Reading short messages before work is useful.",
+      "ja": "仕事の前に短いメッセージを読むことは役に立ちます。",
+      "analysis": "messages が複数でも、主語は一つの活動全体です。is が使われています。",
+      "tokens": [
+        {
+          "surface": "Reading",
+          "senseRef": "L04-U06.reading.activity"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "messages",
+          "gloss": "メッセージ"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜より前"
+        },
+        {
+          "surface": "work",
+          "gloss": "仕事"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "useful",
+          "gloss": "便利な"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U06.gerund"
+      ],
+      "audio": {
+        "id": "L04-U06-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "468fbf25b74697750dde0cc3eddddabff12275222a78c5d940b7eb5ccdec9bfc"
+      }
+    },
+    {
+      "id": "L04-U06.line1",
+      "en": "I enjoy reading books after work.",
+      "ja": "仕事の後に本を読むのを楽しんでいます。",
+      "analysis": "enjoy の対象は、本を仕事の後に読むことです。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "enjoy",
+          "senseRef": "L04-U06.enjoy.like"
+        },
+        {
+          "surface": "reading",
+          "senseRef": "L04-U06.reading.activity"
+        },
+        {
+          "surface": "books",
+          "gloss": "本"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜より後"
+        },
+        {
+          "surface": "work",
+          "gloss": "仕事"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U06.gerund"
+      ],
+      "audio": {
+        "id": "L04-U06-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "055921833ef9eed13a1d33ebfcb7673918fa87bc58344d3d54831848c2755a14"
+      }
+    },
+    {
+      "id": "L04-U06.line2",
+      "en": "Jo enjoys reading at night but avoids writing long messages.",
+      "ja": "ジョーは夜に読むのが好きですが、長いメッセージを書くのは避けます。",
+      "analysis": "but を境に楽しむことと避けることが交代し、どちらも Jo の習慣です。",
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "enjoys",
+          "senseRef": "L04-U06.enjoy.like"
+        },
+        {
+          "surface": "reading",
+          "senseRef": "L04-U06.reading.activity"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "night",
+          "gloss": "夜"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "avoids",
+          "senseRef": "L04-U06.avoid.prevent"
+        },
+        {
+          "surface": "writing",
+          "gloss": "書くこと"
+        },
+        {
+          "surface": "long",
+          "gloss": "長い"
+        },
+        {
+          "surface": "messages",
+          "gloss": "メッセージ"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U06.gerund"
+      ],
+      "audio": {
+        "id": "L04-U06-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f9ffa693102602f823b07413cc8c86623f0e32904a4057787db3d9992768f4cb"
+      }
+    },
+    {
+      "id": "L04-U06.line3",
+      "en": "I avoid reading messages before work.",
+      "ja": "仕事の前にメッセージを読むのは避けています。",
+      "analysis": "avoid の後に避ける活動を置きます。reading 以下を主語にすれば Reading messages before work is useful.「仕事前にメッセージを読むことは役立つ」と評価できます。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "avoid",
+          "senseRef": "L04-U06.avoid.prevent"
+        },
+        {
+          "surface": "reading",
+          "senseRef": "L04-U06.reading.activity"
+        },
+        {
+          "surface": "messages",
+          "gloss": "メッセージ"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜より前"
+        },
+        {
+          "surface": "work",
+          "gloss": "仕事"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U06.gerund"
+      ],
+      "audio": {
+        "id": "L04-U06-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "504e1914299c558dfa4cd3998c5e8bca653bf75c174c8fc9773744fa53705770"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U06-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I am reading a book. と Reading a book is fun. で、今の行動を述べたのはどちらか。",
+      "answer": "一文目。二文目は読書が楽しいという評価です。",
+      "reason": "一文目の am reading が進行形。二文目では Reading a book が主語です。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading"
+      ],
+      "targets": [
+        "L04-U06.gerund"
+      ]
+    },
+    {
+      "id": "L04-U06-explanation",
+      "stage": "explanation",
+      "prompt": "作業習慣の利点と避けたい行動を述べるとき、何に注目するか。",
+      "answer": "I avoid reading messages before work. 仕事の前にメッセージを読むのは避けています。",
+      "reason": "avoid の後に避ける活動を置きます。reading 以下を主語にすれば Reading messages before work is useful.「仕事前にメッセージを読むことは役立つ」と評価できます。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading",
+        "L04-U06-goal-listening",
+        "L04-U06-goal-writing",
+        "L04-U06-goal-speaking"
+      ],
+      "targets": [
+        "L04-U06.enjoy.like",
+        "L04-U06.avoid.prevent",
+        "L04-U06.reading.activity",
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ]
+    },
+    {
+      "id": "L04-U06-worked",
+      "stage": "worked",
+      "prompt": "Reading short messages before work is useful. を区切って意味を取る。",
+      "answer": "仕事の前に短いメッセージを読むことは役に立ちます。",
+      "reason": "messages が複数でも、主語は一つの活動全体です。is が使われています。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading"
+      ],
+      "targets": [
+        "L04-U06.gerund"
+      ]
+    },
+    {
+      "id": "L04-U06-completion",
+      "stage": "completion",
+      "prompt": "「メールを書くのを避ける」に合わせて I avoid (to write / writing) emails. を完成する。",
+      "answer": "I avoid writing emails.",
+      "reason": "avoid の対象に動作を置くときは writing を選びます。",
+      "objectiveRefs": [
+        "L04-U06-goal-writing"
+      ],
+      "targets": [
+        "L04-U06.gerund"
+      ]
+    },
+    {
+      "id": "L04-U06-retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、楽しむ／意識して避ける／読むこと に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "enjoy、avoid、reading。動詞の -ing 形 ＋ 内容 ＋ is ... ／ enjoy・avoid ＋ 動詞の -ing 形 …。Reading short messages before work までが主語です。work まで一息で言ってから評価に移ります。",
+      "reason": "I am reading. では am と reading が組になって今読んでいることを表します。Reading is fun. の is は「読むこと」とその評価をつなぎます。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading",
+        "L04-U06-goal-listening",
+        "L04-U06-goal-writing",
+        "L04-U06-goal-speaking"
+      ],
+      "targets": [
+        "L04-U06.enjoy.like",
+        "L04-U06.avoid.prevent",
+        "L04-U06.reading.activity",
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ]
+    },
+    {
+      "id": "L04-U06-processing",
+      "stage": "processing",
+      "prompt": "Reading letters from home is fun. I avoid reading them at work. 読むものとその評価、読むのを避ける場面を説明する。",
+      "answer": "家からの手紙を読むのは楽しいが、職場で読むのは避ける。",
+      "reason": "一文目で主語全体を fun が評価し、二文目の them は letters を指します。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading"
+      ],
+      "targets": [
+        "L04-U06.gerund"
+      ]
+    },
+    {
+      "id": "L04-U06-listening",
+      "stage": "listening",
+      "prompt": "誰の習慣か、好きな活動とその時間帯、避けることを答える。",
+      "answer": "ジョーは夜に読むのが好きで、長いメッセージを書くのは避ける。",
+      "reason": "but の前後で enjoys と avoids を聞き分けます。夜という条件は前半に出ます。",
+      "objectiveRefs": [
+        "L04-U06-goal-listening"
+      ],
+      "targets": [
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ],
+      "sentenceRef": "L04-U06.line2"
+    },
+    {
+      "id": "L04-U06-writing",
+      "stage": "writing",
+      "prompt": "同僚に「リストを作ると役に立つ。私は計画を立てるのが楽しい。急ぐのは避ける」と動名詞を使って書く。リストを作るは make a list、計画を立てるは plan、急ぐは rush。",
+      "answer": "Making a list is useful. I enjoy planning. I avoid rushing.",
+      "reason": "最初は活動を主語に、後は二つの動詞の目的語に置きます。plan は n を重ねます。",
+      "objectiveRefs": [
+        "L04-U06-goal-writing"
+      ],
+      "targets": [
+        "L04-U06.gerund"
+      ]
+    },
+    {
+      "id": "L04-U06-speaking",
+      "stage": "speaking",
+      "prompt": "休みに楽しむことを動名詞で伝え、いつするか聞かれたら答える。その時間にするとどうかを一言添える。",
+      "answer": "I enjoy walking. — When do you walk? — In the morning. Walking in the morning is fun.",
+      "reason": "walking を楽しむ活動として置き、最後は morning までをまとめてから評価を言います。",
+      "objectiveRefs": [
+        "L04-U06-goal-speaking"
+      ],
+      "targets": [
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ]
+    },
+    {
+      "id": "L04-U06-repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「ジョーは夜に読むのが好きですが、長いメッセージを書くのは避けます。」を文字を見ずに復唱する。",
+      "answer": "Jo enjoys reading at night but avoids writing long messages.",
+      "reason": "but を境に楽しむことと避けることが交代し、どちらも Jo の習慣です。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L04-U06-goal-speaking"
+      ],
+      "targets": [
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ],
+      "sentenceRef": "L04-U06.line2"
+    },
+    {
+      "id": "L04-U06-revisit",
+      "stage": "revisit",
+      "prompt": "数分後、enjoy、avoid、reading の意味と使い方を思い出し、「仕事の後に本を読むのを楽しんでいます。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "enjoy reading（楽しむ）、avoid reading at night（意識して避ける）、reading messages（読むこと）。I enjoy reading books after work.",
+      "reason": "enjoy の対象は、本を仕事の後に読むことです。 Reading だけで強く止まる読みと、活動の内容と時をまとめた読みを比較しましょう。必ず無音を入れる必要はありません。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading",
+        "L04-U06-goal-listening",
+        "L04-U06-goal-writing",
+        "L04-U06-goal-speaking"
+      ],
+      "targets": [
+        "L04-U06.enjoy.like",
+        "L04-U06.avoid.prevent",
+        "L04-U06.reading.activity",
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ]
+    },
+    {
+      "id": "L04-U06-transfer",
+      "stage": "transfer",
+      "prompt": "読書会で、続けている読書習慣とその利点、避けていることを話す。理由を問われたら説明する。",
+      "answer": "I enjoy reading on the train. Reading on the train saves time. I avoid reading in bed. — Why? — I need sleep.",
+      "reason": "電車で読んで時間を節約し、睡眠のために寝床での読書は避けています。train までを主語としてまとめ、saves に進みます。",
+      "objectiveRefs": [
+        "L04-U06-goal-reading",
+        "L04-U06-goal-listening",
+        "L04-U06-goal-writing",
+        "L04-U06-goal-speaking"
+      ],
+      "targets": [
+        "L04-U06.enjoy.like",
+        "L04-U06.avoid.prevent",
+        "L04-U06.reading.activity",
+        "L04-U06.gerund",
+        "L04-U06.sound.gerundStress"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U06.column",
+      "title": "メッセージが複数でも、なぜ is なのか",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "Reading messages is useful. と Messages are useful. の数の違いから、何を評価しているかをどう読み取るか。",
+      "requiredUnitRefs": [
+        "L04-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U06-goal-reading",
+        "L04-U06-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "Reading messages is useful. と Messages are useful. の数の違いから、何を評価しているかをどう読み取るか。",
+          "answerRefs": [
+            "L04-U06.block0",
+            "L04-U06.block1",
+            "L04-U06.block2",
+            "L04-U06.block3",
+            "L04-U06.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U06.block1"
+      ],
+      "connectionRefs": [
+        "L04-U06.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U06.block0",
+          "type": "connection",
+          "body": "Reading short messages before work is useful.「仕事前に短いメッセージを読むことは役に立つ」。短い連絡が朝から何件も届く状況です。役に立つのが連絡そのものなら Short messages are useful. と言えます。どちらの文にも複数形の messages があり、評価に使う語も useful です。違いを作るのは、評価が一つの活動に向けられているのか、複数の連絡に向けられているのかという点です。"
+        },
+        {
+          "id": "L04-U06.block1",
+          "type": "mechanism",
+          "body": "まず内側から、read short messages「短いメッセージを読む」という動詞と対象の組を見つけます。動詞を reading に変えても、読む対象は同じです。そこへ before work という時間を加えます。外側から見れば、ここまでの全体を一つの主語として is useful とつなげられます。messages は活動の内部にあるので、外の is の数を決めません。「それは役立つ」と活動全体を it 一語で受けると、評価される範囲を確かめられます。"
+        },
+        {
+          "id": "L04-U06.block2",
+          "type": "evidence",
+          "body": "British Council の -ing 形の説明では、英語を学ぶという活動を例に、同じまとまりを主語にする使い方と楽しむ対象にする使い方を示しています。また enjoy と avoid を、-ing 形を目的語に取る動詞に含めています。ここから本章では活動に含める対象を複数に変え、評価する部分の動詞がどうなるかを試しました。メッセージの例自体は資料の引用ではありません。"
+        },
+        {
+          "id": "L04-U06.block3",
+          "type": "alternative",
+          "body": "「動詞のすぐ前の名詞に合わせる」という別の考え方を調べます。before work を外して Reading short messages is useful.「短いメッセージを読むのは役に立つ」にすると、is の隣に messages が来ます。それでも評価対象が読む活動なら is のままです。反対に Short messages about work are useful.「仕事についての短いメッセージは役立つ」では work が隣でも are。近さより、何を評価する文なのかが効いています。"
+        },
+        {
+          "id": "L04-U06.block4",
+          "type": "limitations",
+          "body": "この判定は一つの活動を主語に置いた文に絞っています。別々の活動を二つ並べた文に、そのまま単数の扱いを広げることはできません。また I am reading messages.「私はメッセージを読んでいる」では、主語は I で、am は私が今していることを reading と組んで示します。-ing の綴りを見つけたときこそ、前後にある語と組み合わせ、活動が文のどの位置にあるのかを確認する必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U06.claim",
+          "statement": "British Council は -ing 形を含むまとまりを主語と目的語の位置で例示し、enjoy と avoid を -ing 形を目的語に取る動詞に含めている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleGerund",
+              "locator": "-ing forms as nouns、主語と目的語の例",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "こちらで比較した文の組は自作で、二つの活動を並べた場合やすべての -ing 形に及ぶ主張ではない。",
+          "blockRef": "L04-U06.block2"
+        }
+      ],
+      "sourceRefs": [
+        "finaleGerund"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

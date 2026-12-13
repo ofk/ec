@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "finaleRelative"
+  ],
+  "introduction": "落とし物係では、見つけた人と連絡を受けた人を区別します。複数ある地図のどれを渡すかも、直後に続く説明で特定しましょう。",
+  "summary": "短い文に戻し、誰が何をしたかを確かめてから、対象を絞る部分を名詞の直後に入れましょう。",
+  "words": [
+    {
+      "id": "L04-U03.that.relative",
+      "lemma": "that",
+      "forms": [
+        "that"
+      ],
+      "ipa": "/ðæt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "前の人や物を説明する節を導く",
+      "pos": "関係代名詞",
+      "register": "人や物を絞るときに使え、弱く /ðət/ とも読みます。",
+      "pattern": "the map that we found",
+      "selection": "NGSL 1.2 見出し順位 15。語義別の順位は不明。候補から人と物を一意に選ぶために選んだ語。",
+      "exampleRef": "L04-U03.line1",
+      "audio": {
+        "id": "L04-U03-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "93bab57994ac776fa40406a9d0dfe55e53bab031315497169e3f0cbebfaf6381"
+      }
+    },
+    {
+      "id": "L04-U03.find.discover",
+      "lemma": "find",
+      "forms": [
+        "find",
+        "finds",
+        "found",
+        "finding"
+      ],
+      "ipa": "/faɪnd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "見つける",
+      "pos": "動詞",
+      "register": "過去形も過去分詞も found。",
+      "pattern": "find the key",
+      "selection": "NGSL 1.2 見出し順位 81。語義別の順位は不明。候補から人と物を一意に選ぶために選んだ語。",
+      "exampleRef": "L04-U03.line0",
+      "audio": {
+        "id": "L04-U03-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2d8bbd64685bec59d71af62ac305743d592eb3b566f967f105d4de7c39a123b6"
+      }
+    },
+    {
+      "id": "L04-U03.who.relative",
+      "lemma": "who",
+      "forms": [
+        "who"
+      ],
+      "ipa": "/huː/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "前の人を説明する節を導く",
+      "pos": "関係代名詞",
+      "register": "ここでは人を絞り込む主格です。",
+      "pattern": "the man who called",
+      "selection": "NGSL 1.2 見出し順位 44。語義別の順位は不明。候補から人と物を一意に選ぶために選んだ語。",
+      "exampleRef": "L04-U03.line0",
+      "audio": {
+        "id": "L04-U03-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "383d09b525b06ab4a3b1adec8a96a2821e7c53b9d18df64be2db96b5d8d24ac6"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U03.relative",
+      "form": "名詞 ＋ who / which / that ＋ 動詞 … ／ 名詞 ＋ which / that ＋ 主語 ＋ 動詞 …",
+      "meaning": "関係節とは、前の名詞について説明する小さな文です。人に who、物に which、どちらにも that が使えます。ここでは説明で対象を絞ります。",
+      "conditions": "the box which fell と the box that fell はともに「落ちた箱」。箱が落ちたので主格です。the box which I found と the box that I found は「私が見つけた箱」。私が主語で、箱は見つけた対象なので目的格です。",
+      "contrast": "主格の who の後に he を、目的格の that の節の末尾に it を足すと、ここでは同じ人や物を二重に示してしまいます。",
+      "exampleRef": "L04-U03.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U03.sound.restrictive",
+      "rule": "the man who found the key をひと続きにし、必要なら key の後で小さく切ります。",
+      "contrast": "man の直後で大きく切る読みと、誰かを絞る情報まで続ける読みを比べます。ただし間だけで限定かどうかは決まりません。",
+      "exampleRef": "L04-U03.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U03.line0",
+      "en": "The man who found the key called Jo.",
+      "ja": "鍵を見つけた男性がジョーに電話しました。",
+      "analysis": "who found the key でどの男性かを絞り、called でその男性について本題を述べます。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "man",
+          "gloss": "男性"
+        },
+        {
+          "surface": "who",
+          "senseRef": "L04-U03.who.relative"
+        },
+        {
+          "surface": "found",
+          "senseRef": "L04-U03.find.discover"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "called",
+          "gloss": "電話した"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U03.relative"
+      ],
+      "audio": {
+        "id": "L04-U03-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "93d2bf0a7a94fbd3756d117e9b4995244faba465e0c657dc675944508056ebf8"
+      }
+    },
+    {
+      "id": "L04-U03.line1",
+      "en": "The map that we found was old.",
+      "ja": "私たちが見つけた地図は古かったです。",
+      "analysis": "we found の目的語は前に出ている map に当たります。was old が地図の状態です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "that",
+          "senseRef": "L04-U03.that.relative"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "found",
+          "senseRef": "L04-U03.find.discover"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U03.relative"
+      ],
+      "audio": {
+        "id": "L04-U03-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bf53c3316c32fbaa491d411a403093ba8967dc76c6a5bb7bdaa5002295c79291"
+      }
+    },
+    {
+      "id": "L04-U03.line2",
+      "en": "The woman who called Kim found the keys.",
+      "ja": "キムに電話した女性が鍵をいくつか見つけました。",
+      "analysis": "who から Kim までが女性を特定し、found が本題です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "woman",
+          "gloss": "女性"
+        },
+        {
+          "surface": "who",
+          "senseRef": "L04-U03.who.relative"
+        },
+        {
+          "surface": "called",
+          "gloss": "電話した"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "found",
+          "senseRef": "L04-U03.find.discover"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "keys",
+          "gloss": "複数の鍵"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U03.relative"
+      ],
+      "audio": {
+        "id": "L04-U03-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4662166ed956082d74656cabb0af7416fc8aca33f76349327c19efa40dba1711"
+      }
+    },
+    {
+      "id": "L04-U03.line3",
+      "en": "The box which fell is broken.",
+      "ja": "落ちた箱は壊れています。",
+      "analysis": "which fell の中で落ちたのは箱です。which は主格。物を絞るこの場合は that も使えます。これを「私が見つけた箱」に変えるなら the box which I found で、which は目的格になります。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "which",
+          "gloss": "関係代名詞"
+        },
+        {
+          "surface": "fell",
+          "gloss": "落ちた"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "broken",
+          "gloss": "壊れた"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U03.relative"
+      ],
+      "audio": {
+        "id": "L04-U03-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "654e1b197635c9f922e39e0510590f9d883d6afcfa82c579a2a731accf9a1097"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U03-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "the man who called Sam と the man who Sam called で電話した人は同じか。",
+      "answer": "前はその男性、後ろはサムが電話した。",
+      "reason": "後ろには called の主語 Sam が既にあります。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading"
+      ],
+      "targets": [
+        "L04-U03.relative"
+      ]
+    },
+    {
+      "id": "L04-U03-explanation",
+      "stage": "explanation",
+      "prompt": "候補から人と物を一意に選ぶとき、何に注目するか。",
+      "answer": "The box which fell is broken. 落ちた箱は壊れています。",
+      "reason": "which fell の中で落ちたのは箱です。which は主格。物を絞るこの場合は that も使えます。これを「私が見つけた箱」に変えるなら the box which I found で、which は目的格になります。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading",
+        "L04-U03-goal-listening",
+        "L04-U03-goal-writing",
+        "L04-U03-goal-speaking"
+      ],
+      "targets": [
+        "L04-U03.that.relative",
+        "L04-U03.find.discover",
+        "L04-U03.who.relative",
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ]
+    },
+    {
+      "id": "L04-U03-worked",
+      "stage": "worked",
+      "prompt": "The man who found the key called Jo. を区切って意味を取る。",
+      "answer": "鍵を見つけた男性がジョーに電話しました。",
+      "reason": "who found the key でどの男性かを絞り、called でその男性について本題を述べます。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading"
+      ],
+      "targets": [
+        "L04-U03.relative"
+      ]
+    },
+    {
+      "id": "L04-U03-completion",
+      "stage": "completion",
+      "prompt": "The book which I found (it / 選択語なし) is here. 「見つけた本はここにあります」を完成する。",
+      "answer": "The book which I found is here.",
+      "reason": "found の対象は book で、it は不要です。",
+      "objectiveRefs": [
+        "L04-U03-goal-writing"
+      ],
+      "targets": [
+        "L04-U03.relative"
+      ]
+    },
+    {
+      "id": "L04-U03-retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、前の人や物を説明する節を導く／見つける／前の人を説明する節を導く に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "that、find、who。名詞 ＋ who / which / that ＋ 動詞 … ／ 名詞 ＋ which / that ＋ 主語 ＋ 動詞 …。the man who found the key をひと続きにし、必要なら key の後で小さく切ります。",
+      "reason": "主格の who の後に he を、目的格の that の節の末尾に it を足すと、ここでは同じ人や物を二重に示してしまいます。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading",
+        "L04-U03-goal-listening",
+        "L04-U03-goal-writing",
+        "L04-U03-goal-speaking"
+      ],
+      "targets": [
+        "L04-U03.that.relative",
+        "L04-U03.find.discover",
+        "L04-U03.who.relative",
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ]
+    },
+    {
+      "id": "L04-U03-processing",
+      "stage": "processing",
+      "prompt": "The bell that rang was old. The box which fell was new. The man who ran was Jo. 鳴った、落ちた、走ったのはそれぞれ何か、誰か。対応する動詞も言う。",
+      "answer": "鐘が rang、箱が fell、ジョーという男性が ran。",
+      "reason": "どの関係節にも別の主語はなく、直前の名詞が動作主や変化した物です。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading"
+      ],
+      "targets": [
+        "L04-U03.relative"
+      ]
+    },
+    {
+      "id": "L04-U03-listening",
+      "stage": "listening",
+      "prompt": "電話を受けた人と発見者、発見した物を答える。",
+      "answer": "キムが電話を受け、電話した女性が複数の鍵を見つけた。",
+      "reason": "Kim で女性の限定が終わり、found の主語は女性です。",
+      "objectiveRefs": [
+        "L04-U03-goal-listening"
+      ],
+      "targets": [
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ],
+      "sentenceRef": "L04-U03.line2"
+    },
+    {
+      "id": "L04-U03-writing",
+      "stage": "writing",
+      "prompt": "「私が買った本は赤い。あなたが買った本は青い」を、順に that と which で区別して書く。",
+      "answer": "The book that I bought is red. The book which you bought is blue.",
+      "reason": "買ったのは I と you、買われた本をそれぞれの節で特定します。",
+      "objectiveRefs": [
+        "L04-U03-goal-writing"
+      ],
+      "targets": [
+        "L04-U03.relative"
+      ]
+    },
+    {
+      "id": "L04-U03-speaking",
+      "stage": "speaking",
+      "prompt": "駅で赤い帽子の人に会った。誰か聞かれたら「私を助けてくれた人」と答え、さらに名前も答える。名前は任意。",
+      "answer": "I met the man in the red hat. — Who was he? — The man who helped me. — What was his name? — Ben.",
+      "reason": "man と who helped me を一息で言い、助けた側を示します。",
+      "objectiveRefs": [
+        "L04-U03-goal-speaking"
+      ],
+      "targets": [
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ]
+    },
+    {
+      "id": "L04-U03-repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「キムに電話した女性が鍵をいくつか見つけました。」を文字を見ずに復唱する。",
+      "answer": "The woman who called Kim found the keys.",
+      "reason": "who から Kim までが女性を特定し、found が本題です。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L04-U03-goal-speaking"
+      ],
+      "targets": [
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ],
+      "sentenceRef": "L04-U03.line2"
+    },
+    {
+      "id": "L04-U03-revisit",
+      "stage": "revisit",
+      "prompt": "数分後、that、find、who の意味と使い方を思い出し、「私たちが見つけた地図は古かったです。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "the map that we found（前の人や物を説明する節を導く）、find the key（見つける）、the man who called（前の人を説明する節を導く）。The map that we found was old.",
+      "reason": "we found の目的語は前に出ている map に当たります。was old が地図の状態です。 man の直後で大きく切る読みと、誰かを絞る情報まで続ける読みを比べます。ただし間だけで限定かどうかは決まりません。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading",
+        "L04-U03-goal-listening",
+        "L04-U03-goal-writing",
+        "L04-U03-goal-speaking"
+      ],
+      "targets": [
+        "L04-U03.that.relative",
+        "L04-U03.find.discover",
+        "L04-U03.who.relative",
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ]
+    },
+    {
+      "id": "L04-U03-transfer",
+      "stage": "transfer",
+      "prompt": "美術館で「私が見つけた写真を、部屋を開けた女性に渡した」と口頭報告し、だれが写真を見つけたか確認に答える。",
+      "answer": "I gave the photo that I found to the woman who opened the room. — Did she find it? — No, I did.",
+      "reason": "photo から found、woman から room をそれぞれまとめます。写真は found の対象、女性は opened の主語です。",
+      "objectiveRefs": [
+        "L04-U03-goal-reading",
+        "L04-U03-goal-listening",
+        "L04-U03-goal-writing",
+        "L04-U03-goal-speaking"
+      ],
+      "targets": [
+        "L04-U03.that.relative",
+        "L04-U03.find.discover",
+        "L04-U03.who.relative",
+        "L04-U03.relative",
+        "L04-U03.sound.restrictive"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U03.column",
+      "title": "that を消しても、見つけた地図はなぜ消えないのか",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ関係節なのに、導く語がなくても通じる場合と残す必要がある場合をどう見分けるか。",
+      "requiredUnitRefs": [
+        "L04-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U03-goal-reading",
+        "L04-U03-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "同じ関係節なのに、導く語がなくても通じる場合と残す必要がある場合をどう見分けるか。",
+          "answerRefs": [
+            "L04-U03.block0",
+            "L04-U03.block1",
+            "L04-U03.block2",
+            "L04-U03.block3",
+            "L04-U03.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U03.block1"
+      ],
+      "connectionRefs": [
+        "L04-U03.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U03.block0",
+          "type": "connection",
+          "body": "The map that we found was old. は「私たちが見つけた地図は古かった」でした。ここで that を消した The map we found was old. も、どの地図かを伝えています。ところが「落ちた箱は壊れています」から which だけを消して The box fell is broken. とすると、標準的な英文として読み通せません。違いが地図と箱の性質にあるか、文での役割にあるかを切り分けます。"
+        },
+        {
+          "id": "L04-U03.block1",
+          "type": "mechanism",
+          "body": "「私たちは地図を見つけた」と「地図は古かった」を重ねると、同じ地図が一度は動作の対象、もう一度は文の主語です。前者を名詞の直後に入れるとき、we found の直後に置くはずの対象を、その前の map に結び付けて読みます。we がいるので、小さな文にも主語があると見て取れます。ところが「箱が落ちた」では、その箱こそが小さな文の主語です。ここで which を消すと、名詞のすぐ後の fell が本題の動詞に見え、さらに is broken が残ります。"
+        },
+        {
+          "id": "L04-U03.block2",
+          "type": "evidence",
+          "body": "British Council の制限関係節の説明は、関係代名詞の後に主語が来ると通常は省ける場合と、動詞が続くと通常は省けない場合を、ある人に会う場面とその人が助ける場面で並べています。ここで資料が扱うのは英文の形が許される範囲です。「本題の動詞に見える」という読み方は二つの構造を自分で照合するための説明で、視線や読み時間を計測した結果ではありません。"
+        },
+        {
+          "id": "L04-U03.block3",
+          "type": "alternative",
+          "body": "代名詞の種類の違いだと考えたら、箱も地図も that に統一してみましょう。the box that fell は「落ちた箱」、the box that we found は「私たちが見つけた箱」。後者を the box we found にしても、見つけた側の we と対象の box が区別できます。前者を the box fell にすると「箱が落ちた」という独立した文にはなりますが、そのまま「落ちた箱」という名詞のまとまりとしては使えません。名詞も that も固定したまま差が残ります。"
+        },
+        {
+          "id": "L04-U03.block4",
+          "type": "limitations",
+          "body": "ただし次の一語だけで主語を探すと、たとえば the box that suddenly fell「突然落ちた箱」で副詞 suddenly に惑わされます。何が落ちたかを復元してください。ここで対比したのは対象を絞る短い節で、コンマを使って補足を添える例や特殊な話し言葉まで同じ判定を広げていません。聞き返されやすい場面では、省ける語もあえて残して説明の入口を示す選択ができます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U03.claim",
+          "statement": "British Council は制限関係節で関係代名詞の後に主語が続く例と動詞が続く例を示し、省略できるかを対比する。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleRelative",
+              "locator": "Grammar explanation と Omitting the relative pronoun",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "資料は標準的な短い例の文法説明で、読解速度やすべての方言についての報告ではない。",
+          "blockRef": "L04-U03.block2"
+        }
+      ],
+      "sourceRefs": [
+        "finaleRelative"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

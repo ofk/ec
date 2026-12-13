@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "sendEntry",
+    "getEntry"
+  ],
+  "introduction": "ファイルの受け渡しを担当します。画面のこちらと向こうを紙に描き、どちらが何をするかを決めましょう。矢印を一本引いて、両端から同じ出来事を説明します。",
+  "words": [
+    {
+      "id": "send.transmit",
+      "lemma": "send",
+      "pos": "動詞",
+      "ipa": "/sɛnd/",
+      "forms": [
+        "send",
+        "sends",
+        "sent",
+        "sending"
+      ],
+      "syllables": 1,
+      "stress": "一音節。語頭は息が擦れる音。",
+      "meaning": "送る。",
+      "register": "データや手紙を別の所へ届ける手配をする。",
+      "pattern": "send the file",
+      "exampleRef": "L00-U10.s1",
+      "selection": "NGSL 1.2 見出し順位 323。語義別の順位は不明。書類の受け渡しを両側から報告するために選んだ語。",
+      "audio": {
+        "id": "L00-U10-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6173651c58c9c626ebd37a13eec09ac5d40ceaea52ebbe70842475bebf924140"
+      }
+    },
+    {
+      "id": "get.receive",
+      "lemma": "get",
+      "pos": "動詞",
+      "ipa": "/ɡɛt/",
+      "forms": [
+        "get",
+        "gets",
+        "got",
+        "gotten",
+        "getting"
+      ],
+      "syllables": 1,
+      "stress": "一音節。母音の前で舌の奥を上げる。",
+      "meaning": "受け取る。",
+      "register": "ここでは相手から届いた物について話す日常語。",
+      "pattern": "get the file",
+      "exampleRef": "L00-U10.s2",
+      "selection": "NGSL 1.2 見出し順位 43。語義別の順位は不明。書類の受け渡しを両側から報告するために選んだ語。",
+      "audio": {
+        "id": "L00-U10-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b9f7d0cd2759ce2aa760ab858eb27fa7eea17adad66d0627bf71f2bd0f513131"
+      }
+    },
+    {
+      "id": "you.addressee",
+      "lemma": "you",
+      "pos": "代名詞",
+      "ipa": "/juː/",
+      "forms": [
+        "you"
+      ],
+      "syllables": 1,
+      "stress": "一音節。強く読むときの音。",
+      "meaning": "話している相手。",
+      "register": "一人にもグループにも使う。",
+      "pattern": "You ＋ 動詞",
+      "exampleRef": "L00-U10.s2",
+      "selection": "NGSL 1.2 見出し順位 10。語義別の順位は不明。書類の受け渡しを両側から報告するために選んだ語。",
+      "audio": {
+        "id": "L00-U10-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9352040c0bbc0980b41edc6bc36a623aa96f403f5059419bc326731ea27a8d1d"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U10.direction",
+      "form": "人 ＋ send または get ＋ 物",
+      "meaning": "同じ移動の出発側か到着側かを選びます。",
+      "conditions": "人を表す部分を主語、物を表す部分をここでは目的語と呼びます。二者間で受け渡しが成立する手順です。",
+      "contrast": "主語が同じ We でも、send ならこちらから外へ、get ならこちらへ向かう矢印です。",
+      "exampleRef": "L00-U10.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U10.sound.onset",
+      "rule": "send は /s/ で息を通し、get は /ɡ/ で一度息を止めてから母音へ。語末の /d/ と /t/ では舌先近くで口を閉じます。",
+      "contrast": "後ろに母音を足しません。最後の破裂が弱くても、語頭と send の /n/ を合わせて動作を判別します。",
+      "exampleRef": "L00-U10.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U10.s1",
+      "en": "We send the file.",
+      "ja": "私たちがそのファイルを送ります。",
+      "analysis": "この手順では We が送り手。",
+      "constructionRefs": [
+        "L00-U10.direction"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちが"
+        },
+        {
+          "surface": "send",
+          "senseRef": "send.transmit"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e0b60025af6586913cac83efada4e21f9a6276d40801c6ab01faa1a70c12c092"
+      }
+    },
+    {
+      "id": "L00-U10.s2",
+      "en": "You get the file.",
+      "ja": "あなたがそのファイルを受け取ります。",
+      "analysis": "主語の You が受け手。",
+      "constructionRefs": [
+        "L00-U10.direction"
+      ],
+      "tokens": [
+        {
+          "surface": "You",
+          "senseRef": "you.addressee"
+        },
+        {
+          "surface": "get",
+          "senseRef": "get.receive"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f859b97da199a75043e2908560edbb976bef63d3a7ac0e7de030c3f0cc52a117"
+      }
+    },
+    {
+      "id": "L00-U10.s3",
+      "en": "You send the new file.",
+      "ja": "あなたが新しいファイルを送ります。",
+      "analysis": "You が出発側に変わります。",
+      "constructionRefs": [
+        "L00-U10.direction"
+      ],
+      "tokens": [
+        {
+          "surface": "You",
+          "senseRef": "you.addressee"
+        },
+        {
+          "surface": "send",
+          "senseRef": "send.transmit"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8853a9a92129845badd7c82fd538ddd08c022ef6869b4dc9393b4d0047c44efb"
+      }
+    },
+    {
+      "id": "L00-U10.s4",
+      "en": "We get the new file.",
+      "ja": "私たちが新しいファイルを受け取ります。",
+      "analysis": "受け手を先に、受け取る物を最後に置きます。",
+      "constructionRefs": [
+        "L00-U10.direction"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちが"
+        },
+        {
+          "surface": "get",
+          "senseRef": "get.receive"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "94291c594f36eebd4fa2718585ec85619f6da3b979c629dd873e22a2951da6d9"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U10.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "You と聞いた時点で相手が送り手だと決められますか。",
+      "answer": "まだ決められません。",
+      "reason": "相手は受け手にもなれます。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.explanation",
+      "stage": "explanation",
+      "prompt": "We send the file. You get the file. と二人で分担します。動詞の語頭を言い分け、矢印の始点と終点を記します。",
+      "answer": "/s/ の側の We から、/ɡ/ の側の You へ。",
+      "reason": "send の主語が送り、get の主語が受け取ります。語末で舌を止めたら母音を足しません。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.listening",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.worked",
+      "stage": "worked",
+      "prompt": "You send the new file. の対象だけを古い版と共通の呼び方に戻します。",
+      "answer": "You send the file.",
+      "reason": "new を外しても担当は変わりません。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.completion",
+      "stage": "completion",
+      "prompt": "相手が送信する手順で、こちらの受領を We ___ the file. と書きます。",
+      "answer": "get。",
+      "reason": "主語の位置にいるのはこちらです。",
+      "objectiveRefs": [
+        "L00-U10.goal.writing"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠し、相手からこちらへの受け渡しを二文にして読みます。両動詞の最初と最後の音を確認します。",
+      "answer": "You send the file. We get the file.",
+      "reason": "/s/ から /d/ が送信、/ɡ/ から /t/ が受領の動詞です。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.listening",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.processing",
+      "stage": "processing",
+      "prompt": "You get the file. We send the file. と書いてあります。後ろの文から先に図にするなら矢印はどちら向きですか。",
+      "answer": "We → You。",
+      "reason": "報告の順番は受領が先でも、送る側は We です。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.listening",
+      "stage": "listening",
+      "prompt": "新しい版の担当について聞きます。相手は送信と受領のどちらですか。決め手になった音も言います。",
+      "answer": "送信。/s/ で始まる send。",
+      "reason": "You の後で擦れる音から母音へ移ります。",
+      "objectiveRefs": [
+        "L00-U10.goal.listening"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ],
+      "sentenceRef": "L00-U10.s3"
+    },
+    {
+      "id": "L00-U10.writing",
+      "stage": "writing",
+      "prompt": "毎回こちらから新版を送り、相手が受け取る手順を書きます。",
+      "answer": "We send the new file. You get the new file.",
+      "reason": "両文で物を一致させます。",
+      "objectiveRefs": [
+        "L00-U10.goal.writing"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.speaking",
+      "stage": "speaking",
+      "prompt": "口頭で「相手が送信、こちらが受領」と決めます。相手が受領担当だと聞き返したら訂正します。",
+      "answer": "You send the file. We get the file. ／ You send the file.",
+      "reason": "訂正では send を強めて相手の動作を確認します。",
+      "objectiveRefs": [
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.repetition",
+      "stage": "repetition",
+      "prompt": "音をまね、受け手の位置を指します。末尾に余分な母音を足さないようにします。",
+      "answer": "We get the new file. 受け手はこちら。",
+      "reason": "get の初めと終わりの閉鎖に注意します。",
+      "objectiveRefs": [
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ],
+      "sentenceRef": "L00-U10.s4"
+    },
+    {
+      "id": "L00-U10.revisit",
+      "stage": "revisit",
+      "prompt": "昨日とは担当が逆です。昨日の You send the file. We get the file. から主語だけを交換して読みます。",
+      "answer": "We send the file. You get the file.",
+      "reason": "物を維持したまま矢印が反転します。語頭と語末で二つの動詞を区別します。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.listening",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.transfer",
+      "stage": "transfer",
+      "prompt": "遠くの担当者へ本を送る手順です。受け手を先に述べ、次に自分たちの作業を伝えます。",
+      "answer": "You get the book. We send the book.",
+      "reason": "book は本。送る対象が変わっても、/ɡ/ で始まる get の主語は到着側です。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.listening",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "send.transmit",
+        "get.receive",
+        "you.addressee",
+        "L00-U10.direction",
+        "L00-U10.sound.onset"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U10.column",
+      "title": "送ったのに、届いていない",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "送り手の報告が正しければ、受け手の報告を省いてもよいのだろうか。",
+      "requiredUnitRefs": [
+        "L00-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "送り手の報告が正しければ、受け手の報告を省いてもよいのだろうか。",
+          "answerRefs": [
+            "L00-U10.b1",
+            "L00-U10.b2",
+            "L00-U10.b3",
+            "L00-U10.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U10.b1"
+      ],
+      "connectionRefs": [
+        "L00-U10.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U10.b0",
+          "type": "connection",
+          "body": "机を二つ用意し、それぞれに We と You の札を置く。授業では We send the file. と You get the file. の両方を一本の矢印で図示した。それなら片方が言えればもう片方も事実として言えるだろうか。試しに送信直後に通信が途切れた場合を考えてみよう。どの机でなら、自分の作業が済んだと言えるだろう。"
+        },
+        {
+          "id": "L00-U10.b1",
+          "type": "mechanism",
+          "body": "ここで、文の主語と、出来事の中で人が担う役割を別の欄に書く。主語の欄にはどちらの文でも最初の語が入る。役割の欄は、移動のきっかけを作る人と、受け取る人に分かれる。同じ主語の位置に異なる役割が収まるのは、どこを中心に出来事を述べるかを動詞が選ぶためだ。そこで矢印も一続きの線から、送り出す所と受け取る所の二つの印に描き直す。"
+        },
+        {
+          "id": "L00-U10.b2",
+          "type": "evidence",
+          "body": "Cambridge Dictionary の send の送付に関する説明は、物などを別の場所へ向かわせることに焦点を置く。一方、get には物を受け取るという語義が明記されている。この二つを照合すると、送信の記録を探すのと、相手の受信箱で実物を確かめるのとで、どちらの語を報告に使うのが適切かを判断できる。受信箱の例はこの区別を点検するためにここで作ったものだ。"
+        },
+        {
+          "id": "L00-U10.b3",
+          "type": "alternative",
+          "body": "反対に、相手から受け取ったと返事があっても、こちらが送ったと断定できるだろうか。共同作業者が同じ版を別に送っていたなら、ファイル名が一致しても送り手は別人かもしれない。矢印が一本で済むのは、送る人と受け取る人をあらかじめ二者に限定し、一回の受け渡しを追っていたからだ。"
+        },
+        {
+          "id": "L00-U10.b4",
+          "type": "limitations",
+          "body": "この章の二文は通常の作業の流れを示した。個別の送信が既に完了したことを報告するには、時をどう表すかという別の問題もある。また get には受け取る以外の用法がある。図を使うときは、どの語義を選んだか、実際に確認できた端はどちらかを一つずつ問うと、手順と実績を混同しにくい。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U10.evidence0",
+          "statement": "send には物などを別の場所へ向かわせる意味がある。",
+          "limitations": "通信システムの配達保証についての定義ではない。",
+          "status": "attested",
+          "blockRef": "L00-U10.b2",
+          "evidence": [
+            {
+              "sourceRef": "sendEntry",
+              "locator": "send、郵送・電子的な送付を含む定義",
+              "relation": "本文の照合対象は「send には物などを別の場所へ向かわせる意味がある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        },
+        {
+          "id": "L00-U10.evidence1",
+          "statement": "物を受け取ることを表す get の用法がある。",
+          "limitations": "get の全ての語義を受領に限定しない。",
+          "status": "attested",
+          "blockRef": "L00-U10.b2",
+          "evidence": [
+            {
+              "sourceRef": "getEntry",
+              "locator": "get、RECEIVE",
+              "relation": "本文の照合対象は「物を受け取ることを表す get の用法がある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "sendEntry",
+        "getEntry"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "主語が誰かと、その人が何をするかを分けて確かめます。次回は受領を先に報告し、聞き手に送付の向きを図示してもらいましょう。"
+}
