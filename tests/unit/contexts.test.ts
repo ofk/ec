@@ -100,3 +100,29 @@ test("all assigned headwords through L02 are taught by their chapter deadlines",
     coverage(plans, short, baseline).school.primary.find((r) => r.id === "primary-022")?.taught,
   ).toBe(false);
 });
+test("all assigned headwords through L03 are taught by their chapter deadlines", () => {
+  const lessons = expectedUnits
+    .slice(0, 48)
+    .map((id) => lesson.parse(load("data/lessons/" + id + ".json")));
+  const report = vocabulary(
+    readFileSync("reference-data/raw/NGSL_1.2_stats.csv"),
+    lexicon.parse(load("reference-data/lexicon.json")),
+    lessons,
+  );
+  expect(report.byLevel[3]).toMatchObject({
+    due: 1402,
+    onTime: 1402,
+    delayed: 0,
+    notIntroduced: 0,
+  });
+  const venue = lessons.at(-1)!.activities.find((a) => a.id === "L03-U12.venue");
+  expect(venue?.targets).toEqual(
+    expect.arrayContaining([
+      "L03-U12.scene.concert",
+      "L03-U12.scene.theater",
+      "L03-U12.suggestion",
+    ]),
+  );
+  expect(venue?.objectiveRefs).toContain("L03-U12-goal-speaking");
+  expect(schoolWords(lessons).juniorNew).toBe(773);
+});

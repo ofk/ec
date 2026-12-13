@@ -1,0 +1,46 @@
+{
+  "id": "contexts-L03-U04",
+  "schemaVersion": 1,
+  "entityId": "L03-U04",
+  "contentHash": "df8a9fb8435d501131532c31c60e1902e82423f2fc47098c17e6088760536e8e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 の原CSVで追加六十五件の Lemma と SFI Rank が一致。strategy 839、associate 857、profit 900、sugar 2234、bread 2262、salt 2459 を含む。単語の順位と料理で使う頻度を区別した。 変更のない箇所は旧審査 hear-L03-U04 から継承。旧版の記録「ローカル原表の見出し順位を確認。all 33、both 128、of 4。語義別順位は推定しない。」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "変更のない箇所は旧審査 hear-L03-U04 から継承。旧版の記録「中学の数量代名詞。二つと四つの袋を話し分け、both と all の双方を代名詞として使用している。」"
+    },
+    {
+      "sourceRef": "cgAdv4",
+      "locator": "Both with nouns、Both with pronouns、Both as a pronoun",
+      "check": "変更のない箇所は旧審査 hear-L03-U04 から継承。旧版の記録「名詞の直前、所有限定詞と組む場合、of と代名詞、代名詞の後置型および代名詞単独の型を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "stars が大会で歌ったという情報だけで二人を人気歌手と訳していた。",
+      "resolution": "導入の和訳を人気者に改め、歌ったことだけを明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "疑問の対象を示す them が著者か新説か曖昧だった。",
+      "resolution": "転移の疑問文で these theories と名詞を繰り返した形を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Both blue bowls の二つから one で一つを選ぶ。all the boxes except one と all the books except these two では除外対象が箱から本へ変わり、数量表現が働く範囲を確認できる。",
+  "translation": "both seats と both matches は二席と二試合、both references と each application は推薦状二通と申請書一件ごとの違いが訳にもある。a quarter と three quarters の割合、歌う人と大会の数も照合した。",
+  "scope": "旧 hear 版に対し二十三の場面で導入語注と六十九解答を確認。二つの通信網と一つの通信網全体、全部で三つの通信網の対比も、数量が指す範囲を言い分ける目標に合う。",
+  "audio": "米語TTS原稿は追加六十五語と二十三例。形容詞 separate は三音節で第一強勢、動詞 associate は四音節で第二強勢、application は四音節で第三強勢。実聴なし。単独再生の品詞に合う読みは未確認。",
+  "assessment": "読解と聴解は色や品目ごとの個数を、作文と発話は二つともと全体の言い分けを問う。四技能のアンカー、各五問、追加語義を候補とする条件を確認した。"
+}
