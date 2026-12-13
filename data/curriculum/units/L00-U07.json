@@ -42,11 +42,21 @@
     "L00-U07.know.understand",
     "L00-U07.more.additional",
     "L00-U07.get.receive",
-    "L00-U07.who.person"
+    "L00-U07.who.person",
+    "L00-U07.scene.Monday",
+    "L00-U07.scene.Tuesday",
+    "L00-U07.scene.Wednesday",
+    "L00-U07.scene.Thursday",
+    "L00-U07.scene.Friday",
+    "L00-U07.scene.Saturday",
+    "L00-U07.scene.Sunday"
   ],
   "constructionRefs": [
     "L00-U07.roles",
-    "L00-U07.phrase"
+    "L00-U07.phrase",
+    "L00-U07.usage.Monday",
+    "L00-U07.usage.Wednesday",
+    "L00-U07.usage.Friday"
   ],
   "phonologyRefs": [
     "L00-U07.sound.phraseAccent"
@@ -81,7 +91,7 @@
         "count": 5,
         "points": 5,
         "anchor": "May and Ben help Jo. と日本語の対応する語順の違いを説明する。",
-        "instructions": "担当者と連絡先を交換して伝票を直す課題。指示された箇所を特定し、主語と目的語の位置を手掛かりに意味を説明する。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。",
+        "instructions": "担当者と連絡先を交換して伝票を直す課題。指示された箇所を特定し、主語と目的語の位置を手掛かりに意味を説明する。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。 新作では連絡する曜日を変えて担当者と相手を確認する。次の語から場面に合わせて選び、試験ごとに組合せを変える。Monday（月曜日）、Tuesday（火曜日）、Wednesday（水曜日）、Thursday（木曜日）、Friday（金曜日）、Saturday（土曜日）、Sunday（日曜日）。",
         "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
       },
       {
@@ -90,7 +100,7 @@
         "count": 5,
         "points": 5,
         "anchor": "三人の人名を提示し、二人が残る一人に電話する短文を読み、発信者を尋ねる。",
-        "instructions": "担当者と連絡先を交換して伝票を直す課題。文字に頼らず対象を選び、対照を置いた人名の強勢を聞き分ける。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。",
+        "instructions": "担当者と連絡先を交換して伝票を直す課題。文字に頼らず対象を選び、対照を置いた人名の強勢を聞き分ける。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。 新作では連絡する曜日を変えて担当者と相手を確認する。次の語から場面に合わせて選び、試験ごとに組合せを変える。Monday（月曜日）、Tuesday（火曜日）、Wednesday（水曜日）、Thursday（木曜日）、Friday（金曜日）、Saturday（土曜日）、Sunday（日曜日）。",
         "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
       },
       {
@@ -99,7 +109,7 @@
         "count": 5,
         "points": 5,
         "anchor": "聞き慣れた型を使った They call Sue. を順序を保って写し、相手だけを Tim に変えてもう一度書く。",
-        "instructions": "担当者と連絡先を交換して伝票を直す課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。",
+        "instructions": "担当者と連絡先を交換して伝票を直す課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。 新作では連絡する曜日を変えて担当者と相手を確認する。次の語から場面に合わせて選び、試験ごとに組合せを変える。Monday（月曜日）、Tuesday（火曜日）、Wednesday（水曜日）、Thursday（木曜日）、Friday（金曜日）、Saturday（土曜日）、Sunday（日曜日）。",
         "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
       },
       {
@@ -108,7 +118,7 @@
         "count": 5,
         "points": 5,
         "anchor": "二人組を they で受け、助ける相手を Lou と伝えた後、相手を訂正する。",
-        "instructions": "担当者と連絡先を交換して伝票を直す課題。相手が意図を再現できるように発音し、確認に応じる。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。",
+        "instructions": "担当者と連絡先を交換して伝票を直す課題。相手が意図を再現できるように発音し、確認に応じる。既習語 help / call / they と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。 新作にはこの章で扱った短い表現から can / which / there / know / more / get / who の用例を分散して含める。未習の用法は求めない。 新作では連絡する曜日を変えて担当者と相手を確認する。次の語から場面に合わせて選び、試験ごとに組合せを変える。Monday（月曜日）、Tuesday（火曜日）、Wednesday（水曜日）、Thursday（木曜日）、Friday（金曜日）、Saturday（土曜日）、Sunday（日曜日）。",
         "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
       }
     ]

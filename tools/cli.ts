@@ -8,8 +8,15 @@ import {
 } from "node:fs";
 import { finalExam, finalReview } from "../schemas/final.ts";
 import { checkFinals, outputFinals, reviewFinals } from "./finals.ts";
-import { outline, lexicon, school, sequence, schoolVocabulary } from "../schemas/catalog.ts";
-import { checkContexts } from "./contexts.ts";
+import {
+  outline,
+  lexicon,
+  school,
+  sequence,
+  schoolVocabulary,
+  essentialVocabulary,
+} from "../schemas/catalog.ts";
+import { checkContexts, checkEssentials } from "./contexts.ts";
 import { inputProfile } from "./vocabulary-planning.ts";
 import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
 import { reviewRecord } from "../schemas/review.ts";
@@ -66,6 +73,7 @@ const recognized = new Set([
   "reference-data/school.json",
   "reference-data/sequence.json",
   "reference-data/school-vocabulary.json",
+  "reference-data/essential-vocabulary.json",
   "reference-data/raw/NGSL_1.2_stats.csv",
 ]);
 for (const dir of ["data", "reference-data", "assets"]) {
@@ -117,10 +125,15 @@ const [baseline] = load("reference-data/school.json", school);
 const [ngsl] = load("reference-data/lexicon.json", lexicon);
 const [matrix] = load("reference-data/sequence.json", sequence);
 const [scenePlan] = load("reference-data/school-vocabulary.json", schoolVocabulary);
+const [basicPlan] = load("reference-data/essential-vocabulary.json", essentialVocabulary);
+const essentials = basicPlan && checkEssentials(basicPlan.units, plans, lessons, !preview);
+if (essentials) issues.push(...essentials.issues);
 const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !preview);
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "reference-data/essential-vocabulary.json":
+    "435e25613a040334d09002f02d352df85718b9c95148ccd7c65bb4485e23de46",
   "data/sources/grades.json": "0b82803e3a852ad36df6f4f32c25101a1cbc70c951f472cf51142b824aa02cf9",
   "data/sources/criteria.json": "5aaef1f33c72f3dbece5930714d9a0000329fc88e07e6847f1d8daad2ffcc6ae",
   "data/sources/eiken.json": "66f6679cc9d7a2d5b30471f75685798ed13ed5c755d8a39662ae242a79517395",
@@ -140,7 +153,7 @@ for (const [path, hash] of Object.entries(pins))
     issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
 // The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
 for (const [start, end, hash] of [
-  [0, 36, "0cc32d31468906edf22cc48f23aaf87effd2aac379d8126b4d770119ee332c17"],
+  [0, 36, "eac2eac2356c0f1108b66360d8b61bb952a20f45142ec564f9094237162e6181"],
   [36, 60, "9b96848fdd67e74f6c81f60a330ec2bdb1be3de7bd240f7610ac575dd0913e9c"],
 ] as const) {
   const ids = expectedUnits.slice(start, end);
@@ -150,7 +163,7 @@ for (const [start, end, hash] of [
       issue("CUR-02", ids[0], "batch", "章仕様・目標・評価の固定範囲に変更 " + ids.at(-1)),
     );
 }
-for (const row of [course, baseline, ngsl, matrix, scenePlan])
+for (const row of [course, baseline, ngsl, matrix, scenePlan, basicPlan])
   if (row && !permitted(licenses, profile, row.rightsRef))
     issues.push(issue("RGT-01", row.id, "rightsRef", "基準の権利を確認"));
 if (course) issues.push(...checkOutline(course, sources, plans));
@@ -168,6 +181,12 @@ if (ngsl)
       throw Error("NGSL 出典");
     lexemes = vocabulary(raw, ngsl, lessons);
     const { assignments } = lexemes;
+    if (
+      basicPlan?.units.some((row) =>
+        row.lemmas.some((w) => assignments.some((a) => a.lemma.toLowerCase() === w.toLowerCase())),
+      )
+    )
+      issues.push(issue("CUR-02", basicPlan.id, "units", "独自の補充語と頻度表が重複"));
     if (
       scenePlan &&
       (scenePlan.sourceRef !== ngsl.sourceRef ||
@@ -301,6 +320,7 @@ output(reportDir + "coverage.json", {
   lexemes,
   inputProfile: inputProfile(lessons, finals),
   contexts: contexts?.progress,
+  essentials: essentials?.progress,
   ...detail,
 });
 console.log(

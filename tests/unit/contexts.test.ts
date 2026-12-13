@@ -4,8 +4,8 @@ import { lexicon, school } from "../../schemas/catalog.ts";
 import { readFileSync } from "node:fs";
 import { test, expect } from "vitest";
 import { plan, lesson } from "../../schemas/model.ts";
-import { schoolVocabulary } from "../../schemas/catalog.ts";
-import { checkContexts } from "../../tools/contexts.ts";
+import { essentialVocabulary, schoolVocabulary } from "../../schemas/catalog.ts";
+import { checkContexts, checkEssentials } from "../../tools/contexts.ts";
 
 const load = (path: string) => JSON.parse(readFileSync(path, "utf8"));
 test("the independently pinned school list has no duplicates, even before material is available", () => {
@@ -76,7 +76,7 @@ test("all assigned headwords through L02 are taught by their chapter deadlines",
     lessons,
   );
   expect(report.byLevel[2]).toMatchObject({ due: 652, onTime: 652, delayed: 0, notIntroduced: 0 });
-  expect(schoolWords(lessons).primary).toBe(679);
+  expect(schoolWords(lessons).primary).toBe(696);
   // School items follow the skill sequence. Basic gerunds are taught in L04-U06.
   const remaining = expectedUnits
     .slice(36, 60)
@@ -124,5 +124,37 @@ test("all assigned headwords through L03 are taught by their chapter deadlines",
     ]),
   );
   expect(venue?.objectiveRefs).toContain("L03-U12-goal-speaking");
-  expect(schoolWords(lessons).juniorNew).toBe(773);
+  const previous = lessons.map((l) =>
+    l.id.startsWith("L00-") ? { ...l, words: l.words.filter((w) => !w.id.includes(".scene.")) } : l,
+  );
+  expect(schoolWords(previous)).toMatchObject({ primary: 679, juniorNew: 773 });
+  expect(lessons.filter((l) => l.words.some((w) => w.lemma === "eight")).map((l) => l.id)).toEqual([
+    "L00-U08",
+    "L03-U11",
+  ]);
+  expect(schoolWords(lessons)).toMatchObject({ primary: 696, juniorNew: 772, total: 1468 });
+});
+
+test("weekdays and counts have full practice independent of the ranked CSV", () => {
+  const { units } = essentialVocabulary.parse(load("reference-data/essential-vocabulary.json"));
+  const plans = units.map(({ unitRef }) =>
+    plan.parse(load("data/curriculum/units/" + unitRef + ".json")),
+  );
+  const lessons = units.map(({ unitRef }) =>
+    lesson.parse(load("data/lessons/" + unitRef + ".json")),
+  );
+  const report = checkEssentials(units, plans, lessons, true);
+  expect(report.issues).toEqual([]);
+  expect(report.progress.map((r) => r.linked)).toEqual([7, 10]);
+  expect(checkEssentials(units, plans, [], true).issues.map((r) => r.code)).toEqual([
+    "VOC-01",
+    "VOC-01",
+  ]);
+  const friday = lessons[0].words.find((w) => w.lemma === "Friday")!;
+  lessons[0].activities = lessons[0].activities.filter(
+    (a) => a.stage !== "transfer" || !a.targets.includes(friday.id),
+  );
+  expect(
+    checkEssentials(units, plans, lessons, false).issues.some((e) => e.code === "VOC-02"),
+  ).toBe(true);
 });

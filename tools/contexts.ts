@@ -12,6 +12,25 @@ export function checkContexts(
   lessons: Lesson[],
   full: boolean,
 ) {
+  return inspect(units, plans, lessons, full, expectedUnits.slice(12, 60));
+}
+
+export function checkEssentials(
+  units: SchoolVocabulary["units"],
+  plans: Plan[],
+  lessons: Lesson[],
+  full: boolean,
+) {
+  return inspect(units, plans, lessons, full, ["L00-U07", "L00-U08"]);
+}
+
+function inspect(
+  units: SchoolVocabulary["units"],
+  plans: Plan[],
+  lessons: Lesson[],
+  full: boolean,
+  order: string[],
+) {
   const issues: Issue[] = [];
   const seen = new Set<string>();
   const progress = units.map(({ unitRef, lemmas }, i) => {
@@ -31,7 +50,7 @@ export function checkContexts(
       linked.length ||
       p?.senseRefs.some((ref) => ref.startsWith(unitRef + ".scene.")) ||
       l?.words.some((w) => w.id.startsWith(unitRef + ".scene."));
-    if (expectedUnits[i + 12] !== unitRef || lemmas.some((lemma) => seen.has(lemma)))
+    if (order[i] !== unitRef || lemmas.some((lemma) => seen.has(lemma)))
       issues.push(issue("CUR-02", unitRef, "schoolVocabulary", "順序・重複を確認"));
     for (const lemma of lemmas) seen.add(lemma);
     if ((full || started) && missing.length)
