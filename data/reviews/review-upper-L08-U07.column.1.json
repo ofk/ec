@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L08-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U07.column.1",
+  "contentHash": "f93a7989cb86bb0dcd461ef8952f8aaf988edd8cb1eb49161d0c325d8b4ba9ae",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aUntil",
+      "locator": "Until as a preposition の意味と by の対比",
+      "check": "ある時点までの継続と期限の違いを確認。until の句で終了後の状態を保証しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "運休中としか分からないエレベーターを故障と決めていた。",
+      "resolution": "out of service を利用停止として、知った時刻と停止時刻、原因を分離した応答を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "運転の継続と基準時までの回復を、直前の一時点と連続した記録の二通りで検討。始動時刻や六時十分の利用まで推測しない結論が適切。"
+}

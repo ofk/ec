@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L08-U09",
+  "schemaVersion": 1,
+  "entityId": "L08-U09",
+  "contentHash": "a34392d9ba404d3a0956c8a3a5b2445a3fce0afd421a4a960509846a52c464e2",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucSpec",
+      "locator": "Collins specification 第1義と米語欄の発音・第2義",
+      "check": "特定の設計要件と、寸法や品質、性能などの詳しい記述についての語義を確認。複数形で劇場の要件を表す用法にも合う。"
+    },
+    {
+      "sourceRef": "ucMay",
+      "locator": "RFC 2119 §§1〜3、§5 の任意な項目の扱い",
+      "check": "必須、禁止、推奨と選択可能な項目の相違を照合。選択機能の有無が異なる実装とのやり取りを双方向で検討する説明にも対応する。"
+    },
+    {
+      "sourceRef": "ucCaps",
+      "locator": "RFC 8174 §2 NEW、定義と規範文の説明",
+      "check": "全て大文字の場合の意味と、規範文で該当語自体の使用は必須でないという説明を確認した。小文字に独自の定義がある架空文書の本編との違いを明示。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch Contrasting and Clarifying の文と応答間の対照",
+      "check": "他の条件を保って助動詞のみを変える場合に、その語の対比を聞かせる練習を支える。強勢から義務の有無を決めていない。"
+    },
+    {
+      "sourceRef": "aDeductions",
+      "locator": "LearnEnglish Modals: deductions about the past、must have と過去分詞",
+      "check": "過去の出来事を確信して述べる推量を確認。時計の遅れの例では小文字の must を検索しただけで義務にできない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 の見出しと順位、指紋",
+      "check": "hypothesis 2775、theoretical 2777、tournament 2782 など補助七語の順位を確認。specification は一覧にない補充語として扱っている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "come off は取り外す行為の義務か、取り外し可能な仕様の義務かが曖昧。",
+      "resolution": "be removable に改め、訳と語注、想起問題の模範応答を一致させた。",
+      "blocking": false
+    },
+    {
+      "problem": "look at の at と in daylight の in に別の関係の語注があった。",
+      "resolution": "前者は熟語の訳を補い、後者は日光の下という試験条件へ統一した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "車輪を取り外せる仕様のやり取りで、同じ動詞句を保って助動詞の違いを示す。通話中の画面と空港でのはかりの表示に別の条件が付く。",
+  "translation": "推奨にとどまる屋内と最新版で必須の屋外のカバー、単位の置き換えと併記が訳し分けられている。暗さの試験の状況も語注とそろう。",
+  "scope": "小文字に意味を定めた架空の仕様に限定した上で、コラムではBCP 14を採用した場合の規範文の発見と、選択機能が異なる相手との情報交換を分けた。",
+  "audio": "八語のIPAと強勢、八台本の割当と二者の交替を確認。助動詞を対照する場合と条件が目立つ場合を併記し、音だけから義務の強さを推定しない。試聴は行っていない。",
+  "assessment": "音声放送を止めても各階への応答は残るという読解、折り畳み舞台の禁止の期限や鍵の番号表示を確かめる。章試験の領収書、地図、返信先、保存する名前に関する解答や設問を転用していない。"
+}

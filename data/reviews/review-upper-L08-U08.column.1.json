@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L08-U08.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U08.column.1",
+  "contentHash": "9bd7b63fdf7fde3c985522618f71bb8807e71007fa3ad6a5381b84aedbedf691",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bNegReply",
+      "locator": "Introduction、否定疑問の英語例1と言語間の分類、要旨",
+      "check": "英語の返答の極性と後続の文をそろえる分析、日本語などについての別の分類を確認。調査対象はカタルーニャ語とロシア語であることが明示された。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "補助語彙の想起で feel like a fool が人から侮辱された意味に読めた。",
+      "resolution": "「自分がばかみたいに思えましたか」と直した版で、導入、想起、復習が話し手自身の評価で一致することを再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "質問の肯否だけを替え、同じ否定応答が同意にも訂正にもなることを示す。バンの手配を加え、トラックの予約だけでは業務上の問いを満たせない場合を補った。日英二言語で実験したとはしていない。"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L08-U07.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U07.column.2",
+  "contentHash": "775e8af90b0d28bf05e85f8dcc00cc8e1a4c72e7cc7198d68fb08299c3f8a3ab",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aInterval",
+      "locator": "NIST §8.1.3.1 Censoring、Readout or Interval Data と Multicensored Data",
+      "check": "故障時刻の点と区間を分ける記述を再現。回復の例は故障の区間データを授業用に応用したもの。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "運休中としか分からないエレベーターを故障と決めていた。",
+      "resolution": "out of service を利用停止として、知った時刻と停止時刻、原因を分離した応答を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二台の同じ試験記録に二分差と八分差が適合する反例を検算した。再停止を許すかで解釈が変わり、観測間隔と復旧差を分ける機序が明確。"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L08-U09.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U09.column.2",
+  "contentHash": "f1806e38dd38e26b8e6381a14353cfd190cd237b0ad1d14da85d18ed1f6463a6",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucMay",
+      "locator": "RFC 2119 §§1〜3、§5 の任意な項目の扱い",
+      "check": "必須、禁止、推奨と選択可能な項目の相違を照合。選択機能の有無が異なる実装とのやり取りを双方向で検討する説明にも対応する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "come off は取り外す行為の義務か、取り外し可能な仕様の義務かが曖昧。",
+      "resolution": "be removable に改め、訳と語注、想起問題の模範応答を一致させた。",
+      "blocking": false
+    },
+    {
+      "problem": "look at の at と in daylight の in に別の関係の語注があった。",
+      "resolution": "前者は熟語の訳を補い、後者は日光の下という試験条件へ統一した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "画像だけに日付を入れると情報が失われる例と、画像のない予定を拒む逆方向の例を照合。機能の選択と必須の交換を両立する条件を具体化し、データ形式までは決めていない。"
+}

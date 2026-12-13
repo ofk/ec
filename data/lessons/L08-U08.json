@@ -1,0 +1,1629 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U08",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bDecide",
+    "bTag",
+    "bProsodyTag",
+    "bNegReply",
+    "ngsl"
+  ],
+  "introduction": "議事録の下書きには「合意」と「確認中」が混ざっています。会議の最後に、何を決めたかを読み上げ、担当者については短い疑問を添えて確かめます。返事を聞く前に名前を書き込むと、どこで食い違うでしょうか。",
+  "summary": "決めた内容と、聞き手に訂正してもらった内容を別々に記録できましたか。次回は、疑問を添える直前で音声を止めて、自分ならどの動詞と代名詞で確認するか声に出します。返答で役割が変わったら、古い記録も直します。",
+  "words": [
+    {
+      "id": "L08-U08.focus.decide",
+      "lemma": "decide",
+      "pos": "動詞",
+      "forms": [
+        "decide",
+        "decides",
+        "decided",
+        "deciding"
+      ],
+      "ipa": "/dɪˈsaɪd/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U08-term-decide",
+        "rightsRef": "formant",
+        "sha256": "bb7dc5bc06bb527853948356c709ee5c376187ea818956b62cf966da12a57987",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を決める",
+      "register": "いくつかの可能性から決めるときに使います。decide to do なら何をすることにしたか、decide that に続く文なら、誰が何をするかなど決めた内容を伝えられます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 359。語義別の順位ではありません。",
+      "pattern": "We decided to hold the concert outside. You're bringing the chairs, aren't you? // Just the front row. The school will provide the rest.　一人目は「演奏会は屋外で開くと決めました。椅子を持ってくるのはあなたですよね」。二人目は「最前列分だけです。残りは学校が出します」。",
+      "exampleRef": "L08-U08.worked"
+    },
+    {
+      "id": "L08-U08.scene.fool",
+      "lemma": "fool",
+      "pos": "名詞",
+      "forms": [
+        "fool"
+      ],
+      "ipa": "/ful/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U08-term-fool",
+        "rightsRef": "formant",
+        "sha256": "f30e70c00ae5631c806bbc8a817401e2f74e0e41b1ea8e9fdf17a1c6a87c584f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "愚か者",
+      "register": "feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "selection": "NGSL 1.2 見出し順位 2765。語義別の順位ではありません。",
+      "pattern": "Did my weird gaze make you feel like a fool?　私の妙な視線で、自分がばかみたいに思えましたか。",
+      "exampleRef": "L08-U08.usage.fool.example"
+    },
+    {
+      "id": "L08-U08.scene.weird",
+      "lemma": "weird",
+      "pos": "形容詞",
+      "forms": [
+        "weird"
+      ],
+      "ipa": "/wɪrd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U08-term-weird",
+        "rightsRef": "formant",
+        "sha256": "dd4947cd715474763968ee48048c2374b7fe3c6c6bcadb740369631dad92825e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "奇妙な",
+      "register": "feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "selection": "NGSL 1.2 見出し順位 2771。語義別の順位ではありません。",
+      "pattern": "Did my weird gaze make you feel like a fool?　私の妙な視線で、自分がばかみたいに思えましたか。",
+      "exampleRef": "L08-U08.usage.fool.example"
+    },
+    {
+      "id": "L08-U08.scene.gaze",
+      "lemma": "gaze",
+      "pos": "名詞",
+      "forms": [
+        "gaze"
+      ],
+      "ipa": "/ɡeɪz/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U08-term-gaze",
+        "rightsRef": "formant",
+        "sha256": "683ce9a9d6ba549dd6a9dc319249aa631c160314d625faecbba27f0d0b4b9b66",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "視線",
+      "register": "feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "selection": "NGSL 1.2 見出し順位 2772。語義別の順位ではありません。",
+      "pattern": "Did my weird gaze make you feel like a fool?　私の妙な視線で、自分がばかみたいに思えましたか。",
+      "exampleRef": "L08-U08.usage.fool.example"
+    },
+    {
+      "id": "L08-U08.scene.alongside",
+      "lemma": "alongside",
+      "pos": "前置詞",
+      "forms": [
+        "alongside"
+      ],
+      "ipa": "/əˌlɔŋˈsaɪd/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U08-term-alongside",
+        "rightsRef": "formant",
+        "sha256": "0def5f1b79c6d5a3c51cf08e03bfa7260dee2f5f5813348c4167f8ef810bd08f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜と並んで",
+      "register": "alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "selection": "NGSL 1.2 見出し順位 2766。語義別の順位ではありません。",
+      "pattern": "Could you work alongside the manager to gently unite the two groups?　責任者と協力して二つの集団を穏やかにまとめられますか。",
+      "exampleRef": "L08-U08.usage.alongside.example"
+    },
+    {
+      "id": "L08-U08.scene.unite",
+      "lemma": "unite",
+      "pos": "動詞",
+      "forms": [
+        "unite",
+        "united"
+      ],
+      "ipa": "/juˈnaɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U08-term-unite",
+        "rightsRef": "formant",
+        "sha256": "d558f0a4b82458c0d2cabf52b0b7c46037d6728e5610e2fb37732a813ac3d5e1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "団結する、団結させる",
+      "register": "alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "selection": "NGSL 1.2 見出し順位 2767。語義別の順位ではありません。",
+      "pattern": "Could you work alongside the manager to gently unite the two groups?　責任者と協力して二つの集団を穏やかにまとめられますか。",
+      "exampleRef": "L08-U08.usage.alongside.example"
+    },
+    {
+      "id": "L08-U08.scene.gently",
+      "lemma": "gently",
+      "pos": "副詞",
+      "forms": [
+        "gently"
+      ],
+      "ipa": "/ˈdʒɛntli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U08-term-gently",
+        "rightsRef": "formant",
+        "sha256": "cc33e12b10db018c794a4c4f61f9dd160556151e23e182f27d4ae7affa74f607",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "穏やかに",
+      "register": "alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "selection": "NGSL 1.2 見出し順位 2768。語義別の順位ではありません。",
+      "pattern": "Could you work alongside the manager to gently unite the two groups?　責任者と協力して二つの集団を穏やかにまとめられますか。",
+      "exampleRef": "L08-U08.usage.alongside.example"
+    },
+    {
+      "id": "L08-U08.scene.compute",
+      "lemma": "compute",
+      "pos": "動詞",
+      "forms": [
+        "compute",
+        "computed"
+      ],
+      "ipa": "/kəmˈpjut/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U08-term-compute",
+        "rightsRef": "formant",
+        "sha256": "091e9f7384e26d014ea7f9ae98471bacd5a8939bb2573fb8de395865e85de3eb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "計算する",
+      "register": "数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "selection": "NGSL 1.2 見出し順位 2769。語義別の順位ではありません。",
+      "pattern": "Did you wipe the board before we could compute the total, or did the figures fade?　合計を出す前に板を拭いたのですか、それとも数字が薄れたのですか。",
+      "exampleRef": "L08-U08.usage.compute.example"
+    },
+    {
+      "id": "L08-U08.scene.wipe",
+      "lemma": "wipe",
+      "pos": "動詞",
+      "forms": [
+        "wipe",
+        "wiped"
+      ],
+      "ipa": "/waɪp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U08-term-wipe",
+        "rightsRef": "formant",
+        "sha256": "b0026e2966472fee9829c295c76ba14a8e285dd697601c8cce50fe5c456a4bbc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "拭き取る",
+      "register": "数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "selection": "NGSL 1.2 見出し順位 2770。語義別の順位ではありません。",
+      "pattern": "Did you wipe the board before we could compute the total, or did the figures fade?　合計を出す前に板を拭いたのですか、それとも数字が薄れたのですか。",
+      "exampleRef": "L08-U08.usage.compute.example"
+    },
+    {
+      "id": "L08-U08.scene.fade",
+      "lemma": "fade",
+      "pos": "動詞",
+      "forms": [
+        "fade",
+        "faded"
+      ],
+      "ipa": "/feɪd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U08-term-fade",
+        "rightsRef": "formant",
+        "sha256": "06245f6b2408f9898b01ab68d8a711591ae852f3872e25c2498c28b1ef1c9d6f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "薄れる",
+      "register": "数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "selection": "NGSL 1.2 見出し順位 2773。語義別の順位ではありません。",
+      "pattern": "Did you wipe the board before we could compute the total, or did the figures fade?　合計を出す前に板を拭いたのですか、それとも数字が薄れたのですか。",
+      "exampleRef": "L08-U08.usage.compute.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U08.agreement",
+      "form": "We decided to …, didn't we? ／ We haven't decided …, have we?",
+      "meaning": "一度述べたことに短い疑問を付け、相手の返答を促します。付加疑問のうち、前が肯定なら後ろは否定、前が否定なら後ろは肯定にする確認の型を練習します。",
+      "conditions": "まず誰の話かを代名詞で受けます。will や完了の have があればそれを、主な動詞が be ならその形を選び、肯定と否定を入れ替えて代名詞の前に置きます。一般動詞だけなら時制と主語に応じた do、does、did を使います。",
+      "contrast": "We decided to wait, didn't we? は待つことにしたかを尋ねます。We're waiting, aren't we? は今待っているかの確認です。形を決めるときは to の後の wait につられず、前の文を支える動詞を見ます。",
+      "exampleRef": "L08-U08.worked"
+    },
+    {
+      "id": "L08-U08.usage.fool",
+      "lexicalRefs": [
+        "L08-U08.scene.fool",
+        "L08-U08.scene.weird",
+        "L08-U08.scene.gaze"
+      ],
+      "form": "His weird gaze made me feel like a fool.",
+      "meaning": "彼の妙な視線で、自分がばかみたいに思えました。",
+      "conditions": "feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "contrast": "Did my weird gaze make you feel like a fool?　私の妙な視線で、自分がばかみたいに思えましたか。",
+      "exampleRef": "L08-U08.usage.fool.example"
+    },
+    {
+      "id": "L08-U08.usage.alongside",
+      "lexicalRefs": [
+        "L08-U08.scene.alongside",
+        "L08-U08.scene.unite",
+        "L08-U08.scene.gently"
+      ],
+      "form": "Working alongside the chair, I gently urged the plan's supporters to unite.",
+      "meaning": "議長と共に働き、計画の支持者に団結するよう穏やかに促しました。",
+      "conditions": "alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "contrast": "Could you work alongside the manager to gently unite the two groups?　責任者と協力して二つの集団を穏やかにまとめられますか。",
+      "exampleRef": "L08-U08.usage.alongside.example"
+    },
+    {
+      "id": "L08-U08.usage.compute",
+      "lexicalRefs": [
+        "L08-U08.scene.compute",
+        "L08-U08.scene.wipe",
+        "L08-U08.scene.fade"
+      ],
+      "form": "We computed the total before the numbers faded. Then I wiped the board clean.",
+      "meaning": "数字が薄れる前に合計を計算し、その後私は板をきれいに拭きました。",
+      "conditions": "数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "contrast": "Did you wipe the board before we could compute the total, or did the figures fade?　合計を出す前に板を拭いたのですか、それとも数字が薄れたのですか。",
+      "exampleRef": "L08-U08.usage.compute.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U08.sound.agreement",
+      "rule": "本当に担当が分からなければ、短い疑問の最後を上げて答えを待ちます。記録を読み上げ、合っていると思う理解を確認するなら、下げる言い方も試します。",
+      "contrast": "声の上げ下げで、担当を引き受けた事実は決まりません。応答の冒頭で止めず、誰がどの役をすると言ったかを聞きます。短い疑問を前と一息で言う人もいます。",
+      "exampleRef": "L08-U08.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U08.worked",
+      "en": "We decided to hold the concert outside. You're bringing the chairs, aren't you? // Just the front row. The school will provide the rest.",
+      "ja": "一人目は「演奏会は屋外で開くと決めました。椅子を持ってくるのはあなたですよね」。二人目は「最前列分だけです。残りは学校が出します」。",
+      "analysis": "開催場所は決定です。You're の are を否定にして aren't you と尋ねます。全席分だと思っていたら、最後を下げて確認してみます。答えを受けて二人目の担当は一列分に直します。",
+      "audio": {
+        "id": "L08-U08-line-0",
+        "rightsRef": "formant",
+        "sha256": "ba0100befd8d4884b42532df5ff232d02161dcbb8ca14317e43c0792fd60ad4f",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.agreement"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "decided",
+          "senseRef": "L08-U08.focus.decide"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く"
+        },
+        {
+          "surface": "hold",
+          "gloss": "開催する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "concert",
+          "gloss": "演奏会"
+        },
+        {
+          "surface": "outside",
+          "gloss": "屋外で"
+        },
+        {
+          "surface": "You're",
+          "gloss": "あなたは〜する予定です"
+        },
+        {
+          "surface": "bringing",
+          "gloss": "持ってくること"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "chairs",
+          "gloss": "複数の椅子"
+        },
+        {
+          "surface": "aren't",
+          "gloss": "are の否定、ここでは確認"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "Just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "front",
+          "gloss": "最前の"
+        },
+        {
+          "surface": "row",
+          "gloss": "列"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定"
+        },
+        {
+          "surface": "provide",
+          "gloss": "提供する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "rest",
+          "gloss": "残り"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.listening.1",
+      "en": "We decided to keep the old name, didn't we? // Yes, but the colors are changing.",
+      "ja": "一人目は「前の名前を残すと決めましたよね」。二人目は「ええ、でも色は変わります」。",
+      "analysis": "decided を受けるのが didn't we です。Yes は名前を残すことへの返事です。",
+      "audio": {
+        "id": "L08-U08-line-1",
+        "rightsRef": "formant",
+        "sha256": "c4433176992686bf053ead4c8b455ad707fe82bdb9678308532826300b82e2ad",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.agreement"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "decided",
+          "gloss": "〜を決める"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く"
+        },
+        {
+          "surface": "keep",
+          "gloss": "残す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "old",
+          "gloss": "従来の"
+        },
+        {
+          "surface": "name",
+          "gloss": "名前"
+        },
+        {
+          "surface": "didn't",
+          "gloss": "did の否定、ここでは確認"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "後ろで述べる肯定を表す"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "colors",
+          "gloss": "複数の色"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜していることを示す"
+        },
+        {
+          "surface": "changing",
+          "gloss": "変わっている"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.listening.2",
+      "en": "You've booked both boats, haven't you? // I've booked the smaller one. The larger one is available, but I need your approval before I book it.",
+      "ja": "一人目は「船は二隻とも予約しましたよね」。二人目は「小さい方は予約済みです。大きい方は空いていますが、予約する前にあなたの承認が必要です」。",
+      "analysis": "You've の have を使って確認します。空きがあることと予約を終えたことを区別します。",
+      "audio": {
+        "id": "L08-U08-line-2",
+        "rightsRef": "formant",
+        "sha256": "a6722a5f857e4e7977ce299451344b7b3256540b576dde8d556b8ca99044e683",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.agreement"
+      ],
+      "tokens": [
+        {
+          "surface": "You've",
+          "gloss": "あなたは〜した、you have の短縮"
+        },
+        {
+          "surface": "booked",
+          "gloss": "予約した"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "boats",
+          "gloss": "船、複数"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "have の否定、未完了や確認"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "I've",
+          "gloss": "私は〜した、I have の短縮"
+        },
+        {
+          "surface": "booked",
+          "gloss": "予約した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "smaller",
+          "gloss": "より小さい"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは船"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "larger",
+          "gloss": "より大きい"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは船"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "available",
+          "gloss": "空いている"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "approval",
+          "gloss": "承認"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "book",
+          "gloss": "予約する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.listening.3",
+      "en": "We haven't decided where to meet, have we? // Yes, we have. We'll meet at the station. It's the time we haven't decided.",
+      "ja": "一人目は「集まる場所はまだ決めていませんよね」。二人目は「いえ、決めました。駅で会います。決まっていないのは時刻です」。",
+      "analysis": "否定で始まる確認に対して、返事では we have と肯定しています。何を決めたかの続きまで聞きます。",
+      "audio": {
+        "id": "L08-U08-line-3",
+        "rightsRef": "formant",
+        "sha256": "7d7177052ce61267d19451882d8d2bbac022f319b33faf030ee4b58ffcd6817b",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.agreement"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "have の否定、未完了や確認"
+        },
+        {
+          "surface": "decided",
+          "gloss": "〜を決める"
+        },
+        {
+          "surface": "where",
+          "gloss": "どこで"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "have",
+          "gloss": "完了の助動詞、確認や返答にも使う"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "後ろで述べる肯定を表す"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "完了の助動詞、確認や返答にも使う"
+        },
+        {
+          "surface": "We'll",
+          "gloss": "私たちは〜する予定"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "It's",
+          "gloss": "それは〜だ、ここでは強調の型"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "time",
+          "gloss": "時刻"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "have の否定、未完了や確認"
+        },
+        {
+          "surface": "decided",
+          "gloss": "〜を決める"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.listening.4",
+      "en": "The studio is free on Monday, isn't it? // Only in the afternoon. We decided to record the music then. // You're inviting the singers, aren't you? // I'm inviting the players. We still need someone to call the singers.",
+      "ja": "一人目は「月曜はスタジオが空いていますよね」。二人目は「午後だけです。その時に音楽を録音すると決めました」。一人目は「歌い手に声を掛けるのはあなたですよね」。二人目は「私が呼ぶのは演奏者です。歌い手に電話する人はまだ必要です」。",
+      "analysis": "is と are の確認をそれぞれ別の返答に結びます。会場が使える時間帯を一日に広げず、演奏者への連絡と歌い手への連絡を分けます。",
+      "audio": {
+        "id": "L08-U08-line-4",
+        "rightsRef": "formant",
+        "sha256": "08983b985bf64bcf86aee38cc3d0441879b9972dc6e8ec27ece7bac60e6e62e9",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.agreement"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "studio",
+          "gloss": "スタジオ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "free",
+          "gloss": "空いている"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の日に"
+        },
+        {
+          "surface": "Monday",
+          "gloss": "月曜"
+        },
+        {
+          "surface": "isn't",
+          "gloss": "is の否定、ここでは確認"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の間に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "afternoon",
+          "gloss": "午後"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "decided",
+          "gloss": "〜を決める"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く"
+        },
+        {
+          "surface": "record",
+          "gloss": "録音する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽"
+        },
+        {
+          "surface": "then",
+          "gloss": "その時に"
+        },
+        {
+          "surface": "You're",
+          "gloss": "あなたは〜する予定です"
+        },
+        {
+          "surface": "inviting",
+          "gloss": "招くこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "singers",
+          "gloss": "歌い手たち"
+        },
+        {
+          "surface": "aren't",
+          "gloss": "are の否定、ここでは確認"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "私は〜する予定"
+        },
+        {
+          "surface": "inviting",
+          "gloss": "招くこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "players",
+          "gloss": "演奏する人たち"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "someone",
+          "gloss": "誰か"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "singers",
+          "gloss": "歌い手たち"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.usage.fool.example",
+      "en": "His weird gaze made me feel like a fool.",
+      "ja": "彼の妙な視線で、自分がばかみたいに思えました。",
+      "analysis": "feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "audio": {
+        "id": "L08-U08-line-5",
+        "rightsRef": "formant",
+        "sha256": "e9f611baa05dfdd67b9853577c9d37adea3376b850bcffb84115997b74bde3cc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.usage.fool"
+      ],
+      "tokens": [
+        {
+          "surface": "His",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "weird",
+          "senseRef": "L08-U08.scene.weird"
+        },
+        {
+          "surface": "gaze",
+          "senseRef": "L08-U08.scene.gaze"
+        },
+        {
+          "surface": "made",
+          "gloss": "〜させた"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "feel",
+          "gloss": "感じる"
+        },
+        {
+          "surface": "like",
+          "gloss": "〜のように"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "fool",
+          "senseRef": "L08-U08.scene.fool"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.usage.alongside.example",
+      "en": "Working alongside the chair, I gently urged the plan's supporters to unite.",
+      "ja": "議長と共に働き、計画の支持者に団結するよう穏やかに促しました。",
+      "analysis": "alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "audio": {
+        "id": "L08-U08-line-6",
+        "rightsRef": "formant",
+        "sha256": "593c57f97874b64200006b63b8ff319f7eae04c5e18f6bcb69b74ffe6605ef70",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.usage.alongside"
+      ],
+      "tokens": [
+        {
+          "surface": "Working",
+          "gloss": "協力して"
+        },
+        {
+          "surface": "alongside",
+          "senseRef": "L08-U08.scene.alongside"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "chair",
+          "gloss": "議長"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "gently",
+          "senseRef": "L08-U08.scene.gently"
+        },
+        {
+          "surface": "urged",
+          "gloss": "促した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan's",
+          "gloss": "計画の"
+        },
+        {
+          "surface": "supporters",
+          "gloss": "支持者たち"
+        },
+        {
+          "surface": "to",
+          "gloss": "促す行動を示す"
+        },
+        {
+          "surface": "unite",
+          "senseRef": "L08-U08.scene.unite"
+        }
+      ]
+    },
+    {
+      "id": "L08-U08.usage.compute.example",
+      "en": "We computed the total before the numbers faded. Then I wiped the board clean.",
+      "ja": "数字が薄れる前に合計を計算し、その後私は板をきれいに拭きました。",
+      "analysis": "数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "audio": {
+        "id": "L08-U08-line-7",
+        "rightsRef": "formant",
+        "sha256": "fa89edcf109a1c0612e73dac76baaa6d1f44b164dc6de911e5a12b48567ae41d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U08.usage.compute"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "computed",
+          "senseRef": "L08-U08.scene.compute"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "total",
+          "gloss": "合計"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "numbers",
+          "gloss": "数字"
+        },
+        {
+          "surface": "faded",
+          "senseRef": "L08-U08.scene.fade"
+        },
+        {
+          "surface": "Then",
+          "gloss": "その後"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "wiped",
+          "senseRef": "L08-U08.scene.wipe"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "board",
+          "gloss": "板"
+        },
+        {
+          "surface": "clean",
+          "gloss": "きれいな状態に"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U08-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "You signed the form, didn't you? の signed を will sign に替えます。最後はどうなりますか。問いの時点で署名済みでしょうか。",
+      "answer": "You will sign the form, won't you? これからの署名を確認しています。署名済みとは言えません。",
+      "reason": "will の否定の短縮形を使います。過去の行為を確認する didn't は残しません。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「会議・質疑・確認・合意形成」の手掛かりを探します。",
+      "answer": "We decided to …, didn't we? ／ We haven't decided …, have we?",
+      "reason": "いくつかの可能性から決めるときに使います。decide to do なら何をすることにしたか、decide that に続く文なら、誰が何をするかなど決めた内容を伝えられます。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading",
+        "L08-U08-goal-listening",
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.scene.fool",
+        "L08-U08.scene.weird",
+        "L08-U08.scene.gaze",
+        "L08-U08.scene.alongside",
+        "L08-U08.scene.unite",
+        "L08-U08.scene.gently",
+        "L08-U08.scene.compute",
+        "L08-U08.scene.wipe",
+        "L08-U08.scene.fade",
+        "L08-U08.agreement",
+        "L08-U08.usage.fool",
+        "L08-U08.usage.alongside",
+        "L08-U08.usage.compute",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目は「演奏会は屋外で開くと決めました。椅子を持ってくるのはあなたですよね」。二人目は「最前列分だけです。残りは学校が出します」。",
+      "answer": "We decided to hold the concert outside. You're bringing the chairs, aren't you? // Just the front row. The school will provide the rest.",
+      "reason": "開催場所は決定です。You're の are を否定にして aren't you と尋ねます。全席分だと思っていたら、最後を下げて確認してみます。答えを受けて二人目の担当は一列分に直します。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading",
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-completion",
+      "stage": "completion",
+      "prompt": "「まだ色は決めていませんよね」。We haven't decided on a color yet, ___ we? に have と haven't のどちらを補いますか。",
+      "answer": "have",
+      "reason": "前に完了を表す have の否定形があります。後ろを肯定にする型です。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading",
+        "L08-U08-goal-writing"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "一人目の文を復唱します。決定に自信がある読み方と、変わる部分を答えます。",
+      "answer": "We decided to keep the old name, didn't we? 最後を下げて確認してみます。変わるのは色です。",
+      "reason": "decided を受けるのが didn't we です。Yes は名前を残すことへの返事です。　音声を確認　We decided to keep the old name, didn't we? // Yes, but the colors are changing.　一人目は「前の名前を残すと決めましたよね」。二人目は「ええ、でも色は変わります」。",
+      "objectiveRefs": [
+        "L08-U08-goal-listening",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ],
+      "sentenceRef": "L08-U08.listening.1"
+    },
+    {
+      "id": "L08-U08.usage.fool.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼の妙な視線で、自分がばかみたいに思えました。",
+      "answer": "His weird gaze made me feel like a fool.",
+      "reason": "feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.usage.fool",
+        "L08-U08.scene.fool",
+        "L08-U08.scene.weird",
+        "L08-U08.scene.gaze"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.alongside.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。議長と共に働き、計画の支持者に団結するよう穏やかに促しました。",
+      "answer": "Working alongside the chair, I gently urged the plan's supporters to unite.",
+      "reason": "alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.usage.alongside",
+        "L08-U08.scene.alongside",
+        "L08-U08.scene.unite",
+        "L08-U08.scene.gently"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.compute.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。数字が薄れる前に合計を計算し、その後私は板をきれいに拭きました。",
+      "answer": "We computed the total before the numbers faded. Then I wiped the board clean.",
+      "reason": "数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.usage.compute",
+        "L08-U08.scene.compute",
+        "L08-U08.scene.wipe",
+        "L08-U08.scene.fade"
+      ]
+    },
+    {
+      "id": "L08-U08-processing",
+      "stage": "processing",
+      "prompt": "At the end of the planning meeting, the chair read out a draft. “We decided to open both galleries in the morning. The volunteers will unlock the doors, won't they?” The coordinator replied, “Only the side doors. The building manager has the key to the main entrance. I'll ask him to come early.”\n\nLater the manager wrote, “I can let the volunteers in at eight. I can't stay to welcome visitors.” An earlier note suggested opening the main entrance to visitors at eight, but nobody had replied to that suggestion. 「来館者は八時に正面から入れ、全ての開錠はボランティア」と書けますか。誰のどの返答で書き換えるか、残す決定と未確定の点を区別します。",
+      "answer": "展示室二つを午前中に開く決定は残せます。調整役によればボランティアは横の扉だけを開け、正面の鍵は管理人が持ちます。管理人が八時に入れられるのはボランティアです。来館者の正面からの入場時刻と、誰が迎えるかは確認が必要です。",
+      "reason": "won't they は全員の合意の記録にはなりません。後の連絡でも、管理人は早い入館への対応とその後の接客を分けて答えています。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-audio-task-1",
+      "stage": "listening",
+      "prompt": "一人目の想定と実際の手配を比べます。誰のどんな返答を待っていますか。",
+      "answer": "二隻とも済んだと思っていますが、予約済みは小さい方だけです。大きい方は一人目の承認を待っています。",
+      "reason": "You've の have を使って確認します。空きがあることと予約を終えたことを区別します。　音声を確認　You've booked both boats, haven't you? // I've booked the smaller one. The larger one is available, but I need your approval before I book it.　一人目は「船は二隻とも予約しましたよね」。二人目は「小さい方は予約済みです。大きい方は空いていますが、予約する前にあなたの承認が必要です」。",
+      "objectiveRefs": [
+        "L08-U08-goal-listening"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ],
+      "sentenceRef": "L08-U08.listening.2"
+    },
+    {
+      "id": "L08-U08-writing",
+      "stage": "writing",
+      "prompt": "会議後のメッセージです。入場券を半額にすると決めたのは学生分だけです。経理のミアが売り上げを報告するか本人に確認し、一般券の扱いは保留と英語で書きます。",
+      "answer": "We decided to cut student ticket prices in half. Mia, you'll report the sales figures, won't you? We haven't decided what to do about regular tickets yet.",
+      "reason": "決定の対象を明記します。本人に直接呼びかけるときの代名詞は you です。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-speaking",
+      "stage": "speaking",
+      "prompt": "司会として、日曜の片付けに二人来ると決めたことを復唱し、相手が鍵を持ってくるか付加疑問で確かめます。「私は日曜に行けません」と言われたら、別の受け渡し方法を提案し同意を求めます。",
+      "answer": "We decided to have two people come on Sunday to clean up. You're bringing the key, aren't you? In that case, could you leave it with the caretaker on Saturday? Would that work for you?",
+      "reason": "自信がない問いでは語尾を上げて試します。日曜に来られないことから、鍵の受け渡し自体も不可能とは決めません。",
+      "objectiveRefs": [
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目は「演奏会は屋外で開くと決めました。椅子を持ってくるのはあなたですよね」。二人目は「最前列分だけです。残りは学校が出します」。",
+      "answer": "We decided to hold the concert outside. You're bringing the chairs, aren't you? // Just the front row. The school will provide the rest.",
+      "reason": "本当に担当が分からなければ、短い疑問の最後を上げて答えを待ちます。記録を読み上げ、合っていると思う理解を確認するなら、下げる言い方も試します。",
+      "objectiveRefs": [
+        "L08-U08-goal-listening",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ],
+      "sentenceRef": "L08-U08.worked"
+    },
+    {
+      "id": "L08-U08-audio-task-2",
+      "stage": "revisit",
+      "prompt": "確認した人の理解をどう修正しますか。二人目の答えのうち判断の決め手になる箇所も挙げます。",
+      "answer": "場所は駅と決まっています。Yes, we have. と場所の明示が手掛かりです。未定は時刻です。",
+      "reason": "否定で始まる確認に対して、返事では we have と肯定しています。何を決めたかの続きまで聞きます。　音声を確認　We haven't decided where to meet, have we? // Yes, we have. We'll meet at the station. It's the time we haven't decided.　一人目は「集まる場所はまだ決めていませんよね」。二人目は「いえ、決めました。駅で会います。決まっていないのは時刻です」。",
+      "objectiveRefs": [
+        "L08-U08-goal-listening",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ],
+      "sentenceRef": "L08-U08.listening.3"
+    },
+    {
+      "id": "L08-U08.usage.fool.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。私の妙な視線で、自分がばかみたいに思えましたか。",
+      "answer": "Did my weird gaze make you feel like a fool?",
+      "reason": "最初の用例と比べましょう。His weird gaze made me feel like a fool.　feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing"
+      ],
+      "targets": [
+        "L08-U08.usage.fool",
+        "L08-U08.scene.fool",
+        "L08-U08.scene.weird",
+        "L08-U08.scene.gaze"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.alongside.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。責任者と協力して二つの集団を穏やかにまとめられますか。",
+      "answer": "Could you work alongside the manager to gently unite the two groups?",
+      "reason": "最初の用例と比べましょう。Working alongside the chair, I gently urged the plan's supporters to unite.　alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing"
+      ],
+      "targets": [
+        "L08-U08.usage.alongside",
+        "L08-U08.scene.alongside",
+        "L08-U08.scene.unite",
+        "L08-U08.scene.gently"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.compute.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。合計を出す前に板を拭いたのですか、それとも数字が薄れたのですか。",
+      "answer": "Did you wipe the board before we could compute the total, or did the figures fade?",
+      "reason": "最初の用例と比べましょう。We computed the total before the numbers faded. Then I wiped the board clean.　数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "objectiveRefs": [
+        "L08-U08-goal-writing"
+      ],
+      "targets": [
+        "L08-U08.usage.compute",
+        "L08-U08.scene.compute",
+        "L08-U08.scene.wipe",
+        "L08-U08.scene.fade"
+      ]
+    },
+    {
+      "id": "L08-U08-audio-task-3",
+      "stage": "transfer",
+      "prompt": "利用可能な時間、何をするか、二人目の役割を英語で記録します。未担当の作業に人を募る発言を続けてください。",
+      "answer": "On Monday the studio is available only in the afternoon. We decided to record then. The second speaker will invite the players. Who can call the singers?",
+      "reason": "is と are の確認をそれぞれ別の返答に結びます。会場が使える時間帯を一日に広げず、演奏者への連絡と歌い手への連絡を分けます。　音声を確認　The studio is free on Monday, isn't it? // Only in the afternoon. We decided to record the music then. // You're inviting the singers, aren't you? // I'm inviting the players. We still need someone to call the singers.　一人目は「月曜はスタジオが空いていますよね」。二人目は「午後だけです。その時に音楽を録音すると決めました」。一人目は「歌い手に声を掛けるのはあなたですよね」。二人目は「私が呼ぶのは演奏者です。歌い手に電話する人はまだ必要です」。",
+      "objectiveRefs": [
+        "L08-U08-goal-listening",
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ],
+      "sentenceRef": "L08-U08.listening.4"
+    },
+    {
+      "id": "L08-U08-transfer",
+      "stage": "transfer",
+      "prompt": "作業記録です。We decided to translate the menu. Our two cooks can check the names of the dishes. Nobody has offered to check the prices. 追加の連絡は I can check prices on the lunch menu only. です。英語で決定と申し出を分けて書き、料理人に引き受けられるか尋ねます。夕食の料金も点検済みかと問われたら答えてください。",
+      "answer": "We decided to translate the menu. One person has offered to check the lunch prices. You can check the dish names, can't you? Could you take that on? I have no confirmation that anyone has checked the dinner prices.",
+      "reason": "can が示す可能性と引き受ける返事を区別します。最後の連絡で昼食分は申し出が出ましたが、作業の完了は別途確認します。",
+      "objectiveRefs": [
+        "L08-U08-goal-reading",
+        "L08-U08-goal-writing",
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.focus.decide",
+        "L08-U08.agreement",
+        "L08-U08.sound.agreement"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.fool.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。彼は私をばかと呼び、妙な目で見ました。相手を評価する言葉を使わずその視線をどう説明しますか。",
+      "answer": "He called me a fool and gave me a weird look. How would you describe his gaze without judging him?",
+      "reason": "最初の用例と比べましょう。His weird gaze made me feel like a fool.　feel like a fool は自分が恥ずかしいと感じたという言い方です。会議で人を a fool と呼ぶと侮辱になります。weird にも話し手の評価が入ります。",
+      "objectiveRefs": [
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.usage.fool",
+        "L08-U08.scene.fool",
+        "L08-U08.scene.weird",
+        "L08-U08.scene.gaze"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.alongside.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。議長と協力し、何があれば各集団がまとまるか穏やかに尋ねました。その質問を報告してください。",
+      "answer": "I worked alongside the chair and gently asked what might unite the groups. Report the question.",
+      "reason": "最初の用例と比べましょう。Working alongside the chair, I gently urged the plan's supporters to unite.　alongside はここでは協力する相手を示します。unite は団結する側を主語にも、まとめる対象を目的語にも置けます。",
+      "objectiveRefs": [
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.usage.alongside",
+        "L08-U08.scene.alongside",
+        "L08-U08.scene.unite",
+        "L08-U08.scene.gently"
+      ]
+    },
+    {
+      "id": "L08-U08.usage.compute.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。写真から合計を計算しましょう。最後の桁は薄れたのですか、それとも誰かが拭き取ったのですか。",
+      "answer": "Compute the total from the photo. Did the last digit fade, or did someone wipe it off?",
+      "reason": "最初の用例と比べましょう。We computed the total before the numbers faded. Then I wiped the board clean.　数字を主語にした fade は自然な変化として伝えます。人を主語にした wipe は拭いた人と対象を示せます。",
+      "objectiveRefs": [
+        "L08-U08-goal-speaking"
+      ],
+      "targets": [
+        "L08-U08.usage.compute",
+        "L08-U08.scene.compute",
+        "L08-U08.scene.wipe",
+        "L08-U08.scene.fade"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U08.column.1",
+      "title": "「決めていませんね」にうなずいたら",
+      "category": "会話の意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同僚が No と言ったのに、こちらの理解を訂正していない場合があるのはなぜか。",
+      "requiredUnitRefs": [
+        "L08-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U08-goal-reading",
+        "L08-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同僚が No と言ったのに、こちらの理解を訂正していない場合があるのはなぜか。",
+          "answerRefs": [
+            "L08-U08.column.1.p2",
+            "L08-U08.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U08.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U08.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U08.column.1.p1",
+          "type": "connection",
+          "body": "展示会の準備会議で、あなたは We haven't booked a truck, have we?（トラックの予約はまだですよね）と確かめました。同僚の返事は No, we haven't. でした。議事録には「予約済み」と「未予約」の欄があります。No を「いいえ、あなたは間違っています」と読んだ人はどちらに印を付けるでしょう。we haven't を文に戻して読んだ人と結果を比べます。"
+        },
+        {
+          "id": "L08-U08.column.1.p2",
+          "type": "mechanism",
+          "body": "返答に booked a truck を補うと We haven't booked a truck. となり、未予約です。冒頭のあなたの見立てと一致しています。今度はその見立てだけを反対にしましょう。We've booked a truck, haven't we?（トラックは予約済みですよね）に No, we haven't. と返されたときも、記録するのは未予約です。しかし今度は、返答に合わせて最初の理解を訂正することになります。"
+        },
+        {
+          "id": "L08-U08.column.1.p3",
+          "type": "evidence",
+          "body": "ゴンサレス＝フエンテらの論文の導入には、英語の否定疑問への応答例があり、返事の最初の語を、それに続く文の肯定・否定に対応させる説明が紹介されています。日本語などについては、問いで示された否定内容に同意するかどうかを基準にする説明も紹介しています。英語の No と日本語の「いいえ」を単語帳の一組のまま会議に持ち込むと、当たったり外れたりする仕組みがここにあります。"
+        },
+        {
+          "id": "L08-U08.column.1.p4",
+          "type": "alternative",
+          "body": "では「後ろの短い問いが肯定なら No が同意を表す」と覚えたらどうでしょう。練習した前後反対の型には合いそうです。ただし文末でなく発言全体を聞くと、No, we haven't. We booked a van.（ええ、トラックは予約していません。バンを予約しました）と続くかもしれません。車の手配が済んだかどうかを尋ねたつもりなら、目の前のトラックの欄だけでは足りません。"
+        },
+        {
+          "id": "L08-U08.column.1.p5",
+          "type": "limitations",
+          "body": "返答が短くて取り違えそうなときは、So we still need a truck?（では、まだトラックが必要なのですか）と、次の行動につながる内容を確かめます。原典で実際に実験した中心言語はカタルーニャ語とロシア語です。ここでの英語の付加疑問は、その実験結果を英語に移したものではなく、導入にある分類で自作のやり取りを検査したものです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U08.column.1.c1",
+          "statement": "英語の否定疑問の応答で、返答を始める語と続く文の肯定・否定が対応する説明がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bNegReply",
+              "locator": "Introduction、否定疑問への応答の分類と英語の例1",
+              "relation": "トラックについて二種類の問いに同じ返事を置き、答えた事実と質問者の予想との一致を別に追った。"
+            }
+          ],
+          "limitations": "導入の分類を用いた作例で、論文の実験は英語の会議での応答頻度や日本語訳の選択を測っていない。",
+          "blockRef": "L08-U08.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bNegReply"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U08.column.2",
+      "title": "最後の一語が一番目立つか",
+      "category": "音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "付加疑問の終わりで声が上がったら、一番最後の代名詞を強く言ったことになるか。",
+      "requiredUnitRefs": [
+        "L08-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U08-goal-reading",
+        "L08-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "付加疑問の終わりで声が上がったら、一番最後の代名詞を強く言ったことになるか。",
+          "answerRefs": [
+            "L08-U08.column.2.p2",
+            "L08-U08.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U08.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U08.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U08.column.2.p1",
+          "type": "connection",
+          "body": "You're checking the dates, aren't you?（日付の確認はあなたですよね）と、相手が返事をしやすいように、最後を上げて読んでみます。口を閉じる直前に声が一番高くなった気がします。すると you のところに「強く読む」という印も書き込みたくなります。高さがどこへ動くかと、どの語をはっきり際立たせるかは、同じ観察でしょうか。"
+        },
+        {
+          "id": "L08-U08.column.2.p2",
+          "type": "mechanism",
+          "body": "まず短い問いを独立したまとまりとして言ってみます。aren't に指で拍を取り、you を軽く続けながら終わりへ向けて高さを変えます。次に拍は同じ位置に残し、今度は下げてみます。際立ちの中心を表す印は語のところに、最後に向かう動きの印は短い問いの右端に書けます。二つの印を分ければ、声を上げても下げても拍を同じ所にできるという予測が生まれます。"
+        },
+        {
+          "id": "L08-U08.column.2.p3",
+          "type": "evidence",
+          "body": "デヘとブラウンは、実際の英語の発話を集めた資料で付加疑問の短い部分を調べました。この部分が独立した声のまとまりを作る二百七十八例に注目すると、中心になるアクセントは二百七十五例で助動詞に置かれていました。残る三例はどうでしょう。代名詞に印が移ったのではありません。短縮せずに発音した否定の not でした。"
+        },
+        {
+          "id": "L08-U08.column.2.p4",
+          "type": "alternative",
+          "body": "「単に一番左の語を際立たせるのだ」という見方も試せます。原典の例十八では、動詞、代名詞、not の順に並ぶ短い問いの中で、最後の not が際立ちます。この三例のうち二例では上昇し、一例では下降します。左端を選ぶ方法には反例があり、同じ not が目立つときにも上げ下げは一通りではありません。今度は最後の語が目立ちますが、それは代名詞ではありません。"
+        },
+        {
+          "id": "L08-U08.column.2.p5",
+          "type": "limitations",
+          "body": "本編へ戻ると、最後を上げる練習で you まで毎回強く押し出す必要はありません。もっとも、この件数は短い問いが独立したときの内訳です。前とひとつながりで読む場合にまで同じ拍を強制したり、代名詞を強める発音は英語に存在しないと主張したりはできません。拍を取るのは、二つの印を聞き分けるための練習です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U08.column.2.c1",
+          "statement": "付加部が独立する278例で、アクセントは275例が助動詞、3例が否定の not にあり、後者には上昇と下降が見られた。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bProsodyTag",
+              "locator": "Dehé・Braun、型13a1 の独立した付加部と例18の分析",
+              "relation": "付加部で際立つ語と音の動く方向を区別し、必ず左端の語を選ぶという予測も例18で検査した。"
+            }
+          ],
+          "limitations": "独立した付加部での観察であり、全ての話し方や練習に用いた特定の一文の測定結果ではない。",
+          "blockRef": "L08-U08.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bProsodyTag"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

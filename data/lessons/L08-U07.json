@@ -1,0 +1,1529 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U07",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aRecover",
+    "aClock",
+    "aDecimal",
+    "aUntil",
+    "aPastPerfect",
+    "aInterval",
+    "ngsl"
+  ],
+  "introduction": "障害の振り返りで「戻ったのはいつか」と聞かれます。負荷の数値が平常に戻ること、利用者が画面を使えること、調査班がそれを確認することは別の出来事です。後から分かった事実を加えても、記録の順と出来事の順を入れ替えずに報告しましょう。",
+  "summary": "復旧の報告を時間順に並べ直します。時刻を一点で書ける出来事と、ある時刻より前だったとだけ言える出来事に印を付けます。次は一つの時刻を隠し、ほかの記録からどの範囲まで絞れるか同僚に説明するつもりで話しましょう。",
+  "words": [
+    {
+      "id": "L08-U07.focus.recover",
+      "lemma": "recover",
+      "pos": "動詞",
+      "forms": [
+        "recover",
+        "recovers",
+        "recovered",
+        "recovering"
+      ],
+      "ipa": "/rɪˈkʌvɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U07-term-recover",
+        "rightsRef": "formant",
+        "sha256": "8592e586f8076fca5a9a86c6988c22d4bfb38e562f02251fe6e943ff5b8210e1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "通常の状態に戻る、回復する",
+      "register": "報告で、問題が起きた後に通常の状態へ戻ることを表します。ここでは戻るものを主語に置きます。何を回復と呼ぶのか、確かめた指標も示します。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1631。語義別の順位ではありません。",
+      "pattern": "By the time we checked at six ten, the audio feed had recovered. The delay was one point two seconds. We had not checked the video yet.　六時十分に確認したときには、音声配信はもう復旧していました。遅れは一・二秒でした。映像はまだ確認していませんでした。",
+      "exampleRef": "L08-U07.worked"
+    },
+    {
+      "id": "L08-U07.scene.voluntary",
+      "lemma": "voluntary",
+      "pos": "形容詞",
+      "forms": [
+        "voluntary"
+      ],
+      "ipa": "/ˈvɑlənˌtɛri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U07-term-voluntary",
+        "rightsRef": "formant",
+        "sha256": "dd22f0cc604e7ba4de80705e8548078c78e90f5088ef80b05a1682e051e91f6e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "任意の",
+      "register": "voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "selection": "NGSL 1.2 見出し順位 2756。語義別の順位ではありません。",
+      "pattern": "Was attendance voluntary when the athletes met to discuss structural damage?　構造上の損傷を話し合うために選手が集まった際、出席は任意でしたか。",
+      "exampleRef": "L08-U07.usage.voluntary.example"
+    },
+    {
+      "id": "L08-U07.scene.athlete",
+      "lemma": "athlete",
+      "pos": "名詞",
+      "forms": [
+        "athlete",
+        "athletes"
+      ],
+      "ipa": "/ˈæθlit/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U07-term-athlete",
+        "rightsRef": "formant",
+        "sha256": "6341edde9f9253f0a15ebc43be4a420a2acd5a8488faee53feb11f3b2603dde8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "運動選手",
+      "register": "voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "selection": "NGSL 1.2 見出し順位 2759。語義別の順位ではありません。",
+      "pattern": "Was attendance voluntary when the athletes met to discuss structural damage?　構造上の損傷を話し合うために選手が集まった際、出席は任意でしたか。",
+      "exampleRef": "L08-U07.usage.voluntary.example"
+    },
+    {
+      "id": "L08-U07.scene.structural",
+      "lemma": "structural",
+      "pos": "形容詞",
+      "forms": [
+        "structural"
+      ],
+      "ipa": "/ˈstrʌktʃɚəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U07-term-structural",
+        "rightsRef": "formant",
+        "sha256": "9bf075ab103c3c878c5628436e0c591befee9ba0294bd297b38cb95fa00254dd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "構造上の",
+      "register": "voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "selection": "NGSL 1.2 見出し順位 2763。語義別の順位ではありません。",
+      "pattern": "Was attendance voluntary when the athletes met to discuss structural damage?　構造上の損傷を話し合うために選手が集まった際、出席は任意でしたか。",
+      "exampleRef": "L08-U07.usage.voluntary.example"
+    },
+    {
+      "id": "L08-U07.scene.pale",
+      "lemma": "pale",
+      "pos": "形容詞",
+      "forms": [
+        "pale"
+      ],
+      "ipa": "/peɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U07-term-pale",
+        "rightsRef": "formant",
+        "sha256": "fdd59011e5504a0e978ac9fa2d7a0539c6dd34fb5ee187bf8a9987eca0aaf00f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "淡い",
+      "register": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2757。語義別の順位ではありません。",
+      "pattern": "Did the organic juice stain your tongue a pale red?　有機栽培の果汁で舌が薄い赤色に染まりましたか。",
+      "exampleRef": "L08-U07.usage.pale.example"
+    },
+    {
+      "id": "L08-U07.scene.organic",
+      "lemma": "organic",
+      "pos": "形容詞",
+      "forms": [
+        "organic"
+      ],
+      "ipa": "/ɔrˈɡænɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U07-term-organic",
+        "rightsRef": "formant",
+        "sha256": "9f005f9dfa2e252ac7841227b4ab11bad98a18fb7db1b6df1845dd1331117f04",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "有機栽培の",
+      "register": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2760。語義別の順位ではありません。",
+      "pattern": "Did the organic juice stain your tongue a pale red?　有機栽培の果汁で舌が薄い赤色に染まりましたか。",
+      "exampleRef": "L08-U07.usage.pale.example"
+    },
+    {
+      "id": "L08-U07.scene.stain",
+      "lemma": "stain",
+      "pos": "動詞",
+      "forms": [
+        "stain",
+        "stained"
+      ],
+      "ipa": "/steɪn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U07-term-stain",
+        "rightsRef": "formant",
+        "sha256": "5f1acb966abf2f5bdb9b2b86e32df095e09aa4ddec7848f0cbc2937b84280d53",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "染みを付ける",
+      "register": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2758。語義別の順位ではありません。",
+      "pattern": "Did the organic juice stain your tongue a pale red?　有機栽培の果汁で舌が薄い赤色に染まりましたか。",
+      "exampleRef": "L08-U07.usage.pale.example"
+    },
+    {
+      "id": "L08-U07.scene.tongue",
+      "lemma": "tongue",
+      "pos": "名詞",
+      "forms": [
+        "tongue"
+      ],
+      "ipa": "/tʌŋ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U07-term-tongue",
+        "rightsRef": "formant",
+        "sha256": "b0b280e0b1afe1f1fe7f53070b3f4f9579a30c08399f6a9eb93d0e5b65a87cfa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "舌",
+      "register": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "selection": "NGSL 1.2 見出し順位 2761。語義別の順位ではありません。",
+      "pattern": "Did the organic juice stain your tongue a pale red?　有機栽培の果汁で舌が薄い赤色に染まりましたか。",
+      "exampleRef": "L08-U07.usage.pale.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U07.incidentTime",
+      "form": "By the time ＋ 主語 ＋ 過去形 …, 主語 ＋ had ＋ 過去分詞 …",
+      "meaning": "過去の一時点から、それより前の出来事を振り返るのが過去完了の使い方の一つです。ここでは、連絡や確認をした時点までには、既に回復していたと述べます。",
+      "conditions": "まず確認をした時刻を書きます。By the time に続く節でこの基準を示し、先に済んでいた動作を had と過去分詞で結びます。記録にその動作の正確な時刻がなければ、確認時刻をそのまま書き込まないようにします。",
+      "contrast": "The line recovered at noon. なら正午の回復です。When I checked at noon, the line had recovered. では、正午の確認より前に回復が済んでいます。",
+      "exampleRef": "L08-U07.worked"
+    },
+    {
+      "id": "L08-U07.usage.voluntary",
+      "lexicalRefs": [
+        "L08-U07.scene.voluntary",
+        "L08-U07.scene.athlete",
+        "L08-U07.scene.structural"
+      ],
+      "form": "After the structural repairs, the athletes attended a voluntary tour.",
+      "meaning": "構造部分の修繕後、選手は自由参加の見学会に参加しました。",
+      "conditions": "voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "contrast": "Was attendance voluntary when the athletes met to discuss structural damage?　構造上の損傷を話し合うために選手が集まった際、出席は任意でしたか。",
+      "exampleRef": "L08-U07.usage.voluntary.example"
+    },
+    {
+      "id": "L08-U07.usage.pale",
+      "lexicalRefs": [
+        "L08-U07.scene.pale",
+        "L08-U07.scene.organic",
+        "L08-U07.scene.stain",
+        "L08-U07.scene.tongue"
+      ],
+      "form": "The organic berries stained my tongue a pale blue.",
+      "meaning": "有機栽培のベリーで舌が薄い青色に染まりました。",
+      "conditions": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "contrast": "Did the organic juice stain your tongue a pale red?　有機栽培の果汁で舌が薄い赤色に染まりましたか。",
+      "exampleRef": "L08-U07.usage.pale.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U07.sound.timelineReport",
+      "rule": "時刻は six ten で六時十分、小数は six point one で六・一です。最初の数の後で、時刻の分を示す数がそのまま続くか、小数点に当たる point が聞こえるかを確かめます。",
+      "contrast": "six oh five は六時五分と聞けます。小数の point と聞き違えたら、at の後ろか、seconds などの単位が後ろにあるかを調べ、数全体を読み返します。",
+      "exampleRef": "L08-U07.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U07.worked",
+      "en": "By the time we checked at six ten, the audio feed had recovered. The delay was one point two seconds. We had not checked the video yet.",
+      "ja": "六時十分に確認したときには、音声配信はもう復旧していました。遅れは一・二秒でした。映像はまだ確認していませんでした。",
+      "analysis": "six ten が過去の基準時で、ここで測れた遅れが one point two seconds です。had recovered は音声についての報告です。映像を確認していなかったことから、映像が止まっていたとは言えません。",
+      "audio": {
+        "id": "L08-U07-line-0",
+        "rightsRef": "formant",
+        "sha256": "7aef88e6be8b0924728a1807294c992823cb1972a052160ff0af923c02d1f35c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.incidentTime"
+      ],
+      "tokens": [
+        {
+          "surface": "By",
+          "gloss": "〜の時点までに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "time",
+          "gloss": "時点"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "audio",
+          "gloss": "音声の"
+        },
+        {
+          "surface": "feed",
+          "gloss": "配信"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準時より前を表す"
+        },
+        {
+          "surface": "recovered",
+          "senseRef": "L08-U07.focus.recover"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "one",
+          "gloss": "一"
+        },
+        {
+          "surface": "point",
+          "gloss": "小数点"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "seconds",
+          "gloss": "秒"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準時より前を表す"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定する"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "video",
+          "gloss": "映像"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U07.listening.1",
+      "en": "By the time I called at four twenty, the line had recovered. The delay was two point four seconds.",
+      "ja": "四時二十分に私が電話したときには回線は復旧していました。遅れは二・四秒でした。",
+      "analysis": "最初の四は時、二回目の四は小数点の後です。had に続く過去分詞が先の出来事を表します。",
+      "audio": {
+        "id": "L08-U07-line-1",
+        "rightsRef": "formant",
+        "sha256": "06646c9523ee46ea835786604f75d474d9b2d7fc22f585ea99281a2a1578718d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.incidentTime"
+      ],
+      "tokens": [
+        {
+          "surface": "By",
+          "gloss": "〜の時点までに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "time",
+          "gloss": "時点"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "called",
+          "gloss": "電話した"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "four",
+          "gloss": "四"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "line",
+          "gloss": "回線"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準時より前を表す"
+        },
+        {
+          "surface": "recovered",
+          "gloss": "通常の状態に戻る、回復する"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "point",
+          "gloss": "小数点"
+        },
+        {
+          "surface": "four",
+          "gloss": "四"
+        },
+        {
+          "surface": "seconds",
+          "gloss": "秒"
+        }
+      ]
+    },
+    {
+      "id": "L08-U07.listening.2",
+      "en": "At seven oh five the camera took three point six seconds to respond. // When did the picture come back? // By the time we took that measurement, the picture had already returned. The controls were still slow.",
+      "ja": "一人目「七時五分、カメラの反応に三・六秒かかりました」。二人目「映像が戻ったのはいつですか」。一人目「その測定をしたときには、もう映像は戻っていました。操作への反応はまだ遅かったです」。",
+      "analysis": "that measurement が初めの数値を取った時点に戻ります。映像と操作を同じ状態にまとめません。",
+      "audio": {
+        "id": "L08-U07-line-2",
+        "rightsRef": "formant",
+        "sha256": "1d994431bdd3fe6c1f9d7810c9e988fa3f1cc538758c9a8129e29b6b91af30c1",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.incidentTime"
+      ],
+      "tokens": [
+        {
+          "surface": "At",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "seven",
+          "gloss": "七"
+        },
+        {
+          "surface": "oh",
+          "gloss": "時刻のゼロ"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "took",
+          "gloss": "時間がかかった、または測定を行った"
+        },
+        {
+          "surface": "three",
+          "gloss": "三"
+        },
+        {
+          "surface": "point",
+          "gloss": "小数点"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "seconds",
+          "gloss": "秒"
+        },
+        {
+          "surface": "to",
+          "gloss": "何に時間がかかったかを導く"
+        },
+        {
+          "surface": "respond",
+          "gloss": "反応する"
+        },
+        {
+          "surface": "When",
+          "gloss": "いつ"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "picture",
+          "gloss": "映像"
+        },
+        {
+          "surface": "come",
+          "gloss": "back と合わせて戻る"
+        },
+        {
+          "surface": "back",
+          "gloss": "come と合わせて元に戻る"
+        },
+        {
+          "surface": "By",
+          "gloss": "〜の時点までに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "time",
+          "gloss": "時点"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "took",
+          "gloss": "時間がかかった、または測定を行った"
+        },
+        {
+          "surface": "that",
+          "gloss": "その、または内容を導く"
+        },
+        {
+          "surface": "measurement",
+          "gloss": "測定"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "picture",
+          "gloss": "映像"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準時より前を表す"
+        },
+        {
+          "surface": "already",
+          "gloss": "既に"
+        },
+        {
+          "surface": "returned",
+          "gloss": "戻った"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "controls",
+          "gloss": "操作部分"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "slow",
+          "gloss": "遅い"
+        }
+      ]
+    },
+    {
+      "id": "L08-U07.listening.3",
+      "en": "We knew at five thirty that the trains had started running again. We didn't learn until six that the lifts were still out of service.",
+      "ja": "五時半には列車が運転を再開したと分かっていました。エレベーターがまだ使えないと知ったのは六時になってからです。",
+      "analysis": "didn't learn until の直後の時刻は、知るという出来事に対応します。いつから使えなかったかや原因までは分かりません。",
+      "audio": {
+        "id": "L08-U07-line-3",
+        "rightsRef": "formant",
+        "sha256": "37b44627f4f75be236d0598f4f3e267604ec44c33aef680e6d655fb0b8546afc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.incidentTime"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "knew",
+          "gloss": "分かっていた"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        },
+        {
+          "surface": "thirty",
+          "gloss": "三十"
+        },
+        {
+          "surface": "that",
+          "gloss": "その、または内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "trains",
+          "gloss": "列車"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準時より前を表す"
+        },
+        {
+          "surface": "started",
+          "gloss": "始めた"
+        },
+        {
+          "surface": "running",
+          "gloss": "運行すること"
+        },
+        {
+          "surface": "again",
+          "gloss": "再び"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "didn't",
+          "gloss": "過去の否定を作る"
+        },
+        {
+          "surface": "learn",
+          "gloss": "知る"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜になって初めて"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "that",
+          "gloss": "その、または内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "lifts",
+          "gloss": "エレベーター"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "out",
+          "gloss": "out of service で使えない"
+        },
+        {
+          "surface": "of",
+          "gloss": "out of service の一部"
+        },
+        {
+          "surface": "service",
+          "gloss": "稼働"
+        }
+      ]
+    },
+    {
+      "id": "L08-U07.listening.4",
+      "en": "By the time the visitors arrived at ten forty, the ticket machines had recovered. // What about the entrance gates? // We tested them at ten fifty. They opened in one point eight seconds. We have no earlier test results.",
+      "ja": "一人目「十時四十分に来場者が着いたときには券売機は復旧していました」。二人目「入場ゲートのほうは」。一人目「十時五十分に試し、一・八秒で開きました。それより前の試験結果はありません」。",
+      "analysis": "試験の順序から故障の有無や回復の順を作らないようにします。最後の発言がないと、推測を確定した記録として書きかねません。",
+      "audio": {
+        "id": "L08-U07-line-4",
+        "rightsRef": "formant",
+        "sha256": "f48fb7bb80799d62fee5caf2cdab6b761c30b68b38fdbf308f008b8917999869",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.incidentTime"
+      ],
+      "tokens": [
+        {
+          "surface": "By",
+          "gloss": "〜の時点までに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "time",
+          "gloss": "時点"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来場者"
+        },
+        {
+          "surface": "arrived",
+          "gloss": "到着した"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "forty",
+          "gloss": "四十"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "券の"
+        },
+        {
+          "surface": "machines",
+          "gloss": "機械"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準時より前を表す"
+        },
+        {
+          "surface": "recovered",
+          "gloss": "通常の状態に戻る、回復する"
+        },
+        {
+          "surface": "What",
+          "gloss": "about と合わせて〜はどうか"
+        },
+        {
+          "surface": "about",
+          "gloss": "what と合わせて〜はどうか"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "entrance",
+          "gloss": "入場用の"
+        },
+        {
+          "surface": "gates",
+          "gloss": "ゲート"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "them",
+          "gloss": "ゲートを"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻を示す"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "fifty",
+          "gloss": "五十"
+        },
+        {
+          "surface": "They",
+          "gloss": "ゲートが"
+        },
+        {
+          "surface": "opened",
+          "gloss": "開いた"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の時間で"
+        },
+        {
+          "surface": "one",
+          "gloss": "一"
+        },
+        {
+          "surface": "point",
+          "gloss": "小数点"
+        },
+        {
+          "surface": "eight",
+          "gloss": "八"
+        },
+        {
+          "surface": "seconds",
+          "gloss": "秒"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "no",
+          "gloss": "全くない"
+        },
+        {
+          "surface": "earlier",
+          "gloss": "より前の"
+        },
+        {
+          "surface": "test",
+          "gloss": "試験"
+        },
+        {
+          "surface": "results",
+          "gloss": "結果"
+        }
+      ]
+    },
+    {
+      "id": "L08-U07.usage.voluntary.example",
+      "en": "After the structural repairs, the athletes attended a voluntary tour.",
+      "ja": "構造部分の修繕後、選手は自由参加の見学会に参加しました。",
+      "analysis": "voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "audio": {
+        "id": "L08-U07-line-5",
+        "rightsRef": "formant",
+        "sha256": "98a10085232b59fd8c402011c94f398907e8c8d2e94cb3c5526332914030ca30",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.usage.voluntary"
+      ],
+      "tokens": [
+        {
+          "surface": "After",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "structural",
+          "senseRef": "L08-U07.scene.structural"
+        },
+        {
+          "surface": "repairs",
+          "gloss": "修繕"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "athletes",
+          "senseRef": "L08-U07.scene.athlete"
+        },
+        {
+          "surface": "attended",
+          "gloss": "参加した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "voluntary",
+          "senseRef": "L08-U07.scene.voluntary"
+        },
+        {
+          "surface": "tour",
+          "gloss": "見学会"
+        }
+      ]
+    },
+    {
+      "id": "L08-U07.usage.pale.example",
+      "en": "The organic berries stained my tongue a pale blue.",
+      "ja": "有機栽培のベリーで舌が薄い青色に染まりました。",
+      "analysis": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "audio": {
+        "id": "L08-U07-line-6",
+        "rightsRef": "formant",
+        "sha256": "59d4120111162dd43e9563f465e672bf083b8aac57595800a53bf1995d560472",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U07.usage.pale"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "organic",
+          "senseRef": "L08-U07.scene.organic"
+        },
+        {
+          "surface": "berries",
+          "gloss": "ベリー類"
+        },
+        {
+          "surface": "stained",
+          "senseRef": "L08-U07.scene.stain"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "tongue",
+          "senseRef": "L08-U07.scene.tongue"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "pale",
+          "senseRef": "L08-U07.scene.pale"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青色"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U07-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "When our driver arrived at eleven, the gate had opened. Did the driver arrive first? 英語で順番を示します。",
+      "answer": "No. The gate opened before the driver arrived.",
+      "reason": "had opened は到着より前です。門が開いた時刻そのものは述べていません。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「障害報告・インシデント説明」の手掛かりを探します。",
+      "answer": "By the time ＋ 主語 ＋ 過去形 …, 主語 ＋ had ＋ 過去分詞 …",
+      "reason": "報告で、問題が起きた後に通常の状態へ戻ることを表します。ここでは戻るものを主語に置きます。何を回復と呼ぶのか、確かめた指標も示します。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading",
+        "L08-U07-goal-listening",
+        "L08-U07-goal-writing",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.scene.voluntary",
+        "L08-U07.scene.athlete",
+        "L08-U07.scene.structural",
+        "L08-U07.scene.pale",
+        "L08-U07.scene.organic",
+        "L08-U07.scene.stain",
+        "L08-U07.scene.tongue",
+        "L08-U07.incidentTime",
+        "L08-U07.usage.voluntary",
+        "L08-U07.usage.pale",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。六時十分に確認したときには、音声配信はもう復旧していました。遅れは一・二秒でした。映像はまだ確認していませんでした。",
+      "answer": "By the time we checked at six ten, the audio feed had recovered. The delay was one point two seconds. We had not checked the video yet.",
+      "reason": "six ten が過去の基準時で、ここで測れた遅れが one point two seconds です。had recovered は音声についての報告です。映像を確認していなかったことから、映像が止まっていたとは言えません。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading",
+        "L08-U07-goal-writing",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07-completion",
+      "stage": "completion",
+      "prompt": "夜勤の担当者が状況を見たときには、すでに列が解消していました。By the time the night team checked, the queue ___ already disappeared. に had と has のどちらが入りますか。",
+      "answer": "had",
+      "reason": "checked が過去の基準です。そこからさらに前の解消を振り返ります。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading",
+        "L08-U07-goal-writing"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "時刻と秒数を別々に復唱し、電話より前の出来事を述べてください。",
+      "answer": "four twenty、two point four seconds。回線の復旧が電話より前です。",
+      "reason": "最初の四は時、二回目の四は小数点の後です。had に続く過去分詞が先の出来事を表します。　音声を確認　By the time I called at four twenty, the line had recovered. The delay was two point four seconds.　四時二十分に私が電話したときには回線は復旧していました。遅れは二・四秒でした。",
+      "objectiveRefs": [
+        "L08-U07-goal-listening",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ],
+      "sentenceRef": "L08-U07.listening.1"
+    },
+    {
+      "id": "L08-U07.usage.voluntary.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。構造部分の修繕後、選手は自由参加の見学会に参加しました。",
+      "answer": "After the structural repairs, the athletes attended a voluntary tour.",
+      "reason": "voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "objectiveRefs": [
+        "L08-U07-goal-writing",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.usage.voluntary",
+        "L08-U07.scene.voluntary",
+        "L08-U07.scene.athlete",
+        "L08-U07.scene.structural"
+      ]
+    },
+    {
+      "id": "L08-U07.usage.pale.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。有機栽培のベリーで舌が薄い青色に染まりました。",
+      "answer": "The organic berries stained my tongue a pale blue.",
+      "reason": "stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "objectiveRefs": [
+        "L08-U07-goal-writing",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.usage.pale",
+        "L08-U07.scene.pale",
+        "L08-U07.scene.organic",
+        "L08-U07.scene.stain",
+        "L08-U07.scene.tongue"
+      ]
+    },
+    {
+      "id": "L08-U07-processing",
+      "stage": "processing",
+      "prompt": "At 13:00 the gallery staff stopped receiving sound from the main stage. A technician saw a normal signal at the stage at 13:06. By the time the technician reached the gallery at 13:12, the sound there had returned. The staff had not tried the upper floor.\n\nAt 13:18 an assistant on the upper floor reported that the speakers there were still silent. The first successful test on that floor was at 13:31. A draft report says, “Sound returned to the entire building at 13:06.” 速報の問題を指摘し、各場所について言える範囲で英文の訂正を出します。",
+      "answer": "The signal at the stage was normal at 13:06. Sound had returned to the gallery by 13:12. The upper floor was still silent at 13:18 and was first confirmed to be working at 13:31.",
+      "reason": "一つの信号の正常さを受け手全体に広げています。上階は十三時十八分に問題が残っていたという反証があります。最初の成功時刻は復旧した瞬間とは限りません。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07-audio-task-1",
+      "stage": "listening",
+      "prompt": "七時五分に測ったものと、その前に回復していたものを分けてください。二人目の問いに正確な時刻で答えられますか。",
+      "answer": "反応時間は三・六秒でした。映像はその前に戻っていましたが、正確な復旧時刻は分かりません。",
+      "reason": "that measurement が初めの数値を取った時点に戻ります。映像と操作を同じ状態にまとめません。　音声を確認　At seven oh five the camera took three point six seconds to respond. // When did the picture come back? // By the time we took that measurement, the picture had already returned. The controls were still slow.　一人目「七時五分、カメラの反応に三・六秒かかりました」。二人目「映像が戻ったのはいつですか」。一人目「その測定をしたときには、もう映像は戻っていました。操作への反応はまだ遅かったです」。",
+      "objectiveRefs": [
+        "L08-U07-goal-listening"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ],
+      "sentenceRef": "L08-U07.listening.2"
+    },
+    {
+      "id": "L08-U07-writing",
+      "stage": "writing",
+      "prompt": "三時に展示映像が止まり、三時七分に現場へ入ったときにはもう再生していました。字幕がないことに三時九分に気づき、三時十二分に字幕付きで再生できると確認しました。現場の引き継ぎ用に、映像と字幕の確認時刻を分けて三文程度の英語にします。",
+      "answer": "The video stopped at three but had started playing again by the time we arrived at 3:07. We noticed the missing captions at 3:09. We confirmed that the captions were visible at 3:12.",
+      "reason": "再生は到着前です。字幕については気づいた時刻と確認した時刻を述べ、消えていた長さまでは決めません。",
+      "objectiveRefs": [
+        "L08-U07-goal-writing"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime"
+      ]
+    },
+    {
+      "id": "L08-U07-speaking",
+      "stage": "speaking",
+      "prompt": "昨日二時二十分に計測した転送時間は一・六秒でした。計測時には送信が再開しており、受信先で保存に成功したと分かったのは十五分後です。英語で伝え、「保存には十五分もかかりましたか」と聞かれたら訂正してください。",
+      "answer": "Sending had resumed by two twenty. The transfer took one point six seconds. At two thirty-five we confirmed that the file had been saved. Those fifteen minutes were the gap between our checks. We don't know how long saving took.",
+      "reason": "時刻の差と動作の所要時間は測り方が違います。保存確認と実際の保存を区別します。",
+      "objectiveRefs": [
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。六時十分に確認したときには、音声配信はもう復旧していました。遅れは一・二秒でした。映像はまだ確認していませんでした。",
+      "answer": "By the time we checked at six ten, the audio feed had recovered. The delay was one point two seconds. We had not checked the video yet.",
+      "reason": "時刻は six ten で六時十分、小数は six point one で六・一です。最初の数の後で、時刻の分を示す数がそのまま続くか、小数点に当たる point が聞こえるかを確かめます。",
+      "objectiveRefs": [
+        "L08-U07-goal-listening",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ],
+      "sentenceRef": "L08-U07.worked"
+    },
+    {
+      "id": "L08-U07-audio-task-2",
+      "stage": "revisit",
+      "prompt": "先に再開していたものは何ですか。六時に起きたのは利用の停止ですか、使えないと知ったことですか。",
+      "answer": "列車は五時半には既に運転を再開していました。六時はエレベーターがまだ使えないと知った時刻です。",
+      "reason": "didn't learn until の直後の時刻は、知るという出来事に対応します。いつから使えなかったかや原因までは分かりません。　音声を確認　We knew at five thirty that the trains had started running again. We didn't learn until six that the lifts were still out of service.　五時半には列車が運転を再開したと分かっていました。エレベーターがまだ使えないと知ったのは六時になってからです。",
+      "objectiveRefs": [
+        "L08-U07-goal-listening",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ],
+      "sentenceRef": "L08-U07.listening.3"
+    },
+    {
+      "id": "L08-U07.usage.voluntary.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。構造上の損傷を話し合うために選手が集まった際、出席は任意でしたか。",
+      "answer": "Was attendance voluntary when the athletes met to discuss structural damage?",
+      "reason": "最初の用例と比べましょう。After the structural repairs, the athletes attended a voluntary tour.　voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "objectiveRefs": [
+        "L08-U07-goal-writing"
+      ],
+      "targets": [
+        "L08-U07.usage.voluntary",
+        "L08-U07.scene.voluntary",
+        "L08-U07.scene.athlete",
+        "L08-U07.scene.structural"
+      ]
+    },
+    {
+      "id": "L08-U07.usage.pale.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。有機栽培の果汁で舌が薄い赤色に染まりましたか。",
+      "answer": "Did the organic juice stain your tongue a pale red?",
+      "reason": "最初の用例と比べましょう。The organic berries stained my tongue a pale blue.　stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "objectiveRefs": [
+        "L08-U07-goal-writing"
+      ],
+      "targets": [
+        "L08-U07.usage.pale",
+        "L08-U07.scene.pale",
+        "L08-U07.scene.organic",
+        "L08-U07.scene.stain",
+        "L08-U07.scene.tongue"
+      ]
+    },
+    {
+      "id": "L08-U07-audio-task-3",
+      "stage": "transfer",
+      "prompt": "英語で到着時の状況と後の試験結果を記録します。ゲートは券売機より後に回復したか聞かれたら根拠を付けて答えます。",
+      "answer": "The ticket machines had recovered by 10:40. At 10:50 the gates opened in 1.8 seconds. We have no earlier test results for the gates, so we can't tell which recovered first or whether the gates failed at all.",
+      "reason": "試験の順序から故障の有無や回復の順を作らないようにします。最後の発言がないと、推測を確定した記録として書きかねません。　音声を確認　By the time the visitors arrived at ten forty, the ticket machines had recovered. // What about the entrance gates? // We tested them at ten fifty. They opened in one point eight seconds. We have no earlier test results.　一人目「十時四十分に来場者が着いたときには券売機は復旧していました」。二人目「入場ゲートのほうは」。一人目「十時五十分に試し、一・八秒で開きました。それより前の試験結果はありません」。",
+      "objectiveRefs": [
+        "L08-U07-goal-listening",
+        "L08-U07-goal-writing",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ],
+      "sentenceRef": "L08-U07.listening.4"
+    },
+    {
+      "id": "L08-U07-transfer",
+      "stage": "transfer",
+      "prompt": "出発案内の記録です。11:10 The last bus left. 11:14 The driver reported that the route map had loaded before departure. 11:19 We confirmed that the next stop was shown correctly. 英語で運転手の報告より前の二つの出来事を順にまとめます。「地図が表示されたら次の停留所も正しかったのですね」と言われたら、分かる時刻と足りない確認を分けて応じます。",
+      "answer": "The map had loaded by the time the bus left at 11:10. The driver reported this at 11:14. We checked the next stop at 11:19. I don't have a record of what the display showed at departure.",
+      "reason": "出発、報告、停留所の確認はそれぞれ別の時点です。地図を読み込んだことだけから、その上の情報の正しさは分かりません。",
+      "objectiveRefs": [
+        "L08-U07-goal-reading",
+        "L08-U07-goal-writing",
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.focus.recover",
+        "L08-U07.incidentTime",
+        "L08-U07.sound.timelineReport"
+      ]
+    },
+    {
+      "id": "L08-U07.usage.voluntary.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。構造の変更についての任意の会議に出た選手は三人だけでした。まだ誰の意見を聞けていませんか。",
+      "answer": "Only three athletes joined the voluntary meeting on structural changes. Whose views are still missing?",
+      "reason": "最初の用例と比べましょう。After the structural repairs, the athletes attended a voluntary tour.　voluntary は参加が本人の意思に委ねられていることを示します。structural は建物なら骨組みなどの構造に関わる部分を指します。",
+      "objectiveRefs": [
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.usage.voluntary",
+        "L08-U07.scene.voluntary",
+        "L08-U07.scene.athlete",
+        "L08-U07.scene.structural"
+      ]
+    },
+    {
+      "id": "L08-U07.usage.pale.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。有機栽培の茶で舌が薄い緑色に染まりました。どの原料が原因か推測せず、観察したことを述べましょう。",
+      "answer": "The organic tea stained my tongue a pale green. Describe the observation without guessing which ingredient caused it.",
+      "reason": "最初の用例と比べましょう。The organic berries stained my tongue a pale blue.　stain の後に、色が付いた対象と結果の色を順に置きます。organic は栽培の仕方を述べ、色が付く仕組みの説明にはなりません。",
+      "objectiveRefs": [
+        "L08-U07-goal-speaking"
+      ],
+      "targets": [
+        "L08-U07.usage.pale",
+        "L08-U07.scene.pale",
+        "L08-U07.scene.organic",
+        "L08-U07.scene.stain",
+        "L08-U07.scene.tongue"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U07.column.1",
+      "title": "by と until で変わる復旧の報告",
+      "category": "時間表現・意味論",
+      "depth": "phenomenon",
+      "summaryQuestion": "The lift was working until six. と The lift was working by six. は、どちらも六時に使えると報告する文か。",
+      "requiredUnitRefs": [
+        "L08-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U07-goal-reading",
+        "L08-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "The lift was working until six. と The lift was working by six. は、どちらも六時に使えると報告する文か。",
+          "answerRefs": [
+            "L08-U07.column.1.p2",
+            "L08-U07.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U07.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U07.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U07.column.1.p1",
+          "type": "connection",
+          "body": "ある人は、エレベーターが朝六時に動くかどうかを確かめたいと思っています。五時半からの様子を見ていた夜勤の二人から、The lift was working until six. と The lift was working by six. というメモが一枚ずつ届きました。working はどちらも動作中という意味です。「六時まで」と「六時までには」を聞き分けても、肝心の時刻にどうだったか答えられるでしょうか。"
+        },
+        {
+          "id": "L08-U07.column.1.p2",
+          "type": "mechanism",
+          "body": "六時を一本の縦線で示します。until を使った人はまず、線に向かって続いていた稼働の帯を描けます。五時半から六時にかけて動き、六時に点検で止めた場合を想像しましょう。by を使った人なら、六時という基準までに稼働状態に入っていたと伝えています。五時四十五分に修理が済み、六時には問題なく動いていた場合が例です。"
+        },
+        {
+          "id": "L08-U07.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの文法解説は、ある時点まで続く場合の until と、ある時点を期限とする場合の by を区別します。本編で過去の基準までに回復したと述べたときは、後者の見方でした。ここで二枚のメモを受け取った人が、直前の時刻をもっと知りたくなります。五時五十分の利用記録を一枚加えて、どちらのメモの書き手を特定できるでしょうか。"
+        },
+        {
+          "id": "L08-U07.column.1.p4",
+          "type": "alternative",
+          "body": "五時五十分に乗れたと分かっても、さきほど想像した二例はどちらも残ります。一方、五時半から五時五十九分まで動かず、その直後に動き始めて六時の試験に通ったとしたら、五時半から六時までずっと動いていたという説明には無理があります。このときは by を使った人の報告が合います。逆に六時に止めた場合は、六時から使おうとする人に until のメモを根拠に利用を勧めるわけにはいきません。"
+        },
+        {
+          "id": "L08-U07.column.1.p5",
+          "type": "limitations",
+          "body": "until は六時に向かう動作の継続を、by は六時までに到達した状態を述べるのに使えます。どちらの記録も、運転が始まった分単位の時刻までは伝えていません。六時の後にどれだけ動くかも別です。利用する人の本当の質問が Can I use it at six ten?（六時十分に使えますか）なら、六時十分の運転予定や次の点検時刻を確認して答えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U07.column.1.c1",
+          "statement": "until はある時点までを表し、その時点までに起きることの期限を示す場合には by が使われる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aUntil",
+              "locator": "Until as a preposition、by による期限との対比",
+              "relation": "六時を基準として同じ時刻の一回の利用記録を足したとき、二つの作例を区別できるか検査した。"
+            }
+          ],
+          "limitations": "具体例での開始時刻や運転の継続時間を指定する資料ではない。",
+          "blockRef": "L08-U07.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aUntil"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U07.column.2",
+      "title": "復旧の差を何分と記すか",
+      "category": "測定・区間データ",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ間隔で二つの機器を点検し、最初に成功した時刻が五分違えば、復旧にも五分の差があるか。",
+      "requiredUnitRefs": [
+        "L08-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U07-goal-reading",
+        "L08-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ間隔で二つの機器を点検し、最初に成功した時刻が五分違えば、復旧にも五分の差があるか。",
+          "answerRefs": [
+            "L08-U07.column.2.p2",
+            "L08-U07.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U07.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U07.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U07.column.2.p1",
+          "type": "connection",
+          "body": "展示用の端末を二台、正午から五分ごとに同時に点検しています。正午には両方が停止、十二時五分には左だけが正常、十二時十分には両方が正常でした。報告書の下書きには The left terminal recovered five minutes earlier.（左の端末が五分早く復旧した）とあります。五分という数字は、何の差として読めば確かでしょうか。"
+        },
+        {
+          "id": "L08-U07.column.2.p2",
+          "type": "mechanism",
+          "body": "各端末は停止から一度だけ回復し、その後は正常だったとします。左が戻ったのは正午より後、十二時五分までです。右は十二時五分より後、十二時十分までです。実際の復旧の時点が一つずつあるとしても、手元の情報はその時点を含む区間です。点検結果だけなら、一本の線の上に二つの幅を持った印を置く方が実際の知識に合います。"
+        },
+        {
+          "id": "L08-U07.column.2.p3",
+          "type": "evidence",
+          "body": "米国国立標準技術研究所などによる統計の手引きには、故障した時刻そのものを記録できる場合と、故障した区間だけが分かる場合を区別する説明があります。このように、何かが起きた時点が二つの観測時刻の間にしか絞れない場合を区間打ち切りと呼びます。今回は出来事を故障から回復へ入れ替え、同じ記録の考え方を使っています。"
+        },
+        {
+          "id": "L08-U07.column.2.p4",
+          "type": "alternative",
+          "body": "左が十二時四分、右が十二時六分に戻ったとすると、差は二分です。左が十二時一分、右が十二時九分なら八分です。どちらも点検の結果は変わりません。「同じ五分間隔だから誤差も同じだけで、引き算で消える」という考え方は、各端末が次の点検まで待った時間も等しいと暗に仮定しています。時刻の目盛りをそろえるだけでは、その仮定は満たせません。"
+        },
+        {
+          "id": "L08-U07.column.2.p5",
+          "type": "limitations",
+          "body": "最初に点検で成功した時刻には、確かに五分の差があります。今回の仮定では左が先に復旧したところまでは言えますが、五分早いとまでは言えません。もし左がいったん回復してまた停止したなら、「最後に復旧した方」の判断さえ変わる可能性があります。復旧の順番を伝えるときは、最初の成功か、最後の停止からの回復かも言葉にしてみましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U07.column.2.c1",
+          "statement": "故障の調査では、発生時刻を正確に記録したデータと、発生を含む区間を記録したデータが区別される。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aInterval",
+              "locator": "§8.1.3.1 Readout or Interval Data、Multicensored Data",
+              "relation": "回復を観測する作例に置き換え、同じ点検結果に二分差と八分差の両方が合うことを示した。"
+            }
+          ],
+          "limitations": "復旧は自作例の設定で、区間内の時刻の分布や再停止の有無は資料から決まらない。",
+          "blockRef": "L08-U07.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aInterval"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

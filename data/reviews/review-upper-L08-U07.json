@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L08-U07",
+  "schemaVersion": 1,
+  "entityId": "L08-U07",
+  "contentHash": "c0469358f80ae294b27e88d6ee4df176981e6b866b2ec4387d46f81cefa9e45a",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRecover",
+      "locator": "Cambridge Dictionary の recover の米発音と正常な状態への回復の定義",
+      "check": "機器や回線と、売上などが通常の状態に戻る用法を確認した。正確な回復時刻を単語だけで決めていない。"
+    },
+    {
+      "sourceRef": "aClock",
+      "locator": "Time、9時05・10・15・25分の行",
+      "check": "時、分の順に続ける形と一桁の分を oh で示す読みを確認。"
+    },
+    {
+      "sourceRef": "aDecimal",
+      "locator": "Punctuation の full stop と decimal point の対照行",
+      "check": "2.2 の点を point と読んで数を続ける実例に沿う。時と分からの区別を促す。"
+    },
+    {
+      "sourceRef": "aUntil",
+      "locator": "Until as a preposition の意味と by の対比",
+      "check": "ある時点までの継続と期限の違いを確認。until の句で終了後の状態を保証しない。"
+    },
+    {
+      "sourceRef": "aPastPerfect",
+      "locator": "Past perfect の導入と Peter M. の By the time の補足（111行）",
+      "check": "過去の時点とそれ以前の完了を had と過去分詞で伝える説明に一致。"
+    },
+    {
+      "sourceRef": "aInterval",
+      "locator": "NIST §8.1.3.1 Censoring、Readout or Interval Data と Multicensored Data",
+      "check": "故障時刻の点と区間を分ける記述を再現。回復の例は故障の区間データを授業用に応用したもの。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "recover 1631位、voluntary 2756位・athlete 2759位・structural 2763位など登録8語と配当を照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "運休中としか分からないエレベーターを故障と決めていた。",
+      "resolution": "out of service を利用停止として、知った時刻と停止時刻、原因を分離した応答を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "基準より前の出来事、測定時刻、計測した反応の長さを区別。by the time と過去完了の対応、館内の場所による報告の差を確認した。",
+  "translation": "took の時間がかかる用法と測定する表現を区別。ゲートの試験結果がない時点に故障を推定しない。",
+  "scope": "舞台・展示室・上階の報告時刻と局所性を整理し、バスの地図の読み込みと停留所表示の点検の違いを取材で補える。",
+  "audio": "seven oh five と three point six seconds を含む二話者の台本、単位・語注・話者の対応とIPAを確認。録音の試聴はしていない。",
+  "assessment": "字幕の消失と実際に気づいた時刻、転送と保存確認の間の時間の違いを考え、章試験の復旧範囲や因果を問う別場面と区別した。"
+}

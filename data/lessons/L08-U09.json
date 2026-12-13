@@ -1,0 +1,1630 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucSpec",
+    "ucMay",
+    "ucCaps",
+    "ucContrast",
+    "aDeductions",
+    "ngsl"
+  ],
+  "introduction": "部品を受け取る前に、設計担当と検査項目を決めます。仕様には、欠けていれば作り直すものも、理由があれば見送れるものも書かれています。会議で強く言われたことが、文書でも必須かどうか確かめてください。",
+  "summary": "仕様を読み、ある項目を一つだけ満たさない製品を想像します。適用される条件、違反になるか、なお調べるべき理由を別々に説明できますか。会議の中で要望が増えたら、合意済みの版と新しい案を書き分けましょう。",
+  "words": [
+    {
+      "id": "L08-U09.focus.specification",
+      "lemma": "specification",
+      "pos": "名詞",
+      "forms": [
+        "specification",
+        "specifications"
+      ],
+      "ipa": "/ˌspɛsəfɪˈkeɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L08-U09-term-specification",
+        "rightsRef": "formant",
+        "sha256": "6eccffee60309396ea45a12d9c90d6f8563cedfb815617d9dd404b4f8b051814",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "仕様、仕様書",
+      "register": "設計で何を満たすか定める仕様や、その記述を指します。寸法や性能などの仕様をまとめて複数形で言うこともあります。meet the specifications で仕様を満たすことです。",
+      "selection": "本章の重点語。課題の文脈で選んだ補充語です。",
+      "pattern": "Does the specification say the lid should lock? // It says the lid must lock during transport. At other times it should stay open.　一人目「仕様書には、ふたがロックされるのが望ましいと書いてありますか」。二人目「輸送中はふたが必ずロックされることになっています。ほかのときは開いたままが望ましいです」。",
+      "exampleRef": "L08-U09.worked"
+    },
+    {
+      "id": "L08-U09.scene.hypothesis",
+      "lemma": "hypothesis",
+      "pos": "名詞",
+      "forms": [
+        "hypothesis",
+        "hypotheses"
+      ],
+      "ipa": "/haɪˈpɑθəsɪs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U09-term-hypothesis",
+        "rightsRef": "formant",
+        "sha256": "7fe7c9d30856da371885d9f4aed880169731e29412c9a487e865d6817d6e4dab",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "仮説",
+      "register": "theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "selection": "NGSL 1.2 見出し順位 2775。語義別の順位ではありません。",
+      "pattern": "Does this hypothesis have a theoretical basis or just support from previous tests?　この仮説には理論的な根拠がありますか、それとも以前の試験による裏付けだけですか。",
+      "exampleRef": "L08-U09.usage.hypothesis.example"
+    },
+    {
+      "id": "L08-U09.scene.theoretical",
+      "lemma": "theoretical",
+      "pos": "形容詞",
+      "forms": [
+        "theoretical"
+      ],
+      "ipa": "/ˌθiəˈrɛtɪkəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L08-U09-term-theoretical",
+        "rightsRef": "formant",
+        "sha256": "da2da5a2ef4a59ee579d0a09acbe76219f1b70cfe38372784ca3f510166d750d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "理論上の",
+      "register": "theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "selection": "NGSL 1.2 見出し順位 2777。語義別の順位ではありません。",
+      "pattern": "Does this hypothesis have a theoretical basis or just support from previous tests?　この仮説には理論的な根拠がありますか、それとも以前の試験による裏付けだけですか。",
+      "exampleRef": "L08-U09.usage.hypothesis.example"
+    },
+    {
+      "id": "L08-U09.scene.darkness",
+      "lemma": "darkness",
+      "pos": "名詞",
+      "forms": [
+        "darkness"
+      ],
+      "ipa": "/ˈdɑrknəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U09-term-darkness",
+        "rightsRef": "formant",
+        "sha256": "91bef99884b8ac4a5177ea67ec2db629e3d2231eb471cd17f04ebf9883c3b63a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "暗闇",
+      "register": "keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "selection": "NGSL 1.2 見出し順位 2780。語義別の順位ではありません。",
+      "pattern": "Will a single curtain provide complete darkness?　カーテン一枚で完全な暗闇にできますか。",
+      "exampleRef": "L08-U09.usage.darkness.example"
+    },
+    {
+      "id": "L08-U09.scene.curtain",
+      "lemma": "curtain",
+      "pos": "名詞",
+      "forms": [
+        "curtain",
+        "curtains"
+      ],
+      "ipa": "/ˈkɝtən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U09-term-curtain",
+        "rightsRef": "formant",
+        "sha256": "284da385235a9aa65c32eb10a818f180a29e3d66faaca9b05c2578bbc072cd8d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "カーテン",
+      "register": "keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "selection": "NGSL 1.2 見出し順位 2778。語義別の順位ではありません。",
+      "pattern": "Will a single curtain provide complete darkness?　カーテン一枚で完全な暗闇にできますか。",
+      "exampleRef": "L08-U09.usage.darkness.example"
+    },
+    {
+      "id": "L08-U09.scene.royal",
+      "lemma": "royal",
+      "pos": "形容詞",
+      "forms": [
+        "royal"
+      ],
+      "ipa": "/ˈrɔɪəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U09-term-royal",
+        "rightsRef": "formant",
+        "sha256": "319755964497b1b8f89a1936c2c6a93c7372940ad87df5fad6297abccf7b90f9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "王室の",
+      "register": "royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "selection": "NGSL 1.2 見出し順位 2776。語義別の順位ではありません。",
+      "pattern": "Did the mayor need royal permission to hold the tournament?　市長が大会を開くには王室の許可が必要だったのですか。",
+      "exampleRef": "L08-U09.usage.royal.example"
+    },
+    {
+      "id": "L08-U09.scene.mayor",
+      "lemma": "mayor",
+      "pos": "名詞",
+      "forms": [
+        "mayor"
+      ],
+      "ipa": "/ˈmeɪɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U09-term-mayor",
+        "rightsRef": "formant",
+        "sha256": "5d9ccdbbdd5b0c3e21002bfcb907584f8c35b0f202edc70b709cef5e2c077ea2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "市長",
+      "register": "royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "selection": "NGSL 1.2 見出し順位 2779。語義別の順位ではありません。",
+      "pattern": "Did the mayor need royal permission to hold the tournament?　市長が大会を開くには王室の許可が必要だったのですか。",
+      "exampleRef": "L08-U09.usage.royal.example"
+    },
+    {
+      "id": "L08-U09.scene.tournament",
+      "lemma": "tournament",
+      "pos": "名詞",
+      "forms": [
+        "tournament"
+      ],
+      "ipa": "/ˈtɝnəmənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U09-term-tournament",
+        "rightsRef": "formant",
+        "sha256": "6a4feb6377319383288d7e82821123f543a38a9ecc215af7f93bf4c00a77681f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大会",
+      "register": "royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "selection": "NGSL 1.2 見出し順位 2782。語義別の順位ではありません。",
+      "pattern": "Did the mayor need royal permission to hold the tournament?　市長が大会を開くには王室の許可が必要だったのですか。",
+      "exampleRef": "L08-U09.usage.royal.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U09.norm",
+      "form": "担当者や製品 ＋ must ／ should ＋ 動詞の原形",
+      "meaning": "この章の架空の仕様書では、小文字の must は必須、must not は禁止、should は推奨と定めます。推奨と違う方法を取るなら理由と影響を検討します。別の文書では、それぞれの用語の定義を最初に確認します。",
+      "conditions": "誰が何をするかを助動詞の前後で区切り、対象になる条件を一つずつ対応させます。特に例外が続くときは、例外の場合にも残したい義務を独立した文に書き直します。",
+      "contrast": "A light must flash during the test. では試験中の点滅は必須です。A light should flash during the test. ならこの仕様では推奨にとどまります。試験以外の時間についてはどちらも決めていません。",
+      "exampleRef": "L08-U09.worked"
+    },
+    {
+      "id": "L08-U09.usage.hypothesis",
+      "lexicalRefs": [
+        "L08-U09.scene.hypothesis",
+        "L08-U09.scene.theoretical"
+      ],
+      "form": "The report gives a theoretical basis for the hypothesis.",
+      "meaning": "報告書は仮説の理論的な根拠を示しています。",
+      "conditions": "theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "contrast": "Does this hypothesis have a theoretical basis or just support from previous tests?　この仮説には理論的な根拠がありますか、それとも以前の試験による裏付けだけですか。",
+      "exampleRef": "L08-U09.usage.hypothesis.example"
+    },
+    {
+      "id": "L08-U09.usage.darkness",
+      "lexicalRefs": [
+        "L08-U09.scene.darkness",
+        "L08-U09.scene.curtain"
+      ],
+      "form": "The curtains must keep the room in total darkness.",
+      "meaning": "そのカーテンで部屋を完全な暗闇に保つ必要があります。",
+      "conditions": "keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "contrast": "Will a single curtain provide complete darkness?　カーテン一枚で完全な暗闇にできますか。",
+      "exampleRef": "L08-U09.usage.darkness.example"
+    },
+    {
+      "id": "L08-U09.usage.royal",
+      "lexicalRefs": [
+        "L08-U09.scene.royal",
+        "L08-U09.scene.mayor",
+        "L08-U09.scene.tournament"
+      ],
+      "form": "The mayor invited a member of the royal family to the tournament.",
+      "meaning": "市長は王室の一員を大会に招きました。",
+      "conditions": "royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "contrast": "Did the mayor need royal permission to hold the tournament?　市長が大会を開くには王室の許可が必要だったのですか。",
+      "exampleRef": "L08-U09.usage.royal.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U09.sound.norm",
+      "rule": "助動詞だけを訂正するときは、その母音に強勢を置く練習をします。must の /ʌ/ と should の /ʊ/ を聞き分けられる長さで読み、同じ動作の語を繰り返すときは少し控えめにします。",
+      "contrast": "条件を訂正するなら、たとえば during the test の test が目立つこともあります。助動詞が弱く聞こえた場合も、推奨だと決めず、語と適用条件をセットで聞き返します。",
+      "exampleRef": "L08-U09.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U09.worked",
+      "en": "Does the specification say the lid should lock? // It says the lid must lock during transport. At other times it should stay open.",
+      "ja": "一人目「仕様書には、ふたがロックされるのが望ましいと書いてありますか」。二人目「輸送中はふたが必ずロックされることになっています。ほかのときは開いたままが望ましいです」。",
+      "analysis": "二人目の最初の文で must を際立たせて読み、should から強さを訂正します。続く文では時を変えて別の動作を推奨しています。",
+      "audio": {
+        "id": "L08-U09-line-0",
+        "rightsRef": "formant",
+        "sha256": "b9737d512305c073304cc002fc9ac6ad0a80a603a2e17648da32c45e05eee733",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.norm"
+      ],
+      "tokens": [
+        {
+          "surface": "Does",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "specification",
+          "senseRef": "L08-U09.focus.specification"
+        },
+        {
+          "surface": "say",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "lid",
+          "gloss": "ふた"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜が望ましい"
+        },
+        {
+          "surface": "lock",
+          "gloss": "ロックされる"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "lid",
+          "gloss": "ふた"
+        },
+        {
+          "surface": "must",
+          "gloss": "必ず〜する"
+        },
+        {
+          "surface": "lock",
+          "gloss": "ロックされる"
+        },
+        {
+          "surface": "during",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "transport",
+          "gloss": "輸送"
+        },
+        {
+          "surface": "At",
+          "gloss": "〜のとき、〜で、look at で〜を見る"
+        },
+        {
+          "surface": "other",
+          "gloss": "ほかの"
+        },
+        {
+          "surface": "times",
+          "gloss": "時"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜が望ましい"
+        },
+        {
+          "surface": "stay",
+          "gloss": "〜を保つ"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた状態で"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.listening.1",
+      "en": "Should the wheels be removable? // They must be removable. We have to pack them separately.",
+      "ja": "一人目「車輪は取り外せる仕様が望ましいのですか」。二人目「取り外せる仕様でなければなりません。別々に梱包する必要があります」。",
+      "analysis": "二人目は must を使って指定の強さを訂正しています。試すときは removable より助動詞に強勢を置きます。",
+      "audio": {
+        "id": "L08-U09-line-1",
+        "rightsRef": "formant",
+        "sha256": "beac97ba211dd71daba1857ef94795a571b24b2ef5c5cbc60fcad0de5d172329",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.norm"
+      ],
+      "tokens": [
+        {
+          "surface": "Should",
+          "gloss": "〜が望ましい"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "wheels",
+          "gloss": "車輪"
+        },
+        {
+          "surface": "be",
+          "gloss": "状態を表す"
+        },
+        {
+          "surface": "removable",
+          "gloss": "取り外せる"
+        },
+        {
+          "surface": "They",
+          "gloss": "それらは"
+        },
+        {
+          "surface": "must",
+          "gloss": "必ず〜する"
+        },
+        {
+          "surface": "be",
+          "gloss": "状態を表す"
+        },
+        {
+          "surface": "removable",
+          "gloss": "取り外せる"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている、have to で〜する必要がある"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を示す"
+        },
+        {
+          "surface": "pack",
+          "gloss": "梱包する"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "separately",
+          "gloss": "別々に"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.listening.2",
+      "en": "We recommend a cover for each table. // The latest specification says outdoor tables must have covers. // I was looking at the old one. What about the tables inside? // For those it's still a recommendation.",
+      "ja": "一人目「各テーブルにカバーを推奨します」。二人目「最新の仕様書では屋外テーブルにはカバーが必須です」。一人目「古い版を見ていました。中のテーブルはどうですか」。二人目「そちらは今も推奨です」。",
+      "analysis": "latest と old は版の違いを示します。最後の those は直前に話題にした屋内のテーブルを受けます。",
+      "audio": {
+        "id": "L08-U09-line-2",
+        "rightsRef": "formant",
+        "sha256": "008ebba90300e94ab0e35fbd3c2fa976ebdaf879dc7f0f59557a51dd69a01bc5",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.norm"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "recommend",
+          "gloss": "推奨する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "cover",
+          "gloss": "カバー"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に対して"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "latest",
+          "gloss": "最新の"
+        },
+        {
+          "surface": "specification",
+          "gloss": "仕様、仕様書"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "outdoor",
+          "gloss": "屋外の"
+        },
+        {
+          "surface": "tables",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "must",
+          "gloss": "必ず〜する"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている、have to で〜する必要がある"
+        },
+        {
+          "surface": "covers",
+          "gloss": "カバー"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜していた"
+        },
+        {
+          "surface": "looking",
+          "gloss": "見ている"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜のとき、〜で、look at で〜を見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        },
+        {
+          "surface": "one",
+          "gloss": "もの、ここでは版"
+        },
+        {
+          "surface": "What",
+          "gloss": "何、what about で〜はどうか"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "tables",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "inside",
+          "gloss": "屋内の"
+        },
+        {
+          "surface": "For",
+          "gloss": "〜に対して"
+        },
+        {
+          "surface": "those",
+          "gloss": "それら"
+        },
+        {
+          "surface": "it's",
+          "gloss": "it is の短縮形"
+        },
+        {
+          "surface": "still",
+          "gloss": "依然として"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "recommendation",
+          "gloss": "推奨"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.listening.3",
+      "en": "The screen should go dark after a minute. // Even during a call? // No. During a call it must stay on. // Then I'll test it with a two-minute call.",
+      "ja": "一人目「画面は一分後に暗くなるのが望ましいです」。二人目「通話中でもですか」。一人目「いいえ。通話中は必ずついたままです」。二人目「では二分間の通話で試します」。",
+      "analysis": "Even からの問いが、最初の推奨の範囲を明らかにしました。二分は試験用に選んだ時間です。",
+      "audio": {
+        "id": "L08-U09-line-3",
+        "rightsRef": "formant",
+        "sha256": "ad627fca4678bf299145b96f466f269b64b67c3b48a139cc7fc1f6353ec21f97",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.norm"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜が望ましい"
+        },
+        {
+          "surface": "go",
+          "gloss": "〜になる"
+        },
+        {
+          "surface": "dark",
+          "gloss": "暗い"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後に"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "minute",
+          "gloss": "分"
+        },
+        {
+          "surface": "Even",
+          "gloss": "〜でも"
+        },
+        {
+          "surface": "during",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "call",
+          "gloss": "通話"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "During",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "call",
+          "gloss": "通話"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "must",
+          "gloss": "必ず〜する"
+        },
+        {
+          "surface": "stay",
+          "gloss": "〜を保つ"
+        },
+        {
+          "surface": "on",
+          "gloss": "ついた状態で"
+        },
+        {
+          "surface": "Then",
+          "gloss": "それなら"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形"
+        },
+        {
+          "surface": "test",
+          "gloss": "試験する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜を使って"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "two-minute",
+          "gloss": "二分間の"
+        },
+        {
+          "surface": "call",
+          "gloss": "通話"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.listening.4",
+      "en": "The specification says the scale must show the weight in grams. // Could we show ounces instead for visitors from abroad? // We should offer both units at the airport, but we must never hide the grams.",
+      "ja": "一人目「仕様書では、はかりはグラムで重さを示さなければなりません」。二人目「外国からの来訪者には代わりにオンス表示にできますか」。一人目「空港では両方の単位を使えるようにするのが望ましいですが、グラム表示は決して隠してはいけません」。",
+      "analysis": "instead は置き換えの案です。両方を示す推奨なら、グラムを隠さない義務を満たしながら実施できます。",
+      "audio": {
+        "id": "L08-U09-line-4",
+        "rightsRef": "formant",
+        "sha256": "0d904be259f8f1026a671a0e0ded214450103be48f8017a0dc43a17db8912f26",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.norm"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "specification",
+          "gloss": "仕様、仕様書"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "scale",
+          "gloss": "はかり"
+        },
+        {
+          "surface": "must",
+          "gloss": "必ず〜する"
+        },
+        {
+          "surface": "show",
+          "gloss": "示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "weight",
+          "gloss": "重さ"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の単位で"
+        },
+        {
+          "surface": "grams",
+          "gloss": "グラム"
+        },
+        {
+          "surface": "Could",
+          "gloss": "〜できますか"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "show",
+          "gloss": "示す"
+        },
+        {
+          "surface": "ounces",
+          "gloss": "オンス"
+        },
+        {
+          "surface": "instead",
+          "gloss": "代わりに"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に対して"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "abroad",
+          "gloss": "外国"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜が望ましい"
+        },
+        {
+          "surface": "offer",
+          "gloss": "使えるようにする"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "units",
+          "gloss": "単位"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜のとき、〜で、look at で〜を見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "airport",
+          "gloss": "空港"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "must",
+          "gloss": "必ず〜する"
+        },
+        {
+          "surface": "never",
+          "gloss": "決して〜ない"
+        },
+        {
+          "surface": "hide",
+          "gloss": "隠す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "grams",
+          "gloss": "グラム"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.usage.hypothesis.example",
+      "en": "The report gives a theoretical basis for the hypothesis.",
+      "ja": "報告書は仮説の理論的な根拠を示しています。",
+      "analysis": "theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "audio": {
+        "id": "L08-U09-line-5",
+        "rightsRef": "formant",
+        "sha256": "a1f5de580fe02c7b6e7a7cb246e3d84e497b79c4dfca22a3d1087abad250e559",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.usage.hypothesis"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "report",
+          "gloss": "報告書"
+        },
+        {
+          "surface": "gives",
+          "gloss": "示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "theoretical",
+          "senseRef": "L08-U09.scene.theoretical"
+        },
+        {
+          "surface": "basis",
+          "gloss": "根拠"
+        },
+        {
+          "surface": "for",
+          "gloss": "根拠を示す相手"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "hypothesis",
+          "senseRef": "L08-U09.scene.hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.usage.darkness.example",
+      "en": "The curtains must keep the room in total darkness.",
+      "ja": "そのカーテンで部屋を完全な暗闇に保つ必要があります。",
+      "analysis": "keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "audio": {
+        "id": "L08-U09-line-6",
+        "rightsRef": "formant",
+        "sha256": "c6fff0c416e433666ac8ff0f5b751d3be879e585c9f73929c388a4acf9819f75",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.usage.darkness"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "curtains",
+          "senseRef": "L08-U09.scene.curtain"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "keep",
+          "gloss": "保つ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の状態に"
+        },
+        {
+          "surface": "total",
+          "gloss": "完全な"
+        },
+        {
+          "surface": "darkness",
+          "senseRef": "L08-U09.scene.darkness"
+        }
+      ]
+    },
+    {
+      "id": "L08-U09.usage.royal.example",
+      "en": "The mayor invited a member of the royal family to the tournament.",
+      "ja": "市長は王室の一員を大会に招きました。",
+      "analysis": "royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "audio": {
+        "id": "L08-U09-line-7",
+        "rightsRef": "formant",
+        "sha256": "384e0cde59f4a4ec0f6cb99711bd0787fb0619118b0905eb7e2012c75cf7d727",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U09.usage.royal"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mayor",
+          "senseRef": "L08-U09.scene.mayor"
+        },
+        {
+          "surface": "invited",
+          "gloss": "招いた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "member",
+          "gloss": "一員"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "royal",
+          "senseRef": "L08-U09.scene.royal"
+        },
+        {
+          "surface": "family",
+          "gloss": "一族"
+        },
+        {
+          "surface": "to",
+          "gloss": "招く先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "tournament",
+          "senseRef": "L08-U09.scene.tournament"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The handle must not move when the box is closed. 箱を開けたときには取っ手が動く仕様ですか。",
+      "answer": "開けたときの動きは不明です。",
+      "reason": "must not は動かないことを求めます。when の条件は箱が閉じている間です。条件が成り立たなければ逆の動作を求めるとは言えません。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「仕様書・設計文書・論理構成」の手掛かりを探します。",
+      "answer": "担当者や製品 ＋ must ／ should ＋ 動詞の原形",
+      "reason": "設計で何を満たすか定める仕様や、その記述を指します。寸法や性能などの仕様をまとめて複数形で言うこともあります。meet the specifications で仕様を満たすことです。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading",
+        "L08-U09-goal-listening",
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.scene.hypothesis",
+        "L08-U09.scene.theoretical",
+        "L08-U09.scene.darkness",
+        "L08-U09.scene.curtain",
+        "L08-U09.scene.royal",
+        "L08-U09.scene.mayor",
+        "L08-U09.scene.tournament",
+        "L08-U09.norm",
+        "L08-U09.usage.hypothesis",
+        "L08-U09.usage.darkness",
+        "L08-U09.usage.royal",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「仕様書には、ふたがロックされるのが望ましいと書いてありますか」。二人目「輸送中はふたが必ずロックされることになっています。ほかのときは開いたままが望ましいです」。",
+      "answer": "Does the specification say the lid should lock? // It says the lid must lock during transport. At other times it should stay open.",
+      "reason": "二人目の最初の文で must を際立たせて読み、should から強さを訂正します。続く文では時を変えて別の動作を推奨しています。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading",
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-completion",
+      "stage": "completion",
+      "prompt": "大きさは選べますが、色は白と決まっています。All panels ___ be white. に should と must のどちらを入れますか。",
+      "answer": "must",
+      "reason": "色に関する必須条件です。大きさの選択が自由でも色には影響しません。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading",
+        "L08-U09-goal-writing"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "同じ仕様についての二文を、助動詞の違いが聞こえるよう英語で言い直し、理由を答えます。",
+      "answer": "Should the wheels be removable? They must be removable. 車輪を別に梱包するためです。",
+      "reason": "二人目は must を使って指定の強さを訂正しています。試すときは removable より助動詞に強勢を置きます。　音声を確認　Should the wheels be removable? // They must be removable. We have to pack them separately.　一人目「車輪は取り外せる仕様が望ましいのですか」。二人目「取り外せる仕様でなければなりません。別々に梱包する必要があります」。",
+      "objectiveRefs": [
+        "L08-U09-goal-listening",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ],
+      "sentenceRef": "L08-U09.listening.1"
+    },
+    {
+      "id": "L08-U09.usage.hypothesis.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。報告書は仮説の理論的な根拠を示しています。",
+      "answer": "The report gives a theoretical basis for the hypothesis.",
+      "reason": "theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.usage.hypothesis",
+        "L08-U09.scene.hypothesis",
+        "L08-U09.scene.theoretical"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.darkness.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。そのカーテンで部屋を完全な暗闇に保つ必要があります。",
+      "answer": "The curtains must keep the room in total darkness.",
+      "reason": "keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.usage.darkness",
+        "L08-U09.scene.darkness",
+        "L08-U09.scene.curtain"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.royal.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。市長は王室の一員を大会に招きました。",
+      "answer": "The mayor invited a member of the royal family to the tournament.",
+      "reason": "royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.usage.royal",
+        "L08-U09.scene.royal",
+        "L08-U09.scene.mayor",
+        "L08-U09.scene.tournament"
+      ]
+    },
+    {
+      "id": "L08-U09-processing",
+      "stage": "processing",
+      "prompt": "The approved specification says that a lift must stop at every public floor on request. In the east wing it should announce the floor number in two languages. During quiet hours, spoken announcements must be turned off throughout the building.\n\nA supplier writes, “We can keep the lift silent at night by running it only between the ground floor and the top floor. The middle floor in the east wing is open to the public all night.” 夜も静かにする時間に含まれます。中間階から呼んでも止まらない案を認めますか。夜の放送と停止について、根拠となる規定を別々に示し、納入業者に英語で修正を求めてください。",
+      "answer": "夜の静かな時間は全館で音声放送を停止する義務があります。東棟の二言語放送の推奨を理由に放送は続けられません。中間階も一般に開放しているので呼び出し時の停止は必須です。Please turn off the announcements at night and keep all public floors in service.",
+      "reason": "放送の停止と、階に止まらないことは別です。静かな時間の指定は、一般に開放した階を停止の対象から外していません。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-audio-task-1",
+      "stage": "listening",
+      "prompt": "二人の報告の違いは何から生じましたか。最新の版で、屋外と屋内で扱いを分けてください。",
+      "answer": "一人目は旧版を見ていました。最新版では屋外が必須、屋内が推奨です。",
+      "reason": "latest と old は版の違いを示します。最後の those は直前に話題にした屋内のテーブルを受けます。　音声を確認　We recommend a cover for each table. // The latest specification says outdoor tables must have covers. // I was looking at the old one. What about the tables inside? // For those it's still a recommendation.　一人目「各テーブルにカバーを推奨します」。二人目「最新の仕様書では屋外テーブルにはカバーが必須です」。一人目「古い版を見ていました。中のテーブルはどうですか」。二人目「そちらは今も推奨です」。",
+      "objectiveRefs": [
+        "L08-U09-goal-listening"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ],
+      "sentenceRef": "L08-U09.listening.2"
+    },
+    {
+      "id": "L08-U09-writing",
+      "stage": "writing",
+      "prompt": "折り畳み式の舞台の図面に付ける英語の注意書きです。使用中は舞台を動かすことを禁止します。移動時は二人で押すことを推奨します。「一度でも舞台を使った日は終日移動禁止」と誤読されないよう、条件を明記し、禁止の終わる時点を口頭で補足する文も書きます。",
+      "answer": "The stage must not be moved while it is in use. If the stage needs to be moved, two people should push it together. This restriction on moving the stage ends when the performance and all other use of the stage have finished.",
+      "reason": "禁止の期間は使用中です。使い終わった後に移すことを義務にせず、移すならどうするかの推奨として残します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-speaking",
+      "stage": "speaking",
+      "prompt": "案内機の仕様では、最初の画面で言語の選択が必須、選んだ言語を次の利用まで記憶するのは推奨です。英語で二点を説明してください。「共用の機械では前の人の言語が出ると困る」と聞いたら、推奨から外れる理由を説明し、どの動作は維持するか答えます。",
+      "answer": "Users must choose a language on the first screen. The machine should remember their choice for the next visit. On a shared machine that could confuse the next person. I'd clear the choice after each visit and keep the language selection screen.",
+      "reason": "推奨は外れる理由を検討できます。次の人に誤った初期表示をしない代わりに、毎回選び直す点も説明できます。",
+      "objectiveRefs": [
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「仕様書には、ふたがロックされるのが望ましいと書いてありますか」。二人目「輸送中はふたが必ずロックされることになっています。ほかのときは開いたままが望ましいです」。",
+      "answer": "Does the specification say the lid should lock? // It says the lid must lock during transport. At other times it should stay open.",
+      "reason": "助動詞だけを訂正するときは、その母音に強勢を置く練習をします。must の /ʌ/ と should の /ʊ/ を聞き分けられる長さで読み、同じ動作の語を繰り返すときは少し控えめにします。",
+      "objectiveRefs": [
+        "L08-U09-goal-listening",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ],
+      "sentenceRef": "L08-U09.worked"
+    },
+    {
+      "id": "L08-U09-audio-task-2",
+      "stage": "revisit",
+      "prompt": "二人目の試験で確かめようとしているのは、どの条件の何ですか。推奨を直接試すにはどうしますか。",
+      "answer": "通話中は一分を越しても画面が消えないことを確かめます。通話していない状態でも一分待ち、暗くなるかを別に確認します。",
+      "reason": "Even からの問いが、最初の推奨の範囲を明らかにしました。二分は試験用に選んだ時間です。　音声を確認　The screen should go dark after a minute. // Even during a call? // No. During a call it must stay on. // Then I'll test it with a two-minute call.　一人目「画面は一分後に暗くなるのが望ましいです」。二人目「通話中でもですか」。一人目「いいえ。通話中は必ずついたままです」。二人目「では二分間の通話で試します」。",
+      "objectiveRefs": [
+        "L08-U09-goal-listening",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ],
+      "sentenceRef": "L08-U09.listening.3"
+    },
+    {
+      "id": "L08-U09.usage.hypothesis.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この仮説には理論的な根拠がありますか、それとも以前の試験による裏付けだけですか。",
+      "answer": "Does this hypothesis have a theoretical basis or just support from previous tests?",
+      "reason": "最初の用例と比べましょう。The report gives a theoretical basis for the hypothesis.　theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing"
+      ],
+      "targets": [
+        "L08-U09.usage.hypothesis",
+        "L08-U09.scene.hypothesis",
+        "L08-U09.scene.theoretical"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.darkness.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。カーテン一枚で完全な暗闇にできますか。",
+      "answer": "Will a single curtain provide complete darkness?",
+      "reason": "最初の用例と比べましょう。The curtains must keep the room in total darkness.　keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing"
+      ],
+      "targets": [
+        "L08-U09.usage.darkness",
+        "L08-U09.scene.darkness",
+        "L08-U09.scene.curtain"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.royal.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。市長が大会を開くには王室の許可が必要だったのですか。",
+      "answer": "Did the mayor need royal permission to hold the tournament?",
+      "reason": "最初の用例と比べましょう。The mayor invited a member of the royal family to the tournament.　royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "objectiveRefs": [
+        "L08-U09-goal-writing"
+      ],
+      "targets": [
+        "L08-U09.usage.royal",
+        "L08-U09.scene.royal",
+        "L08-U09.scene.mayor",
+        "L08-U09.scene.tournament"
+      ]
+    },
+    {
+      "id": "L08-U09-audio-task-3",
+      "stage": "transfer",
+      "prompt": "空港での試験メモを英語で書き、二人目の案をそのまま実施できるか、代案を添えて口頭で返します。",
+      "answer": "Check that the scale always shows grams. We can't replace grams with ounces. We should show ounces alongside grams at the airport.",
+      "reason": "instead は置き換えの案です。両方を示す推奨なら、グラムを隠さない義務を満たしながら実施できます。　音声を確認　The specification says the scale must show the weight in grams. // Could we show ounces instead for visitors from abroad? // We should offer both units at the airport, but we must never hide the grams.　一人目「仕様書では、はかりはグラムで重さを示さなければなりません」。二人目「外国からの来訪者には代わりにオンス表示にできますか」。一人目「空港では両方の単位を使えるようにするのが望ましいですが、グラム表示は決して隠してはいけません」。",
+      "objectiveRefs": [
+        "L08-U09-goal-listening",
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ],
+      "sentenceRef": "L08-U09.listening.4"
+    },
+    {
+      "id": "L08-U09-transfer",
+      "stage": "transfer",
+      "prompt": "会議メモは Show the room number on each key. A guest suggested using large print. です。鍵の管理担当からは The approved specification says keys must not show room numbers. The tag inside the guest's envelope should show the number. と届きました。メモが現行版と合わない箇所を英語で指摘し、「大きな字にはできませんか」に、案と決定事項を分けて答えます。",
+      "answer": "The keys must not show room numbers. The specification recommends putting the number on the tag inside the envelope. We could use large print on that tag. Has that change been approved?",
+      "reason": "鍵への表示は現行の禁止と衝突します。文字の大きさは提案段階なので、封筒内の札に適用する案を確定事項にしません。",
+      "objectiveRefs": [
+        "L08-U09-goal-reading",
+        "L08-U09-goal-writing",
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.focus.specification",
+        "L08-U09.norm",
+        "L08-U09.sound.norm"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.hypothesis.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。提案書に理論上の限界値があります。実性能に関する主張を検証できる仮説にしましょう。",
+      "answer": "The proposal lists a theoretical limit. Turn the claim about actual performance into a hypothesis we can test.",
+      "reason": "最初の用例と比べましょう。The report gives a theoretical basis for the hypothesis.　theoretical は根拠の種類を説明します。理論上どこまで可能かと、実機で何が起こると予想するかを区別します。",
+      "objectiveRefs": [
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.usage.hypothesis",
+        "L08-U09.scene.hypothesis",
+        "L08-U09.scene.theoretical"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.darkness.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。カーテンは任意ですが暗闇は必須です。別の方法でもよいですか。",
+      "answer": "The curtain is optional, but darkness is required. Can we use another method?",
+      "reason": "最初の用例と比べましょう。The curtains must keep the room in total darkness.　keep A in B は A を B の状態に保つ意味です。仕様書では求められているのが手段か、達成すべき状態かを確認します。",
+      "objectiveRefs": [
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.usage.darkness",
+        "L08-U09.scene.darkness",
+        "L08-U09.scene.curtain"
+      ]
+    },
+    {
+      "id": "L08-U09.usage.royal.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。市長は大会中に王族が訪れると約束しました。日程表にも明記されていますか。",
+      "answer": "The mayor promised a royal visit during the tournament. Does the program confirm it?",
+      "reason": "最初の用例と比べましょう。The mayor invited a member of the royal family to the tournament.　royal は王室に関わることを示します。invite で分かるのは招待したことです。実際の出席は別に確認します。",
+      "objectiveRefs": [
+        "L08-U09-goal-speaking"
+      ],
+      "targets": [
+        "L08-U09.usage.royal",
+        "L08-U09.scene.royal",
+        "L08-U09.scene.mayor",
+        "L08-U09.scene.tournament"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U09.column.1",
+      "title": "必須事項を検索するときに落ちる一行",
+      "category": "規格文書と表記",
+      "depth": "phenomenon",
+      "summaryQuestion": "全ての MUST に印を付ければ、守るべきことを全部拾ったと言えるか。",
+      "requiredUnitRefs": [
+        "L08-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U09-goal-reading",
+        "L08-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "全ての MUST に印を付ければ、守るべきことを全部拾ったと言えるか。",
+          "answerRefs": [
+            "L08-U09.column.1.p2",
+            "L08-U09.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U09.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U09.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U09.column.1.p1",
+          "type": "connection",
+          "body": "ある規格の冒頭に、英語の助動詞を使って要求の強さを示す BCP 14 という取り決めを採用すると書いてあります。検査表を作りましょう。次の二行はどちらも「満たすべき条件」という見出しの下に置かれています。Each ticket MUST have a number.（各券には番号が必要である）。A ticket without a date is invalid.（日付がない券は無効である）。どこに線を引きますか。"
+        },
+        {
+          "id": "L08-U09.column.1.p2",
+          "type": "mechanism",
+          "body": "本編では小文字の must を必須と定義していました。今度は文書の取り決めが違います。英語には大文字を使って特定の意味を割り当てる方法があります。ただし、特別な目印を見つけたら条件を探すことと、目印がなければ条件もないとすることは向きが違います。日付の文には助動詞そのものがありませんが、券を有効にするためにはその日付も必要です。"
+        },
+        {
+          "id": "L08-U09.column.1.p3",
+          "type": "evidence",
+          "body": "インターネットの技術文書でこの違いが問題になりました。要求の段階を扱う RFC 2119 の表記について、後の RFC 8174 の第二節は、大文字でそろえた一群の語の場合に限って定められた特別な意味を持たせると明示しました。小文字なら普通の英語として読みます。さらに、守るべきことを定める文章に、これらの用語を使うこと自体は必須でないとも説明しています。"
+        },
+        {
+          "id": "L08-U09.column.1.p4",
+          "type": "alternative",
+          "body": "では、見落としを避けるため、大文字でも小文字でも同じ語を全て義務として拾えばよいでしょうか。開発者のメモに The clock must have been slow.（きっと時計が遅れていたんだ）と書かれたら、時計を遅らせるよう求めていると読めば逆効果です。この拾い方では、日付がないと無効という二行目は相変わらず残ります。音読を聞いて強く読んだ部分だけを集める方法にも、大文字と小文字の区別を復元できる保証はありません。"
+        },
+        {
+          "id": "L08-U09.column.1.p5",
+          "type": "limitations",
+          "body": "二行の規定だけを扱うなら、検査表には番号と日付の両方を入れます。それだけで他の条件まで全て満たしたとは言えません。目印を足がかりに、見出しや定義、失敗した場合の扱いまで確認する必要があります。本文の全てに同じ表記を要求する独自の執筆規則があれば、検索の役割は変わります。その規則を実際に採用しているかも確かめましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U09.column.1.c1",
+          "statement": "BCP 14 の特別な意味は全て大文字にした対象語に限るが、対象語を使わずに規範となる文もある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucCaps",
+              "locator": "RFC 8174 §2 NEW の大文字と通常の英語、規範を示す文に用語を使う必然性の有無",
+              "relation": "番号と日付の自作例で、決まった表記だけを拾うと後者の条件が抜けることを調べた。"
+            }
+          ],
+          "limitations": "この慣行を採用する場合の解釈であり、全ての仕様書に同じ検索法や文字の大小の規則を適用できない。",
+          "blockRef": "L08-U09.column.1.p3"
+        },
+        {
+          "id": "L08-U09.column.1.c2",
+          "statement": "MUST を絶対的な要求、SHOULD を別の選択の理由と影響を慎重に検討する推奨として区別する。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucMay",
+              "locator": "RFC 2119 §1 MUST、§3 SHOULD",
+              "relation": "後の文書で表記を明確にした用語の元の定義を確かめた。"
+            }
+          ],
+          "limitations": "文書の前提や該当項目の適用範囲を読まずに個別の検査条件を決めることはできない。",
+          "blockRef": "L08-U09.column.1.p3"
+        },
+        {
+          "id": "L08-U09.column.1.c3",
+          "statement": "must have に過去分詞を続けて過去の出来事について確信度の高い推測を述べられる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aDeductions",
+              "locator": "Grammar explanation の must have",
+              "relation": "小文字まで全て義務扱いした場合の反例に、時計の遅れを推測する自作のメモを置いた。"
+            }
+          ],
+          "limitations": "過去の推論についての用法であり、仕様書の義務を指定する資料ではない。",
+          "blockRef": "L08-U09.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucCaps",
+        "ucMay",
+        "aDeductions"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U09.column.2",
+      "title": "選べる機能にも義務がついてくる",
+      "category": "相互運用と仕様の読み方",
+      "depth": "phenomenon",
+      "summaryQuestion": "ある機能は付けても付けなくてもよい。では、その機能を省いた製品を試験から外してよいか。",
+      "requiredUnitRefs": [
+        "L08-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U09-goal-reading",
+        "L08-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "ある機能は付けても付けなくてもよい。では、その機能を省いた製品を試験から外してよいか。",
+          "answerRefs": [
+            "L08-U09.column.2.p2",
+            "L08-U09.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U09.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U09.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U09.column.2.p1",
+          "type": "connection",
+          "body": "二つの劇場が演目の予定を交換します。劇場ごとに別の会社が作った予定表を使っていて、共通の規格では、日付と演目名を受け渡せることが必須です。そこに一行あります。A calendar MAY attach a picture to each event.（予定表は各催しに画像を添付してもよい）。片方の会社だけが画像を扱うことにしました。さて、画像つきの予定をもう一方へ送るとどうなるべきでしょうか。"
+        },
+        {
+          "id": "L08-U09.column.2.p2",
+          "type": "mechanism",
+          "body": "本編の must と should に続き、ここでは MAY を大文字で用いる技術文書の取り決めを採用しています。画像対応は任意なので、省いた側に画像を見せる義務までは生じません。けれども、画像を見せないことと、日付も演目名も含めて予定を一切受け取らないことの間には、大きな開きがあります。"
+        },
+        {
+          "id": "L08-U09.column.2.p3",
+          "type": "evidence",
+          "body": "RFC 2119 の第五節には、選択できる機能を取り入れるかどうかで作り手の判断が異なっても、互いにやりとりできるよう備えることが述べられています。対応していない側にとっては、使える機能が減るかもしれません。対応している側から見ても、その機能そのものを除き、持たない相手とのやりとりに備える必要があります。任意なのは機能を加える選択であり、両者が出会う場面はなお残ります。"
+        },
+        {
+          "id": "L08-U09.column.2.p4",
+          "type": "alternative",
+          "body": "画像が届いたら無視すれば必ずうまくいくのでしょうか。日付と演目名をポスターの絵の中だけに入れる方法を考えます。絵を表示できる二つの予定表で試すと、人は予定を読めます。ところが画像を省いた相手には日付さえ届きません。逆に、画像つきの予定表が画像のない予定を全て拒んでも、今度は反対方向で同じ問題が起こります。"
+        },
+        {
+          "id": "L08-U09.column.2.p5",
+          "type": "limitations",
+          "body": "画像を使うもの同士と使わないもの同士で成功しても、片側だけが画像を使う組み合わせは別に確かめます。両方向で日付と演目名を読めるかを調べれば、機能の省略を認めながら必須の交換ができるかを試せます。実際にどの形で日付を送るかや、受け取れなかったときに何を表示するかは、この一語からは決まりません。具体的な予定表の規格を別に定める必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U09.column.2.c1",
+          "statement": "機能の実装を選べても、実装しない側とする側が、当該機能を除いて相互運用できるよう備えるという要求がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucMay",
+              "locator": "RFC 2119 §5 MAY、選択的な項目と両方向の相互運用",
+              "relation": "画像を任意にしたときに損なってはいけない日付と演目名の交換を、相反する二方向の失敗例で示した。"
+            }
+          ],
+          "limitations": "相互運用のための一般原則。予定データの形式や具体的な送信手順を指定する規格ではない。",
+          "blockRef": "L08-U09.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucMay"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
