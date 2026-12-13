@@ -1,0 +1,361 @@
+import {
+  addAttempt,
+  empty,
+  key,
+  localDay,
+  mastered,
+  modes,
+  parseResult,
+  restore,
+  review,
+  summarize,
+  type Progress,
+  type Catalog,
+  type Session,
+  type Attempt,
+} from "./progress.ts";
+const catalog: Catalog = JSON.parse(document.body.dataset.catalog!);
+const find = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+const all = (selector: string) => Array.from(document.querySelectorAll<HTMLElement>(selector));
+const area = (id: string) => find<HTMLTextAreaElement>(id);
+const warning = find("warning");
+let state = empty(catalog);
+let writable = false;
+function alertUser(text: string) {
+  warning.hidden = false;
+  warning.textContent = text;
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(key);
+    state = raw === null ? empty(catalog) : restore(raw, catalog);
+    writable = true;
+    warning.hidden = true;
+  } catch {
+    writable = false;
+    state = empty(catalog);
+    alertUser(
+      "記録が破損・非互換、または保存を利用できません。学習記録から控えを保存し、復元を確認してください。",
+    );
+  }
+}
+function write(update: (draft: Progress) => void) {
+  load();
+  if (!writable) return false;
+  try {
+    const draft = structuredClone(state);
+    update(draft);
+    const raw = JSON.stringify(draft);
+    state = restore(raw, catalog);
+    localStorage.setItem(key, raw);
+    return true;
+  } catch {
+    load();
+    alertUser("保存できません。入力や重複、空き容量を確認し、記録を書き出してください。");
+    return false;
+  }
+}
+const current = document.querySelector<HTMLElement>("[data-unit]")?.dataset.unit;
+const today = () => localDay(new Date());
+function gates() {
+  for (const section of all("[data-required]")) {
+    section.querySelector("details")?.remove();
+    const ok =
+      writable &&
+      section.dataset.required!.split(" ").every((id) => {
+        const rule = catalog.rules.find((r) => r.unit === id);
+        return rule && mastered(state, rule);
+      });
+    section.querySelector<HTMLElement>("[data-lock]")!.hidden = ok;
+    if (ok) section.append(section.querySelector("template")!.content.cloneNode(true));
+  }
+}
+function draw() {
+  gates();
+  for (const label of all("[data-status]")) {
+    const r = catalog.rules.find((r) => r.unit === label.dataset.status)!;
+    label.textContent = mastered(state, r) ? "章合格" : "未合格";
+  }
+  if (current)
+    find("read").textContent = state.visits.find((v) => v.unit === current)?.read
+      ? "既読を取り消す"
+      : "既読にする";
+  if (find("resume")) {
+    const v = state.visits.toSorted((a, b) => b.last.localeCompare(a.last))[0];
+    if (v) {
+      find<HTMLAnchorElement>("resume").href = "/units/" + v.unit + "/#" + v.block;
+      find("resume").textContent = "続きから読む";
+      find("resume-label").textContent = "最後に開いた章　" + v.unit;
+    }
+    find("due").textContent = "復習 " + state.cards.filter((c) => c.due <= today()).length + " 枚";
+    find("count").textContent = catalog.rules.filter((r) => mastered(state, r)).length + " 章合格";
+  }
+  if (find("history")) {
+    find("history").replaceChildren();
+    for (const r of catalog.rules) {
+      const link = document.createElement("a");
+      link.href = "/units/" + r.unit + "/";
+      link.textContent = r.unit;
+      const v = state.visits.find((row) => row.unit === r.unit);
+      const attempts = state.attempts.filter((a) => a.assessmentId === r.exam);
+      const delayed = attempts.filter((a) => a.mode === "retention").at(-1);
+      const p = document.createElement("p");
+      p.append(
+        link,
+        "　" +
+          (v?.read ? "既読" : v ? "閲覧中" : "未読") +
+          " · " +
+          (mastered(state, r) ? "章合格" : "未合格") +
+          " · 定着" +
+          (delayed ? (summarize(delayed, r).passed ? "基準到達" : "要確認") : "未確認"),
+      );
+      find("history").append(p);
+      for (const a of attempts) {
+        const entry = document.createElement("p");
+        entry.textContent =
+          a.at.slice(0, 10) +
+          " " +
+          { qualification: "進級", practice: "練習", retention: "定着" }[a.mode] +
+          " · " +
+          describe(a);
+        find("history").append(entry);
+      }
+    }
+    find("external").replaceChildren();
+    for (const e of state.external) {
+      const li = document.createElement("li");
+      li.textContent = [e.day, e.name, e.skill, e.score].join(" · ");
+      find("external").append(li);
+    }
+  }
+}
+function describe(a: Attempt) {
+  const r = catalog.rules.find((rule) => rule.exam === a.assessmentId)!;
+  const s = summarize(a, r);
+  return (
+    (s.total === null ? "未評価あり" : s.total + " / 100　" + (s.passed ? "基準到達" : "再練習")) +
+    "　" +
+    s.totals.map((n, i) => ["読", "聞", "書", "話"][i] + " " + (n ?? "未評価")).join(" · ") +
+    (s.weak.length ? "　復習 " + s.weak.join("、") : "")
+  );
+}
+load();
+if (current) {
+  const blocks = all("[data-block]");
+  function visit(block: string) {
+    const old = state.visits.find((v) => v.unit === current);
+    const at = new Date().toISOString();
+    write((d) => {
+      const v = d.visits.find((row) => row.unit === current);
+      if (v) {
+        v.last = at;
+        v.block = block;
+      } else d.visits.push({ unit: current!, first: at, last: at, block, read: false });
+    });
+    if (!old) draw();
+  }
+  if (writable) {
+    visit(state.visits.find((v) => v.unit === current)?.block ?? blocks[0].id);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries)
+          if (
+            entry.isIntersecting &&
+            entry.target.id !== state.visits.find((v) => v.unit === current)?.block
+          )
+            visit(entry.target.id);
+      },
+      { rootMargin: "0px 0px -65% 0px" },
+    );
+    for (const b of blocks) observer.observe(b);
+  }
+  find("read").onclick = () => {
+    write((d) => {
+      const v = d.visits.find((v) => v.unit === current)!;
+      v.read = !v.read;
+    });
+    draw();
+  };
+}
+const exam = document.querySelector<HTMLElement>("[data-exam]")?.dataset.exam;
+if (exam) {
+  const mode = find<HTMLSelectElement>("mode");
+  let session: Session;
+  let pending: Attempt | undefined;
+  function clear() {
+    pending = undefined;
+    find("save").hidden = true;
+    find("score").textContent = "";
+  }
+  function begin() {
+    clear();
+    session = {
+      attemptId: crypto.randomUUID(),
+      mode: modes.find((m) => m === mode.value)!,
+      assessmentId: exam!,
+    };
+    const r = catalog.rules.find((rule) => rule.exam === exam)!;
+    const prev = state.attempts.filter((a) => a.assessmentId === exam).at(-1);
+    const weakness =
+      prev && session.mode === "practice" ? "\n重点練習 " + summarize(prev, r).weak.join("、") : "";
+    area("prompt").value =
+      area("prompt")
+        .dataset.template!.replaceAll("{attempt}", session.attemptId)
+        .replaceAll("{mode}", session.mode) + weakness;
+    area("result").value = "";
+    find("copy-status").textContent = "";
+  }
+  begin();
+  mode.onchange = begin;
+  find("retry").onclick = begin;
+  find("copy").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(area("prompt").value);
+      find("copy-status").textContent = "コピーしました。";
+    } catch {
+      area("prompt").focus();
+      area("prompt").select();
+      find("copy-status").textContent = "選択中の全文を手動でコピーしてください。";
+    }
+  };
+  area("result").oninput = clear;
+  find("calc").onclick = () => {
+    clear();
+    try {
+      pending = parseResult(area("result").value, catalog, session);
+      find("score").textContent = describe(pending);
+      find("save").hidden = false;
+    } catch {
+      find("score").textContent =
+        "取り込めません。受験ID、版、配点、技能、全20問の形式を確認してください。";
+    }
+  };
+  find("save").onclick = () => {
+    if (pending && write((d) => addAttempt(d, pending!))) {
+      find("score").textContent = describe(pending) + "　保存しました。";
+      find("save").hidden = true;
+      pending = undefined;
+    }
+  };
+}
+if (find("card-count")) {
+  const cards = all("[data-card]");
+  const due = cards.filter((c) =>
+    state.cards.some((r) => r.id === c.dataset.card && r.due <= today()),
+  );
+  const fresh = cards.filter((c) => !state.cards.some((r) => r.id === c.dataset.card)).slice(0, 6);
+  const queue = [...due, ...fresh];
+  function next() {
+    cards.forEach((c) => {
+      c.hidden = c !== queue[0];
+    });
+    const deadline = state.cards.map((c) => c.due).sort()[0];
+    find("card-count").textContent = queue.length
+      ? "残り " + queue.length + " 枚"
+      : "今回はここまで。" + (deadline ? " 次回 " + deadline : "");
+  }
+  for (const btn of all("[data-ok]"))
+    btn.onclick = () => {
+      const id = queue[0].dataset.card!;
+      if (
+        write((d) => {
+          const old = d.cards.find((c) => c.id === id);
+          d.cards = d.cards.filter((c) => c.id !== id);
+          d.cards.push(review(id, old, btn.dataset.ok === "yes", today()));
+        })
+      ) {
+        queue.shift();
+        next();
+      }
+    };
+  next();
+}
+if (find("backup-text")) {
+  const areaBackup = area("backup-text");
+  const message = find("restore-status");
+  let pending: string | undefined;
+  function cancel() {
+    pending = undefined;
+    find("replace").hidden = true;
+    message.textContent = "";
+  }
+  areaBackup.oninput = cancel;
+  function show(k: string) {
+    cancel();
+    try {
+      areaBackup.value = localStorage.getItem(k) ?? (k === key ? JSON.stringify(state) : "");
+    } catch {
+      areaBackup.value = JSON.stringify(state);
+    }
+  }
+  find("export").onclick = () => show(key);
+  find("previous").onclick = () => show(key + ":previous");
+  find("inspect").onclick = () => {
+    cancel();
+    try {
+      const s = restore(areaBackup.value, catalog);
+      pending = JSON.stringify(s);
+      message.textContent =
+        "試験 " +
+        s.attempts.length +
+        " 件、復習 " +
+        s.cards.length +
+        " 件、外部試験 " +
+        s.external.length +
+        " 件。現在の履歴を置き換えます。";
+      find("replace").hidden = false;
+    } catch {
+      message.textContent = "無効または旧版です。現在の履歴を保持します。";
+    }
+  };
+  function replace(raw: string) {
+    try {
+      localStorage.setItem(key + ":previous", localStorage.getItem(key) ?? JSON.stringify(state));
+      localStorage.setItem(key, raw);
+      cancel();
+      load();
+      draw();
+      message.textContent = "保存しました。";
+    } catch {
+      alertUser("保存できません。容量とブラウザ設定をご確認ください。");
+    }
+  }
+  find("replace").onclick = () => {
+    if (pending) replace(pending);
+  };
+  find("reset").onclick = () => {
+    if (confirm("学習記録をリセットしますか？")) replace(JSON.stringify(empty(catalog)));
+  };
+  const form = find<HTMLFormElement>("external-form");
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const field = (name: string) => String(data.get(name)).trim();
+    if (
+      write((d) =>
+        d.external.push({
+          id: crypto.randomUUID(),
+          day: field("day"),
+          name: field("name"),
+          skill: field("skill"),
+          score: field("score"),
+        }),
+      )
+    ) {
+      form.reset();
+      draw();
+    }
+  };
+}
+draw();
+window.addEventListener("pagehide", () => {
+  for (const node of all("[data-required] details")) node.remove();
+});
+window.addEventListener("pageshow", () => {
+  load();
+  draw();
+});
+window.addEventListener("storage", () => {
+  load();
+  draw();
+});

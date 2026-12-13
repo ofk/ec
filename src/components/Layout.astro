@@ -1,8 +1,12 @@
 ---
+import type { Catalog } from "../lib/progress.ts";
+import "../styles/site.css";
 interface Props {
   title: string;
+  catalog: Catalog;
+  edition: string;
 }
-const { title } = Astro.props;
+const { title, catalog, edition } = Astro.props;
 ---
 
 <!doctype html>
@@ -13,9 +17,43 @@ const { title } = Astro.props;
     <meta name="robots" content="noindex" />
     <title>{title} | 英語の教科書</title>
   </head>
-  <body>
+  <body data-catalog={JSON.stringify(catalog)}>
+    <header>
+      <div class="bar">
+        <a href="/" class="brand">
+          <span aria-hidden="true">Aa</span> 英語の教科書
+        </a>
+        {edition === "preview" && <small>開発プレビュー</small>}
+      </div>
+      <nav aria-label="主なページ">
+        <a href="/course/">課程</a>
+        <a href="/words/">語彙</a>
+        <a href="/grammar/">構文</a>
+        <a href="/cards/">単語帳</a>
+        <a href="/columns/">コラム</a>
+        <a href="/progress/">記録</a>
+      </nav>
+    </header>
     <main>
+      {edition === "preview" && (
+        <p class="note">
+          部分版 · {catalog.rules.length} / 120 章を収録　独立レビュー前
+        </p>
+      )}
+      <noscript>
+        本文はこのまま読めます。記録と試験、コラムの解放には JavaScript
+        が必要です。
+      </noscript>
+      <p id="warning" role="alert" hidden></p>
       <slot />
     </main>
+    <footer>
+      <a href="/sources/">出典</a> ·{" "}
+      <a href="/progress/#backup">バックアップ</a>
+      <p>端末内に保存 · 課程 {catalog.version}</p>
+    </footer>
+    <script>
+      import "../lib/client.ts";
+    </script>
   </body>
 </html>

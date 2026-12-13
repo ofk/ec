@@ -1,0 +1,38 @@
+<h1>学習記録</h1>
+<p>内部修了試験は未実装です。外部資格は下の自己記録だけに表示します。</p>
+<div id="history"></div>
+<h2>外部試験の自己記録</h2>
+<ul id="external"></ul>
+<form id="external-form">
+  <label>
+    日付
+    <input type="date" required name="day" />
+  </label>
+  <label>
+    試験名
+    <input name="name" required maxlength="60" />
+  </label>
+  <label>
+    技能
+    <input name="skill" required maxlength="60" />
+  </label>
+  <label>
+    結果
+    <input name="score" required maxlength="60" />
+  </label>
+  <button>記録する</button>
+</form>
+<h2 id="backup">バックアップ</h2>
+<p>
+  同じ端末・ブラウザ・接続先だけに保存します。下の欄に書き出した JSON
+  を安全な場所に保管してください。復元時は現在の記録を控えてから置き換えます。
+</p>
+<button id="export">書き出す</button>{" "}
+<button id="previous">前の控えを表示</button>
+<textarea id="backup-text" aria-label="バックアップJSON" rows="6"></textarea>
+<button id="inspect">復元内容を確認</button>{" "}
+<button id="replace" hidden>
+  この内容で置換
+</button>
+<p role="status" id="restore-status"></p>
+<button id="reset">記録をリセット</button>

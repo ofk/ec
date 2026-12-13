@@ -1,0 +1,70 @@
+import { settingsFromEnv, type BuildSettings } from "./build-settings.ts";
+import { readFileSync } from "node:fs";
+import type { Plan, Lesson, Source } from "../schemas/model.ts";
+import type { Outline } from "../schemas/catalog.ts";
+import { prompt } from "./prompt.ts";
+import { ruleOf } from "../src/lib/progress.ts";
+export function citationOf(source: Source) {
+  const { id, title, authors, version, locator, retrievedAt } = source;
+  // Link learners to the list's overview rather than starting a CSV download.
+  const url = id === "ngsl" ? source.licenseEvidenceUrl : source.url;
+  return { id, title, authors, version, locator, retrievedAt, url };
+}
+type Course = Pick<BuildSettings, "profile" | "edition"> & {
+  outline: Outline;
+  lessons: Lesson[];
+  plans: Plan[];
+  sources: ReturnType<typeof citationOf>[];
+  school: { primary: number; junior: number; assessed: number };
+};
+export function readCourse() {
+  const { profile, edition } = settingsFromEnv();
+  const course: Course = JSON.parse(readFileSync("generated/course.json", "utf8"));
+  if (course.profile !== profile || course.edition !== edition)
+    throw Error("compile this profile before rendering");
+  return course;
+}
+export function routes(course: Course) {
+  const { lessons, plans, outline } = course;
+  const catalog = {
+    version: outline.version,
+    rules: plans.map((p) =>
+      ruleOf(
+        p,
+        lessons.find((l) => l.id === p.id)!.activities.map((a) => a.id),
+      ),
+    ),
+  };
+  const pages: {
+    slug: string;
+    title: string;
+    unit?: string;
+    level?: string;
+    sense?: string;
+    prompt?: string;
+  }[] = [
+    { slug: "", title: "今日の英語" },
+    { slug: "course", title: "課程一覧" },
+    { slug: "words", title: "語彙索引" },
+    { slug: "grammar", title: "構文索引" },
+    { slug: "columns", title: "発展コラム" },
+    { slug: "cards", title: "単語帳" },
+    { slug: "progress", title: "学習記録" },
+    { slug: "sources", title: "出典" },
+  ];
+  for (const level of outline.levels)
+    pages.push({ slug: "levels/" + level.id, title: level.id + " の目標", level: level.id });
+  for (const p of plans) {
+    pages.push(
+      { slug: "units/" + p.id, title: p.title, unit: p.id },
+      { slug: "exam/" + p.id, title: "章試験", unit: p.id, prompt: prompt(p, outline.version) },
+    );
+  }
+  for (const l of lessons)
+    for (const w of l.words)
+      pages.push({ slug: "words/" + w.id, title: w.lemma, sense: w.id, unit: l.id });
+  return pages.map((page) => ({
+    params: { path: page.slug || undefined },
+    props: { ...page, catalog },
+  }));
+}

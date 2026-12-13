@@ -42,3 +42,7 @@ aed8a24 の後に ADR-0003。原 CSV の SHA-256 は 2098bab8955a120a9766c6282a5
 ## 評価・状態の単体検証
 
 b72dcc1 に続き ADR-0005。mise run gate で18件成功。試験結果の固定20行・範囲・未評価・日時・復元・重複・技能別最低点・暦日を検査。外部AIは未実行。次に静的描画、ブラウザ操作とE2Eを検証。
+
+## 初章の静的プレビュー
+
+5a370c1 に続いて ADR-0006。mise run build:preview で dist/preview に22 HTML・1 JS・8 WAV、2回分の生成物 SHA-256 一覧が cmp 一致。Astro 7 の自動バックグラウンド起動を避けるためローカル preview は --ignore-lock を使用。自動起動した自分のプロセスは astro preview stop で終了。mise run test:e2e:preview は Chromium 8件成功（全22経路、幅320/390/1280、文字100/150%、破損・復元、既読、未評価、履歴復元、開閉と保存の分離、JSなし、日付、外部記録）。実機は未検証。mise run build、mise exec -- pnpm build は各1で拒否。private/public も未許可27件を含み拒否。音声の人手確認・独立レビュー、全量と正式版 E2E は未実施。

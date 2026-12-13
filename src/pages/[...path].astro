@@ -1,0 +1,279 @@
+---
+import Layout from "../components/Layout.astro";
+import Unit from "../components/Unit.astro";
+import Exam from "../components/Exam.astro";
+import History from "../components/History.astro";
+import { routes, readCourse } from "../../tools/site.ts";
+export function getStaticPaths() {
+  return routes(readCourse());
+}
+type Props = ReturnType<typeof routes>[number]["props"];
+const { slug, title, unit, level, sense, catalog, prompt } = Astro.props;
+const { outline, lessons, plans, edition, sources, school } = readCourse();
+const lesson = lessons.find((l) => l.id === unit);
+const plan = plans.find((p) => p.id === unit);
+const levelPlan = outline.levels.find((l) => l.id === level);
+const allWords = lessons.flatMap((l) => l.words);
+const word = allWords.find((w) => w.id === sense);
+const marks = (l: (typeof outline.levels)[number]) =>
+  l.milestones.map(
+    (m) =>
+      (m.type === "eiken_readiness_hint" ? "英検 " : "") +
+      m.label +
+      (m.type === "eiken_readiness_hint" ? " 受験目安" : ""),
+  );
+const initial = outline.levels[0];
+const position = lessons.findIndex((l) => l.id === unit);
+---
+
+<Layout title={title} catalog={catalog} edition={edition}>
+  {slug === "" && (
+    <>
+      <p class="eyebrow">学習中　{initial.id}</p>
+      <h1>
+        {marks(initial)[0]} <small>目標</small>
+      </h1>
+      <p>{marks(initial).slice(1).join(" · ")}</p>
+      <div class="hero">
+        <p class="eyebrow" id="resume-label">
+          最初のレッスン
+        </p>
+        <h2 id="current">{plans[0].title}</h2>
+        <a class="primary" id="resume" href={"/units/" + plans[0].id + "/"}>
+          学習を始める
+        </a>
+      </div>
+      <div class="pair">
+        <a class="panel" href="/cards/">
+          単語帳
+          <br />
+          <strong id="due">復習を確認</strong>
+        </a>
+        <a class="panel" href="/progress/">
+          学習記録
+          <br />
+          <strong id="count">合格を確認</strong>
+        </a>
+      </div>
+      <h2>次の節目</h2>
+      <p>
+        内部修了済みの段階はありません。{initial.id} では「
+        {initial.objectives[3].canDo}」が目標です。
+      </p>
+      <a href="/course/">全10段階の目標を見る →</a>
+    </>
+  )}
+  {(slug === "course" || levelPlan) && (
+    <>
+      <h1>{title}</h1>
+      <p>
+        CEFR
+        を軸にした内部の学習目標です。学校の履修範囲、英検の受験目安、実際の資格は別々に扱います。英検5・4級は公式の
+        CEFR 算出範囲外です。
+      </p>
+      {(levelPlan ? [levelPlan] : outline.levels).map((l) => (
+        <section class="panel">
+          <h2>
+            <a href={"/levels/" + l.id + "/"}>
+              {l.id}　{marks(l)[0]}
+            </a>
+          </h2>
+          <p>{marks(l).slice(1).join(" · ")}</p>
+          {levelPlan && (
+            <>
+              <ul>
+                {l.objectives.map((o) => (
+                  <li>{o.canDo}</li>
+                ))}
+              </ul>
+              <ol>
+                {l.units.map((u) => (
+                  <li>
+                    {lessons.some((k) => k.id === u.id) ? (
+                      <a href={"/units/" + u.id + "/"}>{u.title}</a>
+                    ) : (
+                      <span>{u.title}（計画）</span>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </>
+          )}
+        </section>
+      ))}
+      <h2>学校の履修範囲</h2>
+      <p>
+        L02 は中学卒業時の運用目標の参考です。L04 の履修範囲は、小学校{" "}
+        {school.primary} 項目・中学校 {school.junior} 項目のうち{" "}
+        {school.assessed}{" "}
+        項目に指導・練習・評価の対応があります。未確認分があり、修了判定は行いません。
+      </p>
+    </>
+  )}
+  {plan && lesson && prompt && <Exam plan={plan} prompt={prompt} />}
+  {lesson && plan && !prompt && !word && (
+    <>
+      <Unit lesson={lesson} plan={plan} />
+      <nav>
+        {position > 0 && (
+          <a href={"/units/" + lessons[position - 1].id + "/"}>← 前章</a>
+        )}
+        {lessons[position + 1] && (
+          <a href={"/units/" + lessons[position + 1].id + "/"}>次章 →</a>
+        )}
+      </nav>
+    </>
+  )}
+  {slug === "cards" && (
+    <>
+      <h1>単語帳</h1>
+      <p>
+        答えを思い出してから開きます。新規は1回6枚まで。復習は端末の日付で1・3・7・14・30日後、失敗時は翌日に戻ります。
+      </p>
+      <p id="card-count" role="status"></p>
+      {allWords.flatMap((w) =>
+        ["meaning", "word", "sound"].map((dir) => (
+          <section hidden class="panel" data-card={w.id + "." + dir}>
+            <p class="eyebrow">
+              {
+                {
+                  meaning: "英語 → 意味",
+                  word: "意味 → 英語",
+                  sound: "音 → 意味",
+                }[dir]
+              }
+            </p>
+            {dir === "sound" ? (
+              <audio
+                controls
+                preload="none"
+                aria-label="聞いて思い出す"
+                src={"/audio/" + w.audio.id + ".wav"}
+              ></audio>
+            ) : dir === "word" ? (
+              <p>{w.meaning}</p>
+            ) : (
+              <b lang="en">{w.lemma}</b>
+            )}
+            <details>
+              <summary>答えを見る</summary>
+              <p>
+                <b lang="en">{w.lemma}</b>　{w.ipa}　{w.meaning}
+              </p>
+              <button data-ok="yes">思い出せた</button>{" "}
+              <button data-ok="no">もう一度</button>
+            </details>
+          </section>
+        )),
+      )}
+    </>
+  )}
+  {slug === "words" && (
+    <>
+      <h1>{title}</h1>
+      {allWords.map((w) => (
+        <p>
+          <a lang="en" href={"/words/" + w.id + "/"}>
+            {w.lemma}
+          </a>
+          　{w.pos}　{w.meaning}
+        </p>
+      ))}
+      <a class="primary" href="/cards/">
+        単語帳へ
+      </a>
+    </>
+  )}
+  {word && lesson && (
+    <>
+      <h1 lang="en">{word.lemma}</h1>
+      <p>
+        {word.pos}　{word.ipa}　{word.stress}
+      </p>
+      <audio
+        controls
+        aria-label={word.lemma}
+        preload="none"
+        src={"/audio/" + word.audio.id + ".wav"}
+      ></audio>
+      <p>
+        {word.meaning} {word.register}
+      </p>
+      <p>{word.pattern}</p>
+      {lesson.sentences
+        .filter((s) => s.id === word.exampleRef)
+        .map((s) => (
+          <p class="callout">
+            <b lang="en">{s.en}</b>
+            <br />
+            {s.ja}
+          </p>
+        ))}
+      <p>{word.selection}</p>
+      <a href={"/units/" + unit + "/"}>{unit} の本文へ</a>
+    </>
+  )}
+  {slug === "grammar" && (
+    <>
+      <h1>{title}</h1>
+      {lessons.flatMap((l) =>
+        l.constructions.map((g) => (
+          <section class="panel">
+            <h2>{g.form}</h2>
+            <p>
+              {g.meaning} {g.conditions}
+            </p>
+            <p>{g.contrast}</p>
+            <a href={"/units/" + l.id + "/"}>例と練習へ</a>
+          </section>
+        )),
+      )}
+    </>
+  )}
+  {slug === "columns" && (
+    <>
+      <h1>{title}</h1>
+      {lessons.flatMap((l) =>
+        l.columns.map((c) => (
+          <section class="panel">
+            <h2>{c.title}</h2>
+            <p>{c.summaryQuestion}</p>
+            <a href={"/units/" + l.id + "/#" + c.id}>
+              {c.requiredUnitRefs.join("・")} の合格で解放
+            </a>
+          </section>
+        )),
+      )}
+    </>
+  )}
+  {slug === "progress" && <History />}
+  {slug === "sources" && (
+    <>
+      <h1>{title}</h1>
+      <p>
+        音声は独自原稿を meSpeak
+        2.0.2（米語）で合成しています。人間による検聴は未了です。英語学習者への効果は未測定です。
+      </p>
+      {sources.map((s) => (
+        <section id={s.id} class="panel">
+          <a href={s.url}>{s.title}</a>
+          <p>
+            {s.authors} · {s.version}
+          </p>
+          <p>{s.locator}</p>
+          {s.id === "ngsl" && (
+            <p>
+              NGSL 1.2 の見出しと順位を使用し、教材独自の章割当を追加しました。
+              元のリストと章割当は{" "}
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                CC BY-SA 4.0
+              </a>{" "}
+              です。
+            </p>
+          )}
+          <small>参照日 {s.retrievedAt}</small>
+        </section>
+      ))}
+    </>
+  )}
+</Layout>

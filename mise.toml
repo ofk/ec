@@ -68,3 +68,33 @@ run = [
   "mise run build",
   "mise run test:e2e",
 ]
+
+[tasks.build]
+run = "node tools/build.ts personal"
+
+[tasks."build:personal"]
+run = "mise run build"
+
+[tasks."build:restricted"]
+run = "node tools/build.ts restricted"
+
+[tasks."build:public"]
+run = "node tools/build.ts public"
+
+[tasks."build:preview"]
+run = "node tools/build.ts personal preview"
+
+[tasks.dev]
+run = ["mise run build", "mise run preview"]
+
+[tasks.preview]
+run = "COURSE_PROFILE=personal COURSE_EDITION=course pnpm exec astro preview --ignore-lock --host 127.0.0.1"
+
+[tasks."preview:partial"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=preview pnpm exec astro preview --ignore-lock --host 127.0.0.1"
+
+[tasks."test:e2e"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=course pnpm exec playwright test -c config/playwright.ts"
+
+[tasks."test:e2e:preview"]
+run = "COURSE_PROFILE=personal COURSE_EDITION=preview pnpm exec playwright test -c config/playwright.ts"

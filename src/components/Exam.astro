@@ -1,0 +1,58 @@
+---
+import type { Plan } from "../../schemas/model.ts";
+interface Props {
+  plan: Plan;
+  prompt: string;
+}
+const { plan, prompt } = Astro.props;
+---
+
+<section data-exam={plan.exam.id}>
+  <a href={"/units/" + plan.id + "/"}>← {plan.id} に戻る</a>
+  <h1>章試験</h1>
+  <p>{plan.title}</p>
+  <p class="callout">
+    4技能 × 5問 · {plan.exam.minutes}分<br />
+    総合80点以上、各技能15 /
+    25点以上。音声を評価できないときは未評価となります。
+  </p>
+  <p>
+    内部評価です。外部AIに送るのは問題作成の指示だけです。個人情報は入力しないでください。音声対話に対応する環境を使用し、一問ずつ答えます。
+  </p>
+  <label>
+    受験モード
+    <select id="mode">
+      <option value="qualification">章進級</option>
+      <option value="practice">弱点練習</option>
+      <option value="retention">定着確認</option>
+    </select>
+  </label>
+  <p>進級でのみコラムが解放されます。再受験は新しい受験IDで行います。</p>
+  <textarea
+    aria-label="試験プロンプト"
+    id="prompt"
+    readonly
+    rows="8"
+    data-template={prompt}
+  ></textarea>
+  <button class="primary" id="copy">
+    指示をコピー
+  </button>{" "}
+  <button id="retry">新しい受験ID</button>
+  <p role="status" id="copy-status"></p>
+  <h2>結果を取り込む</h2>
+  <label>
+    最後の JSON だけを貼り付ける
+    <textarea
+      id="result"
+      rows="5"
+      maxlength="32000"
+      spellcheck="false"
+    ></textarea>
+  </label>
+  <button id="calc">採点を確認</button>
+  <p id="score" role="status"></p>
+  <button id="save" class="primary" hidden>
+    結果を保存
+  </button>
+</section>

@@ -10,16 +10,11 @@ import { outline, lexicon, school } from "../schemas/catalog.ts";
 import { coverage, checkOutline, vocabulary } from "./coverage.ts";
 import { permitted } from "./validate.ts";
 import { buildSettings } from "./build-settings.ts";
+import { citationOf } from "./site.ts";
 import { z } from "zod";
-import { lesson, plan, rights, source, type Source } from "../schemas/model.ts";
+import { lesson, plan, rights, source } from "../schemas/model.ts";
 import { readJson } from "./json.ts";
 import { expectedUnits, validate, issue, sha, type Issue } from "./validate.ts";
-function citationOf(source: Source) {
-  const { id, title, authors, version, locator, retrievedAt } = source;
-  // Link learners to the list's overview rather than starting a CSV download.
-  const url = id === "ngsl" ? source.licenseEvidenceUrl : source.url;
-  return { id, title, authors, version, locator, retrievedAt, url };
-}
 const [action = "validate", requestedProfile, requestedEdition] = process.argv.slice(2);
 const build = buildSettings(requestedProfile, requestedEdition);
 const { profile, edition, preview, outputKey } = build;
@@ -180,6 +175,13 @@ if (errors.length) {
   const used = plans.filter((p) => lessons.some((l) => l.id === p.id));
   output("generated/course.json", {
     outline: course,
+    school: {
+      primary: detail!.school.primary.length,
+      junior: detail!.school.junior.length,
+      assessed: [...detail!.school.primary, ...detail!.school.junior].filter(
+        (r) => r.taught && r.practiced && r.assessed,
+      ).length,
+    },
     plans: used,
     lessons,
     sources: sources

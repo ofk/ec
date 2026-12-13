@@ -1,0 +1,166 @@
+import { test, expect, type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import { key } from "../../src/lib/progress.ts";
+import { settingsFromEnv } from "../../tools/build-settings.ts";
+const { edition, outputKey } = settingsFromEnv();
+const manifest = JSON.parse(readFileSync("generated/output-" + outputKey + ".json", "utf8"));
+const unit = "/units/L00-U01/";
+const exam = "/exam/L00-U01/";
+const column = unit + "#retrieve-after-success";
+const bodyText = "四条件を設けました";
+async function result(page: Page, mode = "qualification") {
+  await page.goto(exam);
+  await page.selectOption("#mode", mode);
+  const raw = await page.inputValue("#prompt");
+  const data = JSON.parse(raw.split("\n").find((l) => l.startsWith('{"schemaVersion"'))!);
+  for (const item of data.items) item.earned = 4;
+  return data;
+}
+async function submit(page: Page, data: unknown, save = true) {
+  await page.fill("#result", JSON.stringify(data));
+  await page.click("#calc");
+  if (save) await page.click("#save");
+}
+const snapshot = (page: Page) => page.evaluate((k) => localStorage.getItem(k), key);
+for (const width of [320, 390, 1280]) {
+  test("static routes, text zoom and no external dependencies " + width, async ({ page }) => {
+    const errors: string[] = [];
+    page.on("pageerror", (e) => errors.push(e.message));
+    page.on("request", (r) => {
+      if (!r.url().startsWith("http://127.0.0.1:4387/")) errors.push(r.url());
+    });
+    await page.setViewportSize({ width, height: 800 });
+    for (const file of Object.keys(manifest.files).filter((f) => f.endsWith("index.html"))) {
+      const url = "/" + file.replace("index.html", "");
+      expect((await page.goto(url))?.status()).toBe(200);
+      if (edition === "preview")
+        await expect(page.locator("header")).toContainText("開発プレビュー");
+      await expect(page.locator("h1")).toHaveCount(1);
+      for (const size of [100, 150]) {
+        const overflow = await page.evaluate((percent) => {
+          document.documentElement.style.fontSize = percent + "%";
+          return document.documentElement.scrollWidth - innerWidth;
+        }, size);
+        expect(overflow, url + " " + size).toBeLessThanOrEqual(0);
+      }
+      if (url === "/" && width === 390) await page.screenshot({ path: "generated/home.png" });
+    }
+    expect(errors).toEqual([]);
+  });
+}
+test("reading, practice and incomplete evaluations stay locked", async ({ page }) => {
+  await page.goto(column);
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+  await page.click("#read");
+  await expect(page.locator("#read")).toHaveText("既読を取り消す");
+  await page.goto("/");
+  await expect(page.locator("#resume")).toHaveText("続きから読む");
+  await submit(page, await result(page, "practice"));
+  const data = await result(page);
+  await submit(page, { ...data, passed: true }, false);
+  await expect(page.locator("#save")).toBeHidden();
+  await expect(page.locator("#score")).toContainText("取り込めません");
+  data.items[6].earned = null;
+  await submit(page, data);
+  await expect(page.locator("#score")).toContainText("未評価");
+  await page.goto(column);
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+  await expect(page.locator("[data-status]")).toHaveText("未合格");
+  await page.goto("/columns/");
+  expect(await page.content()).not.toContain(bodyText);
+});
+test("qualification, no column state, reload, history and restore", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  const data = await result(page);
+  await page.click("#retry");
+  await submit(page, data, false);
+  await expect(page.locator("#save")).toBeHidden();
+  await submit(page, await result(page));
+  await page.goto(column);
+  const details = page.locator("[data-required] details");
+  await expect(details).toHaveCount(1);
+  await expect(details).not.toHaveAttribute("open", "");
+  await expect(page.locator("[data-status]")).toHaveText("章合格");
+  const before = await snapshot(page);
+  await details.locator("summary").click();
+  await expect(details).toContainText(bodyText);
+  expect(await snapshot(page)).toBe(before);
+  expect(await page.evaluate(() => sessionStorage.length)).toBe(0);
+  await page.reload();
+  await expect(details).not.toHaveAttribute("open", "");
+  await details.locator("summary").click();
+  await page.goto("/progress/");
+  await page.goBack();
+  await expect(details).not.toHaveAttribute("open", "");
+  await page.goto("/progress/");
+  await expect(page.locator("#history")).toContainText("章合格");
+  await page.click("#export");
+  const backup = await page.inputValue("#backup-text");
+  expect(backup).not.toContain("retrieve-after-success");
+  await page.fill("#backup-text", backup.replace('"schemaVersion":1', '"schemaVersion":0'));
+  await page.click("#inspect");
+  await expect(page.locator("#replace")).toBeHidden();
+  await page.evaluate((k) => localStorage.setItem(k, "{bad"), key);
+  await page.goto(column);
+  await expect(page.locator("#warning")).toBeVisible();
+  await expect(details).toHaveCount(0);
+  await page.goto("/progress/");
+  await page.fill("#backup-text", backup);
+  await page.click("#inspect");
+  await page.click("#replace");
+  await page.goto(column);
+  await expect(details).toHaveCount(1);
+  await page.goto("/");
+  await expect(page.locator("main")).toContainText("内部修了済みの段階はありません");
+});
+test("audio, recall and next local day", async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 11, 13, 12));
+  await page.goto(unit);
+  const ok = await page
+    .locator("audio")
+    .first()
+    .evaluate(async (node: HTMLAudioElement) => {
+      await node.play();
+      node.pause();
+      return node.duration > 0;
+    });
+  expect(ok).toBe(true);
+  await page.goto("/cards/");
+  await page.locator("[data-card]:visible summary").click();
+  await page.locator("[data-card]:visible [data-ok=yes]").click();
+  await page.goto("/");
+  await expect(page.locator("#due")).toHaveText("復習 0 枚");
+  await page.clock.setFixedTime(new Date(2026, 11, 14, 12));
+  await page.reload();
+  await expect(page.locator("#due")).toHaveText("復習 1 枚");
+});
+test("copy fallback, qualification vs school and external records", async ({ page }) => {
+  await page.addInitScript(() =>
+    Object.defineProperty(navigator, "clipboard", { value: undefined }),
+  );
+  await page.goto(exam);
+  await page.click("#copy");
+  await expect(page.locator("#copy-status")).toContainText("手動");
+  await page.goto("/course/");
+  await expect(page.locator("main")).toContainText("英検5・4級は公式の CEFR 算出範囲外");
+  await expect(page.locator("section").nth(2)).toContainText("運用目標");
+  await expect(page.locator("section").nth(4)).toContainText("履修範囲");
+  await page.goto("/progress/");
+  for (const [name, value] of Object.entries({
+    day: "2026-12-13",
+    name: "記録テスト",
+    skill: "読解",
+    score: "70",
+  }))
+    await page.fill("[name=" + name + "]", value);
+  await page.click("form button");
+  await expect(page.locator("#external")).toContainText("記録テスト");
+  await expect(page.locator("#history")).toContainText("未合格");
+});
+test("no JavaScript", async ({ browser }) => {
+  const page = await browser.newPage({ javaScriptEnabled: false });
+  await page.goto("http://127.0.0.1:4387" + column);
+  await expect(page.locator("[data-lock]")).toBeVisible();
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+  await page.close();
+});

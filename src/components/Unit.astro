@@ -1,0 +1,172 @@
+---
+import type { Lesson, Plan } from "../../schemas/model.ts";
+interface Props {
+  lesson: Lesson;
+  plan: Plan;
+}
+const { lesson: l, plan: p } = Astro.props;
+const labels = {
+  diagnosis: "初見の診断",
+  explanation: "仕組み",
+  worked: "例を追う",
+  completion: "穴を埋める",
+  retrieval: "見ずに思い出す",
+  processing: "意味を取る",
+  listening: "音から選ぶ",
+  writing: "一行を書く",
+  speaking: "声で返す",
+  repetition: "聞いて繰り返す",
+  revisit: "もう一度、記憶から",
+  transfer: "別の場面で使う",
+};
+---
+
+<article data-unit={p.id}>
+  <a href={"/levels/" + p.id.slice(0, 3) + "/"}>← {p.id.slice(0, 3)} の目次</a>
+  <p class="eyebrow">
+    {l.id} <span data-status={l.id}>未合格</span>
+  </p>
+  <h1>{p.title}</h1>
+  <p>{l.introduction}</p>
+  <ul>
+    {p.objectives.map((o) => (
+      <li>{o.canDo}</li>
+    ))}
+  </ul>
+  <p>
+    前提　{p.prerequisites.join("、") || "なし"}
+    　·　合成音声は聞き取りの補助です。
+  </p>
+  {l.activities.map((a, i) => (
+    <section data-block={a.id} id={a.id}>
+      {(i === 0 || a.stage === "retrieval") && (
+        <p class="eyebrow">
+          {i === 0 ? "01　理解する" : "02　使ってみる"}　約10分
+        </p>
+      )}
+      <h2>{labels[a.stage]}</h2>
+      {a.stage === "explanation" && (
+        <>
+          {l.words.map((w) => (
+            <div class="panel">
+              <a lang="en" href={"/words/" + w.id + "/"}>
+                {w.lemma}
+              </a>
+              　{w.pos}　{w.ipa}
+              <p>
+                {w.meaning} {w.register}
+              </p>
+              <audio
+                controls
+                preload="none"
+                aria-label={w.lemma}
+                src={"/audio/" + w.audio.id + ".wav"}
+              ></audio>
+            </div>
+          ))}
+          {l.phonology.map((h) => (
+            <p>
+              {h.rule} {h.contrast}
+            </p>
+          ))}
+          {l.constructions.map((g) => (
+            <div class="callout">
+              <strong>{g.form}</strong>
+              <p>
+                {g.meaning} {g.conditions}
+              </p>
+              {g.contrast}
+            </div>
+          ))}
+          {l.sentences
+            .filter((s) => l.words.some((w) => w.exampleRef === s.id))
+            .map((s) => (
+              <div class="example">
+                <b lang="en">{s.en}</b>
+                <p>
+                  {s.ja}　{s.analysis}
+                </p>
+                <audio
+                  controls
+                  preload="none"
+                  aria-label={s.en}
+                  src={"/audio/" + s.audio.id + ".wav"}
+                ></audio>
+              </div>
+            ))}
+        </>
+      )}
+      <p>{a.prompt}</p>
+      {a.sentenceRef && (
+        <audio
+          controls
+          preload="none"
+          aria-label="課題の音声"
+          src={
+            "/audio/" +
+            l.sentences.find((s) => s.id === a.sentenceRef)!.audio.id +
+            ".wav"
+          }
+        ></audio>
+      )}
+      {["explanation", "worked"].includes(a.stage) ? (
+        <div class="callout">
+          <strong>{a.answer}</strong>
+          <p>{a.reason}</p>
+        </div>
+      ) : (
+        <details>
+          <summary>答えと理由</summary>
+          <strong>{a.answer}</strong>
+          <p>{a.reason}</p>
+        </details>
+      )}
+    </section>
+  ))}
+  <h2>振り返り</h2>
+  <p>{l.summary}</p>
+  <button id="read" type="button">
+    既読にする
+  </button>{" "}
+  <a class="primary" href={"/exam/" + p.id + "/"}>
+    章試験へ
+  </a>
+  <h2>発展コラム</h2>
+  <p>任意の読み物です。開閉も読了も記録しません。</p>
+  {l.columns.map((c) => (
+    <section
+      class="panel"
+      id={c.id}
+      data-required={c.requiredUnitRefs.join(" ")}
+    >
+      <h3>{c.title}</h3>
+      <p>{c.summaryQuestion}</p>
+      <p data-lock>
+        {c.requiredUnitRefs.join("・")} の進級試験に合格すると読めます。
+      </p>
+      <template>
+        <details>
+          <summary>本文を読む</summary>
+          {c.blocks.map((b) => (
+            <p>{b.body}</p>
+          ))}
+          <h4>根拠と限界</h4>
+          {c.claims.map((claim) => (
+            <p>
+              {claim.statement}（{claim.status}）{claim.limitations}{" "}
+              {claim.evidence.map((e) => (
+                <a href={"/sources/#" + e.sourceRef}>{e.locator}</a>
+              ))}
+            </p>
+          ))}
+        </details>
+      </template>
+    </section>
+  ))}
+  <p>
+    参照資料　
+    {l.sourceRefs.map((id) => (
+      <a href={"/sources/#" + id}>{id}　</a>
+    ))}
+  </p>
+</article>
