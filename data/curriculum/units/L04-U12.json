@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U12",
+  "rightsRef": "author",
+  "title": "A2総合・初見の説明",
+  "prerequisites": [
+    "L04-U11"
+  ],
+  "objectives": [
+    {
+      "id": "L04-U12-reading",
+      "skill": "reading",
+      "canDo": "公共サービスの資料が示す事実と提案の根拠を、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L04-U12-listening",
+      "skill": "listening",
+      "canDo": "公共サービスの資料が示す事実と提案の根拠を、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L04-U12-writing",
+      "skill": "writing",
+      "canDo": "公共サービスの資料が示す事実と提案の根拠が伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、主張・根拠と代案の接続を適切に使う"
+    },
+    {
+      "id": "L04-U12-speaking",
+      "skill": "speaking",
+      "canDo": "公共サービスの資料が示す事実と提案の根拠を音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、要点と対比への焦点を意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-003",
+      "objectiveRef": "L04-U12-listening",
+      "teachingRef": "L04-U12-explanation",
+      "practiceRef": "L04-U12-listening",
+      "rationale": "公共サービスの資料を比較し提案を質疑する場面で「社会的説明の要点を聞く」を音声から識別する。"
+    },
+    {
+      "itemRef": "junior-006",
+      "objectiveRef": "L04-U12-reading",
+      "teachingRef": "L04-U12-explanation",
+      "practiceRef": "L04-U12-processing",
+      "rationale": "公共サービスの資料を比較し提案を質疑する場面で「社会的文章の要点を読む」を本文の手掛かりで判断する。"
+    },
+    {
+      "itemRef": "junior-009",
+      "objectiveRef": "L04-U12-speaking",
+      "teachingRef": "L04-U12-explanation",
+      "practiceRef": "L04-U12-speaking",
+      "rationale": "公共サービスの資料を比較し提案を質疑する場面で「資料について理由を述べ合う」を発話で表し、伝わるかを確かめる。"
+    },
+    {
+      "itemRef": "junior-012",
+      "objectiveRef": "L04-U12-speaking",
+      "teachingRef": "L04-U12-explanation",
+      "practiceRef": "L04-U12-speaking",
+      "rationale": "公共サービスの資料を比較し提案を質疑する場面で「資料に基づく意見発表」を発話で表し、伝わるかを確かめる。"
+    },
+    {
+      "itemRef": "junior-015",
+      "objectiveRef": "L04-U12-writing",
+      "teachingRef": "L04-U12-explanation",
+      "practiceRef": "L04-U12-writing",
+      "rationale": "公共サービスの資料を比較し提案を質疑する場面で「資料への意見と理由を書く」を英文にして伝える。"
+    }
+  ],
+  "senseRefs": [
+    "L04-U12.change.modify",
+    "L04-U12.reason.cause",
+    "L04-U12.service.public"
+  ],
+  "constructionRefs": [
+    "L04-U12.argument"
+  ],
+  "phonologyRefs": [
+    "L04-U12.sound.emphasis"
+  ],
+  "exam": {
+    "id": "test-L04-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L04-U12-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The library closes at six. Most workers finish at six. The town may keep the library open until eight on Fridays. 何が問題で何が検討中でしょう。",
+        "instructions": "公共サービスについて二つ以上の具体的事実と選択肢を提示。事実・意見・見込みを区別し、反対意見も資料を使えば許容。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L04-U12-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "バスの減便で通院しづらいこと、午前の便を追加する案と費用の問題を短く紹介し、課題と提案の要点を問う。",
+        "instructions": "公共サービスについて二つ以上の具体的事実と選択肢を提示。事実・意見・見込みを区別し、反対意見も資料を使えば許容。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L04-U12-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "公園の利用が朝は十人、夜は五十人。照明を増やす案への意見と理由、もう一つの方法を英語で書いてください。",
+        "instructions": "公共サービスについて二つ以上の具体的事実と選択肢を提示。事実・意見・見込みを区別し、反対意見も資料を使えば許容。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L04-U12-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "図書館の席が二十、昼の希望者が三十という資料を基に提案を発表し、相手の代案に理由を添えて応じてください。",
+        "instructions": "公共サービスについて二つ以上の具体的事実と選択肢を提示。事実・意見・見込みを区別し、反対意見も資料を使えば許容。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

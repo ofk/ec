@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U08",
+  "rightsRef": "author",
+  "title": "時・理由・条件の副詞節、基本的な仮定法",
+  "prerequisites": [
+    "L04-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L04-U08-reading",
+      "skill": "reading",
+      "canDo": "現実の条件・時点・理由と仮の状況の違いを、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L04-U08-listening",
+      "skill": "listening",
+      "canDo": "現実の条件・時点・理由と仮の状況の違いを、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L04-U08-writing",
+      "skill": "writing",
+      "canDo": "現実の条件・時点・理由と仮の状況の違いが伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、時・理由・条件節と反事実を適切に使う"
+    },
+    {
+      "id": "L04-U08-speaking",
+      "skill": "speaking",
+      "canDo": "現実の条件・時点・理由と仮の状況の違いを音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、仮定節末の区切りを意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-079",
+      "objectiveRef": "L04-U08-writing",
+      "teachingRef": "L04-U08-explanation",
+      "practiceRef": "L04-U08-writing",
+      "rationale": "現実の対策と仮の代案を比べる場面で「基本仮定法」を英文にして伝える。"
+    }
+  ],
+  "senseRefs": [
+    "L04-U08.would.hypothetical",
+    "L04-U08.could.potential",
+    "L04-U08.if.unreal"
+  ],
+  "constructionRefs": [
+    "L04-U08.conditional"
+  ],
+  "phonologyRefs": [
+    "L04-U08.sound.conditionalBeat"
+  ],
+  "exam": {
+    "id": "test-L04-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L04-U08-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I have no bike. If I had one, I could go now. 現在の事実と想像上の可能性を説明してください。",
+        "instructions": "when・because・実際にありうる if と現時点の事実に反する if＋過去、would / could＋原形を区別。過去完了の仮定は出さない。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L04-U08-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "会場が狭いので外で待つという決定と、広ければ座れるのにという仮定を聞かせ、理由と想定を問う。",
+        "instructions": "when・because・実際にありうる if と現時点の事実に反する if＋過去、would / could＋原形を区別。過去完了の仮定は出さない。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L04-U08-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "今は時間がない。もっと時間があれば毎朝歩くのに、という二文を書いてください。",
+        "instructions": "when・because・実際にありうる if と現時点の事実に反する if＋過去、would / could＋原形を区別。過去完了の仮定は出さない。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L04-U08-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "雨が止んだら出かけると話し、車があればどうするかと聞かれたら現在の事実とは違う想定で答えてください。",
+        "instructions": "when・because・実際にありうる if と現時点の事実に反する if＋過去、would / could＋原形を区別。過去完了の仮定は出さない。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U10",
+  "rightsRef": "author",
+  "title": "代名詞の照応・文章のつながり",
+  "prerequisites": [
+    "L04-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L04-U10-reading",
+      "skill": "reading",
+      "canDo": "直接引用における発言者と人称の対応を、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L04-U10-listening",
+      "skill": "listening",
+      "canDo": "直接引用における発言者と人称の対応を、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L04-U10-writing",
+      "skill": "writing",
+      "canDo": "直接引用における発言者と人称の対応が伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、発言の引用と照応を適切に使う"
+    },
+    {
+      "id": "L04-U10-speaking",
+      "skill": "speaking",
+      "canDo": "直接引用における発言者と人称の対応を音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、引用境界の音調を意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-022",
+      "objectiveRef": "L04-U10-writing",
+      "teachingRef": "L04-U10-explanation",
+      "practiceRef": "L04-U10-writing",
+      "rationale": "誰の発言かを保って伝える場面で「引用符」を英文にして伝える。"
+    }
+  ],
+  "senseRefs": [
+    "L04-U10.say.speak",
+    "L04-U10.reply.respond",
+    "L04-U10.quote.words"
+  ],
+  "constructionRefs": [
+    "L04-U10.quote"
+  ],
+  "phonologyRefs": [
+    "L04-U10.sound.quoteTone"
+  ],
+  "exam": {
+    "id": "test-L04-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L04-U10-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I need a map, said Jo. I have one, replied Mina. 原文には引用符が欠けています。各発言者と one の指す物を特定してください。",
+        "instructions": "引用符を含む文の記録・修正、発言者の切替、it と one の照応。引用内の人称を勝手に変えない。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L04-U10-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "別々の二人の短い発言を発言者付きで読み、誰の I かと it の指示対象を問う。",
+        "instructions": "引用符を含む文の記録・修正、発言者の切替、it と one の照応。引用内の人称を勝手に変えない。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L04-U10-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "ジョンが英語で「この鍵は私のです」、メイが「それを使っていい？」と答えた。英語の引用符を使って記録してください。",
+        "instructions": "引用符を含む文の記録・修正、発言者の切替、it と one の照応。引用内の人称を勝手に変えない。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L04-U10-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "友人二人の短い問答を発言者が分かるように再現し、誰の持ち物かを聞かれたら答えてください。",
+        "instructions": "引用符を含む文の記録・修正、発言者の切替、it と one の照応。引用内の人称を勝手に変えない。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

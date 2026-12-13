@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U05",
+  "rightsRef": "author",
+  "title": "不定詞の補部・目的用法",
+  "prerequisites": [
+    "L04-U04"
+  ],
+  "objectives": [
+    {
+      "id": "L04-U05-reading",
+      "skill": "reading",
+      "canDo": "目的・方法・行為者を表す不定詞の区別を、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L04-U05-listening",
+      "skill": "listening",
+      "canDo": "目的・方法・行為者を表す不定詞の区別を、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L04-U05-writing",
+      "skill": "writing",
+      "canDo": "目的・方法・行為者を表す不定詞の区別が伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、目的・補部・疑問詞と形式主語を適切に使う"
+    },
+    {
+      "id": "L04-U05-speaking",
+      "skill": "speaking",
+      "canDo": "目的・方法・行為者を表す不定詞の区別を音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、不定詞の toを意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-037",
+      "objectiveRef": "L04-U05-writing",
+      "teachingRef": "L04-U05-explanation",
+      "practiceRef": "L04-U05-writing",
+      "rationale": "初めての人に操作方法を教える場面で「目的語to不定詞」を英文にして伝える。"
+    },
+    {
+      "itemRef": "junior-038",
+      "objectiveRef": "L04-U05-reading",
+      "teachingRef": "L04-U05-explanation",
+      "practiceRef": "L04-U05-processing",
+      "rationale": "初めての人に操作方法を教える場面で「目的語疑問詞to」を本文の手掛かりで判断する。"
+    },
+    {
+      "itemRef": "junior-043",
+      "objectiveRef": "L04-U05-writing",
+      "teachingRef": "L04-U05-explanation",
+      "practiceRef": "L04-U05-writing",
+      "rationale": "初めての人に操作方法を教える場面で「二重目的語と疑問詞to」を英文にして伝える。"
+    },
+    {
+      "itemRef": "junior-050",
+      "objectiveRef": "L04-U05-writing",
+      "teachingRef": "L04-U05-explanation",
+      "practiceRef": "L04-U05-writing",
+      "rationale": "初めての人に操作方法を教える場面で「形式主語とfor句」を英文にして伝える。"
+    },
+    {
+      "itemRef": "junior-074",
+      "objectiveRef": "L04-U05-reading",
+      "teachingRef": "L04-U05-explanation",
+      "practiceRef": "L04-U05-processing",
+      "rationale": "初めての人に操作方法を教える場面で「to不定詞」を本文の手掛かりで判断する。"
+    }
+  ],
+  "senseRefs": [
+    "L04-U05.how.method",
+    "L04-U05.learn.acquire",
+    "L04-U05.teach.instruct"
+  ],
+  "constructionRefs": [
+    "L04-U05.infinitive"
+  ],
+  "phonologyRefs": [
+    "L04-U05.sound.infWeak"
+  ],
+  "exam": {
+    "id": "test-L04-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L04-U05-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We went to the lab to learn how to print a map. 行き先、目的、学ぶ手順の対象を答えてください。",
+        "instructions": "want to、learn how to、teach 人 how to、It is ... for 人 to と目的の to を配分。動作主と方法を変える。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L04-U05-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "使い方を学びたい人と、その人に機器の止め方を教えた人を分けて読み、役割を問う。",
+        "instructions": "want to、learn how to、teach 人 how to、It is ... for 人 to と目的の to を配分。動作主と方法を変える。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L04-U05-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "画像を保存したい。アヤが私に保存の仕方を教えた。今は私には保存は簡単だ。三文で説明してください。",
+        "instructions": "want to、learn how to、teach 人 how to、It is ... for 人 to と目的の to を配分。動作主と方法を変える。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L04-U05-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "印刷方法を学ぶために来たと述べ、何を教えればよいか聞かれたら依頼を具体化してください。",
+        "instructions": "want to、learn how to、teach 人 how to、It is ... for 人 to と目的の to を配分。動作主と方法を変える。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

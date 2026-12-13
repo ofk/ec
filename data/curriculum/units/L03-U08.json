@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L03-U08",
+  "rightsRef": "author",
+  "title": "現在完了の入口",
+  "prerequisites": [
+    "L03-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L03-U08-reading",
+      "skill": "reading",
+      "canDo": "済んだ作業と現在残っている作業を、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L03-U08-listening",
+      "skill": "listening",
+      "canDo": "済んだ作業と現在残っている作業を、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L03-U08-writing",
+      "skill": "writing",
+      "canDo": "済んだ作業と現在残っている作業が伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、完了と現在の関連を適切に使う"
+    },
+    {
+      "id": "L03-U08-speaking",
+      "skill": "speaking",
+      "canDo": "済んだ作業と現在残っている作業を音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、have の短縮を意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-069",
+      "objectiveRef": "L03-U08-writing",
+      "teachingRef": "L03-U08-explanation",
+      "practiceRef": "L03-U08-writing",
+      "rationale": "作業が済んだか報告する場面で「現在完了」を英文にして伝える。"
+    }
+  ],
+  "senseRefs": [
+    "L03-U08.finish.complete",
+    "L03-U08.already.byNow",
+    "L03-U08.yet.untilNow"
+  ],
+  "constructionRefs": [
+    "L03-U08.perfect"
+  ],
+  "phonologyRefs": [
+    "L03-U08.sound.contractHave"
+  ],
+  "exam": {
+    "id": "test-L03-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 30,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L03-U08-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We have already finished the map. We have not finished the report yet. 今見せられる物と残る作業は？",
+        "instructions": "have、has と過去分詞、already、yet を使う。昨日など終了した特定の時点との組合せを避ける。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L03-U08-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "ある二つの品目について既に終わった検査とまだの検査を短縮形を含めて読み、どちらが出荷可能か問う。",
+        "instructions": "have、has と過去分詞、already、yet を使う。昨日など終了した特定の時点との組合せを避ける。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L03-U08-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "箱詰めはもう済んだが、伝票はまだ書き終えていないことを現在完了で報告してください。",
+        "instructions": "have、has と過去分詞、already、yet を使う。昨日など終了した特定の時点との組合せを避ける。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L03-U08-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "相手に清掃が終わったか聞き、逆に自分の担当を問われたら既に済んだと答えてください。",
+        "instructions": "have、has と過去分詞、already、yet を使う。昨日など終了した特定の時点との組合せを避ける。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

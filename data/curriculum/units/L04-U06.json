@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U06",
+  "rightsRef": "author",
+  "title": "-ing節の補部・主語",
+  "prerequisites": [
+    "L04-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L04-U06-reading",
+      "skill": "reading",
+      "canDo": "行為を指す動名詞の主語と目的語を、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L04-U06-listening",
+      "skill": "listening",
+      "canDo": "行為を指す動名詞の主語と目的語を、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L04-U06-writing",
+      "skill": "writing",
+      "canDo": "行為を指す動名詞の主語と目的語が伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、動名詞の主語と目的語を適切に使う"
+    },
+    {
+      "id": "L04-U06-speaking",
+      "skill": "speaking",
+      "canDo": "行為を指す動名詞の主語と目的語を音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、長い主語の切れ目を意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-041",
+      "objectiveRef": "L04-U06-speaking",
+      "teachingRef": "L04-U06-explanation",
+      "practiceRef": "L04-U06-speaking",
+      "rationale": "作業習慣の利点と避けたい行動を述べる場面で「基本動名詞」を発話で表し、伝わるかを確かめる。"
+    },
+    {
+      "itemRef": "junior-036",
+      "objectiveRef": "L04-U06-writing",
+      "teachingRef": "L04-U06-explanation",
+      "practiceRef": "L04-U06-writing",
+      "rationale": "作業習慣の利点と避けたい行動を述べる場面で「目的語動名詞」を英文にして伝える。"
+    },
+    {
+      "itemRef": "junior-075",
+      "objectiveRef": "L04-U06-writing",
+      "teachingRef": "L04-U06-explanation",
+      "practiceRef": "L04-U06-writing",
+      "rationale": "作業習慣の利点と避けたい行動を述べる場面で「動名詞」を英文にして伝える。"
+    }
+  ],
+  "senseRefs": [
+    "L04-U06.enjoy.like",
+    "L04-U06.avoid.prevent",
+    "L04-U06.reading.activity"
+  ],
+  "constructionRefs": [
+    "L04-U06.gerund"
+  ],
+  "phonologyRefs": [
+    "L04-U06.sound.gerundStress"
+  ],
+  "exam": {
+    "id": "test-L04-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L04-U06-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Reading in bed is fun for Jo. I avoid reading in the dark. 誰にとって何が楽しく、誰が何を避けますか。",
+        "instructions": "enjoy と avoid の目的語、主語となる動名詞句を必ず扱う。進行中の動作とは区別する。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L04-U06-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "花を育てるのが好きな人と、夜に水をやるのを避ける人を対比して名前を問う。",
+        "instructions": "enjoy と avoid の目的語、主語となる動名詞句を必ず扱う。進行中の動作とは区別する。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L04-U06-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "私は料理を楽しむ。夜遅く食べることは避ける。朝作ることは便利だ。いずれも動名詞を使ってください。",
+        "instructions": "enjoy と avoid の目的語、主語となる動名詞句を必ず扱う。進行中の動作とは区別する。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L04-U06-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "楽しんでいる活動と避けている習慣を話し、相手が理由を問うたら答えてください。",
+        "instructions": "enjoy と avoid の目的語、主語となる動名詞句を必ず扱う。進行中の動作とは区別する。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

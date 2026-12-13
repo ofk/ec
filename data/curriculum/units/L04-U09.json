@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U09",
+  "rightsRef": "author",
+  "title": "比較・範囲・程度の拡張、現在完了進行形",
+  "prerequisites": [
+    "L04-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L04-U09-reading",
+      "skill": "reading",
+      "canDo": "開始時点・継続期間・比較対象を、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L04-U09-listening",
+      "skill": "listening",
+      "canDo": "開始時点・継続期間・比較対象を、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L04-U09-writing",
+      "skill": "writing",
+      "canDo": "開始時点・継続期間・比較対象が伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、現在完了進行と期間比較を適切に使う"
+    },
+    {
+      "id": "L04-U09-speaking",
+      "skill": "speaking",
+      "canDo": "開始時点・継続期間・比較対象を音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、have been の連続を意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-070",
+      "objectiveRef": "L04-U09-writing",
+      "teachingRef": "L04-U09-explanation",
+      "practiceRef": "L04-U09-writing",
+      "rationale": "待ち時間と継続中の作業を比較する場面で「現在完了進行」を英文にして伝える。"
+    }
+  ],
+  "senseRefs": [
+    "L04-U09.since.start",
+    "L04-U09.long.duration",
+    "L04-U09.wait.await"
+  ],
+  "constructionRefs": [
+    "L04-U09.duration"
+  ],
+  "phonologyRefs": [
+    "L04-U09.sound.beenWeak"
+  ],
+  "exam": {
+    "id": "test-L04-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L04-U09-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I have been waiting since noon. Ken has been waiting for twenty minutes. It is one now. 長く待っているのは誰で何分差ですか。",
+        "instructions": "have / has been＋動詞の -ing 形、since と for、How long、longer than を扱う。現在時刻は明示。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L04-U09-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "二人の作業開始時刻を現在完了進行形で伝え、現在時刻を添え、どちらが長く続けたか問う。",
+        "instructions": "have / has been＋動詞の -ing 形、since と for、How long、longer than を扱う。現在時刻は明示。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L04-U09-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "午前九時からずっと働いており、今は正午で、サムより一時間長いという連絡を書いてください。",
+        "instructions": "have / has been＋動詞の -ing 形、since と for、How long、longer than を扱う。現在時刻は明示。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L04-U09-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "待ち始めてからの長さを相手に尋ね、自分の開始時刻を答えたうえで二人を比較してください。",
+        "instructions": "have / has been＋動詞の -ing 形、since と for、How long、longer than を扱う。現在時刻は明示。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}

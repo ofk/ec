@@ -56,3 +56,20 @@ test("school scope and readiness cannot award a qualification", () => {
   c.levels[4].milestones.pop();
   expect(checkOutline(c, sources, [])[0].code).toBe("MS-01");
 });
+
+test("school alignment keeps all missing teaching and word-count requirements visible", () => {
+  const baseline = school.parse(json("reference-data/school.json"));
+  const plans = readdirSync("data/curriculum/units")
+    .map((f) => plan.parse(json("data/curriculum/units/" + f)))
+    .filter((p) => p.id <= "L04-U12");
+  expect(plans).toHaveLength(60);
+  const items = plans.flatMap((p) => p.schoolMappings.map((m) => m.itemRef));
+  expect(new Set(items).size).toBe(items.length);
+  for (const item of baseline.items.filter(
+    (x) => !["activity-015", "primary-022", "junior-023"].includes(x.id),
+  )) {
+    expect(
+      plans.find((p) => p.id === item.unitRef)?.schoolMappings.some((m) => m.itemRef === item.id),
+    ).toBe(true);
+  }
+});

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L03-U10",
+  "rightsRef": "author",
+  "title": "可能・義務・助言・否定",
+  "prerequisites": [
+    "L03-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L03-U10-reading",
+      "skill": "reading",
+      "canDo": "許可・助言・義務・禁止の強さを、初見の英文から読み取る",
+      "criterion": "指定された二つ以上の情報を本文の表現に結び付けて答える"
+    },
+    {
+      "id": "L03-U10-listening",
+      "skill": "listening",
+      "canDo": "許可・助言・義務・禁止の強さを、文字を見ずに聞き取る",
+      "criterion": "発話の要点と指定された詳細を区別し、日本語または英語で再現する"
+    },
+    {
+      "id": "L03-U10-writing",
+      "skill": "writing",
+      "canDo": "許可・助言・義務・禁止の強さが伝わる短い英文を書く",
+      "criterion": "必要な情報を落とさず、許可・助言・禁止の区別を適切に使う"
+    },
+    {
+      "id": "L03-U10-speaking",
+      "skill": "speaking",
+      "canDo": "許可・助言・義務・禁止の強さを音声で伝え、相手と確認する",
+      "criterion": "聞き手が対象を特定できるように話し、助動詞と否定のまとまりを意識して質問にも応じる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-028",
+      "objectiveRef": "L03-U10-speaking",
+      "teachingRef": "L03-U10-explanation",
+      "practiceRef": "L03-U10-speaking",
+      "rationale": "施設の利用許可と注意点を確認する場面で「may疑問」を発話で表し、伝わるかを確かめる。"
+    }
+  ],
+  "senseRefs": [
+    "L03-U10.may.permission",
+    "L03-U10.should.advice",
+    "L03-U10.must.obligation"
+  ],
+  "constructionRefs": [
+    "L03-U10.permission"
+  ],
+  "phonologyRefs": [
+    "L03-U10.sound.modalNot"
+  ],
+  "exam": {
+    "id": "test-L03-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 30,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L03-U10-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "You should bring water. You must not bring glass. 勧めと禁止をそれぞれ説明してください。",
+        "instructions": "May I ...? と許可、should の助言、must / must not、do not have to の違い。禁止と不要の言い換えを誤らない。 必要な情報を問う。対応する表現を根拠に含めさせる。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "指定された情報の正確さ3点、根拠となる語句との対応2点。日本語の同義表現を許容。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L03-U10-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "会場で荷物を置いてよいが、出口を塞いではいけないと音声で指示し、許可と禁止を区別させる。",
+        "instructions": "May I ...? と許可、should の助言、must / must not、do not have to の違い。禁止と不要の言い換えを誤らない。 明瞭な速さで二度まで読み、再生前に聞き取る点を指定する。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要点の把握3点、指定された詳細2点。要点を損なわない綴りの差は問わない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L03-U10-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "ここで写真を撮ってよいか、また荷物を預けたほうがよいかを来館者の立場から質問してください。",
+        "instructions": "May I ...? と許可、should の助言、must / must not、do not have to の違い。禁止と不要の言い換えを誤らない。 情報を二点以上指定。自然で意味の合う別表現も認める。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "要求された内容2点、対象の文法・語法2点、綴りと句読法1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L03-U10-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "図書館で席を移ってよいか may で尋ね、職員が示した利用条件を復唱してください。",
+        "instructions": "May I ...? と許可、should の助言、must / must not、do not have to の違い。禁止と不要の言い換えを誤らない。 役割を定め、一度は応答に応じた追質問をする。 既習の短い日常表現を用い、場面固有の名詞には訳を添える。",
+        "rubric": "意図の達成2点、対象表現1点、音声の明瞭さ1点、追質問への応答1点。特定の地域の発音は要求しない。"
+      }
+    ]
+  }
+}
