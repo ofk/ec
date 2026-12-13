@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## 発音・品詞・送受信を扱う8章の照合（2026-12-13）
+
+L02の書誌は `47ad410`。これまで再現に課題のあった[音声学の資料](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/)はPDFのWeb抽出行1653・1667・1870・3163・3260、母音の音響研究は67〜69・124〜126で一致。行番号を除きtrim、NFC、LF結合。品詞の資料は[同一記事の確認できたURL](https://dictionary.cambridge.org/uk/grammar/british-grammar/phrase)を採用。[send](https://dictionary.cambridge.org/dictionary/english/send) と [get](https://dictionary.cambridge.org/dictionary/english/get) は旧抜粋の指紋が復元できず、同一語義を示す定義1行の範囲を明記して再計算。連結の資料も含め、新たに確定した6資料の指紋を別担当が独立に再現。L00-U02〜U06・U09〜U11と8コラムの承認を更新。確認済み70/86。 `mise run gate` は53件合格（`generated/ref0Gate.log`）。
+
 ## L02の会話・予定調整と証拠の範囲（2026-12-13）
 
 L04の書誌は `d2efe0e`。過去形の研究と比較・副詞・依頼などの原資料12点を確認。L02-U07・U08と他10章を分けて独立AIが対象箇所の指紋を再現し、本文・コラム24件を再審査。公開本文と検索で参照した抜粋の範囲を各書誌に維持。64/86点の確認が済み、残る22点はL00。 `mise run gate` は53件合格（`generated/ref2Gate.log`）。

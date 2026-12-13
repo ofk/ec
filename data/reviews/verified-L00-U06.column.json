@@ -1,0 +1,29 @@
+{
+  "id": "verified-L00-U06.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U06.column",
+  "contentHash": "7df11f87739b87838ac8d37fbe72c96e5f34ca5ef8fc8cf2911a9dd98a47ab19",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes, Typical word-class suffixes, Phrase classes の検索表示中の本文抜粋。指紋は複数品詞・接尾辞・主要部に関する各段落。",
+      "check": "Major word classes と Typical word-class suffixes を新しいURLの本文で確認した。一つの形が複数の品詞に使われ得ること、接尾辞は手掛かりでも常に判定できるわけではないことが主張に合う。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "a と We に続く二つの枠で plan の分布を検査し、仕事一般を表す work が一方に入らなくても名詞を否定しない。数え方で解釈が変わる場合に注意を促し、辞書内の構造まで推定しない説明が適切である。 本文・配点等の継承元は scope-L00-U06.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。a plan と We plan. で同形を二つの枠に入れ、a work では数え方と解釈が動く反例まで示す。今回照合した順位にはこの検査の成否を決める役割がない。本文と wordClass の参照範囲は同一であり、旧証跡に基づく95点を引き継げる。 旧審査 hear-L00-U06.column の判断と指摘を継承。前版 phrases-L00-U06.column（codex-daily）の出典照合・審査を継承。分布を調べる二つの枠で plan の用法を切り分ける。work に a を付ける場合には数えられる解釈への変化も伴うと指摘し、検査失敗を品詞の不在としない。追加の about the plan は名詞の解釈を独立に支える。 今回の聴解追加を照合。plan の分布を音から確かめ、名詞の環境から動詞の環境への対比を保っている。"
+}

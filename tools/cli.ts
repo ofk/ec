@@ -132,6 +132,15 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/connectedSpeech.json":
+    "b65d41315c9d6fa270abd6e346271ec3503f30a07f632f06e23415566f274b42",
+  "data/sources/getEntry.json": "a980a4ebf9378d6d017bf66a268629682613dfb76af682082205e23d72aa3a01",
+  "data/sources/linguistics2.json":
+    "ff830ddb9d8e0667dcc7264436f7a61fdebcff7118399b4159b44c50d8b91014",
+  "data/sources/pinTrajectory.json":
+    "85476fe5ad6803f5b62d7b97ac754ba89d5bdf88c36c503163d5f00a640b0ae9",
+  "data/sources/sendEntry.json": "f219a60714eb8aaf35e63c4e50f484d85ecb27b15b43c4928d34254c8695904a",
+  "data/sources/wordClass.json": "d79ea9caa95d708605701cbf3d58707f698575e7f28aee9a2be864fae5f4e0e6",
   "data/sources/dailyChoice.json":
     "8b84e7d16be9c5d2d8695b484e918ff14c21619aab435930d41ed231e26f58d9",
   "data/sources/dailyCount.json":

@@ -1,0 +1,29 @@
+{
+  "id": "verified-L00-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U02.column",
+  "contentHash": "b659e6e4946980fd316bcb284a0d61a6ebc6c92cf8aef36a4d16f089483db631",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "pinTrajectory",
+      "locator": "University of Pennsylvania Working Papers in Linguistics 16(2) §§2.1–2.3, 4。指紋は測定・結果の抽出行（F1・F2の測定時点、95 Hz・30 ms の箇所）。",
+      "check": "§§2.1〜2.3、図2の説明と§4を原文で確認。中点での母音群の差は有意でなく、20%と80%の距離は pin 群で平均95 Hz、持続時間は平均30 ms 短い。両指標の相関は0.762。J の調整後の推定差で、個々の判別閾値ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "語中の母音とその時間的な中点を区別し、二時点を比較する理由を示す。二点間の距離と持続時間の相関、途中の往復を捉えきれない限界、聞き取り実験は別途必要という三点が妥当である。 本文・配点等の継承元は scope-L00-U02.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。旧証跡の一話者の母音中点と20％から80％までの距離を分けた説明を照合。長さとの相関、聞き取りへの一般化の限界も同じで、原表に pin がないことは音響比較の採点を変えない。 旧審査 hear-L00-U02.column の判断と指摘を継承。前版 phrases-L00-U02.column（codex-daily）の出典照合・審査を継承。母音の中点と二点間の距離が別の答えを出す理由を、発音の時間変化から導く。持続時間との相関や標本の限界も適切。追加の pins では語尾も変わるが、比較の対象は元の pen と pin と明示され、実験結果を合成音声へ延長していない。 今回の聴解追加を照合。棚札を読む新しい例は両母音を区別する発音を前提とする。方言にまたがる知覚や測定結果の実証には使っていない。"
+}

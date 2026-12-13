@@ -1,0 +1,29 @@
+{
+  "id": "verified-L00-U09.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U09.column",
+  "contentHash": "4532324c48290f3eca9f4fb8e65e61be52ab0a447be845d900953861640aee9e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes, Typical word-class suffixes, Phrase classes の検索表示中の本文抜粋。指紋は複数品詞・接尾辞・主要部に関する各段落。",
+      "check": "主要部に先行する要素と後続する要素を列挙した原文を新URLで確認した。強調位置を変える比較は本章独自の検査で、原典による発音実験の結果とは扱わない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "訂正で強調される語と探す物の種類を示す語を分け、机の上のファイルという例で最後の名詞を選ぶ仮説を検査している。会話の省略や理論上の分析についての留保もあり、従来の採点を維持する。 本文・配点等の継承元は scope-L00-U09.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。主要部を語末や強調の位置だけで決めないことを、机の上のファイルや訂正の例で示す。場所の後置と会話の省略を区別する本文を再読。句の根拠は旧審査の Cambridge 照合を継承し、今回確認した音声の範囲はこの文法分析を拡張しない。依存書誌の状態だけによる指紋変更で、95点を維持。 旧審査 hear-L00-U09.column の判断と指摘を継承。前版 phrases-L00-U09.column（codex-daily）の出典照合・審査を継承。主要部と訂正で目立つ位置を区別し、場所を後置すると最後の名詞だけでは探す対象を選べないと示す。追加した the file from last year でも同じ検査が使える。名詞の省略が起こる会話への適用限界も明示した。 今回の聴解追加を照合。強調位置と主要部を分ける説明を保持。新しいと聞いた箇所の後の名詞で物の種類を選べる。"
+}

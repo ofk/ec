@@ -1,0 +1,34 @@
+{
+  "id": "verified-L00-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U10.column",
+  "contentHash": "961fd96e87e16e9bb1594c55be2d2491e7c0c2a734abaee872840736ca46031f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "sendEntry",
+      "locator": "Cambridge Business English Dictionary, COMMUNICATIONS のメールなどを送る語義。検索で閲覧した定義1行、etc. と末尾のコロンを含み、前後空白を除きUTF-8、改行なし。",
+      "check": "更新した定義行は物などを別の場所へ向かわせる語義に対応する。通信障害の例は本章で考えた検査で、配送の信頼性を資料から推定していない。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "get, A1 [T] の受領の語義。検索で閲覧した受領の定義1行、末尾のコロンを含み、前後空白を除きUTF-8、改行なし。",
+      "check": "今回照合した受領の定義から、誰が送ったかまでは分からない。複数ある get の意味のうち、この定義を選んだ範囲で前回の主張を維持できる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "送付後に中断する可能性と別の共同作業者から受け取った可能性を並べた反例が、送り手と受け手を同一視しない分析を支える。原典の語義と作業手順の例を分け、実際の到着を保証しない従来の評価が妥当。 本文・配点等の継承元は scope-L00-U10.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。送信の中断と別人からの受領という双方向の反例、作業の流れと実績の区別を再読。send と get の辞書照合は旧記録の範囲を継承。新たな語義や証拠の追加はなく、比較の前提や適用限界に基づく95点は変わらない。 旧審査 hear-L00-U10.column の判断と指摘を継承。前版 phrases-L00-U10.column（codex-daily）の出典照合・審査を継承。送信後の中断と別人からの受領を対にした検討があり、ファイルが見当たらない事実だけでは未送信を示せないという追加活動と整合する。Cambridge の該当定義二件を検索表示で照合済み。抽出行の指紋は独立再現未確認。 今回の聴解追加を照合。両方の動作を別々に述べるため、送付したという事実だけで受領を保証する説明にはならない。"
+}

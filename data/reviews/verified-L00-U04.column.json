@@ -1,0 +1,29 @@
+{
+  "id": "verified-L00-U04.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U04.column",
+  "contentHash": "ebedd3460adf3326199975859f9d3d97ab7e81d015259fac5bc5ba61c7a8fe87",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "linguistics2",
+      "locator": "§3.4 Fricatives / Affricates, §3.6 IPA, §3.10 Syllables, §3.11 Stress。指紋はPDFの抽出テキスト中の摩擦・破擦の定義、meet/meat の例、音節核と強勢の定義を順に改行結合。",
+      "check": "原文の前舌母音の例と文字と音が一対一に対応しないという記述を照合した。ea の普遍的規則や同音語の使用確率を示す資料ではない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ音から二つの綴りを復元する問題と、head の ea をどう読むかは方向が異なる。等確率のときの二分の一は思考実験の計算に限定し、頻度の偏りがあっても個別の判断には文脈が有用とする説明を維持できる。 本文・配点等の継承元は scope-L00-U04.column。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。旧審査で検討した二択の期待値は等確率を仮定した例で、NGSLの順位から導いていない。同音語の復元と ea の読み分けを別に説明した本文は同一で、元の採点を維持する。 旧審査 hear-L00-U04.column の判断と指摘を継承。前版 phrases-L00-U04.column（codex-daily）の出典照合・審査を継承。等確率の二択という仮定と実測値を区別し、偏った頻度で平均を改善しても個別の誤りが残ると示す。新たな駅と店の状況は、綴りを判断するのに必要な情報を得る例になる。語全体の同音と一部分 ea の読みの問題を混同しない。 今回の聴解追加を照合。新しい指示の直後の人名は、同音語の綴りの判断に必要な文脈のもう一例となる。"
+}

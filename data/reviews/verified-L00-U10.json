@@ -1,0 +1,40 @@
+{
+  "id": "verified-L00-U10",
+  "schemaVersion": 1,
+  "entityId": "L00-U10",
+  "contentHash": "f0965060d862ce7f6446bd87f4b5a3b9c1281a72e2967104f527268d496c5179",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "旧審査 hear-L00-U10 の照合記録「前版 codex-daily の照合を継承。具体物を受け渡す場面での短い指示や確認に、職場で相手を呼ぶ丁寧な依頼が加わる。付録3の身近な話題でのやり取りの範囲を確認。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 hear-L00-U10 の照合記録「前版 codex-daily の照合を継承。SFI Rank を追加語も含めて原表で照合。send 323、get 43、you 10、no 60、well 61、because 62、very 63、just 64、come 65、could 66。順位は個別の語義の頻度を表さない。」"
+    },
+    {
+      "sourceRef": "sendEntry",
+      "locator": "Cambridge Business English Dictionary, COMMUNICATIONS のメールなどを送る語義。検索で閲覧した定義1行、etc. と末尾のコロンを含み、前後空白を除きUTF-8、改行なし。",
+      "check": "Cambridge Business English Dictionary の COMMUNICATIONS で郵便や電子メールなどで別の場所へ向かわせる定義を原文で確認。etc. と末尾のコロンを残した一行で提案された指紋が一致した。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "get, A1 [T] の受領の語義。検索で閲覧した受領の定義1行、末尾のコロンを含み、前後空白を除きUTF-8、改行なし。",
+      "check": "Cambridge Dictionary の get で A1 の他動詞の定義に受け取る、与えられるという語義を確認。指定どおり前後の空白を除き末尾のコロンを含め、新たな指紋を再現した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。前版 phrases-L00-U10（codex-daily）の出典照合・審査を継承。受け渡しの二方向に、Could you come here for just a minute? と説明の依頼が加わった。There are no files の no は複数名詞の前、very は副詞 well の前で程度を強める。 今回の聴解追加を照合。二つの袋を two bags で導入し、受領の報告で the bags と指定する。",
+  "translation": "旧審査の記録。受信箱にないという報告から未送信とは断定していない。チームの依頼へ移ると our folder と We're asking になり、二分への変更も保たれる。 今回の聴解追加を照合。相手からこちらへ荷物が移る。二袋を出した側と受け取る側を両文で追える。",
+  "scope": "ファイルや二つの袋を送る側と受け取る側を動詞ごとに追う課題に、再指定された二つの定義が対応する。依頼先を選ぶ理由と受領の確認も別であり、送付の向きを逆にした試験に影響しない。 本文・配点等の継承元は scope-L00-U10。 書誌の確認状態のみを変更（primaryGuide、ngsl）。今回の差分審査。小学校解説付録3で身近な事柄のやり取りを確認。依頼と、二袋を誰が送って誰が受け取るかを追う活動はそのまま。原CSVで send 323、get 43、could 66 等を再照合し、両版の指紋を照合した。 旧審査 hear-L00-U10 の判断と指摘を継承。get を受領の意味で使い、画面上で見える結果と相手を選ぶ理由を分ける。could は時間を限定した依頼のまとまりとして扱う。 今回の聴解追加を照合。既習の数と袋を送付・受領の両方の動詞に組み合わせる。",
+  "audio": "旧審査の記録。前版の所見。「主語と send、get の組に加え、依頼の could、説明理由を導く because の後部強勢、just の語頭を語形と照合。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 17件）。権利条件により WAV の実聴と音質判定は含めていない。」 今回は既存文2件の参照と追加1件の原稿・米語TTSの生成情報を点検。WAV の実聴なし。s2 は You get、s1 は We send。転移は両方の動詞に対する主語を逆にする。",
+  "assessment": "旧審査の記録。読解で本の移動を逆向きにし、筆記の二袋と発話の新しい本を区別。受信箱から共同フォルダーへの転移では、依頼者・時間・相手を選んだ理由を再構成する。 今回の聴解追加を照合。書く試験とは送る向きが逆。二つの主語と send、get を組み合わせて配送票に転記できる。"
+}
