@@ -27,10 +27,12 @@ import { citationOf } from "./site.ts";
 import { z } from "zod";
 import { lesson, plan, rights, source } from "../schemas/model.ts";
 import { readJson } from "./json.ts";
-import { expectedUnits, validate, issue, sha, type Issue } from "./validate.ts";
+import { expectedUnits, requiredUnits, validate, issue, sha, type Issue } from "./validate.ts";
 const [action = "validate", requestedProfile, requestedEdition] = process.argv.slice(2);
 const build = buildSettings(requestedProfile, requestedEdition);
-const { profile, edition, preview, outputKey } = build;
+const { profile, edition, scope, preview, outputKey } = build;
+const schoolOnly = scope === "school";
+const required = requiredUnits(scope);
 const reportDir = outputKey === "personal" ? "reports/" : "reports/" + outputKey + "/";
 const issues: Issue[] = [];
 const inputs: Record<string, string> = {};
@@ -96,14 +98,25 @@ for (const dir of ["data", "reference-data", "assets"]) {
       issues.push(issue("SCH-01", path, "file", "未定義の正本形式", path));
   }
 }
-const plans = files("data/curriculum/units", plan);
-const lessons = files("data/lessons", lesson);
+const plans = files("data/curriculum/units", plan).filter((p) => required.includes(p.id));
+const material = files("data/lessons", lesson);
+const lessons = material.filter((l) => required.includes(l.id));
+const later = material.filter((l) => !required.includes(l.id));
+const outsideIds = new Set(later.flatMap((l) => [l.id, ...l.columns.map((c) => c.id)]));
+const outsideAudio = new Set(
+  later.flatMap((l) => [...l.words, ...l.sentences].map((w) => w.audio.id + ".wav")),
+);
 const licenses = files("data/rights", rights);
 const sources = files("data/sources", source);
-const finals = files("data/curriculum/finals", finalExam);
-const examReviews = files("data/final-reviews", finalReview);
+const allFinals = files("data/curriculum/finals", finalExam);
+const finals = allFinals.filter((f) => required.includes(f.levelRef + "-U12"));
+const excludedFinals = allFinals.filter((f) => !finals.includes(f));
+for (const f of excludedFinals) outsideAudio.add(f.listening.audio.id + ".wav");
+const examReviews = files("data/final-reviews", finalReview).filter(
+  (r) => !excludedFinals.some((f) => f.id === r.id),
+);
 issues.push(...reviewFinals(finals, examReviews, !preview));
-const reviews = files("data/reviews", reviewRecord);
+const reviews = files("data/reviews", reviewRecord).filter((r) => !outsideIds.has(r.entityId));
 const asset = (id: string) => {
   const path = "assets/" + id + ".wav";
   if (!existsSync(path) || !lstatSync(path).isFile()) return undefined;
@@ -111,14 +124,16 @@ const asset = (id: string) => {
   inputs[path] = sha(audio);
   return audio;
 };
-issues.push(...validate(plans, lessons, licenses, sources, profile, !preview, asset, reviews));
+issues.push(
+  ...validate(plans, lessons, licenses, sources, profile, !preview, asset, reviews, scope),
+);
 const [course] = load("data/curriculum/outline.json", outline);
 const finalIssues = course
   ? checkFinals(finals, course, plans, lessons, licenses, profile, asset)
   : [];
 issues.push(...finalIssues);
 for (const file of existsSync("assets") ? readdirSync("assets") : []) {
-  if (!inputs["assets/" + file])
+  if (!inputs["assets/" + file] && !outsideAudio.has(file))
     issues.push(issue("RGT-01", file, "audio", "参照・権利記録がない音声"));
 }
 const [baseline] = load("reference-data/school.json", school);
@@ -315,7 +330,12 @@ if (ngsl)
         ))
     )
       issues.push(issue("CUR-02", scenePlan.id, "units", "出典、頻度表と章別期限を確認"));
-    if (!preview && (lexemes.missing.length || lexemes.late.length))
+    if (
+      !preview &&
+      lexemes.byUnit.some(
+        (u) => required.includes(u.unitRef) && (u.missing.length || u.late.length),
+      )
+    )
       issues.push(issue("VOC-01", ngsl.id, "missing", "未指導または導入遅延"));
   } catch (e) {
     issues.push(issue("CUR-02", "ngsl", "manifest", String(e)));
@@ -336,6 +356,7 @@ const detail = baseline
       finals
         .filter((f) => course && !finalIssues.some((i) => i.entityId === f.id))
         .map((f) => f.id),
+      scope,
     )
   : undefined;
 if (detail) {
@@ -386,7 +407,7 @@ const counts = {
   sources: sources.length,
   reviewRecords: reviews.length,
 };
-const missing = expectedUnits.filter((id) => !lessons.some((l) => l.id === id));
+const missing = required.filter((id) => !lessons.some((l) => l.id === id));
 issues.sort((a, b) => JSON.stringify(a).localeCompare(JSON.stringify(b), "en"));
 const errors = issues.filter((i) => i.severity === "error");
 const manifest = {
@@ -402,7 +423,7 @@ const manifest = {
     allowed: permitted(licenses, profile, r.id),
     dependencies: r.dependencies,
   })),
-  excluded: [],
+  excluded: [...later, ...excludedFinals].map((r) => r.id),
   substitutions: [],
 };
 function output(path: string, value: unknown) {
@@ -432,9 +453,10 @@ output(reportDir + "coverage.json", {
   profile,
   edition,
   counts,
-  expectedUnits,
+  expectedUnits: required,
   missing,
   lexemes,
+  deadlines: lexemes?.byUnit.filter((row) => required.includes(row.unitRef)),
   inputProfile: inputProfile(lessons, finals),
   contexts: contexts?.progress,
   essentials: essentials?.progress,
@@ -458,7 +480,7 @@ if (errors.length) {
 } else if (action === "compile") {
   const used = plans.filter((p) => lessons.some((l) => l.id === p.id));
   output("generated/course.json", {
-    outline: course,
+    outline: schoolOnly ? { ...course, levels: course.levels.slice(0, 5) } : course,
     school: {
       primary: detail!.school.primary.length,
       junior: detail!.school.junior.length,

@@ -15,6 +15,10 @@ export const expectedUnits = Array.from(
   { length: 120 },
   (_, i) => "L0" + Math.floor(i / 12) + "-U" + String((i % 12) + 1).padStart(2, "0"),
 );
+export type Scope = "school" | "course";
+export function requiredUnits(scope: Scope) {
+  return scope === "school" ? expectedUnits.slice(0, 60) : expectedUnits;
+}
 export function issue(
   code: string,
   entityId: string,
@@ -62,6 +66,7 @@ export function validate(
   full: boolean,
   asset: (id: string) => Buffer | undefined,
   reviews: Review[] = [],
+  scope: Scope = "course",
 ) {
   const issues: Issue[] = [];
   const error = (code: string, key: string, field: string, msg: string) =>
@@ -384,9 +389,10 @@ export function validate(
         ),
       );
   }
-  for (const key of expectedUnits)
+  const required = requiredUnits(scope);
+  for (const key of required)
     if (full && !seenLessons.has(key)) error("CUR-01", key, "lesson", "必修章不足");
-  if (full && (plans.length !== expectedUnits.length || expectedUnits.some((u) => !prior.has(u))))
+  if (full && (plans.length !== required.length || required.some((u) => !prior.has(u))))
     error("CUR-02", "curriculum", "baseline", "全章の必修範囲と評価仕様の確定が必要");
   return issues;
 }

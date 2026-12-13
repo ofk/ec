@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { target } from "../schemas/model.ts";
 
-const editionName = z.enum(["course", "preview"]);
+const editionName = z.enum(["course", "school", "preview"]);
 export function buildSettings(profileName = "personal", requestedEdition = "course") {
   const profile = target.parse(profileName);
   const edition = editionName.parse(requestedEdition);

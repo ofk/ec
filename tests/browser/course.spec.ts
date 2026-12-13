@@ -32,6 +32,12 @@ async function followColumnLink(page: Page) {
 const snapshot = (page: Page) => page.evaluate((k) => localStorage.getItem(k), key);
 const routes = Object.keys(manifest.files).filter((f) => f.endsWith("index.html"));
 test("output includes home, lesson and word pages", () => {
+  if (edition === "school") {
+    expect(routes.filter((r) => r.startsWith("levels/"))).toHaveLength(5);
+    expect(routes.filter((r) => r.startsWith("units/"))).toHaveLength(60);
+    expect(routes.filter((r) => r.startsWith("exam/"))).toHaveLength(60);
+    expect(routes.some((r) => /L0[5-9]/.test(r))).toBe(false);
+  }
   expect(manifest).toMatchObject({ profile, edition });
   expect(routes).toContain("index.html");
   expect(routes).toContain("units/L00-U01/index.html");

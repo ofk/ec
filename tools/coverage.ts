@@ -1,6 +1,6 @@
 import type { Outline, School, Lexicon, Sequence } from "../schemas/catalog.ts";
 import type { Source, Plan, Lesson } from "../schemas/model.ts";
-import { expectedUnits, issue, sha, type Issue } from "./validate.ts";
+import { expectedUnits, requiredUnits, type Scope, issue, sha, type Issue } from "./validate.ts";
 import {
   primaryEnd,
   juniorEnd,
@@ -221,6 +221,7 @@ export function coverage(
   lessons: Lesson[],
   baseline: School,
   validatedFinals: string[] = [],
+  scope: Scope = "course",
 ) {
   function summarize(kind: "senseRefs" | "constructionRefs" | "phonologyRefs" | "skills") {
     const listed = plans.flatMap((p) =>
@@ -324,8 +325,8 @@ export function coverage(
     })),
     wordCounts,
     school: { primary: schools(true), junior: schools(false) },
-    missingPlans: expectedUnits.filter((id) => !plans.some((p) => p.id === id)),
-    missingFinals: expectedUnits
+    missingPlans: requiredUnits(scope).filter((id) => !plans.some((p) => p.id === id)),
+    missingFinals: requiredUnits(scope)
       .filter((id) => id.endsWith("U12"))
       .map((id) => "final-" + id.slice(0, 3))
       .filter((id) => !validatedFinals.includes(id)),

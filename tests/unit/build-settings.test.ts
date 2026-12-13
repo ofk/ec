@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { buildSettings } from "../../tools/build-settings.ts";
-import { expectedUnits } from "../../tools/validate.ts";
+import { requiredUnits } from "../../tools/validate.ts";
 
 test("既定と明示指定はともに本人利用の完全版", () => {
   expect(buildSettings()).toEqual(buildSettings("personal", "course"));
@@ -16,10 +16,10 @@ test("既定と明示指定はともに本人利用の完全版", () => {
 test("利用区分ごとに同じ章を必修とし、異なる区分・課程の成果物を混ぜない", () => {
   const keys = new Set<string>();
   for (const profile of ["personal", "restricted", "public"]) {
-    for (const [edition, count] of Object.entries({ course: 120 })) {
+    for (const [edition, count] of Object.entries({ course: 120, school: 60 })) {
       const build = buildSettings(profile, edition);
       expect(build).toMatchObject({ profile, edition, preview: false });
-      expect(expectedUnits).toHaveLength(count);
+      expect(requiredUnits(build.scope)).toHaveLength(count);
       expect(keys.has(build.outputKey)).toBe(false);
       keys.add(build.outputKey);
     }

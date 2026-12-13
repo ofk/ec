@@ -60,7 +60,7 @@ const position = lessons.findIndex((l) => l.id === unit);
         内部修了済みの段階はありません。{initial.id} では「
         {initial.objectives[3].canDo}」が目標です。
       </p>
-      <a href="/course/">全10段階の目標を見る →</a>
+      <a href="/course/">全{outline.levels.length}段階の目標を見る →</a>
     </>
   )}
   {(slug === "course" || levelPlan) && (

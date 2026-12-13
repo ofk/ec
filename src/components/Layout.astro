@@ -24,6 +24,7 @@ const { title, catalog, edition } = Astro.props;
           <span aria-hidden="true">Aa</span> 英語の教科書
         </a>
         {edition === "preview" && <small>開発プレビュー</small>}
+        {edition === "school" && <small>義務教育課程</small>}
       </div>
       <nav aria-label="主なページ">
         <a href="/course/">課程</a>
