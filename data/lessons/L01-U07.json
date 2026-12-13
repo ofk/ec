@@ -1845,9 +1845,9 @@
     {
       "id": "L01-U07.routes",
       "stage": "retrieval",
-      "prompt": "見本を隠し、「私はたいてい電車で、ジョーはたいてい車で通う」を二文で書きます。ジョーが運転しているかは不明です。",
-      "answer": "I usually take the train. Jo usually goes by car.",
-      "reason": "電車は I usually go by train. も使えます。ジョーは同乗者かもしれないので、ここでは移動手段だけを書きます。",
+      "prompt": "見本を隠し、「私はたいてい電車で、ジョーはたいてい車で仕事に行く」を二文で書きます。ジョーが運転しているかは不明です。",
+      "answer": "I usually take the train to work. Jo usually goes by car.",
+      "reason": "最初の文は I usually go to work by train. でも通じます。ジョーは同乗者かもしれないので、移動手段だけを書きます。",
       "objectiveRefs": [
         "L01-U07.goal.writing"
       ],
@@ -2088,7 +2088,7 @@
       "id": "L01-U07.speaking",
       "stage": "speaking",
       "prompt": "面接で普段の通勤をバスと答え、同僚も同じか聞かれたら同じ手段だと答えます。",
-      "answer": "I usually take the bus. She usually goes by bus.",
+      "answer": "I usually take the bus to work. She usually goes by bus.",
       "reason": "二人目は she を主語にし、goes で述べています。",
       "objectiveRefs": [
         "L01-U07.goal.speaking"
@@ -2125,8 +2125,8 @@
     {
       "id": "L01-U07.revisit",
       "stage": "revisit",
-      "prompt": "「エミはたいていバスを使う。私は電車で通う」を言い、主語だけを交換します。",
-      "answer": "Emi usually takes the bus. I go by train. → I usually take the bus. Emi goes by train.",
+      "prompt": "「エミはたいていバスで帰る。私は電車で帰る」を言い、主語を交換して動詞の形を調整します。",
+      "answer": "Emi usually takes the bus home. I go home by train. → I usually take the bus home. Emi goes home by train.",
       "reason": "主語の数と人称で s が移ります。息だけの /s/ と声のある /z/ を確認します。",
       "objectiveRefs": [
         "L01-U07.goal.reading",

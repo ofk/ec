@@ -1,0 +1,2176 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "basicPron",
+    "basicSay",
+    "aFocal",
+    "bPragmatics",
+    "ngsl"
+  ],
+  "introduction": "短い話を聞いて友人に伝えます。「誰がそう思ったの」と聞き返されたら、元のどの言葉に戻りますか。初回は途中で止まらず、結末まで楽しみます。二度目は人物が替わった所だけで立ち止まりましょう。",
+  "summary": "初めの思い込みを事実として広めず、見つかった手掛かりと最後の選択まで伝えられましたか。明日は好きな短い話を一つ選び、初めと終わりで変わったことを短い英語で言い、変化の前後を声でも区切りましょう。",
+  "words": [
+    {
+      "id": "L05-U10.focus.story",
+      "lemma": "story",
+      "pos": "名詞",
+      "forms": [
+        "story",
+        "stories"
+      ],
+      "ipa": "/ˈstɔri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U10-term-story",
+        "rightsRef": "formant",
+        "sha256": "97bbfea57ca3ac4d31ac46f17f7fb2da49d37d41a317b587e828998c2a1f614a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "出来事を語った話",
+      "register": "tell a story は順に話を語ること、hear a story はそれを人から聞くことです。実際の経験にも、作り話にも使えるため、誰の話かを一緒に示すと役立ちます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 306。語義別の順位ではありません。",
+      "pattern": "I heard the story from my sister. She thought the box was empty. Then a tiny cat climbed out of it.　妹からその話を聞きました。妹は箱が空だと思っていました。すると、中から小さな猫がはい出しました。",
+      "exampleRef": "L05-U10.worked"
+    },
+    {
+      "id": "L05-U10.scene.significance",
+      "lemma": "significance",
+      "pos": "名詞",
+      "forms": [
+        "significance"
+      ],
+      "ipa": "/sɪɡˈnɪfɪkəns/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U10-term-significance",
+        "rightsRef": "formant",
+        "sha256": "eae571c1f175a05632bef7a2c42b819d3015ead71111de5af76bfa295ae0248a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "重要性",
+      "register": "the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2351。語義別の順位ではありません。",
+      "pattern": "Did the historian discuss the significance of ethnic diversity in the city?　その歴史家は市の民族的多様性の重要性を論じましたか。",
+      "exampleRef": "L05-U10.usage.significance.example"
+    },
+    {
+      "id": "L05-U10.scene.historian",
+      "lemma": "historian",
+      "pos": "名詞",
+      "forms": [
+        "historian",
+        "historians"
+      ],
+      "ipa": "/hɪˈstɔriən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U10-term-historian",
+        "rightsRef": "formant",
+        "sha256": "6fa03c9866bcacd2c046e0830db76a918c4153e146f858bcb7ad6cb8f4861b82",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "歴史家",
+      "register": "the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2360。語義別の順位ではありません。",
+      "pattern": "Did the historian discuss the significance of ethnic diversity in the city?　その歴史家は市の民族的多様性の重要性を論じましたか。",
+      "exampleRef": "L05-U10.usage.significance.example"
+    },
+    {
+      "id": "L05-U10.scene.ethnic",
+      "lemma": "ethnic",
+      "pos": "形容詞",
+      "forms": [
+        "ethnic"
+      ],
+      "ipa": "/ˈɛθnɪk/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U10-term-ethnic",
+        "rightsRef": "formant",
+        "sha256": "91c762f178e402ca7eafcc6d403d3d076fddf94813d86ebc63c8c11828db1fc8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "民族の",
+      "register": "the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2365。語義別の順位ではありません。",
+      "pattern": "Did the historian discuss the significance of ethnic diversity in the city?　その歴史家は市の民族的多様性の重要性を論じましたか。",
+      "exampleRef": "L05-U10.usage.significance.example"
+    },
+    {
+      "id": "L05-U10.scene.illegal",
+      "lemma": "illegal",
+      "pos": "形容詞",
+      "forms": [
+        "illegal"
+      ],
+      "ipa": "/ɪˈliɡəl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-illegal",
+        "rightsRef": "formant",
+        "sha256": "d43f411681f265ca94aada732b8bb03e3f32ac72df00a90416571c72afdb4feb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "違法な",
+      "register": "illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "selection": "NGSL 1.2 見出し順位 2353。語義別の順位ではありません。",
+      "pattern": "The charity published a report on illegal cigarette advertising.　その慈善団体が違法なたばこ広告について報告書を出しました。",
+      "exampleRef": "L05-U10.usage.illegal.example"
+    },
+    {
+      "id": "L05-U10.scene.cigarette",
+      "lemma": "cigarette",
+      "pos": "名詞",
+      "forms": [
+        "cigarette",
+        "cigarettes"
+      ],
+      "ipa": "/ˈsɪɡərɛt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-cigarette",
+        "rightsRef": "formant",
+        "sha256": "dae026c32d35ab15426e0ff0296b02c3fa9c0681453e86b9a724a83f3448923e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "紙巻きたばこ",
+      "register": "illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "selection": "NGSL 1.2 見出し順位 2356。語義別の順位ではありません。",
+      "pattern": "The charity published a report on illegal cigarette advertising.　その慈善団体が違法なたばこ広告について報告書を出しました。",
+      "exampleRef": "L05-U10.usage.illegal.example"
+    },
+    {
+      "id": "L05-U10.scene.charity",
+      "lemma": "charity",
+      "pos": "名詞",
+      "forms": [
+        "charity"
+      ],
+      "ipa": "/ˈtʃærəti/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-charity",
+        "rightsRef": "formant",
+        "sha256": "8dd78160800ecc4451f6e4a7a715e426c882c26a3ab55239016b34c8533f0443",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "慈善団体",
+      "register": "illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "selection": "NGSL 1.2 見出し順位 2354。語義別の順位ではありません。",
+      "pattern": "The charity published a report on illegal cigarette advertising.　その慈善団体が違法なたばこ広告について報告書を出しました。",
+      "exampleRef": "L05-U10.usage.illegal.example"
+    },
+    {
+      "id": "L05-U10.scene.universal",
+      "lemma": "universal",
+      "pos": "形容詞",
+      "forms": [
+        "universal"
+      ],
+      "ipa": "/ˌjunəˈvɝsəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U10-term-universal",
+        "rightsRef": "formant",
+        "sha256": "e644adbad4d0a66588e885fbd141a6f403525d056b8cf5b82666a9cbccb882f4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "すべてに共通する",
+      "register": "what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "selection": "NGSL 1.2 見出し順位 2355。語義別の順位ではありません。",
+      "pattern": "Is there a universal standard for what constitutes adequate rest?　どれだけ休めば十分か、共通の基準はありますか。",
+      "exampleRef": "L05-U10.usage.universal.example"
+    },
+    {
+      "id": "L05-U10.scene.constitute",
+      "lemma": "constitute",
+      "pos": "動詞",
+      "forms": [
+        "constitute",
+        "constitutes"
+      ],
+      "ipa": "/ˈkɑnstətut/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-constitute",
+        "rightsRef": "formant",
+        "sha256": "9b51f96e49bdf2c8bbb27f80a3ccacecb79f7d52b5cb4026017f8117a30354e5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜に当たる",
+      "register": "what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "selection": "NGSL 1.2 見出し順位 2357。語義別の順位ではありません。",
+      "pattern": "Is there a universal standard for what constitutes adequate rest?　どれだけ休めば十分か、共通の基準はありますか。",
+      "exampleRef": "L05-U10.usage.universal.example"
+    },
+    {
+      "id": "L05-U10.scene.adequate",
+      "lemma": "adequate",
+      "pos": "形容詞",
+      "forms": [
+        "adequate"
+      ],
+      "ipa": "/ˈædəkwət/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-adequate",
+        "rightsRef": "formant",
+        "sha256": "ac51cc577a6f1f05d564fba4e3880333ac53861185cc4948150719496ca48a6a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "十分な",
+      "register": "what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "selection": "NGSL 1.2 見出し順位 2358。語義別の順位ではありません。",
+      "pattern": "Is there a universal standard for what constitutes adequate rest?　どれだけ休めば十分か、共通の基準はありますか。",
+      "exampleRef": "L05-U10.usage.universal.example"
+    },
+    {
+      "id": "L05-U10.scene.consultant",
+      "lemma": "consultant",
+      "pos": "名詞",
+      "forms": [
+        "consultant",
+        "consultants"
+      ],
+      "ipa": "/kənˈsʌltənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-consultant",
+        "rightsRef": "formant",
+        "sha256": "a9fea9692fabe657295c16b71055813754b8e46c455992f06de37cb7ac328df8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "助言を専門とする人",
+      "register": "visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "selection": "NGSL 1.2 見出し順位 2359。語義別の順位ではありません。",
+      "pattern": "The consultant used visual aids to explain the clinical data.　その助言者は図などを使って臨床データを説明しました。",
+      "exampleRef": "L05-U10.usage.consultant.example"
+    },
+    {
+      "id": "L05-U10.scene.visual",
+      "lemma": "visual",
+      "pos": "形容詞",
+      "forms": [
+        "visual"
+      ],
+      "ipa": "/ˈvɪʒuəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-visual",
+        "rightsRef": "formant",
+        "sha256": "337f47e1f8be8773cbed983b2d9b00d82d9cd090ed23830ec5fe929e542505be",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "視覚的な",
+      "register": "visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "selection": "NGSL 1.2 見出し順位 2362。語義別の順位ではありません。",
+      "pattern": "The consultant used visual aids to explain the clinical data.　その助言者は図などを使って臨床データを説明しました。",
+      "exampleRef": "L05-U10.usage.consultant.example"
+    },
+    {
+      "id": "L05-U10.scene.clinical",
+      "lemma": "clinical",
+      "pos": "形容詞",
+      "forms": [
+        "clinical"
+      ],
+      "ipa": "/ˈklɪnɪkəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U10-term-clinical",
+        "rightsRef": "formant",
+        "sha256": "cd9dceb016c36ac54527882ba7aa50a6763fe2942cf6680482f4c5593c5cd47e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "臨床の",
+      "register": "visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "selection": "NGSL 1.2 見出し順位 2367。語義別の順位ではありません。",
+      "pattern": "The consultant used visual aids to explain the clinical data.　その助言者は図などを使って臨床データを説明しました。",
+      "exampleRef": "L05-U10.usage.consultant.example"
+    },
+    {
+      "id": "L05-U10.scene.cousin",
+      "lemma": "cousin",
+      "pos": "名詞",
+      "forms": [
+        "cousin",
+        "cousins"
+      ],
+      "ipa": "/ˈkʌzən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U10-term-cousin",
+        "rightsRef": "formant",
+        "sha256": "2e630c3b5d230a78c70f82792d503098319a849d03180ca857ce0224a7e52ca1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "いとこ",
+      "register": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "selection": "NGSL 1.2 見出し順位 2361。語義別の順位ではありません。",
+      "pattern": "One of my twin cousins is keen to try the game. The other thinks it's stupid.　双子のいとこの一人はゲームに乗り気で、もう一人はばかげていると思っています。",
+      "exampleRef": "L05-U10.usage.cousin.example"
+    },
+    {
+      "id": "L05-U10.scene.twin",
+      "lemma": "twin",
+      "pos": "名詞",
+      "forms": [
+        "twin",
+        "twins"
+      ],
+      "ipa": "/twɪn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U10-term-twin",
+        "rightsRef": "formant",
+        "sha256": "c9d8592225d914f277eafdc54f95c4112529c6b7108d52fba9fc63559ae00722",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "双子",
+      "register": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "selection": "NGSL 1.2 見出し順位 2366。語義別の順位ではありません。",
+      "pattern": "One of my twin cousins is keen to try the game. The other thinks it's stupid.　双子のいとこの一人はゲームに乗り気で、もう一人はばかげていると思っています。",
+      "exampleRef": "L05-U10.usage.cousin.example"
+    },
+    {
+      "id": "L05-U10.scene.stupid",
+      "lemma": "stupid",
+      "pos": "形容詞",
+      "forms": [
+        "stupid"
+      ],
+      "ipa": "/ˈstupɪd/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U10-term-stupid",
+        "rightsRef": "formant",
+        "sha256": "0af141e634c6f87d69d5277bb0c65342e219f968d6d79dee4e25a15658c0f792",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ばかげた",
+      "register": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "selection": "NGSL 1.2 見出し順位 2363。語義別の順位ではありません。",
+      "pattern": "One of my twin cousins is keen to try the game. The other thinks it's stupid.　双子のいとこの一人はゲームに乗り気で、もう一人はばかげていると思っています。",
+      "exampleRef": "L05-U10.usage.cousin.example"
+    },
+    {
+      "id": "L05-U10.scene.keen",
+      "lemma": "keen",
+      "pos": "形容詞",
+      "forms": [
+        "keen"
+      ],
+      "ipa": "/kin/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U10-term-keen",
+        "rightsRef": "formant",
+        "sha256": "0dee62f3f4c98e5c8f46da1b70d583a0d0fe9e32a642c23117e5b6f5b54b3bdd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "乗り気で",
+      "register": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "selection": "NGSL 1.2 見出し順位 2364。語義別の順位ではありません。",
+      "pattern": "One of my twin cousins is keen to try the game. The other thinks it's stupid.　双子のいとこの一人はゲームに乗り気で、もう一人はばかげていると思っています。",
+      "exampleRef": "L05-U10.usage.cousin.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U10.narrative",
+      "form": "語り手 ＋ heard the story from ＋ 人。その人については人称代名詞で続け、考えは thought の後ろに置く。",
+      "meaning": "I が話を伝える人であっても、出来事を目にしたのは別の人かもしれません。前にある人や物を代名詞で指し直すつながりを、照応と呼びます。",
+      "conditions": "人が出るたびに「誰が見たか」「誰がそう思ったか」を分け、代名詞を候補の名詞に戻します。その人が見聞きできた範囲を考え、後で分かったことを別の一文にします。候補が複数なら名前を補います。",
+      "contrast": "I thought the shop was empty. と The shop was empty. では、前者だけが「私がそう思った」という言い方です。後で客がいたと分かっても、思ったことの報告なら両立します。",
+      "exampleRef": "L05-U10.worked"
+    },
+    {
+      "id": "L05-U10.usage.significance",
+      "lexicalRefs": [
+        "L05-U10.scene.significance",
+        "L05-U10.scene.historian",
+        "L05-U10.scene.ethnic"
+      ],
+      "form": "The historian explained the significance of the festival for different ethnic groups.",
+      "meaning": "歴史家はその祭りが異なる民族集団にとって持つ意味の大きさを説明しました。",
+      "conditions": "the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "contrast": "Did the historian discuss the significance of ethnic diversity in the city?　その歴史家は市の民族的多様性の重要性を論じましたか。",
+      "exampleRef": "L05-U10.usage.significance.example"
+    },
+    {
+      "id": "L05-U10.usage.illegal",
+      "lexicalRefs": [
+        "L05-U10.scene.illegal",
+        "L05-U10.scene.cigarette",
+        "L05-U10.scene.charity"
+      ],
+      "form": "A local charity reported illegal cigarette sales.",
+      "meaning": "地元の慈善団体が違法なたばこ販売を報告しました。",
+      "conditions": "illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "contrast": "The charity published a report on illegal cigarette advertising.　その慈善団体が違法なたばこ広告について報告書を出しました。",
+      "exampleRef": "L05-U10.usage.illegal.example"
+    },
+    {
+      "id": "L05-U10.usage.universal",
+      "lexicalRefs": [
+        "L05-U10.scene.universal",
+        "L05-U10.scene.constitute",
+        "L05-U10.scene.adequate"
+      ],
+      "form": "There is no universal rule for what constitutes adequate space.",
+      "meaning": "どの程度の広さなら十分かについて、すべてに通用する規則はありません。",
+      "conditions": "what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "contrast": "Is there a universal standard for what constitutes adequate rest?　どれだけ休めば十分か、共通の基準はありますか。",
+      "exampleRef": "L05-U10.usage.universal.example"
+    },
+    {
+      "id": "L05-U10.usage.consultant",
+      "lexicalRefs": [
+        "L05-U10.scene.consultant",
+        "L05-U10.scene.visual",
+        "L05-U10.scene.clinical"
+      ],
+      "form": "A design consultant prepared a visual summary of the clinical study.",
+      "meaning": "デザインの専門家が臨床研究の概要を図にまとめました。",
+      "conditions": "visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "contrast": "The consultant used visual aids to explain the clinical data.　その助言者は図などを使って臨床データを説明しました。",
+      "exampleRef": "L05-U10.usage.consultant.example"
+    },
+    {
+      "id": "L05-U10.usage.cousin",
+      "lexicalRefs": [
+        "L05-U10.scene.cousin",
+        "L05-U10.scene.twin",
+        "L05-U10.scene.stupid",
+        "L05-U10.scene.keen"
+      ],
+      "form": "My twin cousins are keen to enter the race, but I think it's a stupid idea.",
+      "meaning": "双子のいとこはレースに出たがっていますが、私はばかげた考えだと思います。",
+      "conditions": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "contrast": "One of my twin cousins is keen to try the game. The other thinks it's stupid.　双子のいとこの一人はゲームに乗り気で、もう一人はばかげていると思っています。",
+      "exampleRef": "L05-U10.usage.cousin.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U10.sound.narrative",
+      "rule": "次の段落で新しい話題に入るとき、直前の低い声のまま押し通さず、少し間を取り、初めの強い音節で声の高さを戻してみます。",
+      "contrast": "高さを戻す場所は、人物や時間が切り替わる言葉と一緒に探します。大切な語を強調するときも高くなり得るので、高さだけを数えて段落を決めません。",
+      "exampleRef": "L05-U10.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U10.worked",
+      "en": "I heard the story from my sister. She thought the box was empty. Then a tiny cat climbed out of it.",
+      "ja": "妹からその話を聞きました。妹は箱が空だと思っていました。すると、中から小さな猫がはい出しました。",
+      "analysis": "I は聞き手、She は妹、it は箱です。空だという妹の考えと、後に見えた猫を分けます。話が動く Then の手前で少し間を取り、高さを戻して読みます。",
+      "audio": {
+        "id": "L05-U10-line-0",
+        "rightsRef": "formant",
+        "sha256": "fffd9ecd74e7695bf2da49895e7f5a9f625eff86b2a7e02b7181573f9ce6bb39",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.narrative"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "heard",
+          "gloss": "聞いた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "story",
+          "senseRef": "L05-U10.focus.story"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "sister",
+          "gloss": "姉または妹、ここでは妹"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "〜と思った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "empty",
+          "gloss": "空の"
+        },
+        {
+          "surface": "Then",
+          "gloss": "すると"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "tiny",
+          "gloss": "とても小さい"
+        },
+        {
+          "surface": "cat",
+          "gloss": "猫"
+        },
+        {
+          "surface": "climbed",
+          "gloss": "よじ登った、out of と合わせてはい出した"
+        },
+        {
+          "surface": "out",
+          "gloss": "外へ"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜から、〜の"
+        },
+        {
+          "surface": "it",
+          "gloss": "先に出た物や動物を受ける"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.listening.1",
+      "en": "My uncle told me a story about a dog. He thought it was lost. It was waiting for him.",
+      "ja": "おじが犬の話をしてくれました。迷い犬だと思っていたのですが、犬はおじを待っていました。",
+      "analysis": "考えの持ち主が He で、犬に待たれていたのも同じ人です。",
+      "audio": {
+        "id": "L05-U10-line-1",
+        "rightsRef": "formant",
+        "sha256": "eaa1e98134b4bdb506d737df618d8553d479ee83deefea15c4581d40940ab30d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.narrative"
+      ],
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "uncle",
+          "gloss": "おじ"
+        },
+        {
+          "surface": "told",
+          "gloss": "語った"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に・私のために・私"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "story",
+          "gloss": "出来事を語った話"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "dog",
+          "gloss": "犬"
+        },
+        {
+          "surface": "He",
+          "gloss": "彼は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "〜と思った"
+        },
+        {
+          "surface": "it",
+          "gloss": "先に出た物や動物を受ける"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "lost",
+          "gloss": "迷っている"
+        },
+        {
+          "surface": "It",
+          "gloss": "先に出た物や動物を受ける"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "waiting",
+          "gloss": "待っている"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のために"
+        },
+        {
+          "surface": "him",
+          "gloss": "彼を"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.listening.2",
+      "en": "Here is a story about my mother. She put a rose on the table each morning. I thought it was for me. One day I found a note under the table. It said the rose was for the next guest.",
+      "ja": "これは母の話です。母は毎朝テーブルにバラを置きました。私は自分のためだと思っていました。ある日テーブルの下にメモを見つけました。次のお客さんのためのバラだと書いてありました。",
+      "analysis": "She から I への切り替わりと、One day の後の発見を追います。最後の It はバラでなくメモを受けます。",
+      "audio": {
+        "id": "L05-U10-line-2",
+        "rightsRef": "formant",
+        "sha256": "bc9da639814aea717cb5ca02043e49a1e9bb394e4027acb3511685471c486224",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.narrative"
+      ],
+      "tokens": [
+        {
+          "surface": "Here",
+          "gloss": "ここに"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "story",
+          "gloss": "出来事を語った話"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "mother",
+          "gloss": "母"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "put",
+          "gloss": "置いた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "rose",
+          "gloss": "バラ"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜の時に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "each",
+          "gloss": "毎〜"
+        },
+        {
+          "surface": "morning",
+          "gloss": "朝"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "〜と思った"
+        },
+        {
+          "surface": "it",
+          "gloss": "先に出た物や動物を受ける"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のために"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に・私のために・私"
+        },
+        {
+          "surface": "One",
+          "gloss": "ある一つの"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "note",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "under",
+          "gloss": "〜の下"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "It",
+          "gloss": "先に出た物や動物を受ける"
+        },
+        {
+          "surface": "said",
+          "gloss": "〜と書いてあった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rose",
+          "gloss": "バラ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "next",
+          "gloss": "次の"
+        },
+        {
+          "surface": "guest",
+          "gloss": "客"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.listening.3",
+      "en": "I know the story of that blue door. My parents painted it so I could find our house. Years later, I painted it brown. My parents got lost on their first visit after the change.",
+      "ja": "あの青いドアのいきさつを知っています。私が家を見つけられるように両親が塗ってくれました。何年も後に私は茶色に塗りました。色を変えた後で初めて訪ねてきた両親は道に迷いました。",
+      "analysis": "塗った対象は同じ it でも、塗った人が My parents から I に替わります。Years で声の高さを戻して読みます。",
+      "audio": {
+        "id": "L05-U10-line-3",
+        "rightsRef": "formant",
+        "sha256": "540d5e88c590cb02d6306d01e63fa2a3548d8d9018c639a580d2c2336a6f9aa2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.narrative"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "know",
+          "gloss": "知っている"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "story",
+          "gloss": "出来事を語った話"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜から、〜の"
+        },
+        {
+          "surface": "that",
+          "gloss": "あの、または内容を導く"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "parents",
+          "gloss": "両親"
+        },
+        {
+          "surface": "painted",
+          "gloss": "色を塗った"
+        },
+        {
+          "surface": "it",
+          "gloss": "先に出た物や動物を受ける"
+        },
+        {
+          "surface": "so",
+          "gloss": "〜できるように"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できた、〜できるように"
+        },
+        {
+          "surface": "find",
+          "gloss": "見つける"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "house",
+          "gloss": "家"
+        },
+        {
+          "surface": "Years",
+          "gloss": "何年も"
+        },
+        {
+          "surface": "later",
+          "gloss": "後で"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "painted",
+          "gloss": "色を塗った"
+        },
+        {
+          "surface": "it",
+          "gloss": "先に出た物や動物を受ける"
+        },
+        {
+          "surface": "brown",
+          "gloss": "茶色に"
+        },
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "parents",
+          "gloss": "両親"
+        },
+        {
+          "surface": "got",
+          "gloss": "lost と合わせて道に迷った"
+        },
+        {
+          "surface": "lost",
+          "gloss": "迷っている"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の上に、〜の時に"
+        },
+        {
+          "surface": "their",
+          "gloss": "彼らの"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "visit",
+          "gloss": "訪問"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "change",
+          "gloss": "変化"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.listening.4",
+      "en": "I heard this story from a farmer. He thought the birds were eating his apples. One night he watched the tree. A horse came over and took an apple. The farmer moved the fence the next day.",
+      "ja": "農家の人からこの話を聞きました。鳥がリンゴを食べていると思っていました。ある晩、木を見張っていると、馬が近づいてリンゴを一つ取りました。農家の人は翌日、柵を移しました。",
+      "analysis": "語り手の I は目撃者ではありません。馬が取ったのは観察された一個です。それ以前に鳥が来なかったとまでは決められません。",
+      "audio": {
+        "id": "L05-U10-line-4",
+        "rightsRef": "formant",
+        "sha256": "ef9dd6c92ce8d1b0afb3e08ad2d568ea4b6b2e6994136415fab179afcda1a619",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.narrative"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "heard",
+          "gloss": "聞いた"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "story",
+          "gloss": "出来事を語った話"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "farmer",
+          "gloss": "農家の人"
+        },
+        {
+          "surface": "He",
+          "gloss": "彼は"
+        },
+        {
+          "surface": "thought",
+          "gloss": "〜と思った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "birds",
+          "gloss": "鳥たち"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "eating",
+          "gloss": "食べている"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "apples",
+          "gloss": "リンゴ複数"
+        },
+        {
+          "surface": "One",
+          "gloss": "ある一つの"
+        },
+        {
+          "surface": "night",
+          "gloss": "晩"
+        },
+        {
+          "surface": "he",
+          "gloss": "彼は"
+        },
+        {
+          "surface": "watched",
+          "gloss": "見張った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "tree",
+          "gloss": "木"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "horse",
+          "gloss": "馬"
+        },
+        {
+          "surface": "came",
+          "gloss": "来た"
+        },
+        {
+          "surface": "over",
+          "gloss": "came over で「近づいた」"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "took",
+          "gloss": "取った"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "apple",
+          "gloss": "リンゴ"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "farmer",
+          "gloss": "農家の人"
+        },
+        {
+          "surface": "moved",
+          "gloss": "移した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "fence",
+          "gloss": "柵"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "next",
+          "gloss": "次の"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.usage.significance.example",
+      "en": "The historian explained the significance of the festival for different ethnic groups.",
+      "ja": "歴史家はその祭りが異なる民族集団にとって持つ意味の大きさを説明しました。",
+      "analysis": "the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "audio": {
+        "id": "L05-U10-line-5",
+        "rightsRef": "formant",
+        "sha256": "e8d4411e2e89bc73fc31928cc412d0577da37d48700bd151fe8e51983e0becbc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.usage.significance"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "historian",
+          "senseRef": "L05-U10.scene.historian"
+        },
+        {
+          "surface": "explained",
+          "gloss": "説明した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "significance",
+          "senseRef": "L05-U10.scene.significance"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "festival",
+          "gloss": "祭り"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜にとって"
+        },
+        {
+          "surface": "different",
+          "gloss": "異なる"
+        },
+        {
+          "surface": "ethnic",
+          "senseRef": "L05-U10.scene.ethnic"
+        },
+        {
+          "surface": "groups",
+          "gloss": "集団"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.usage.illegal.example",
+      "en": "A local charity reported illegal cigarette sales.",
+      "ja": "地元の慈善団体が違法なたばこ販売を報告しました。",
+      "analysis": "illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "audio": {
+        "id": "L05-U10-line-6",
+        "rightsRef": "formant",
+        "sha256": "56dd83c213a6b62a37214a6a9ee751853b54050d1affeae62bd3066c1b8d128b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.usage.illegal"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "local",
+          "gloss": "地元の"
+        },
+        {
+          "surface": "charity",
+          "senseRef": "L05-U10.scene.charity"
+        },
+        {
+          "surface": "reported",
+          "gloss": "報告した"
+        },
+        {
+          "surface": "illegal",
+          "senseRef": "L05-U10.scene.illegal"
+        },
+        {
+          "surface": "cigarette",
+          "senseRef": "L05-U10.scene.cigarette"
+        },
+        {
+          "surface": "sales",
+          "gloss": "販売"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.usage.universal.example",
+      "en": "There is no universal rule for what constitutes adequate space.",
+      "ja": "どの程度の広さなら十分かについて、すべてに通用する規則はありません。",
+      "analysis": "what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "audio": {
+        "id": "L05-U10-line-7",
+        "rightsRef": "formant",
+        "sha256": "87da31305d8e516df631ed2717f4f5b8541cad6faa25fc2023ca0c4af41bd9fb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.usage.universal"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "gloss": "there is で存在を表す"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "no",
+          "gloss": "一つも〜ない。"
+        },
+        {
+          "surface": "universal",
+          "senseRef": "L05-U10.scene.universal"
+        },
+        {
+          "surface": "rule",
+          "gloss": "規則"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "what",
+          "gloss": "何が"
+        },
+        {
+          "surface": "constitutes",
+          "senseRef": "L05-U10.scene.constitute"
+        },
+        {
+          "surface": "adequate",
+          "senseRef": "L05-U10.scene.adequate"
+        },
+        {
+          "surface": "space",
+          "gloss": "広さ"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.usage.consultant.example",
+      "en": "A design consultant prepared a visual summary of the clinical study.",
+      "ja": "デザインの専門家が臨床研究の概要を図にまとめました。",
+      "analysis": "visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "audio": {
+        "id": "L05-U10-line-8",
+        "rightsRef": "formant",
+        "sha256": "4f8aad42161668039bc2b5c3ccbc574171feb873241299bee7b15e10ce5f0fbc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.usage.consultant"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "design",
+          "gloss": "デザイン"
+        },
+        {
+          "surface": "consultant",
+          "senseRef": "L05-U10.scene.consultant"
+        },
+        {
+          "surface": "prepared",
+          "gloss": "作成した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "visual",
+          "senseRef": "L05-U10.scene.visual"
+        },
+        {
+          "surface": "summary",
+          "gloss": "概要"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "clinical",
+          "senseRef": "L05-U10.scene.clinical"
+        },
+        {
+          "surface": "study",
+          "gloss": "研究"
+        }
+      ]
+    },
+    {
+      "id": "L05-U10.usage.cousin.example",
+      "en": "My twin cousins are keen to enter the race, but I think it's a stupid idea.",
+      "ja": "双子のいとこはレースに出たがっていますが、私はばかげた考えだと思います。",
+      "analysis": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "audio": {
+        "id": "L05-U10-line-9",
+        "rightsRef": "formant",
+        "sha256": "001b5f066c700c8564ec37ac8e07914ada54321f0dea6247e1b57f5552b3b652",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U10.usage.cousin"
+      ],
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "twin",
+          "senseRef": "L05-U10.scene.twin"
+        },
+        {
+          "surface": "cousins",
+          "senseRef": "L05-U10.scene.cousin"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "keen",
+          "senseRef": "L05-U10.scene.keen"
+        },
+        {
+          "surface": "to",
+          "gloss": "したいことを示す"
+        },
+        {
+          "surface": "enter",
+          "gloss": "参加する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "race",
+          "gloss": "レース"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "think",
+          "gloss": "〜だと思う。"
+        },
+        {
+          "surface": "it's",
+          "gloss": "it is の短縮形"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "stupid",
+          "senseRef": "L05-U10.scene.stupid"
+        },
+        {
+          "surface": "idea",
+          "gloss": "考え"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Jo told me a story about a storm. I thought it was funny. 面白いと思った人は誰ですか。",
+      "answer": "ジョーから話を聞いた私です。",
+      "reason": "初めの me と次の I は同じ人です。ジョーの評価は書かれていません。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「意味中心の多読・多聴」の手掛かりを探します。",
+      "answer": "語り手 ＋ heard the story from ＋ 人。その人については人称代名詞で続け、考えは thought の後ろに置く。",
+      "reason": "tell a story は順に話を語ること、hear a story はそれを人から聞くことです。実際の経験にも、作り話にも使えるため、誰の話かを一緒に示すと役立ちます。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading",
+        "L05-U10-goal-listening",
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.scene.significance",
+        "L05-U10.scene.historian",
+        "L05-U10.scene.ethnic",
+        "L05-U10.scene.illegal",
+        "L05-U10.scene.cigarette",
+        "L05-U10.scene.charity",
+        "L05-U10.scene.universal",
+        "L05-U10.scene.constitute",
+        "L05-U10.scene.adequate",
+        "L05-U10.scene.consultant",
+        "L05-U10.scene.visual",
+        "L05-U10.scene.clinical",
+        "L05-U10.scene.cousin",
+        "L05-U10.scene.twin",
+        "L05-U10.scene.stupid",
+        "L05-U10.scene.keen",
+        "L05-U10.narrative",
+        "L05-U10.usage.significance",
+        "L05-U10.usage.illegal",
+        "L05-U10.usage.universal",
+        "L05-U10.usage.consultant",
+        "L05-U10.usage.cousin",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。妹からその話を聞きました。妹は箱が空だと思っていました。すると、中から小さな猫がはい出しました。",
+      "answer": "I heard the story from my sister. She thought the box was empty. Then a tiny cat climbed out of it.",
+      "reason": "I は聞き手、She は妹、it は箱です。空だという妹の考えと、後に見えた猫を分けます。話が動く Then の手前で少し間を取り、高さを戻して読みます。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading",
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-completion",
+      "stage": "completion",
+      "prompt": "弟から聞いた話です。My brother saw a light. ___ thought it was a star. の空所に、弟の考えだと分かる代名詞を入れます。",
+      "answer": "He",
+      "reason": "考えた人を表す主語です。後ろの it は光を指します。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading",
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "犬について最初に抱いた考えと結末を英語で復唱し、最後の him が誰か答えます。",
+      "answer": "He thought it was lost. It was waiting for him.　him はおじです。",
+      "reason": "考えの持ち主が He で、犬に待たれていたのも同じ人です。　音声を確認　My uncle told me a story about a dog. He thought it was lost. It was waiting for him.　おじが犬の話をしてくれました。迷い犬だと思っていたのですが、犬はおじを待っていました。",
+      "objectiveRefs": [
+        "L05-U10-goal-listening",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ],
+      "sentenceRef": "L05-U10.listening.1"
+    },
+    {
+      "id": "L05-U10.usage.significance.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。歴史家はその祭りが異なる民族集団にとって持つ意味の大きさを説明しました。",
+      "answer": "The historian explained the significance of the festival for different ethnic groups.",
+      "reason": "the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.significance",
+        "L05-U10.scene.significance",
+        "L05-U10.scene.historian",
+        "L05-U10.scene.ethnic"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.illegal.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。地元の慈善団体が違法なたばこ販売を報告しました。",
+      "answer": "A local charity reported illegal cigarette sales.",
+      "reason": "illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.illegal",
+        "L05-U10.scene.illegal",
+        "L05-U10.scene.cigarette",
+        "L05-U10.scene.charity"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.universal.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。どの程度の広さなら十分かについて、すべてに通用する規則はありません。",
+      "answer": "There is no universal rule for what constitutes adequate space.",
+      "reason": "what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.universal",
+        "L05-U10.scene.universal",
+        "L05-U10.scene.constitute",
+        "L05-U10.scene.adequate"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.consultant.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。デザインの専門家が臨床研究の概要を図にまとめました。",
+      "answer": "A design consultant prepared a visual summary of the clinical study.",
+      "reason": "visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.consultant",
+        "L05-U10.scene.consultant",
+        "L05-U10.scene.visual",
+        "L05-U10.scene.clinical"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.cousin.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。双子のいとこはレースに出たがっていますが、私はばかげた考えだと思います。",
+      "answer": "My twin cousins are keen to enter the race, but I think it's a stupid idea.",
+      "reason": "keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.cousin",
+        "L05-U10.scene.cousin",
+        "L05-U10.scene.twin",
+        "L05-U10.scene.stupid",
+        "L05-U10.scene.keen"
+      ]
+    },
+    {
+      "id": "L05-U10-processing",
+      "stage": "processing",
+      "prompt": "My father told me a story about his first day at the market. He took twelve small pictures of the town to sell. People stopped, picked one up and put it back. He thought the price was too high. He was about to change it when a woman came back with a friend. She pointed to the back of a picture. “Where can I write the address?” she asked. My father finally understood. To him, the pictures were works of art. To the visitors, they looked like cards to send home. The next week he brought stamps and envelopes as well. 同じ絵をどう見ていたか、何が転機になったか、最後の工夫をまとめます。値下げしたと書けますか。",
+      "answer": "父は作品として絵を売り、来客は郵送できるカードと見ていました。住所を書く所を尋ねられ、父は次の週に切手と封筒も持参しました。値下げしたとは書けません。",
+      "reason": "He が父、She が戻ってきた女性です。was about to は行動に移る直前です。価格を変えたという記述はなく、住所への問いが次の工夫につながります。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-audio-task-1",
+      "stage": "listening",
+      "prompt": "花を置いた人、最初の予想をした人、花を受け取るはずだった人を分けます。何が予想を変えましたか。",
+      "answer": "母が置き、私が自分宛てだと思いました。メモによると次の客のための花でした。",
+      "reason": "She から I への切り替わりと、One day の後の発見を追います。最後の It はバラでなくメモを受けます。　音声を確認　Here is a story about my mother. She put a rose on the table each morning. I thought it was for me. One day I found a note under the table. It said the rose was for the next guest.　これは母の話です。母は毎朝テーブルにバラを置きました。私は自分のためだと思っていました。ある日テーブルの下にメモを見つけました。次のお客さんのためのバラだと書いてありました。",
+      "objectiveRefs": [
+        "L05-U10-goal-listening"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ],
+      "sentenceRef": "L05-U10.listening.2"
+    },
+    {
+      "id": "L05-U10-writing",
+      "stage": "writing",
+      "prompt": "赤い旗が見えたのでレース開始だと思ったが、係が手を振って待つよう伝えた、という体験を友人に書きます。最初の考えと実際の行動を分けてください。",
+      "answer": "I saw a red flag and thought the race was starting. Then a worker waved at me and told me to wait. I stayed where I was.",
+      "reason": "開始の判断を thought の中に置き、次の合図に従った行動で締めます。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-speaking",
+      "stage": "speaking",
+      "prompt": "父の話です。父は古い時計が止まったと思いましたが、耳を近づけて音を聞きました。「あなたも聞いたの」と問われたら、父から聞いた話だと答えます。",
+      "answer": "My father thought his old clock had stopped. Then he heard it ticking. No, I heard the story from him.",
+      "reason": "Then から確認した事実に移ります。時計の音を聞いたことと、話を聞いたことは分けます。",
+      "objectiveRefs": [
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。妹からその話を聞きました。妹は箱が空だと思っていました。すると、中から小さな猫がはい出しました。",
+      "answer": "I heard the story from my sister. She thought the box was empty. Then a tiny cat climbed out of it.",
+      "reason": "次の段落で新しい話題に入るとき、直前の低い声のまま押し通さず、少し間を取り、初めの強い音節で声の高さを戻してみます。",
+      "objectiveRefs": [
+        "L05-U10-goal-listening",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ],
+      "sentenceRef": "L05-U10.worked"
+    },
+    {
+      "id": "L05-U10-audio-task-2",
+      "stage": "revisit",
+      "prompt": "時間が大きく動く語を復唱します。目印を必要とする人の立場はどう入れ替わりましたか。",
+      "answer": "Years later. 初めは私のための目印でした。色が変わった後は両親が迷いました。",
+      "reason": "塗った対象は同じ it でも、塗った人が My parents から I に替わります。Years で声の高さを戻して読みます。　音声を確認　I know the story of that blue door. My parents painted it so I could find our house. Years later, I painted it brown. My parents got lost on their first visit after the change.　あの青いドアのいきさつを知っています。私が家を見つけられるように両親が塗ってくれました。何年も後に私は茶色に塗りました。色を変えた後で初めて訪ねてきた両親は道に迷いました。",
+      "objectiveRefs": [
+        "L05-U10-goal-listening",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ],
+      "sentenceRef": "L05-U10.listening.3"
+    },
+    {
+      "id": "L05-U10.usage.significance.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その歴史家は市の民族的多様性の重要性を論じましたか。",
+      "answer": "Did the historian discuss the significance of ethnic diversity in the city?",
+      "reason": "最初の用例と比べましょう。The historian explained the significance of the festival for different ethnic groups.　the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.usage.significance",
+        "L05-U10.scene.significance",
+        "L05-U10.scene.historian",
+        "L05-U10.scene.ethnic"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.illegal.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その慈善団体が違法なたばこ広告について報告書を出しました。",
+      "answer": "The charity published a report on illegal cigarette advertising.",
+      "reason": "最初の用例と比べましょう。A local charity reported illegal cigarette sales.　illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.usage.illegal",
+        "L05-U10.scene.illegal",
+        "L05-U10.scene.cigarette",
+        "L05-U10.scene.charity"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.universal.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。どれだけ休めば十分か、共通の基準はありますか。",
+      "answer": "Is there a universal standard for what constitutes adequate rest?",
+      "reason": "最初の用例と比べましょう。There is no universal rule for what constitutes adequate space.　what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.usage.universal",
+        "L05-U10.scene.universal",
+        "L05-U10.scene.constitute",
+        "L05-U10.scene.adequate"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.consultant.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その助言者は図などを使って臨床データを説明しました。",
+      "answer": "The consultant used visual aids to explain the clinical data.",
+      "reason": "最初の用例と比べましょう。A design consultant prepared a visual summary of the clinical study.　visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.usage.consultant",
+        "L05-U10.scene.consultant",
+        "L05-U10.scene.visual",
+        "L05-U10.scene.clinical"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.cousin.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。双子のいとこの一人はゲームに乗り気で、もう一人はばかげていると思っています。",
+      "answer": "One of my twin cousins is keen to try the game. The other thinks it's stupid.",
+      "reason": "最初の用例と比べましょう。My twin cousins are keen to enter the race, but I think it's a stupid idea.　keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "objectiveRefs": [
+        "L05-U10-goal-writing"
+      ],
+      "targets": [
+        "L05-U10.usage.cousin",
+        "L05-U10.scene.cousin",
+        "L05-U10.scene.twin",
+        "L05-U10.scene.stupid",
+        "L05-U10.scene.keen"
+      ]
+    },
+    {
+      "id": "L05-U10-audio-task-3",
+      "stage": "transfer",
+      "prompt": "友人に、誰が何を見たかを英語の一文で書き、最初の予想とその後の対策を口頭で付け加えます。",
+      "answer": "The farmer saw a horse take an apple. He first thought birds were eating the apples. He moved the fence the next day.",
+      "reason": "語り手の I は目撃者ではありません。馬が取ったのは観察された一個です。それ以前に鳥が来なかったとまでは決められません。　音声を確認　I heard this story from a farmer. He thought the birds were eating his apples. One night he watched the tree. A horse came over and took an apple. The farmer moved the fence the next day.　農家の人からこの話を聞きました。鳥がリンゴを食べていると思っていました。ある晩、木を見張っていると、馬が近づいてリンゴを一つ取りました。農家の人は翌日、柵を移しました。",
+      "objectiveRefs": [
+        "L05-U10-goal-listening",
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ],
+      "sentenceRef": "L05-U10.listening.4"
+    },
+    {
+      "id": "L05-U10-transfer",
+      "stage": "transfer",
+      "prompt": "校内放送に I thought the seats were wet, so I stayed by the door. Then I saw a child sit down. The seats were just shiny. と案内係から届きました。誰の思い込みだったかを英語で書き、何を見て考え直したかを放送で伝えます。",
+      "answer": "The guide thought the seats were wet. Then the guide saw a child sit down. The seats were just shiny.",
+      "reason": "案内係のメモの I を放送では役名に替えます。自分の経験として語らず、子どもの行動と判明したことを順に伝えます。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading",
+        "L05-U10-goal-writing",
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.focus.story",
+        "L05-U10.narrative",
+        "L05-U10.sound.narrative"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.significance.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。それぞれの民族集団にとってその協定が重要な理由を歴史家二人に尋ねてください。",
+      "answer": "Ask two historians about the significance of the agreement for each ethnic group.",
+      "reason": "最初の用例と比べましょう。The historian explained the significance of the festival for different ethnic groups.　the significance of A for B で、何が重要なのかと誰にとって重要なのかを区別できます。",
+      "objectiveRefs": [
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.significance",
+        "L05-U10.scene.significance",
+        "L05-U10.scene.historian",
+        "L05-U10.scene.ethnic"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.illegal.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。市にたばこの違法販売を調べるよう求めたのはどの慈善団体ですか。",
+      "answer": "Which charity asked the city to investigate illegal sales of cigarettes?",
+      "reason": "最初の用例と比べましょう。A local charity reported illegal cigarette sales.　illegal が何を修飾するかを名詞のまとまりで読みます。販売についての説明を、品物自体についての判断に広げないでください。",
+      "objectiveRefs": [
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.illegal",
+        "L05-U10.scene.illegal",
+        "L05-U10.scene.cigarette",
+        "L05-U10.scene.charity"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.universal.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。一回の試験だけでは普遍的な主張の十分な証拠にならないことがある理由を説明してください。",
+      "answer": "Explain why one test may not constitute adequate evidence for a universal claim.",
+      "reason": "最初の用例と比べましょう。There is no universal rule for what constitutes adequate space.　what constitutes adequate space の what は「何が」に当たります。adequate は目的に照らして足りることを表します。",
+      "objectiveRefs": [
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.universal",
+        "L05-U10.scene.universal",
+        "L05-U10.scene.constitute",
+        "L05-U10.scene.adequate"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.consultant.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。臨床研修の視覚教材を私たちのアドバイザーに点検してもらえますか。",
+      "answer": "Can our consultant check the visual material for the clinical training course?",
+      "reason": "最初の用例と比べましょう。A design consultant prepared a visual summary of the clinical study.　visual は伝え方を、clinical は研究や研修の分野を表します。consultant の専門分野は前後の説明を読みましょう。",
+      "objectiveRefs": [
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.consultant",
+        "L05-U10.scene.consultant",
+        "L05-U10.scene.visual",
+        "L05-U10.scene.clinical"
+      ]
+    },
+    {
+      "id": "L05-U10.usage.cousin.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。双子のいとこは手伝いたがっていました。断ったのは私の失敗でしたか。",
+      "answer": "My twin cousins were keen to help. Was it stupid of me to say no?",
+      "reason": "最初の用例と比べましょう。My twin cousins are keen to enter the race, but I think it's a stupid idea.　keen to は積極的にしたい気持ちです。stupid は強い非難になるので、人への評価と計画への不安を区別し、必要なら risky と理由を添えます。",
+      "objectiveRefs": [
+        "L05-U10-goal-speaking"
+      ],
+      "targets": [
+        "L05-U10.usage.cousin",
+        "L05-U10.scene.cousin",
+        "L05-U10.scene.twin",
+        "L05-U10.scene.stupid",
+        "L05-U10.scene.keen"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U10.column.1",
+      "title": "誰の目に狭く映ったのか",
+      "category": "物語論",
+      "depth": "phenomenon",
+      "summaryQuestion": "三人称で書かれた一言から、その場所を評価した人を決められるか。",
+      "requiredUnitRefs": [
+        "L05-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U10-goal-reading",
+        "L05-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "三人称で書かれた一言から、その場所を評価した人を決められるか。",
+          "answerRefs": [
+            "L05-U10.column.1.p2",
+            "L05-U10.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U10.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U10.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U10.column.1.p1",
+          "type": "connection",
+          "body": "Rina pushed the door open. The room was tiny.（リナはドアを押し開けた。部屋はとても狭かった）と読みます。ここで、部屋が狭いと感じたのはリナでしょうか。リナの動作を外から伝える人でしょうか。本編のように人名を代名詞にしても、二文目の主語は部屋です。人名をすべて書き出しただけでは、二文目の評価を誰の欄に置くか迷うはずです。"
+        },
+        {
+          "id": "L05-U10.column.1.p2",
+          "type": "mechanism",
+          "body": "物語を組み立てて言葉にする人と、情報がその人の経験や知識の範囲に絞られているという意味での視点の持ち主を分けます。She thought the room was tiny. と補えば、狭いという評価をリナの側に置けます。I knew the room was tiny, but Rina had never seen it. とすれば、部屋をまだ知らないリナと、先に知っていた語り手を分けて登場させられます。最初の文章はどちらの手掛かりも出していません。"
+        },
+        {
+          "id": "L05-U10.column.1.p3",
+          "type": "evidence",
+          "body": "テュービンゲン大学の物語論の解説は、誰が語るかという問いと、誰の知覚を通して描かれるかという問いを分けます。後者は焦点化と呼ばれます。見た、感じたという言葉が表に出る場合と、周りから推定する場合があります。誰かの感じ方が語り手の説明に入り込むと、一つの評価に二つの読みが残る文学作品の例も紹介されています。狭い部屋はこの仕組みを調べるための作例です。"
+        },
+        {
+          "id": "L05-U10.column.1.p4",
+          "type": "alternative",
+          "body": "直前に行動した人物がいつも評価者だという説を試します。初めの二文に To Rina, though, it looked huge.（ところがリナにはとても広く見えました）と足します。前の行動主を替えていないのに、狭いと評価したのは別の人と読む理由ができます。逆に She had expected a much bigger room.（もっと大きな部屋を期待していました）と続けば、期待との差をリナ自身が感じたように読めます。ただし後者でも、語り手が同じ感想を持っていた可能性は消えません。"
+        },
+        {
+          "id": "L05-U10.column.1.p5",
+          "type": "limitations",
+          "body": "三人称であることだけでは、狭いという判断の持ち主は決まりません。部屋の寸法を尋ねても、感じ方の基準が誰のものかは残ります。二文だけを人に伝えるなら「リナがドアを開けた。部屋は狭いと描かれている」とまとめるのが一案です。彼女が不満だったとまで書くには、さらに気持ちを示す言葉が要ります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U10.column.1.c1",
+          "statement": "語り手を特定する問いと焦点化の問いは区別でき、評価を人物と語り手のどちらに帰すべきか曖昧なことがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aFocal",
+              "locator": "Focalization の導入と知覚の明示・文脈からの推定、人物の視点が語りに埋め込まれる例",
+              "relation": "直前の主語と評価者を同一視する読みを、続きだけが違う部屋の例で検査した。"
+            }
+          ],
+          "limitations": "焦点化の定義には複数の立場がある。作例の読者がどの解釈を好むかを測った研究ではない。",
+          "blockRef": "L05-U10.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aFocal"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U10.column.2",
+      "title": "声の高さで見えない段落を探す",
+      "category": "談話音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "声が少し高く戻ることと、長い間が空くことのどちらを頼れば、物語の転換点を推定できるか。",
+      "requiredUnitRefs": [
+        "L05-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U10-goal-reading",
+        "L05-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "声が少し高く戻ることと、長い間が空くことのどちらを頼れば、物語の転換点を推定できるか。",
+          "answerRefs": [
+            "L05-U10.column.2.p2",
+            "L05-U10.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U10.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U10.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U10.column.2.p1",
+          "type": "connection",
+          "body": "The lights went out. The room fell silent. In the kitchen, the soup was ready.（照明が消えました。部屋は静まり返りました。台所ではスープができていました）と読みます。耳で聞く人には改行が見えません。三文目で台所に話を移すことを、どう知らせますか。二文目の後だけ一拍長く止める方法と、三文目の kitchen で声の高さを取り戻す方法を別々に試しましょう。"
+        },
+        {
+          "id": "L05-U10.column.2.p2",
+          "type": "mechanism",
+          "body": "声の高さを比べるときには同じ人の普段の低い声を目印にします。低い所から、目立つ音節の高い所までの幅を考えます。話が終わりに近づくにつれて幅を狭めた後、新しい話題で再び広く使えば、聞き手はその変化を境目の候補にできます。一方、長めの間は前のまとまりが終わった後に現れます。二つの合図は境目の前と後に分かれているので、別々に残せます。"
+        },
+        {
+          "id": "L05-U10.column.2.p3",
+          "type": "evidence",
+          "body": "Hirschberg は話題の構造に関する研究を整理し、新しい話題の初めに声の幅が広がり、その前の休止が長くなる傾向を紹介しています。物語を読む人が話題の初めを比較的高く、終わりを狭い幅で読むという観察もあります。休止と話題の構造には同じ関連を認めなかった研究もあり、原稿を読む場面と即興で話す場面とで声の幅の対応が違うという報告も取り上げられています。"
+        },
+        {
+          "id": "L05-U10.column.2.p4",
+          "type": "alternative",
+          "body": "台所の話を四通りに録音するなら、長い休止の有無と幅の回復の有無を組み合わせます。途中の無音だけを延ばす版も作り、同じ文のどこで場面が替わったと感じたか、初めて聞く人に尋ねます。高さを戻した二つの版で一貫して三文目が選ばれれば、間だけで説明する説には不利です。ただし全員がどの版でも三文目を選べば、場所を告げる言葉だけで十分だったのかもしれません。"
+        },
+        {
+          "id": "L05-U10.column.2.p5",
+          "type": "limitations",
+          "body": "この検査はまだ提案です。文を一度聞いた人が次に同じ場所を選ぶことも避けたいので、別々の人に一版ずつ聞かせる工夫が要ります。どちらの合図が常に優先されるとは言えません。本編に戻ったら、二つの合図が重なる所を候補にし、そこから先で人物、場所、目的のどれが新しくなったかを言ってみましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U10.column.2.c1",
+          "statement": "話題の転換と声の高さの幅や休止の変化を結び付ける記述があり、朗読と即興発話の違い、休止に関する一致しない報告も紹介されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bPragmatics",
+              "locator": "§5.3 Topic Structure、音域の定義と物語の読み上げ、休止に関する研究の整理",
+              "relation": "時間と音域の寄与を分ける四通りの比較を考え、語句だけでも場面が分かる場合を対照にした。"
+            }
+          ],
+          "limitations": "原稿の改行と話題の境界が常に一致するという報告ではなく、ここで示す録音の効果を実測したものでもない。",
+          "blockRef": "L05-U10.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bPragmatics"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

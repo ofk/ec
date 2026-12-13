@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L05-U10.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U10.column.2",
+  "contentHash": "be27f66ab886a6eca725fbe6ce4b615f76a6ee3fdef0231aa3e39b1b072aa100",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "Hirschberg, Pragmatics and Intonation、著者公開PDF §5.3 Topic Structure の音域・休止・音量",
+      "check": "13行の指紋を再現。声の幅を話者ごとに比べる定義、Brown ほかの朗読の記述、Ayers の即興発話との比較、休止の関連を認めない Woodbury の報告を確認した。境界の単一指標とはせず、四条件の検査を提案にとどめる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "this story の this が単独の代名詞の訳、rule for の for が目的の訳になっていた。",
+      "resolution": "それぞれ「この」「〜についての」に変わったことを当該二文の語注で確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "評価の帰属先と、話題の切替を耳で捉えることを個別に問う。後者は一つの総説の該当節を基に一場面の四条件を提案し、複数論文の実験結果を収集し直して統合するものではない。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に976字、873字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "話者の高さの基準をそろえ、音域と休止を独立に組み合わせる検査を設計する。休止に関する不一致を拾い、場所の表現だけで答えが決まる場合と再聴の影響も扱う。四条件で録音した結果を主張せず、音域を変える実操作の精度は未確認と読める。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "recheck-L00-U07",
+  "schemaVersion": 1,
+  "entityId": "L00-U07",
+  "contentHash": "d9c4232886039f261e438ffa5fef4ba1fb5b4c2a00c699107c760ab698bc60f1",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-advanced / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "小学校解説 外国語科、書くことア（PDF87〜88頁）、曜日の説明（同114頁）、書く活動（同119頁）",
+      "check": "動作主と相手を語順で区別して書き、表現の一部を入れ替える趣旨を再照合。曜日を扱うことと、文頭の曜日を除いた主語・動詞・相手の順を確かめる作業が整合する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics、全2809見出しの Lemma・SFI Rank",
+      "check": "call 105、help 133、they 13、can から who まで38〜44位を確認。七曜日は小文字でも順位付き原CSVにない。補助語とする選定理由を維持できる。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure、Verb patterns の主語・目的語の表、命令文の例外と他動詞・自動詞兼用の表",
+      "check": "主語の名詞句は複数語になり得ること、命令文の例外、help を目的語の有無の両型に挙げることを確認。曜日前置は主語の単純な先頭判定を崩す教材独自の応用として妥当。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "電話の予定が別紙の一節と同じ並びで人名と曜日を替えただけになっていた。",
+      "resolution": "構文・例文・想起解答を曜日前置に統一し、同じ語を用いても二日間の担当者の違いを先に示す形に変えた。対応する語注と音声参照の更新を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "月曜と火曜の予定を前置し、二つの短い時の句の後で we と they を対比する。発信者が先で call の相手はどちらも Jo、複数の曜日に s を付ける反復例とも区別できる。",
+  "translation": "On と曜日、発信者、電話する動作、相手の順に全10語の語注と参照を照合。月曜は私たち、火曜は彼らという元の和訳を保てる。",
+  "scope": "旧 insight-L00-U07 と二本のコラムの正規化指紋を再現。差分は同じ練習の構文表示、例文とその語注・音声参照のハッシュ、想起解答のみ。時の句を前に置いても主語の交替と相手の保持が主題で、既習の On Mondays 型につながる。",
+  "audio": "月曜と火曜の頭に主強勢を置く米語IPA、並べ替え後の台本、同じ例文IDでの音声ハッシュ更新を確認。他の割当と音声情報に変更なし。実音声の試聴はしていない。",
+  "assessment": "別紙の連絡文と同じ語順で人名・曜日だけが異なる作例を、曜日で場面を設定してから担当者を対比する二文に変更。別紙の名・曜日や応答を転記せず、章試験の作業者、相手、語順、訂正への応答も変更していない。"
+}

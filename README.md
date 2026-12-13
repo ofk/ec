@@ -2,7 +2,7 @@
 
 成人の日本語母語話者（特にソフトウェアエンジニア）が、英語をほぼ忘れた状態から自立した専門職英語の運用まで学ぶ、データ駆動の固定教育課程。英語力の低さを知的能力の低さと混同しない。言語学による体系化、検索練習・分散学習、言語処理の自動化、初見課題への転移を統合する。
 
-設計版 0.6。義務教育の英語範囲（L00〜L04）は学校版として単独で生成・検証できます。本文と章試験各60件、別紙の段階試験5件、発展コラム120本を収録しています。全10段階・120章の完全版ではL05以降の本文・試験が未収録です。教材の見出しは重複を除き2,300語です。L02までの696語とL03・L04で新たに扱う1,604語を分けて数えています。学校の履修範囲と、個人の習得・資格は別に扱います。参照資料86点は教材で使う箇所を照合しました。独立AIレビューは人による査読や音声の実聴とは区別しています。[進捗と未充足項目](design/implementation-status.md) を参照してください。
+設計版 0.6。学校版（L00〜L04）は60章、別紙の段階試験5件、発展コラム120本で完結します。重複を除いた学校版の見出し2,300語はL02までの696語とL03・L04の追加1,604語です。全10段階・120章の章仕様を固定し、続くB1前半のL05から順に本文と別紙試験を追加しています。実装済みの範囲は [進捗と未充足項目](design/implementation-status.md) を参照してください。学校の履修範囲と個人の習得・資格、独立AIレビューと人による査読・試聴は区別しています。
 
 ## 初回セットアップと閲覧
 
@@ -67,6 +67,7 @@ mise run preview:school
 
 - `mise run format` で整形します。`mise run gate` は全入力の部分検証、整形確認、lint、型検査、単体・統合テストを実行します。コミット時にも自動実行します。`mise run test:astro` で不正な Astro の検出を確認します。
 - 学校版は `mise run verify:school` で整形・lint・全60章の検証・テスト・静的生成・ブラウザ検査を順に実行します。`reports/school/coverage.json` の `recap` に全語義の再使用先と不足、`reports/school/reviews/index.json` に現行本文・コラムの審査状況が出ます。
+- B1課程までの累積84章には `mise run verify:b1`、B2課程までの累積108章には `mise run verify:b2` を使います。未完成の課程は検証に失敗します。制作中の上位章は `mise run build:preview` と `mise run preview:partial` で閲覧できます。別紙試験は `generated/finals-preview/` にあります。
 - `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → build → test:e2e の順で、失敗時に停止します。
 - `mise run report` は正式版の不足も検出して非ゼロ終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
 - `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文、`data/spiral/` が章をまたぐ復習、`data/spiral-reviews/` がその独立審査です。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。

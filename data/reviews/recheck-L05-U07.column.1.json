@@ -1,0 +1,45 @@
+{
+  "id": "recheck-L05-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U07.column.1",
+  "contentHash": "fe8f86d09ae9b6664cd3a049eadb41f7218d1442405f48f491be9e3157881e44",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aDerivation",
+      "locator": "Essentials of Linguistics, 2nd edition §5.6、表1・表2と Order of Affixation",
+      "check": "四行の指紋を再現。un- が動詞か形容詞に付き、-ness が形容詞から名詞、-able が動詞から形容詞を作ることと、unkindness の内部構造の二案を照合。ひもの札は教材独自の予測として扱う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "digital と conventional film cameras を等位に置くと film が両方のカメラに掛かるとも読める。",
+      "resolution": "両方に cameras を明記した例文と想起課題を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "実験の刺激を短く軽い音節と書くと、調整した音声の長さと音韻上の軽さが混ざる。",
+      "resolution": "単母音で終わる軽い音節を三つとした改稿を、§3.2 の刺激条件に照らして再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "接辞の順序で生ずる読みの違いと、三音節での語末母音と強勢の関係を個別に検査する。後者は一論文の実験一に絞り、辞書は導入の実在語の参照。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に950字、901字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "ひもの札を性質の否定と動作の逆転の二通りに組み上げ、unkindness では同じ分岐が残らない理由を入力の品詞から説明できる。組み立てが許す候補と実際の語の用例頻度を明確に分けた。読者がどちらを好むかまでは検証していない。"
+}

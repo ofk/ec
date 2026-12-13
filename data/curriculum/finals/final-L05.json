@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L05",
+  "levelRef": "L05",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L05-goal-1",
+    "L05-goal-2",
+    "L05-goal-3",
+    "L05-goal-4",
+    "L05-goal-5"
+  ],
+  "minutes": 50,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "字幕を付ける道具の説明を読み、別の操作を実演する",
+  "guide": "読解は初めて使う人のための README です。各場面は独立しています。語注　caption は字幕、draft は下書き、folder は保存場所、export は書き出すこと、clip は短い動画、charge は充電すること、steady は点滅せずついたまま、under＋数はその数未満、program はソフト、line は行、recorder は録音機、flashing は点滅している、recording は録音、play back は再生する、headphones はヘッドホン、causing は引き起こしている、straight away はすぐに、track は字幕の言語ごとのデータ、switch は切り替えることです。発話では操作を紙の上で実演できます。",
+  "reading": {
+    "units": [
+      "L05-U01",
+      "L05-U03",
+      "L05-U05",
+      "L05-U06",
+      "L05-U07",
+      "L05-U08",
+      "L05-U12"
+    ],
+    "passage": "Quick Captions — README\nBefore you start, put a short video and a text file in the same folder. You can work without an internet connection. The free version saves captions only for videos under four minutes long. Although it can open videos of any length, it will not save captions for videos that are four minutes or longer.\nChoose the video first. The program will look for a text file with the same name. If it cannot find one, use the blue button to select the text yourself. A yellow star beside a line means that the line has more than twelve words. This is a suggestion to make the line shorter. You can still save it.\nUse Save to keep a draft on this computer. To share the captions, select Export and choose a different folder. Send your partner the new file, which ends in .cap. Keep the original text in case you need to start again.",
+    "items": [
+      [
+        "始める前に一つの保存場所にそろえるものを二つ挙げてください。",
+        "短い動画とテキストファイルの両方。"
+      ],
+      [
+        "無料版でちょうど4分の動画を開いた場合、できることとできないことは何ですか。",
+        "開くことはできるが、4分未満という条件から外れるため字幕は保存できない。"
+      ],
+      [
+        "二つのファイル名が違い、自動で見つからないときはどうしますか。",
+        "青いボタンでテキストファイルを自分で選ぶ。"
+      ],
+      [
+        "黄色の星は何を表し、保存にどんな影響がありますか。",
+        "1行が12語を超えた印で、短縮の推奨にとどまり保存はできる。"
+      ],
+      [
+        "相手に送るには、下書きの保存と別に何をし、どのファイルを使いますか。",
+        "Export で別の場所に書き出し、できた .cap ファイルを使う。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L05-U01",
+      "L05-U02",
+      "L05-U04",
+      "L05-U09",
+      "L05-U08",
+      "L05-U10",
+      "L05-U11"
+    ],
+    "passage": "A quick note about the two recorders for tonight. I said yesterday that both were ready. That was a mistake. The black one needs a new battery. Take the silver one instead. I left it on the desk to charge. Don't take it away unless the green light is steady. A flashing light means it's still charging. When you reach the hall, turn the sound down before you put on the headphones. Make a short test recording and play it back. If you hear a low noise, move away from the window and try again. We don't know what's causing it yet.",
+    "items": [
+      [
+        "昨日の連絡のどこが誤りで、今日はどちらを使いますか。",
+        "両方使えるという連絡が誤りで、銀色を使う。"
+      ],
+      [
+        "緑のランプのどの状態で持ち出しを控えますか。",
+        "点滅している間。点灯が続くまで待つという説明も可。"
+      ],
+      [
+        "会場でヘッドホンを着ける前にすることは何ですか。",
+        "音量を下げておく。"
+      ],
+      [
+        "最初の短い録音をした直後は何をしますか。",
+        "試しに録ったものを再生して確認する。"
+      ],
+      [
+        "低い雑音が聞こえたら何を試し、何が未確認ですか。",
+        "窓から離れて録り直す。音の原因はまだ分からない。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L05-audio-1",
+      "rightsRef": "formant",
+      "sha256": "bd650dd9c4f69e03924823c335d12bf557ebe3242e4438ddd0cba4afd49a81d5",
+      "voice": "meSpeak 2.0.2 en-us",
+      "variant": "米語の合成音声",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L05-U01",
+      "L05-U03",
+      "L05-U05",
+      "L05-U08",
+      "L05-U09",
+      "L05-U12"
+    ],
+    "task": "同僚に音声メモの共有手順を英語で書いてください。共有できるのは全員が承諾した録音だけ。元の録音は残し、コピーに会議の日付を付け、チーム用の保存場所に移します。失敗したら再試行の前に、出たメッセージと直前の操作を担当者に送ります。原因はまだ不明です。",
+    "model": "Do not share the recording unless everyone has agreed. Keep the original and make a copy. Add the date of the meeting to the name of the copy. Move the copy to the team folder. If that fails, send the message and your last action to the person in charge before you try again. We do not yet know the cause.",
+    "checks": [
+      "全員の承諾を共有の必要条件として保つ。",
+      "元の録音を残してコピーを操作する。",
+      "会議日を付けてからチーム用の保存場所へ移す。",
+      "失敗時は再試行前に表示と直前の操作を知らせ、原因を決めつけない。",
+      "条件と順序を英語で読み手がたどれる。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L05-U02",
+      "L05-U03",
+      "L05-U06",
+      "L05-U08",
+      "L05-U11",
+      "L05-U12"
+    ],
+    "task": "紙の上に動画名を二つ書き、片方を選びます。選んだ動画に使える字幕として Japanese と English を書いてください。隣の人は英語字幕を見たいそうです。一覧で題名を選び、字幕メニューを開くところから英語で実演します。すでに英語ならそのまま再生し、日本語なら英語に切り替えて再生します。希望の言語が一覧にない場合は再生せず別の動画を一緒に探します。相手の質問にも応じます。",
+    "model": "Choose this title from the list and open the captions menu. If English is already selected, just press Play. If it says Japanese, switch to the English track first. Then press Play. Oh, you only see Japanese? Let's leave this one and find another video with English captions.",
+    "checks": [
+      "指し示す動画と字幕メニューの操作を英語で順に示す。",
+      "英語が選ばれているときの操作を示す。",
+      "日本語が選ばれている場合に英語へ切り替えて再生する。",
+      "追質問に対して再生を控え、希望の言語のある別の動画を探すと伝える。",
+      "言語名の言い分けと条件の区切りが聞き手に伝わる。"
+    ],
+    "followUp": "実演後に別の動画を指して質問する。This one only has a Japanese track. Should I press Play straight away? 希望の言語を再確認されたら I need English captions. と答える。"
+  }
+}

@@ -6,6 +6,9 @@ import {
   writeFileSync,
   lstatSync,
 } from "node:fs";
+import { buildSettings } from "./build-settings.ts";
+import { citationOf } from "./site.ts";
+import { checkOverlap } from "./exam-overlap.ts";
 import { auditList, outputAudit } from "./audit.ts";
 import { finalExam, finalReview } from "../schemas/final.ts";
 import { checkFinals, outputFinals, reviewFinals, identity } from "./finals.ts";
@@ -26,8 +29,6 @@ import { checkSpiral } from "./spiral.ts";
 import { reviewRecord } from "../schemas/review.ts";
 import { reviewTargets, accepted } from "./reviews.ts";
 import { permitted } from "./validate.ts";
-import { buildSettings } from "./build-settings.ts";
-import { citationOf } from "./site.ts";
 import { z } from "zod";
 import { lesson, plan, rights, source } from "../schemas/model.ts";
 import { readJson } from "./json.ts";
@@ -136,7 +137,6 @@ const [course] = load("data/curriculum/outline.json", outline);
 const finalIssues = course
   ? checkFinals(finals, course, plans, lessons, licenses, profile, asset)
   : [];
-issues.push(...finalIssues);
 const allRecaps = files("data/spiral", spiral);
 const recaps = allRecaps.filter((r) => required.includes(r.id));
 const excludedRecaps = allRecaps.filter((r) => !required.includes(r.id));
@@ -167,6 +167,16 @@ const [ngsl] = load("reference-data/lexicon.json", lexicon);
 const [matrix] = load("reference-data/sequence.json", sequence);
 const [scenePlan] = load("reference-data/school-vocabulary.json", schoolVocabulary);
 const [upperPlan] = load("reference-data/upper-vocabulary.json", upperVocabulary);
+finalIssues.push(
+  ...checkOverlap(
+    finals,
+    plans,
+    lessons,
+    recaps,
+    upperPlan?.units.map((u) => u.listeningSample) ?? [],
+  ),
+);
+issues.push(...finalIssues);
 const upper =
   upperPlan && checkUpper(upperPlan.units, plans, lessons, !preview, required.slice(60));
 if (upper) issues.push(...upper.issues);

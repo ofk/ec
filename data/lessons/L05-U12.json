@@ -1,0 +1,1879 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucRequire",
+    "ucCondition",
+    "finalePassive",
+    "ngsl"
+  ],
+  "introduction": "展示室の自動案内を初めて設定します。手引きに並ぶ機能をすべて用意する必要があるでしょうか。まず見本を試し、本番で使うときだけ必要になる物に印を付けます。最後は別の手引きに口頭の注意を合わせ、手元で順番を示しながら説明します。",
+  "summary": "必要な物に丸を付け、その物がないとできない操作に線を引いて結べましたか。うまくいかないときは、受け身の主語と、何のための条件かを別々に訳し、片方の機能だけを使う相手に手順を伝え直しましょう。",
+  "words": [
+    {
+      "id": "L05-U12.focus.require",
+      "lemma": "require",
+      "pos": "動詞",
+      "forms": [
+        "require",
+        "requires",
+        "required",
+        "requiring"
+      ],
+      "ipa": "/rɪˈkwaɪr/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-require",
+        "rightsRef": "formant",
+        "sha256": "c81ca6a7855f7ce11ce16cccf5ea7d1f2585ebe15b1aca5eb5f092205de8c287",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を必要とする",
+      "register": "案内や説明書に合う改まった語です。require の後ろに必要な物を置きます。必要な物から言い始めるなら、その物を主語にして be 動詞と required を続けます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 402。語義別の順位ではありません。",
+      "pattern": "A screen is required to show the guide. Speakers are not required for the text version.　案内を表示するには画面が必要です。文字版にスピーカーは必須ではありません。",
+      "exampleRef": "L05-U12.worked"
+    },
+    {
+      "id": "L05-U12.scene.incentive",
+      "lemma": "incentive",
+      "pos": "名詞",
+      "forms": [
+        "incentive",
+        "incentives"
+      ],
+      "ipa": "/ɪnˈsɛntɪv/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U12-term-incentive",
+        "rightsRef": "formant",
+        "sha256": "24d451660b33a20110f831d546bf97da7f989d20534221ea881db4a2e5ed1a63",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "動機づけになるもの",
+      "register": "an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "selection": "NGSL 1.2 見出し順位 2385。語義別の順位ではありません。",
+      "pattern": "Does the league give us any incentive to face new opponents?　新しい相手と対戦するとリーグから何か特典がもらえますか。",
+      "exampleRef": "L05-U12.usage.incentive.example"
+    },
+    {
+      "id": "L05-U12.scene.league",
+      "lemma": "league",
+      "pos": "名詞",
+      "forms": [
+        "league"
+      ],
+      "ipa": "/liɡ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U12-term-league",
+        "rightsRef": "formant",
+        "sha256": "43f2afc51123fe5f38ff04b2272fe3cfacc03a3513943c458ce8ef028c801cb3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "競技のリーグ",
+      "register": "an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "selection": "NGSL 1.2 見出し順位 2386。語義別の順位ではありません。",
+      "pattern": "Does the league give us any incentive to face new opponents?　新しい相手と対戦するとリーグから何か特典がもらえますか。",
+      "exampleRef": "L05-U12.usage.incentive.example"
+    },
+    {
+      "id": "L05-U12.scene.opponent",
+      "lemma": "opponent",
+      "pos": "名詞",
+      "forms": [
+        "opponent",
+        "opponents"
+      ],
+      "ipa": "/əˈpoʊnənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U12-term-opponent",
+        "rightsRef": "formant",
+        "sha256": "a1d3afdfba00db4065a38f6e70797acaf4b3d468c1c4e0bd0c2ad62ad455228b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "対戦相手",
+      "register": "an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "selection": "NGSL 1.2 見出し順位 2395。語義別の順位ではありません。",
+      "pattern": "Does the league give us any incentive to face new opponents?　新しい相手と対戦するとリーグから何か特典がもらえますか。",
+      "exampleRef": "L05-U12.usage.incentive.example"
+    },
+    {
+      "id": "L05-U12.scene.dialog",
+      "lemma": "dialog",
+      "pos": "名詞",
+      "forms": [
+        "dialog"
+      ],
+      "ipa": "/ˈdaɪəlɔɡ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U12-term-dialog",
+        "rightsRef": "formant",
+        "sha256": "48620eb1895a2e5f7ab079ed29d92e338d95ac4080ac6138c7be422941df9533",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "画面上の対話用の小窓",
+      "register": "ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "selection": "NGSL 1.2 見出し順位 2387。語義別の順位ではありません。",
+      "pattern": "She dismissed the dialog by mistake and immediately regretted it.　彼女は誤って小窓を閉じてすぐに後悔しました。",
+      "exampleRef": "L05-U12.usage.dialog.example"
+    },
+    {
+      "id": "L05-U12.scene.dismiss",
+      "lemma": "dismiss",
+      "pos": "動詞",
+      "forms": [
+        "dismiss",
+        "dismissed",
+        "dismissing"
+      ],
+      "ipa": "/dɪsˈmɪs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-dismiss",
+        "rightsRef": "formant",
+        "sha256": "2822f3fa0f218b7ed1dc722c702fe01b93fdde323a785c0cde3e7b6902199099",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "画面から消す",
+      "register": "ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "selection": "NGSL 1.2 見出し順位 2392。語義別の順位ではありません。",
+      "pattern": "She dismissed the dialog by mistake and immediately regretted it.　彼女は誤って小窓を閉じてすぐに後悔しました。",
+      "exampleRef": "L05-U12.usage.dialog.example"
+    },
+    {
+      "id": "L05-U12.scene.regret",
+      "lemma": "regret",
+      "pos": "動詞",
+      "forms": [
+        "regret",
+        "regretted"
+      ],
+      "ipa": "/rɪˈɡrɛt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-regret",
+        "rightsRef": "formant",
+        "sha256": "4f8d1cb62f5d03c35950527d55482a854c3afbaddad56dcbabedf65303cc6870",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "後悔する",
+      "register": "ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "selection": "NGSL 1.2 見出し順位 2391。語義別の順位ではありません。",
+      "pattern": "She dismissed the dialog by mistake and immediately regretted it.　彼女は誤って小窓を閉じてすぐに後悔しました。",
+      "exampleRef": "L05-U12.usage.dialog.example"
+    },
+    {
+      "id": "L05-U12.scene.cream",
+      "lemma": "cream",
+      "pos": "名詞",
+      "forms": [
+        "cream"
+      ],
+      "ipa": "/krim/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U12-term-cream",
+        "rightsRef": "formant",
+        "sha256": "86ba8c1243c2bffce6e286e74d0cfae1bf1293b0e45c8f9cd9aee3d889d47aea",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "クリーム色",
+      "register": "cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "selection": "NGSL 1.2 見出し順位 2388。語義別の順位ではありません。",
+      "pattern": "Is the margin beneath the title white or cream?　題名の下の余白は白ですか、それともクリーム色ですか。",
+      "exampleRef": "L05-U12.usage.cream.example"
+    },
+    {
+      "id": "L05-U12.scene.margin",
+      "lemma": "margin",
+      "pos": "名詞",
+      "forms": [
+        "margin",
+        "margins"
+      ],
+      "ipa": "/ˈmɑrdʒɪn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-margin",
+        "rightsRef": "formant",
+        "sha256": "ac6b12b02fdccca5d7d705abbaab7ce419479de01fd21f1b34b3609121e287d6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "余白",
+      "register": "cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "selection": "NGSL 1.2 見出し順位 2393。語義別の順位ではありません。",
+      "pattern": "Is the margin beneath the title white or cream?　題名の下の余白は白ですか、それともクリーム色ですか。",
+      "exampleRef": "L05-U12.usage.cream.example"
+    },
+    {
+      "id": "L05-U12.scene.beneath",
+      "lemma": "beneath",
+      "pos": "前置詞",
+      "forms": [
+        "beneath"
+      ],
+      "ipa": "/bɪˈniθ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-beneath",
+        "rightsRef": "formant",
+        "sha256": "7368ea2faa9097c15c2601f05ac9cafbb2842ff433f33668c7e9d65cffabfb2f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜の下に",
+      "register": "cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "selection": "NGSL 1.2 見出し順位 2394。語義別の順位ではありません。",
+      "pattern": "Is the margin beneath the title white or cream?　題名の下の余白は白ですか、それともクリーム色ですか。",
+      "exampleRef": "L05-U12.usage.cream.example"
+    },
+    {
+      "id": "L05-U12.scene.rapid",
+      "lemma": "rapid",
+      "pos": "形容詞",
+      "forms": [
+        "rapid"
+      ],
+      "ipa": "/ˈræpɪd/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-rapid",
+        "rightsRef": "formant",
+        "sha256": "d152162e5cb44e61aabc171f5c6204a6841d2b685c5508a65c9d161f0a1fcfe6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "速い",
+      "register": "stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2389。語義別の順位ではありません。",
+      "pattern": "Try three rapid strokes. Resist the urge to start again.　素早く三筆描いてください。初めからやり直したくなってもこらえましょう。",
+      "exampleRef": "L05-U12.usage.rapid.example"
+    },
+    {
+      "id": "L05-U12.scene.stroke",
+      "lemma": "stroke",
+      "pos": "名詞",
+      "forms": [
+        "stroke",
+        "strokes"
+      ],
+      "ipa": "/stroʊk/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U12-term-stroke",
+        "rightsRef": "formant",
+        "sha256": "ad0e690a71391c97fd3a02d4f281f8b190c0214991c3a3478dec4b831ed0c248",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "筆の一運び",
+      "register": "stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2400。語義別の順位ではありません。",
+      "pattern": "Try three rapid strokes. Resist the urge to start again.　素早く三筆描いてください。初めからやり直したくなってもこらえましょう。",
+      "exampleRef": "L05-U12.usage.rapid.example"
+    },
+    {
+      "id": "L05-U12.scene.resist",
+      "lemma": "resist",
+      "pos": "動詞",
+      "forms": [
+        "resist",
+        "resisted"
+      ],
+      "ipa": "/rɪˈzɪst/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U12-term-resist",
+        "rightsRef": "formant",
+        "sha256": "2dd2a9b983f220380305f3a29151183b006158485c9ff6a8a177ba42a8662449",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "こらえる",
+      "register": "stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2396。語義別の順位ではありません。",
+      "pattern": "Try three rapid strokes. Resist the urge to start again.　素早く三筆描いてください。初めからやり直したくなってもこらえましょう。",
+      "exampleRef": "L05-U12.usage.rapid.example"
+    },
+    {
+      "id": "L05-U12.scene.absolute",
+      "lemma": "absolute",
+      "pos": "形容詞",
+      "forms": [
+        "absolute"
+      ],
+      "ipa": "/ˈæbsəlut/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U12-term-absolute",
+        "rightsRef": "formant",
+        "sha256": "0fee33d683aa0aec22b40d8bfa29ce8c8f0049f0f533c7e5c82bef06e2bfa874",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "絶対の",
+      "register": "absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "selection": "NGSL 1.2 見出し順位 2398。語義別の順位ではありません。",
+      "pattern": "The listed capabilities correspond to our absolute requirements.　記載された機能は私たちの必須要件に対応しています。",
+      "exampleRef": "L05-U12.usage.absolute.example"
+    },
+    {
+      "id": "L05-U12.scene.capability",
+      "lemma": "capability",
+      "pos": "名詞",
+      "forms": [
+        "capability",
+        "capabilities"
+      ],
+      "ipa": "/ˌkeɪpəˈbɪləti/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L05-U12-term-capability",
+        "rightsRef": "formant",
+        "sha256": "3a1ebde18c6a251361e4212a961ba7503f14ab2698ea346c3b04fb597169c1dc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "機器などが備える能力",
+      "register": "absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "selection": "NGSL 1.2 見出し順位 2397。語義別の順位ではありません。",
+      "pattern": "The listed capabilities correspond to our absolute requirements.　記載された機能は私たちの必須要件に対応しています。",
+      "exampleRef": "L05-U12.usage.absolute.example"
+    },
+    {
+      "id": "L05-U12.scene.correspond",
+      "lemma": "correspond",
+      "pos": "動詞",
+      "forms": [
+        "correspond",
+        "corresponds"
+      ],
+      "ipa": "/ˌkɔrəˈspɑnd/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U12-term-correspond",
+        "rightsRef": "formant",
+        "sha256": "c56241d3e298631d9230094ec1b585553bab62e5adaa0c7ef757bbf8ac2757f3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "対応する",
+      "register": "absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "selection": "NGSL 1.2 見出し順位 2399。語義別の順位ではありません。",
+      "pattern": "The listed capabilities correspond to our absolute requirements.　記載された機能は私たちの必須要件に対応しています。",
+      "exampleRef": "L05-U12.usage.absolute.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U12.requirement",
+      "form": "必要な物 ＋ is または are ＋ required ＋ for ＋ 用途、または to ＋ 動詞の原形",
+      "meaning": "This step requires a code.（この段階でコードが必要です）の a code を主語にすると、A code is required for this step.（この段階ではコードが必要です）と必要な物を先に示せます。",
+      "conditions": "まず is や are の前で必要な物を探し、後ろから何をするためかを読みます。not required なら必須ではありません。任意で使えるかは、禁止事項がないかも読んでから決めます。",
+      "contrast": "A light is required to read the display.（表示を読むには明かりが必要です）と A light is provided.（明かりは用意されています）は別の情報です。必要と書いてあっても、誰が用意するかまでは分かりません。",
+      "exampleRef": "L05-U12.worked"
+    },
+    {
+      "id": "L05-U12.usage.incentive",
+      "lexicalRefs": [
+        "L05-U12.scene.incentive",
+        "L05-U12.scene.league",
+        "L05-U12.scene.opponent"
+      ],
+      "form": "The league offers teams an incentive to play stronger opponents.",
+      "meaning": "リーグはより強い相手との対戦を促すため、チームに特典を用意しています。",
+      "conditions": "an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "contrast": "Does the league give us any incentive to face new opponents?　新しい相手と対戦するとリーグから何か特典がもらえますか。",
+      "exampleRef": "L05-U12.usage.incentive.example"
+    },
+    {
+      "id": "L05-U12.usage.dialog",
+      "lexicalRefs": [
+        "L05-U12.scene.dialog",
+        "L05-U12.scene.dismiss",
+        "L05-U12.scene.regret"
+      ],
+      "form": "I regret dismissing the dialog without reading it.",
+      "meaning": "小窓を読まずに閉じたことを後悔しています。",
+      "conditions": "ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "contrast": "She dismissed the dialog by mistake and immediately regretted it.　彼女は誤って小窓を閉じてすぐに後悔しました。",
+      "exampleRef": "L05-U12.usage.dialog.example"
+    },
+    {
+      "id": "L05-U12.usage.cream",
+      "lexicalRefs": [
+        "L05-U12.scene.cream",
+        "L05-U12.scene.margin",
+        "L05-U12.scene.beneath"
+      ],
+      "form": "Leave a cream margin beneath the photo.",
+      "meaning": "写真の下にクリーム色の余白を残してください。",
+      "conditions": "cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "contrast": "Is the margin beneath the title white or cream?　題名の下の余白は白ですか、それともクリーム色ですか。",
+      "exampleRef": "L05-U12.usage.cream.example"
+    },
+    {
+      "id": "L05-U12.usage.rapid",
+      "lexicalRefs": [
+        "L05-U12.scene.rapid",
+        "L05-U12.scene.stroke",
+        "L05-U12.scene.resist"
+      ],
+      "form": "She used rapid strokes and resisted the urge to add details.",
+      "meaning": "彼女は速い筆運びで描き、細かく描き込みたい気持ちをこらえました。",
+      "conditions": "stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "contrast": "Try three rapid strokes. Resist the urge to start again.　素早く三筆描いてください。初めからやり直したくなってもこらえましょう。",
+      "exampleRef": "L05-U12.usage.rapid.example"
+    },
+    {
+      "id": "L05-U12.usage.absolute",
+      "lexicalRefs": [
+        "L05-U12.scene.absolute",
+        "L05-U12.scene.capability",
+        "L05-U12.scene.correspond"
+      ],
+      "form": "Does each absolute requirement correspond to an actual capability of the device?",
+      "meaning": "必須要件の一つ一つに機器の実際の機能が対応していますか。",
+      "conditions": "absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "contrast": "The listed capabilities correspond to our absolute requirements.　記載された機能は私たちの必須要件に対応しています。",
+      "exampleRef": "L05-U12.usage.absolute.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U12.sound.obligation",
+      "rule": "require は後ろの部分に強勢があります。米語の /rɪˈkwaɪr/ では /a/ の響きから /ɪ/ の方向へ移り、r の響きへつなぎます。英国の辞書表記には /rɪˈkwaɪə/ のように続く母音を示したものもあります。",
+      "contrast": "require の中の音を一拍ずつ日本語の仮名に置き換えず、強いところから語末へ滑らかにつなげます。required の末尾は短く聞こえることがあるので、直前の is、are と合わせて受け身を確かめます。",
+      "exampleRef": "L05-U12.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U12.worked",
+      "en": "A screen is required to show the guide. Speakers are not required for the text version.",
+      "ja": "案内を表示するには画面が必要です。文字版にスピーカーは必須ではありません。",
+      "analysis": "is と are の前で必要性を判断する物が替わり、二つ目だけに not が入ります。required の中心の /aɪ/ をつなげたまま、否定の有無を聞き分けましょう。",
+      "audio": {
+        "id": "L05-U12-line-0",
+        "rightsRef": "formant",
+        "sha256": "3a285e529e1e3ee38d93205eba8339db574097a932053ba0e9f34417b6d406e7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.requirement"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、ここでは受け身にも使う"
+        },
+        {
+          "surface": "required",
+          "senseRef": "L05-U12.focus.require"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "show",
+          "gloss": "表示する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内"
+        },
+        {
+          "surface": "Speakers",
+          "gloss": "スピーカー、複数"
+        },
+        {
+          "surface": "are",
+          "gloss": "複数の主語に続き受け身を作る"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "required",
+          "senseRef": "L05-U12.focus.require"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "text",
+          "gloss": "文字の"
+        },
+        {
+          "surface": "version",
+          "gloss": "版"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.listening.1",
+      "en": "A key is required to start the engine.",
+      "ja": "エンジンをかけるには鍵が必要です。",
+      "analysis": "最初の名詞の後の is required が必要性を表し、その後の to から用途を聞き取ります。",
+      "audio": {
+        "id": "L05-U12-line-1",
+        "rightsRef": "formant",
+        "sha256": "e1604d783c3c689be026bf75f466abdd2ed34d411c1f56b46c94ad20949cdc07",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.requirement"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、ここでは受け身にも使う"
+        },
+        {
+          "surface": "required",
+          "gloss": "〜を必要とする"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "start",
+          "gloss": "始動する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "engine",
+          "gloss": "エンジン"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.listening.2",
+      "en": "To paint a sign, bring a brush. A pencil is useful but not required. We have plenty of paint.",
+      "ja": "看板に絵を描くには筆を持ってきてください。鉛筆は便利ですが、必須ではありません。絵の具はたくさんあります。",
+      "analysis": "bring の後が持参する道具です。鉛筆の後では useful と not required が両立しています。plenty of が材料の余裕を示します。",
+      "audio": {
+        "id": "L05-U12-line-2",
+        "rightsRef": "formant",
+        "sha256": "a94c865c7148b5e5e96f7e2c224909071fff39862b9b6ce0416032cabb2ccec5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.requirement"
+      ],
+      "tokens": [
+        {
+          "surface": "To",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "paint",
+          "gloss": "絵の具で描く、または絵の具"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "sign",
+          "gloss": "看板"
+        },
+        {
+          "surface": "bring",
+          "gloss": "持ってくる"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "brush",
+          "gloss": "筆"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pencil",
+          "gloss": "鉛筆"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、ここでは受け身にも使う"
+        },
+        {
+          "surface": "useful",
+          "gloss": "役立つ"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "required",
+          "gloss": "〜を必要とする"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "plenty",
+          "gloss": "of と合わせてたっぷりの"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "paint",
+          "gloss": "絵の具で描く、または絵の具"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.listening.3",
+      "en": "Two people are required to move the table. One person can put the legs on first.",
+      "ja": "テーブルを移動するには二人必要です。先に脚を取り付けるのは一人でできます。",
+      "analysis": "二人が必要なのは move the table の方です。人の数と作業の組を崩さず、話の順とは逆に進めます。",
+      "audio": {
+        "id": "L05-U12-line-3",
+        "rightsRef": "formant",
+        "sha256": "8bbca5902c98f3cbae33c3d061dfa2bcd01d4b67f3bcdd297dc598417838df26",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.requirement"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "gloss": "二人の"
+        },
+        {
+          "surface": "people",
+          "gloss": "人"
+        },
+        {
+          "surface": "are",
+          "gloss": "複数の主語に続き受け身を作る"
+        },
+        {
+          "surface": "required",
+          "gloss": "〜を必要とする"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "move",
+          "gloss": "移動する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "One",
+          "gloss": "一人の"
+        },
+        {
+          "surface": "person",
+          "gloss": "人"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "put",
+          "gloss": "on と合わせて取り付ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "legs",
+          "gloss": "脚、複数"
+        },
+        {
+          "surface": "on",
+          "gloss": "取り付けて、または〜の上で"
+        },
+        {
+          "surface": "first",
+          "gloss": "先に"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.listening.4",
+      "en": "A title is required for each poster. Adding a date is optional. Before you print, check the title on the screen. If it's wrong, go back and change it.",
+      "ja": "ポスターには一枚ごとに題名が必要です。日付を加えるかは自由です。印刷前に画面の題名を確認してください。間違っていたら戻って直します。",
+      "analysis": "決められた項目と選べる項目を分け、最後の二文では点検の時点と、修正が必要な場合だけの動作を拾います。",
+      "audio": {
+        "id": "L05-U12-line-4",
+        "rightsRef": "formant",
+        "sha256": "b58a3b048bcf75cdae891c9292fd84a84b9529b87b559c21ff7d7aaac0867cc5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.requirement"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "title",
+          "gloss": "題名"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、ここでは受け身にも使う"
+        },
+        {
+          "surface": "required",
+          "gloss": "〜を必要とする"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "each",
+          "gloss": "一枚ごとの"
+        },
+        {
+          "surface": "poster",
+          "gloss": "ポスター"
+        },
+        {
+          "surface": "Adding",
+          "gloss": "加えること"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、ここでは受け身にも使う"
+        },
+        {
+          "surface": "optional",
+          "gloss": "任意の"
+        },
+        {
+          "surface": "Before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷する"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "title",
+          "gloss": "題名"
+        },
+        {
+          "surface": "on",
+          "gloss": "取り付けて、または〜の上で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "it's",
+          "gloss": "それが〜である"
+        },
+        {
+          "surface": "wrong",
+          "gloss": "間違っている"
+        },
+        {
+          "surface": "go",
+          "gloss": "back と合わせて戻る"
+        },
+        {
+          "surface": "back",
+          "gloss": "元の場所へ"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "change",
+          "gloss": "変更する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、ここでは題名を指す"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.usage.incentive.example",
+      "en": "The league offers teams an incentive to play stronger opponents.",
+      "ja": "リーグはより強い相手との対戦を促すため、チームに特典を用意しています。",
+      "analysis": "an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "audio": {
+        "id": "L05-U12-line-5",
+        "rightsRef": "formant",
+        "sha256": "7a4ee516985633a83d849af8bd17b9d67739cb166ed1f2fbc5b88cc6dc2c03b9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.usage.incentive"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "league",
+          "senseRef": "L05-U12.scene.league"
+        },
+        {
+          "surface": "offers",
+          "gloss": "用意する"
+        },
+        {
+          "surface": "teams",
+          "gloss": "チーム"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "incentive",
+          "senseRef": "L05-U12.scene.incentive"
+        },
+        {
+          "surface": "to",
+          "gloss": "促す行動を導く"
+        },
+        {
+          "surface": "play",
+          "gloss": "対戦する"
+        },
+        {
+          "surface": "stronger",
+          "gloss": "より強い"
+        },
+        {
+          "surface": "opponents",
+          "senseRef": "L05-U12.scene.opponent"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.usage.dialog.example",
+      "en": "I regret dismissing the dialog without reading it.",
+      "ja": "小窓を読まずに閉じたことを後悔しています。",
+      "analysis": "ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "audio": {
+        "id": "L05-U12-line-6",
+        "rightsRef": "formant",
+        "sha256": "0b575d4cf4d0b7f6b012136a62144ee2f6ca20eadaab9ececa081fcb918c53eb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.usage.dialog"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "regret",
+          "senseRef": "L05-U12.scene.regret"
+        },
+        {
+          "surface": "dismissing",
+          "senseRef": "L05-U12.scene.dismiss"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "dialog",
+          "senseRef": "L05-U12.scene.dialog"
+        },
+        {
+          "surface": "without",
+          "gloss": "〜せずに"
+        },
+        {
+          "surface": "reading",
+          "gloss": "読むこと"
+        },
+        {
+          "surface": "it",
+          "gloss": "小窓の内容"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.usage.cream.example",
+      "en": "Leave a cream margin beneath the photo.",
+      "ja": "写真の下にクリーム色の余白を残してください。",
+      "analysis": "cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "audio": {
+        "id": "L05-U12-line-7",
+        "rightsRef": "formant",
+        "sha256": "5fc6fc33539ae42b2c92d6689f58fff9bb97dd1364f11d2b21a01187cf0ff987",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.usage.cream"
+      ],
+      "tokens": [
+        {
+          "surface": "Leave",
+          "gloss": "残す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "cream",
+          "senseRef": "L05-U12.scene.cream"
+        },
+        {
+          "surface": "margin",
+          "senseRef": "L05-U12.scene.margin"
+        },
+        {
+          "surface": "beneath",
+          "senseRef": "L05-U12.scene.beneath"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "photo",
+          "gloss": "写真"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.usage.rapid.example",
+      "en": "She used rapid strokes and resisted the urge to add details.",
+      "ja": "彼女は速い筆運びで描き、細かく描き込みたい気持ちをこらえました。",
+      "analysis": "stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "audio": {
+        "id": "L05-U12-line-8",
+        "rightsRef": "formant",
+        "sha256": "6f346b94fcefa191b11c50c0caf57043ae4125c09273d2dce909e877c179ced8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.usage.rapid"
+      ],
+      "tokens": [
+        {
+          "surface": "She",
+          "gloss": "彼女。"
+        },
+        {
+          "surface": "used",
+          "gloss": "使った"
+        },
+        {
+          "surface": "rapid",
+          "senseRef": "L05-U12.scene.rapid"
+        },
+        {
+          "surface": "strokes",
+          "senseRef": "L05-U12.scene.stroke"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "resisted",
+          "senseRef": "L05-U12.scene.resist"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "urge",
+          "gloss": "衝動"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜したい"
+        },
+        {
+          "surface": "add",
+          "gloss": "足す"
+        },
+        {
+          "surface": "details",
+          "gloss": "細部"
+        }
+      ]
+    },
+    {
+      "id": "L05-U12.usage.absolute.example",
+      "en": "Does each absolute requirement correspond to an actual capability of the device?",
+      "ja": "必須要件の一つ一つに機器の実際の機能が対応していますか。",
+      "analysis": "absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "audio": {
+        "id": "L05-U12-line-9",
+        "rightsRef": "formant",
+        "sha256": "c5e075a8320b299b7b3c65121a9b14ebe5295a98cf21e4cab053e3b3d1e40893",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U12.usage.absolute"
+      ],
+      "tokens": [
+        {
+          "surface": "Does",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "each",
+          "gloss": "各"
+        },
+        {
+          "surface": "absolute",
+          "senseRef": "L05-U12.scene.absolute"
+        },
+        {
+          "surface": "requirement",
+          "gloss": "要件"
+        },
+        {
+          "surface": "correspond",
+          "senseRef": "L05-U12.scene.correspond"
+        },
+        {
+          "surface": "to",
+          "gloss": "対応先を示す"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "actual",
+          "gloss": "実際の"
+        },
+        {
+          "surface": "capability",
+          "senseRef": "L05-U12.scene.capability"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜のうち"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "device",
+          "gloss": "機器"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "A card is required to enter the lab. これで、研究室の入口にカードが用意されていると分かりますか。",
+      "answer": "分かりません。",
+      "reason": "入室にカードが必要だとだけ述べています。受け取る場所についての情報はありません。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「B1前半総合・技術文書入門」の手掛かりを探します。",
+      "answer": "必要な物 ＋ is または are ＋ required ＋ for ＋ 用途、または to ＋ 動詞の原形",
+      "reason": "案内や説明書に合う改まった語です。require の後ろに必要な物を置きます。必要な物から言い始めるなら、その物を主語にして be 動詞と required を続けます。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading",
+        "L05-U12-goal-listening",
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.scene.incentive",
+        "L05-U12.scene.league",
+        "L05-U12.scene.opponent",
+        "L05-U12.scene.dialog",
+        "L05-U12.scene.dismiss",
+        "L05-U12.scene.regret",
+        "L05-U12.scene.cream",
+        "L05-U12.scene.margin",
+        "L05-U12.scene.beneath",
+        "L05-U12.scene.rapid",
+        "L05-U12.scene.stroke",
+        "L05-U12.scene.resist",
+        "L05-U12.scene.absolute",
+        "L05-U12.scene.capability",
+        "L05-U12.scene.correspond",
+        "L05-U12.requirement",
+        "L05-U12.usage.incentive",
+        "L05-U12.usage.dialog",
+        "L05-U12.usage.cream",
+        "L05-U12.usage.rapid",
+        "L05-U12.usage.absolute",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。案内を表示するには画面が必要です。文字版にスピーカーは必須ではありません。",
+      "answer": "A screen is required to show the guide. Speakers are not required for the text version.",
+      "reason": "is と are の前で必要性を判断する物が替わり、二つ目だけに not が入ります。required の中心の /aɪ/ をつなげたまま、否定の有無を聞き分けましょう。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading",
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12-completion",
+      "stage": "completion",
+      "prompt": "「見本には二枚の写真が必要です」。Two photos ___ required for the sample. 空所には is と are のどちらを入れますか。",
+      "answer": "are",
+      "reason": "必要な物が複数なので are を選びます。for の後の sample が一つでも変わりません。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading",
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "必要な物と必要性の表現を冒頭の四語で復唱してから、何のためかを答えてください。",
+      "answer": "A key is required. エンジンをかけるためです。",
+      "reason": "最初の名詞の後の is required が必要性を表し、その後の to から用途を聞き取ります。　音声を確認　A key is required to start the engine.　エンジンをかけるには鍵が必要です。",
+      "objectiveRefs": [
+        "L05-U12-goal-listening",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ],
+      "sentenceRef": "L05-U12.listening.1"
+    },
+    {
+      "id": "L05-U12.usage.incentive.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。リーグはより強い相手との対戦を促すため、チームに特典を用意しています。",
+      "answer": "The league offers teams an incentive to play stronger opponents.",
+      "reason": "an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.incentive",
+        "L05-U12.scene.incentive",
+        "L05-U12.scene.league",
+        "L05-U12.scene.opponent"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.dialog.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。小窓を読まずに閉じたことを後悔しています。",
+      "answer": "I regret dismissing the dialog without reading it.",
+      "reason": "ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.dialog",
+        "L05-U12.scene.dialog",
+        "L05-U12.scene.dismiss",
+        "L05-U12.scene.regret"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.cream.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。写真の下にクリーム色の余白を残してください。",
+      "answer": "Leave a cream margin beneath the photo.",
+      "reason": "cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.cream",
+        "L05-U12.scene.cream",
+        "L05-U12.scene.margin",
+        "L05-U12.scene.beneath"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.rapid.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼女は速い筆運びで描き、細かく描き込みたい気持ちをこらえました。",
+      "answer": "She used rapid strokes and resisted the urge to add details.",
+      "reason": "stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.rapid",
+        "L05-U12.scene.rapid",
+        "L05-U12.scene.stroke",
+        "L05-U12.scene.resist"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.absolute.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。必須要件の一つ一つに機器の実際の機能が対応していますか。",
+      "answer": "Does each absolute requirement correspond to an actual capability of the device?",
+      "reason": "absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.absolute",
+        "L05-U12.scene.absolute",
+        "L05-U12.scene.capability",
+        "L05-U12.scene.correspond"
+      ]
+    },
+    {
+      "id": "L05-U12-processing",
+      "stage": "processing",
+      "prompt": "Open the guide and choose a language. You can test it on this screen for free. A cable is required to show the guide on a second screen. Connect the cable before you choose the second screen. You can add music later. ケーブルが届くのは午後です。午前に何を試せますか。午後に画面を増やす手順と、後回しにできる設定を挙げてください。",
+      "answer": "午前は言語を選んで今の画面で無料で試せます。午後はケーブルをつないでから二台目の画面を選びます。音楽は後で加えられます。",
+      "reason": "required の後ろにある二台目での表示が条件のかかる操作です。before が示す順番に直し、can と later で選べる追加機能を探します。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12-audio-task-1",
+      "stage": "listening",
+      "prompt": "持ってくるように言われた道具、あると役に立つ道具、すでに十分ある材料を区別してください。",
+      "answer": "筆を持ってきます。鉛筆はあると便利ですが、なくても構いません。絵の具はたくさんあります。",
+      "reason": "bring の後が持参する道具です。鉛筆の後では useful と not required が両立しています。plenty of が材料の余裕を示します。　音声を確認　To paint a sign, bring a brush. A pencil is useful but not required. We have plenty of paint.　看板に絵を描くには筆を持ってきてください。鉛筆は便利ですが、必須ではありません。絵の具はたくさんあります。",
+      "objectiveRefs": [
+        "L05-U12-goal-listening"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ],
+      "sentenceRef": "L05-U12.listening.2"
+    },
+    {
+      "id": "L05-U12-writing",
+      "stage": "writing",
+      "prompt": "講座の工作用の手引きを書きます。切るにははさみが必要で、色付けは任意です。先に紙を折り、次に線に沿って切り、希望者は最後に色を付けます。必要な道具を主語にして英語で書いてください。",
+      "answer": "Scissors are required to cut the paper. First, fold the paper. Then cut along the line. You can add color at the end if you like.",
+      "reason": "複数扱いの道具を主語にし、最後の色付けだけを選べるようにします。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement"
+      ]
+    },
+    {
+      "id": "L05-U12-speaking",
+      "stage": "speaking",
+      "prompt": "機器の貸出係として、試すだけなら会員証は要らず、持ち帰るには必要だと英語で案内します。「今日ここで試せますか」と聞かれたら空き状況を確認すると答えます。",
+      "answer": "A membership card is required to take the device home. You don't need one to try it here. Let me check what's available today.",
+      "reason": "必要な場面に required を付け、試用には条件がかからないと補います。空きがあるかどうかは別に確認します。",
+      "objectiveRefs": [
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。案内を表示するには画面が必要です。文字版にスピーカーは必須ではありません。",
+      "answer": "A screen is required to show the guide. Speakers are not required for the text version.",
+      "reason": "require は後ろの部分に強勢があります。米語の /rɪˈkwaɪr/ では /a/ の響きから /ɪ/ の方向へ移り、r の響きへつなぎます。英国の辞書表記には /rɪˈkwaɪə/ のように続く母音を示したものもあります。",
+      "objectiveRefs": [
+        "L05-U12-goal-listening",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ],
+      "sentenceRef": "L05-U12.worked"
+    },
+    {
+      "id": "L05-U12-audio-task-2",
+      "stage": "revisit",
+      "prompt": "もう一人が着く前にできる作業は何ですか。二人必要な作業も英語で言い直します。",
+      "answer": "脚は一人で取り付けられます。We need two people to move the table.",
+      "reason": "二人が必要なのは move the table の方です。人の数と作業の組を崩さず、話の順とは逆に進めます。　音声を確認　Two people are required to move the table. One person can put the legs on first.　テーブルを移動するには二人必要です。先に脚を取り付けるのは一人でできます。",
+      "objectiveRefs": [
+        "L05-U12-goal-listening",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ],
+      "sentenceRef": "L05-U12.listening.3"
+    },
+    {
+      "id": "L05-U12.usage.incentive.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。新しい相手と対戦するとリーグから何か特典がもらえますか。",
+      "answer": "Does the league give us any incentive to face new opponents?",
+      "reason": "最初の用例と比べましょう。The league offers teams an incentive to play stronger opponents.　an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.usage.incentive",
+        "L05-U12.scene.incentive",
+        "L05-U12.scene.league",
+        "L05-U12.scene.opponent"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.dialog.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼女は誤って小窓を閉じてすぐに後悔しました。",
+      "answer": "She dismissed the dialog by mistake and immediately regretted it.",
+      "reason": "最初の用例と比べましょう。I regret dismissing the dialog without reading it.　ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.usage.dialog",
+        "L05-U12.scene.dialog",
+        "L05-U12.scene.dismiss",
+        "L05-U12.scene.regret"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.cream.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。題名の下の余白は白ですか、それともクリーム色ですか。",
+      "answer": "Is the margin beneath the title white or cream?",
+      "reason": "最初の用例と比べましょう。Leave a cream margin beneath the photo.　cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.usage.cream",
+        "L05-U12.scene.cream",
+        "L05-U12.scene.margin",
+        "L05-U12.scene.beneath"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.rapid.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。素早く三筆描いてください。初めからやり直したくなってもこらえましょう。",
+      "answer": "Try three rapid strokes. Resist the urge to start again.",
+      "reason": "最初の用例と比べましょう。She used rapid strokes and resisted the urge to add details.　stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.usage.rapid",
+        "L05-U12.scene.rapid",
+        "L05-U12.scene.stroke",
+        "L05-U12.scene.resist"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.absolute.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。記載された機能は私たちの必須要件に対応しています。",
+      "answer": "The listed capabilities correspond to our absolute requirements.",
+      "reason": "最初の用例と比べましょう。Does each absolute requirement correspond to an actual capability of the device?　absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "objectiveRefs": [
+        "L05-U12-goal-writing"
+      ],
+      "targets": [
+        "L05-U12.usage.absolute",
+        "L05-U12.scene.absolute",
+        "L05-U12.scene.capability",
+        "L05-U12.scene.correspond"
+      ]
+    },
+    {
+      "id": "L05-U12-audio-task-3",
+      "stage": "transfer",
+      "prompt": "必須と任意の項目を英語でメモし、印刷前の注意と間違いがある場合の対応を口頭で説明してください。",
+      "answer": "Each poster needs a title. A date is optional. Check the title before you print. If it's wrong, go back and change it.",
+      "reason": "決められた項目と選べる項目を分け、最後の二文では点検の時点と、修正が必要な場合だけの動作を拾います。　音声を確認　A title is required for each poster. Adding a date is optional. Before you print, check the title on the screen. If it's wrong, go back and change it.　ポスターには一枚ごとに題名が必要です。日付を加えるかは自由です。印刷前に画面の題名を確認してください。間違っていたら戻って直します。",
+      "objectiveRefs": [
+        "L05-U12-goal-listening",
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ],
+      "sentenceRef": "L05-U12.listening.4"
+    },
+    {
+      "id": "L05-U12-transfer",
+      "stage": "transfer",
+      "prompt": "ポスター作成ツールの README です。Choose a size. Enter a title. Select Preview to see the poster. Select Edit to make changes. Select Print when you are ready. 直前に聞いたポスターの注意をもう一度聞き、必須項目と任意項目を含む短い英語の手順を書きます。題名に誤りがあった場合を選び、紙に書いた三つのボタンを指しながら、次にすることを口頭で実演してください。",
+      "answer": "Choose a size. A title is required, but a date is optional. Enter the title and select Preview. The title is wrong, so I'll select Edit and fix it. I'll check it again in Preview before I select Print.",
+      "reason": "手引きの表示、修正、印刷の選択肢に、聞き取った確認の時点と条件を重ねます。修正後も題名が正しいかを点検してから印刷します。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading",
+        "L05-U12-goal-writing",
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.focus.require",
+        "L05-U12.requirement",
+        "L05-U12.sound.obligation"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.incentive.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。対戦相手にはリーグに残るメリットがあります。私たちはどうでしょうか。",
+      "answer": "Our opponents have an incentive to stay in the league. What about us?",
+      "reason": "最初の用例と比べましょう。The league offers teams an incentive to play stronger opponents.　an incentive to の後に促したい行動を置きます。相手を意味する opponent はここでは対戦するチームを指します。",
+      "objectiveRefs": [
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.incentive",
+        "L05-U12.scene.incentive",
+        "L05-U12.scene.league",
+        "L05-U12.scene.opponent"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.dialog.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。番号を写す前に小窓を閉じると後悔するかもしれません。",
+      "answer": "You may regret it if you dismiss the dialog before copying the number.",
+      "reason": "最初の用例と比べましょう。I regret dismissing the dialog without reading it.　ソフトの画面で dialog は利用者に何かを尋ねたり伝えたりする小さな画面です。regret の後に動詞の ing 形を置くと、済んだことを振り返れます。",
+      "objectiveRefs": [
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.dialog",
+        "L05-U12.scene.dialog",
+        "L05-U12.scene.dismiss",
+        "L05-U12.scene.regret"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.cream.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。地図の下のクリーム色の余白に日付を印刷してください。",
+      "answer": "Print the date in the cream margin beneath the map.",
+      "reason": "最初の用例と比べましょう。Leave a cream margin beneath the photo.　cream は色名で、ここでは margin の色を指定します。white or cream のように色を説明する形容詞としても使えます。beneath の後に位置の基準になるものを置きます。",
+      "objectiveRefs": [
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.cream",
+        "L05-U12.scene.cream",
+        "L05-U12.scene.margin",
+        "L05-U12.scene.beneath"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.rapid.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。空の部分に素早く何筆か加えずにはいられませんでした。",
+      "answer": "I could not resist adding a few rapid strokes to the sky.",
+      "reason": "最初の用例と比べましょう。She used rapid strokes and resisted the urge to add details.　stroke は絵筆を一度動かすこと。resist の後ろに the urge to で衝動の内容を示すか、adding のような行為を置けます。",
+      "objectiveRefs": [
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.rapid",
+        "L05-U12.scene.rapid",
+        "L05-U12.scene.stroke",
+        "L05-U12.scene.resist"
+      ]
+    },
+    {
+      "id": "L05-U12.usage.absolute.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。どの機能が各必須要件に対応するか示し、欠けた所に印を付けてください。",
+      "answer": "Show which capability corresponds to each absolute requirement. Mark any gaps.",
+      "reason": "最初の用例と比べましょう。Does each absolute requirement correspond to an actual capability of the device?　absolute はここでは譲れないという意味を添えます。A corresponds to B で要求と機能の対応を表せますが、動作確認の結果までは示しません。",
+      "objectiveRefs": [
+        "L05-U12-goal-speaking"
+      ],
+      "targets": [
+        "L05-U12.usage.absolute",
+        "L05-U12.scene.absolute",
+        "L05-U12.scene.capability",
+        "L05-U12.scene.correspond"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U12.column.1",
+      "title": "カードを見せれば必ず通れるか",
+      "category": "論理学と仕様の検査",
+      "depth": "phenomenon",
+      "summaryQuestion": "A card is required. を一行だけ読んで、カードを持つ人を全員通してよいか。",
+      "requiredUnitRefs": [
+        "L05-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U12-goal-reading",
+        "L05-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "A card is required. を一行だけ読んで、カードを持つ人を全員通してよいか。",
+          "answerRefs": [
+            "L05-U12.column.1.p2",
+            "L05-U12.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U12.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U12.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U12.column.1.p1",
+          "type": "connection",
+          "body": "入室にカードが必要だと読んだ場面に戻ります。今度は研究室の入口に、カードを見せた人が十人並んでいました。十人とも入室を許可されました。ところが十一人目の人はカードを見せたのに許可されませんでした。入口の A card is required for entry.（入室にはカードが必要です）という掲示が誤りだったと、これで言えるでしょうか。"
+        },
+        {
+          "id": "L05-U12.column.1.p2",
+          "type": "mechanism",
+          "body": "掲示と一致しない出来事を一つ作るとすれば、許可された人の中にカードを持たない人がいる場合です。逆に、カードを持ちながら許可されない人がいても、許可された人を点検した結果は変わりません。このように、入室を認められた場合に欠けていてはならないものを必要条件と呼びます。カードさえあれば認められる、という別の主張を試すには、カードを持つ人の中で許可されなかった人を探します。こちらが問うのは、カードが十分条件かどうかです。"
+        },
+        {
+          "id": "L05-U12.column.1.p3",
+          "type": "evidence",
+          "body": "アンドリュー・ブレナンが『スタンフォード哲学百科事典』で紹介する標準的な考え方では、二つの事柄がともに成り立つためには、それぞれが必要です。この関係を使って、別の規則を仮定します。「カードがあり、かつ予約がある場合に限り、必ず許可する」。カードも予約もある人、カードだけの人、予約だけの人、どちらもない人の四通りを書き、許可の印を付けてください。印が付くのは最初の一通りです。"
+        },
+        {
+          "id": "L05-U12.column.1.p4",
+          "type": "alternative",
+          "body": "最初の十人が全員予約済みなら、カードだけで決まる規則でも、両方を求める規則でも、十人までの記録は同じです。十一人目が予約なしと分かれば、両方を求める規則から今回の結果を予測できます。しかし「予約が必要だったに違いない」とはまだ言えません。実は決められた時間内の到着が条件で、最後の人だけ遅かったとしても、同じ結果が出ます。予約と到着時刻の片方だけを変えた事例が欲しくなります。"
+        },
+        {
+          "id": "L05-U12.column.1.p5",
+          "type": "limitations",
+          "body": "初めの掲示一行は、カードを持つ十一人目にも入室を保証してはいません。ここでは規則どおりに許可が出る簡単な仕組みを想定しました。係の見落としや例外があれば、一件の観察だけで規則の文章が間違っていたとは言えません。手引きを案内するときは、書いてある条件と、入室を保証するためにまだ確認すべき条件とを分けます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U12.column.1.c1",
+          "statement": "標準的な論理の分析では、二つの事柄をともに満たすには各条件が必要で、両者が成り立てば各条件も成り立つ。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucCondition",
+              "locator": "§2 The Standard Theory、特に二つの事柄が共に真の場合の例と直後の留保",
+              "relation": "入室を認める規則を明示的に仮定し、必要と十分で探す反例が異なることを具体化した。"
+            }
+          ],
+          "limitations": "自然言語のあらゆる条件文や、現場の規則違反を含む実際の許可手続きに同じ分析を適用できるとは限らない。",
+          "blockRef": "L05-U12.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucCondition"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U12.column.2",
+      "title": "必要な人と、行動を求められる人",
+      "category": "動詞の意味と受動文",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ is required の後で、人と道具はどのように役割を分けるのか。",
+      "requiredUnitRefs": [
+        "L05-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U12-goal-reading",
+        "L05-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ is required の後で、人と道具はどのように役割を分けるのか。",
+          "answerRefs": [
+            "L05-U12.column.2.p2",
+            "L05-U12.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U12.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U12.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U12.column.2.p1",
+          "type": "connection",
+          "body": "朗読会の受付に二枚のメモが残っています。A reader is required for the show.（公演には読み手が一人必要です）。The reader is required to bring a copy.（読み手は一部持参するよう求められています）。どちらにも人と is required が出てきます。受付が新しい読み手を一人見つける話と、すでに決まった読み手への指示とを、どこで区別できるでしょうか。"
+        },
+        {
+          "id": "L05-U12.column.2.p2",
+          "type": "mechanism",
+          "body": "本編では必要な物を先に置く受け身を使いました。今度は省かれた主語の候補を入れて、能動の文に戻します。一枚目は The show requires a reader.（公演には読み手が必要です）。ここで埋めたい不足は人員です。二枚目を The rules require the reader to bring a copy.（規則は読み手に一部持参するよう求めています）とすると、求められているのは読み手の行動で、持参するのもその読み手です。"
+        },
+        {
+          "id": "L05-U12.column.2.p3",
+          "type": "evidence",
+          "body": "コリンズの学習英英辞典には、必要とする意味と、規則によって人に行動を義務付ける意味が別に載っています。また British Council の受け身の解説は、対象を先に出し、行為の主体を言わないこともあると述べます。二枚目を読んで持参する人は判断できても、実際に規則を作ったのが会場か主催者かは判明しません。先ほど補った the rules は、行動を求める側を見えるようにした一案です。"
+        },
+        {
+          "id": "L05-U12.column.2.p4",
+          "type": "alternative",
+          "body": "では to が見えれば必ず義務を負う人が先にいるのでしょうか。A lamp is required to read the text.（原稿を読むにはランプが必要です）なら、読むのはランプではありません。to read が表すのはランプを使う目的です。さらに A reader is required to open the show.（開演に読み手が必要です、または読み手が開演を担当する決まりです）では、人なので両方が考えられます。読み手を募集する掲示と、出演者に配る担当表で、優先する読みを比べてください。"
+        },
+        {
+          "id": "L05-U12.column.2.p5",
+          "type": "limitations",
+          "body": "一枚目の人は必要な役を埋める候補で、二枚目は持参という行動を求められる役です。ただし最初のメモだけでは人がすでに見つかったかどうかは分かりません。二枚目でも何の写しを一部用意するのかは確かめたいところです。「何が足りないか」「誰に何をしてほしいか」と問いを変え、両方の答えが残るときには担当者に確認しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U12.column.2.c1",
+          "statement": "必要とする用法と、規則が人に行動を求める用法を区別できる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucRequire",
+              "locator": "Collins COBUILD の require、動詞1と2",
+              "relation": "読み手を必要とする場合と読み手に行動を求める場合を並べ、道具の用途と人の義務を比較した。"
+            }
+          ],
+          "limitations": "一つの例文で二つの読みを思いつく割合や、どちらを先に選ぶかは測っていない。",
+          "blockRef": "L05-U12.column.2.p3"
+        },
+        {
+          "id": "L05-U12.column.2.c2",
+          "statement": "受け身は対象を先に置いて焦点を移し、行為者を表示しないことがある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "finalePassive",
+              "locator": "Grammar explanation と How we make the passive",
+              "relation": "省略された側を仮に補った能動文を作り、持参する人と求める側を区別した。"
+            }
+          ],
+          "limitations": "能動文の補いは作例の解釈で、実際の規則の作成者を特定する根拠にはならない。",
+          "blockRef": "L05-U12.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucRequire",
+        "finalePassive"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

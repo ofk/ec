@@ -319,6 +319,12 @@ export function validate(
       error("COL-02", l.id, "columns", "各章に異なる問いのコラムを2本以上");
     const questions = new Set<string>();
     for (const c of l.columns) {
+      const body =
+        c.blocks.map((b) => b.body).join("") +
+        c.claims.map((r) => r.statement + r.limitations).join("");
+      const minimum = { phenomenon: 800, mechanism: 2000, synthesis: 3000 }[c.depth];
+      if (body.length < minimum)
+        error("COL-02", c.id, "depth", "扱う範囲と分量を確認。分類の変更には再審査が必要");
       const key = c.summaryQuestion.normalize("NFKC").replace(/[\s。！？!?]/gu, "");
       if (questions.has(key)) error("COL-01", c.id, "summaryQuestion", "同じ中心問を重複掲載");
       questions.add(key);

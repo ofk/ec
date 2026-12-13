@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L05-U12.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U12.column.1",
+  "contentHash": "728edb5dbd17b6cfa2c43c83aa552a50b6b24afd141c844de90e603c183c74a8",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucCondition",
+      "locator": "Stanford Encyclopedia of Philosophy §2 The Standard Theory、連言の例と直後の留保",
+      "check": "条件文の前後で必要と十分を区別し、連言が真なら各項が真となる説明を確認。規則を守る設定と例外の存在を分けてカードの事例に適用。§4も含む書誌指紋を再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解練習の授業開始と任意のカメラが試験の講座登録、写真と使用時期に近かった。",
+      "resolution": "看板製作に場面を替え、道具の持参、役立つが任意の鉛筆、材料の在庫を別々に問う台本と語注に直した。",
+      "blocking": false
+    },
+    {
+      "problem": "色名の cream の補語用法と復習の one of の関係が不明瞭だった。",
+      "resolution": "white or cream の形容詞用法の説明と of「〜のうち」の追加を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "一作目は必要条件と十分条件の混同、二作目は is required の後に続く役割の読み分けを扱う。後者の辞書と文法解説は同じ一現象を照合する資料で、研究結果の統合ではない。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "十一人目を使ってカードさえあれば十分との逆向きの予測を試し、予約・時刻の区別には追加の観察が要ると説明。規則違反と条件の反証の違いも限定している。"
+}

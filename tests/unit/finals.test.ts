@@ -3,6 +3,7 @@ import { test, expect } from "vitest";
 import { finalExam, finalReview } from "../../schemas/final.ts";
 import { outline } from "../../schemas/catalog.ts";
 import { rights, plan, lesson } from "../../schemas/model.ts";
+import { checkOverlap } from "../../tools/exam-overlap.ts";
 import { checkFinals, examKit, scoreFinal, reviewFinals } from "../../tools/finals.ts";
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const all = (dir: string) =>
@@ -128,4 +129,19 @@ test("reviewing a different revision cannot approve a level exam", () => {
       (i) => i.field === "fingerprint",
     ),
   ).toBe(true);
+});
+test("the examiner set rejects sentences reused inside longer text or with substituted names and quantities", () => {
+  const altered = structuredClone(exam);
+  altered.listening.passage = "Go ahead. Please send Sam three files by Friday.";
+  const practice = lesson.parse(read("data/lessons/L05-U01.json"));
+  practice.activities[0].answer = "解答例　Please send Kim 5 files by Monday. Check your email.";
+  expect(checkOverlap([altered], [], [practice], [], []).map((i) => i.field)).toEqual([
+    "listening",
+  ]);
+  expect(
+    checkOverlap([altered], [], [], [], ["Please send Tom two files by Friday."]),
+  ).toHaveLength(1);
+  expect(checkOverlap([altered], [], [], [], ["Please check all three files by Friday."])).toEqual(
+    [],
+  );
 });

@@ -1,0 +1,1937 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U11",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bMean",
+    "bSpeech",
+    "basicSay",
+    "bPragmatics",
+    "ngsl"
+  ],
+  "introduction": "共同作業の引き継ぎです。担当者から届いた「準備ができた」という一言を、別の人が「もう使える」と要約しました。元の発言のどこまでが確かで、何を確かめる必要があるでしょう。要約の後に、答え方の違う二つの問いを置きます。",
+  "summary": "人から聞いた内容と自分の解釈を分けて言えましたか。手が止まったのが人称、時制、質問の形のどれかを選びましょう。翌日、別の伝言を受け取ったつもりで、発言者を主語にした要約と不足を補う質問を一つずつ作ってください。",
+  "words": [
+    {
+      "id": "L05-U11.focus.mean",
+      "lemma": "mean",
+      "pos": "動詞",
+      "forms": [
+        "mean",
+        "means",
+        "meant"
+      ],
+      "ipa": "/min/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U11-term-mean",
+        "rightsRef": "formant",
+        "sha256": "11688e1206bf1b9c9124dd026783de0a658549c78b11c070380d733514109f6d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を意味する",
+      "register": "相手の表現が何を指すか確かめるときに使います。単数の合図について尋ねるなら Does ... mean ...? とし、does の後は means にしません。過去形は綴りも母音も変わり、meant /mɛnt/ です。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 95。語義別の順位ではありません。",
+      "pattern": "Mia said the guide was ready. Does that mean we can use it now? What do we need to check?　ミアは案内の準備ができたと言いました。それは今使えるという意味ですか。何を確認する必要がありますか。",
+      "exampleRef": "L05-U11.worked"
+    },
+    {
+      "id": "L05-U11.scene.eastern",
+      "lemma": "eastern",
+      "pos": "形容詞",
+      "forms": [
+        "eastern"
+      ],
+      "ipa": "/ˈistɚn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-eastern",
+        "rightsRef": "formant",
+        "sha256": "d606ec0135bd1d766adcbdd8cec8928001fe8ec05304f5ed2cb2f9a66b0991ff",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "東部の",
+      "register": "the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "selection": "NGSL 1.2 見出し順位 2368。語義別の順位ではありません。",
+      "pattern": "Is there still sand on the eastern segment of the route?　まだその経路の東側の区間に砂が残っていますか。",
+      "exampleRef": "L05-U11.usage.eastern.example"
+    },
+    {
+      "id": "L05-U11.scene.segment",
+      "lemma": "segment",
+      "pos": "名詞",
+      "forms": [
+        "segment",
+        "segments"
+      ],
+      "ipa": "/ˈsɛɡmənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-segment",
+        "rightsRef": "formant",
+        "sha256": "fefccf524c59477db124ec21dfb7d2bba2faaaa30f72a75db3a508a957e38c28",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一区間",
+      "register": "the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "selection": "NGSL 1.2 見出し順位 2370。語義別の順位ではありません。",
+      "pattern": "Is there still sand on the eastern segment of the route?　まだその経路の東側の区間に砂が残っていますか。",
+      "exampleRef": "L05-U11.usage.eastern.example"
+    },
+    {
+      "id": "L05-U11.scene.sand",
+      "lemma": "sand",
+      "pos": "名詞",
+      "forms": [
+        "sand"
+      ],
+      "ipa": "/sænd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U11-term-sand",
+        "rightsRef": "formant",
+        "sha256": "175958dae2ce1d5417734b9a9ae23d1317aad20c8a7c40b5259df988fe058f64",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "砂",
+      "register": "the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "selection": "NGSL 1.2 見出し順位 2373。語義別の順位ではありません。",
+      "pattern": "Is there still sand on the eastern segment of the route?　まだその経路の東側の区間に砂が残っていますか。",
+      "exampleRef": "L05-U11.usage.eastern.example"
+    },
+    {
+      "id": "L05-U11.scene.custom",
+      "lemma": "custom",
+      "pos": "名詞",
+      "forms": [
+        "custom",
+        "customs"
+      ],
+      "ipa": "/ˈkʌstəm/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-custom",
+        "rightsRef": "formant",
+        "sha256": "554511fda66f65f0dbbb7fe66bb019cdad64e98a2bc09d3b1fc6c804a9eea1d4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "慣習",
+      "register": "集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "selection": "NGSL 1.2 見出し順位 2371。語義別の順位ではありません。",
+      "pattern": "Can we adapt this custom to individual preferences?　この慣習を一人ひとりの好みに合わせられますか。",
+      "exampleRef": "L05-U11.usage.custom.example"
+    },
+    {
+      "id": "L05-U11.scene.adapt",
+      "lemma": "adapt",
+      "pos": "動詞",
+      "forms": [
+        "adapt",
+        "adapts",
+        "adapted"
+      ],
+      "ipa": "/əˈdæpt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-adapt",
+        "rightsRef": "formant",
+        "sha256": "277bc580caa371e842a914b19f86e08b996b14bd619244798b9a7d8a35e326ef",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "合わせて変える",
+      "register": "集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "selection": "NGSL 1.2 見出し順位 2372。語義別の順位ではありません。",
+      "pattern": "Can we adapt this custom to individual preferences?　この慣習を一人ひとりの好みに合わせられますか。",
+      "exampleRef": "L05-U11.usage.custom.example"
+    },
+    {
+      "id": "L05-U11.scene.preference",
+      "lemma": "preference",
+      "pos": "名詞",
+      "forms": [
+        "preference",
+        "preferences"
+      ],
+      "ipa": "/ˈprɛfərəns/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U11-term-preference",
+        "rightsRef": "formant",
+        "sha256": "c5b90705e8e744a33a1bf38283a694401a10106e8d32e21099f63da6a611cc41",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "好み",
+      "register": "集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "selection": "NGSL 1.2 見出し順位 2383。語義別の順位ではありません。",
+      "pattern": "Can we adapt this custom to individual preferences?　この慣習を一人ひとりの好みに合わせられますか。",
+      "exampleRef": "L05-U11.usage.custom.example"
+    },
+    {
+      "id": "L05-U11.scene.cap",
+      "lemma": "cap",
+      "pos": "名詞",
+      "forms": [
+        "cap",
+        "caps"
+      ],
+      "ipa": "/kæp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U11-term-cap",
+        "rightsRef": "formant",
+        "sha256": "09162aa1fff1931f70bfe85a5b6139c0fd41e9b8787563fe817b7b33ce635c6c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "上限",
+      "register": "prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "selection": "NGSL 1.2 見出し順位 2374。語義別の順位ではありません。",
+      "pattern": "What prompted the company to react to the price cap?　価格の上限に会社が反応したきっかけは何でしたか。",
+      "exampleRef": "L05-U11.usage.cap.example"
+    },
+    {
+      "id": "L05-U11.scene.react",
+      "lemma": "react",
+      "pos": "動詞",
+      "forms": [
+        "react",
+        "reacted"
+      ],
+      "ipa": "/riˈækt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-react",
+        "rightsRef": "formant",
+        "sha256": "c7bea0304738d6143d06c6bc82ad8720d597cd43dcb8195069df93eb51b3bdc7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "反応する",
+      "register": "prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "selection": "NGSL 1.2 見出し順位 2377。語義別の順位ではありません。",
+      "pattern": "What prompted the company to react to the price cap?　価格の上限に会社が反応したきっかけは何でしたか。",
+      "exampleRef": "L05-U11.usage.cap.example"
+    },
+    {
+      "id": "L05-U11.scene.prompt",
+      "lemma": "prompt",
+      "pos": "動詞",
+      "forms": [
+        "prompt",
+        "prompted"
+      ],
+      "ipa": "/prɑmpt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U11-term-prompt",
+        "rightsRef": "formant",
+        "sha256": "4f34d4349d654d1374f18a2538a7c0fca9ae218cc1beb822d1e39d5867971329",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "促す",
+      "register": "prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "selection": "NGSL 1.2 見出し順位 2375。語義別の順位ではありません。",
+      "pattern": "What prompted the company to react to the price cap?　価格の上限に会社が反応したきっかけは何でしたか。",
+      "exampleRef": "L05-U11.usage.cap.example"
+    },
+    {
+      "id": "L05-U11.scene.charm",
+      "lemma": "charm",
+      "pos": "名詞",
+      "forms": [
+        "charm"
+      ],
+      "ipa": "/tʃɑrm/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U11-term-charm",
+        "rightsRef": "formant",
+        "sha256": "679b9d8d887558eac4843b4d0c6c71921e1fd30f9a9d9b53ae0d9e1486f839ec",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "魅力",
+      "register": "lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "selection": "NGSL 1.2 見出し順位 2376。語義別の順位ではありません。",
+      "pattern": "His lecture on the new venture lost its charm after the first hour.　新事業を扱った彼の講演は最初の一時間を過ぎると魅力が薄れました。",
+      "exampleRef": "L05-U11.usage.charm.example"
+    },
+    {
+      "id": "L05-U11.scene.lecture",
+      "lemma": "lecture",
+      "pos": "名詞",
+      "forms": [
+        "lecture",
+        "lectures"
+      ],
+      "ipa": "/ˈlɛktʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-lecture",
+        "rightsRef": "formant",
+        "sha256": "562902a0efc697ee3609a63935c7c2c630789eb5e0c2608f17976a1be735caf8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "講演",
+      "register": "lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "selection": "NGSL 1.2 見出し順位 2378。語義別の順位ではありません。",
+      "pattern": "His lecture on the new venture lost its charm after the first hour.　新事業を扱った彼の講演は最初の一時間を過ぎると魅力が薄れました。",
+      "exampleRef": "L05-U11.usage.charm.example"
+    },
+    {
+      "id": "L05-U11.scene.venture",
+      "lemma": "venture",
+      "pos": "名詞",
+      "forms": [
+        "venture",
+        "ventures"
+      ],
+      "ipa": "/ˈvɛntʃɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-venture",
+        "rightsRef": "formant",
+        "sha256": "4de5631dbd9d7bf0c724044f81189b66830d97580b04cf5e2628d0228bbc3891",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "新しい事業",
+      "register": "lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "selection": "NGSL 1.2 見出し順位 2379。語義別の順位ではありません。",
+      "pattern": "His lecture on the new venture lost its charm after the first hour.　新事業を扱った彼の講演は最初の一時間を過ぎると魅力が薄れました。",
+      "exampleRef": "L05-U11.usage.charm.example"
+    },
+    {
+      "id": "L05-U11.scene.compound",
+      "lemma": "compound",
+      "pos": "動詞",
+      "forms": [
+        "compound",
+        "compounded"
+      ],
+      "ipa": "/kəmˈpaʊnd/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-compound",
+        "rightsRef": "formant",
+        "sha256": "761105978b17df9ff825329eacdb79dd11d6b13c90aa5719f2cfae7fc58561bc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "悪化させる",
+      "register": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "selection": "NGSL 1.2 見出し順位 2380。語義別の順位ではありません。",
+      "pattern": "Did the lack of a comprehensive rescue plan compound the mess?　包括的な救助計画がなかったことで混乱がひどくなりましたか。",
+      "exampleRef": "L05-U11.usage.compound.example"
+    },
+    {
+      "id": "L05-U11.scene.rescue",
+      "lemma": "rescue",
+      "pos": "名詞",
+      "forms": [
+        "rescue"
+      ],
+      "ipa": "/ˈrɛskju/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U11-term-rescue",
+        "rightsRef": "formant",
+        "sha256": "72d3afeae8dc2ec0279f3913e6644220c699fcbbcb9906dea77b85f499c3cc0b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "救助",
+      "register": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "selection": "NGSL 1.2 見出し順位 2381。語義別の順位ではありません。",
+      "pattern": "Did the lack of a comprehensive rescue plan compound the mess?　包括的な救助計画がなかったことで混乱がひどくなりましたか。",
+      "exampleRef": "L05-U11.usage.compound.example"
+    },
+    {
+      "id": "L05-U11.scene.mess",
+      "lemma": "mess",
+      "pos": "名詞",
+      "forms": [
+        "mess"
+      ],
+      "ipa": "/mɛs/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U11-term-mess",
+        "rightsRef": "formant",
+        "sha256": "07a2b5b932dbe2678701196abe41d0d613e24312f6d846ac9a55b823149cf823",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "混乱",
+      "register": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "selection": "NGSL 1.2 見出し順位 2382。語義別の順位ではありません。",
+      "pattern": "Did the lack of a comprehensive rescue plan compound the mess?　包括的な救助計画がなかったことで混乱がひどくなりましたか。",
+      "exampleRef": "L05-U11.usage.compound.example"
+    },
+    {
+      "id": "L05-U11.scene.comprehensive",
+      "lemma": "comprehensive",
+      "pos": "形容詞",
+      "forms": [
+        "comprehensive"
+      ],
+      "ipa": "/ˌkɑmprɪˈhɛnsɪv/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U11-term-comprehensive",
+        "rightsRef": "formant",
+        "sha256": "0567982ebef086a6ea7ec59fdc1ccc8172d9a53d6d2fe5c747ca133c7fd1821b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "包括的な",
+      "register": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "selection": "NGSL 1.2 見出し順位 2384。語義別の順位ではありません。",
+      "pattern": "Did the lack of a comprehensive rescue plan compound the mess?　包括的な救助計画がなかったことで混乱がひどくなりましたか。",
+      "exampleRef": "L05-U11.usage.compound.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U11.paraphrase",
+      "form": "人 ＋ said (that) ＋ 主語 ＋ 過去形。Does that mean ...? と What ...? で確かめる。",
+      "meaning": "発言をそのまま引用せずに内容を報告する形を間接話法と呼びます。過去の発言を伝えるとき、発言時の現在形を過去形にずらせます。ここでの過去形だけから、今は違うとは言えません。",
+      "conditions": "まず発言者と言った時点を押さえます。別の人が発言を伝えるなら I を発言者に合う代名詞に直し、例えば am は was にします。元の will は予定の報告で would にできます。次に、自分の解釈を確認する問いと、まだ分からない事柄を尋ねる問いを分けます。",
+      "contrast": "リナが I work here.（ここで働いています）と言いました。Lina said she worked here. と報告できます。今もここで働いているなら Lina said she works here. のように現在形のまま伝えることもあります。",
+      "exampleRef": "L05-U11.worked"
+    },
+    {
+      "id": "L05-U11.usage.eastern",
+      "lexicalRefs": [
+        "L05-U11.scene.eastern",
+        "L05-U11.scene.segment",
+        "L05-U11.scene.sand"
+      ],
+      "form": "Sand covered the eastern segment of the road.",
+      "meaning": "道路の東側の区間が砂で覆われていました。",
+      "conditions": "the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "contrast": "Is there still sand on the eastern segment of the route?　まだその経路の東側の区間に砂が残っていますか。",
+      "exampleRef": "L05-U11.usage.eastern.example"
+    },
+    {
+      "id": "L05-U11.usage.custom",
+      "lexicalRefs": [
+        "L05-U11.scene.custom",
+        "L05-U11.scene.adapt",
+        "L05-U11.scene.preference"
+      ],
+      "form": "We adapted the local custom to suit our guests' preferences.",
+      "meaning": "お客さんの好みに合わせて地元の慣習を少し変えました。",
+      "conditions": "集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "contrast": "Can we adapt this custom to individual preferences?　この慣習を一人ひとりの好みに合わせられますか。",
+      "exampleRef": "L05-U11.usage.custom.example"
+    },
+    {
+      "id": "L05-U11.usage.cap",
+      "lexicalRefs": [
+        "L05-U11.scene.cap",
+        "L05-U11.scene.react",
+        "L05-U11.scene.prompt"
+      ],
+      "form": "The new cap on fees prompted students to react.",
+      "meaning": "新たな料金の上限を受けて学生たちが反応しました。",
+      "conditions": "prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "contrast": "What prompted the company to react to the price cap?　価格の上限に会社が反応したきっかけは何でしたか。",
+      "exampleRef": "L05-U11.usage.cap.example"
+    },
+    {
+      "id": "L05-U11.usage.charm",
+      "lexicalRefs": [
+        "L05-U11.scene.charm",
+        "L05-U11.scene.lecture",
+        "L05-U11.scene.venture"
+      ],
+      "form": "The charm of the lecture lay in the stories about failed ventures.",
+      "meaning": "講演の魅力は失敗した新規事業の話にありました。",
+      "conditions": "lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "contrast": "His lecture on the new venture lost its charm after the first hour.　新事業を扱った彼の講演は最初の一時間を過ぎると魅力が薄れました。",
+      "exampleRef": "L05-U11.usage.charm.example"
+    },
+    {
+      "id": "L05-U11.usage.compound",
+      "lexicalRefs": [
+        "L05-U11.scene.compound",
+        "L05-U11.scene.rescue",
+        "L05-U11.scene.mess",
+        "L05-U11.scene.comprehensive"
+      ],
+      "form": "Without a comprehensive rescue plan, delays could compound the mess.",
+      "meaning": "包括的な救助計画がなければ、遅れで混乱がさらにひどくなるおそれがあります。",
+      "conditions": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "contrast": "Did the lack of a comprehensive rescue plan compound the mess?　包括的な救助計画がなかったことで混乱がひどくなりましたか。",
+      "exampleRef": "L05-U11.usage.compound.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U11.sound.question",
+      "rule": "解釈を出して諾否を確かめる Does that mean ...? は、終わりに向けて声を上げてみます。情報を求める What ...? は、最後に目立たせる音節から声を下げる型で練習します。",
+      "contrast": "声の動きは一つに固定されません。上がり下がりに加え、先頭の does と what を手掛かりに、相手の答えが「はい・いいえ」だけで足りるか考えます。",
+      "exampleRef": "L05-U11.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U11.worked",
+      "en": "Mia said the guide was ready. Does that mean we can use it now? What do we need to check?",
+      "ja": "ミアは案内の準備ができたと言いました。それは今使えるという意味ですか。何を確認する必要がありますか。",
+      "analysis": "元が The guide is ready. なら、報告では is を was にずらせます。使えるというのはこちらの解釈です。now で声を上げて確認した後、check で声を下げながら、確認事項を具体的に尋ねます。",
+      "audio": {
+        "id": "L05-U11-line-0",
+        "rightsRef": "formant",
+        "sha256": "2cd2d8c17643e865f850a43e52da87145e22cff173485e962bf329dd21f6ea53",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.paraphrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Mia",
+          "gloss": "ミア、人名"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった、発言時の状態を表す"
+        },
+        {
+          "surface": "ready",
+          "gloss": "準備ができた"
+        },
+        {
+          "surface": "Does",
+          "gloss": "現在の疑問を作る"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の説明"
+        },
+        {
+          "surface": "mean",
+          "senseRef": "L05-U11.focus.mean"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる、してよい"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "What",
+          "gloss": "何"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要がある"
+        },
+        {
+          "surface": "to",
+          "gloss": "後ろの動作を示す"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.listening.1",
+      "en": "Leo said the pool was open. Does that mean we can swim now?",
+      "ja": "レオはプールが開いていると言いました。それは今泳げるという意味ですか。",
+      "analysis": "was が開いている状態を発言時に結び付けます。確認の問いは今の行動についてなので now に向かって声を上げてみます。",
+      "audio": {
+        "id": "L05-U11-line-1",
+        "rightsRef": "formant",
+        "sha256": "1da3fee9dd6ae53980f78f812e726c27a30e3c51930184a15a061bfdf7f4e665",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.paraphrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Leo",
+          "gloss": "レオ、人名"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "pool",
+          "gloss": "プール"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった、発言時の状態を表す"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いている"
+        },
+        {
+          "surface": "Does",
+          "gloss": "現在の疑問を作る"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の説明"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜を意味する"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる、してよい"
+        },
+        {
+          "surface": "swim",
+          "gloss": "泳ぐ"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.listening.2",
+      "en": "May said she needed a table. Does that mean she wants a place to eat? How many people are coming?",
+      "ja": "メイはテーブルが必要だと言いました。それは食事をする場所が欲しいという意味ですか。何人来ますか。",
+      "analysis": "needed の対象は table です。食事は mean を含む質問で初めて出ます。How many からの問いは、はい・いいえでは足りません。",
+      "audio": {
+        "id": "L05-U11-line-2",
+        "rightsRef": "formant",
+        "sha256": "3bd98a8a596327469ff0cb99197f92fe94a20ff315227e1241c12b16524c4cae",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.paraphrase"
+      ],
+      "tokens": [
+        {
+          "surface": "May",
+          "gloss": "メイ、人名"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "she",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "needed",
+          "gloss": "必要だった"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "Does",
+          "gloss": "現在の疑問を作る"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の説明"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜を意味する"
+        },
+        {
+          "surface": "she",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "wants",
+          "gloss": "欲しいと思っている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "place",
+          "gloss": "場所"
+        },
+        {
+          "surface": "to",
+          "gloss": "後ろの動作を示す"
+        },
+        {
+          "surface": "eat",
+          "gloss": "食べる"
+        },
+        {
+          "surface": "How",
+          "gloss": "many と合わせて「何人」"
+        },
+        {
+          "surface": "many",
+          "gloss": "数を尋ねる"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜している・〜にいる"
+        },
+        {
+          "surface": "coming",
+          "gloss": "来る予定である"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.listening.3",
+      "en": "Sam said he would bring his tools. What did he mean by tools? Did he mean the ones in the garage?",
+      "ja": "サムは道具を持ってくると言いました。道具とは何を指していたのでしょう。車庫の物のことでしょうか。",
+      "analysis": "What は具体的な答えを求めています。Did he mean からは候補を示し、最後を上げて確認する練習ができます。",
+      "audio": {
+        "id": "L05-U11-line-3",
+        "rightsRef": "formant",
+        "sha256": "4f3b9d0fde3bd9b5e82e0ce047122796b1640cd21468fcf4f83c47a13d7bc24a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.paraphrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Sam",
+          "gloss": "サム、人名"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "he",
+          "gloss": "彼は"
+        },
+        {
+          "surface": "would",
+          "gloss": "過去から見た予定"
+        },
+        {
+          "surface": "bring",
+          "gloss": "持ってくる"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "tools",
+          "gloss": "道具"
+        },
+        {
+          "surface": "What",
+          "gloss": "何"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問を作る"
+        },
+        {
+          "surface": "he",
+          "gloss": "彼は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜を意味する"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜という言葉で"
+        },
+        {
+          "surface": "tools",
+          "gloss": "道具"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問を作る"
+        },
+        {
+          "surface": "he",
+          "gloss": "彼は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "〜を意味する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ones",
+          "gloss": "道具を受ける"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "garage",
+          "gloss": "車庫"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.listening.4",
+      "en": "The cook said the soup was ready. She didn't say whether we could serve it. The guests are still outside.",
+      "ja": "料理人はスープの準備ができたと言いました。もう出してよいかは言いませんでした。お客さんはまだ外にいます。",
+      "analysis": "料理ができたことと出す許可を分けます。許可の確認に続けて、when で時刻を尋ねます。",
+      "audio": {
+        "id": "L05-U11-line-4",
+        "rightsRef": "formant",
+        "sha256": "f9953f84926d04f2966491c9bcd40aab5a03db60bffbf4f58c8b5cf137456977",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.paraphrase"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cook",
+          "gloss": "料理人"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "soup",
+          "gloss": "スープ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった、発言時の状態を表す"
+        },
+        {
+          "surface": "ready",
+          "gloss": "準備ができた"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "didn't",
+          "gloss": "〜しなかった"
+        },
+        {
+          "surface": "say",
+          "gloss": "言う"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜してよいか、発言時の許可"
+        },
+        {
+          "surface": "serve",
+          "gloss": "食事を出す"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guests",
+          "gloss": "客"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜している・〜にいる"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "outside",
+          "gloss": "外に"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.usage.eastern.example",
+      "en": "Sand covered the eastern segment of the road.",
+      "ja": "道路の東側の区間が砂で覆われていました。",
+      "analysis": "the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "audio": {
+        "id": "L05-U11-line-5",
+        "rightsRef": "formant",
+        "sha256": "8e6c8d3f8757b3af7cdb3c07a2af0da2fcc92903c1fea54b9a7786a4cfe79058",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.usage.eastern"
+      ],
+      "tokens": [
+        {
+          "surface": "Sand",
+          "senseRef": "L05-U11.scene.sand"
+        },
+        {
+          "surface": "covered",
+          "gloss": "覆った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "eastern",
+          "senseRef": "L05-U11.scene.eastern"
+        },
+        {
+          "surface": "segment",
+          "senseRef": "L05-U11.scene.segment"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "road",
+          "gloss": "道"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.usage.custom.example",
+      "en": "We adapted the local custom to suit our guests' preferences.",
+      "ja": "お客さんの好みに合わせて地元の慣習を少し変えました。",
+      "analysis": "集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "audio": {
+        "id": "L05-U11-line-6",
+        "rightsRef": "formant",
+        "sha256": "fb1476a04a06c6920f4bd3667d1eb94fe2752c754156cf04dfb5f7b468a1ddff",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.usage.custom"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "adapted",
+          "senseRef": "L05-U11.scene.adapt"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "local",
+          "gloss": "地元の"
+        },
+        {
+          "surface": "custom",
+          "senseRef": "L05-U11.scene.custom"
+        },
+        {
+          "surface": "to",
+          "gloss": "目的を示す"
+        },
+        {
+          "surface": "suit",
+          "gloss": "合う"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "guests'",
+          "gloss": "客の"
+        },
+        {
+          "surface": "preferences",
+          "senseRef": "L05-U11.scene.preference"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.usage.cap.example",
+      "en": "The new cap on fees prompted students to react.",
+      "ja": "新たな料金の上限を受けて学生たちが反応しました。",
+      "analysis": "prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "audio": {
+        "id": "L05-U11-line-7",
+        "rightsRef": "formant",
+        "sha256": "ff7210e18f9cbaff220d82a0b0a28c283489032bc43bf2be0e76ccc77518d44c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.usage.cap"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい。"
+        },
+        {
+          "surface": "cap",
+          "senseRef": "L05-U11.scene.cap"
+        },
+        {
+          "surface": "on",
+          "gloss": "対象を示す"
+        },
+        {
+          "surface": "fees",
+          "gloss": "料金"
+        },
+        {
+          "surface": "prompted",
+          "senseRef": "L05-U11.scene.prompt"
+        },
+        {
+          "surface": "students",
+          "gloss": "学生たち"
+        },
+        {
+          "surface": "to",
+          "gloss": "促された行動を導く"
+        },
+        {
+          "surface": "react",
+          "senseRef": "L05-U11.scene.react"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.usage.charm.example",
+      "en": "The charm of the lecture lay in the stories about failed ventures.",
+      "ja": "講演の魅力は失敗した新規事業の話にありました。",
+      "analysis": "lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "audio": {
+        "id": "L05-U11-line-8",
+        "rightsRef": "formant",
+        "sha256": "11311654a5491ec376916be4e870653407827bf2d8ef853cafcd551f2eca4ea3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.usage.charm"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "charm",
+          "senseRef": "L05-U11.scene.charm"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "lecture",
+          "senseRef": "L05-U11.scene.lecture"
+        },
+        {
+          "surface": "lay",
+          "gloss": "in と合わせて〜にあった"
+        },
+        {
+          "surface": "in",
+          "gloss": "lay in で〜にあった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "stories",
+          "gloss": "話"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について。"
+        },
+        {
+          "surface": "failed",
+          "gloss": "失敗した"
+        },
+        {
+          "surface": "ventures",
+          "senseRef": "L05-U11.scene.venture"
+        }
+      ]
+    },
+    {
+      "id": "L05-U11.usage.compound.example",
+      "en": "Without a comprehensive rescue plan, delays could compound the mess.",
+      "ja": "包括的な救助計画がなければ、遅れで混乱がさらにひどくなるおそれがあります。",
+      "analysis": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "audio": {
+        "id": "L05-U11-line-9",
+        "rightsRef": "formant",
+        "sha256": "7343a7ba6b5fff013135aa97e7237d87b4e52127a2f1fae82dfef5c400ad16c6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U11.usage.compound"
+      ],
+      "tokens": [
+        {
+          "surface": "Without",
+          "gloss": "〜がなければ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "comprehensive",
+          "senseRef": "L05-U11.scene.comprehensive"
+        },
+        {
+          "surface": "rescue",
+          "senseRef": "L05-U11.scene.rescue"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画。動詞なら計画を立てる。"
+        },
+        {
+          "surface": "delays",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜するおそれがある"
+        },
+        {
+          "surface": "compound",
+          "senseRef": "L05-U11.scene.compound"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mess",
+          "senseRef": "L05-U11.scene.mess"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U11-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Ray said the food was cold. Does that mean we need to heat it? レイが食べ物を温めるよう指示したと要約してよいですか。",
+      "answer": "いいえ。冷たかったという報告で、温める必要があるかは質問です。",
+      "reason": "said の内容は一文目に収まります。二文目はその意味を確かめる問いで、指示が出たとは読み取れません。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「要約・質疑応答」の手掛かりを探します。",
+      "answer": "人 ＋ said (that) ＋ 主語 ＋ 過去形。Does that mean ...? と What ...? で確かめる。",
+      "reason": "相手の表現が何を指すか確かめるときに使います。単数の合図について尋ねるなら Does ... mean ...? とし、does の後は means にしません。過去形は綴りも母音も変わり、meant /mɛnt/ です。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading",
+        "L05-U11-goal-listening",
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.scene.eastern",
+        "L05-U11.scene.segment",
+        "L05-U11.scene.sand",
+        "L05-U11.scene.custom",
+        "L05-U11.scene.adapt",
+        "L05-U11.scene.preference",
+        "L05-U11.scene.cap",
+        "L05-U11.scene.react",
+        "L05-U11.scene.prompt",
+        "L05-U11.scene.charm",
+        "L05-U11.scene.lecture",
+        "L05-U11.scene.venture",
+        "L05-U11.scene.compound",
+        "L05-U11.scene.rescue",
+        "L05-U11.scene.mess",
+        "L05-U11.scene.comprehensive",
+        "L05-U11.paraphrase",
+        "L05-U11.usage.eastern",
+        "L05-U11.usage.custom",
+        "L05-U11.usage.cap",
+        "L05-U11.usage.charm",
+        "L05-U11.usage.compound",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。ミアは案内の準備ができたと言いました。それは今使えるという意味ですか。何を確認する必要がありますか。",
+      "answer": "Mia said the guide was ready. Does that mean we can use it now? What do we need to check?",
+      "reason": "元が The guide is ready. なら、報告では is を was にずらせます。使えるというのはこちらの解釈です。now で声を上げて確認した後、check で声を下げながら、確認事項を具体的に尋ねます。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading",
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11-completion",
+      "stage": "completion",
+      "prompt": "今朝ジョーが I am busy. と言いました。発言時の am を過去にずらし、男性のジョーについて Joe said he ___ busy this morning. を完成します。",
+      "answer": "was",
+      "reason": "発言したジョーを he に替え、am の過去に当たる was を使います。今も忙しいかどうかは別です。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading",
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "報告の中の状態を表す部分を過去形で、次に解釈を確かめる問いを英語で再現します。",
+      "answer": "The pool was open. Does that mean we can swim now?",
+      "reason": "was が開いている状態を発言時に結び付けます。確認の問いは今の行動についてなので now に向かって声を上げてみます。　音声を確認　Leo said the pool was open. Does that mean we can swim now?　レオはプールが開いていると言いました。それは今泳げるという意味ですか。",
+      "objectiveRefs": [
+        "L05-U11-goal-listening",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ],
+      "sentenceRef": "L05-U11.listening.1"
+    },
+    {
+      "id": "L05-U11.usage.eastern.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。道路の東側の区間が砂で覆われていました。",
+      "answer": "Sand covered the eastern segment of the road.",
+      "reason": "the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.eastern",
+        "L05-U11.scene.eastern",
+        "L05-U11.scene.segment",
+        "L05-U11.scene.sand"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.custom.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。お客さんの好みに合わせて地元の慣習を少し変えました。",
+      "answer": "We adapted the local custom to suit our guests' preferences.",
+      "reason": "集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.custom",
+        "L05-U11.scene.custom",
+        "L05-U11.scene.adapt",
+        "L05-U11.scene.preference"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.cap.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。新たな料金の上限を受けて学生たちが反応しました。",
+      "answer": "The new cap on fees prompted students to react.",
+      "reason": "prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.cap",
+        "L05-U11.scene.cap",
+        "L05-U11.scene.react",
+        "L05-U11.scene.prompt"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.charm.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。講演の魅力は失敗した新規事業の話にありました。",
+      "answer": "The charm of the lecture lay in the stories about failed ventures.",
+      "reason": "lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.charm",
+        "L05-U11.scene.charm",
+        "L05-U11.scene.lecture",
+        "L05-U11.scene.venture"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.compound.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。包括的な救助計画がなければ、遅れで混乱がさらにひどくなるおそれがあります。",
+      "answer": "Without a comprehensive rescue plan, delays could compound the mess.",
+      "reason": "compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.compound",
+        "L05-U11.scene.compound",
+        "L05-U11.scene.rescue",
+        "L05-U11.scene.mess",
+        "L05-U11.scene.comprehensive"
+      ]
+    },
+    {
+      "id": "L05-U11-processing",
+      "stage": "processing",
+      "prompt": "At nine, the artist said she would send two pictures before lunch. At noon, the editor wrote, “I have one picture.” A note now says both pictures arrived. 二枚届いたというメモは、先の二人の発言で裏付けられますか。もう一枚の到着を確かめる質問を英語で書きます。",
+      "answer": "二枚の到着は確認できません。Did the second picture arrive?",
+      "reason": "画家が述べたのは予定で、編集者が持っていると言ったのは一枚です。後から二枚目が届いた可能性もあるので、未着とも断言できません。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11-audio-task-1",
+      "stage": "listening",
+      "prompt": "元の希望、聞き手が想像した用途、数で答える必要がある質問を聞き分けます。",
+      "answer": "テーブルが必要という希望です。食事用かは確認中で、最後は何人来るかを尋ねています。",
+      "reason": "needed の対象は table です。食事は mean を含む質問で初めて出ます。How many からの問いは、はい・いいえでは足りません。　音声を確認　May said she needed a table. Does that mean she wants a place to eat? How many people are coming?　メイはテーブルが必要だと言いました。それは食事をする場所が欲しいという意味ですか。何人来ますか。",
+      "objectiveRefs": [
+        "L05-U11-goal-listening"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ],
+      "sentenceRef": "L05-U11.listening.2"
+    },
+    {
+      "id": "L05-U11-writing",
+      "stage": "writing",
+      "prompt": "友人のエマが昨日「私はこの部屋が好きです」と言いました。今も同じ部屋にいるあなたが、時制を過去にずらして伝えます。ここに泊まりたいという意味なのかも確認します。",
+      "answer": "Emma said she liked this room. Does that mean she wants to stay here?",
+      "reason": "liked を使って昨日の発言を伝えても、目の前の部屋を this room と言えます。宿泊の希望は質問にとどめます。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase"
+      ]
+    },
+    {
+      "id": "L05-U11-speaking",
+      "stage": "speaking",
+      "prompt": "荷物係です。男性のダンが「私が箱を運びます」と言ったことを伝えてください。「全部の箱ですか」と聞かれたら、まだ分からないと答え、本人にどの箱を指したのか尋ねます。",
+      "answer": "Dan said he would carry the boxes. I don't know if he meant all of them. Dan, which boxes did you mean?",
+      "reason": "will を would に移し、発言者を he とします。本人に話しかけるところでは you に切り替えます。",
+      "objectiveRefs": [
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。ミアは案内の準備ができたと言いました。それは今使えるという意味ですか。何を確認する必要がありますか。",
+      "answer": "Mia said the guide was ready. Does that mean we can use it now? What do we need to check?",
+      "reason": "解釈を出して諾否を確かめる Does that mean ...? は、終わりに向けて声を上げてみます。情報を求める What ...? は、最後に目立たせる音節から声を下げる型で練習します。",
+      "objectiveRefs": [
+        "L05-U11-goal-listening",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ],
+      "sentenceRef": "L05-U11.worked"
+    },
+    {
+      "id": "L05-U11-audio-task-2",
+      "stage": "revisit",
+      "prompt": "質問の順が変わりました。どちらが候補を示して確かめる問いですか。候補とともに答えます。",
+      "answer": "後の質問です。車庫の道具という候補を挙げています。",
+      "reason": "What は具体的な答えを求めています。Did he mean からは候補を示し、最後を上げて確認する練習ができます。　音声を確認　Sam said he would bring his tools. What did he mean by tools? Did he mean the ones in the garage?　サムは道具を持ってくると言いました。道具とは何を指していたのでしょう。車庫の物のことでしょうか。",
+      "objectiveRefs": [
+        "L05-U11-goal-listening",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ],
+      "sentenceRef": "L05-U11.listening.3"
+    },
+    {
+      "id": "L05-U11.usage.eastern.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。まだその経路の東側の区間に砂が残っていますか。",
+      "answer": "Is there still sand on the eastern segment of the route?",
+      "reason": "最初の用例と比べましょう。Sand covered the eastern segment of the road.　the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.usage.eastern",
+        "L05-U11.scene.eastern",
+        "L05-U11.scene.segment",
+        "L05-U11.scene.sand"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.custom.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この慣習を一人ひとりの好みに合わせられますか。",
+      "answer": "Can we adapt this custom to individual preferences?",
+      "reason": "最初の用例と比べましょう。We adapted the local custom to suit our guests' preferences.　集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.usage.custom",
+        "L05-U11.scene.custom",
+        "L05-U11.scene.adapt",
+        "L05-U11.scene.preference"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.cap.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。価格の上限に会社が反応したきっかけは何でしたか。",
+      "answer": "What prompted the company to react to the price cap?",
+      "reason": "最初の用例と比べましょう。The new cap on fees prompted students to react.　prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.usage.cap",
+        "L05-U11.scene.cap",
+        "L05-U11.scene.react",
+        "L05-U11.scene.prompt"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.charm.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。新事業を扱った彼の講演は最初の一時間を過ぎると魅力が薄れました。",
+      "answer": "His lecture on the new venture lost its charm after the first hour.",
+      "reason": "最初の用例と比べましょう。The charm of the lecture lay in the stories about failed ventures.　lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.usage.charm",
+        "L05-U11.scene.charm",
+        "L05-U11.scene.lecture",
+        "L05-U11.scene.venture"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.compound.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。包括的な救助計画がなかったことで混乱がひどくなりましたか。",
+      "answer": "Did the lack of a comprehensive rescue plan compound the mess?",
+      "reason": "最初の用例と比べましょう。Without a comprehensive rescue plan, delays could compound the mess.　compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "objectiveRefs": [
+        "L05-U11-goal-writing"
+      ],
+      "targets": [
+        "L05-U11.usage.compound",
+        "L05-U11.scene.compound",
+        "L05-U11.scene.rescue",
+        "L05-U11.scene.mess",
+        "L05-U11.scene.comprehensive"
+      ]
+    },
+    {
+      "id": "L05-U11-audio-task-3",
+      "stage": "transfer",
+      "prompt": "給仕係です。確かな報告を一文で書き、今出してよいという意味か確かめ、いつ出すのがよいかを料理人に英語で尋ねます。",
+      "answer": "The cook said the soup was ready. Does that mean we can serve it now? When should we serve it?",
+      "reason": "料理ができたことと出す許可を分けます。許可の確認に続けて、when で時刻を尋ねます。　音声を確認　The cook said the soup was ready. She didn't say whether we could serve it. The guests are still outside.　料理人はスープの準備ができたと言いました。もう出してよいかは言いませんでした。お客さんはまだ外にいます。",
+      "objectiveRefs": [
+        "L05-U11-goal-listening",
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ],
+      "sentenceRef": "L05-U11.listening.4"
+    },
+    {
+      "id": "L05-U11-transfer",
+      "stage": "transfer",
+      "prompt": "公演の案内係です。The director wrote, “We need one more dancer.” The list still has an empty line. A helper says a dancer has already joined. 演出家の言葉を過去形で報告し、名簿について確かなことを書きます。手伝いの人の話を受け、追加の一人が決まったという意味か、誰を記入するのかを口頭で尋ねてください。",
+      "answer": "The director said they needed one more dancer. The list still has an empty line. Does that mean we have all the dancers we need? Whose name should I add?",
+      "reason": "名簿の空欄は未記入の証拠です。決まっていない証拠にはなりません。手伝いの人の発言から考えたことを確認し、実際の記入に必要な名前も尋ねます。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading",
+        "L05-U11-goal-writing",
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.focus.mean",
+        "L05-U11.paraphrase",
+        "L05-U11.sound.question"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.eastern.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。先に東側の区間の砂を取り除いてください。",
+      "answer": "Please clear the sand from the eastern segment first.",
+      "reason": "最初の用例と比べましょう。Sand covered the eastern segment of the road.　the eastern segment of の後に全体を置きます。東へ進むという方向の指示と、東側にあるという位置を区別しましょう。",
+      "objectiveRefs": [
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.eastern",
+        "L05-U11.scene.eastern",
+        "L05-U11.scene.segment",
+        "L05-U11.scene.sand"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.custom.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。家族の希望に合わせてどの慣習を変えたのですか。",
+      "answer": "Which customs did you adapt to suit the family's preferences?",
+      "reason": "最初の用例と比べましょう。We adapted the local custom to suit our guests' preferences.　集団の中で続いてきた custom と、個人の preference は別です。adapt A to suit B の to は目的を示し「B に合うように A を変える」となります。adapt A to B と直接好みを続ける場合は「A を B に合わせる」です。",
+      "objectiveRefs": [
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.custom",
+        "L05-U11.scene.custom",
+        "L05-U11.scene.adapt",
+        "L05-U11.scene.preference"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.cap.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。上限の設定がきっかけで議論になりました。保護者はどんな反応でしたか。",
+      "answer": "The cap prompted a debate. How did parents react?",
+      "reason": "最初の用例と比べましょう。The new cap on fees prompted students to react.　prompt 人 to do では働きかけられた人が後の動作を行います。cap on の後には制限されるものを置きます。",
+      "objectiveRefs": [
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.cap",
+        "L05-U11.scene.cap",
+        "L05-U11.scene.react",
+        "L05-U11.scene.prompt"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.charm.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。地元の新規事業についての彼女の講演が持つ魅力を説明してください。",
+      "answer": "Explain the charm of her lecture on local business ventures.",
+      "reason": "最初の用例と比べましょう。The charm of the lecture lay in the stories about failed ventures.　lay in はここでは lie in の過去形で、魅力がどこにあったかを示します。venture は結果の分からない事業のことです。",
+      "objectiveRefs": [
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.charm",
+        "L05-U11.scene.charm",
+        "L05-U11.scene.lecture",
+        "L05-U11.scene.venture"
+      ]
+    },
+    {
+      "id": "L05-U11.usage.compound.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。全体を網羅した地図を共有しないと、二つ目の救助隊が混乱を深めるかもしれません。",
+      "answer": "A second rescue team could compound the mess unless we share a comprehensive map.",
+      "reason": "最初の用例と比べましょう。Without a comprehensive rescue plan, delays could compound the mess.　compound はここでは悪い状態をさらに悪化させる動詞です。comprehensive は計画や資料の対象範囲が広いことを表します。",
+      "objectiveRefs": [
+        "L05-U11-goal-speaking"
+      ],
+      "targets": [
+        "L05-U11.usage.compound",
+        "L05-U11.scene.compound",
+        "L05-U11.scene.rescue",
+        "L05-U11.scene.mess",
+        "L05-U11.scene.comprehensive"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U11.column.1",
+      "title": "言うつもりだったことは、伝わったか",
+      "category": "語彙意味論と発話の解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ meant を過去の出来事として報告するとき、相手に頼んだという記録を残せるのはどんな場合か。",
+      "requiredUnitRefs": [
+        "L05-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U11-goal-reading",
+        "L05-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ meant を過去の出来事として報告するとき、相手に頼んだという記録を残せるのはどんな場合か。",
+          "answerRefs": [
+            "L05-U11.column.1.p2",
+            "L05-U11.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U11.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U11.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U11.column.1.p1",
+          "type": "connection",
+          "body": "引っ越しの荷造りで、大箱の横に小箱を置きました。エヴァの伝言は I meant the small box.（私が言っていたのは小さい箱のことです）でした。次に別の伝言を読みます。I meant to ask for the small box.（小さい箱をお願いするつもりでした）。どちらも mean の過去形 meant があり、欲しかった箱の大きさも同じように思えます。二件とも「小箱の依頼を受けた」と台帳に書いてよいでしょうか。"
+        },
+        {
+          "id": "L05-U11.column.1.p2",
+          "type": "mechanism",
+          "body": "本編の問いで確かめたように、誰かが使った表現が何を指すのかは聞き返せます。第一の返事を引き出す問いを Which box did you mean?（どちらの箱を指していたのですか）としてみます。答えの small box は、前に使った表現の指し先です。これに対して二件目の to ask for the small box は、本人がしようと思っていた行為です。過去に置かれるのは意図を持っていたことで、頼む行為の完了までは示されていません。"
+        },
+        {
+          "id": "L05-U11.column.1.p3",
+          "type": "evidence",
+          "body": "Cambridge の文法解説では、表現の指すものを説明したり確かめたりする mean と、意図を表すために to と動詞の原形を続ける用法が分かれています。いったん伝言を第三者の報告に直すと、Eva said she meant the small box.（エヴァは小さい箱のことだと言いました）と Eva said she meant to ask for the small box.（エヴァは小さい箱を頼むつもりだったと言いました）です。どちらも said と同じく過去形の meant が残ります。この二語だけを拾う方法では、指し先の訂正と意図の報告を分けられません。"
+        },
+        {
+          "id": "L05-U11.column.1.p4",
+          "type": "alternative",
+          "body": "では第一の伝言なら、すでに頼んだと考えられるでしょうか。元の言葉が Please bring that box.（その箱を持って来てください）なら、後から小箱だと確かめることで依頼の対象が決まります。ところが元の言葉が That box is empty.（その箱は空です）でも、同じ問いと返事が成り立ちます。今度はどちらが空かという情報を得ただけです。反対に二件目でも、その後に「実際、今朝頼みました」と続けば、意図は実行されています。"
+        },
+        {
+          "id": "L05-U11.column.1.p5",
+          "type": "limitations",
+          "body": "台帳の「頼んだ」に印を付けられるのは、最初の発言が依頼だったと確かめるか、頼んだという報告を別に得た場合です。箱が決まること、行動する意図を持つこと、相手に伝えたことを一つずつ確かめます。この対照は過去形の出現数で出来事を数えないための自作例です。訂正された内容が聞き手に届いたか、相手が引き受けたかは、依頼の記録だけからは分かりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U11.column.1.c1",
+          "statement": "mean には、表現の指し先を説明・確認する使い方や、to 不定詞を従えて行う意図を表す使い方がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bMean",
+              "locator": "Understanding と Talking about intentions",
+              "relation": "同じ箱を挙げる二つの伝言を比べ、後ろに何を置いたかで何の内容を報告しているかを区別した。"
+            }
+          ],
+          "limitations": "意図したことが実行されたか、訂正前の発言が依頼かどうかはこの語だけでは決まらない。",
+          "blockRef": "L05-U11.column.1.p3"
+        },
+        {
+          "id": "L05-U11.column.1.c2",
+          "statement": "人の発言を伝えるときは要約することがあり、報告の動詞とその後ろの節を組み合わせる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicSay",
+              "locator": "Reporting and summarising と Reporting verbs",
+              "relation": "第三者が同じ said の型で二つの内容を引き継ぐ例を作り、意味の区別が残るか比較した。"
+            }
+          ],
+          "limitations": "要約の型の記述であり、伝言の聞き手が実際にどう分類するかを測定していない。",
+          "blockRef": "L05-U11.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bMean",
+        "basicSay"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U11.column.2",
+      "title": "伝言の「今日」を書き換える実験",
+      "category": "直示表現と視点",
+      "depth": "phenomenon",
+      "summaryQuestion": "他の人の言葉を伝えるとき、I と here と today のうち、どれを変えれば同じ出来事を指し続けられるか。",
+      "requiredUnitRefs": [
+        "L05-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U11-goal-reading",
+        "L05-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "他の人の言葉を伝えるとき、I と here と today のうち、どれを変えれば同じ出来事を指し続けられるか。",
+          "answerRefs": [
+            "L05-U11.column.2.p2",
+            "L05-U11.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U11.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U11.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U11.column.2.p1",
+          "type": "connection",
+          "body": "土曜日、港の案内所でエヴァが I am working here today.（私は今日ここで働いています）と言いました。午後に彼女の持ち場を確かめるため、その言葉を間接話法にします。聞いていたあなたが同じ場所で報告する場合と、駅に移動してから報告する場合を比べてください。さらに日曜に同じ港で昨日のことを報告すると、英語で同じまま残せる語はどう入れ替わりますか。"
+        },
+        {
+          "id": "L05-U11.column.2.p2",
+          "type": "mechanism",
+          "body": "伝え続けたい中身を三つ書きます。仕事をしたのはエヴァ、場所は港の案内所、日は土曜です。I や here、today のように、誰がどこでいつ言うかで指す物が決まる表現を直示表現といいます。その綴りをそのまま残すことと、同じ人や場所を指し続けることが食い違う場合があります。土曜の案内所であなたが報告するなら、Eva said she was working here today.（エヴァは今日ここで働いていると言いました）とできます。変わったのは話し手で、場所と日付は一致します。"
+        },
+        {
+          "id": "L05-U11.column.2.p3",
+          "type": "evidence",
+          "body": "British Council は代名詞の変更を示した後で、自分の言葉を自分で伝えるなら同じ代名詞を保てる場面を挙げています。さらに、指示する表現がもう正確でない場合に、場所や時の言い方を変えると説明しています。この条件を使うと、土曜の駅で場所を明示するなら Eva said she was working at the harbor information desk today.（今日は港の案内所で働いていると言いました）です。日曜の案内所では Eva said she was working here yesterday.（昨日ここで働いていたと言いました）とできます。"
+        },
+        {
+          "id": "L05-U11.column.2.p4",
+          "type": "alternative",
+          "body": "三語とも機械的に置き換える方式はどうでしょう。土曜の案内所で there（そこ）を使うと、離れた別の場所を探させるかもしれません。逆に、駅で here が常に誤りとも言えません。二人が町全体と隣町を比べているなら、駅でも港でも here を「この町で」の意味に使えます。ただし案内所という細かい持ち場までは表せません。話している座標が同じかという検査には、問題にしている範囲が同じかという検査も必要です。"
+        },
+        {
+          "id": "L05-U11.column.2.p5",
+          "type": "limitations",
+          "body": "答えは、最初の三つの情報を必要な細かさで指し直せるように、一語ずつ判断することです。日曜の報告をさらに月曜に転送すると、yesterday までずれます。読み返される引き継ぎには固有の場所と日付が役に立ちます。なお、彼女が結局その日じゅう案内所にいたと証明したわけではありません。伝言で同じ場所と日を示せたことと、勤務の実績を確認したことは区別できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U11.column.2.c1",
+          "statement": "間接話法では誰が伝えるかにより代名詞を保てる場合があり、時や場所の表現も指し方が不正確なら変える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bSpeech",
+              "locator": "Pronouns, demonstratives and adverbs of time and place、話し手の交代と場所・当日の例",
+              "relation": "話し手、場所、報告日を一つずつ変え、指し先を保つために書き換える部分を比べた。"
+            }
+          ],
+          "limitations": "町全体か案内所かという範囲の対照は自作例。特定の語の選択を全場面に強制する規則ではない。",
+          "blockRef": "L05-U11.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bSpeech"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

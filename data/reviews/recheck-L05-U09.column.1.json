@@ -1,0 +1,55 @@
+{
+  "id": "recheck-L05-U09.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U09.column.1",
+  "contentHash": "092e6ad179580ef987ec3b105ef070fa1237d0ff171c231362c6cb371321cac7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucCondition",
+      "locator": "Stanford Encyclopedia of Philosophy、§2、§4 のセミナーの対照とまとめ",
+      "check": "出来事そのものの説明とそう判断する根拠を対比する原文を確認。札は自作の応用で、条件の一般理論をそのまま so の文法に置き換えていない。指紋も再現。"
+    },
+    {
+      "sourceRef": "ucCause",
+      "locator": "LearnEnglish Teens 接続詞の説明と because、so の結果・目的の例",
+      "check": "理由を示す節と結果を示す節を照合。本文は so の結果用法に限定し、目的用法まで同じ因果の向きと決めていない。表示6行の指紋も再現。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験の動画と見本の写真の対照文の形が近く、扉の失敗回数にも曖昧さが残った。",
+      "resolution": "写真はコピー後に理由を問う構成にし、裏の扉は Both times を先に明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "箱を戻す指示とその場に置く記述が食い違い、仕分け以外の工程の成否が未明示だった。",
+      "resolution": "その場に残す規則で統一し、読み取りは済んだと設定に追加した。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の it、for、at の関係が読み取りにくかった。",
+      "resolution": "時間の形式主語、理由、程度の注釈がそれぞれ付いたことを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "一作目は so が判断を導く一現象で、条件文の概説は原因と根拠を区別する補助資料。二作目の中心は訂正語を変えたときの対照強勢一つに絞られている。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "検査と窓口の異なる時系列、配達規則の追加で、同じ札が証拠にも行動の原因にもなる理由が分かる。原典の条件文との違いを明示し貼り間違いでも検証した。"
+}

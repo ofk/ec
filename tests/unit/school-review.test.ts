@@ -17,13 +17,18 @@ test("a co-author cannot sign off on a lesson, column or level exam", () => {
   expect(finalReview.safeParse({ ...exam, ...overlap }).success).toBe(false);
 });
 
-test("every school chapter and column retains current approval and checked sources", () => {
+test("every released chapter and column retains current approval and checked sources", () => {
   const sources = readdirSync("data/sources").map((f) => source.parse(read("data/sources/" + f)));
   const records = readdirSync("data/reviews").map((f) =>
     reviewRecord.parse(read("data/reviews/" + f)),
   );
   const questions = new Set<string>();
-  for (const id of expectedUnits.slice(0, 60)) {
+  const available = readdirSync("data/lessons")
+    .map((f) => f.replace(/\.json$/, ""))
+    .sort();
+  expect(available).toEqual(expectedUnits.slice(0, available.length));
+  expect(available.length).toBeGreaterThanOrEqual(60);
+  for (const id of available) {
     const material = lesson.parse(read("data/lessons/" + id + ".json"));
     const scope = plan.parse(read("data/curriculum/units/" + id + ".json"));
     const targets = reviewTargets(material, scope, sources);

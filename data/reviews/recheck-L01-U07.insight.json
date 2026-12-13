@@ -1,0 +1,35 @@
+{
+  "id": "recheck-L01-U07.insight",
+  "schemaVersion": 1,
+  "entityId": "L01-U07.insight",
+  "contentHash": "e5e803c17b498ac80c64eab6f35c8b31ce1516e9695a35de42744d3443d2f84b",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-basic / codex-trial-commute / codex-scenes_b / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "British Council, Present simple の冒頭、Present simple and present time の頻度副詞と反復の例",
+      "check": "本文の別ページ表示（?page=2）で8〜108行の指紋を再現。三人称単数の語尾、習慣を示す副詞、移動手段を述べる goes by と、主語の交替に伴う変化が一致する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "短い定型文のままでは、通勤の練習が別紙の移動手段を述べる文と重なった。",
+      "resolution": "二つの活動で仕事という目的地を明示し、もう一つは帰宅に替えた。主語と頻度を固定して交通手段を述べる練習と、人称に応じて形を替える練習が残ることを確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "insight-L01-U07.insight の評点を再検討して維持。人名だけの候補と、一人の自己申告を加えた場合とで予測が分かれ、動詞から候補を逆算できる範囲を示す。帰宅の例でも I と Emi の交替で同じ規則を適用できる。"
+}

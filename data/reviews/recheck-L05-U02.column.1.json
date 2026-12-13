@@ -1,0 +1,50 @@
+{
+  "id": "recheck-L05-U02.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U02.column.1",
+  "contentHash": "5aefb7f91cd1b4108e96866f0ee0c194558d27cc9d109bad8f0582f2ebf0ded7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bParticleStress",
+      "locator": "§2.3.1 Definitions of PVs、Fraser と Quirk らに言及する段落",
+      "check": "電源操作と訪問の例の強勢差と階段の経路句の分離制約を確認。博士論文が紹介した先行記述と、劇場の up を使って試す新しい比較手順が明示的に別扱い。"
+    },
+    {
+      "sourceRef": "bParticleOrder",
+      "locator": "Grammar explanation の Separable と Non-separable、turn down の例",
+      "check": "名詞なら分離できる型で普通の人称代名詞を挟む点、断る意味の turn down に分離例がある点を確認。前置詞との対比と、語順だけでは暖房か部屋の申し出かを決められない分析に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "総合転移の brighter screen は機器自体を替える読みも可能だった。",
+      "resolution": "higher brightness setting とし、設定値と文字サイズのどちらを変えるかが一意になることを解答まで再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "照明を受ける them の人称限定、目的の so、依頼の Can、画面上の on、映画のための for、fear of ほかの of に旧語義の流用があった。",
+      "resolution": "照明の複数、目的、依頼・可能、表示場所、用途、不安の内容・所属・範囲を示す語注を各該当箇所で確認。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "up の機能を強勢だけから判定できるか、turn it down の二義を指示対象から復元できるか、各一つの問いに限定。先行記述と辞書の併用は実験研究の統合ではない。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "up の文字列・直前の位置をそろえ、代名詞化で語順と韻律の予測を分ける。文末だけが目立つ仮説を同じ文中位置で検討し、訂正による前置詞の対比強勢でも揺さぶった。動詞や名詞は統制しきれず、判断の頻度を直接測った資料でないことまで明記。"
+}

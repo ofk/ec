@@ -1,0 +1,56 @@
+{
+  "id": "recheck-L05-U06",
+  "schemaVersion": 1,
+  "entityId": "L05-U06",
+  "contentHash": "10bbce0a578fb0a54aa7c03048fcf0136d838652d4271048223a67cea6b52fc7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucInclude",
+      "locator": "Collins COBUILD include 1・2、語形、英米発音。表示19・23・34・48・80行",
+      "check": "全体と含まれる一部の関係、included と including、第2音節の強勢を確認。写真や人数に対象を含める依頼に合う。抽出範囲の指紋も再現した。"
+    },
+    {
+      "sourceRef": "ucReduction",
+      "locator": "UC Davis Relative Clauses の二分類と選択基準、Reducing Relative Clauses。表示148〜150・153・155・159・179〜182行",
+      "check": "必要な情報が文脈に左右されること、目的語の省略と能動・受動の分詞形、所有関係の制約を照合。帽子で候補を選ぶ検査と招待する人の役割の復元は互いに別の応用。限定用法に絞った短縮で異論もある補足節の短縮へ拡張しない。指紋も再現した。"
+    },
+    {
+      "sourceRef": "ucBreak",
+      "locator": "Baruch College Thought Groups and Pausing 冒頭、表示81・86・92〜94行",
+      "check": "意味のまとまりと短い休止、区切りが句読点と必ずしも一致しないことを確認。前後の間だけで絞らず人数の手掛かりを併用する案内が適切。指紋を再現した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL_1.2_stats.csv の Lemma、SFI Rank と upper-vocabulary L05-U06",
+      "check": "原表の指紋と include の163位、button の2285位から attribute の2300位の間の配当15件を照合。attribute と desert は採用語義に合わせて動詞と名詞で主強勢が異なる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "who are を単数にも使えるように見え、歌手二人が楽団の六人に含まれるか不明瞭だった。",
+      "resolution": "複数の人という条件と in the band を加え、歌手が同じ二人になることを再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "器を保つ訳が硬く、復習の read の時制や of の結び付きが曖昧だった。",
+      "resolution": "唇のすぐそばで支える訳、learned の過去形と、of・from の語注を再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "既定の集合と限定の関係、短縮で表に出ない招待の役割を各一本で扱い、関係節の複数研究の比較はしていない。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "写真に含める人を動作で選ぶ wearing と既定の二人を説明する who both を対照。直接目的語を取る criticize と原因を示す attribute A to B の向きも、別の例で保たれている。",
+  "translation": "旗を持つ子、車のある二人のコーチ、屋内で働く人だけという範囲を和訳と照合。口元へ器を運ぶ行動に飲んだという含意を足していない。",
+  "scope": "試験の午前組、勤務後の休憩、加入時期、質問者への整列指示に対し、本編は楽団写真や収穫作業を用い、分詞形の適用先を変えている。15語の配当と重点語の導入・再訪・転移を照合した。",
+  "audio": "16語のIPAと音声参照、例文・聴解の台本、復習6件を確認。旗を含む名詞句と補足の関係節で区切りを試し、語や状況を根拠に対象を取る。実音声の区切りは評価していない。",
+  "assessment": "ギター奏者と写しを求める歌手の集合の重なりが人数から追える。試食会では二人の調理人を選ぶ指示と審査員への補足を別々に産出し、伝達の成否を確かめられる。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "recheck-L05-U03.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U03.column.1",
+  "contentHash": "2e39c90745e1508cb01c9158b83ce9e4e0aed4ae1c35fade66cc1bb293eacad2",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucUnder",
+      "locator": "Collins COBUILD under 前置詞1・5・6・7・11・12と副詞の例。抽出表示23・67・80・89・126・137・150行",
+      "check": "物理的位置と制度の根拠の対照を確認。7と11は制度と分類の違い、12の定義と数の後の副詞例は枚数の比較の出発点。架空の規約の有効性には踏み込まない。表示のリンクを除いた指紋を再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "来場ごとの金額だけでは精算時点が決まらず、旧制度での選曲者だけでは候補の発案者も確定しなかった。",
+      "resolution": "入口で毎回支払う表現と、生徒が候補一覧を作る記述へ変更し、正答の根拠を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "写真五枚未満の応募を認めるだけでは五枚以上の扱いが確定しない。",
+      "resolution": "only を使った枚数条件と一人一件・一枚以上の比較対象を明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "of の容器の語義、change の動詞義と was の時制が今回の例に合わなかった。",
+      "resolution": "部分や材質、変更の名詞義、過去を示す語注を正本候補と復習で照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "inner の条件が二重構造に限定され、consult と behave の導入例の説明が別構文にも当てはまるように読めた。",
+      "resolution": "走路などの内側まで対象を広げ、疑問文の目的語の位置と二つの振る舞いの表現を分け、再訪と転移に参照した導入文を明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "規定と掲載場所を指す under の判別、数の境界における under という二つの単一現象を各一本で扱う。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "適用根拠と掲載場所を、契約条項と解説の注記を別々に変更して切り分ける。出典の二義が独自の予測を支え、短い見出しでは決まらない場合も扱う。実際の解釈頻度や法的効果までは検証していない。"
+}

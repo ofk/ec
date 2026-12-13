@@ -1,0 +1,46 @@
+{
+  "id": "recheck-L01-U07",
+  "schemaVersion": 1,
+  "entityId": "L01-U07",
+  "contentHash": "20255489dbb7df0beb107f084a25442d0d0a5e911028fa573c05c88f1f5d1849",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-basic / codex-trial-commute / codex-scenes_b / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "British Council, Present simple の冒頭、Present simple and present time の頻度副詞と反復の例",
+      "check": "本文の別ページ表示（?page=2）で8〜108行の指紋を再現。三人称単数の語尾、習慣を示す副詞、移動手段を述べる goes by と、主語の交替に伴う変化が一致する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV の Lemma、SFI Rank および原表のSHA-256",
+      "check": "登録指紋と原表が一致し、全27語の掲載を再確認。go 31、take 59、train 289、usually 555、bus 810、pay 220などの見出しは変化せず、移動時の語義や熟語の順位とはしない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "現行小学校学習指導要領解説 外国語活動・外国語編、付録3 PDF 157頁の目標",
+      "check": "身近で簡単な事柄に関する基本表現の聞き取りとやり取りの目標を照合。移動手段の質疑は教材の応用であり、通勤場面や第三者の文を書くことを小学校の必須内容として課していない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "現行中学校学習指導要領解説 外国語編、PDF49頁「動詞の時制及び相など」の現在形",
+      "check": "日々の行動を現在形で表す例を確認した。手段に目的地を加える改訂後も反復を示す形が維持され、教科上の対応づけは変わらない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "短い定型文のままでは、通勤の練習が別紙の移動手段を述べる文と重なった。",
+      "resolution": "二つの活動で仕事という目的地を明示し、もう一つは帰宅に替えた。主語と頻度を固定して交通手段を述べる練習と、人称に応じて形を替える練習が残ることを確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査 insight-L01-U07 の指紋を再現し、交通に関する三つの活動以外の同一性を確認した。to work と home の使い分け、通常の手段を示す take と go by、主語を替える際の takes と goes が自然に対応する。",
+  "translation": "仕事への移動と帰宅を区別し、車で行くことを本人が運転することに限定しない訳と説明を確認した。支払いや注文等の補助語義と語注は既承認版と同一。",
+  "scope": "27語と既存の二コラム、試験仕様、出典について旧承認版との差分を検査した。仕事へ行く場合と帰る場合で目的地は変わるが、本人と同僚の習慣を言い分ける目標を保つ。",
+  "audio": "旧審査と同じ音声参照と原稿を確認。語尾の /s/ と /z/ の聞き分けを takes と goes の主語交換に接続する。単独の read の合成発音を含め実音声の聴取はしていない。",
+  "assessment": "段階試験の英文と改訂三活動の解答を文単位で比較し、同一の文が残らないことを確認した。基礎の定型句は共有するが、元の別紙で問う役割と手順、正答の組は教えていない。章試験のアンカーと配点は維持。"
+}

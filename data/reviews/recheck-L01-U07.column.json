@@ -1,0 +1,35 @@
+{
+  "id": "recheck-L01-U07.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U07.column",
+  "contentHash": "77cad985ebc66acc20c376df5e243c8e1a10e98bd8708e406220e6ebbaa1c783",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-basic / codex-trial-commute / codex-scenes_b / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "British Council, Present simple の冒頭、Present simple and present time の頻度副詞と反復の例",
+      "check": "本文の別ページ表示（?page=2）で8〜108行の指紋を再現。三人称単数の語尾、習慣を示す副詞、移動手段を述べる goes by と、主語の交替に伴う変化が一致する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "短い定型文のままでは、通勤の練習が別紙の移動手段を述べる文と重なった。",
+      "resolution": "二つの活動で仕事という目的地を明示し、もう一つは帰宅に替えた。主語と頻度を固定して交通手段を述べる練習と、人称に応じて形を替える練習が残ることを確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "insight-L01-U07.column と本文・主張・出典が一致し、従来の評点を維持。頻度を表す usually と語尾を区別し、いつもの手段と今日だけの行動、転居前後の対象期間の違いで競合説を検査する。頻度の閾値を測定した研究ではない。"
+}

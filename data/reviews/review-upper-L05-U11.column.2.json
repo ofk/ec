@@ -1,0 +1,50 @@
+{
+  "id": "review-upper-L05-U11.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U11.column.2",
+  "contentHash": "e99571f6211a46dab31bfb4e7d550209b0c959ba9e5a46bd07d9351b9ea2b150",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSpeech",
+      "locator": "Grammar explanation、No backshift、Pronouns, demonstratives and adverbs of time and place",
+      "check": "現在形を過去形にずらせること、今も当てはまる内容ではずらさない場合もあること、話者が同じ場合の代名詞、here と today の場所・日による使い分けを確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の第一コラムが、過去の報告と現在を扱ったL05-U04と重なる。",
+      "resolution": "同じ meant の後に違う形を置いて依頼が成立したかを問う新作に差し替え、bMean と basicSay の根拠まで再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "第二コラムの題が手紙で場面は口頭の伝言、具体的な持ち場が港に広がっていた。",
+      "resolution": "表題を伝言とし、英語でも港の案内所まで限定したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "are の語注が進行形だけで、adapt の説明がto の後に好みを表す名詞を置く場合だけだった。",
+      "resolution": "存在と進行の語注、to suit の目的と to に名詞を続ける型の区別を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "meant が依頼を示す範囲、伝言で指示対象を維持する条件の二つを個別に扱い、各コラムでは一場面の文脈や表現を変える。歴史変化や研究間比較は扱わない。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "人・場所・日を一つずつ変えて指示対象を保持する条件を説明。here が同じ町全体を指せる反例と転送翌日の yesterday がずれる例で、機械的に全語を差し替える説を検査する。伝言の正確さと勤務の実績を分けた。"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "recheck-L00-U07.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U07.column",
+  "contentHash": "463ec3cdfb38d7b541d0e7d2ea29a151c19e80bde4c95096ac3848e1938118fc",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-advanced / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure、Verb patterns の主語・目的語の表、命令文の例外と他動詞・自動詞兼用の表",
+      "check": "主語の名詞句は複数語になり得ること、命令文の例外、help を目的語の有無の両型に挙げることを確認。曜日前置は主語の単純な先頭判定を崩す教材独自の応用として妥当。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "電話の予定が別紙の一節と同じ並びで人名と曜日を替えただけになっていた。",
+      "resolution": "構文・例文・想起解答を曜日前置に統一し、同じ語を用いても二日間の担当者の違いを先に示す形に変えた。対応する語注と音声参照の更新を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "旧 insight-L00-U07.column と本文・参照が一致。二人を they に替え、時を示す語と主語を分ける検査は今回の前置で直接試せる。命令文と指し先の共有を限界とする。単独の文法解説からの応用であり、旧96点を維持。"
+}

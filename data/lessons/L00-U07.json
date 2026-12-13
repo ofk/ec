@@ -451,7 +451,7 @@
         "L00-U07.scene.Monday",
         "L00-U07.scene.Tuesday"
       ],
-      "form": "We call Jo on Monday. They call Jo on Tuesday.",
+      "form": "On Monday we call Jo. On Tuesday they call Jo.",
       "meaning": "月曜に私たちがジョーに電話します。火曜は彼らがジョーに電話します。",
       "conditions": "曜日名は文の途中でも大文字で始めます。on Monday は「月曜に」、on Mondays は予定が毎週繰り返される「月曜ごとに」です。",
       "contrast": "On Mondays we help Pat. On Tuesdays we help Jo.　毎週月曜はパットを、毎週火曜はジョーを手伝います。",
@@ -802,13 +802,13 @@
     },
     {
       "id": "L00-U07.usage.Monday.example",
-      "en": "We call Jo on Monday. They call Jo on Tuesday.",
+      "en": "On Monday we call Jo. On Tuesday they call Jo.",
       "ja": "月曜に私たちがジョーに電話します。火曜は彼らがジョーに電話します。",
       "analysis": "曜日名は文の途中でも大文字で始めます。on Monday は「月曜に」、on Mondays は予定が毎週繰り返される「月曜ごとに」です。",
       "audio": {
         "id": "L00-U07-ctx-line-Monday",
         "rightsRef": "formant",
-        "sha256": "b709758cabb68c40620d1cbd0693a436b43612112d4c75f703d933fde3a3b0c5",
+        "sha256": "725800cfbec923cab51c9da260f535cc9821cc17637a3fa354d13b4bb872bf47",
         "voice": "meSpeak 2.0.2 en-us",
         "variant": "米語",
         "method": "TTS"
@@ -818,7 +818,15 @@
       ],
       "tokens": [
         {
-          "surface": "We",
+          "surface": "On",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Monday",
+          "senseRef": "L00-U07.scene.Monday"
+        },
+        {
+          "surface": "we",
           "gloss": "私たちは"
         },
         {
@@ -830,15 +838,15 @@
           "gloss": "ジョーに"
         },
         {
-          "surface": "on",
+          "surface": "On",
           "gloss": "〜に"
         },
         {
-          "surface": "Monday",
-          "senseRef": "L00-U07.scene.Monday"
+          "surface": "Tuesday",
+          "senseRef": "L00-U07.scene.Tuesday"
         },
         {
-          "surface": "They",
+          "surface": "they",
           "gloss": "彼らは"
         },
         {
@@ -848,14 +856,6 @@
         {
           "surface": "Jo",
           "gloss": "ジョーに"
-        },
-        {
-          "surface": "on",
-          "gloss": "〜に"
-        },
-        {
-          "surface": "Tuesday",
-          "senseRef": "L00-U07.scene.Tuesday"
         }
       ]
     },
@@ -1126,7 +1126,7 @@
       "id": "L00-U07.usage.Monday.retrieval",
       "stage": "retrieval",
       "prompt": "先ほどの例を隠し、声に出してから書きます。月曜に私たちがジョーに電話します。火曜は彼らがジョーに電話します。",
-      "answer": "We call Jo on Monday. They call Jo on Tuesday.",
+      "answer": "On Monday we call Jo. On Tuesday they call Jo.",
       "reason": "曜日名は文の途中でも大文字で始めます。on Monday は「月曜に」、on Mondays は予定が毎週繰り返される「月曜ごとに」です。",
       "objectiveRefs": [
         "L00-U07.goal.writing",

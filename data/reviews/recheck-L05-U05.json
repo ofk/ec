@@ -1,0 +1,66 @@
+{
+  "id": "recheck-L05-U05",
+  "schemaVersion": 1,
+  "entityId": "L05-U05",
+  "contentHash": "0f74ca42ab76f90013dd71fa49f6ce610aafd02e98f125c9b96a87258e725942",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bAlthough",
+      "locator": "although 接続詞の二つのB1定義と米音欄",
+      "check": "事実を認めた上での譲歩と but に近い用法を確認。第2音節の主強勢が一致し、朗読会の出欠を判定するのは一つ目の読みと特定している。"
+    },
+    {
+      "sourceRef": "dailyLink",
+      "locator": "Conjunctions: contrasting の Although/though、Even though, even if",
+      "check": "従属節を先に置けること、even though で対比を強めること、even if には条件の成否を問わない読みがあることを確認。出欠を断定できるかと話者が何を知るかを区別している。"
+    },
+    {
+      "sourceRef": "basicTime",
+      "locator": "Talking about the future の条件節と時制",
+      "check": "将来の条件を if と現在形で述べることが多いという説明を確認。ダウンロード、絵の具の持参などの未確定の提案に適合し、時制を例外のない規則にしない。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.3 Topic Structure の話者交替と相づち、§5.4 Speech Acts の例28前後",
+      "check": "米語の諾否疑問に挙げる L* H-H% と継続の L-H% の差、列挙、交替に関連する高さの幅と時間の記述を確認。本文では練習用の選択肢として上昇を導き、コラムは末端だけで返事を求めると断定しない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "although の278位に加え、bend から dealer まで2268〜2284位に分布する配当15語を照合。全語の綴りと表示順位が一致し、語義別の頻度を示唆しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "重点語の用法欄が別の復習文の道の長さを前提にしていた。",
+      "resolution": "端末の古さと案内を読む条件の記述に差し替え、導入例との整合を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "the whole class の訳が授業時間全体とも読め、差し替え時に旧語注も残った。",
+      "resolution": "クラス全員の邪魔になったという訳と、クラスの人たちという語注を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "数値の正確さと研究の引用には譲歩の対立が弱かった。",
+      "resolution": "旧数値が正確でも新版を引用するという課題・英語・和訳を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "欠席を事実とみなせるか、上昇を応答要求とみなせるかを一事例ずつ検査する。発話研究の概観は音調型の根拠で、複数の研究結果を統合する構成ではない。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Although で古さを示して主節の可否を if の条件に結ぶ。船と風の例では条件・譲歩の順が入れ替わっても自然。補助例の help sustain、parallel to、briefly の位置も照合。",
+  "translation": "our own の省略対象は絵の具、take の二義は乗船と荷物の分担に相当。the whole class は全員、gender の転移では旧数値の正確さと新版を使う指示の対比を保つ。",
+  "scope": "譲歩を認めることと条件成立を仮定することを活動全体で分ける。配当5組15語は主題の実例と別の状況でも用い、crazy は案へのくだけた批判に限定。",
+  "audio": "単語・文・復習の台本、米語のIPAと割当を照合。although の語強勢と節末の上昇を区別し、上昇しない読みも認める。実音声は試聴していない。",
+  "assessment": "駅の自転車店の休みを根拠に保証の範囲を判断し、撮影の分担と図表を欠く資料の提出に転移する。試験は定員、車両の往復、雨の際の会合、開場の手伝いと異なる制約を用意し、追加条件を確約しない別解を認める。"
+}

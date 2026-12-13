@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L05-U12",
+  "schemaVersion": 1,
+  "entityId": "L05-U12",
+  "contentHash": "aa90915d758e2da23c223261f683f5140de9b12cef3b1605111bf4d01a20719e",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucRequire",
+      "locator": "Collins COBUILD require 1・2、英米発音、USAGE。表示19・23・25・34・36・58・81・103行",
+      "check": "改まった表現としての必要性と、人に行動を求める用法、後半に強勢がある英米発音、受け身の形を照合。コラム2の人と道具を分ける検討につながる。該当範囲の指紋を再現した。"
+    },
+    {
+      "sourceRef": "ucCondition",
+      "locator": "Stanford Encyclopedia of Philosophy §2 The Standard Theory、連言の例と直後の留保",
+      "check": "条件文の前後で必要と十分を区別し、連言が真なら各項が真となる説明を確認。規則を守る設定と例外の存在を分けてカードの事例に適用。§4も含む書誌指紋を再現した。"
+    },
+    {
+      "sourceRef": "finalePassive",
+      "locator": "British Council Passives の Grammar explanation、How we make the passive",
+      "check": "受け身による焦点の変更と行為者を示さない使い方を確認。補った the rules を未知の規則制定者の特定に使っていない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL_1.2_stats.csv の Lemma、SFI Rank と upper-vocabulary L05-U12",
+      "check": "配布ファイルの指紋と require 第402位、incentive 第2385位から stroke 第2400位までのうち配当15件を照合。dialog の画面上の小窓、cream の色名など採用した個別の語義と頻度を区別。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解練習の授業開始と任意のカメラが試験の講座登録、写真と使用時期に近かった。",
+      "resolution": "看板製作に場面を替え、道具の持参、役立つが任意の鉛筆、材料の在庫を別々に問う台本と語注に直した。",
+      "blocking": false
+    },
+    {
+      "problem": "色名の cream の補語用法と復習の one of の関係が不明瞭だった。",
+      "resolution": "white or cream の形容詞用法の説明と of「〜のうち」の追加を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "一作目は必要条件と十分条件の混同、二作目は is required の後に続く役割の読み分けを扱う。後者の辞書と文法解説は同じ一現象を照合する資料で、研究結果の統合ではない。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "A screen is required と複数の Speakers are not required の対照、試用と持ち帰りの条件の違いが明瞭。regret dismissing と resist adding の動名詞、correspond to の対応先も整合する。",
+  "translation": "看板を描く手順では必要な筆と任意の鉛筆を区別。プレビューで誤りを発見したときの修正と再確認が日英で対応する。色名と形容詞の cream の注釈も確認。",
+  "scope": "試験は地図の入手、講座登録、録音機器と座席の確保を扱う。看板の道具・テーブルの移動・ポスターの題名を用いる練習と情報を分離した。重点語と配当15語の各機会を照合。",
+  "audio": "require 後半の二重母音と米英の語末表記、16語のIPAと各音声の参照、受け身・否定の台本を点検。合成した語末の響きや実際の弱化は確認対象外。",
+  "assessment": "操作する機器と必要な物の組を変え、最後の課題で表記された三ボタンと音声の注意を組み合わせる。点検だけで終わらず、訂正してから印刷する実演まで求めている。"
+}
