@@ -1,3 +1,5 @@
+import { accepted, reviewTargets } from "./reviews.ts";
+import type { Review } from "../schemas/review.ts";
 import { createHash } from "node:crypto";
 import {
   skills,
@@ -59,6 +61,7 @@ export function validate(
   target: Target,
   full: boolean,
   asset: (id: string) => Buffer | undefined,
+  reviews: Review[] = [],
 ) {
   const issues: Issue[] = [];
   const error = (code: string, key: string, field: string, msg: string) =>
@@ -90,6 +93,15 @@ export function validate(
     register(s.id);
     right(s.id, s.rightsRef);
     if (full && s.reviewStatus !== "checked") error("QA-01", s.id, "source", "出典未確認");
+  }
+  for (const r of reviews) {
+    register(r.id);
+    if (
+      !lessons.some((l) =>
+        r.kind === "lesson" ? l.id === r.entityId : l.columns.some((c) => c.id === r.entityId),
+      )
+    )
+      error("REF-01", r.id, "entityId", "レビュー対象が存在しない");
   }
   const prior = new Set<string>(),
     seenLessons = new Set<string>(),
@@ -239,6 +251,7 @@ export function validate(
         .flatMap((a) => a.objectiveRefs),
       "PED-01",
     );
+    const evidence = reviewTargets(l, p, sources);
     for (const c of l.columns) {
       register(c.id);
       if (
@@ -300,30 +313,39 @@ export function validate(
           "COL-01",
         );
       }
+      const signed = accepted(
+        reviews,
+        evidence.find((row) => row.entityId === c.id)!,
+      );
+      if (!signed && c.reviewStatus === "reviewed")
+        error("COL-01", c.id, "reviewStatus", "有効な独立レビューなし");
+      if (!signed || c.reviewStatus !== "reviewed")
+        issues.push(
+          issue(
+            "COL-02",
+            c.id,
+            "review",
+            "資料と独立レビューの照合が必要",
+            "data/lessons",
+            full ? "error" : "review",
+          ),
+        );
+    }
+    if (!accepted(reviews, evidence[0]))
       issues.push(
         issue(
-          "COL-02",
-          c.id,
+          "QA-01",
+          l.id,
           "review",
-          "資料と独立レビューの照合が必要",
+          "教材の独立レビュー未照合",
           "data/lessons",
           full ? "error" : "review",
         ),
       );
-    }
-    issues.push(
-      issue(
-        "QA-01",
-        l.id,
-        "review",
-        "教材の独立レビュー未照合",
-        "data/lessons",
-        full ? "error" : "review",
-      ),
-    );
   }
   for (const key of expectedUnits)
     if (full && !seenLessons.has(key)) error("CUR-01", key, "lesson", "必修章不足");
-  if (full) error("CUR-02", "curriculum", "baseline", "全必修基準の凍結・照合が必要");
+  if (full && (plans.length !== expectedUnits.length || expectedUnits.some((u) => !prior.has(u))))
+    error("CUR-02", "curriculum", "baseline", "全章の必修範囲と評価仕様の確定が必要");
   return issues;
 }

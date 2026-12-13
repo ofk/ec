@@ -48,3 +48,66 @@ test("deliberate mutations block the pilot", () => {
     expect(codes(copy)).toContain(code);
   }
 });
+
+import { reviewTargets, accepted } from "../../tools/reviews.ts";
+import { reviewRecord } from "../../schemas/review.ts";
+test("review signatures follow the exact source, exam and chapter", () => {
+  const target = reviewTargets(l, p, sources)[1];
+  const evidence = target.sourceRefs.map((sourceRef) => ({
+    sourceRef,
+    locator: "fixture",
+    check: "test",
+  }));
+  const record = reviewRecord.parse({
+    schemaVersion: 1,
+    id: "test-record",
+    kind: "column",
+    entityId: target.entityId,
+    contentHash: target.contentHash,
+    reviewedAt: "2026-12-13",
+    reviewer: "fixture-reviewer",
+    author: "fixture-writer",
+    method: "independent-ai",
+    evidence,
+    findings: [],
+    scores: {
+      question: 20,
+      mechanism: 25,
+      evidence: 20,
+      alternatives: 10,
+      uncertainty: 5,
+      connection: 5,
+    },
+    status: "accepted",
+    rationale: "test threshold only",
+  });
+  expect(accepted([record], target)).toBe(true);
+  expect(accepted([record], reviewTargets({ ...l, summary: "changed" }, p, sources)[1])).toBe(
+    false,
+  );
+  expect(accepted([record], reviewTargets(l, { ...p, title: "changed" }, sources)[1])).toBe(false);
+  expect(
+    accepted(
+      [record],
+      reviewTargets(
+        l,
+        p,
+        sources.map((s) => ({ ...s, version: "changed" })),
+      )[1],
+    ),
+  ).toBe(false);
+  expect(reviewRecord.safeParse({ ...record, reviewer: record.author }).success).toBe(false);
+  if (record.kind !== "column") throw Error("fixture kind");
+  expect(accepted([{ ...record, scores: { ...record.scores, connection: 4 } }], target)).toBe(
+    false,
+  );
+  expect(
+    accepted(
+      [{ ...record, findings: [{ problem: "test", blocking: true, resolution: "open" }] }],
+      target,
+    ),
+  ).toBe(false);
+  const altered = structuredClone(l);
+  altered.columns[0].reviewStatus = "reviewed";
+  expect(codes(altered)).toContain("COL-01");
+});

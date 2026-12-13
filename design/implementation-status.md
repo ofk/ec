@@ -50,3 +50,7 @@ b72dcc1 に続き ADR-0005。mise run gate で18件成功。試験結果の固�
 ## 初章の根拠照合と追補
 
 1fe904d の後に2本目のコラム names-in-dialogue を追加。data/lessons/L00-U01.json の SHA-256 は 2fc39f7c2c4d7ca5e1e5ab016c407623f33f515f4ec51fddb24cf9dc63821bd4。作成者による照合（独立採点なし）。McCarthy・O’Keeffe の PDF §4・§5.9 と原図7で抽出法・再分類・電話資料の件数を確認。頻度から原因の断定を避け、資料の抽出法の差を明記。retrieve-after-success は PDF p.4 の図1と遅延再生の本文を再照合。転移課題で直前の音声と宛先を再使用していたため、聴解課題の別の発話に切り替えて異なる役割を要求。新録音での転移は未確認。mise run build:preview と test:e2e:preview 再実行、2本同時展開・再読込時の初期閉を含む8件成功。
+
+## レビュー失効・権利隔離
+
+d6196f5 に続き ADR-0007。mise run gate は20件成功。隔離したテスト用ルートで禁止マーカーを配置し、実際の HTML（プロンプト含む）・JS・音声・コンパイル JSON・manifest・レポートを走査。音声の許諾を未確認に変えた場合は RGT-01 で出力前に拒否し、既存プレビューが変化しないことを確認。未知ファイルと凍結済み範囲の改変を拒否。レビュー有効性に章・試験・資料の指紋を追加。reports/reviews/index.json の accepted は3対象すべて false。レビューの形式は schemas/review.ts、実記録は0件。

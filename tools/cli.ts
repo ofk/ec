@@ -8,6 +8,8 @@ import {
 } from "node:fs";
 import { outline, lexicon, school } from "../schemas/catalog.ts";
 import { coverage, checkOutline, vocabulary } from "./coverage.ts";
+import { reviewRecord } from "../schemas/review.ts";
+import { reviewTargets, accepted } from "./reviews.ts";
 import { permitted } from "./validate.ts";
 import { buildSettings } from "./build-settings.ts";
 import { citationOf } from "./site.ts";
@@ -54,18 +56,62 @@ function files<T extends z.ZodType>(dir: string, schema: T) {
       return rows;
     });
 }
+const recognized = new Set([
+  "data/curriculum/outline.json",
+  "reference-data/lexicon.json",
+  "reference-data/school.json",
+  "reference-data/raw/NGSL_1.2_stats.csv",
+]);
+for (const dir of ["data", "reference-data", "assets"]) {
+  if (!existsSync(dir)) continue;
+  for (const entry of readdirSync(dir, {
+    recursive: true,
+    withFileTypes: true,
+    encoding: "utf8",
+  })) {
+    const path = entry.parentPath + "/" + entry.name;
+    if (entry.isDirectory()) continue;
+    if (entry.isSymbolicLink()) throw Error("入力リンク禁止 " + path);
+    if (
+      !recognized.has(path) &&
+      !/^data\/(curriculum\/units|rights|lessons|reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
+        path,
+      ) &&
+      !/^assets\/[A-Za-z][A-Za-z0-9._-]*\.wav$/.test(path)
+    )
+      issues.push(issue("SCH-01", path, "file", "未定義の正本形式", path));
+  }
+}
 const plans = files("data/curriculum/units", plan);
 const lessons = files("data/lessons", lesson);
 const licenses = files("data/rights", rights);
 const sources = files("data/sources", source);
+const reviews = files("data/reviews", reviewRecord);
 const asset = (id: string) => {
   const path = "assets/" + id + ".wav";
-  return existsSync(path) && lstatSync(path).isFile() ? readFileSync(path) : undefined;
+  if (!existsSync(path) || !lstatSync(path).isFile()) return undefined;
+  const audio = readFileSync(path);
+  inputs[path] = sha(audio);
+  return audio;
 };
-issues.push(...validate(plans, lessons, licenses, sources, profile, !preview, asset));
+issues.push(...validate(plans, lessons, licenses, sources, profile, !preview, asset, reviews));
+for (const file of existsSync("assets") ? readdirSync("assets") : []) {
+  if (!inputs["assets/" + file])
+    issues.push(issue("RGT-01", file, "audio", "参照・権利記録がない音声"));
+}
 const [course] = load("data/curriculum/outline.json", outline);
 const [baseline] = load("reference-data/school.json", school);
 const [ngsl] = load("reference-data/lexicon.json", lexicon);
+const pins = {
+  "data/curriculum/outline.json":
+    "92ddf74e64919d79d85a659dd01be1b56417674c8accccb63b521204ae208fec",
+  "data/curriculum/units/L00-U01.json":
+    "e3a9c8198961940bc8c144de4fe47c78894057f13201869e8f2b30d253793c87",
+  "reference-data/lexicon.json": "44d8c094bf5f1b1ab9773733a241d9d646dba1336df8abaa2f791831260b71ff",
+};
+for (const [path, hash] of Object.entries(pins))
+  if (inputs[path] !== hash)
+    issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
 for (const row of [course, baseline, ngsl])
   if (row && !permitted(licenses, profile, row.rightsRef))
     issues.push(issue("RGT-01", row.id, "rightsRef", "基準の権利を確認"));
@@ -128,6 +174,11 @@ const counts = {
   columns: lessons.flatMap((l) => l.columns).length,
   audio: lessons.flatMap((l) => [...l.words, ...l.sentences]).length,
   exams: plans.length,
+  sentences: lessons.flatMap((l) => l.sentences).length,
+  activities: lessons.flatMap((l) => l.activities).length,
+  phonology: lessons.flatMap((l) => l.phonology).length,
+  sources: sources.length,
+  reviewRecords: reviews.length,
 };
 const missing = expectedUnits.filter((id) => !lessons.some((l) => l.id === id));
 issues.sort((a, b) => JSON.stringify(a).localeCompare(JSON.stringify(b), "en"));
@@ -139,6 +190,12 @@ const manifest = {
   inputs,
   counts,
   errors: errors.length,
+  rights: licenses.map((r) => ({
+    id: r.id,
+    license: r.license,
+    allowed: permitted(licenses, profile, r.id),
+    dependencies: r.dependencies,
+  })),
   excluded: [],
   substitutions: [],
 };
@@ -146,6 +203,13 @@ function output(path: string, value: unknown) {
   mkdirSync(path.slice(0, path.lastIndexOf("/")), { recursive: true });
   writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
 }
+const reviewIndex = lessons.flatMap((l) => {
+  const p = plans.find((plan) => plan.id === l.id);
+  return p
+    ? reviewTargets(l, p, sources).map((t) => ({ ...t, accepted: accepted(reviews, t) }))
+    : [];
+});
+output(reportDir + "reviews/index.json", reviewIndex);
 output(reportDir + "validation.json", { ...manifest, issues });
 output(reportDir + "coverage.json", {
   profile,
