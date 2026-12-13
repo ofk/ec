@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U07",
+  "rightsRef": "author",
+  "title": "進捗報告・理由・比較",
+  "prerequisites": [
+    "L06-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U07-goal-reading",
+      "skill": "reading",
+      "canDo": "進捗率の比較と、件数だけでは見えない遅れを初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U07-goal-listening",
+      "skill": "listening",
+      "canDo": "進捗率の比較と、件数だけでは見えない遅れを発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U07-goal-writing",
+      "skill": "writing",
+      "canDo": "進捗率の比較と、件数だけでは見えない遅れを読み手の目的に沿って英文にまとめる",
+      "criterion": "完了形を使った進捗比較を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U07-goal-speaking",
+      "skill": "speaking",
+      "canDo": "進捗率の比較と、件数だけでは見えない遅れを相手に口頭で伝え、問い返しに応じる",
+      "criterion": "完了助動詞の弱化に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U07.focus.progress",
+    "L06-U07.scene.publisher",
+    "L06-U07.scene.classical",
+    "L06-U07.scene.profession",
+    "L06-U07.scene.golf",
+    "L06-U07.scene.versus",
+    "L06-U07.scene.compensation",
+    "L06-U07.scene.weigh",
+    "L06-U07.scene.deficit",
+    "L06-U07.scene.modify",
+    "L06-U07.scene.flash",
+    "L06-U07.scene.literally"
+  ],
+  "constructionRefs": [
+    "L06-U07.update",
+    "L06-U07.usage.publisher",
+    "L06-U07.usage.golf",
+    "L06-U07.usage.weigh",
+    "L06-U07.usage.flash"
+  ],
+  "phonologyRefs": [
+    "L06-U07.sound.update"
+  ],
+  "coaching": {
+    "from": "L06-U07-diagnosis",
+    "previous": "L05-U04",
+    "activity": "L05-U04-explanation",
+    "repair": "前回の件数と今までの累計を足してしまったら、基準時を先に書き出す。別の進捗連絡を聞き、完了数と予定数を同じ単位で並べ直す。",
+    "retry": "L06-U07-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U07-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Team A has checked thirty of sixty pages. Team B has checked twenty of twenty-five. Both promised to finish half by noon. It is now noon. 進んだ割合と目標への到達を班別に説明し、どちらが先に終わるかを断言できるか答える。",
+        "instructions": "遅れと根拠を説明する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は progress と完了形を使った進捗比較。新しい設問にはこの章の用法から場面に合う語を選ぶ（publisher、classical、profession、golf、versus、compensation、weigh、deficit、modify、flash、literally）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。分母と基準時を含めて比較し、作業量と到達率を混同しない。完了・未了の対照が聞き取れれば助動詞を短縮しない発話も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U07-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「短く聞こえる完了の助動詞を追って、完了数と残る課題を確認する。」。進捗率の比較と、件数だけでは見えない遅れが分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "遅れと根拠を説明する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は progress と完了形を使った進捗比較。新しい設問にはこの章の用法から場面に合う語を選ぶ（publisher、classical、profession、golf、versus、compensation、weigh、deficit、modify、flash、literally）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。分母と基準時を含めて比較し、作業量と到達率を混同しない。完了・未了の対照が聞き取れれば助動詞を短縮しない発話も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U07-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "月曜の目標は写真八枚の確認、確認済みは五枚で残りは元画像待ち。依頼主に今の進捗と遅れの理由を伝え、三枚の再送を頼む。",
+        "instructions": "遅れと根拠を説明する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は progress と完了形を使った進捗比較。新しい設問にはこの章の用法から場面に合う語を選ぶ（publisher、classical、profession、golf、versus、compensation、weigh、deficit、modify、flash、literally）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。分母と基準時を含めて比較し、作業量と到達率を混同しない。完了・未了の対照が聞き取れれば助動詞を短縮しない発話も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U07-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "試験担当として、昨日は二項目、今日は六項目を確認し今日の目標は十項目だと比較して報告する。「もう終わったのですか」に残件を明示する。",
+        "instructions": "遅れと根拠を説明する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は progress と完了形を使った進捗比較。新しい設問にはこの章の用法から場面に合う語を選ぶ（publisher、classical、profession、golf、versus、compensation、weigh、deficit、modify、flash、literally）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。分母と基準時を含めて比較し、作業量と到達率を混同しない。完了・未了の対照が聞き取れれば助動詞を短縮しない発話も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U12",
+  "rightsRef": "author",
+  "title": "B2総合・面接/文書/会議",
+  "prerequisites": [
+    "L08-U11"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U12-goal-reading",
+      "skill": "reading",
+      "canDo": "会議で合意した担当・期限と持ち帰った条件、次の行動を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U12-goal-listening",
+      "skill": "listening",
+      "canDo": "会議で合意した担当・期限と持ち帰った条件、次の行動を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U12-goal-writing",
+      "skill": "writing",
+      "canDo": "会議で合意した担当・期限と持ち帰った条件、次の行動を読み手の目的に沿って英文にまとめる",
+      "criterion": "合意事項の間接話法を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U12-goal-speaking",
+      "skill": "speaking",
+      "canDo": "会議で合意した担当・期限と持ち帰った条件、次の行動を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "発話権を譲る間に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U12.focus.deliver",
+    "L08-U12.scene.alright",
+    "L08-U12.scene.lazy",
+    "L08-U12.scene.ashamed",
+    "L08-U12.scene.hunger",
+    "L08-U12.scene.thirst",
+    "L08-U12.scene.insure",
+    "L08-U12.scene.found",
+    "L08-U12.scene.blog"
+  ],
+  "constructionRefs": [
+    "L08-U12.agreementReport",
+    "L08-U12.usage.alright",
+    "L08-U12.usage.hunger",
+    "L08-U12.usage.insure"
+  ],
+  "phonologyRefs": [
+    "L08-U12.sound.meeting"
+  ],
+  "coaching": {
+    "from": "L08-U12-diagnosis",
+    "previous": "L08-U08",
+    "activity": "L08-U08-explanation",
+    "repair": "提案された期日を確定日として伝えたら、確認の問いに対する返答を拾い直す。別の議事録で決定、担当、期限、保留の四つを照合する。",
+    "retry": "L08-U12-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U12-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The minutes say that Jo agreed to deliver a working model by Thursday. Sales asked for a public demonstration on Friday. The team agreed to decide on that only after Thursday's test. 実行する約束、依頼、判断の条件を区別し、金曜の予定をどう伝えるか説明してください。",
+        "instructions": "会議後に実行計画を提出する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は deliver と合意事項の間接話法。新しい設問にはこの章の用法から場面に合う語を選ぶ（alright、lazy、ashamed、hunger、thirst、insure、found、blog）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。会議での提案を確約と取り違えず、間接話法で責任者と期日を保つ。質疑後の案が新しい制約に合い、合意を得る機会を相手に渡しているかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U12-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「二人の発言の切り替わりを聞き、担当と合意していない範囲を示してください。」。会議で合意した担当・期限と持ち帰った条件、次の行動が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "会議後に実行計画を提出する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は deliver と合意事項の間接話法。新しい設問にはこの章の用法から場面に合う語を選ぶ（alright、lazy、ashamed、hunger、thirst、insure、found、blog）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。会議での提案を確約と取り違えず、間接話法で責任者と期日を保つ。質疑後の案が新しい制約に合い、合意を得る機会を相手に渡しているかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U12-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "会議で、運営側は月曜に試験用の会場を開け、開発側は火曜に結果を報告すると合意。全社導入は保留です。間接話法で合意を記し、報告後に再協議する英語の実行計画を提出してください。",
+        "instructions": "会議後に実行計画を提出する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は deliver と合意事項の間接話法。新しい設問にはこの章の用法から場面に合う語を選ぶ（alright、lazy、ashamed、hunger、thirst、insure、found、blog）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。会議での提案を確約と取り違えず、間接話法で責任者と期日を保つ。質疑後の案が新しい制約に合い、合意を得る機会を相手に渡しているかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U12-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "開発担当として、二週間の試行で費用を抑える判断を英語で説明し、相手に発言を譲ってください。「一週間しかない」と返されたら範囲を一部に絞り、担当・期限・残る判断を確認してください。",
+        "instructions": "会議後に実行計画を提出する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は deliver と合意事項の間接話法。新しい設問にはこの章の用法から場面に合う語を選ぶ（alright、lazy、ashamed、hunger、thirst、insure、found、blog）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。会議での提案を確約と取り違えず、間接話法で責任者と期日を保つ。質疑後の案が新しい制約に合い、合意を得る機会を相手に渡しているかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

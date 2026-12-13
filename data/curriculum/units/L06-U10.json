@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U10",
+  "rightsRef": "author",
+  "title": "短い意見と根拠・作文",
+  "prerequisites": [
+    "L06-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U10-goal-reading",
+      "skill": "reading",
+      "canDo": "小さな観察で支えられる提案と、適用する範囲を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U10-goal-listening",
+      "skill": "listening",
+      "canDo": "小さな観察で支えられる提案と、適用する範囲を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U10-goal-writing",
+      "skill": "writing",
+      "canDo": "小さな観察で支えられる提案と、適用する範囲を読み手の目的に沿って英文にまとめる",
+      "criterion": "理由を導く節と限定を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U10-goal-speaking",
+      "skill": "speaking",
+      "canDo": "小さな観察で支えられる提案と、適用する範囲を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "理由節の核強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U10.focus.support",
+    "L06-U10.scene.poet",
+    "L06-U10.scene.scholar",
+    "L06-U10.scene.ceremony",
+    "L06-U10.scene.fortune",
+    "L06-U10.scene.stake",
+    "L06-U10.scene.dramatically",
+    "L06-U10.scene.pile",
+    "L06-U10.scene.pig",
+    "L06-U10.scene.mixture",
+    "L06-U10.scene.automatically",
+    "L06-U10.scene.psychological"
+  ],
+  "constructionRefs": [
+    "L06-U10.stance",
+    "L06-U10.usage.poet",
+    "L06-U10.usage.fortune",
+    "L06-U10.usage.pile",
+    "L06-U10.usage.automatically"
+  ],
+  "phonologyRefs": [
+    "L06-U10.sound.reason"
+  ],
+  "coaching": {
+    "from": "L06-U10-diagnosis",
+    "previous": "L05-U09",
+    "activity": "L05-U09-explanation",
+    "repair": "事実と提案が逆になったら原因と結果の接続を復習する。別の依頼で観察を先に一文、そこから提案できる変更だけを次に一文で伝える。",
+    "retry": "L06-U10-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U10-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Three visitors missed the small sign by the stairs. All three were new to the building. I support a larger sign at that entrance. 根拠と提案を分け、建物中のすべての表示を替える理由まで示したか判断する。",
+        "instructions": "判断を具体例で支える。別の資料を用意し、本文のどこが根拠になるかも問う。重点は support と理由を導く節と限定。新しい設問にはこの章の用法から場面に合う語を選ぶ（poet、scholar、ceremony、fortune、stake、dramatically、pile、pig、mixture、automatically、psychological）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。提案の賛否で採点せず、例から結論へのつながりと限定を重視する。理由節の中心語が聞き取れ、質問後に範囲を言い換えられるかもみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U10-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「理由を述べる箇所の強調から、提案の対象と目的を分ける。」。小さな観察で支えられる提案と、適用する範囲が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "判断を具体例で支える。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は support と理由を導く節と限定。新しい設問にはこの章の用法から場面に合う語を選ぶ（poet、scholar、ceremony、fortune、stake、dramatically、pile、pig、mixture、automatically、psychological）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。提案の賛否で採点せず、例から結論へのつながりと限定を重視する。理由節の中心語が聞き取れ、質問後に範囲を言い換えられるかもみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U10-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "問い合わせ十二件中八件が返送先についてだった。注文画面に返送先を追記する案への意見を、具体的な数と調べていない点を含めて三文で書く。",
+        "instructions": "判断を具体例で支える。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は support と理由を導く節と限定。新しい設問にはこの章の用法から場面に合う語を選ぶ（poet、scholar、ceremony、fortune、stake、dramatically、pile、pig、mixture、automatically、psychological）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。提案の賛否で採点せず、例から結論へのつながりと限定を重視する。理由節の中心語が聞き取れ、質問後に範囲を言い換えられるかもみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U10-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "担当者として、新人二人が同じ入力欄で迷った例を根拠に説明を足す案を話す。「全画面を変えるのですか」と問われたら範囲を明確にする。",
+        "instructions": "判断を具体例で支える。応答を受けて追質問し、やり取りの中で意味を確認する。重点は support と理由を導く節と限定。新しい設問にはこの章の用法から場面に合う語を選ぶ（poet、scholar、ceremony、fortune、stake、dramatically、pile、pig、mixture、automatically、psychological）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。提案の賛否で採点せず、例から結論へのつながりと限定を重視する。理由節の中心語が聞き取れ、質問後に範囲を言い換えられるかもみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U11",
+  "rightsRef": "author",
+  "title": "模擬業務・技術プレゼン",
+  "prerequisites": [
+    "L08-U10"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U11-goal-reading",
+      "skill": "reading",
+      "canDo": "実演の予告、提示された証拠への参照と最後の行動提案を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U11-goal-listening",
+      "skill": "listening",
+      "canDo": "実演の予告、提示された証拠への参照と最後の行動提案を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U11-goal-writing",
+      "skill": "writing",
+      "canDo": "実演の予告、提示された証拠への参照と最後の行動提案を読み手の目的に沿って英文にまとめる",
+      "criterion": "談話の予告と参照を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U11-goal-speaking",
+      "skill": "speaking",
+      "canDo": "実演の予告、提示された証拠への参照と最後の行動提案を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "導入の音域と終結の下降に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U11.focus.present",
+    "L08-U11.scene.cheek",
+    "L08-U11.scene.grin",
+    "L08-U11.scene.holder",
+    "L08-U11.scene.solar",
+    "L08-U11.scene.fortunate"
+  ],
+  "constructionRefs": [
+    "L08-U11.present",
+    "L08-U11.usage.cheek",
+    "L08-U11.usage.holder"
+  ],
+  "phonologyRefs": [
+    "L08-U11.sound.presentation"
+  ],
+  "coaching": {
+    "from": "L08-U11-diagnosis",
+    "previous": "L06-U05",
+    "activity": "L06-U05-explanation",
+    "repair": "参照先を見失ったら、話題の変わり目で止めて指示語を元の名詞句に戻す。別のデモで予告と結論を一組にする。",
+    "retry": "L08-U11-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U11",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U11-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "First I'll present the original booking screen. Then I'll show the revised one. Notice the date in the second image. That's where our test users stopped making mistakes.　実演の順、最後の説明が指す箇所、主張が及ぶ利用者の範囲を答えてください。",
+        "instructions": "デモの要点を印象づける。別の資料を用意し、本文のどこが根拠になるかも問う。重点は present と談話の予告と参照。新しい設問にはこの章の用法から場面に合う語を選ぶ（cheek、grin、holder、solar、fortunate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。予告と実演が対応し、参照語を具体的な操作に戻せるか見る。結びで次の行動を示し、一例の成功を全利用者に広げない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U11-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「導入で示した問いと、実演が終わった後の依頼を聞き分けてください。」。実演の予告、提示された証拠への参照と最後の行動提案が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "デモの要点を印象づける。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は present と談話の予告と参照。新しい設問にはこの章の用法から場面に合う語を選ぶ（cheek、grin、holder、solar、fortunate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。予告と実演が対応し、参照語を具体的な操作に戻せるか見る。結びで次の行動を示し、一例の成功を全利用者に広げない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U11-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "共有カレンダーで、変更前と変更後の予定を順に見せます。時刻のずれを示す箇所を参照し、参加者に確認を一つ依頼する発表原稿を書いてください。",
+        "instructions": "デモの要点を印象づける。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は present と談話の予告と参照。新しい設問にはこの章の用法から場面に合う語を選ぶ（cheek、grin、holder、solar、fortunate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。予告と実演が対応し、参照語を具体的な操作に戻せるか見る。結びで次の行動を示し、一例の成功を全利用者に広げない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U11-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "発表者として、手入力三回を一回に減らした例を予告してから口頭で実演し、どの部分が変わったかに戻って締めてください。全員の時間短縮を示すのかと聞かれたら根拠の限界を答えてください。",
+        "instructions": "デモの要点を印象づける。応答を受けて追質問し、やり取りの中で意味を確認する。重点は present と談話の予告と参照。新しい設問にはこの章の用法から場面に合う語を選ぶ（cheek、grin、holder、solar、fortunate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。予告と実演が対応し、参照語を具体的な操作に戻せるか見る。結びで次の行動を示し、一例の成功を全利用者に広げない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

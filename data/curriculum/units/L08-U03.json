@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U03",
+  "rightsRef": "author",
+  "title": "要件の確認・曖昧さの解消",
+  "prerequisites": [
+    "L08-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U03-goal-reading",
+      "skill": "reading",
+      "canDo": "前提を置いた見積もりと、まだ選ばれていない要件を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U03-goal-listening",
+      "skill": "listening",
+      "canDo": "前提を置いた見積もりと、まだ選ばれていない要件を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U03-goal-writing",
+      "skill": "writing",
+      "canDo": "前提を置いた見積もりと、まだ選ばれていない要件を読み手の目的に沿って英文にまとめる",
+      "criterion": "前提を明示する条件表現を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U03-goal-speaking",
+      "skill": "speaking",
+      "canDo": "前提を置いた見積もりと、まだ選ばれていない要件を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "選択疑問の非最終音調に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U03.focus.assume",
+    "L08-U03.scene.flexible",
+    "L08-U03.scene.precise",
+    "L08-U03.scene.abstract",
+    "L08-U03.scene.distant",
+    "L08-U03.scene.stranger",
+    "L08-U03.scene.shade",
+    "L08-U03.scene.grain",
+    "L08-U03.scene.situate"
+  ],
+  "constructionRefs": [
+    "L08-U03.constraint",
+    "L08-U03.usage.flexible",
+    "L08-U03.usage.distant",
+    "L08-U03.usage.shade"
+  ],
+  "phonologyRefs": [
+    "L08-U03.sound.clarify"
+  ],
+  "coaching": {
+    "from": "L08-U03-diagnosis",
+    "previous": "L06-U09",
+    "activity": "L06-U09-explanation",
+    "repair": "確認せず一方の意味で進めてしまったら、相手の語を言い換えて復唱を求める。次の要件では二通りの解釈を並べ、返答後に前提を更新する。",
+    "retry": "L08-U03-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U03-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Assuming each branch uses one account, we can deliver by July. Two branches have asked for separate accounts for each employee. No decision has been made. 納期の根拠と成立しない可能性、決めるべき事項を列挙してください。",
+        "instructions": "未確定の要求を確認する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は assume と前提を明示する条件表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（flexible、precise、abstract、distant、stranger、shade、grain、situate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。前提・希望・決定を区別し、回答によって条件を更新する。選択肢が音声で分かれているかを確認し、特定の上昇幅だけを正解としない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U03-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「選択肢の区切りを聞き取り、どの回答なら見積もりが変わるか説明してください。」。前提を置いた見積もりと、まだ選ばれていない要件が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "未確定の要求を確認する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は assume と前提を明示する条件表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（flexible、precise、abstract、distant、stranger、shade、grain、situate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。前提・希望・決定を区別し、回答によって条件を更新する。選択肢が音声で分かれているかを確認し、特定の上昇幅だけを正解としない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U03-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "動画の保管期間を一か月として費用を見積もりました。顧客から「長めに残して」と連絡があり、三か月なら費用は倍です。前提、選択肢、回答希望日を含む英語の確認メールを書いてください。",
+        "instructions": "未確定の要求を確認する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は assume と前提を明示する条件表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（flexible、precise、abstract、distant、stranger、shade、grain、situate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。前提・希望・決定を区別し、回答によって条件を更新する。選択肢が音声で分かれているかを確認し、特定の上昇幅だけを正解としない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U03-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "要件担当として「すぐに知らせて」という希望が注文時か出荷時か、二択で英語で確認してください。「両方」と言われたら通知が二通になることを伝え、同じ宛先でよいか合意を取ってください。",
+        "instructions": "未確定の要求を確認する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は assume と前提を明示する条件表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（flexible、precise、abstract、distant、stranger、shade、grain、situate）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。前提・希望・決定を区別し、回答によって条件を更新する。選択肢が音声で分かれているかを確認し、特定の上昇幅だけを正解としない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U06",
+  "rightsRef": "author",
+  "title": "Issue・再現手順・依頼",
+  "prerequisites": [
+    "L06-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U06-goal-reading",
+      "skill": "reading",
+      "canDo": "同じ条件で試した手順、期待した値と観測値を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U06-goal-listening",
+      "skill": "listening",
+      "canDo": "同じ条件で試した手順、期待した値と観測値を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U06-goal-writing",
+      "skill": "writing",
+      "canDo": "同じ条件で試した手順、期待した値と観測値を読み手の目的に沿って英文にまとめる",
+      "criterion": "期待と実際の対照節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U06-goal-speaking",
+      "skill": "speaking",
+      "canDo": "同じ条件で試した手順、期待した値と観測値を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "期待値と実測値を置く焦点に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U06.focus.expect",
+    "L06-U06.scene.embarrass",
+    "L06-U06.scene.embrace",
+    "L06-U06.scene.praise",
+    "L06-U06.scene.gallery",
+    "L06-U06.scene.format",
+    "L06-U06.scene.literary",
+    "L06-U06.scene.genetic",
+    "L06-U06.scene.govern",
+    "L06-U06.scene.aggressive",
+    "L06-U06.scene.chest",
+    "L06-U06.scene.pump"
+  ],
+  "constructionRefs": [
+    "L06-U06.reproduce",
+    "L06-U06.usage.embarrass",
+    "L06-U06.usage.gallery",
+    "L06-U06.usage.genetic",
+    "L06-U06.usage.chest"
+  ],
+  "phonologyRefs": [
+    "L06-U06.sound.contrastive"
+  ],
+  "coaching": {
+    "from": "L06-U06-diagnosis",
+    "previous": "L05-U09",
+    "activity": "L05-U09-explanation",
+    "repair": "期待と観測を混ぜてしまったら、操作の成否と直後の結果を分ける。次に別の記録を読み、試す前に予想した値と試した後に読んだ値を別々に報告する。",
+    "retry": "L06-U06-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U06-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Choose two seats and press Next. I expected two tickets, but the screen showed four. I tried again with one seat and saw two tickets. 二回の入力と表示を対応させ、一回目の期待値も答えてください。",
+        "instructions": "再現手順を共有する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は expect と期待と実際の対照節。新しい設問にはこの章の用法から場面に合う語を選ぶ（embarrass、embrace、praise、gallery、format、literary、genetic、govern、aggressive、chest、pump）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。再現に必要な条件を落とさず期待と実測を正しい対象に結び付ける。単位を保った換言は可。追加で試していない操作を結果として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U06-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「予定の値と実際の値、二度目も同じだった点を聞いてください。」。同じ条件で試した手順、期待した値と観測値が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "再現手順を共有する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は expect と期待と実際の対照節。新しい設問にはこの章の用法から場面に合う語を選ぶ（embarrass、embrace、praise、gallery、format、literary、genetic、govern、aggressive、chest、pump）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。再現に必要な条件を落とさず期待と実測を正しい対象に結び付ける。単位を保った換言は可。追加で試していない操作を結果として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U06-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "注文画面で一個三ドルの商品を三個選び、合計を開くと六ドルでした。別の人が同じ操作を試せるよう、手順と予想額、表示額を英語で書いてください。",
+        "instructions": "再現手順を共有する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は expect と期待と実際の対照節。新しい設問にはこの章の用法から場面に合う語を選ぶ（embarrass、embrace、praise、gallery、format、literary、genetic、govern、aggressive、chest、pump）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。再現に必要な条件を落とさず期待と実測を正しい対象に結び付ける。単位を保った換言は可。追加で試していない操作を結果として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U06-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "共有予定表の利用者として、火曜日の会議を水曜日に移したのに両日に表示された現象を英語で報告してください。画面を開き直しても同じか聞かれたら、その操作はまだ試していないと答えてください。",
+        "instructions": "再現手順を共有する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は expect と期待と実際の対照節。新しい設問にはこの章の用法から場面に合う語を選ぶ（embarrass、embrace、praise、gallery、format、literary、genetic、govern、aggressive、chest、pump）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。再現に必要な条件を落とさず期待と実測を正しい対象に結び付ける。単位を保った換言は可。追加で試していない操作を結果として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U06",
+  "rightsRef": "author",
+  "title": "論証・反論・根拠の限定",
+  "prerequisites": [
+    "L09-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U06-goal-reading",
+      "skill": "reading",
+      "canDo": "反例を受けても維持できる主張の条件と、譲るべき範囲を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U06-goal-listening",
+      "skill": "listening",
+      "canDo": "反例を受けても維持できる主張の条件と、譲るべき範囲を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U06-goal-writing",
+      "skill": "writing",
+      "canDo": "反例を受けても維持できる主張の条件と、譲るべき範囲を読み手の目的に沿って英文にまとめる",
+      "criterion": "譲歩と反論の構成を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U06-goal-speaking",
+      "skill": "speaking",
+      "canDo": "反例を受けても維持できる主張の条件と、譲るべき範囲を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "留保表現の弱化に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U06.focus.argue",
+    "L09-U06.scene.plausible",
+    "L09-U06.scene.caveat",
+    "L09-U06.scene.refute",
+    "L09-U06.scene.assertion"
+  ],
+  "constructionRefs": [
+    "L09-U06.rebuttal",
+    "L09-U06.usage.plausible",
+    "L09-U06.usage.refute"
+  ],
+  "phonologyRefs": [
+    "L09-U06.sound.rebuttal"
+  ],
+  "coaching": {
+    "from": "L09-U06-diagnosis",
+    "previous": "L07-U12",
+    "activity": "L07-U12-explanation",
+    "repair": "相手の反例で主張全体を撤回したら、主張の対象・根拠・反例の属する範囲を図にする。新しい議論で認める点を先に述べ、維持する提案を条件付きで言い直す。",
+    "retry": "L09-U06-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U06-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I would argue that the check prevents duplicate entries when orders are placed online. Admittedly, three duplicates appeared last week. All three came from paper forms entered by hand. Whether the check works offline is an open question. 反例はどの主張に有効ですか。断定できない範囲と、なお証明されていない点を区別してください。",
+        "instructions": "主張を弱めず条件を限定する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は argue と譲歩と反論の構成。新しい設問にはこの章の用法から場面に合う語を選ぶ（plausible、caveat、refute、assertion）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。限定を加えても根拠と結論の関係が成立するかを見る。例外を除けば効果が証明されたとする飛躍や、仮定の反例を実測値とする誤りを区別する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U06-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「留保を含む発言から、認めた批判、維持した結論、追加で必要な証拠を聞き取ってください。」。反例を受けても維持できる主張の条件と、譲るべき範囲が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "主張を弱めず条件を限定する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は argue と譲歩と反論の構成。新しい設問にはこの章の用法から場面に合う語を選ぶ（plausible、caveat、refute、assertion）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。限定を加えても根拠と結論の関係が成立するかを見る。例外を除けば効果が証明されたとする飛躍や、仮定の反例を実測値とする誤りを区別する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U06-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「遠隔勤務で全員の通勤費が減った」という報告に、定期券を更新し続けたため支出が変わらない人の例が届きました。実費の記録がある十二人のうち九人は支出減です。反例を認め、何が支出に当たるかを確認し、維持できる主張を英語で論じてください。",
+        "instructions": "主張を弱めず条件を限定する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は argue と譲歩と反論の構成。新しい設問にはこの章の用法から場面に合う語を選ぶ（plausible、caveat、refute、assertion）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。限定を加えても根拠と結論の関係が成立するかを見る。例外を除けば効果が証明されたとする飛躍や、仮定の反例を実測値とする誤りを区別する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U06-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "委員として、返却が遅れる資料だけに通知を送る案を英語で擁護してください。「通知を嫌う利用者もいる」との反対を受け、本人の選択と対象の限定で案を修正してください。さらに「効果の証拠は」と問われたら測る指標を提案してください。",
+        "instructions": "主張を弱めず条件を限定する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は argue と譲歩と反論の構成。新しい設問にはこの章の用法から場面に合う語を選ぶ（plausible、caveat、refute、assertion）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。限定を加えても根拠と結論の関係が成立するかを見る。例外を除けば効果が証明されたとする飛躍や、仮定の反例を実測値とする誤りを区別する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

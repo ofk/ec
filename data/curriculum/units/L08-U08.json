@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U08",
+  "rightsRef": "author",
+  "title": "会議・質疑・確認・合意形成",
+  "prerequisites": [
+    "L08-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U08-goal-reading",
+      "skill": "reading",
+      "canDo": "会議で合意した実施範囲、担当者、返事を待つ提案の区別を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U08-goal-listening",
+      "skill": "listening",
+      "canDo": "会議で合意した実施範囲、担当者、返事を待つ提案の区別を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U08-goal-writing",
+      "skill": "writing",
+      "canDo": "会議で合意した実施範囲、担当者、返事を待つ提案の区別を読み手の目的に沿って英文にまとめる",
+      "criterion": "決定を確認する付加疑問を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U08-goal-speaking",
+      "skill": "speaking",
+      "canDo": "会議で合意した実施範囲、担当者、返事を待つ提案の区別を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "付加疑問の上昇と下降に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U08.focus.decide",
+    "L08-U08.scene.fool",
+    "L08-U08.scene.weird",
+    "L08-U08.scene.gaze",
+    "L08-U08.scene.alongside",
+    "L08-U08.scene.unite",
+    "L08-U08.scene.gently",
+    "L08-U08.scene.compute",
+    "L08-U08.scene.wipe",
+    "L08-U08.scene.fade"
+  ],
+  "constructionRefs": [
+    "L08-U08.agreement",
+    "L08-U08.usage.fool",
+    "L08-U08.usage.alongside",
+    "L08-U08.usage.compute"
+  ],
+  "phonologyRefs": [
+    "L08-U08.sound.agreement"
+  ],
+  "coaching": {
+    "from": "L08-U08-diagnosis",
+    "previous": "L06-U09",
+    "activity": "L06-U09-explanation",
+    "repair": "訂正された後も最初の案を記録したら、相手の返事を自分の言葉で返して確認する。別の会議で未確定の項目を分けて残す。",
+    "retry": "L08-U08-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U08-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We decided to print the short guide. Nia will check the figures, won't she? The longer version still needs approval.　決定、担当者の確認、保留をそれぞれ区別してください。",
+        "instructions": "議事と担当を確認する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は decide と決定を確認する付加疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（fool、weird、gaze、alongside、unite、gently、compute、wipe、fade）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。付加疑問の主語・助動詞と返答による修正を確認する。尋ねただけの担当を決定扱いにせず、音調から合意を断定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U08-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「質問への答えで担当がどう変わり、何が未決か聞いてください。」。会議で合意した実施範囲、担当者、返事を待つ提案の区別が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "議事と担当を確認する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は decide と決定を確認する付加疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（fool、weird、gaze、alongside、unite、gently、compute、wipe、fade）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。付加疑問の主語・助動詞と返答による修正を確認する。尋ねただけの担当を決定扱いにせず、音調から合意を断定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U08-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "機能を来月試すことだけが決まりました。利用者の募集はジョーの担当という理解を付加疑問で確認し、開始日は未定と記す議事メモを書いてください。",
+        "instructions": "議事と担当を確認する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は decide と決定を確認する付加疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（fool、weird、gaze、alongside、unite、gently、compute、wipe、fade）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。付加疑問の主語・助動詞と返答による修正を確認する。尋ねただけの担当を決定扱いにせず、音調から合意を断定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U08-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "司会として資料を火曜に配る決定を復唱し、編集者が最終確認を担当するか尋ねてください。本人が水曜まで不在と答えたら、代役か配布日の変更を提案して合意を取り直してください。",
+        "instructions": "議事と担当を確認する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は decide と決定を確認する付加疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（fool、weird、gaze、alongside、unite、gently、compute、wipe、fade）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。付加疑問の主語・助動詞と返答による修正を確認する。尋ねただけの担当を決定扱いにせず、音調から合意を断定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

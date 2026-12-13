@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U07",
+  "rightsRef": "author",
+  "title": "接辞・語族・未知語推測",
+  "prerequisites": [
+    "L05-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U07-goal-reading",
+      "skill": "reading",
+      "canDo": "未知の表示語の否定部分と、物・状態・可能性を示す語尾を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U07-goal-listening",
+      "skill": "listening",
+      "canDo": "未知の表示語の否定部分と、物・状態・可能性を示す語尾を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U07-goal-writing",
+      "skill": "writing",
+      "canDo": "未知の表示語の否定部分と、物・状態・可能性を示す語尾を読み手の目的に沿って英文にまとめる",
+      "criterion": "否定接辞と品詞変換を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U07-goal-speaking",
+      "skill": "speaking",
+      "canDo": "未知の表示語の否定部分と、物・状態・可能性を示す語尾を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "語形成に伴う強勢移動に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U07.focus.possible",
+    "L05-U07.scene.apologize",
+    "L05-U07.scene.lend",
+    "L05-U07.scene.grab",
+    "L05-U07.scene.approval",
+    "L05-U07.scene.entitle",
+    "L05-U07.scene.involvement",
+    "L05-U07.scene.exposure",
+    "L05-U07.scene.conventional",
+    "L05-U07.scene.digital",
+    "L05-U07.scene.formation",
+    "L05-U07.scene.deposit",
+    "L05-U07.scene.pleasant",
+    "L05-U07.scene.overseas",
+    "L05-U07.scene.advocate",
+    "L05-U07.scene.establishment"
+  ],
+  "constructionRefs": [
+    "L05-U07.derivation",
+    "L05-U07.usage.apologize",
+    "L05-U07.usage.approval",
+    "L05-U07.usage.exposure",
+    "L05-U07.usage.formation",
+    "L05-U07.usage.pleasant",
+    "L05-U07.usage.advocate"
+  ],
+  "phonologyRefs": [
+    "L05-U07.sound.affix"
+  ],
+  "coaching": {
+    "from": "L05-U07-diagnosis",
+    "previous": "L03-U03",
+    "activity": "L03-U03-explanation",
+    "repair": "語頭だけで意味を決めたら、接頭辞を外した語の意味と語尾が示す品詞を別に考える。別の表示文で、何がどんな状態かを言い直す。",
+    "retry": "L05-U07-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U07-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The name on the card is unreadable. Please send a clearer photo. read を手掛かりに未知語が何を説明するかを述べ、本人の名前が誤りだと断定できるか答える。",
+        "instructions": "未知語の候補を吟味する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は possible と否定接辞と品詞変換。新しい設問にはこの章の用法から場面に合う語を選ぶ（apologize、lend、grab、approval、entitle、involvement、exposure、conventional、digital、formation、deposit、pleasant、overseas、advocate、establishment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。語の形だけで原因を決めず、表示中の対象と文脈を根拠にする。語形が延びた際の強勢、否定の有無と品詞が伝わるかを別々に見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U07-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「可能性を報告したのか不可能と判断したのか、長い語の強く聞こえる部分も拾う。」。未知の表示語の否定部分と、物・状態・可能性を示す語尾が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "未知語の候補を吟味する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は possible と否定接辞と品詞変換。新しい設問にはこの章の用法から場面に合う語を選ぶ（apologize、lend、grab、approval、entitle、involvement、exposure、conventional、digital、formation、deposit、pleasant、overseas、advocate、establishment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。語の形だけで原因を決めず、表示中の対象と文脈を根拠にする。語形が延びた際の強勢、否定の有無と品詞が伝わるかを別々に見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U07-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "注文画面に「この品は今は手に入らない」と表示された。available から否定の語を作って状況を一文で伝え、次の入荷を尋ねる一文を加える。",
+        "instructions": "未知語の候補を吟味する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は possible と否定接辞と品詞変換。新しい設問にはこの章の用法から場面に合う語を選ぶ（apologize、lend、grab、approval、entitle、involvement、exposure、conventional、digital、formation、deposit、pleasant、overseas、advocate、establishment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。語の形だけで原因を決めず、表示中の対象と文脈を根拠にする。語形が延びた際の強勢、否定の有無と品詞が伝わるかを別々に見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U07-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "申込係として、当日の変更は不可能だと説明する。「別の日に登録する可能性は」と問われたら、possible と同じ語族の名詞を使って確認を申し出る。",
+        "instructions": "未知語の候補を吟味する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は possible と否定接辞と品詞変換。新しい設問にはこの章の用法から場面に合う語を選ぶ（apologize、lend、grab、approval、entitle、involvement、exposure、conventional、digital、formation、deposit、pleasant、overseas、advocate、establishment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。語の形だけで原因を決めず、表示中の対象と文脈を根拠にする。語形が延びた際の強勢、否定の有無と品詞が伝わるかを別々に見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

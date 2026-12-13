@@ -104,6 +104,9 @@ export const plan = z.strictObject({
   senseRefs: refs,
   constructionRefs: refs,
   phonologyRefs: refs,
+  coaching: z
+    .strictObject({ from: id, previous: unitId, activity: id, repair: text, retry: id })
+    .optional(),
   exam,
 });
 export const audio = z.strictObject({

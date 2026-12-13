@@ -15,9 +15,10 @@ import {
   school,
   sequence,
   schoolVocabulary,
+  upperVocabulary,
   essentialVocabulary,
 } from "../schemas/catalog.ts";
-import { checkContexts, checkEssentials } from "./contexts.ts";
+import { checkContexts, checkEssentials, checkUpper } from "./contexts.ts";
 import { inputProfile } from "./vocabulary-planning.ts";
 import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
 import { spiral, spiralReview } from "../schemas/spiral.ts";
@@ -78,6 +79,7 @@ const recognized = new Set([
   "reference-data/school.json",
   "reference-data/sequence.json",
   "reference-data/school-vocabulary.json",
+  "reference-data/upper-vocabulary.json",
   "reference-data/essential-vocabulary.json",
   "reference-data/raw/NGSL_1.2_stats.csv",
 ]);
@@ -164,6 +166,10 @@ const [baseline] = load("reference-data/school.json", school);
 const [ngsl] = load("reference-data/lexicon.json", lexicon);
 const [matrix] = load("reference-data/sequence.json", sequence);
 const [scenePlan] = load("reference-data/school-vocabulary.json", schoolVocabulary);
+const [upperPlan] = load("reference-data/upper-vocabulary.json", upperVocabulary);
+const upper =
+  upperPlan && checkUpper(upperPlan.units, plans, lessons, !preview, required.slice(60));
+if (upper) issues.push(...upper.issues);
 const [basicPlan] = load("reference-data/essential-vocabulary.json", essentialVocabulary);
 const essentials = basicPlan && checkEssentials(basicPlan.units, plans, lessons, !preview);
 if (essentials) issues.push(...essentials.issues);
@@ -171,6 +177,8 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "reference-data/upper-vocabulary.json":
+    "2a726e0dd59c205d12816d5a72885bcb0aaa8ffe6de940f0f1c3b0e4bbd58641",
   "data/sources/footChildren.json":
     "3191e686f6ddaeb576c1114969db61dd6a4b43b91d96e5d1518e4159ffc71290",
   "data/sources/footCognate.json":
@@ -310,6 +318,9 @@ for (const [path, hash] of Object.entries(pins))
 // The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
 for (const [start, end, hash] of [
   [0, 36, "eac2eac2356c0f1108b66360d8b61bb952a20f45142ec564f9094237162e6181"],
+  [60, 84, "ec19e96a67a1beab7e69c2c12fdc8f1fbbfebd42ffd5450612dfa0a573a9562f"],
+  [84, 108, "5f17d53a1fe08db065f62b293c96bbdeb33062fef57926b9942df69dcbe57760"],
+  [108, 120, "8c1ef258ae0a0e2939022ce0c10330f7eac4bcf3ea8399d704b9e8780fe1398c"],
   [36, 60, "e4375a5e687ea8f17579e1ca895335aed34125aa660e7eb54af22373913d51e4"],
 ] as const) {
   const ids = expectedUnits.slice(start, end);
@@ -319,7 +330,7 @@ for (const [start, end, hash] of [
       issue("CUR-02", ids[0], "batch", "章仕様・目標・評価の固定範囲に変更 " + ids.at(-1)),
     );
 }
-for (const row of [course, baseline, ngsl, matrix, scenePlan, basicPlan])
+for (const row of [course, baseline, ngsl, matrix, scenePlan, upperPlan, basicPlan])
   if (row && !permitted(licenses, profile, row.rightsRef))
     issues.push(issue("RGT-01", row.id, "rightsRef", "基準の権利を確認"));
 if (course) issues.push(...checkOutline(course, sources, plans));
@@ -337,6 +348,19 @@ if (ngsl)
       throw Error("NGSL 出典");
     lexemes = vocabulary(raw, ngsl, lessons);
     const { assignments } = lexemes;
+    if (
+      upperPlan &&
+      (upperPlan.sourceRef !== ngsl.sourceRef ||
+        upperPlan.attribution !== lexemes.attribution ||
+        upperPlan.units
+          .slice(0, 48)
+          .some((row) =>
+            row.frames
+              .flat()
+              .some((w) => !assignments.some((a) => a.lemma === w && a.unitRef === row.unitRef)),
+          ))
+    )
+      issues.push(issue("CUR-02", upperPlan.id, "units", "上位の語彙とNGSL期限が不一致"));
     if (
       basicPlan?.units.some((row) =>
         row.lemmas.some((w) => assignments.some((a) => a.lemma.toLowerCase() === w.toLowerCase())),
@@ -486,6 +510,7 @@ output(reportDir + "coverage.json", {
   deadlines: lexemes?.byUnit.filter((row) => required.includes(row.unitRef)),
   inputProfile: inputProfile(lessons, finals),
   contexts: contexts?.progress,
+  upper: upper?.progress,
   essentials: essentials?.progress,
   ...detail,
 });

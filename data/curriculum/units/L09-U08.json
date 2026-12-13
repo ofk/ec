@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U08",
+  "rightsRef": "author",
+  "title": "交渉・利害調整・複雑な会議",
+  "prerequisites": [
+    "L09-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U08-goal-reading",
+      "skill": "reading",
+      "canDo": "三者の利害、譲れない条件と暫定合意が成立する範囲を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U08-goal-listening",
+      "skill": "listening",
+      "canDo": "三者の利害、譲れない条件と暫定合意が成立する範囲を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U08-goal-writing",
+      "skill": "writing",
+      "canDo": "三者の利害、譲れない条件と暫定合意が成立する範囲を読み手の目的に沿って英文にまとめる",
+      "criterion": "留保付きの合意を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U08-goal-speaking",
+      "skill": "speaking",
+      "canDo": "三者の利害、譲れない条件と暫定合意が成立する範囲を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "割り込みと発話継続に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U08.focus.negotiate",
+    "L09-U08.scene.concession",
+    "L09-U08.scene.reciprocal",
+    "L09-U08.scene.deadlock",
+    "L09-U08.scene.mediation"
+  ],
+  "constructionRefs": [
+    "L09-U08.bargain",
+    "L09-U08.usage.concession",
+    "L09-U08.usage.deadlock"
+  ],
+  "phonologyRefs": [
+    "L09-U08.sound.negotiation"
+  ],
+  "coaching": {
+    "from": "L09-U08-diagnosis",
+    "previous": "L08-U08",
+    "activity": "L08-U08-explanation",
+    "repair": "提案に応じる発言を確約と混同したら、本人に確認して保留と担当を分ける。次の交渉で条件付きの案と承認者を言い直す。",
+    "retry": "L09-U08-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U08-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The host can extend the session if the room is free. The sponsor accepts the extra cost only up to fifty dollars. The venue has confirmed the price but not the room.　交渉で確定した事実を挙げ、合意を成立させるために必要な確認を二つ示してください。",
+        "instructions": "複数当事者の制約を整理する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は negotiate と留保付きの合意。新しい設問にはこの章の用法から場面に合う語を選ぶ（concession、reciprocal、deadlock、mediation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。条件を満たす場合の受諾と正式な確定を区別する。発話を回復して相手の制約を取り入れ、残る承認と次の判断時点を明示する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U08-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「割り込みの前後で譲れない条件がどう補われ、誰の承認が残ったか聞いてください。」。三者の利害、譲れない条件と暫定合意が成立する範囲が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "複数当事者の制約を整理する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は negotiate と留保付きの合意。新しい設問にはこの章の用法から場面に合う語を選ぶ（concession、reciprocal、deadlock、mediation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。条件を満たす場合の受諾と正式な確定を区別する。発話を回復して相手の制約を取り入れ、残る承認と次の判断時点を明示する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U08-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "顧客は今週の提供、開発側は二日の確認期間、運営側は平日午前の作業を求めています。今は水曜の朝です。実行可能な時点の仮案、未確定の前提、合意できない場合の次の協議を英語でまとめてください。",
+        "instructions": "複数当事者の制約を整理する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は negotiate と留保付きの合意。新しい設問にはこの章の用法から場面に合う語を選ぶ（concession、reciprocal、deadlock、mediation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。条件を満たす場合の受諾と正式な確定を区別する。発話を回復して相手の制約を取り入れ、残る承認と次の判断時点を明示する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U08-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "交渉役として、会場を安くしたい主催者と駅から歩ける場所を求める出展者に条件付きの案を出してください。通訳の時間が足りないとの割り込みに応じ、残る論点を引き取って話を戻してください。",
+        "instructions": "複数当事者の制約を整理する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は negotiate と留保付きの合意。新しい設問にはこの章の用法から場面に合う語を選ぶ（concession、reciprocal、deadlock、mediation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。条件を満たす場合の受諾と正式な確定を区別する。発話を回復して相手の制約を取り入れ、残る承認と次の判断時点を明示する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

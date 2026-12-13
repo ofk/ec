@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U05",
+  "rightsRef": "author",
+  "title": "段落・話題・指示語",
+  "prerequisites": [
+    "L06-U04"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U05-goal-reading",
+      "skill": "reading",
+      "canDo": "前段落の指摘を受ける語句と、新たな話題に移る位置を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U05-goal-listening",
+      "skill": "listening",
+      "canDo": "前段落の指摘を受ける語句と、新たな話題に移る位置を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U05-goal-writing",
+      "skill": "writing",
+      "canDo": "前段落の指摘を受ける語句と、新たな話題に移る位置を読み手の目的に沿って英文にまとめる",
+      "criterion": "段落間の照応表現を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U05-goal-speaking",
+      "skill": "speaking",
+      "canDo": "前段落の指摘を受ける語句と、新たな話題に移る位置を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "主題を変える休止に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U05.focus.point",
+    "L06-U05.scene.province",
+    "L06-U05.scene.march",
+    "L06-U05.scene.announcement",
+    "L06-U05.scene.evaluation",
+    "L06-U05.scene.weakness",
+    "L06-U05.scene.accomplish",
+    "L06-U05.scene.compromise",
+    "L06-U05.scene.contest",
+    "L06-U05.scene.glance",
+    "L06-U05.scene.opera"
+  ],
+  "constructionRefs": [
+    "L06-U05.topic",
+    "L06-U05.usage.province",
+    "L06-U05.usage.evaluation",
+    "L06-U05.usage.compromise",
+    "L06-U05.usage.glance"
+  ],
+  "phonologyRefs": [
+    "L06-U05.sound.topic"
+  ],
+  "coaching": {
+    "from": "L06-U05-diagnosis",
+    "previous": "L04-U10",
+    "activity": "L04-U10-explanation",
+    "repair": "最も近い名詞にすべて結び付けたら、代名詞の候補を元の語句に戻して発言のつながりを読む。別の報告で変更内容と次の論点を一つずつ示す。",
+    "retry": "L06-U05-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U05-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The class used paper maps because the screens were too small. This choice saved time. As for cost, printing was expensive.　時間を節約した選択は何ですか。別の評価の観点に移る表現を示してください。",
+        "instructions": "話題転換を追う。別の資料を用意し、本文のどこが根拠になるかも問う。重点は point と段落間の照応表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（province、march、announcement、evaluation、weakness、accomplish、compromise、contest、glance、opera）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。受ける内容が一語か提案全体かを文脈で照合する。休止の長さだけを根拠にせず、話題を導く語と変更前後の事実を確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U05-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「最初の話題で解決した点と、間を置いて始まる別の課題を聞いてください。」。前段落の指摘を受ける語句と、新たな話題に移る位置が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "話題転換を追う。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は point と段落間の照応表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（province、march、announcement、evaluation、weakness、accomplish、compromise、contest、glance、opera）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。受ける内容が一語か提案全体かを文脈で照合する。休止の長さだけを根拠にせず、話題を導く語と変更前後の事実を確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U05-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "受付の並ぶ場所を変えて混雑が減ったことを前段で伝え、後段でその変更を指してから案内表示の不足に話題を移す短い引継ぎを書いてください。",
+        "instructions": "話題転換を追う。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は point と段落間の照応表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（province、march、announcement、evaluation、weakness、accomplish、compromise、contest、glance、opera）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。受ける内容が一語か提案全体かを文脈で照合する。休止の長さだけを根拠にせず、話題を導く語と変更前後の事実を確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U05-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "開発担当として、通知を減らした利点を述べてから、読みやすさの問題を別の論点にしてください。どの変更の利点かと尋ねられたら名詞を補って言い直してください。",
+        "instructions": "話題転換を追う。応答を受けて追質問し、やり取りの中で意味を確認する。重点は point と段落間の照応表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（province、march、announcement、evaluation、weakness、accomplish、compromise、contest、glance、opera）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。受ける内容が一語か提案全体かを文脈で照合する。休止の長さだけを根拠にせず、話題を導く語と変更前後の事実を確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

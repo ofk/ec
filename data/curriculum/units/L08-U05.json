@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U05",
+  "rightsRef": "author",
+  "title": "トレードオフ・設計判断",
+  "prerequisites": [
+    "L08-U04"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U05-goal-reading",
+      "skill": "reading",
+      "canDo": "設計上の二つの量の連動、利点を認めても採用できない条件を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U05-goal-listening",
+      "skill": "listening",
+      "canDo": "設計上の二つの量の連動、利点を認めても採用できない条件を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U05-goal-writing",
+      "skill": "writing",
+      "canDo": "設計上の二つの量の連動、利点を認めても採用できない条件を読み手の目的に沿って英文にまとめる",
+      "criterion": "比例比較と譲歩を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U05-goal-speaking",
+      "skill": "speaking",
+      "canDo": "設計上の二つの量の連動、利点を認めても採用できない条件を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "比例構文の二つの山に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U05.focus.cost",
+    "L08-U05.scene.comprise",
+    "L08-U05.scene.slice",
+    "L08-U05.scene.stir",
+    "L08-U05.scene.excitement",
+    "L08-U05.scene.sigh",
+    "L08-U05.scene.pregnancy",
+    "L08-U05.scene.experimental",
+    "L08-U05.scene.institutional"
+  ],
+  "constructionRefs": [
+    "L08-U05.tradeoff",
+    "L08-U05.usage.comprise",
+    "L08-U05.usage.stir",
+    "L08-U05.usage.pregnancy"
+  ],
+  "phonologyRefs": [
+    "L08-U05.sound.tradeoff"
+  ],
+  "coaching": {
+    "from": "L08-U05-diagnosis",
+    "previous": "L07-U11",
+    "activity": "L07-U11-explanation",
+    "repair": "速さと費用を直接比べたら、同じ指標で二案を先に比較する。別の設計例で入力側と結果側の増減を一組ずつ言い直す。",
+    "retry": "L08-U05-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U05-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The more images we keep locally, the less time people spend waiting. Although the full set fits on new devices, it exceeds the storage limit on older ones.　どの二量がどう変わり、どの利用者に制約が残りますか。",
+        "instructions": "設計の得失を比較する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は cost と比例比較と譲歩。新しい設問にはこの章の用法から場面に合う語を選ぶ（comprise、slice、stir、excitement、sigh、pregnancy、experimental、institutional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。二つの変化の向きと適用範囲を確認する。比例比較から一定倍率や因果関係まで導かず、どの制約なら判断が変わるかを評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U05-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「何が増えるにつれてどの費用が下がり、何が問題として残るかを聞いてください。」。設計上の二つの量の連動、利点を認めても採用できない条件が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "設計の得失を比較する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は cost と比例比較と譲歩。新しい設問にはこの章の用法から場面に合う語を選ぶ（comprise、slice、stir、excitement、sigh、pregnancy、experimental、institutional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。二つの変化の向きと適用範囲を確認する。比例比較から一定倍率や因果関係まで導かず、どの制約なら判断が変わるかを評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U05-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "地図の更新頻度を上げると情報は新しくなりますが、通信費も上がります。費用の上限がある地域向けに、比例比較と譲歩を使って方針を提案してください。",
+        "instructions": "設計の得失を比較する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は cost と比例比較と譲歩。新しい設問にはこの章の用法から場面に合う語を選ぶ（comprise、slice、stir、excitement、sigh、pregnancy、experimental、institutional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。二つの変化の向きと適用範囲を確認する。比例比較から一定倍率や因果関係まで導かず、どの制約なら判断が変わるかを評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U05-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "設計者として、検索候補を増やすほど目的の項目を見つけやすくなる一方で一覧が長くなると説明してください。小さい画面で見切れるとの指摘を受け、案を修正してください。",
+        "instructions": "設計の得失を比較する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は cost と比例比較と譲歩。新しい設問にはこの章の用法から場面に合う語を選ぶ（comprise、slice、stir、excitement、sigh、pregnancy、experimental、institutional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。二つの変化の向きと適用範囲を確認する。比例比較から一定倍率や因果関係まで導かず、どの制約なら判断が変わるかを評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

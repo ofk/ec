@@ -1,5 +1,9 @@
 # 実装状態（2026-12-14）
 
+## 上位章の必修配当を固定（2026-12-14）
+
+[ADR-0029](decisions/0029-upper-objectives.md)。既存の120章の順序を維持し、後半の章仕様60件・技能目標240件・章試験仕様60件を追加。重点語義60、場面語義581（NGSL期限分533・L09の補充48）、語彙の用法215、重点構文60、音声項目60を本文に先立って固定。学習者に渡す指示と聴解の試験官例を分離した。`mise run gate` は70件成功、`mise run build:preview` は2,631ページ・36,068リンク（`generated/g29.log`、`generated/buildg29.log`）。学校版の本文60件が実装済み。未収録の後半60章の本文・コラム・音声・別文脈復習・別紙試験5件はこの配当だけでは達成扱いにしない。次はL05-U01の審査と生成・操作確認。
+
 ## L05〜L09 制作開始（2026-12-14）
 
 [ADR-0027](decisions/0027-upper-course-plan.md) を採用。着手時の学校版の回帰は `mise run verify:school` で全107ブラウザー試験に成功（`generated/upperBaseline.log`）。[ADR-0028](decisions/0028-course-boundaries.md) に従って `mise run verify:b1`、`mise run verify:b2` の累積範囲を84・108章に固定。総復習の出題先、参照語形の期限、対象音声、点検票を分離。既定は120章。変更後の `mise run gate` は68件成功、`mise run build:school` は2,626ページ・36,008リンク・4,521音声を確認（`generated/g28.log`、`generated/s28.log`）。この時点の実績は下記学校版の通り。後半60章と別紙5試験は未収録。次に独立した必修配当と試験仕様を固定する。

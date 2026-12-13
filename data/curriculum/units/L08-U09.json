@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U09",
+  "rightsRef": "author",
+  "title": "仕様書・設計文書・論理構成",
+  "prerequisites": [
+    "L08-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U09-goal-reading",
+      "skill": "reading",
+      "canDo": "仕様の適用条件、義務、推奨と例外を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U09-goal-listening",
+      "skill": "listening",
+      "canDo": "仕様の適用条件、義務、推奨と例外を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U09-goal-writing",
+      "skill": "writing",
+      "canDo": "仕様の適用条件、義務、推奨と例外を読み手の目的に沿って英文にまとめる",
+      "criterion": "義務と推奨の助動詞を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U09-goal-speaking",
+      "skill": "speaking",
+      "canDo": "仕様の適用条件、義務、推奨と例外を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "must と推奨の対照に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U09.focus.specification",
+    "L08-U09.scene.hypothesis",
+    "L08-U09.scene.theoretical",
+    "L08-U09.scene.darkness",
+    "L08-U09.scene.curtain",
+    "L08-U09.scene.royal",
+    "L08-U09.scene.mayor",
+    "L08-U09.scene.tournament"
+  ],
+  "constructionRefs": [
+    "L08-U09.norm",
+    "L08-U09.usage.hypothesis",
+    "L08-U09.usage.darkness",
+    "L08-U09.usage.royal"
+  ],
+  "phonologyRefs": [
+    "L08-U09.sound.norm"
+  ],
+  "coaching": {
+    "from": "L08-U09-diagnosis",
+    "previous": "L03-U10",
+    "activity": "L03-U10-explanation",
+    "repair": "推奨をしないと違反になると考えたら、許可・義務・助言を分け直す。別の仕様で欠けると受け付けない項目だけを列挙し、例外を確かめる。",
+    "retry": "L08-U09-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U09-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "In this specification, must marks a requirement and should a recommendation. Each receipt must show the total. It should show the tax separately unless no tax is due. 合計と税額の扱いを分け、例外がどちらに及ぶか示してください。",
+        "instructions": "仕様の規範性を整理する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は specification と義務と推奨の助動詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（hypothesis、theoretical、darkness、curtain、royal、mayor、tournament）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。指定した文書内の用語定義を基準とし、例外を義務全体に広げない。強勢の大きさだけで義務を作らず、別表現でも強さと範囲を保てば認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U09-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「強く読まれる必須事項と、条件の付いた推奨事項を区別してください。」。仕様の適用条件、義務、推奨と例外が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "仕様の規範性を整理する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は specification と義務と推奨の助動詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（hypothesis、theoretical、darkness、curtain、royal、mayor、tournament）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。指定した文書内の用語定義を基準とし、例外を義務全体に広げない。強勢の大きさだけで義務を作らず、別表現でも強さと範囲を保てば認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U09-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "申込用紙には返信先が必須、電話番号の記入は推奨、海外からの申込では電話番号の推奨を外します。義務と推奨の意味を冒頭で定義し、適用範囲を示す英語の仕様を書いてください。",
+        "instructions": "仕様の規範性を整理する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は specification と義務と推奨の助動詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（hypothesis、theoretical、darkness、curtain、royal、mayor、tournament）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。指定した文書内の用語定義を基準とし、例外を義務全体に広げない。強勢の大きさだけで義務を作らず、別表現でも強さと範囲を保てば認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U09-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "仕様担当として、保存時にファイル名が必須で、日付を含めるのは推奨だと英語で説明してください。「日付がなければ拒否しますか」と聞かれたら、拒否条件を改めて示してください。",
+        "instructions": "仕様の規範性を整理する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は specification と義務と推奨の助動詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（hypothesis、theoretical、darkness、curtain、royal、mayor、tournament）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。指定した文書内の用語定義を基準とし、例外を義務全体に広げない。強勢の大きさだけで義務を作らず、別表現でも強さと範囲を保てば認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

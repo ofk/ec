@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U09",
+  "rightsRef": "author",
+  "title": "多様な英語変種・自然な速度の聴解",
+  "prerequisites": [
+    "L09-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U09-goal-reading",
+      "skill": "reading",
+      "canDo": "異なる英語変種の二話者が言い直した数量・場所と要件を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U09-goal-listening",
+      "skill": "listening",
+      "canDo": "異なる英語変種の二話者が言い直した数量・場所と要件を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U09-goal-writing",
+      "skill": "writing",
+      "canDo": "異なる英語変種の二話者が言い直した数量・場所と要件を読み手の目的に沿って英文にまとめる",
+      "criterion": "口語の省略と修復を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U09-goal-speaking",
+      "skill": "speaking",
+      "canDo": "異なる英語変種の二話者が言い直した数量・場所と要件を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "母音の地域差と語末の rに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U09.focus.accent",
+    "L09-U09.scene.clarification",
+    "L09-U09.scene.confirm",
+    "L09-U09.scene.regional",
+    "L09-U09.scene.variation"
+  ],
+  "constructionRefs": [
+    "L09-U09.variety",
+    "L09-U09.usage.clarification",
+    "L09-U09.usage.regional"
+  ],
+  "phonologyRefs": [
+    "L09-U09.sound.variety"
+  ],
+  "coaching": {
+    "from": "L09-U09-diagnosis",
+    "previous": "L06-U02",
+    "activity": "L06-U02-explanation",
+    "repair": "似た数詞を一度の聞こえで決めたら、十台と十の倍数に分けて復唱し、相手の訂正を待つ。別の二話者の連絡で総数と内訳も検算する。",
+    "retry": "L09-U09-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U09-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "“Need four carts at the north entrance?” “Four in all. Two there, two by the lift.” “Before opening?” “By nine, actually. We open at eight.” 省略された内容を補い、最初の仮定から修正された配置と期限を英語で記してください。",
+        "instructions": "異なる話者から要件を聴取する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は accent と口語の省略と修復。新しい設問にはこの章の用法から場面に合う語を選ぶ（clarification、confirm、regional、variation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。異なる話者・英語変種の音声が確認できない場合は該当する聴解を未評価とする。母音や語末の r の違いから出身地を推測させず、修復後に数量・行き先・依頼を正しく対応させたかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U09-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「異なる英語変種の二話者の音声のみを使い、訂正後の数量と行き先、残る依頼を整理してください。」。異なる英語変種の二話者が言い直した数量・場所と要件が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "異なる話者から要件を聴取する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は accent と口語の省略と修復。新しい設問にはこの章の用法から場面に合う語を選ぶ（clarification、confirm、regional、variation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。異なる話者・英語変種の音声が確認できない場合は該当する聴解を未評価とする。母音や語末の r の違いから出身地を推測させず、修復後に数量・行き先・依頼を正しく対応させたかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U09-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "電話メモは「港に四台」、担当者の追加連絡は「港は一台で、残る三台は公園。到着時刻は再確認中」です。訂正の経緯を簡潔に英語で伝え、まだ必要な確認を依頼してください。",
+        "instructions": "異なる話者から要件を聴取する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は accent と口語の省略と修復。新しい設問にはこの章の用法から場面に合う語を選ぶ（clarification、confirm、regional、variation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。異なる話者・英語変種の音声が確認できない場合は該当する聴解を未評価とする。母音や語末の r の違いから出身地を推測させず、修復後に数量・行き先・依頼を正しく対応させたかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U09-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "会場担当者として、話し方の異なる二人から英語で依頼を受けてください。一人目は部屋番号を十四から四十に言い直し、二人目は四時より前の準備を求めます。数字の聞き違いを指摘されたら部屋と時刻を別々に復唱し、合意を確かめてください。",
+        "instructions": "異なる話者から要件を聴取する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は accent と口語の省略と修復。新しい設問にはこの章の用法から場面に合う語を選ぶ（clarification、confirm、regional、variation）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。異なる話者・英語変種の音声が確認できない場合は該当する聴解を未評価とする。母音や語末の r の違いから出身地を推測させず、修復後に数量・行き先・依頼を正しく対応させたかを見る。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U01",
+  "rightsRef": "author",
+  "title": "読解速度と理解の両立",
+  "prerequisites": [
+    "L05-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U01-goal-reading",
+      "skill": "reading",
+      "canDo": "時間を決めて探す再現条件と、周辺情報から独立した例外を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U01-goal-listening",
+      "skill": "listening",
+      "canDo": "時間を決めて探す再現条件と、周辺情報から独立した例外を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U01-goal-writing",
+      "skill": "writing",
+      "canDo": "時間を決めて探す再現条件と、周辺情報から独立した例外を読み手の目的に沿って英文にまとめる",
+      "criterion": "段落主題と詳細の対応を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U01-goal-speaking",
+      "skill": "speaking",
+      "canDo": "時間を決めて探す再現条件と、周辺情報から独立した例外を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "速読時の内容語のまとまりに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U01.focus.scan",
+    "L06-U01.scene.dare",
+    "L06-U01.scene.ruin",
+    "L06-U01.scene.bury",
+    "L06-U01.scene.barrier",
+    "L06-U01.scene.survival",
+    "L06-U01.scene.frequent",
+    "L06-U01.scene.divorce",
+    "L06-U01.scene.counsel",
+    "L06-U01.scene.tendency",
+    "L06-U01.scene.rid",
+    "L06-U01.scene.counter",
+    "L06-U01.scene.possess"
+  ],
+  "constructionRefs": [
+    "L06-U01.scan",
+    "L06-U01.usage.dare",
+    "L06-U01.usage.barrier",
+    "L06-U01.usage.divorce",
+    "L06-U01.usage.rid"
+  ],
+  "phonologyRefs": [
+    "L06-U01.sound.pace"
+  ],
+  "coaching": {
+    "from": "L06-U01-diagnosis",
+    "previous": "L05-U10",
+    "activity": "L05-U10-explanation",
+    "repair": "日付など目立つ語だけを拾ったら、各段落に短い題を付ける。新しい報告で、指定された条件が載る段落を先に選び、その一か所から答える。",
+    "retry": "L06-U01-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U01-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "A visitor reported a delay on Tuesday. The help desk checked three rooms. In the west room, the screen went dark whenever a second user joined. The other two screens stayed on, even with five users. 短時間で再現に必要な場所と人数変化を抜き出し、報告日を再現条件に含めるべきか述べる。",
+        "instructions": "制限時間内に必要事項を抽出する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は scan と段落主題と詳細の対応。新しい設問にはこの章の用法から場面に合う語を選ぶ（dare、ruin、bury、barrier、survival、frequent、divorce、counsel、tendency、rid、counter、possess）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。最初の読み時間は計測できた場合のみ記録し、速さだけを加点しない。対象・発生条件・例外の正確さと、内容語をまとめて伝えられるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U01-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「場所と例外をひとかたまりで聞き取る。」。時間を決めて探す再現条件と、周辺情報から独立した例外が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "制限時間内に必要事項を抽出する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は scan と段落主題と詳細の対応。新しい設問にはこの章の用法から場面に合う語を選ぶ（dare、ruin、bury、barrier、survival、frequent、divorce、counsel、tendency、rid、counter、possess）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。最初の読み時間は計測できた場合のみ記録し、速さだけを加点しない。対象・発生条件・例外の正確さと、内容語をまとめて伝えられるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U01-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "午後に三台を試し、写真十枚を同時に選ぶと一台だけ固まった。短い見出しと二文で、確認条件と追試すべき点を引き継ぐ。",
+        "instructions": "制限時間内に必要事項を抽出する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は scan と段落主題と詳細の対応。新しい設問にはこの章の用法から場面に合う語を選ぶ（dare、ruin、bury、barrier、survival、frequent、divorce、counsel、tendency、rid、counter、possess）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。最初の読み時間は計測できた場合のみ記録し、速さだけを加点しない。対象・発生条件・例外の正確さと、内容語をまとめて伝えられるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U01-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "受付役として、休日は東口だけ閉まり西口は開くことを急いでいる人に知らせる。「土曜も両方閉まりますか」に土曜が休日か確認しながら応じる。",
+        "instructions": "制限時間内に必要事項を抽出する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は scan と段落主題と詳細の対応。新しい設問にはこの章の用法から場面に合う語を選ぶ（dare、ruin、bury、barrier、survival、frequent、divorce、counsel、tendency、rid、counter、possess）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。最初の読み時間は計測できた場合のみ記録し、速さだけを加点しない。対象・発生条件・例外の正確さと、内容語をまとめて伝えられるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

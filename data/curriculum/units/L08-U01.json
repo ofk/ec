@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U01",
+  "rightsRef": "author",
+  "title": "職務経歴・専門領域の説明",
+  "prerequisites": [
+    "L07-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U01-goal-reading",
+      "skill": "reading",
+      "canDo": "技術面接で区別する在籍期間、主導した期間、現在の責任を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U01-goal-listening",
+      "skill": "listening",
+      "canDo": "技術面接で区別する在籍期間、主導した期間、現在の責任を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U01-goal-writing",
+      "skill": "writing",
+      "canDo": "技術面接で区別する在籍期間、主導した期間、現在の責任を読み手の目的に沿って英文にまとめる",
+      "criterion": "経験と期間の完了表現を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U01-goal-speaking",
+      "skill": "speaking",
+      "canDo": "技術面接で区別する在籍期間、主導した期間、現在の責任を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "経歴に含む年号の区切りに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U01.focus.lead",
+    "L08-U01.scene.reckon",
+    "L08-U01.scene.transportation",
+    "L08-U01.scene.harbor",
+    "L08-U01.scene.silly",
+    "L08-U01.scene.comedy",
+    "L08-U01.scene.sheep",
+    "L08-U01.scene.chase",
+    "L08-U01.scene.horrible",
+    "L08-U01.scene.universe",
+    "L08-U01.scene.storage"
+  ],
+  "constructionRefs": [
+    "L08-U01.career",
+    "L08-U01.usage.reckon",
+    "L08-U01.usage.silly",
+    "L08-U01.usage.chase",
+    "L08-U01.usage.universe"
+  ],
+  "phonologyRefs": [
+    "L08-U01.sound.career"
+  ],
+  "coaching": {
+    "from": "L08-U01-diagnosis",
+    "previous": "L06-U07",
+    "activity": "L06-U07-explanation",
+    "repair": "担当期間を累積の経験と混同したら、進捗比較の基準時を取り直す。別の経歴について、現在も続くことと終了したことを動詞の形を変えて話す。",
+    "retry": "L08-U01-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U01-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I joined in 2018 and led the mobile team from 2020 to 2022. Since then I have advised the team, although I no longer manage it. 責任の変化を示し、現在も同じ指揮権があると言えるか根拠とともに述べる。",
+        "instructions": "担当範囲を正確に説明する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は lead と経験と期間の完了表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（reckon、transportation、harbor、silly、comedy、sheep、chase、horrible、universe、storage）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。開始済みで続く仕事と終えた役割を分離し、チームの実績を個人の決定権に広げない。年を聞き返して確認する応答も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U01-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「年の区切りと面接官が確かめたい責任の範囲を取る。」。技術面接で区別する在籍期間、主導した期間、現在の責任が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "担当範囲を正確に説明する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は lead と経験と期間の完了表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（reckon、transportation、harbor、silly、comedy、sheep、chase、horrible、universe、storage）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。開始済みで続く仕事と終えた役割を分離し、チームの実績を個人の決定権に広げない。年を聞き返して確認する応答も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U01-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "架空の応募者として、2017年から翻訳チームに在籍し、2021年だけ二人の育成を主導、現在は用語集を担当している経歴を三文で書く。",
+        "instructions": "担当範囲を正確に説明する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は lead と経験と期間の完了表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（reckon、transportation、harbor、silly、comedy、sheep、chase、horrible、universe、storage）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。開始済みで続く仕事と終えた役割を分離し、チームの実績を個人の決定権に広げない。年を聞き返して確認する応答も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U01-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "応募者として、昨年一度だけ会計システムの試験を率い、今も保守には関わることを話す。「運用全体の責任者でしたか」に業務の境界を示して答える。",
+        "instructions": "担当範囲を正確に説明する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は lead と経験と期間の完了表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（reckon、transportation、harbor、silly、comedy、sheep、chase、horrible、universe、storage）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。開始済みで続く仕事と終えた役割を分離し、チームの実績を個人の決定権に広げない。年を聞き返して確認する応答も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

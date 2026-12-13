@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U09",
+  "rightsRef": "author",
+  "title": "長めの技術記事・批判的読解",
+  "prerequisites": [
+    "L07-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U09-goal-reading",
+      "skill": "reading",
+      "canDo": "技術記事で対象を絞る語の作用範囲と、試験されなかった例外を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U09-goal-listening",
+      "skill": "listening",
+      "canDo": "技術記事で対象を絞る語の作用範囲と、試験されなかった例外を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U09-goal-writing",
+      "skill": "writing",
+      "canDo": "技術記事で対象を絞る語の作用範囲と、試験されなかった例外を読み手の目的に沿って英文にまとめる",
+      "criterion": "限定詞と量化範囲を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U09-goal-speaking",
+      "skill": "speaking",
+      "canDo": "技術記事で対象を絞る語の作用範囲と、試験されなかった例外を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "only の焦点位置に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U09.focus.limit",
+    "L07-U09.scene.catalog",
+    "L07-U09.scene.guideline",
+    "L07-U09.scene.continuous",
+    "L07-U09.scene.golden",
+    "L07-U09.scene.bite",
+    "L07-U09.scene.consume",
+    "L07-U09.scene.knife",
+    "L07-U09.scene.luxury",
+    "L07-U09.scene.biological",
+    "L07-U09.scene.wherever"
+  ],
+  "constructionRefs": [
+    "L07-U09.qualify",
+    "L07-U09.usage.catalog",
+    "L07-U09.usage.golden",
+    "L07-U09.usage.knife",
+    "L07-U09.usage.biological"
+  ],
+  "phonologyRefs": [
+    "L07-U09.sound.quantifier"
+  ],
+  "coaching": {
+    "from": "L07-U09-diagnosis",
+    "previous": "L03-U04",
+    "activity": "L03-U04-explanation",
+    "repair": "全体と一部を逆に読んだら、数量を表す語と of の後ろの集団を対応させる。別の結果表で「全件成功した組」と「成功例のある組」をそれぞれ数える。",
+    "retry": "L07-U09-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U09-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The report covers every model sold locally. Only the two largest models were tested in the rain, and neither passed. The authors limit their conclusion to wet conditions. 対象全体、雨天で試した範囲、雨天での結果を区別し、どの製品の性能が未確認か答えてください。",
+        "instructions": "技術記事の例外を抽出する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は limit と限定詞と量化範囲。新しい設問にはこの章の用法から場面に合う語を選ぶ（catalog、guideline、continuous、golden、bite、consume、knife、luxury、biological、wherever）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。only が制限する集合、every が及ぶ範囲、観測しなかった条件を区別する。未試験を失敗に数えず、音の強調と語順の両方を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U09-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「どの条件で全件が処理され、どの条件で例外があったか聞き取ってください。」。技術記事で対象を絞る語の作用範囲と、試験されなかった例外が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "技術記事の例外を抽出する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は limit と限定詞と量化範囲。新しい設問にはこの章の用法から場面に合う語を選ぶ（catalog、guideline、continuous、golden、bite、consume、knife、luxury、biological、wherever）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。only が制限する集合、every が及ぶ範囲、観測しなかった条件を区別する。未試験を失敗に数えず、音の強調と語順の両方を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U09-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "十社を調べ、自動応答を導入した四社だけで応答時間が短縮。一方で待ち時間の調査をしたのは六社です。この二つの指標を混ぜず、全社に一般化できない点を英語で書いてください。",
+        "instructions": "技術記事の例外を抽出する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は limit と限定詞と量化範囲。新しい設問にはこの章の用法から場面に合う語を選ぶ（catalog、guideline、continuous、golden、bite、consume、knife、luxury、biological、wherever）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。only が制限する集合、every が及ぶ範囲、観測しなかった条件を区別する。未試験を失敗に数えず、音の強調と語順の両方を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U09-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "調査担当として、五つの部署のうち二つだけが全員参加で、残る三つは一部参加だったと英語で伝えてください。「参加したのは二部署だけですね」と言われたら限定の範囲を明確にしてください。",
+        "instructions": "技術記事の例外を抽出する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は limit と限定詞と量化範囲。新しい設問にはこの章の用法から場面に合う語を選ぶ（catalog、guideline、continuous、golden、bite、consume、knife、luxury、biological、wherever）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。only が制限する集合、every が及ぶ範囲、観測しなかった条件を区別する。未試験を失敗に数えず、音の強調と語順の両方を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

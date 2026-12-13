@@ -121,6 +121,23 @@ export function validate(
       p.prerequisites.some((r) => !prior.has(r) || r >= p.id)
     )
       error("CUR-01", p.id, "prerequisites", "前章・導入順・循環を確認");
+    if (i >= 60 || p.coaching) {
+      const c = p.coaching,
+        l = lessons.find((row) => row.id === p.id);
+      if (
+        !c ||
+        !prior.has(c.previous) ||
+        c.previous >= p.id ||
+        c.from === c.retry ||
+        (l &&
+          (!lessons
+            .find((t) => t.id === c.previous)
+            ?.activities.some((a) => a.id === c.activity && a.stage === "explanation") ||
+            !l.activities.some((a) => a.id === c.from && a.stage === "diagnosis") ||
+            !l.activities.some((a) => a.id === c.retry && a.stage === "transfer")))
+      )
+        error("CUR-01", p.id, "coaching", "診断・前の章の解説・別の転移課題を確認");
+    }
     prior.add(p.id);
     for (const obj of p.objectives) register(obj.id);
     register(p.exam.id);

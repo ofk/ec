@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U06",
+  "rightsRef": "author",
+  "title": "強調・情報構造・受動の選択",
+  "prerequisites": [
+    "L07-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U06-goal-reading",
+      "skill": "reading",
+      "canDo": "訂正が必要な情報の焦点と、話題を保つ受動表現を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U06-goal-listening",
+      "skill": "listening",
+      "canDo": "訂正が必要な情報の焦点と、話題を保つ受動表現を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U06-goal-writing",
+      "skill": "writing",
+      "canDo": "訂正が必要な情報の焦点と、話題を保つ受動表現を読み手の目的に沿って英文にまとめる",
+      "criterion": "分裂文と受動の選択を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U06-goal-speaking",
+      "skill": "speaking",
+      "canDo": "訂正が必要な情報の焦点と、話題を保つ受動表現を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "分裂文の対比焦点に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U06.focus.focus",
+    "L07-U06.scene.hopefully",
+    "L07-U06.scene.maker",
+    "L07-U06.scene.trick",
+    "L07-U06.scene.sanction",
+    "L07-U06.scene.stimulate",
+    "L07-U06.scene.paragraph",
+    "L07-U06.scene.narrative",
+    "L07-U06.scene.tissue",
+    "L07-U06.scene.potato",
+    "L07-U06.scene.belt"
+  ],
+  "constructionRefs": [
+    "L07-U06.focus",
+    "L07-U06.usage.hopefully",
+    "L07-U06.usage.sanction",
+    "L07-U06.usage.paragraph",
+    "L07-U06.usage.tissue"
+  ],
+  "phonologyRefs": [
+    "L07-U06.sound.focus"
+  ],
+  "coaching": {
+    "from": "L07-U06-diagnosis",
+    "previous": "L04-U02",
+    "activity": "L04-U02-explanation",
+    "repair": "受動文の先頭を常に動作主と解釈したら、主語を変えて能動文と受動文を往復する。次は別の誤報に対し、事実を変えず訂正する箇所だけを焦点に置く。",
+    "retry": "L07-U06-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U06-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The report was approved on Monday. It was the budget that the board rejected, not the report. すでに話題に上ったものと、否決されたものを区別し、どの誤解を直す文か説明してください。",
+        "instructions": "情報の既知性に合わせて強調する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は focus と分裂文と受動の選択。新しい設問にはこの章の用法から場面に合う語を選ぶ（hopefully、maker、trick、sanction、stimulate、paragraph、narrative、tissue、potato、belt）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。受動文で何を話題として維持したか、分裂文で誰・何・いつのどれを訂正したかを見る。訂正前の誤った内容を事実として報告しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U06-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「何が変更され、何についての訂正が強調されたか聞き取ってください。」。訂正が必要な情報の焦点と、話題を保つ受動表現が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "情報の既知性に合わせて強調する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は focus と分裂文と受動の選択。新しい設問にはこの章の用法から場面に合う語を選ぶ（hopefully、maker、trick、sanction、stimulate、paragraph、narrative、tissue、potato、belt）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。受動文で何を話題として維持したか、分裂文で誰・何・いつのどれを訂正したかを見る。訂正前の誤った内容を事実として報告しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U06-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "試験日は未変更で、変更されたのは会場です。会場を主題にした英語の通知と、「試験日が変わった」という投稿を分裂文で訂正する英語の返信を書いてください。",
+        "instructions": "情報の既知性に合わせて強調する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は focus と分裂文と受動の選択。新しい設問にはこの章の用法から場面に合う語を選ぶ（hopefully、maker、trick、sanction、stimulate、paragraph、narrative、tissue、potato、belt）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。受動文で何を話題として維持したか、分裂文で誰・何・いつのどれを訂正したかを見る。訂正前の誤った内容を事実として報告しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U06-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "広報担当として、新しいロゴを選んだのは社員で、作ったのは地元のデザイナーだと英語で説明してください。「社員が作ったのですね」と言われたら、対比する語を際立たせて訂正してください。",
+        "instructions": "情報の既知性に合わせて強調する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は focus と分裂文と受動の選択。新しい設問にはこの章の用法から場面に合う語を選ぶ（hopefully、maker、trick、sanction、stimulate、paragraph、narrative、tissue、potato、belt）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。受動文で何を話題として維持したか、分裂文で誰・何・いつのどれを訂正したかを見る。訂正前の誤った内容を事実として報告しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

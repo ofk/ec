@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U08",
+  "rightsRef": "author",
+  "title": "抽象語彙・学術語彙",
+  "prerequisites": [
+    "L07-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U08-goal-reading",
+      "skill": "reading",
+      "canDo": "根拠が支える主張の内容と、その対象・期間の限定を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U08-goal-listening",
+      "skill": "listening",
+      "canDo": "根拠が支える主張の内容と、その対象・期間の限定を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U08-goal-writing",
+      "skill": "writing",
+      "canDo": "根拠が支える主張の内容と、その対象・期間の限定を読み手の目的に沿って英文にまとめる",
+      "criterion": "抽象名詞の補部を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U08-goal-speaking",
+      "skill": "speaking",
+      "canDo": "根拠が支える主張の内容と、その対象・期間の限定を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "名詞句内のリズムに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U08.focus.evidence",
+    "L07-U08.scene.pray",
+    "L07-U08.scene.championship",
+    "L07-U08.scene.servant",
+    "L07-U08.scene.immigrant",
+    "L07-U08.scene.bias",
+    "L07-U08.scene.differently",
+    "L07-U08.scene.excess",
+    "L07-U08.scene.liability",
+    "L07-U08.scene.implementation",
+    "L07-U08.scene.complexity",
+    "L07-U08.scene.surprisingly",
+    "L07-U08.scene.extract"
+  ],
+  "constructionRefs": [
+    "L07-U08.abstract",
+    "L07-U08.usage.pray",
+    "L07-U08.usage.immigrant",
+    "L07-U08.usage.excess",
+    "L07-U08.usage.complexity"
+  ],
+  "phonologyRefs": [
+    "L07-U08.sound.abstract"
+  ],
+  "coaching": {
+    "from": "L07-U08-diagnosis",
+    "previous": "L04-U04",
+    "activity": "L04-U04-explanation",
+    "repair": "主張の内容と真偽を混ぜたら、報告された内容を that 節ごと囲み、誰が何を確かめたかを別に記す。別の要旨で根拠の届く範囲を言い直す。",
+    "retry": "L07-U08-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U08-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The claim that longer breaks reduce errors rests on evidence from one night team. No daytime shifts were observed.　主張の内容と観察範囲を述べ、日勤への適用をどう評価するか説明してください。",
+        "instructions": "主張の適用範囲を示す。別の資料を用意し、本文のどこが根拠になるかも問う。重点は evidence と抽象名詞の補部。新しい設問にはこの章の用法から場面に合う語を選ぶ（pray、championship、servant、immigrant、bias、differently、excess、liability、implementation、complexity、surprisingly、extract）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。内容を補う節を抜き出し、示された根拠の対象と期間を保持する。未調査と反証済みを取り違えない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U08-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「根拠のある変化と、まだ測っていない効果を聞き取ってください。」。根拠が支える主張の内容と、その対象・期間の限定が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "主張の適用範囲を示す。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は evidence と抽象名詞の補部。新しい設問にはこの章の用法から場面に合う語を選ぶ（pray、championship、servant、immigrant、bias、differently、excess、liability、implementation、complexity、surprisingly、extract）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。内容を補う節を抜き出し、示された根拠の対象と期間を保持する。未調査と反証済みを取り違えない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U08-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "三校の記録でオンライン登録の時間が短くなりました。利用者全員の満足度も上がったという主張には資料がありません。抽象名詞とその内容を示す節を使って調査要旨を書いてください。",
+        "instructions": "主張の適用範囲を示す。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は evidence と抽象名詞の補部。新しい設問にはこの章の用法から場面に合う語を選ぶ（pray、championship、servant、immigrant、bias、differently、excess、liability、implementation、complexity、surprisingly、extract）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。内容を補う節を抜き出し、示された根拠の対象と期間を保持する。未調査と反証済みを取り違えない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U08-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "評価担当として、試験期間一週間の記録が「発送が速くなった」という判断をどこまで支えるか説明してください。通年でも同じかと尋ねられたら追加で要る資料を答えてください。",
+        "instructions": "主張の適用範囲を示す。応答を受けて追質問し、やり取りの中で意味を確認する。重点は evidence と抽象名詞の補部。新しい設問にはこの章の用法から場面に合う語を選ぶ（pray、championship、servant、immigrant、bias、differently、excess、liability、implementation、complexity、surprisingly、extract）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。内容を補う節を抜き出し、示された根拠の対象と期間を保持する。未調査と反証済みを取り違えない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

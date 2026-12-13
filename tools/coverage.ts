@@ -240,19 +240,22 @@ export function coverage(
     const hearing = new Set(
       plans.flatMap((p) => p.objectives.filter((o) => o.skill === "listening").map((o) => o.id)),
     );
-    const stage = (name: string) =>
-      listed.filter((id) =>
-        lessons.some((l) =>
-          l.activities.some(
-            (a) =>
-              a.stage === name &&
-              (kind === "skills" ? a.objectiveRefs : a.targets).includes(id) &&
-              (name === "explanation" ||
-                !hearing.has(id) ||
-                l.sentences.some((s) => s.id === a.sentenceRef)),
-          ),
-        ),
-      );
+    const addressed = new Map<string, Set<string>>();
+    for (const l of lessons) {
+      const recordings = new Set(l.sentences.map((s) => s.id));
+      for (const a of l.activities) {
+        const ids = addressed.get(a.stage) ?? new Set<string>();
+        for (const id of kind === "skills" ? a.objectiveRefs : a.targets)
+          if (
+            a.stage === "explanation" ||
+            !hearing.has(id) ||
+            (a.sentenceRef && recordings.has(a.sentenceRef))
+          )
+            ids.add(id);
+        addressed.set(a.stage, ids);
+      }
+    }
+    const stage = (name: string) => listed.filter((id) => addressed.get(name)?.has(id));
     return {
       listed,
       introduced,

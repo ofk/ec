@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U11",
+  "rightsRef": "author",
+  "title": "要約・質疑応答",
+  "prerequisites": [
+    "L05-U10"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U11-goal-reading",
+      "skill": "reading",
+      "canDo": "人の報告を要約するときの発言時点と、まだ尋ねる必要がある点を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U11-goal-listening",
+      "skill": "listening",
+      "canDo": "人の報告を要約するときの発言時点と、まだ尋ねる必要がある点を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U11-goal-writing",
+      "skill": "writing",
+      "canDo": "人の報告を要約するときの発言時点と、まだ尋ねる必要がある点を読み手の目的に沿って英文にまとめる",
+      "criterion": "間接話法の時制を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U11-goal-speaking",
+      "skill": "speaking",
+      "canDo": "人の報告を要約するときの発言時点と、まだ尋ねる必要がある点を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "確認と情報要求の音調に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U11.focus.mean",
+    "L05-U11.scene.eastern",
+    "L05-U11.scene.segment",
+    "L05-U11.scene.sand",
+    "L05-U11.scene.custom",
+    "L05-U11.scene.adapt",
+    "L05-U11.scene.preference",
+    "L05-U11.scene.cap",
+    "L05-U11.scene.react",
+    "L05-U11.scene.prompt",
+    "L05-U11.scene.charm",
+    "L05-U11.scene.lecture",
+    "L05-U11.scene.venture",
+    "L05-U11.scene.compound",
+    "L05-U11.scene.rescue",
+    "L05-U11.scene.mess",
+    "L05-U11.scene.comprehensive"
+  ],
+  "constructionRefs": [
+    "L05-U11.paraphrase",
+    "L05-U11.usage.eastern",
+    "L05-U11.usage.custom",
+    "L05-U11.usage.cap",
+    "L05-U11.usage.charm",
+    "L05-U11.usage.compound"
+  ],
+  "phonologyRefs": [
+    "L05-U11.sound.question"
+  ],
+  "coaching": {
+    "from": "L05-U11-diagnosis",
+    "previous": "L04-U04",
+    "activity": "L04-U04-explanation",
+    "repair": "疑問を事実として取り込んだら、確定した報告と問い合わせを別々に書く。次の連絡で誰の発言かと何が未回答かを復元する。",
+    "retry": "L05-U11-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U11",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U11-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "On Monday, Nao said the club would meet the next day. On Tuesday morning, she said the room was still closed.　会合の予定と二度目の報告を要約し、開催の有無が分かるか答えてください。",
+        "instructions": "要約を確認し補う。別の資料を用意し、本文のどこが根拠になるかも問う。重点は mean と間接話法の時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（eastern、segment、sand、custom、adapt、preference、cap、react、prompt、charm、lecture、venture、compound、rescue、mess、comprehensive）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。報告した時点、発言内容、現在の確認状況を分ける。発言が今も有効と説明できる場合は時制を保つ形も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U11-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「伝えられた意図と、問い手が新たに知りたい情報を聞き取ってください。」。人の報告を要約するときの発言時点と、まだ尋ねる必要がある点が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "要約を確認し補う。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は mean と間接話法の時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（eastern、segment、sand、custom、adapt、preference、cap、react、prompt、charm、lecture、venture、compound、rescue、mess、comprehensive）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。報告した時点、発言内容、現在の確認状況を分ける。発言が今も有効と説明できる場合は時制を保つ形も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U11-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "月曜に係が「明日、切符を郵送します」と言いました。水曜の時点で、その発言を間接話法で伝え、実際の発送日を確認する文を添えてください。",
+        "instructions": "要約を確認し補う。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は mean と間接話法の時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（eastern、segment、sand、custom、adapt、preference、cap、react、prompt、charm、lecture、venture、compound、rescue、mess、comprehensive）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。報告した時点、発言内容、現在の確認状況を分ける。発言が今も有効と説明できる場合は時制を保つ形も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U11-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "友人から昨夜「道が混んでいるので遅れます」と連絡があったことを案内係に伝えてください。到着したという意味かと聞かれたら、分かっていることを言い直し、到着時刻を尋ねてください。",
+        "instructions": "要約を確認し補う。応答を受けて追質問し、やり取りの中で意味を確認する。重点は mean と間接話法の時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（eastern、segment、sand、custom、adapt、preference、cap、react、prompt、charm、lecture、venture、compound、rescue、mess、comprehensive）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。報告した時点、発言内容、現在の確認状況を分ける。発言が今も有効と説明できる場合は時制を保つ形も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U03",
+  "rightsRef": "author",
+  "title": "長い談話の構造・複数の論点",
+  "prerequisites": [
+    "L09-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U03-goal-reading",
+      "skill": "reading",
+      "canDo": "長い討議で中断された論点、割り込んだ別件、復帰後の結論を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U03-goal-listening",
+      "skill": "listening",
+      "canDo": "長い討議で中断された論点、割り込んだ別件、復帰後の結論を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U03-goal-writing",
+      "skill": "writing",
+      "canDo": "長い討議で中断された論点、割り込んだ別件、復帰後の結論を読み手の目的に沿って英文にまとめる",
+      "criterion": "中断と復帰の談話標識を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U03-goal-speaking",
+      "skill": "speaking",
+      "canDo": "長い討議で中断された論点、割り込んだ別件、復帰後の結論を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "話題復帰のピッチ再設定に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U03.focus.thread",
+    "L09-U03.scene.digression",
+    "L09-U03.scene.resume",
+    "L09-U03.scene.tangent",
+    "L09-U03.scene.recurring"
+  ],
+  "constructionRefs": [
+    "L09-U03.thread",
+    "L09-U03.usage.digression",
+    "L09-U03.usage.tangent"
+  ],
+  "phonologyRefs": [
+    "L09-U03.sound.thread"
+  ],
+  "coaching": {
+    "from": "L09-U03-diagnosis",
+    "previous": "L06-U05",
+    "activity": "L06-U05-explanation",
+    "repair": "直前の名詞だけで話題を決めてしまったら、段落ごとに主題と指示先を書き出す。別の討議で割り込み前の問いと復帰後に答えた問いを照合する。",
+    "retry": "L09-U03-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U03-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We set out to explain why renewals fell. Before picking up that thread, a word on fees. They rose in May, but the decline began in March. Back to renewals. Our survey missed those who had already left, so their reasons remain unclear. 当初の問い、途中の検討が退けた説明、元の問いに戻った後に判明する調査上の限界を述べてください。",
+        "instructions": "複数の論点を整理する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は thread と中断と復帰の談話標識。新しい設問にはこの章の用法から場面に合う語を選ぶ（digression、resume、tangent、recurring）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。中断された論点と関連する補足を追跡し、結論を別の論点へ移さない。復帰標識に音高の変化が重なる場合も語句と内容に基づく分析を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U03-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「声の高さと標識を手掛かりに、元の論点に戻る箇所と未解決の問いを特定してください。」。長い討議で中断された論点、割り込んだ別件、復帰後の結論が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "複数の論点を整理する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は thread と中断と復帰の談話標識。新しい設問にはこの章の用法から場面に合う語を選ぶ（digression、resume、tangent、recurring）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。中断された論点と関連する補足を追跡し、結論を別の論点へ移さない。復帰標識に音高の変化が重なる場合も語句と内容に基づく分析を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U03-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "研究費の増額を見送るかが本題です。途中で今年の応募資格を確認し、資格は変わらないと判明しました。本題に戻り、応募件数が未集計なので判断を延期する流れを、読者が二論点を追える英語の議事要約にしてください。",
+        "instructions": "複数の論点を整理する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は thread と中断と復帰の談話標識。新しい設問にはこの章の用法から場面に合う語を選ぶ（digression、resume、tangent、recurring）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。中断された論点と関連する補足を追跡し、結論を別の論点へ移さない。復帰標識に音高の変化が重なる場合も語句と内容に基づく分析を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U03-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "公聴会の司会として、橋の改修時期を英語で議論中に騒音の質問を受けてください。測定は来月だと答え、元の議題に戻り、工期の確定には見積もりが要ると説明してください。再び騒音を問われたら二つの次の行動を整理してください。",
+        "instructions": "複数の論点を整理する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は thread と中断と復帰の談話標識。新しい設問にはこの章の用法から場面に合う語を選ぶ（digression、resume、tangent、recurring）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。中断された論点と関連する補足を追跡し、結論を別の論点へ移さない。復帰標識に音高の変化が重なる場合も語句と内容に基づく分析を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U03",
+  "rightsRef": "author",
+  "title": "前置詞・比喩的拡張",
+  "prerequisites": [
+    "L05-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U03-goal-reading",
+      "skill": "reading",
+      "canDo": "規則の適用範囲と、そのもとでの手順を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U03-goal-listening",
+      "skill": "listening",
+      "canDo": "規則の適用範囲と、そのもとでの手順を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U03-goal-writing",
+      "skill": "writing",
+      "canDo": "規則の適用範囲と、そのもとでの手順を読み手の目的に沿って英文にまとめる",
+      "criterion": "抽象関係の前置詞句を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U03-goal-speaking",
+      "skill": "speaking",
+      "canDo": "規則の適用範囲と、そのもとでの手順を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "前置詞の弱化に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U03.focus.under",
+    "L05-U03.scene.inner",
+    "L05-U03.scene.strip",
+    "L05-U03.scene.pink",
+    "L05-U03.scene.shadow",
+    "L05-U03.scene.dimension",
+    "L05-U03.scene.smooth",
+    "L05-U03.scene.harm",
+    "L05-U03.scene.consult",
+    "L05-U03.scene.intervention",
+    "L05-U03.scene.exam",
+    "L05-U03.scene.impress",
+    "L05-U03.scene.behave",
+    "L05-U03.scene.vice",
+    "L05-U03.scene.radical",
+    "L05-U03.scene.similarly"
+  ],
+  "constructionRefs": [
+    "L05-U03.extension",
+    "L05-U03.usage.inner",
+    "L05-U03.usage.shadow",
+    "L05-U03.usage.harm",
+    "L05-U03.usage.exam",
+    "L05-U03.usage.vice"
+  ],
+  "phonologyRefs": [
+    "L05-U03.sound.prep"
+  ],
+  "coaching": {
+    "from": "L05-U03-diagnosis",
+    "previous": "L03-U07",
+    "activity": "L03-U07-explanation",
+    "repair": "前置詞の後ろの名詞だけ聞こえて関係を見失ったら、受取人と受益者を短い句ごとに復元し、別の伝言で規則・目的・宛先を聞き分ける。",
+    "retry": "L05-U03-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U03-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Under the new travel policy, pay for the train ticket first. Send a copy of it to the office within a week. 何の取り決めに基づき、何をどの順でいつまでにしますか。",
+        "instructions": "制約下の手順を示す。別の資料を用意し、本文のどこが根拠になるかも問う。重点は under と抽象関係の前置詞句。新しい設問にはこの章の用法から場面に合う語を選ぶ（inner、strip、pink、shadow、dimension、smooth、harm、consult、intervention、exam、impress、behave、vice、radical、similarly）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。条件を示す前置詞句がどの行動に及ぶかと、行動の順を分けて採点する。前置詞が弱くても条件が通じればよい。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U03-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「料金に含まれる作業と、依頼が必要な作業を聞き分けてください。」。規則の適用範囲と、そのもとでの手順が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "制約下の手順を示す。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は under と抽象関係の前置詞句。新しい設問にはこの章の用法から場面に合う語を選ぶ（inner、strip、pink、shadow、dimension、smooth、harm、consult、intervention、exam、impress、behave、vice、radical、similarly）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。条件を示す前置詞句がどの行動に及ぶかと、行動の順を分けて採点する。前置詞が弱くても条件が通じればよい。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U03-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "市の新しい規則では、夜の練習は屋内のみ。場所の予約後に参加者へ連絡するよう、適用される規則と順序を含む英語の案内を書いてください。",
+        "instructions": "制約下の手順を示す。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は under と抽象関係の前置詞句。新しい設問にはこの章の用法から場面に合う語を選ぶ（inner、strip、pink、shadow、dimension、smooth、harm、consult、intervention、exam、impress、behave、vice、radical、similarly）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。条件を示す前置詞句がどの行動に及ぶかと、行動の順を分けて採点する。前置詞が弱くても条件が通じればよい。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U03-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "展示係として、予算の制約下で先に小さい写真を印刷し、残額を確認する手順を英語で示してください。相手が大きい写真を先に印刷したいと言ったら理由を添えて答えてください。",
+        "instructions": "制約下の手順を示す。応答を受けて追質問し、やり取りの中で意味を確認する。重点は under と抽象関係の前置詞句。新しい設問にはこの章の用法から場面に合う語を選ぶ（inner、strip、pink、shadow、dimension、smooth、harm、consult、intervention、exam、impress、behave、vice、radical、similarly）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。条件を示す前置詞句がどの行動に及ぶかと、行動の順を分けて採点する。前置詞が弱くても条件が通じればよい。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

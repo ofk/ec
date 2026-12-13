@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U01",
+  "rightsRef": "author",
+  "title": "複文の精読・処理方略",
+  "prerequisites": [
+    "L04-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U01-goal-reading",
+      "skill": "reading",
+      "canDo": "配布や持ち出しを止める条件と例外時に残る判断を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U01-goal-listening",
+      "skill": "listening",
+      "canDo": "配布や持ち出しを止める条件と例外時に残る判断を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U01-goal-writing",
+      "skill": "writing",
+      "canDo": "配布や持ち出しを止める条件と例外時に残る判断を読み手の目的に沿って英文にまとめる",
+      "criterion": "例外を伴う条件節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U01-goal-speaking",
+      "skill": "speaking",
+      "canDo": "配布や持ち出しを止める条件と例外時に残る判断を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "unless の後半強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U01.focus.unless",
+    "L05-U01.scene.stem",
+    "L05-U01.scene.pose",
+    "L05-U01.scene.adjust",
+    "L05-U01.scene.reverse",
+    "L05-U01.scene.awful",
+    "L05-U01.scene.alcohol",
+    "L05-U01.scene.agricultural",
+    "L05-U01.scene.competitor",
+    "L05-U01.scene.nowadays"
+  ],
+  "constructionRefs": [
+    "L05-U01.condition",
+    "L05-U01.usage.stem",
+    "L05-U01.usage.adjust",
+    "L05-U01.usage.awful",
+    "L05-U01.usage.agricultural"
+  ],
+  "phonologyRefs": [
+    "L05-U01.sound.unless"
+  ],
+  "coaching": {
+    "from": "L05-U01-diagnosis",
+    "previous": "L04-U08",
+    "activity": "L04-U08-explanation",
+    "repair": "条件と結果を逆にしたら、if の節だけを指して条件が成立する場合の結果を一度言う。別の注意書きで、例外に当たらないときに守る指示を復元する。",
+    "retry": "L05-U01-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U01-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Do not share the photos unless all the guests agree. 人数が一人足りない場合と全員が同意した場合で、配布について確定することを分ける。",
+        "instructions": "適用条件を切り分ける。別の資料を用意し、本文のどこが根拠になるかも問う。重点は unless と例外を伴う条件節。新しい設問にはこの章の用法から場面に合う語を選ぶ（stem、pose、adjust、reverse、awful、alcohol、agricultural、competitor、nowadays）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。条件を否定する位置、禁止の及ぶ範囲、例外から義務を導かない応答を重視。発話では unless 後半と条件を示す語の聞き取りやすさも確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U01-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「荷物を動かさない条件と、色を聞き分ける。」。配布や持ち出しを止める条件と例外時に残る判断が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "適用条件を切り分ける。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は unless と例外を伴う条件節。新しい設問にはこの章の用法から場面に合う語を選ぶ（stem、pose、adjust、reverse、awful、alcohol、agricultural、competitor、nowadays）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。条件を否定する位置、禁止の及ぶ範囲、例外から義務を導かない応答を重視。発話では unless 後半と条件を示す語の聞き取りやすさも確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U01-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "申込用紙は担当者の署名がない限り送らないよう、unless を使って同僚に書く。署名済みなら送付日を確認する一文を添える。",
+        "instructions": "適用条件を切り分ける。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は unless と例外を伴う条件節。新しい設問にはこの章の用法から場面に合う語を選ぶ（stem、pose、adjust、reverse、awful、alcohol、agricultural、competitor、nowadays）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。条件を否定する位置、禁止の及ぶ範囲、例外から義務を導かない応答を重視。発話では unless 後半と条件を示す語の聞き取りやすさも確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U01-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "展示係として、作者の許可がない限り作品に触れないよう来客に伝える。相手が「許可が出たら触らなくてはいけませんか」と聞いたら答える。",
+        "instructions": "適用条件を切り分ける。応答を受けて追質問し、やり取りの中で意味を確認する。重点は unless と例外を伴う条件節。新しい設問にはこの章の用法から場面に合う語を選ぶ（stem、pose、adjust、reverse、awful、alcohol、agricultural、competitor、nowadays）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。条件を否定する位置、禁止の及ぶ範囲、例外から義務を導かない応答を重視。発話では unless 後半と条件を示す語の聞き取りやすさも確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

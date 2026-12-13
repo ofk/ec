@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U04",
+  "rightsRef": "author",
+  "title": "高度な学術・技術語彙とコロケーション",
+  "prerequisites": [
+    "L09-U03"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U04-goal-reading",
+      "skill": "reading",
+      "canDo": "仮想論文の観測値、派生指標、一般化を支える条件を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U04-goal-listening",
+      "skill": "listening",
+      "canDo": "仮想論文の観測値、派生指標、一般化を支える条件を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U04-goal-writing",
+      "skill": "writing",
+      "canDo": "仮想論文の観測値、派生指標、一般化を支える条件を読み手の目的に沿って英文にまとめる",
+      "criterion": "専門語と共起制約を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U04-goal-speaking",
+      "skill": "speaking",
+      "canDo": "仮想論文の観測値、派生指標、一般化を支える条件を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "接尾辞と語強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U04.focus.derive",
+    "L09-U04.scene.replicate",
+    "L09-U04.scene.protocol",
+    "L09-U04.scene.sampling",
+    "L09-U04.scene.cohort"
+  ],
+  "constructionRefs": [
+    "L09-U04.academic",
+    "L09-U04.usage.replicate",
+    "L09-U04.usage.sampling"
+  ],
+  "phonologyRefs": [
+    "L09-U04.sound.academic"
+  ],
+  "coaching": {
+    "from": "L09-U04-diagnosis",
+    "previous": "L07-U01",
+    "activity": "L07-U01-explanation",
+    "repair": "方法の名詞化で誰が何から求めたかが消えたら、動作名詞を主語と動詞のある一文に戻す。新しい手法の要旨で、元資料、操作、得た量を対応させる。",
+    "retry": "L09-U04-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U04-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We derived a daily estimate from voluntary reports submitted by commuters. Days without reports were excluded. We observed shorter journeys in May and attributed the difference to a new route. 得た量と除外条件を原文に即して説明し、因果の主張に必要な追加の比較を示す。",
+        "instructions": "論文の手法を述べる。別の資料を用意し、本文のどこが根拠になるかも問う。重点は derive と専門語と共起制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（replicate、protocol、sampling、cohort）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。得られた量と情報源を適切な共起表現でつなぎ、未報告をゼロとみなさない。用語の音の区切りと接尾辞に伴う強勢、結論に残る限界を評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U04-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「語尾の違いと強勢から、測った値と計算の過程を追う。」。仮想論文の観測値、派生指標、一般化を支える条件が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "論文の手法を述べる。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は derive と専門語と共起制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（replicate、protocol、sampling、cohort）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。得られた量と情報源を適切な共起表現でつなぎ、未報告をゼロとみなさない。用語の音の区切りと接尾辞に伴う強勢、結論に残る限界を評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U04-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "架空の研究で、六教室中四教室だけが毎日出席数を報告し、研究班はその四教室の平均を算出した。derive と出所を示す句を使い、手法、対象、推定できない範囲を記す。",
+        "instructions": "論文の手法を述べる。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は derive と専門語と共起制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（replicate、protocol、sampling、cohort）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。得られた量と情報源を適切な共起表現でつなぎ、未報告をゼロとみなさない。用語の音の区切りと接尾辞に伴う強勢、結論に残る限界を評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U04-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "研究紹介者として、アンケートの自由記述を二人で分類し、不一致は協議で解決したと説明する。「分類の一致率は百パーセントですか」に、協議前後を区別し必要な値を答える。",
+        "instructions": "論文の手法を述べる。応答を受けて追質問し、やり取りの中で意味を確認する。重点は derive と専門語と共起制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（replicate、protocol、sampling、cohort）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。得られた量と情報源を適切な共起表現でつなぎ、未報告をゼロとみなさない。用語の音の区切りと接尾辞に伴う強勢、結論に残る限界を評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

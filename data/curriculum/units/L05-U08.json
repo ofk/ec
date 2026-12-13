@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U08",
+  "rightsRef": "author",
+  "title": "説明・手順文・README",
+  "prerequisites": [
+    "L05-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U08-goal-reading",
+      "skill": "reading",
+      "canDo": "導入時の操作順、禁止の対象と解除の目印を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U08-goal-listening",
+      "skill": "listening",
+      "canDo": "導入時の操作順、禁止の対象と解除の目印を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U08-goal-writing",
+      "skill": "writing",
+      "canDo": "導入時の操作順、禁止の対象と解除の目印を読み手の目的に沿って英文にまとめる",
+      "criterion": "命令と禁止の並列を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U08-goal-speaking",
+      "skill": "speaking",
+      "canDo": "導入時の操作順、禁止の対象と解除の目印を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "禁止の do not の強調に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U08.focus.install",
+    "L05-U08.scene.rough",
+    "L05-U08.scene.recovery",
+    "L05-U08.scene.infant",
+    "L05-U08.scene.seal",
+    "L05-U08.scene.tube",
+    "L05-U08.scene.wrap",
+    "L05-U08.scene.tower",
+    "L05-U08.scene.mount",
+    "L05-U08.scene.operator",
+    "L05-U08.scene.characterize",
+    "L05-U08.scene.specify",
+    "L05-U08.scene.exact",
+    "L05-U08.scene.spin",
+    "L05-U08.scene.dig",
+    "L05-U08.scene.drag"
+  ],
+  "constructionRefs": [
+    "L05-U08.manual",
+    "L05-U08.usage.rough",
+    "L05-U08.usage.seal",
+    "L05-U08.usage.tower",
+    "L05-U08.usage.characterize",
+    "L05-U08.usage.spin"
+  ],
+  "phonologyRefs": [
+    "L05-U08.sound.instruction"
+  ],
+  "coaching": {
+    "from": "L05-U08-diagnosis",
+    "previous": "L04-U11",
+    "activity": "L04-U11-explanation",
+    "repair": "待機中の禁止を次の操作と取り違えたら、三つの動作と確認時点を並べ直す。異なるアプリで、してよい操作と待つ操作を示す。",
+    "retry": "L05-U08-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U08-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Install the map first. Open it and choose your town. Do not close the app until the town name turns green.　最初の操作から、何が変わるまで何を避けるのかを順に答えてください。",
+        "instructions": "導入手順を実演する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は install と命令と禁止の並列。新しい設問にはこの章の用法から場面に合う語を選ぶ（rough、recovery、infant、seal、tube、wrap、tower、mount、operator、characterize、specify、exact、spin、dig、drag）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。禁止された操作と待機の終点を両方確認する。順序語の有無だけで正誤を決めず、実行すると指示どおりになるかで評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U08-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「導入する物と待つ合図、強く止められた行動を聞き取ってください。」。導入時の操作順、禁止の対象と解除の目印が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "導入手順を実演する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は install と命令と禁止の並列。新しい設問にはこの章の用法から場面に合う語を選ぶ（rough、recovery、infant、seal、tube、wrap、tower、mount、operator、characterize、specify、exact、spin、dig、drag）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。禁止された操作と待機の終点を両方確認する。順序語の有無だけで正誤を決めず、実行すると指示どおりになるかで評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U08-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "写真用の追加機能を導入し、見本が出るまで窓を閉じず、表示後に写真を一枚選ぶ手順を三つの短い指示にしてください。",
+        "instructions": "導入手順を実演する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は install と命令と禁止の並列。新しい設問にはこの章の用法から場面に合う語を選ぶ（rough、recovery、infant、seal、tube、wrap、tower、mount、operator、characterize、specify、exact、spin、dig、drag）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。禁止された操作と待機の終点を両方確認する。順序語の有無だけで正誤を決めず、実行すると指示どおりになるかで評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U08-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "案内役として、学習アプリを入れ、名前を登録し、完了の合図までは開始しないよう実演してください。初めて使う人が登録途中で開始できるか尋ねたら理由とともに答えてください。",
+        "instructions": "導入手順を実演する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は install と命令と禁止の並列。新しい設問にはこの章の用法から場面に合う語を選ぶ（rough、recovery、infant、seal、tube、wrap、tower、mount、operator、characterize、specify、exact、spin、dig、drag）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。禁止された操作と待機の終点を両方確認する。順序語の有無だけで正誤を決めず、実行すると指示どおりになるかで評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U10",
+  "rightsRef": "author",
+  "title": "複数話者の聴解・要約",
+  "prerequisites": [
+    "L07-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U10-goal-reading",
+      "skill": "reading",
+      "canDo": "複数の発言者による条件付きの賛成と、その後の反論の帰属を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U10-goal-listening",
+      "skill": "listening",
+      "canDo": "複数の発言者による条件付きの賛成と、その後の反論の帰属を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U10-goal-writing",
+      "skill": "writing",
+      "canDo": "複数の発言者による条件付きの賛成と、その後の反論の帰属を読み手の目的に沿って英文にまとめる",
+      "criterion": "複数話者の間接報告を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U10-goal-speaking",
+      "skill": "speaking",
+      "canDo": "複数の発言者による条件付きの賛成と、その後の反論の帰属を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "声質と話者交替の手掛かりに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U10.focus.speaker",
+    "L07-U10.scene.firstly",
+    "L07-U10.scene.anxious",
+    "L07-U10.scene.adventure",
+    "L07-U10.scene.fence",
+    "L07-U10.scene.castle",
+    "L07-U10.scene.attraction",
+    "L07-U10.scene.exhaust",
+    "L07-U10.scene.veteran",
+    "L07-U10.scene.reflection"
+  ],
+  "constructionRefs": [
+    "L07-U10.attribute",
+    "L07-U10.usage.firstly",
+    "L07-U10.usage.fence",
+    "L07-U10.usage.exhaust"
+  ],
+  "phonologyRefs": [
+    "L07-U10.sound.speaker"
+  ],
+  "coaching": {
+    "from": "L07-U10-diagnosis",
+    "previous": "L04-U10",
+    "activity": "L04-U10-explanation",
+    "repair": "報告の途中で発言者を入れ替えたら、引用部分と発言者を結び直す。新しい二人の会話で、各人の最初と最後の立場を一行ずつ報告する。",
+    "retry": "L07-U10-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U10-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Rae says the longer trial will cost too much. Sol agrees about the cost but wants a longer trial in just one town. Rae has not seen this alternative. 一致する点を一つ示し、縮小案への各人の態度を間接話法でまとめる。",
+        "instructions": "反対意見を話者別に要約する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は speaker と複数話者の間接報告。新しい設問にはこの章の用法から場面に合う語を選ぶ（firstly、anxious、adventure、fence、castle、attraction、exhaust、veteran、reflection）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。声質だけに依存せず、条件、反論、応答のつながりから話者を対応させる。費用への同意を提案全体への賛成として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U10-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「話者交替と最後の譲歩に注意し、発言者別に伝える。」。複数の発言者による条件付きの賛成と、その後の反論の帰属が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "反対意見を話者別に要約する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は speaker と複数話者の間接報告。新しい設問にはこの章の用法から場面に合う語を選ぶ（firstly、anxious、adventure、fence、castle、attraction、exhaust、veteran、reflection）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。声質だけに依存せず、条件、反論、応答のつながりから話者を対応させる。費用への同意を提案全体への賛成として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U10-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "販売班は一括配送で送料が下がると主張した。倉庫班は場所が足りないと反対したが週二回なら可能と答えた。合意の有無と根拠を分けて会議メモにする。",
+        "instructions": "反対意見を話者別に要約する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は speaker と複数話者の間接報告。新しい設問にはこの章の用法から場面に合う語を選ぶ（firstly、anxious、adventure、fence、castle、attraction、exhaust、veteran、reflection）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。声質だけに依存せず、条件、反論、応答のつながりから話者を対応させる。費用への同意を提案全体への賛成として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U10-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "進行役として、有料化を求める運営担当と無料枠を求める利用者代表の意見を伝える。「両者とも完全無料に賛成ですね」という確認に応じ、保留点を示す。",
+        "instructions": "反対意見を話者別に要約する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は speaker と複数話者の間接報告。新しい設問にはこの章の用法から場面に合う語を選ぶ（firstly、anxious、adventure、fence、castle、attraction、exhaust、veteran、reflection）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。声質だけに依存せず、条件、反論、応答のつながりから話者を対応させる。費用への同意を提案全体への賛成として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

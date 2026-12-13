@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U01",
+  "rightsRef": "author",
+  "title": "複雑な名詞句・名詞化",
+  "prerequisites": [
+    "L06-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U01-goal-reading",
+      "skill": "reading",
+      "canDo": "名詞にまとめられた測定の実施者と、その結果を公表した人を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U01-goal-listening",
+      "skill": "listening",
+      "canDo": "名詞にまとめられた測定の実施者と、その結果を公表した人を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U01-goal-writing",
+      "skill": "writing",
+      "canDo": "名詞にまとめられた測定の実施者と、その結果を公表した人を読み手の目的に沿って英文にまとめる",
+      "criterion": "動作名詞と意味上の主語を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U01-goal-speaking",
+      "skill": "speaking",
+      "canDo": "名詞にまとめられた測定の実施者と、その結果を公表した人を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "動詞と派生名詞の強勢移動に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U01.focus.analysis",
+    "L07-U01.scene.cow",
+    "L07-U01.scene.bin",
+    "L07-U01.scene.fold",
+    "L07-U01.scene.strengthen",
+    "L07-U01.scene.whilst",
+    "L07-U01.scene.constraint",
+    "L07-U01.scene.undergo",
+    "L07-U01.scene.potentially",
+    "L07-U01.scene.scope",
+    "L07-U01.scene.pretend",
+    "L07-U01.scene.pride",
+    "L07-U01.scene.diversity",
+    "L07-U01.scene.allege"
+  ],
+  "constructionRefs": [
+    "L07-U01.nominal",
+    "L07-U01.usage.cow",
+    "L07-U01.usage.strengthen",
+    "L07-U01.usage.undergo",
+    "L07-U01.usage.pretend",
+    "L07-U01.usage.diversity"
+  ],
+  "phonologyRefs": [
+    "L07-U01.sound.nominal"
+  ],
+  "coaching": {
+    "from": "L07-U01-diagnosis",
+    "previous": "L03-U01",
+    "activity": "L03-U01-explanation",
+    "repair": "長い名詞のまとまりで主体を見失ったら、中心になる名詞を丸で囲み、前後の説明を分ける。別の報告見出しで「誰が何をした」に戻す。",
+    "retry": "L07-U01-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U01-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The lab’s analysis of the delays led to the board’s rejection of the timetable. The director published the figures but offered no explanation. 二つの動作を主語と動詞のある節に戻し、公表した人が決定も下したと言えるか述べる。",
+        "instructions": "名詞化された論点を展開する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は analysis と動作名詞と意味上の主語。新しい設問にはこの章の用法から場面に合う語を選ぶ（cow、bin、fold、strengthen、whilst、constraint、undergo、potentially、scope、pretend、pride、diversity、allege）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。動作名詞の直前の人を常に対象とみなさず、動作・主体・対象を保つ。強勢の移動は分析した人と結果の区別と併せて評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U01-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「人の入れ替わりと、分析を表す動詞・名詞の強勢に注意する。」。名詞にまとめられた測定の実施者と、その結果を公表した人が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "名詞化された論点を展開する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は analysis と動作名詞と意味上の主語。新しい設問にはこの章の用法から場面に合う語を選ぶ（cow、bin、fold、strengthen、whilst、constraint、undergo、potentially、scope、pretend、pride、diversity、allege）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。動作名詞の直前の人を常に対象とみなさず、動作・主体・対象を保つ。強勢の移動は分析した人と結果の区別と併せて評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U01-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "編集委員が図の削除を求め、執筆者が代わりに短縮版を提案した。依頼と提案を動作名詞で要約し、それぞれ誰の行為かが残るよう二文で書く。",
+        "instructions": "名詞化された論点を展開する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は analysis と動作名詞と意味上の主語。新しい設問にはこの章の用法から場面に合う語を選ぶ（cow、bin、fold、strengthen、whilst、constraint、undergo、potentially、scope、pretend、pride、diversity、allege）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。動作名詞の直前の人を常に対象とみなさず、動作・主体・対象を保つ。強勢の移動は分析した人と結果の区別と併せて評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U01-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "会議の書記役として、利用者の要望を受けて開発班が検索機能を見直した経緯を伝える。「利用者が見直したのですか」と聞かれたら動詞のある文で誤解を解く。",
+        "instructions": "名詞化された論点を展開する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は analysis と動作名詞と意味上の主語。新しい設問にはこの章の用法から場面に合う語を選ぶ（cow、bin、fold、strengthen、whilst、constraint、undergo、potentially、scope、pretend、pride、diversity、allege）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。動作名詞の直前の人を常に対象とみなさず、動作・主体・対象を保つ。強勢の移動は分析した人と結果の区別と併せて評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

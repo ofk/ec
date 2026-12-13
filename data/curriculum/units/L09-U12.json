@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U12",
+  "rightsRef": "author",
+  "title": "C1志向の総合課題・継続学習設計",
+  "prerequisites": [
+    "L09-U11"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U12-goal-reading",
+      "skill": "reading",
+      "canDo": "専門提案に相反する証拠、提言を変える条件、公聴会後の検証計画を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U12-goal-listening",
+      "skill": "listening",
+      "canDo": "専門提案に相反する証拠、提言を変える条件、公聴会後の検証計画を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U12-goal-writing",
+      "skill": "writing",
+      "canDo": "専門提案に相反する証拠、提言を変える条件、公聴会後の検証計画を読み手の目的に沿って英文にまとめる",
+      "criterion": "反証を織り込む条件構文を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U12-goal-speaking",
+      "skill": "speaking",
+      "canDo": "専門提案に相反する証拠、提言を変える条件、公聴会後の検証計画を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "反論の核と補足の音域に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U12.focus.assess",
+    "L09-U12.scene.feasible",
+    "L09-U12.scene.tradeoff",
+    "L09-U12.scene.contingency",
+    "L09-U12.scene.scrutiny"
+  ],
+  "constructionRefs": [
+    "L09-U12.capstone",
+    "L09-U12.usage.feasible",
+    "L09-U12.usage.contingency"
+  ],
+  "phonologyRefs": [
+    "L09-U12.sound.defense"
+  ],
+  "coaching": {
+    "from": "L09-U12-diagnosis",
+    "previous": "L09-U06",
+    "activity": "L09-U06-explanation",
+    "repair": "譲歩した後に提言の根拠が消えたら、反例と両立する範囲を絞って主張を立て直す。別の資料を加え、どんな観測なら提言を変えるかを相手に示す。",
+    "retry": "L09-U12-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U12-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The proposal would replace staffed counters with self-service machines. A pilot report claims that average waiting time fell by half, but it excludes customers who left without being served. The access standard requires a staffed alternative whenever a machine cannot meet a user's needs. Even if the average holds, what remains untested? 二資料の前提の違いを比較し、採否を変え得る観測と提言を示してください。",
+        "instructions": "専門提案を公聴の場で擁護する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は assess と反証を織り込む条件構文。新しい設問にはこの章の用法から場面に合う語を選ぶ（feasible、tradeoff、contingency、scrutiny）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。資料が述べる事実、規範、提案者の見積もりを分け、反論と追加制約を受けた修正の一貫性を評価する。検証できる撤回条件があれば結論の方向と自己申告の自信は問わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U12-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「提案への反対と補足を聞き分け、修正を受け入れる条件と反証となる観測を説明してください。」。専門提案に相反する証拠、提言を変える条件、公聴会後の検証計画が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "専門提案を公聴の場で擁護する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は assess と反証を織り込む条件構文。新しい設問にはこの章の用法から場面に合う語を選ぶ（feasible、tradeoff、contingency、scrutiny）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。資料が述べる事実、規範、提案者の見積もりを分け、反論と追加制約を受けた修正の一貫性を評価する。検証できる撤回条件があれば結論の方向と自己申告の自信は問わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U12-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "交通委員会向けに、平日の乗車数が二割増えた試験運行と、週末は車いす利用者が乗れなかったという聞き取りを統合してください。全日拡大への反論を扱い、修正案、撤回条件、次の測定方法を英語で提言し、判断に足りない情報と調べ方を末尾に記してください。",
+        "instructions": "専門提案を公聴の場で擁護する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は assess と反証を織り込む条件構文。新しい設問にはこの章の用法から場面に合う語を選ぶ（feasible、tradeoff、contingency、scrutiny）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。資料が述べる事実、規範、提案者の見積もりを分け、反論と追加制約を受けた修正の一貫性を評価する。検証できる撤回条件があれば結論の方向と自己申告の自信は問わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U12-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "専門家として公開討論で、閲覧希望の多い資料を優先して電子化する案を英語で擁護してください。「少数言語の資料が残される」との異議で配分を再検討し、さらに予算が半減したら何を維持するか説明してください。最後に再評価の条件を合意してください。",
+        "instructions": "専門提案を公聴の場で擁護する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は assess と反証を織り込む条件構文。新しい設問にはこの章の用法から場面に合う語を選ぶ（feasible、tradeoff、contingency、scrutiny）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。資料が述べる事実、規範、提案者の見積もりを分け、反論と追加制約を受けた修正の一貫性を評価する。検証できる撤回条件があれば結論の方向と自己申告の自信は問わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

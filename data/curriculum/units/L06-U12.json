@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U12",
+  "rightsRef": "author",
+  "title": "B1総合・初見Issue/口頭報告",
+  "prerequisites": [
+    "L06-U11"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U12-goal-reading",
+      "skill": "reading",
+      "canDo": "初見の不具合の経緯と、条件を満たす場合だけの引き継ぎ依頼を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U12-goal-listening",
+      "skill": "listening",
+      "canDo": "初見の不具合の経緯と、条件を満たす場合だけの引き継ぎ依頼を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U12-goal-writing",
+      "skill": "writing",
+      "canDo": "初見の不具合の経緯と、条件を満たす場合だけの引き継ぎ依頼を読み手の目的に沿って英文にまとめる",
+      "criterion": "条件付き依頼と経緯を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U12-goal-speaking",
+      "skill": "speaking",
+      "canDo": "初見の不具合の経緯と、条件を満たす場合だけの引き継ぎ依頼を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "長い説明の息継ぎに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U12.focus.issue",
+    "L06-U12.scene.boost",
+    "L06-U12.scene.boom",
+    "L06-U12.scene.maintenance",
+    "L06-U12.scene.tail",
+    "L06-U12.scene.wooden",
+    "L06-U12.scene.pot",
+    "L06-U12.scene.possession",
+    "L06-U12.scene.curious",
+    "L06-U12.scene.tale",
+    "L06-U12.scene.abortion",
+    "L06-U12.scene.democratic",
+    "L06-U12.scene.consequently"
+  ],
+  "constructionRefs": [
+    "L06-U12.handover",
+    "L06-U12.usage.boost",
+    "L06-U12.usage.tail",
+    "L06-U12.usage.possession",
+    "L06-U12.usage.abortion"
+  ],
+  "phonologyRefs": [
+    "L06-U12.sound.handover"
+  ],
+  "coaching": {
+    "from": "L06-U12-diagnosis",
+    "previous": "L06-U06",
+    "activity": "L06-U06-explanation",
+    "repair": "再現条件を落としたら、入力と予想と観測の三つを埋め直す。別の障害報告では判明した事実、未確認事項、次の人への条件付き依頼に分けて話す。",
+    "retry": "L06-U12-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U12-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Issue report. On Monday the search returned no results for names with spaces. After Tuesday's change, two such names worked. If another name fails, send us the exact text you used. 当初の条件、確認済みの範囲と次の依頼を分けてください。",
+        "instructions": "初見の障害報告を引き継ぐ。別の資料を用意し、本文のどこが根拠になるかも問う。重点は issue と条件付き依頼と経緯。新しい設問にはこの章の用法から場面に合う語を選ぶ（boost、boom、maintenance、tail、wooden、pot、possession、curious、tale、abortion、democratic、consequently）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。一部の成功を全体の復旧と取り違えず、再試行の担当と条件を伝えられるかを見る。長い報告では条件と依頼の対応が息継ぎで崩れないか確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U12-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「障害が続いている場所と、連絡が必要になる条件を聞いてください。」。初見の不具合の経緯と、条件を満たす場合だけの引き継ぎ依頼が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "初見の障害報告を引き継ぐ。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は issue と条件付き依頼と経緯。新しい設問にはこの章の用法から場面に合う語を選ぶ（boost、boom、maintenance、tail、wooden、pot、possession、curious、tale、abortion、democratic、consequently）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。一部の成功を全体の復旧と取り違えず、再試行の担当と条件を伝えられるかを見る。長い報告では条件と依頼の対応が息継ぎで崩れないか確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U12-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "午前は携帯電話から写真を送れず、午後に一枚だけ送信成功。次の担当者には新たに三枚試し、失敗した場合だけ時刻を報告してもらいます。経緯と依頼を英語で書いてください。",
+        "instructions": "初見の障害報告を引き継ぐ。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は issue と条件付き依頼と経緯。新しい設問にはこの章の用法から場面に合う語を選ぶ（boost、boom、maintenance、tail、wooden、pot、possession、curious、tale、abortion、democratic、consequently）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。一部の成功を全体の復旧と取り違えず、再試行の担当と条件を伝えられるかを見る。長い報告では条件と依頼の対応が息継ぎで崩れないか確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U12-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "交代する係として、受付で朝から会員番号の先頭のゼロが消える事象を英語で報告し、夜にも起きた場合は表示を記録するよう頼んでください。「別の受付でも起きますか」と聞かれたら未確認と答えてください。",
+        "instructions": "初見の障害報告を引き継ぐ。応答を受けて追質問し、やり取りの中で意味を確認する。重点は issue と条件付き依頼と経緯。新しい設問にはこの章の用法から場面に合う語を選ぶ（boost、boom、maintenance、tail、wooden、pot、possession、curious、tale、abortion、democratic、consequently）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。一部の成功を全体の復旧と取り違えず、再試行の担当と条件を伝えられるかを見る。長い報告では条件と依頼の対応が息継ぎで崩れないか確かめる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

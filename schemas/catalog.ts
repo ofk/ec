@@ -93,6 +93,21 @@ export const schoolVocabulary = z.strictObject({
     .length(48),
 });
 export type SchoolVocabulary = z.infer<typeof schoolVocabulary>;
+export const upperVocabulary = z.strictObject({
+  ...base,
+  sourceRef: id,
+  attribution: text,
+  units: z
+    .array(
+      z.strictObject({
+        unitRef: unitId,
+        frames: z.array(distinct(z.string().regex(/^[a-z]+$/)).max(4)).min(1),
+        listeningSample: text,
+      }),
+    )
+    .length(60),
+});
+export type UpperVocabulary = z.infer<typeof upperVocabulary>;
 export const essentialVocabulary = z.strictObject({
   ...base,
   units: z.tuple([

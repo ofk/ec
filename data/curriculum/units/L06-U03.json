@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U03",
+  "rightsRef": "author",
+  "title": "連続音声・精聴・多聴",
+  "prerequisites": [
+    "L06-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U03-goal-reading",
+      "skill": "reading",
+      "canDo": "続けて出された指示の語境界、対象と操作順を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U03-goal-listening",
+      "skill": "listening",
+      "canDo": "続けて出された指示の語境界、対象と操作順を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U03-goal-writing",
+      "skill": "writing",
+      "canDo": "続けて出された指示の語境界、対象と操作順を読み手の目的に沿って英文にまとめる",
+      "criterion": "句動詞の項と語境界を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U03-goal-speaking",
+      "skill": "speaking",
+      "canDo": "続けて出された指示の語境界、対象と操作順を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "子音の同化と連結に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U03.focus.pick",
+    "L06-U03.scene.wealthy",
+    "L06-U03.scene.buyer",
+    "L06-U03.scene.privilege",
+    "L06-U03.scene.architecture",
+    "L06-U03.scene.illustration",
+    "L06-U03.scene.journal",
+    "L06-U03.scene.acceptable",
+    "L06-U03.scene.measurement",
+    "L06-U03.scene.random",
+    "L06-U03.scene.coal",
+    "L06-U03.scene.depress",
+    "L06-U03.scene.successfully",
+    "L06-U03.scene.burst"
+  ],
+  "constructionRefs": [
+    "L06-U03.boundary",
+    "L06-U03.usage.wealthy",
+    "L06-U03.usage.architecture",
+    "L06-U03.usage.acceptable",
+    "L06-U03.usage.coal"
+  ],
+  "phonologyRefs": [
+    "L06-U03.sound.assimilation"
+  ],
+  "coaching": {
+    "from": "L06-U03-diagnosis",
+    "previous": "L05-U02",
+    "activity": "L05-U02-explanation",
+    "repair": "短い代名詞を落としたら句動詞の目的語を名詞と代名詞で交互に置く。別の連続した指示を聞き、対象を指さして操作順を確かめる。",
+    "retry": "L06-U03-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U03-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Pick up the blue card and put it down by the window. Leave the green card on the table. 二枚のカードのうち、動かす物と動かさない物をどう見分けますか。",
+        "instructions": "続けて伝えられた操作を特定する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は pick と句動詞の項と語境界。新しい設問にはこの章の用法から場面に合う語を選ぶ（wealthy、buyer、privilege、architecture、illustration、journal、acceptable、measurement、random、coal、depress、successfully、burst）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。動詞と小辞の間の代名詞、後から示された名詞、渡す相手の対応を見る。聞き返しによる修復は認め、同化のまねを必須にしない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U03-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「続けて聞こえる指示の中で、何を手に取り、どこへ渡し、何を残すかを答えてください。」。続けて出された指示の語境界、対象と操作順が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "続けて伝えられた操作を特定する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は pick と句動詞の項と語境界。新しい設問にはこの章の用法から場面に合う語を選ぶ（wealthy、buyer、privilege、architecture、illustration、journal、acceptable、measurement、random、coal、depress、successfully、burst）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。動詞と小辞の間の代名詞、後から示された名詞、渡す相手の対応を見る。聞き返しによる修復は認め、同化のまねを必須にしない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U03-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "配達員へ、駅で箱を二つ受け取り、店に一つ置いて、もう一つを持ち帰るよう英語で書いてください。二度目に同じ箱を指すときは代名詞を使ってください。",
+        "instructions": "続けて伝えられた操作を特定する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は pick と句動詞の項と語境界。新しい設問にはこの章の用法から場面に合う語を選ぶ（wealthy、buyer、privilege、architecture、illustration、journal、acceptable、measurement、random、coal、depress、successfully、burst）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。動詞と小辞の間の代名詞、後から示された名詞、渡す相手の対応を見る。聞き返しによる修復は認め、同化のまねを必須にしない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U03-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "音楽係として、持ち上げるマイクと電源を切るマイクを色で区別して英語で指示してください。相手が逆の色を復唱したら該当する操作だけを言い直してください。",
+        "instructions": "続けて伝えられた操作を特定する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は pick と句動詞の項と語境界。新しい設問にはこの章の用法から場面に合う語を選ぶ（wealthy、buyer、privilege、architecture、illustration、journal、acceptable、measurement、random、coal、depress、successfully、burst）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。動詞と小辞の間の代名詞、後から示された名詞、渡す相手の対応を見る。聞き返しによる修復は認め、同化のまねを必須にしない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

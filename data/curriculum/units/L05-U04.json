@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U04",
+  "rightsRef": "author",
+  "title": "時制・相の談話的な使い分け",
+  "prerequisites": [
+    "L05-U03"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U04-goal-reading",
+      "skill": "reading",
+      "canDo": "作業を報告した過去の時点と現在の処理状況を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U04-goal-listening",
+      "skill": "listening",
+      "canDo": "作業を報告した過去の時点と現在の処理状況を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U04-goal-writing",
+      "skill": "writing",
+      "canDo": "作業を報告した過去の時点と現在の処理状況を読み手の目的に沿って英文にまとめる",
+      "criterion": "報告中の基準時を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U04-goal-speaking",
+      "skill": "speaking",
+      "canDo": "作業を報告した過去の時点と現在の処理状況を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "基準時を示す語の突出に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U04.focus.report",
+    "L05-U04.scene.subsequent",
+    "L05-U04.scene.infection",
+    "L05-U04.scene.dirty",
+    "L05-U04.scene.broadcast",
+    "L05-U04.scene.regularly",
+    "L05-U04.scene.statistic",
+    "L05-U04.scene.membership",
+    "L05-U04.scene.resort",
+    "L05-U04.scene.blind",
+    "L05-U04.scene.iron",
+    "L05-U04.scene.pure",
+    "L05-U04.scene.quantity",
+    "L05-U04.scene.ally",
+    "L05-U04.scene.bloody",
+    "L05-U04.scene.efficiency"
+  ],
+  "constructionRefs": [
+    "L05-U04.time",
+    "L05-U04.usage.subsequent",
+    "L05-U04.usage.broadcast",
+    "L05-U04.usage.membership",
+    "L05-U04.usage.iron",
+    "L05-U04.usage.ally"
+  ],
+  "phonologyRefs": [
+    "L05-U04.sound.before"
+  ],
+  "coaching": {
+    "from": "L05-U04-diagnosis",
+    "previous": "L03-U08",
+    "activity": "L03-U08-explanation",
+    "repair": "過去の時点と今までの変化が混ざったら、過去形と現在完了を時を示す表現と一組にする。別の連絡で「その時」「今」の二欄を埋め直す。",
+    "retry": "L05-U04-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U04-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "At nine the guide reported that the lift was out of order. It has worked since noon. 午前十時の見学者と今いる見学者に伝える内容を分け、止まっていた正確な時間が分かるか述べる。",
+        "instructions": "経緯と現状を分ける。別の資料を用意し、本文のどこが根拠になるかも問う。重点は report と報告中の基準時。新しい設問にはこの章の用法から場面に合う語を選ぶ（subsequent、infection、dirty、broadcast、regularly、statistic、membership、resort、blind、iron、pure、quantity、ally、bloody、efficiency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。過去の報告をそのまま現状にしない。同じ時点と継続期間を示せる自然な別の時制も認め、時を示す語の強調で前後が区別できるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U04-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「以前の数と今の数の基準時を聞き分ける。」。作業を報告した過去の時点と現在の処理状況が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "経緯と現状を分ける。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は report と報告中の基準時。新しい設問にはこの章の用法から場面に合う語を選ぶ（subsequent、infection、dirty、broadcast、regularly、statistic、membership、resort、blind、iron、pure、quantity、ally、bloody、efficiency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。過去の報告をそのまま現状にしない。同じ時点と継続期間を示せる自然な別の時制も認め、時を示す語の強調で前後が区別できるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U04-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "月曜には図を三点直し、火曜の今も説明文を点検中だと、印刷を待つ編集者に書く。完了報告と未完了の作業を区切る。",
+        "instructions": "経緯と現状を分ける。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は report と報告中の基準時。新しい設問にはこの章の用法から場面に合う語を選ぶ（subsequent、infection、dirty、broadcast、regularly、statistic、membership、resort、blind、iron、pure、quantity、ally、bloody、efficiency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。過去の報告をそのまま現状にしない。同じ時点と継続期間を示せる自然な別の時制も認め、時を示す語の強調で前後が区別できるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U04-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "貸出係として、昨日は本を返せず今朝返した経緯を利用者に報告する。「今はもう棚にありますか」と聞かれたら、配架は未確認と答える。",
+        "instructions": "経緯と現状を分ける。応答を受けて追質問し、やり取りの中で意味を確認する。重点は report と報告中の基準時。新しい設問にはこの章の用法から場面に合う語を選ぶ（subsequent、infection、dirty、broadcast、regularly、statistic、membership、resort、blind、iron、pure、quantity、ally、bloody、efficiency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。過去の報告をそのまま現状にしない。同じ時点と継続期間を示せる自然な別の時制も認め、時を示す語の強調で前後が区別できるかをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

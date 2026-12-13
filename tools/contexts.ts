@@ -1,5 +1,5 @@
 import type { Lesson, Plan } from "../schemas/model.ts";
-import type { SchoolVocabulary } from "../schemas/catalog.ts";
+import type { UpperVocabulary, SchoolVocabulary } from "../schemas/catalog.ts";
 import { expectedUnits, issue, type Issue } from "./validate.ts";
 
 function tokens(s: string) {
@@ -24,12 +24,52 @@ export function checkEssentials(
   return inspect(units, plans, lessons, full, ["L00-U07", "L00-U08"]);
 }
 
+export function checkUpper(
+  units: UpperVocabulary["units"],
+  plans: Plan[],
+  lessons: Lesson[],
+  full: boolean,
+  order: string[],
+) {
+  const entries = units
+    .slice(0, order.length)
+    .map(({ unitRef, frames }) => ({ unitRef, lemmas: frames.flat() }));
+  const report = inspect(entries, plans, lessons, full, order, true);
+  const index = new Map(plans.map((p) => [p.id, p]));
+  const scripts = new Set<string>();
+  for (const { unitRef, frames, listeningSample } of units.slice(0, order.length)) {
+    const p = index.get(unitRef);
+    const l = lessons.find((row) => row.id === unitRef);
+    const matches = frames.every((group) => {
+      const ref = unitRef + ".usage." + group[0];
+      return (
+        p?.constructionRefs.includes(ref) &&
+        group.every((w) => p.senseRefs.includes(unitRef + ".scene." + w)) &&
+        (!l ||
+          l.constructions.find((c) => c.id === ref)?.lexicalRefs?.join() ===
+            group.map((w) => unitRef + ".scene." + w).join())
+      );
+    });
+    if (!matches || p?.senseRefs.length !== frames.flat().length + 1)
+      report.issues.push(issue("CUR-02", unitRef, "frames", "場面の構文と語義の割当を確認"));
+    if (
+      scripts.has(listeningSample) ||
+      JSON.stringify(p ?? {}).includes(listeningSample) ||
+      l?.sentences.some((s) => s.en === listeningSample)
+    )
+      report.issues.push(issue("ASM-02", unitRef, "listening", "試験官用の原稿と指示・練習を分離"));
+    scripts.add(listeningSample);
+  }
+  return report;
+}
+
 function inspect(
   units: SchoolVocabulary["units"],
   plans: Plan[],
   lessons: Lesson[],
   full: boolean,
   order: string[],
+  plannedAhead = false,
 ) {
   const issues: Issue[] = [];
   const seen = new Set<string>();
@@ -53,7 +93,7 @@ function inspect(
     if (order[i] !== unitRef || lemmas.some((lemma) => seen.has(lemma)))
       issues.push(issue("CUR-02", unitRef, "schoolVocabulary", "順序・重複を確認"));
     for (const lemma of lemmas) seen.add(lemma);
-    if ((full || started) && missing.length)
+    if ((full || (started && (!plannedAhead || l))) && missing.length)
       issues.push(issue("VOC-01", unitRef, "contexts", "未指導の場面語彙 " + missing.join("、")));
     if (new Set(linked).size !== linked.length || linked.some((id) => !required.includes(id)))
       issues.push(issue("VOC-01", unitRef, "contexts", "場面内の語義に重複または範囲外の参照"));

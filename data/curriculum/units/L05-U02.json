@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U02",
+  "rightsRef": "author",
+  "title": "語義・コロケーション・句動詞",
+  "prerequisites": [
+    "L05-U01"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U02-goal-reading",
+      "skill": "reading",
+      "canDo": "機器の設定を変える対象と、操作後に戻す設定の区別を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U02-goal-listening",
+      "skill": "listening",
+      "canDo": "機器の設定を変える対象と、操作後に戻す設定の区別を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U02-goal-writing",
+      "skill": "writing",
+      "canDo": "機器の設定を変える対象と、操作後に戻す設定の区別を読み手の目的に沿って英文にまとめる",
+      "criterion": "句動詞と代名詞の位置を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U02-goal-speaking",
+      "skill": "speaking",
+      "canDo": "機器の設定を変える対象と、操作後に戻す設定の区別を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "不変化詞と前置詞の強勢差に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U02.focus.turn",
+    "L05-U02.scene.confident",
+    "L05-U02.scene.overcome",
+    "L05-U02.scene.knee",
+    "L05-U02.scene.planet",
+    "L05-U02.scene.giant",
+    "L05-U02.scene.curve",
+    "L05-U02.scene.god",
+    "L05-U02.scene.interpret",
+    "L05-U02.scene.portion",
+    "L05-U02.scene.substance",
+    "L05-U02.scene.depth",
+    "L05-U02.scene.extensive",
+    "L05-U02.scene.independence"
+  ],
+  "constructionRefs": [
+    "L05-U02.particle",
+    "L05-U02.usage.confident",
+    "L05-U02.usage.planet",
+    "L05-U02.usage.god",
+    "L05-U02.usage.portion",
+    "L05-U02.usage.extensive"
+  ],
+  "phonologyRefs": [
+    "L05-U02.sound.particle"
+  ],
+  "coaching": {
+    "from": "L05-U02-diagnosis",
+    "previous": "L00-U12",
+    "activity": "L00-U12.explanation",
+    "repair": "指示の対象が追えなければ二つの動作の対象に印を付け、後の対象を it に替える。別の機器で変更と復帰の順を言い直す。",
+    "retry": "L05-U02-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U02-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Turn on the hall lights before the guests arrive. Leave the stage light off until the show starts. Then turn it on.　最後に変えるのはどの照明ですか。代名詞の指す物と操作の時点を答えてください。",
+        "instructions": "設定変更を依頼する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は turn と句動詞と代名詞の位置。新しい設問にはこの章の用法から場面に合う語を選ぶ（confident、overcome、knee、planet、giant、curve、god、interpret、portion、substance、depth、extensive、independence）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。音量の増減と電源の入切を区別する。短い代名詞の位置、何を指したか、訂正した方向を照合し、強勢だけで判定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U02-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「何をどちらに調整し、次に何をするか聞き取ってください。」。機器の設定を変える対象と、操作後に戻す設定の区別が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "設定変更を依頼する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は turn と句動詞と代名詞の位置。新しい設問にはこの章の用法から場面に合う語を選ぶ（confident、overcome、knee、planet、giant、curve、god、interpret、portion、substance、depth、extensive、independence）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。音量の増減と電源の入切を区別する。短い代名詞の位置、何を指したか、訂正した方向を照合し、強勢だけで判定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U02-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "通話中は扇風機を切り、通話後はまた入れるよう同僚に依頼してください。二度目は代名詞で受けてください。",
+        "instructions": "設定変更を依頼する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は turn と句動詞と代名詞の位置。新しい設問にはこの章の用法から場面に合う語を選ぶ（confident、overcome、knee、planet、giant、curve、god、interpret、portion、substance、depth、extensive、independence）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。音量の増減と電源の入切を区別する。短い代名詞の位置、何を指したか、訂正した方向を照合し、強勢だけで判定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U02-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "あなたは音楽教室の受講者です。先生に音量を上げるよう頼んでください。先生が電源を切るのかと聞き返したら、音量を代名詞で受けて訂正してください。",
+        "instructions": "設定変更を依頼する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は turn と句動詞と代名詞の位置。新しい設問にはこの章の用法から場面に合う語を選ぶ（confident、overcome、knee、planet、giant、curve、god、interpret、portion、substance、depth、extensive、independence）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。音量の増減と電源の入切を区別する。短い代名詞の位置、何を指したか、訂正した方向を照合し、強勢だけで判定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

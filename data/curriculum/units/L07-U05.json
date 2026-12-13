@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U05",
+  "rightsRef": "author",
+  "title": "条件文・仮定・反実仮想",
+  "prerequisites": [
+    "L07-U04"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U05-goal-reading",
+      "skill": "reading",
+      "canDo": "過去と異なる選択を仮定した場合の当時の結果と現在への影響を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U05-goal-listening",
+      "skill": "listening",
+      "canDo": "過去と異なる選択を仮定した場合の当時の結果と現在への影響を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U05-goal-writing",
+      "skill": "writing",
+      "canDo": "過去と異なる選択を仮定した場合の当時の結果と現在への影響を読み手の目的に沿って英文にまとめる",
+      "criterion": "過去反実と混合条件を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U05-goal-speaking",
+      "skill": "speaking",
+      "canDo": "過去と異なる選択を仮定した場合の当時の結果と現在への影響を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "would have の縮約に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U05.focus.otherwise",
+    "L07-U05.scene.bless",
+    "L07-U05.scene.bunch",
+    "L07-U05.scene.amendment",
+    "L07-U05.scene.jury",
+    "L07-U05.scene.cooperation",
+    "L07-U05.scene.civilian",
+    "L07-U05.scene.racial",
+    "L07-U05.scene.composition",
+    "L07-U05.scene.regardless"
+  ],
+  "constructionRefs": [
+    "L07-U05.counterfactual",
+    "L07-U05.usage.bless",
+    "L07-U05.usage.amendment",
+    "L07-U05.usage.cooperation",
+    "L07-U05.usage.racial"
+  ],
+  "phonologyRefs": [
+    "L07-U05.sound.counterfactual"
+  ],
+  "coaching": {
+    "from": "L07-U05-diagnosis",
+    "previous": "L04-U08",
+    "activity": "L04-U08-explanation",
+    "repair": "過去形をすべて実際の過去と取ったら、事実の時点と仮定の内容を別の線に置く。次の事例では結果の時だけを動かして言い直す。",
+    "retry": "L07-U05-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U05-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We kept the paper records. Otherwise, we would have lost the names in May and would have no way to contact the families now.　実際の選択と、別の選択なら五月と現在に起きていたことを区別してください。",
+        "instructions": "異なる選択の結果を推論する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は otherwise と過去反実と混合条件。新しい設問にはこの章の用法から場面に合う語を選ぶ（bless、bunch、amendment、jury、cooperation、civilian、racial、composition、regardless）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。実際の報告と想定上の結果を区別する。過去の結果と現在の状態の基準時を確かめ、縮約の有無より解釈を優先する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U05-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「実際に間に合ったものと、今も続くはずだった状態を聞き分けてください。」。過去と異なる選択を仮定した場合の当時の結果と現在への影響が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "異なる選択の結果を推論する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は otherwise と過去反実と混合条件。新しい設問にはこの章の用法から場面に合う語を選ぶ（bless、bunch、amendment、jury、cooperation、civilian、racial、composition、regardless）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。実際の報告と想定上の結果を区別する。過去の結果と現在の状態の基準時を確かめ、縮約の有無より解釈を優先する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U05-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "先月、試作品を貸し出したおかげで問題が見つかり、今は修正が済んでいます。貸し出さなかった場合の先月の発見と今の状態について、仮定と推測の強さが分かる形で書いてください。",
+        "instructions": "異なる選択の結果を推論する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は otherwise と過去反実と混合条件。新しい設問にはこの章の用法から場面に合う語を選ぶ（bless、bunch、amendment、jury、cooperation、civilian、racial、composition、regardless）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。実際の報告と想定上の結果を区別する。過去の結果と現在の状態の基準時を確かめ、縮約の有無より解釈を優先する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U05-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "企画者として、先週の会場変更がなければ何人か入れなかったと説明してください。今もその会場を使うのかと問われたら、当日の事情から今後の予定を断言せずに応じてください。",
+        "instructions": "異なる選択の結果を推論する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は otherwise と過去反実と混合条件。新しい設問にはこの章の用法から場面に合う語を選ぶ（bless、bunch、amendment、jury、cooperation、civilian、racial、composition、regardless）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。実際の報告と想定上の結果を区別する。過去の結果と現在の状態の基準時を確かめ、縮約の有無より解釈を優先する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

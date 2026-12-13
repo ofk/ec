@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U07",
+  "rightsRef": "author",
+  "title": "障害報告・インシデント説明",
+  "prerequisites": [
+    "L08-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U07-goal-reading",
+      "skill": "reading",
+      "canDo": "復旧報告の基準時点と部分復旧から全体確認までの時間差を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U07-goal-listening",
+      "skill": "listening",
+      "canDo": "復旧報告の基準時点と部分復旧から全体確認までの時間差を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U07-goal-writing",
+      "skill": "writing",
+      "canDo": "復旧報告の基準時点と部分復旧から全体確認までの時間差を読み手の目的に沿って英文にまとめる",
+      "criterion": "過去完了と時系列を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U07-goal-speaking",
+      "skill": "speaking",
+      "canDo": "復旧報告の基準時点と部分復旧から全体確認までの時間差を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "時刻と小数の区別に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U07.focus.recover",
+    "L08-U07.scene.voluntary",
+    "L08-U07.scene.athlete",
+    "L08-U07.scene.structural",
+    "L08-U07.scene.pale",
+    "L08-U07.scene.organic",
+    "L08-U07.scene.stain",
+    "L08-U07.scene.tongue"
+  ],
+  "constructionRefs": [
+    "L08-U07.incidentTime",
+    "L08-U07.usage.voluntary",
+    "L08-U07.usage.pale"
+  ],
+  "phonologyRefs": [
+    "L08-U07.sound.timelineReport"
+  ],
+  "coaching": {
+    "from": "L08-U07-diagnosis",
+    "previous": "L05-U04",
+    "activity": "L05-U04-explanation",
+    "repair": "連絡が来た時点を発生時点としてしまったら、報告時と対象時を別に書く。新しい復旧連絡で、ある時刻までに起きたことを過去完了で言い直す。",
+    "retry": "L08-U07-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U07-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "By the time support called at 10:15, the payment screen had recovered. Orders placed earlier were still missing. We found the last missing order at 10:42. 復旧時刻に上限しか置けないものと時刻の確定した事実を分ける。",
+        "instructions": "復旧までの経緯を報告する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は recover と過去完了と時系列。新しい設問にはこの章の用法から場面に合う語を選ぶ（voluntary、athlete、structural、pale、organic、stain、tongue）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。基準時より前の回復と後の検証を区別し、観測時刻を根拠なく回復時刻としない。秒と時刻の言い直し、順序を示す過去完了と同等の明示表現も評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U07-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「時刻と小数を区別し、観測の順を報告する。」。復旧報告の基準時点と部分復旧から全体確認までの時間差が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "復旧までの経緯を報告する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は recover と過去完了と時系列。新しい設問にはこの章の用法から場面に合う語を選ぶ（voluntary、athlete、structural、pale、organic、stain、tongue）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。基準時より前の回復と後の検証を区別し、観測時刻を根拠なく回復時刻としない。秒と時刻の言い直し、順序を示す過去完了と同等の明示表現も評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U07-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "入口表示は八時に停止。八時十分の巡回時には既に表示が戻り、遠隔での更新は八時二十分に再開した。復旧の範囲を分け、原因未確認と添えて引き継ぐ。",
+        "instructions": "復旧までの経緯を報告する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は recover と過去完了と時系列。新しい設問にはこの章の用法から場面に合う語を選ぶ（voluntary、athlete、structural、pale、organic、stain、tongue）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。基準時より前の回復と後の検証を区別し、観測時刻を根拠なく回復時刻としない。秒と時刻の言い直し、順序を示す過去完了と同等の明示表現も評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U07-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "障害対応の説明役として、問い合わせ時点で検索は戻り、画像はその十分後に戻った経緯を話す。「問い合わせが復旧のきっかけですか」に順序を根拠として答える。",
+        "instructions": "復旧までの経緯を報告する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は recover と過去完了と時系列。新しい設問にはこの章の用法から場面に合う語を選ぶ（voluntary、athlete、structural、pale、organic、stain、tongue）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。基準時より前の回復と後の検証を区別し、観測時刻を根拠なく回復時刻としない。秒と時刻の言い直し、順序を示す過去完了と同等の明示表現も評価する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

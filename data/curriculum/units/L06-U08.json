@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U08",
+  "rightsRef": "author",
+  "title": "コードレビュー・丁寧な質問",
+  "prerequisites": [
+    "L06-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U08-goal-reading",
+      "skill": "reading",
+      "canDo": "レビューでの変更提案、理由を尋ねる質問と対応の優先度を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U08-goal-listening",
+      "skill": "listening",
+      "canDo": "レビューでの変更提案、理由を尋ねる質問と対応の優先度を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U08-goal-writing",
+      "skill": "writing",
+      "canDo": "レビューでの変更提案、理由を尋ねる質問と対応の優先度を読み手の目的に沿って英文にまとめる",
+      "criterion": "疑問形による提案を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U08-goal-speaking",
+      "skill": "speaking",
+      "canDo": "レビューでの変更提案、理由を尋ねる質問と対応の優先度を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "緩和する上昇下降に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U08.focus.suggest",
+    "L06-U08.scene.equation",
+    "L06-U08.scene.inflation",
+    "L06-U08.scene.assign",
+    "L06-U08.scene.gesture",
+    "L06-U08.scene.entertain",
+    "L06-U08.scene.fantastic",
+    "L06-U08.scene.historic",
+    "L06-U08.scene.remote",
+    "L06-U08.scene.therapy",
+    "L06-U08.scene.injure",
+    "L06-U08.scene.orange",
+    "L06-U08.scene.twist"
+  ],
+  "constructionRefs": [
+    "L06-U08.hedge",
+    "L06-U08.usage.equation",
+    "L06-U08.usage.gesture",
+    "L06-U08.usage.historic",
+    "L06-U08.usage.injure"
+  ],
+  "phonologyRefs": [
+    "L06-U08.sound.request"
+  ],
+  "coaching": {
+    "from": "L06-U08-diagnosis",
+    "previous": "L02-U10",
+    "activity": "L02-U10.explanation",
+    "repair": "質問形式の依頼を単なる能力確認と取ったら、依頼する人と動く人を分けて応答を練習する。別の変更案で実施時期を尋ね直す。",
+    "retry": "L06-U08-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U08-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Could we show the total before the list? People often miss it. Is there a reason the list comes first?　どの変更を提案し、今の実装について何を尋ねていますか。",
+        "instructions": "レビューの意図を確かめる。別の資料を用意し、本文のどこが根拠になるかも問う。重点は suggest と疑問形による提案。新しい設問にはこの章の用法から場面に合う語を選ぶ（equation、inflation、assign、gesture、entertain、fantastic、historic、remote、therapy、injure、orange、twist）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。動機を尋ねる問いと行動を促す提案を区別する。助動詞だけで任意・必須を決めず、明示された期限と相手への配慮を照合する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U08-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「どこが提案で、どの判断は相手に任せているか聞いてください。」。レビューでの変更提案、理由を尋ねる質問と対応の優先度が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "レビューの意図を確かめる。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は suggest と疑問形による提案。新しい設問にはこの章の用法から場面に合う語を選ぶ（equation、inflation、assign、gesture、entertain、fantastic、historic、remote、therapy、injure、orange、twist）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。動機を尋ねる問いと行動を促す提案を区別する。助動詞だけで任意・必須を決めず、明示された期限と相手への配慮を照合する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U08-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "履歴の表示が十件までになっている理由を尋ね、二十件への変更を疑問形で提案してください。画面が狭い場合は現状でもよいと添えてください。",
+        "instructions": "レビューの意図を確かめる。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は suggest と疑問形による提案。新しい設問にはこの章の用法から場面に合う語を選ぶ（equation、inflation、assign、gesture、entertain、fantastic、historic、remote、therapy、injure、orange、twist）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。動機を尋ねる問いと行動を促す提案を区別する。助動詞だけで任意・必須を決めず、明示された期限と相手への配慮を照合する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U08-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "レビューを受ける人として、色を変える案に礼を言い、今回必須かを確認してください。後日でもよいと言われたら、いつ試すか提案して相手の意向を聞いてください。",
+        "instructions": "レビューの意図を確かめる。応答を受けて追質問し、やり取りの中で意味を確認する。重点は suggest と疑問形による提案。新しい設問にはこの章の用法から場面に合う語を選ぶ（equation、inflation、assign、gesture、entertain、fantastic、historic、remote、therapy、injure、orange、twist）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。動機を尋ねる問いと行動を促す提案を区別する。助動詞だけで任意・必須を決めず、明示された期限と相手への配慮を照合する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

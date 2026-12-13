@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U04",
+  "rightsRef": "author",
+  "title": "助動詞・推量・確信度",
+  "prerequisites": [
+    "L07-U03"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U04-goal-reading",
+      "skill": "reading",
+      "canDo": "観測した結果から推定した原因と、まだ除外できない説明を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U04-goal-listening",
+      "skill": "listening",
+      "canDo": "観測した結果から推定した原因と、まだ除外できない説明を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U04-goal-writing",
+      "skill": "writing",
+      "canDo": "観測した結果から推定した原因と、まだ除外できない説明を読み手の目的に沿って英文にまとめる",
+      "criterion": "完了不定詞と推量を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U04-goal-speaking",
+      "skill": "speaking",
+      "canDo": "観測した結果から推定した原因と、まだ除外できない説明を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "推量の have の弱形に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U04.focus.might",
+    "L07-U04.scene.flag",
+    "L07-U04.scene.rear",
+    "L07-U04.scene.ski",
+    "L07-U04.scene.magic",
+    "L07-U04.scene.mystery",
+    "L07-U04.scene.whisper",
+    "L07-U04.scene.species",
+    "L07-U04.scene.presumably"
+  ],
+  "constructionRefs": [
+    "L07-U04.certainty",
+    "L07-U04.usage.flag",
+    "L07-U04.usage.magic",
+    "L07-U04.usage.whisper"
+  ],
+  "phonologyRefs": [
+    "L07-U04.sound.certainty"
+  ],
+  "coaching": {
+    "from": "L07-U04-diagnosis",
+    "previous": "L06-U06",
+    "activity": "L06-U06-explanation",
+    "repair": "見えた結果と原因が混ざったら、期待・実際の二欄を作り双方から観測できない説明を外す。別件の過去の推測を一文だけ添え直す。",
+    "retry": "L07-U04-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U04-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The clock on the wall stopped at six. The lights were still on at seven. The power might have gone off briefly, but nobody was there to check. 観測と推測を分け、七時の観測だけで一時的な停止を否定できるか説明する。",
+        "instructions": "証拠から確信度を調整する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は might と完了不定詞と推量。新しい設問にはこの章の用法から場面に合う語を選ぶ（flag、rear、ski、magic、mystery、whisper、species、presumably）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。過去の推量と現在の可能性、根拠による判断の変化を区別。助動詞の強さを固定した数値に置き換えず、条件に合う別の説明も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U04-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「弱く発音される have と、見直し後に残った仮説を聞き取る。」。観測した結果から推定した原因と、まだ除外できない説明が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "証拠から確信度を調整する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は might と完了不定詞と推量。新しい設問にはこの章の用法から場面に合う語を選ぶ（flag、rear、ski、magic、mystery、whisper、species、presumably）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。過去の推量と現在の可能性、根拠による判断の変化を区別。助動詞の強さを固定した数値に置き換えず、条件に合う別の説明も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U04-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "月曜の受付記録は空白だが、当日の日付の領収書が一枚ある。来客がなかったという説を評価し、過去の別の可能性と追加で調べる記録を同僚に書く。",
+        "instructions": "証拠から確信度を調整する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は might と完了不定詞と推量。新しい設問にはこの章の用法から場面に合う語を選ぶ（flag、rear、ski、magic、mystery、whisper、species、presumably）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。過去の推量と現在の可能性、根拠による判断の変化を区別。助動詞の強さを固定した数値に置き換えず、条件に合う別の説明も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U04-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "調査役として、返信が届かない理由を一つ推測する。「先方の送信記録が見つかった」と聞いて確信度を改め、次に何を確かめるか示す。",
+        "instructions": "証拠から確信度を調整する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は might と完了不定詞と推量。新しい設問にはこの章の用法から場面に合う語を選ぶ（flag、rear、ski、magic、mystery、whisper、species、presumably）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。過去の推量と現在の可能性、根拠による判断の変化を区別。助動詞の強さを固定した数値に置き換えず、条件に合う別の説明も認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U09",
+  "rightsRef": "author",
+  "title": "問題報告・変更説明",
+  "prerequisites": [
+    "L05-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U09-goal-reading",
+      "skill": "reading",
+      "canDo": "成功した操作と失敗した操作、原因と結果を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U09-goal-listening",
+      "skill": "listening",
+      "canDo": "成功した操作と失敗した操作、原因と結果を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U09-goal-writing",
+      "skill": "writing",
+      "canDo": "成功した操作と失敗した操作、原因と結果を読み手の目的に沿って英文にまとめる",
+      "criterion": "原因節と結果節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U09-goal-speaking",
+      "skill": "speaking",
+      "canDo": "成功した操作と失敗した操作、原因と結果を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "失敗した操作の対照強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U09.focus.fail",
+    "L05-U09.scene.anticipate",
+    "L05-U09.scene.anxiety",
+    "L05-U09.scene.surgery",
+    "L05-U09.scene.dependent",
+    "L05-U09.scene.teenager",
+    "L05-U09.scene.specialize",
+    "L05-U09.scene.angle",
+    "L05-U09.scene.precisely",
+    "L05-U09.scene.detect",
+    "L05-U09.scene.virus",
+    "L05-U09.scene.rival",
+    "L05-U09.scene.offense",
+    "L05-U09.scene.admire",
+    "L05-U09.scene.moderate",
+    "L05-U09.scene.musician"
+  ],
+  "constructionRefs": [
+    "L05-U09.incident",
+    "L05-U09.usage.anticipate",
+    "L05-U09.usage.dependent",
+    "L05-U09.usage.angle",
+    "L05-U09.usage.rival",
+    "L05-U09.usage.admire"
+  ],
+  "phonologyRefs": [
+    "L05-U09.sound.failure"
+  ],
+  "coaching": {
+    "from": "L05-U09-diagnosis",
+    "previous": "L04-U11",
+    "activity": "L04-U11-explanation",
+    "repair": "後に起きたことを原因と読み違えたら、失敗と対策を時刻順に記す。別の報告で原因を述べる節にだけ線を引き、結果と分けて説明する。",
+    "retry": "L05-U09-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U09-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The order failed because the address was missing, so no bill was sent. Adding an address allowed the next order to go through. 何が欠け、どんな処理が止まり、再試行で何が変わりましたか。",
+        "instructions": "不具合を再現して報告する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は fail と原因節と結果節。新しい設問にはこの章の用法から場面に合う語を選ぶ（anticipate、anxiety、surgery、dependent、teenager、specialize、angle、precisely、detect、virus、rival、offense、admire、moderate、musician）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。原因を明記した箇所と単に後で起きた事柄を分ける。対照の焦点が操作の成否を逆転させていないか確かめ、根拠のない原因の断定を見落とさない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U09-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「対照される二つの操作とその後の対応を聞き取ってください。」。成功した操作と失敗した操作、原因と結果が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "不具合を再現して報告する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は fail と原因節と結果節。新しい設問にはこの章の用法から場面に合う語を選ぶ（anticipate、anxiety、surgery、dependent、teenager、specialize、angle、precisely、detect、virus、rival、offense、admire、moderate、musician）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。原因を明記した箇所と単に後で起きた事柄を分ける。対照の焦点が操作の成否を逆転させていないか確かめ、根拠のない原因の断定を見落とさない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U09-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "曲名を空欄にすると保存に失敗し、曲名を入れると成功することを二回確認しました。再現手順と結果を英語で報告し、内部の原因は未確認と明示してください。",
+        "instructions": "不具合を再現して報告する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は fail と原因節と結果節。新しい設問にはこの章の用法から場面に合う語を選ぶ（anticipate、anxiety、surgery、dependent、teenager、specialize、angle、precisely、detect、virus、rival、offense、admire、moderate、musician）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。原因を明記した箇所と単に後で起きた事柄を分ける。対照の焦点が操作の成否を逆転させていないか確かめ、根拠のない原因の断定を見落とさない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U09-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "発券係として、紙切れで券を印刷できず列が延びた経緯を、予約には成功したことと対比して英語で伝えてください。「予約も失敗したのですか」という問いに応じてください。",
+        "instructions": "不具合を再現して報告する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は fail と原因節と結果節。新しい設問にはこの章の用法から場面に合う語を選ぶ（anticipate、anxiety、surgery、dependent、teenager、specialize、angle、precisely、detect、virus、rival、offense、admire、moderate、musician）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。原因を明記した箇所と単に後で起きた事柄を分ける。対照の焦点が操作の成否を逆転させていないか確かめ、根拠のない原因の断定を見落とさない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

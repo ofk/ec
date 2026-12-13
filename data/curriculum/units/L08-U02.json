@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U02",
+  "rightsRef": "author",
+  "title": "技術面接・経験に関する追質問",
+  "prerequisites": [
+    "L08-U01"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U02-goal-reading",
+      "skill": "reading",
+      "canDo": "技術面接での本人の貢献、問題を切り分けた手法と効果の裏付けを初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U02-goal-listening",
+      "skill": "listening",
+      "canDo": "技術面接での本人の貢献、問題を切り分けた手法と効果の裏付けを発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U02-goal-writing",
+      "skill": "writing",
+      "canDo": "技術面接での本人の貢献、問題を切り分けた手法と効果の裏付けを読み手の目的に沿って英文にまとめる",
+      "criterion": "手法を導く前置詞と節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U02-goal-speaking",
+      "skill": "speaking",
+      "canDo": "技術面接での本人の貢献、問題を切り分けた手法と効果の裏付けを相手に口頭で伝え、問い返しに応じる",
+      "criterion": "列挙から結論への音調に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U02.focus.solve",
+    "L08-U02.scene.lover",
+    "L08-U02.scene.portrait",
+    "L08-U02.scene.innocent",
+    "L08-U02.scene.rat",
+    "L08-U02.scene.filter",
+    "L08-U02.scene.substitute",
+    "L08-U02.scene.supplement",
+    "L08-U02.scene.reasonably",
+    "L08-U02.scene.adjustment"
+  ],
+  "constructionRefs": [
+    "L08-U02.interview",
+    "L08-U02.usage.lover",
+    "L08-U02.usage.rat",
+    "L08-U02.usage.substitute",
+    "L08-U02.usage.reasonably"
+  ],
+  "phonologyRefs": [
+    "L08-U02.sound.interview"
+  ],
+  "coaching": {
+    "from": "L08-U02-diagnosis",
+    "previous": "L08-U01",
+    "activity": "L08-U01-explanation",
+    "repair": "担当者を曖昧にしたら I と we を分けて担当期間と行為を一つずつ整理する。別の事例で自分の手法と検証を述べ直す。",
+    "retry": "L08-U02-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U02-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Our team solved the delay by changing the order of the steps. I compared the time spent on each step, while Noor changed the code.　本人が直接実施した作業とチームの成果を区別し、改善幅を確かめる追質問を一つ作ってください。",
+        "instructions": "技術面接で解決策を掘り下げる。別の資料を用意し、本文のどこが根拠になるかも問う。重点は solve と手法を導く前置詞と節。新しい設問にはこの章の用法から場面に合う語を選ぶ（lover、portrait、innocent、rat、filter、substitute、supplement、reasonably、adjustment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。本人の行為とチームの成果を分け、手段を表す句か節を結論と結び付ける。実測値を作らせず、再確認の提案を過去の実績として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U02-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「候補者が列挙した検査と、その結果に対する面接官の疑問を聞き取ってください。」。技術面接での本人の貢献、問題を切り分けた手法と効果の裏付けが分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "技術面接で解決策を掘り下げる。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は solve と手法を導く前置詞と節。新しい設問にはこの章の用法から場面に合う語を選ぶ（lover、portrait、innocent、rat、filter、substitute、supplement、reasonably、adjustment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。本人の行為とチームの成果を分け、手段を表す句か節を結論と結び付ける。実測値を作らせず、再確認の提案を過去の実績として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U02-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "音声の開始が遅い問題で、自分が読み込み時間を測り、同僚が処理順を変更しました。改善をどう確認したかを含め、面接後に送る補足を三文で書いてください。",
+        "instructions": "技術面接で解決策を掘り下げる。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は solve と手法を導く前置詞と節。新しい設問にはこの章の用法から場面に合う語を選ぶ（lover、portrait、innocent、rat、filter、substitute、supplement、reasonably、adjustment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。本人の行為とチームの成果を分け、手段を表す句か節を結論と結び付ける。実測値を作らせず、再確認の提案を過去の実績として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U02-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "候補者として、同じ通知が二度届く状況をどう調べるか、手順と理由を説明してください。一台でしか再現できなかったらどうするかと追質問されます。",
+        "instructions": "技術面接で解決策を掘り下げる。応答を受けて追質問し、やり取りの中で意味を確認する。重点は solve と手法を導く前置詞と節。新しい設問にはこの章の用法から場面に合う語を選ぶ（lover、portrait、innocent、rat、filter、substitute、supplement、reasonably、adjustment）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。本人の行為とチームの成果を分け、手段を表す句か節を結論と結び付ける。実測値を作らせず、再確認の提案を過去の実績として扱わない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

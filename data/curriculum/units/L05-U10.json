@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U10",
+  "rightsRef": "author",
+  "title": "意味中心の多読・多聴",
+  "prerequisites": [
+    "L05-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U10-goal-reading",
+      "skill": "reading",
+      "canDo": "出来事を語る人の交替と、判断が変わったきっかけを初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U10-goal-listening",
+      "skill": "listening",
+      "canDo": "出来事を語る人の交替と、判断が変わったきっかけを発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U10-goal-writing",
+      "skill": "writing",
+      "canDo": "出来事を語る人の交替と、判断が変わったきっかけを読み手の目的に沿って英文にまとめる",
+      "criterion": "物語の照応と視点を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U10-goal-speaking",
+      "skill": "speaking",
+      "canDo": "出来事を語る人の交替と、判断が変わったきっかけを相手に口頭で伝え、問い返しに応じる",
+      "criterion": "段落間のピッチの立て直しに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U10.focus.story",
+    "L05-U10.scene.significance",
+    "L05-U10.scene.historian",
+    "L05-U10.scene.ethnic",
+    "L05-U10.scene.illegal",
+    "L05-U10.scene.cigarette",
+    "L05-U10.scene.charity",
+    "L05-U10.scene.universal",
+    "L05-U10.scene.constitute",
+    "L05-U10.scene.adequate",
+    "L05-U10.scene.consultant",
+    "L05-U10.scene.visual",
+    "L05-U10.scene.clinical",
+    "L05-U10.scene.cousin",
+    "L05-U10.scene.twin",
+    "L05-U10.scene.stupid",
+    "L05-U10.scene.keen"
+  ],
+  "constructionRefs": [
+    "L05-U10.narrative",
+    "L05-U10.usage.significance",
+    "L05-U10.usage.illegal",
+    "L05-U10.usage.universal",
+    "L05-U10.usage.consultant",
+    "L05-U10.usage.cousin"
+  ],
+  "phonologyRefs": [
+    "L05-U10.sound.narrative"
+  ],
+  "coaching": {
+    "from": "L05-U10-diagnosis",
+    "previous": "L04-U11",
+    "activity": "L04-U11-explanation",
+    "repair": "細部を追ううち結末が抜けたら、最初、次、最後の出来事を一つずつ記す。別の体験談で各区切りの行動主だけを補い、結末から逆にたどる。",
+    "retry": "L05-U10-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U10-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I spent the morning looking for a new hall. I thought our concert needed more space. At lunch Sam showed me the list. Most people wanted to watch from home. We kept the hall and added a camera. 語り手の当初の考え、サムが見せたもの、最後の選択を二文でまとめる。",
+        "instructions": "長文の要点を他者に伝える。別の資料を用意し、本文のどこが根拠になるかも問う。重点は story と物語の照応と視点。新しい設問にはこの章の用法から場面に合う語を選ぶ（significance、historian、ethnic、illegal、cigarette、charity、universal、constitute、adequate、consultant、visual、clinical、cousin、twin、stupid、keen）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。聞き取った全語の列挙より、発見者、持ち主、聞き手を混同せず経緯を保てるかで評価。段落の変化に合わせた声の立て直しも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U10-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「話題が変わる切れ目を頼りに、二人の役割と結末をつかむ。」。出来事を語る人の交替と、判断が変わったきっかけが分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "長文の要点を他者に伝える。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は story と物語の照応と視点。新しい設問にはこの章の用法から場面に合う語を選ぶ（significance、historian、ethnic、illegal、cigarette、charity、universal、constitute、adequate、consultant、visual、clinical、cousin、twin、stupid、keen）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。聞き取った全語の列挙より、発見者、持ち主、聞き手を混同せず経緯を保てるかで評価。段落の変化に合わせた声の立て直しも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U10-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "町の店が朝の客を増やそうと早く開けたが、実際に増えたのは昼の客だった。最初の見込み、結果、次に調べたいことを店長の視点から短い段落にする。",
+        "instructions": "長文の要点を他者に伝える。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は story と物語の照応と視点。新しい設問にはこの章の用法から場面に合う語を選ぶ（significance、historian、ethnic、illegal、cigarette、charity、universal、constitute、adequate、consultant、visual、clinical、cousin、twin、stupid、keen）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。聞き取った全語の列挙より、発見者、持ち主、聞き手を混同せず経緯を保てるかで評価。段落の変化に合わせた声の立て直しも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U10-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "取材役として、公園での読書会を計画し、風で本を開けず屋内に移った経緯を参加者に語る。「集まり自体は中止ですか」に要点を絞って答える。",
+        "instructions": "長文の要点を他者に伝える。応答を受けて追質問し、やり取りの中で意味を確認する。重点は story と物語の照応と視点。新しい設問にはこの章の用法から場面に合う語を選ぶ（significance、historian、ethnic、illegal、cigarette、charity、universal、constitute、adequate、consultant、visual、clinical、cousin、twin、stupid、keen）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。聞き取った全語の列挙より、発見者、持ち主、聞き手を混同せず経緯を保てるかで評価。段落の変化に合わせた声の立て直しも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

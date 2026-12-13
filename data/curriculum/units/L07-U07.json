@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U07",
+  "rightsRef": "author",
+  "title": "論理関係と論証の読解",
+  "prerequisites": [
+    "L07-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U07-goal-reading",
+      "skill": "reading",
+      "canDo": "技術記事で観測した前後差と因果を結ぶ未確認の前提を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U07-goal-listening",
+      "skill": "listening",
+      "canDo": "技術記事で観測した前後差と因果を結ぶ未確認の前提を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U07-goal-writing",
+      "skill": "writing",
+      "canDo": "技術記事で観測した前後差と因果を結ぶ未確認の前提を読み手の目的に沿って英文にまとめる",
+      "criterion": "因果と推論を分ける接続を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U07-goal-speaking",
+      "skill": "speaking",
+      "canDo": "技術記事で観測した前後差と因果を結ぶ未確認の前提を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "推論を示す接続副詞の独立に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U07.focus.therefore",
+    "L07-U07.scene.barely",
+    "L07-U07.scene.stair",
+    "L07-U07.scene.interior",
+    "L07-U07.scene.invent",
+    "L07-U07.scene.motivation",
+    "L07-U07.scene.romantic",
+    "L07-U07.scene.tourism",
+    "L07-U07.scene.pro",
+    "L07-U07.scene.firmly",
+    "L07-U07.scene.hesitate",
+    "L07-U07.scene.shine",
+    "L07-U07.scene.nowhere"
+  ],
+  "constructionRefs": [
+    "L07-U07.infer",
+    "L07-U07.usage.barely",
+    "L07-U07.usage.invent",
+    "L07-U07.usage.tourism",
+    "L07-U07.usage.hesitate"
+  ],
+  "phonologyRefs": [
+    "L07-U07.sound.logic"
+  ],
+  "coaching": {
+    "from": "L07-U07-diagnosis",
+    "previous": "L06-U10",
+    "activity": "L06-U10-explanation",
+    "repair": "具体例一つから範囲を広げ過ぎたら、根拠の主語と結論の主語を書き並べる。別の短評を読んで観測した対象に合わせて結論を狭める。",
+    "retry": "L07-U07-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U07-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "When we added pictures to the guide, calls for help fell by half. We also trained all new users that week. The pictures therefore solved the problem. 結論に必要な前提を一つ挙げ、本文から確認できるか判断する。",
+        "instructions": "推論の飛躍を指摘する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は therefore と因果と推論を分ける接続。新しい設問にはこの章の用法から場面に合う語を選ぶ（barely、stair、interior、invent、motivation、romantic、tourism、pro、firmly、hesitate、shine、nowhere）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。接続語の後を推論として切り出し、競合する要因や標本の狭さを示す。理由を特定できないことから逆の因果を断言しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U07-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「間を置く接続語の前後で、どこまでが観測かを分ける。」。技術記事で観測した前後差と因果を結ぶ未確認の前提が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "推論の飛躍を指摘する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は therefore と因果と推論を分ける接続。新しい設問にはこの章の用法から場面に合う語を選ぶ（barely、stair、interior、invent、motivation、romantic、tourism、pro、firmly、hesitate、shine、nowhere）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。接続語の後を推論として切り出し、競合する要因や標本の狭さを示す。理由を特定できないことから逆の因果を断言しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U07-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "試作機では処理が二秒速くなった。画面も機器も同時に変更した。画面の改良だけが効いたとする意見に、根拠の限界と比較案を含めて短い返答を書く。",
+        "instructions": "推論の飛躍を指摘する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は therefore と因果と推論を分ける接続。新しい設問にはこの章の用法から場面に合う語を選ぶ（barely、stair、interior、invent、motivation、romantic、tourism、pro、firmly、hesitate、shine、nowhere）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。接続語の後を推論として切り出し、競合する要因や標本の狭さを示す。理由を特定できないことから逆の因果を断言しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U07-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "会員が増えたのは会費変更のおかげだと言う担当者に、同時期の宣伝にも触れて別の説明を提案する。「では値下げは無意味ですか」に根拠の範囲で答える。",
+        "instructions": "推論の飛躍を指摘する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は therefore と因果と推論を分ける接続。新しい設問にはこの章の用法から場面に合う語を選ぶ（barely、stair、interior、invent、motivation、romantic、tourism、pro、firmly、hesitate、shine、nowhere）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。接続語の後を推論として切り出し、競合する要因や標本の狭さを示す。理由を特定できないことから逆の因果を断言しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

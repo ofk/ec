@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U01",
+  "rightsRef": "author",
+  "title": "レジスター・語用・丁寧さの精密化",
+  "prerequisites": [
+    "L08-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U01-goal-reading",
+      "skill": "reading",
+      "canDo": "納期を保つ依頼の言い換えと、相手が断れる余地を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U01-goal-listening",
+      "skill": "listening",
+      "canDo": "納期を保つ依頼の言い換えと、相手が断れる余地を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U01-goal-writing",
+      "skill": "writing",
+      "canDo": "納期を保つ依頼の言い換えと、相手が断れる余地を読み手の目的に沿って英文にまとめる",
+      "criterion": "依頼の距離を表す時制を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U01-goal-speaking",
+      "skill": "speaking",
+      "canDo": "納期を保つ依頼の言い換えと、相手が断れる余地を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "依頼の強調位置と圧力に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U01.focus.appreciate",
+    "L09-U01.scene.inconvenience",
+    "L09-U01.scene.accommodate",
+    "L09-U01.scene.discretion",
+    "L09-U01.scene.courtesy"
+  ],
+  "constructionRefs": [
+    "L09-U01.courtesy",
+    "L09-U01.usage.inconvenience",
+    "L09-U01.usage.discretion"
+  ],
+  "phonologyRefs": [
+    "L09-U01.sound.courtesy"
+  ],
+  "coaching": {
+    "from": "L09-U01-diagnosis",
+    "previous": "L08-U06",
+    "activity": "L08-U06-explanation",
+    "repair": "控えめにしようとして要件まで消えたら、配慮を示す部分と提案する行動を分ける。別の顧客宛て依頼を、期限と選択肢を残して口頭で組み直す。",
+    "retry": "L09-U01-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U01-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "A colleague wrote, “Send the figures today.” A client received, “I was wondering whether you could send the figures today. If that is difficult, a short estimate would help.” 依頼の強さ、残る期限、認められた代案を比較し、過去の形がいつの行為を指すか説明する。",
+        "instructions": "同僚向けの発言を顧客向けに調整する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は appreciate と依頼の距離を表す時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（inconvenience、accommodate、discretion、courtesy）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。丁寧語の数ではなく、時制と強調が距離をどう調整し、期限と代案がどこまで保たれたかをみる。断りにくさは関係や状況にも依存する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U01-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「修正される依頼の対象と強く言い直された語を拾い、依頼者が保ちたい条件を特定する。」。納期を保つ依頼の言い換えと、相手が断れる余地が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "同僚向けの発言を顧客向けに調整する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は appreciate と依頼の距離を表す時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（inconvenience、accommodate、discretion、courtesy）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。丁寧語の数ではなく、時制と強調が距離をどう調整し、期限と代案がどこまで保たれたかをみる。断りにくさは関係や状況にも依存する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U01-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "社内メモ「金曜までに全支店の数字を出して」を取引先向けに書き換える。会議が月曜に迫っている事情と、間に合わない支店だけ見込み日を知らせてもらう代案を含める。",
+        "instructions": "同僚向けの発言を顧客向けに調整する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は appreciate と依頼の距離を表す時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（inconvenience、accommodate、discretion、courtesy）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。丁寧語の数ではなく、時制と強調が距離をどう調整し、期限と代案がどこまで保たれたかをみる。断りにくさは関係や状況にも依存する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U01-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "顧客対応役として、今日中に誤記のある箇所だけ確認を頼む。「全文の点検を求めているのですか」と問われたら、圧力を強めず必要範囲と当日の理由を示す。",
+        "instructions": "同僚向けの発言を顧客向けに調整する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は appreciate と依頼の距離を表す時制。新しい設問にはこの章の用法から場面に合う語を選ぶ（inconvenience、accommodate、discretion、courtesy）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。丁寧語の数ではなく、時制と強調が距離をどう調整し、期限と代案がどこまで保たれたかをみる。断りにくさは関係や状況にも依存する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

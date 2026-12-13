@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U04",
+  "rightsRef": "author",
+  "title": "文脈からの語義推測・辞書活用",
+  "prerequisites": [
+    "L06-U03"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U04-goal-reading",
+      "skill": "reading",
+      "canDo": "一致・試合・対応付けを区別する辞書の選択と品詞の手掛かりを初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U04-goal-listening",
+      "skill": "listening",
+      "canDo": "一致・試合・対応付けを区別する辞書の選択と品詞の手掛かりを発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U04-goal-writing",
+      "skill": "writing",
+      "canDo": "一致・試合・対応付けを区別する辞書の選択と品詞の手掛かりを読み手の目的に沿って英文にまとめる",
+      "criterion": "多義語と補部制約を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U04-goal-speaking",
+      "skill": "speaking",
+      "canDo": "一致・試合・対応付けを区別する辞書の選択と品詞の手掛かりを相手に口頭で伝え、問い返しに応じる",
+      "criterion": "同じ綴りの品詞別強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U04.focus.match",
+    "L06-U04.scene.mutual",
+    "L06-U04.scene.passion",
+    "L06-U04.scene.motivate",
+    "L06-U04.scene.rail",
+    "L06-U04.scene.roughly",
+    "L06-U04.scene.dust",
+    "L06-U04.scene.laboratory",
+    "L06-U04.scene.dedicate",
+    "L06-U04.scene.champion",
+    "L06-U04.scene.mortgage",
+    "L06-U04.scene.promotion",
+    "L06-U04.scene.fulfill"
+  ],
+  "constructionRefs": [
+    "L06-U04.sense",
+    "L06-U04.usage.mutual",
+    "L06-U04.usage.rail",
+    "L06-U04.usage.laboratory",
+    "L06-U04.usage.mortgage"
+  ],
+  "phonologyRefs": [
+    "L06-U04.sound.lexical"
+  ],
+  "coaching": {
+    "from": "L06-U04-diagnosis",
+    "previous": "L05-U02",
+    "activity": "L05-U02-explanation",
+    "repair": "最初の訳で決めたときは、動詞の直後の名詞と後続する語を一まとめにして読む。新しい操作説明で、辞書の候補を一つ外せる根拠を言う。",
+    "retry": "L06-U04-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U04-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Match each payment to an order before you print the list. match の候補は「試合」「一致する」「対応付ける」。後ろに来る語を二つ示して適切な意味を選び、何を印刷するか答える。",
+        "instructions": "説明から辞書の適切な語義を選ぶ。別の資料を用意し、本文のどこが根拠になるかも問う。重点は match と多義語と補部制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（mutual、passion、motivate、rail、roughly、dust、laboratory、dedicate、champion、mortgage、promotion、fulfill）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。訳語一つの暗記でなく、目的語の有無と後続する句、場面、音の強い位置を組み合わせた判断を評価。強勢だけで意味を一つに固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U04-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「同じ綴りの語の強勢と語順から、保存した物と求められた行為を分ける。」。一致・試合・対応付けを区別する辞書の選択と品詞の手掛かりが分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "説明から辞書の適切な語義を選ぶ。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は match と多義語と補部制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（mutual、passion、motivate、rail、roughly、dust、laboratory、dedicate、champion、mortgage、promotion、fulfill）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。訳語一つの暗記でなく、目的語の有無と後続する句、場面、音の強い位置を組み合わせた判断を評価。強勢だけで意味を一つに固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U04-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "引継ぎ先へ、二つの一覧の名前は一致するが日付が違うと書き、日付の照合を頼む。match を一度使い、照合する二項を示す。",
+        "instructions": "説明から辞書の適切な語義を選ぶ。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は match と多義語と補部制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（mutual、passion、motivate、rail、roughly、dust、laboratory、dedicate、champion、mortgage、promotion、fulfill）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。訳語一つの暗記でなく、目的語の有無と後続する句、場面、音の強い位置を組み合わせた判断を評価。強勢だけで意味を一つに固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U04-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "辞書の使い方を説明する係として、a close match が二枚の色見本を比べた発言に出た時の意味を説明する。「接戦の意味ですか」に場面の根拠で答える。",
+        "instructions": "説明から辞書の適切な語義を選ぶ。応答を受けて追質問し、やり取りの中で意味を確認する。重点は match と多義語と補部制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（mutual、passion、motivate、rail、roughly、dust、laboratory、dedicate、champion、mortgage、promotion、fulfill）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。訳語一つの暗記でなく、目的語の有無と後続する句、場面、音の強い位置を組み合わせた判断を評価。強勢だけで意味を一つに固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

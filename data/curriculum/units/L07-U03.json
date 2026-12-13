@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U03",
+  "rightsRef": "author",
+  "title": "分詞構文・非定形節の拡張",
+  "prerequisites": [
+    "L07-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U03-goal-reading",
+      "skill": "reading",
+      "canDo": "作業記録の分詞節で省かれた主語と、動かずに残った対象を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U03-goal-listening",
+      "skill": "listening",
+      "canDo": "作業記録の分詞節で省かれた主語と、動かずに残った対象を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U03-goal-writing",
+      "skill": "writing",
+      "canDo": "作業記録の分詞節で省かれた主語と、動かずに残った対象を読み手の目的に沿って英文にまとめる",
+      "criterion": "非定形節の主語制約を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U03-goal-speaking",
+      "skill": "speaking",
+      "canDo": "作業記録の分詞節で省かれた主語と、動かずに残った対象を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "分詞節末の伸長に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U03.focus.remain",
+    "L07-U03.scene.stability",
+    "L07-U03.scene.carbon",
+    "L07-U03.scene.regulate",
+    "L07-U03.scene.wise",
+    "L07-U03.scene.neglect",
+    "L07-U03.scene.jail",
+    "L07-U03.scene.compose",
+    "L07-U03.scene.mere",
+    "L07-U03.scene.trigger",
+    "L07-U03.scene.pipe",
+    "L07-U03.scene.destruction"
+  ],
+  "constructionRefs": [
+    "L07-U03.reduced",
+    "L07-U03.usage.stability",
+    "L07-U03.usage.wise",
+    "L07-U03.usage.compose",
+    "L07-U03.usage.trigger"
+  ],
+  "phonologyRefs": [
+    "L07-U03.sound.reduced"
+  ],
+  "coaching": {
+    "from": "L07-U03-diagnosis",
+    "previous": "L05-U06",
+    "activity": "L05-U06-explanation",
+    "repair": "直後の名詞をどの分詞の主語にもしてしまったら、名詞を限定する句を関係節へ戻す。別の記録で文頭の動作と主節の動作をそれぞれ誰がしたか照合する。",
+    "retry": "L07-U03-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U03-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Reviewing the map, the planners found a road missing from the new edition. The original road remained open. 地図を調べた主体、抜けていたもの、実際の通行状況を根拠とともに述べてください。",
+        "instructions": "省かれた主語を説明する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は remain と非定形節の主語制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（stability、carbon、regulate、wise、neglect、jail、compose、mere、trigger、pipe、destruction）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。対象を修飾する分詞と文全体にかかる分詞節を区別し、動作主を入れても元の意味を保つかを見る。節の終わりの伸びは補助的な手掛かりとして扱う。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U03-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「冒頭の動作の主体と、その後も変わらなかったものを聞き取ってください。」。作業記録の分詞節で省かれた主語と、動かずに残った対象が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "省かれた主語を説明する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は remain と非定形節の主語制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（stability、carbon、regulate、wise、neglect、jail、compose、mere、trigger、pipe、destruction）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。対象を修飾する分詞と文全体にかかる分詞節を区別し、動作主を入れても元の意味を保つかを見る。節の終わりの伸びは補助的な手掛かりとして扱う。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U03-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「夜の報告書を確認したのは担当者。誤った合計額は画面に残った」という事実を、冒頭の分詞節で確認した人が曖昧にならないよう英語で書き、主語を明示する節にも直してください。",
+        "instructions": "省かれた主語を説明する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は remain と非定形節の主語制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（stability、carbon、regulate、wise、neglect、jail、compose、mere、trigger、pipe、destruction）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。対象を修飾する分詞と文全体にかかる分詞節を区別し、動作主を入れても元の意味を保つかを見る。節の終わりの伸びは補助的な手掛かりとして扱う。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U03-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "検査担当として、試作品を冷やしたのは作業者で、形を保ったのは試作品だと英語で説明してください。相手から「冷やしたのも試作品ですか」と聞かれたら主語を確かめられる形に直してください。",
+        "instructions": "省かれた主語を説明する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は remain と非定形節の主語制約。新しい設問にはこの章の用法から場面に合う語を選ぶ（stability、carbon、regulate、wise、neglect、jail、compose、mere、trigger、pipe、destruction）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。対象を修飾する分詞と文全体にかかる分詞節を区別し、動作主を入れても元の意味を保つかを見る。節の終わりの伸びは補助的な手掛かりとして扱う。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

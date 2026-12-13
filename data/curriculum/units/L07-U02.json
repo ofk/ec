@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U02",
+  "rightsRef": "author",
+  "title": "多義性・補部と修飾の曖昧性",
+  "prerequisites": [
+    "L07-U01"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U02-goal-reading",
+      "skill": "reading",
+      "canDo": "記録中の句の結び付きで変わる解釈と、一方に絞る追加情報を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U02-goal-listening",
+      "skill": "listening",
+      "canDo": "記録中の句の結び付きで変わる解釈と、一方に絞る追加情報を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U02-goal-writing",
+      "skill": "writing",
+      "canDo": "記録中の句の結び付きで変わる解釈と、一方に絞る追加情報を読み手の目的に沿って英文にまとめる",
+      "criterion": "修飾先と補部の曖昧性を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U02-goal-speaking",
+      "skill": "speaking",
+      "canDo": "記録中の句の結び付きで変わる解釈と、一方に絞る追加情報を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "句境界と音調句境界のずれに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U02.focus.record",
+    "L07-U02.scene.intense",
+    "L07-U02.scene.inquiry",
+    "L07-U02.scene.resign",
+    "L07-U02.scene.craft",
+    "L07-U02.scene.concrete",
+    "L07-U02.scene.shell",
+    "L07-U02.scene.strict",
+    "L07-U02.scene.distinct",
+    "L07-U02.scene.limitation",
+    "L07-U02.scene.damn",
+    "L07-U02.scene.humor",
+    "L07-U02.scene.indication"
+  ],
+  "constructionRefs": [
+    "L07-U02.attachment",
+    "L07-U02.usage.intense",
+    "L07-U02.usage.craft",
+    "L07-U02.usage.strict",
+    "L07-U02.usage.damn"
+  ],
+  "phonologyRefs": [
+    "L07-U02.sound.attachment"
+  ],
+  "coaching": {
+    "from": "L07-U02-diagnosis",
+    "previous": "L03-U01",
+    "activity": "L03-U01-explanation",
+    "repair": "場所の句を直前の名詞だけに付けたら、名詞句と動作を別枠に書き、修飾語を移して音読する。次の記録で誰がどこにいるか確かめる。",
+    "retry": "L07-U02-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U02-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The guide recorded the birds near the tower. Our map puts the guide on the island and the birds at the tower.　最初の文の場所の句を二通りに結び付け、地図が支える読みを説明してください。",
+        "instructions": "二つの解釈を比較する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は record と修飾先と補部の曖昧性。新しい設問にはこの章の用法から場面に合う語を選ぶ（intense、inquiry、resign、craft、concrete、shell、strict、distinct、limitation、damn、humor、indication）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。二つの解釈を別々に言語化し、後続情報が支える読みと文法上可能な読みを分ける。休止だけで一意に決めない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U02-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「道具を持つ人の候補と、後の発言で絞れる範囲を聞き取ってください。」。記録中の句の結び付きで変わる解釈と、一方に絞る追加情報が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "二つの解釈を比較する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は record と修飾先と補部の曖昧性。新しい設問にはこの章の用法から場面に合う語を選ぶ（intense、inquiry、resign、craft、concrete、shell、strict、distinct、limitation、damn、humor、indication）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。二つの解釈を別々に言語化し、後続情報が支える読みと文法上可能な読みを分ける。休止だけで一意に決めない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U02-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「庭にいる子どもを窓から見た」と「庭から子どもを見た」を、場所の句の位置や関係節を使い分けて一文ずつ書いてください。",
+        "instructions": "二つの解釈を比較する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は record と修飾先と補部の曖昧性。新しい設問にはこの章の用法から場面に合う語を選ぶ（intense、inquiry、resign、craft、concrete、shell、strict、distinct、limitation、damn、humor、indication）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。二つの解釈を別々に言語化し、後続情報が支える読みと文法上可能な読みを分ける。休止だけで一意に決めない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U02-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "編集者として「部長の調査」という表現で調べる人と調べられる人がどう変わるか説明してください。部長が調査を実施したと補足されたら、曖昧さのない報告に直してください。",
+        "instructions": "二つの解釈を比較する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は record と修飾先と補部の曖昧性。新しい設問にはこの章の用法から場面に合う語を選ぶ（intense、inquiry、resign、craft、concrete、shell、strict、distinct、limitation、damn、humor、indication）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。二つの解釈を別々に言語化し、後続情報が支える読みと文法上可能な読みを分ける。休止だけで一意に決めない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

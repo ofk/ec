@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U07",
+  "rightsRef": "author",
+  "title": "簡潔かつ正確な技術文書と編集",
+  "prerequisites": [
+    "L09-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U07-goal-reading",
+      "skill": "reading",
+      "canDo": "並列項目の修飾範囲を確かめ、義務の強さを保つ仕様編集を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U07-goal-listening",
+      "skill": "listening",
+      "canDo": "並列項目の修飾範囲を確かめ、義務の強さを保つ仕様編集を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U07-goal-writing",
+      "skill": "writing",
+      "canDo": "並列項目の修飾範囲を確かめ、義務の強さを保つ仕様編集を読み手の目的に沿って英文にまとめる",
+      "criterion": "等位要素の並行性を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U07-goal-speaking",
+      "skill": "speaking",
+      "canDo": "並列項目の修飾範囲を確かめ、義務の強さを保つ仕様編集を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "並列項目のリズムに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U07.focus.revise",
+    "L09-U07.scene.ambiguous",
+    "L09-U07.scene.quantify",
+    "L09-U07.scene.redundant",
+    "L09-U07.scene.omission"
+  ],
+  "constructionRefs": [
+    "L09-U07.edit",
+    "L09-U07.usage.ambiguous",
+    "L09-U07.usage.redundant"
+  ],
+  "phonologyRefs": [
+    "L09-U07.sound.revision"
+  ],
+  "coaching": {
+    "from": "L09-U07-diagnosis",
+    "previous": "L08-U09",
+    "activity": "L08-U09-explanation",
+    "repair": "短くした結果、必須と任意の境が曖昧なら、各項に義務・推奨・条件を付ける。別の箇条書きを一文にまとめ、同じ条件を復元できるか確認する。",
+    "retry": "L09-U07-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U07-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Revise the notice for guests and staff arriving after six. The front desk has not confirmed whether the time limit applies to both groups. 二つの解釈を示し、時刻条件を全員に掛ける場合の明確な改稿案と確認事項を述べる。",
+        "instructions": "曖昧な仕様を編集する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は revise と等位要素の並行性。新しい設問にはこの章の用法から場面に合う語を選ぶ（ambiguous、quantify、redundant、omission）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。並列の文法形式をそろえるだけでなく、条件の及ぶ対象と責任者を復元できることを重視。決まっていない範囲を推測で一案に固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U07-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「並べて読む項目の切れ目と、最後に訂正された対象を区別する。」。並列項目の修飾範囲を確かめ、義務の強さを保つ仕様編集が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "曖昧な仕様を編集する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は revise と等位要素の並行性。新しい設問にはこの章の用法から場面に合う語を選ぶ（ambiguous、quantify、redundant、omission）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。並列の文法形式をそろえるだけでなく、条件の及ぶ対象と責任者を復元できることを重視。決まっていない範囲を推測で一案に固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U07-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「担当者は到着時刻を記録し、部屋番号の確認、必要なら鍵を交換すること」を英語の仕様に直す。前二項は必須で、鍵の交換だけが必要時であると読める並列構造にする。",
+        "instructions": "曖昧な仕様を編集する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は revise と等位要素の並行性。新しい設問にはこの章の用法から場面に合う語を選ぶ（ambiguous、quantify、redundant、omission）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。並列の文法形式をそろえるだけでなく、条件の及ぶ対象と責任者を復元できることを重視。決まっていない範囲を推測で一案に固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U07-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "文書担当として、送信前に表と図を点検し、外部向けの場合だけ要約を添える手順を読み上げる。「点検も外部向けだけですか」に、条件を独立した文に移して答える。",
+        "instructions": "曖昧な仕様を編集する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は revise と等位要素の並行性。新しい設問にはこの章の用法から場面に合う語を選ぶ（ambiguous、quantify、redundant、omission）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。並列の文法形式をそろえるだけでなく、条件の及ぶ対象と責任者を復元できることを重視。決まっていない範囲を推測で一案に固定しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

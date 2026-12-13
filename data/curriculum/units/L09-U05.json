@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U05",
+  "rightsRef": "author",
+  "title": "論文・技術規格の批判的読解",
+  "prerequisites": [
+    "L09-U04"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U05-goal-reading",
+      "skill": "reading",
+      "canDo": "架空規格が義務を課す対象と、注記や小規模な研究の扱いを初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U05-goal-listening",
+      "skill": "listening",
+      "canDo": "架空規格が義務を課す対象と、注記や小規模な研究の扱いを発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U05-goal-writing",
+      "skill": "writing",
+      "canDo": "架空規格が義務を課す対象と、注記や小規模な研究の扱いを読み手の目的に沿って英文にまとめる",
+      "criterion": "定義域の限定節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U05-goal-speaking",
+      "skill": "speaking",
+      "canDo": "架空規格が義務を課す対象と、注記や小規模な研究の扱いを相手に口頭で伝え、問い返しに応じる",
+      "criterion": "略語の読みと強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U05.focus.criterion",
+    "L09-U05.scene.mandatory",
+    "L09-U05.scene.comply",
+    "L09-U05.scene.advisory",
+    "L09-U05.scene.exemption"
+  ],
+  "constructionRefs": [
+    "L09-U05.standard",
+    "L09-U05.usage.mandatory",
+    "L09-U05.usage.advisory"
+  ],
+  "phonologyRefs": [
+    "L09-U05.sound.standard"
+  ],
+  "coaching": {
+    "from": "L09-U05-diagnosis",
+    "previous": "L08-U09",
+    "activity": "L08-U09-explanation",
+    "repair": "注記の推奨を義務にしたら、対象と助動詞、例の三つを抜き出す。別の架空規定で対象外の事例を一つ作って判定する。",
+    "retry": "L09-U05-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U05-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Records created after July 1 must carry a location code. Note that earlier records may include one. A trial found fewer errors in two offices that used codes.　この架空規格の義務対象と任意の範囲を区別し、調査結果が対象を広げる根拠になるか述べてください。",
+        "instructions": "規格の要求と注記を区別する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は criterion と定義域の限定節。新しい設問にはこの章の用法から場面に合う語を選ぶ（mandatory、comply、advisory、exemption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。対象を定める条件、義務の強さ、出典の性格を別々に扱う。対象外を禁止と取り違えず、調査対象を超える推奨には追加根拠を求める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U05-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「架空の受入基準で識別子を要する対象と、参考に示された保存形式を聞いてください。」。架空規格が義務を課す対象と、注記や小規模な研究の扱いが分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "規格の要求と注記を区別する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は criterion と定義域の限定節。新しい設問にはこの章の用法から場面に合う語を選ぶ（mandatory、comply、advisory、exemption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。対象を定める条件、義務の強さ、出典の性格を別々に扱う。対象外を禁止と取り違えず、調査対象を超える推奨には追加根拠を求める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U05-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "架空の指針では公開用の図だけが説明文を必須とし、内部用は対象外です。注記は二文以内を推奨します。対象を限定した規定と参考情報を分け、内部用にも適用したいという自分の案を追記してください。",
+        "instructions": "規格の要求と注記を区別する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は criterion と定義域の限定節。新しい設問にはこの章の用法から場面に合う語を選ぶ（mandatory、comply、advisory、exemption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。対象を定める条件、義務の強さ、出典の性格を別々に扱う。対象外を禁止と取り違えず、調査対象を超える推奨には追加根拠を求める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U05-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "規格審査員として、月曜以降の注文だけに番号が必要な架空規定を説明してください。旧注文にも番号があるという反論に対し、実際の運用と適合性判断の違いを述べてください。",
+        "instructions": "規格の要求と注記を区別する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は criterion と定義域の限定節。新しい設問にはこの章の用法から場面に合う語を選ぶ（mandatory、comply、advisory、exemption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。対象を定める条件、義務の強さ、出典の性格を別々に扱う。対象外を禁止と取り違えず、調査対象を超える推奨には追加根拠を求める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

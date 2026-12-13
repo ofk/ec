@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U11",
+  "rightsRef": "author",
+  "title": "自立学習の診断と反復ループ",
+  "prerequisites": [
+    "L06-U10"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U11-goal-reading",
+      "skill": "reading",
+      "canDo": "再試行による速度と正確さの変化、予想外の結果を受けた練習の選択を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U11-goal-listening",
+      "skill": "listening",
+      "canDo": "再試行による速度と正確さの変化、予想外の結果を受けた練習の選択を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U11-goal-writing",
+      "skill": "writing",
+      "canDo": "再試行による速度と正確さの変化、予想外の結果を受けた練習の選択を読み手の目的に沿って英文にまとめる",
+      "criterion": "結果を表す不定詞を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U11-goal-speaking",
+      "skill": "speaking",
+      "canDo": "再試行による速度と正確さの変化、予想外の結果を受けた練習の選択を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "比較する速度と正確さに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U11.focus.improve",
+    "L06-U11.scene.creature",
+    "L06-U11.scene.evolve",
+    "L06-U11.scene.clothing",
+    "L06-U11.scene.partnership",
+    "L06-U11.scene.participation",
+    "L06-U11.scene.clause",
+    "L06-U11.scene.penalty",
+    "L06-U11.scene.chamber",
+    "L06-U11.scene.fancy",
+    "L06-U11.scene.poetry",
+    "L06-U11.scene.chat",
+    "L06-U11.scene.sake"
+  ],
+  "constructionRefs": [
+    "L06-U11.monitor",
+    "L06-U11.usage.creature",
+    "L06-U11.usage.partnership",
+    "L06-U11.usage.penalty",
+    "L06-U11.usage.fancy"
+  ],
+  "phonologyRefs": [
+    "L06-U11.sound.feedback"
+  ],
+  "coaching": {
+    "from": "L06-U11-diagnosis",
+    "previous": "L04-U05",
+    "activity": "L04-U05-explanation",
+    "repair": "意図した目的と実際の結果を混ぜたら「何のためか」に答える句を先に抜き出す。別の試行記録で予想と結果を二行に分ける。",
+    "retry": "L06-U11-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U11",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U11-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I read the second report in half the time, only to find that I had missed both dates. I had read the first one without errors.　速さと正確さがそれぞれどう変わりましたか。次に確かめる点を一つ挙げてください。",
+        "instructions": "再試行結果を評価する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は improve と結果を表す不定詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（creature、evolve、clothing、partnership、participation、clause、penalty、chamber、fancy、poetry、chat、sake）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。不定詞が示す実際の帰結と目的を分ける。速度上昇だけを改善とせず、本人の自信や練習回数を加点しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U11-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「初回と再試行の時間と正答数を聞き比べてください。」。再試行による速度と正確さの変化、予想外の結果を受けた練習の選択が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "再試行結果を評価する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は improve と結果を表す不定詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（creature、evolve、clothing、partnership、participation、clause、penalty、chamber、fancy、poetry、chat、sake）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。不定詞が示す実際の帰結と目的を分ける。速度上昇だけを改善とせず、本人の自信や練習回数を加点しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U11-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "同じ長さの録音で、初回は四分で六問、二回目は五分で九問正解でした。各十問です。速く解けると期待していたことと予想外の結果を不定詞で示し、次の初見課題で確認する点を書いてください。",
+        "instructions": "再試行結果を評価する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は improve と結果を表す不定詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（creature、evolve、clothing、partnership、participation、clause、penalty、chamber、fancy、poetry、chat、sake）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。不定詞が示す実際の帰結と目的を分ける。速度上昇だけを改善とせず、本人の自信や練習回数を加点しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U11-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "学習者として前回より速く説明できたが地名を二つ落としたと報告し、対策を一つ選んでください。効果をどう確かめるか聞かれたら初見の別課題で比べる方法を答えてください。",
+        "instructions": "再試行結果を評価する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は improve と結果を表す不定詞。新しい設問にはこの章の用法から場面に合う語を選ぶ（creature、evolve、clothing、partnership、participation、clause、penalty、chamber、fancy、poetry、chat、sake）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。不定詞が示す実際の帰結と目的を分ける。速度上昇だけを改善とせず、本人の自信や練習回数を加点しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

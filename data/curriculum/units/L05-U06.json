@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U06",
+  "rightsRef": "author",
+  "title": "関係節・非定形節の拡張",
+  "prerequisites": [
+    "L05-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L05-U06-goal-reading",
+      "skill": "reading",
+      "canDo": "参加者の一部を指定する説明と全員への補足を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L05-U06-goal-listening",
+      "skill": "listening",
+      "canDo": "参加者の一部を指定する説明と全員への補足を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L05-U06-goal-writing",
+      "skill": "writing",
+      "canDo": "参加者の一部を指定する説明と全員への補足を読み手の目的に沿って英文にまとめる",
+      "criterion": "関係節と分詞節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L05-U06-goal-speaking",
+      "skill": "speaking",
+      "canDo": "参加者の一部を指定する説明と全員への補足を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "関係節と挿入の切れ目に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L05-U06.focus.include",
+    "L05-U06.scene.button",
+    "L05-U06.scene.tap",
+    "L05-U06.scene.occasionally",
+    "L05-U06.scene.burden",
+    "L05-U06.scene.shareholder",
+    "L05-U06.scene.criticize",
+    "L05-U06.scene.desert",
+    "L05-U06.scene.mate",
+    "L05-U06.scene.discovery",
+    "L05-U06.scene.bowl",
+    "L05-U06.scene.lip",
+    "L05-U06.scene.philosophy",
+    "L05-U06.scene.attribute",
+    "L05-U06.scene.resistance",
+    "L05-U06.scene.frequency"
+  ],
+  "constructionRefs": [
+    "L05-U06.nonfinite",
+    "L05-U06.usage.button",
+    "L05-U06.usage.burden",
+    "L05-U06.usage.desert",
+    "L05-U06.usage.bowl",
+    "L05-U06.usage.philosophy"
+  ],
+  "phonologyRefs": [
+    "L05-U06.sound.relative"
+  ],
+  "coaching": {
+    "from": "L05-U06-diagnosis",
+    "previous": "L04-U03",
+    "activity": "L04-U03-explanation",
+    "repair": "対象に全員を入れてしまったら、候補の一覧から関係節に合う人だけを残す。次は短い分詞句を節に戻して対象が一致するか確かめる。",
+    "retry": "L05-U06-transfer"
+  },
+  "exam": {
+    "id": "test-L05-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L05-U06-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Include only the students taking the morning class in the first group. The teachers, who all arrive later, will meet the second group. 誰を第一組に含めますか。先生について何が分かりますか。",
+        "instructions": "対象者を限定する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は include と関係節と分詞節。新しい設問にはこの章の用法から場面に合う語を選ぶ（button、tap、occasionally、burden、shareholder、criticize、desert、mate、discovery、bowl、lip、philosophy、attribute、resistance、frequency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。関係節や分詞句を外したとき対象が増える場合と、補足だけが消える場合を区別する。区切りに加え人数・内容を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L05-U06-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「休憩に入る人と、仕事を続ける人を区切りから特定してください。」。参加者の一部を指定する説明と全員への補足が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "対象者を限定する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は include と関係節と分詞節。新しい設問にはこの章の用法から場面に合う語を選ぶ（button、tap、occasionally、burden、shareholder、criticize、desert、mate、discovery、bowl、lip、philosophy、attribute、resistance、frequency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。関係節や分詞句を外したとき対象が増える場合と、補足だけが消える場合を区別する。区切りに加え人数・内容を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L05-U06-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "会員のうち先月入った人だけを名簿に含めます。受付担当三人は全員経験者で、全員に名簿を送ります。限定と補足が分かる英語の連絡を書いてください。",
+        "instructions": "対象者を限定する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は include と関係節と分詞節。新しい設問にはこの章の用法から場面に合う語を選ぶ（button、tap、occasionally、burden、shareholder、criticize、desert、mate、discovery、bowl、lip、philosophy、attribute、resistance、frequency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。関係節や分詞句を外したとき対象が増える場合と、補足だけが消える場合を区別する。区切りに加え人数・内容を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L05-U06-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "講演の主催者として、質問を準備した人だけに一列に並ぶよう英語で伝えてください。相手が「聞くだけの人もですか」と尋ねたら対象を言い直してください。",
+        "instructions": "対象者を限定する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は include と関係節と分詞節。新しい設問にはこの章の用法から場面に合う語を選ぶ（button、tap、occasionally、burden、shareholder、criticize、desert、mate、discovery、bowl、lip、philosophy、attribute、resistance、frequency）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。関係節や分詞句を外したとき対象が増える場合と、補足だけが消える場合を区別する。区切りに加え人数・内容を根拠にした説明を認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

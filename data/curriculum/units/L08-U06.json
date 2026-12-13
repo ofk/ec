@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U06",
+  "rightsRef": "author",
+  "title": "レビュー・提案・反対意見",
+  "prerequisites": [
+    "L08-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U06-goal-reading",
+      "skill": "reading",
+      "canDo": "設計レビューでの婉曲な異議と、相手の目的を保つ代案を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U06-goal-listening",
+      "skill": "listening",
+      "canDo": "設計レビューでの婉曲な異議と、相手の目的を保つ代案を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U06-goal-writing",
+      "skill": "writing",
+      "canDo": "設計レビューでの婉曲な異議と、相手の目的を保つ代案を読み手の目的に沿って英文にまとめる",
+      "criterion": "婉曲な反対表現を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U06-goal-speaking",
+      "skill": "speaking",
+      "canDo": "設計レビューでの婉曲な異議と、相手の目的を保つ代案を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "反対を緩和する音調に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U06.focus.concern",
+    "L08-U06.scene.wander",
+    "L08-U06.scene.empire",
+    "L08-U06.scene.subsequently",
+    "L08-U06.scene.attendance",
+    "L08-U06.scene.suspend",
+    "L08-U06.scene.ownership",
+    "L08-U06.scene.qualification",
+    "L08-U06.scene.functional"
+  ],
+  "constructionRefs": [
+    "L08-U06.objection",
+    "L08-U06.usage.wander",
+    "L08-U06.usage.attendance",
+    "L08-U06.usage.ownership"
+  ],
+  "phonologyRefs": [
+    "L08-U06.sound.stance"
+  ],
+  "coaching": {
+    "from": "L08-U06-diagnosis",
+    "previous": "L06-U08",
+    "activity": "L06-U08-explanation",
+    "repair": "疑問文を単なる情報要求と読んだら、その問いの後に相手に望む行動を書き出す。別のレビューで賛同点と変更案を分け、反対の理由を添える。",
+    "retry": "L08-U06-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U06-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "A single weekly update would reduce interruptions. My concern is that a Friday correction could then wait six days. Could we publish urgent changes separately? 何を支持し、何を心配し、どの変更を求めていますか。",
+        "instructions": "提案に建設的に反論する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は concern と婉曲な反対表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（wander、empire、subsequently、attendance、suspend、ownership、qualification、functional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。相手の目標を保つ代案か、懸念が実際の条件に結び付くかを見る。口調だけで賛否を判断せず、明示された反対部分と実行案を採点する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U06-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「相手が認めた利点と、控えめな反対が向けられた部分を区別してください。」。設計レビューでの婉曲な異議と、相手の目的を保つ代案が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "提案に建設的に反論する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は concern と婉曲な反対表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（wander、empire、subsequently、attendance、suspend、ownership、qualification、functional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。相手の目標を保つ代案か、懸念が実際の条件に結び付くかを見る。口調だけで賛否を判断せず、明示された反対部分と実行案を採点する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U06-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "写真を一枚に制限すれば送信は速くなりますが、傷のある商品の写真は二方向から必要です。提案の利点を認め、具体的懸念と条件付きの代案を英語のレビューコメントにしてください。",
+        "instructions": "提案に建設的に反論する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は concern と婉曲な反対表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（wander、empire、subsequently、attendance、suspend、ownership、qualification、functional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。相手の目標を保つ代案か、懸念が実際の条件に結び付くかを見る。口調だけで賛否を判断せず、明示された反対部分と実行案を採点する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U06-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "設計者として、会議の記録を短くするため参加者名を全部消す案に英語で穏やかに反対してください。「名前の入力が負担です」と言われたら担当者だけ残す案を示し、相手の意見を聞いてください。",
+        "instructions": "提案に建設的に反論する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は concern と婉曲な反対表現。新しい設問にはこの章の用法から場面に合う語を選ぶ（wander、empire、subsequently、attendance、suspend、ownership、qualification、functional）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。相手の目標を保つ代案か、懸念が実際の条件に結び付くかを見る。口調だけで賛否を判断せず、明示された反対部分と実行案を採点する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U02",
+  "rightsRef": "author",
+  "title": "聴解のボトルネック診断",
+  "prerequisites": [
+    "L06-U01"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U02-goal-reading",
+      "skill": "reading",
+      "canDo": "聞き落とした数値の単位と、確認を経た確定値を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U02-goal-listening",
+      "skill": "listening",
+      "canDo": "聞き落とした数値の単位と、確認を経た確定値を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U02-goal-writing",
+      "skill": "writing",
+      "canDo": "聞き落とした数値の単位と、確認を経た確定値を読み手の目的に沿って英文にまとめる",
+      "criterion": "聞き返しと補足疑問を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U02-goal-speaking",
+      "skill": "speaking",
+      "canDo": "聞き落とした数値の単位と、確認を経た確定値を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "数字の十台と十の倍数に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U02.focus.miss",
+    "L06-U02.scene.permission",
+    "L06-U02.scene.valley",
+    "L06-U02.scene.float",
+    "L06-U02.scene.mad",
+    "L06-U02.scene.greatly",
+    "L06-U02.scene.impressive",
+    "L06-U02.scene.visible",
+    "L06-U02.scene.electric",
+    "L06-U02.scene.violent",
+    "L06-U02.scene.evolution",
+    "L06-U02.scene.awareness",
+    "L06-U02.scene.slave"
+  ],
+  "constructionRefs": [
+    "L06-U02.repair",
+    "L06-U02.usage.permission",
+    "L06-U02.usage.mad",
+    "L06-U02.usage.visible",
+    "L06-U02.usage.evolution"
+  ],
+  "phonologyRefs": [
+    "L06-U02.sound.repair"
+  ],
+  "coaching": {
+    "from": "L06-U02-diagnosis",
+    "previous": "L03-U11",
+    "activity": "L03-U11-explanation",
+    "repair": "最初の数を記憶したままなら、訂正の前後で音声を分けて数値を二欄に書く。別の注文で単位まで復唱し確認する。",
+    "retry": "L06-U02-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U02-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I missed the price on the phone. Was it thirteen or thirty dollars per box? We need four boxes.　発注前に何を聞き直しますか。数量と単価を分けて答えてください。",
+        "instructions": "不明な数値を確認する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は miss と聞き返しと補足疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（permission、valley、float、mad、greatly、impressive、visible、electric、violent、evolution、awareness、slave）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。聞き返す対象と単位、訂正後の復唱を優先する。組分けの計算だけの誤りと数詞の混同を区別し、強勢だけで判断しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U02-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「最初の聞き取りがどう訂正されたか、人数と出発時刻を聞き取ってください。」。聞き落とした数値の単位と、確認を経た確定値が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "不明な数値を確認する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は miss と聞き返しと補足疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（permission、valley、float、mad、greatly、impressive、visible、electric、violent、evolution、awareness、slave）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。聞き返す対象と単位、訂正後の復唱を優先する。組分けの計算だけの誤りと数詞の混同を区別し、強勢だけで判断しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U02-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "作業時間が十五分か五十分か聞き取れませんでした。担当者に単位を添えて二択で尋ね、いつ開始するかも質問してください。",
+        "instructions": "不明な数値を確認する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は miss と聞き返しと補足疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（permission、valley、float、mad、greatly、impressive、visible、electric、violent、evolution、awareness、slave）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。聞き返す対象と単位、訂正後の復唱を優先する。組分けの計算だけの誤りと数詞の混同を区別し、強勢だけで判断しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U02-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "注文係として相手が告げる冊数を聞き返してください。相手は十八冊か八十冊の一方を口頭で指定し、確認後に「何冊ずつ二組に分けますか」と尋ねます。合計を言い直して応じてください。",
+        "instructions": "不明な数値を確認する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は miss と聞き返しと補足疑問。新しい設問にはこの章の用法から場面に合う語を選ぶ（permission、valley、float、mad、greatly、impressive、visible、electric、violent、evolution、awareness、slave）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。聞き返す対象と単位、訂正後の復唱を優先する。組分けの計算だけの誤りと数詞の混同を区別し、強勢だけで判断しない。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

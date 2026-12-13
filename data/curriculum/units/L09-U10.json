@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U10",
+  "rightsRef": "author",
+  "title": "自発的な説明・プレゼン・追質問",
+  "prerequisites": [
+    "L09-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L09-U10-goal-reading",
+      "skill": "reading",
+      "canDo": "即興の質疑で訂正する前提と、答えるべき懸念の再定式化を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L09-U10-goal-listening",
+      "skill": "listening",
+      "canDo": "即興の質疑で訂正する前提と、答えるべき懸念の再定式化を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L09-U10-goal-writing",
+      "skill": "writing",
+      "canDo": "即興の質疑で訂正する前提と、答えるべき懸念の再定式化を読み手の目的に沿って英文にまとめる",
+      "criterion": "回答の再定式化を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L09-U10-goal-speaking",
+      "skill": "speaking",
+      "canDo": "即興の質疑で訂正する前提と、答えるべき懸念の再定式化を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "自己修復直後の強勢に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L09-U10.focus.respond",
+    "L09-U10.scene.misleading",
+    "L09-U10.scene.premise",
+    "L09-U10.scene.challenge",
+    "L09-U10.scene.assumption"
+  ],
+  "constructionRefs": [
+    "L09-U10.spontaneous",
+    "L09-U10.usage.misleading",
+    "L09-U10.usage.challenge"
+  ],
+  "phonologyRefs": [
+    "L09-U10.sound.spontaneous"
+  ],
+  "coaching": {
+    "from": "L09-U10-diagnosis",
+    "previous": "L09-U02",
+    "activity": "L09-U02-explanation",
+    "repair": "質問の前提まで引き受けたら、暗に置かれた事実を一文で抜き出す。別の質疑でその事実の根拠を見直し、問いを言い換えてから返答する。",
+    "retry": "L09-U10-transfer"
+  },
+  "exam": {
+    "id": "test-L09-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 60,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L09-U10-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "A reviewer asks why the center abandoned evening classes. The latest timetable lists evening classes on Tuesdays but none on Fridays. The trial covers this month only. 質問に潜む二つの一般化を指摘し、受講希望者の懸念に答えられる問いに直す。",
+        "instructions": "即興で質問の前提を正す。別の資料を用意し、本文のどこが根拠になるかも問う。重点は respond と回答の再定式化。新しい設問にはこの章の用法から場面に合う語を選ぶ（misleading、premise、challenge、assumption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。質問全体を退けず、何を訂正し何には答えられるかを示す。言い直した語に焦点を移し、未確認の効果や相手の意図を決めつけないこともみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L09-U10-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「言い直し直後の強調と、最後に残った問いを拾う。」。即興の質疑で訂正する前提と、答えるべき懸念の再定式化が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "即興で質問の前提を正す。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は respond と回答の再定式化。新しい設問にはこの章の用法から場面に合う語を選ぶ（misleading、premise、challenge、assumption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。質問全体を退けず、何を訂正し何には答えられるかを示す。言い直した語に焦点を移し、未確認の効果や相手の意図を決めつけないこともみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L09-U10-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「なぜ全地域で料金を上げたのか」と聞かれた。変更は二地域の週末のみで年内の試行である。誤解を責めず、影響範囲、確認できた事実、評価に必要なデータを含む返答を書く。",
+        "instructions": "即興で質問の前提を正す。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は respond と回答の再定式化。新しい設問にはこの章の用法から場面に合う語を選ぶ（misleading、premise、challenge、assumption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。質問全体を退けず、何を訂正し何には答えられるかを示す。言い直した語に焦点を移し、未確認の効果や相手の意図を決めつけないこともみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L09-U10-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "提案者として、試験導入の参加者が自主応募の十人だったと説明する。「全社員に有効と証明済みなら、拡大を待つ理由は」と突然問われたら前提を訂正し、反対意見も検証できる次の試験を示す。",
+        "instructions": "即興で質問の前提を正す。応答を受けて追質問し、やり取りの中で意味を確認する。重点は respond と回答の再定式化。新しい設問にはこの章の用法から場面に合う語を選ぶ（misleading、premise、challenge、assumption）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。質問全体を退けず、何を訂正し何には答えられるかを示す。言い直した語に焦点を移し、未確認の効果や相手の意図を決めつけないこともみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

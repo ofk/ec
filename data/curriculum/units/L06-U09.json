@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U09",
+  "rightsRef": "author",
+  "title": "会話の修復・言い換え",
+  "prerequisites": [
+    "L06-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L06-U09-goal-reading",
+      "skill": "reading",
+      "canDo": "誤解された語と、言い換えで確認した合意内容を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L06-U09-goal-listening",
+      "skill": "listening",
+      "canDo": "誤解された語と、言い換えで確認した合意内容を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L06-U09-goal-writing",
+      "skill": "writing",
+      "canDo": "誤解された語と、言い換えで確認した合意内容を読み手の目的に沿って英文にまとめる",
+      "criterion": "言い換えを導く同格を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L06-U09-goal-speaking",
+      "skill": "speaking",
+      "canDo": "誤解された語と、言い換えで確認した合意内容を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "聞き返す語への焦点に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L06-U09.focus.repeat",
+    "L06-U09.scene.personnel",
+    "L06-U09.scene.disagree",
+    "L06-U09.scene.tackle",
+    "L06-U09.scene.imagination",
+    "L06-U09.scene.insight",
+    "L06-U09.scene.joy",
+    "L06-U09.scene.forever",
+    "L06-U09.scene.pregnant",
+    "L06-U09.scene.exceed",
+    "L06-U09.scene.expenditure",
+    "L06-U09.scene.reliable",
+    "L06-U09.scene.gear"
+  ],
+  "constructionRefs": [
+    "L06-U09.clarify",
+    "L06-U09.usage.personnel",
+    "L06-U09.usage.imagination",
+    "L06-U09.usage.forever",
+    "L06-U09.usage.exceed",
+    "L06-U09.usage.reliable"
+  ],
+  "phonologyRefs": [
+    "L06-U09.sound.rephrase"
+  ],
+  "coaching": {
+    "from": "L06-U09-diagnosis",
+    "previous": "L04-U04",
+    "activity": "L04-U04-explanation",
+    "repair": "確認したい語と回答を混同したら、何を尋ねたかと確定した内容を分けて伝える。別のやり取りで曖昧な名詞に説明を添え、相手に復唱を求める。",
+    "retry": "L06-U09-transfer"
+  },
+  "exam": {
+    "id": "test-L06-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 40,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L06-U09-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "By the last copy I mean the one with the final changes, not the last one we printed. Could you repeat which copy you'll send? どの二つの意味が混同され、相手には何を求めていますか。",
+        "instructions": "誤解を訂正し合意を取る。別の資料を用意し、本文のどこが根拠になるかも問う。重点は repeat と言い換えを導く同格。新しい設問にはこの章の用法から場面に合う語を選ぶ（personnel、disagree、tackle、imagination、insight、joy、forever、pregnant、exceed、expenditure、reliable、gear）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。何を聞き返すかが発話で分かり、同格の説明が訂正対象と一致するかを見る。相手の復唱が正しい場合と誤っている場合で応答を変えられるかも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L06-U09-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「聞き返した語と訂正後の集合場所を特定してください。」。誤解された語と、言い換えで確認した合意内容が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "誤解を訂正し合意を取る。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は repeat と言い換えを導く同格。新しい設問にはこの章の用法から場面に合う語を選ぶ（personnel、disagree、tackle、imagination、insight、joy、forever、pregnant、exceed、expenditure、reliable、gear）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。何を聞き返すかが発話で分かり、同格の説明が訂正対象と一致するかを見る。相手の復唱が正しい場合と誤っている場合で応答を変えられるかも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L06-U09-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「次の週」が伝わらなかった同僚へ、会議は今週の金曜の七日でなく、翌週の金曜の十四日だと言い換え、日付の確認を求める短い英語の文を書いてください。",
+        "instructions": "誤解を訂正し合意を取る。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は repeat と言い換えを導く同格。新しい設問にはこの章の用法から場面に合う語を選ぶ（personnel、disagree、tackle、imagination、insight、joy、forever、pregnant、exceed、expenditure、reliable、gear）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。何を聞き返すかが発話で分かり、同格の説明が訂正対象と一致するかを見る。相手の復唱が正しい場合と誤っている場合で応答を変えられるかも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L06-U09-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "窓口係として、旅行者が「港行き」と「公園行き」を混同したので、英語で行き先を聞き返し、港行きが三番のバスだと言い直してください。相手の復唱を聞いて合意できたか応じてください。",
+        "instructions": "誤解を訂正し合意を取る。応答を受けて追質問し、やり取りの中で意味を確認する。重点は repeat と言い換えを導く同格。新しい設問にはこの章の用法から場面に合う語を選ぶ（personnel、disagree、tackle、imagination、insight、joy、forever、pregnant、exceed、expenditure、reliable、gear）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。何を聞き返すかが発話で分かり、同格の説明が訂正対象と一致するかを見る。相手の復唱が正しい場合と誤っている場合で応答を変えられるかも確認する。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U12",
+  "rightsRef": "author",
+  "title": "B2前半総合・初見技術記事",
+  "prerequisites": [
+    "L07-U11"
+  ],
+  "objectives": [
+    {
+      "id": "L07-U12-goal-reading",
+      "skill": "reading",
+      "canDo": "技術記事の一般化と挿入された条件、反論を支える観測を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L07-U12-goal-listening",
+      "skill": "listening",
+      "canDo": "技術記事の一般化と挿入された条件、反論を支える観測を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L07-U12-goal-writing",
+      "skill": "writing",
+      "canDo": "技術記事の一般化と挿入された条件、反論を支える観測を読み手の目的に沿って英文にまとめる",
+      "criterion": "主張を限定する挿入節を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L07-U12-goal-speaking",
+      "skill": "speaking",
+      "canDo": "技術記事の一般化と挿入された条件、反論を支える観測を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "挿入句での音域の変化に注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L07-U12.focus.claim",
+    "L07-U12.scene.hook",
+    "L07-U12.scene.vessel",
+    "L07-U12.scene.liquid",
+    "L07-U12.scene.slope",
+    "L07-U12.scene.genuine",
+    "L07-U12.scene.happiness",
+    "L07-U12.scene.panic"
+  ],
+  "constructionRefs": [
+    "L07-U12.critique",
+    "L07-U12.usage.hook",
+    "L07-U12.usage.liquid",
+    "L07-U12.usage.genuine"
+  ],
+  "phonologyRefs": [
+    "L07-U12.sound.critique"
+  ],
+  "coaching": {
+    "from": "L07-U12-diagnosis",
+    "previous": "L07-U09",
+    "activity": "L07-U09-explanation",
+    "repair": "調査範囲と主張範囲を重ねてしまったら、記事中の全称と例外を集合に分ける。次の記事では確かめた範囲の外に出る主張を一つ拾い、根拠を添えて反論する。",
+    "retry": "L07-U12-transfer"
+  },
+  "exam": {
+    "id": "test-L07-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L07-U12-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Our new search tool, the authors claim, cuts the time needed for every search. The trial included experienced staff only. Even in this group, three of the twenty searches took longer than before. 誰のどの主張に、資料内のどの観測から反論できますか。対象者の偏りも述べてください。",
+        "instructions": "初見記事に根拠を添えて反論する。別の資料を用意し、本文のどこが根拠になるかも問う。重点は claim と主張を限定する挿入節。新しい設問にはこの章の用法から場面に合う語を選ぶ（hook、vessel、liquid、slope、genuine、happiness、panic）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。反例一つで全称主張を退けることと、全体が悪化したと主張することを区別する。帰属、限定範囲、反論の根拠が残れば表現の違いを認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L07-U12-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「発言者が支持する範囲と、別の人が述べた留保を聞き分けてください。」。技術記事の一般化と挿入された条件、反論を支える観測が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "初見記事に根拠を添えて反論する。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は claim と主張を限定する挿入節。新しい設問にはこの章の用法から場面に合う語を選ぶ（hook、vessel、liquid、slope、genuine、happiness、panic）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。反例一つで全称主張を退けることと、全体が悪化したと主張することを区別する。帰属、限定範囲、反論の根拠が残れば表現の違いを認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L07-U12-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "記事は「毎日すべての店で待ち時間が減った」と主張。記録があるのは平日の三店で、うち一店は木曜に増加しました。出典を示す挿入節と反例を使い、記事に寄せる英語の短い反論を書いてください。",
+        "instructions": "初見記事に根拠を添えて反論する。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は claim と主張を限定する挿入節。新しい設問にはこの章の用法から場面に合う語を選ぶ（hook、vessel、liquid、slope、genuine、happiness、panic）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。反例一つで全称主張を退けることと、全体が悪化したと主張することを区別する。帰属、限定範囲、反論の根拠が残れば表現の違いを認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L07-U12-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "評価担当者として、試験参加者二十人中十五人は新しい入力画面を好んだという事実を英語で紹介してください。「新人も全員使いやすいはずだ」という意見に、新人の参加は未確認だと添えて応じてください。",
+        "instructions": "初見記事に根拠を添えて反論する。応答を受けて追質問し、やり取りの中で意味を確認する。重点は claim と主張を限定する挿入節。新しい設問にはこの章の用法から場面に合う語を選ぶ（hook、vessel、liquid、slope、genuine、happiness、panic）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。反例一つで全称主張を退けることと、全体が悪化したと主張することを区別する。帰属、限定範囲、反論の根拠が残れば表現の違いを認める。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

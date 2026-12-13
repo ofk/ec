@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U10",
+  "rightsRef": "author",
+  "title": "複数資料の要約・根拠の提示",
+  "prerequisites": [
+    "L08-U09"
+  ],
+  "objectives": [
+    {
+      "id": "L08-U10-goal-reading",
+      "skill": "reading",
+      "canDo": "二資料の対象範囲、出典の帰属、食い違って見える数値を初見の資料から読み取り、根拠を示す",
+      "criterion": "必要な情報を二つ以上、元の表現と結び付けて説明する"
+    },
+    {
+      "id": "L08-U10-goal-listening",
+      "skill": "listening",
+      "canDo": "二資料の対象範囲、出典の帰属、食い違って見える数値を発話から聞き取り、要点と細部を分ける",
+      "criterion": "台本を見ずに要点と指定された詳細を区別して再現する"
+    },
+    {
+      "id": "L08-U10-goal-writing",
+      "skill": "writing",
+      "canDo": "二資料の対象範囲、出典の帰属、食い違って見える数値を読み手の目的に沿って英文にまとめる",
+      "criterion": "出典を帰属させる挿入句を使い、指定の内容が読み手に正確に伝わる形にする"
+    },
+    {
+      "id": "L08-U10-goal-speaking",
+      "skill": "speaking",
+      "canDo": "二資料の対象範囲、出典の帰属、食い違って見える数値を相手に口頭で伝え、問い返しに応じる",
+      "criterion": "出典と主張の区切りに注意して意図を伝え、追加の質問にも即して答える"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L08-U10.focus.source",
+    "L08-U10.scene.fragment",
+    "L08-U10.scene.module",
+    "L08-U10.scene.density",
+    "L08-U10.scene.listener",
+    "L08-U10.scene.faithfully",
+    "L08-U10.scene.immigration",
+    "L08-U10.scene.ugly",
+    "L08-U10.scene.tender"
+  ],
+  "constructionRefs": [
+    "L08-U10.synthesis",
+    "L08-U10.usage.fragment",
+    "L08-U10.usage.listener",
+    "L08-U10.usage.ugly"
+  ],
+  "phonologyRefs": [
+    "L08-U10.sound.source"
+  ],
+  "coaching": {
+    "from": "L08-U10-diagnosis",
+    "previous": "L07-U10",
+    "activity": "L07-U10-explanation",
+    "repair": "複数資料を一人の断定にまとめたら、発言者別の間接報告を復習する。別の二資料から値と出典を対にして抜き出し、同じ条件だけを比較する。",
+    "retry": "L08-U10-transfer"
+  },
+  "exam": {
+    "id": "test-L08-U10",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 50,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L08-U10-goal-reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The daily report says forty requests were closed on Tuesday. According to the shift notes, the morning staff handled fifteen and left five open. 二資料が数えている対象と時間帯を比べ、数字が矛盾すると断言できるか説明する。",
+        "instructions": "二資料の共通点と差を示す。別の資料を用意し、本文のどこが根拠になるかも問う。重点は source と出典を帰属させる挿入句。新しい設問にはこの章の用法から場面に合う語を選ぶ（fragment、module、density、listener、faithfully、immigration、ugly、tender）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容の把握3点、根拠との対応2点。日本語での正確な説明も認める。主張ごとに資料名が追えること、集計の範囲・上限と実績を混同しないこと、本人の推測と提案を資料の記載から分けたことをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L08-U10-goal-listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "聞く点は「挿入された出典と、発言者自身の判断を分ける。」。二資料の対象範囲、出典の帰属、食い違って見える数値が分かる初見の英語を作り、音声だけで提示する。固有名詞と数値の置換だけの出題はしない。",
+        "instructions": "二資料の共通点と差を示す。聞く観点だけを先に伝え、英語の音声で二度まで提示する。重点は source と出典を帰属させる挿入句。新しい設問にはこの章の用法から場面に合う語を選ぶ（fragment、module、density、listener、faithfully、immigration、ugly、tender）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "要点3点、詳細2点。意味を損なわない綴りの差を許容する。主張ごとに資料名が追えること、集計の範囲・上限と実績を混同しないこと、本人の推測と提案を資料の記載から分けたことをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L08-U10-goal-writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "工場の記録は完成品二百台、配送記録は発送済み百八十台、両方とも金曜分とする。出典を文中に示して要約し、残り二十台について確認すべき点を一つ書く。",
+        "instructions": "二資料の共通点と差を示す。相手と目的を示し、伝えるべき情報を二点以上指定する。重点は source と出典を帰属させる挿入句。新しい設問にはこの章の用法から場面に合う語を選ぶ（fragment、module、density、listener、faithfully、immigration、ugly、tender）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "目的と内容2点、構文と語法2点、読みやすさと表記1点。主張ごとに資料名が追えること、集計の範囲・上限と実績を混同しないこと、本人の推測と提案を資料の記載から分けたことをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L08-U10-goal-speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "企画者として、調査では夜を希望する人が多く、会場の案内は昼の料金しか載せていないと説明する。「では夜は利用不可ですね」に出典を挙げ、次の確認を提案する。",
+        "instructions": "二資料の共通点と差を示す。応答を受けて追質問し、やり取りの中で意味を確認する。重点は source と出典を帰属させる挿入句。新しい設問にはこの章の用法から場面に合う語を選ぶ（fragment、module、density、listener、faithfully、immigration、ugly、tender）。未習の専門語には説明を添え、未出題語の習得は推定しない。",
+        "rubric": "内容2点、語法1点、聞き取りやすさ1点、追質問への応答1点。特定の地方の発音を要求しない。主張ごとに資料名が追えること、集計の範囲・上限と実績を混同しないこと、本人の推測と提案を資料の記載から分けたことをみる。 指定されていない表現は自然で意味の合う別解を認める。対象技能に関係する観点だけで採点する。"
+      }
+    ]
+  }
+}

@@ -226,6 +226,20 @@ const labels = {
     振り返り
   </h2>
   <p>{l.summary}</p>
+  {p.coaching && (
+    <aside class="callout">
+      <strong>つまずいたら</strong>
+      <p>{p.coaching.repair}</p>
+      <a href={"#" + p.coaching.from}>最初の問題を確かめる</a>　
+      <a href={"/units/" + p.coaching.previous + "/#" + p.coaching.activity}>
+        {p.coaching.previous} の解説を復習
+      </a>
+      <p>
+        復習したらブラウザーでここに戻り、
+        <a href={"#" + p.coaching.retry}>別の場面で試す</a>。
+      </p>
+    </aside>
+  )}
   {recapCount && (
     <p>
       <a href={"/recap/" + p.id + "/"}>前の章の語彙を使う（{recapCount}問）</a>
