@@ -376,6 +376,23 @@ test("the plural history stays closed until chapter credit and closes on reload"
 });
 
 const recordings = Object.keys(manifest.files).filter((f) => f.endsWith(".wav"));
+test("the learner can resume a scene midway through a long explanation", async ({ page }) => {
+  const id = "L02-U06.usage.community";
+  const href = "/units/L02-U06/#" + id;
+  await page.setViewportSize({ width: 390, height: 780 });
+  await page.goto("/units/L02-U06/");
+  await expect(page.locator("body")).not.toHaveAttribute("data-catalog");
+  await page.locator('[data-block="' + id + '"]').evaluate((el) => el.scrollIntoView());
+  await expect
+    .poll(async () => JSON.parse((await snapshot(page)) ?? "{}").visits?.[0]?.block)
+    .toBe(id);
+  await page.goto("/");
+  await expect(page.locator("#resume")).toHaveAttribute("href", href);
+  await page.click("#resume");
+  await expect(page).toHaveURL(href);
+  await expect(page.locator('[data-block="' + id + '"] h3')).toBeInViewport();
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+});
 test("vocabulary entries retain their rank IDs and show natural spelling", async ({ page }) => {
   await page.goto("/words/L02-U06.scene.TRUE/");
   await expect(page.locator("h1")).toHaveText("true");

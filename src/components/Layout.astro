@@ -17,7 +17,7 @@ const { title, catalog, edition } = Astro.props;
     <meta name="robots" content="noindex" />
     <title>{title} | 英語の教科書</title>
   </head>
-  <body data-catalog={JSON.stringify(catalog)}>
+  <body>
     <header>
       <div class="bar">
         <a href="/" class="brand">
@@ -37,7 +37,7 @@ const { title, catalog, edition } = Astro.props;
     <main>
       {edition === "preview" && (
         <p class="note">
-          部分版 · {catalog.rules.length} / 120 章を収録　独立レビュー前
+          部分版 · {catalog.rules.length} / 120 章を収録　完全版の検証前
         </p>
       )}
       <noscript>

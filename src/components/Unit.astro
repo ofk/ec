@@ -57,7 +57,8 @@ const labels = {
     <section data-block={a.id} id={a.id}>
       {(i === 0 || a === firstRetrieval) && (
         <p class="eyebrow">
-          {i === 0 ? "01　理解する" : "02　使ってみる"}　約10分
+          {i === 0 ? "01　理解する" : "02　使ってみる"}　
+          {contexts.length ? "3場面ずつが目安" : "約10分"}
         </p>
       )}
       <h2>{labels[a.stage]}</h2>
@@ -144,7 +145,7 @@ const labels = {
           const example = l.sentences.find((s) => s.id === g.exampleRef)!;
           const words = l.words.filter((w) => g.lexicalRefs!.includes(w.id));
           return (
-            <section id={g.id} class="panel">
+            <section id={g.id} data-block={g.id} class="panel">
               <p class="eyebrow">
                 場面で覚える　{index + 1} / {contexts.length}
               </p>

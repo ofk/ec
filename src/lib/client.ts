@@ -18,7 +18,12 @@ import {
   type Session,
   type Attempt,
 } from "./progress.ts";
-const catalog: Catalog = JSON.parse(document.body.dataset.catalog!);
+const catalogs = import.meta.glob<Catalog>("../../generated/progress-catalog.json", {
+  eager: true,
+  import: "default",
+});
+const catalog = catalogs["../../generated/progress-catalog.json"];
+if (!catalog) throw Error("Missing progress catalog");
 const find = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const all = (selector: string) => Array.from(document.querySelectorAll<HTMLElement>(selector));
 const area = (id: string) => find<HTMLTextAreaElement>(id);

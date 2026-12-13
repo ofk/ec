@@ -31,17 +31,22 @@ export function readCourse() {
   buildCourse = course;
   return course;
 }
+export function progressCatalog({ lessons, plans, outline }: Course) {
+  return {
+    version: outline.version,
+    rules: plans.map((p) => {
+      const l = lessons.find((row) => row.id === p.id)!;
+      const scenes = l.constructions.filter((g) => g.lexicalRefs);
+      return ruleOf(
+        p,
+        [...l.activities, ...scenes].map((a) => a.id),
+      );
+    }),
+  };
+}
 export function routes(course: Course) {
   const { lessons, plans, outline } = course;
-  const catalog = {
-    version: outline.version,
-    rules: plans.map((p) =>
-      ruleOf(
-        p,
-        lessons.find((l) => l.id === p.id)!.activities.map((a) => a.id),
-      ),
-    ),
-  };
+  const catalog = progressCatalog(course);
   const pages: {
     slug: string;
     title: string;

@@ -1,6 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, writeFileSync, readFileSync, mkdirSync, readdirSync } from "node:fs";
-import { readCourse, routes } from "./site.ts";
+import { progressCatalog, readCourse, routes } from "./site.ts";
 import { sha } from "./validate.ts";
 import { buildSettings } from "./build-settings.ts";
 const { profile, edition, outputKey } = buildSettings(process.argv[2], process.argv[3]);
@@ -10,6 +10,7 @@ execFileSync(process.execPath, ["tools/cli.ts", "compile", profile, edition], { 
 const course = readCourse();
 const out = "dist/" + outputKey;
 if (existsSync("generated/empty-public")) throw Error("自動コピー対象のディレクトリは使用禁止");
+writeFileSync("generated/progress-catalog.json", JSON.stringify(progressCatalog(course)));
 execFileSync("pnpm", ["exec", "astro", "build"], { stdio: "inherit" });
 const files: Record<string, string> = {};
 mkdirSync(out + "/audio", { recursive: true });
