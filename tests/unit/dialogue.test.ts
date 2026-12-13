@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { test, expect } from "vitest";
+import { finalExam } from "../../schemas/final.ts";
 import { lesson } from "../../schemas/model.ts";
 import { dialogue, spokenTurn, speakers } from "../../tools/dialogue.ts";
 import { sha } from "../../tools/validate.ts";
@@ -17,8 +18,28 @@ test("dialogue recordings reproduce each turn in the assigned voice including th
       const recorded = readFileSync("assets/" + s.audio.id + ".wav");
       const rendered = dialogue(s.en, speakers(s.audio), l.id < "L07" ? 145 : 165);
       expect(sha(recorded), s.id).toBe(sha(rendered));
-      found.push(l.id);
+      found.push(s.id);
     }
   }
-  expect(found.filter((id) => id === "L06-U09")).toHaveLength(4);
+  for (const id of ["L06-U09", "L07-U10"]) {
+    for (const number of [1, 2, 3, 4]) expect(found).toContain(id + ".listening." + number);
+  }
+  expect(found).toContain("L07-U10.worked");
+  expect(found).toContain("L07-U12.listening.2");
+  expect(found).toContain("L07-U12.listening.4");
+});
+test("advanced exam recordings preserve the arguments and responses across the entire discussion", () => {
+  const directory = "data/curriculum/finals/";
+  const names = readdirSync(directory).filter((f) => f >= "final-L07.json" && f.endsWith(".json"));
+  expect(names).toContain("final-L07.json");
+  for (const name of names) {
+    const { levelRef, listening } = finalExam.parse(
+      JSON.parse(readFileSync(directory + name, "utf8")),
+    );
+    const { passage, audio } = listening;
+    expect(passage.split(" // ").length, levelRef).toBeGreaterThanOrEqual(4);
+    expect(sha(dialogue(passage, speakers(audio), levelRef === "L09" ? 185 : 165)), audio.id).toBe(
+      sha(readFileSync("assets/" + audio.id + ".wav")),
+    );
+  }
 });

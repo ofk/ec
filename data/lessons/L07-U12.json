@@ -1,0 +1,1507 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucClaim",
+    "ucParent",
+    "bPragmatics",
+    "ucPseudo",
+    "basicArg",
+    "ngsl"
+  ],
+  "introduction": "新しい部品の紹介記事を、購入の判断に使えるか検討します。社名と動詞が文の途中に現れたら、主張の持ち主を記録します。調査結果に反論するときは、値に異議があるのか、その値から導いた結論に異議があるのかを明らかにします。",
+  "summary": "挿入部分を元に戻したとき、何を誰の主張として書くか変わりましたか。人を取り違えたら発言者の手掛かりを拾い、言い過ぎたら全体と例外を分けます。別の紹介記事を一つ選び、二人の補足を踏まえて、撤回を求める一文と残せる一文を示します。",
+  "words": [
+    {
+      "id": "L07-U12.focus.claim",
+      "lemma": "claim",
+      "pos": "動詞",
+      "forms": [
+        "claim",
+        "claims",
+        "claimed",
+        "claiming"
+      ],
+      "ipa": "/kleɪm/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U12-term-claim",
+        "rightsRef": "formant",
+        "sha256": "4455fe8acbb46b8c69f2ef52343be858f0640a6858329c25a35f5c0fe715e71a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜だと主張する",
+      "register": "記事で他者の見解を紹介するときに使います。claim that の後に主語と動詞のある文を置けます。書き手が真偽の判断を保留する場合もあり、虚偽と認定したことにはなりません。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 501。語義別の順位ではありません。",
+      "pattern": "The new filter, the maker claims, fits every fan in the series. Our oldest fan has no space for it.　メーカーの主張では、新しいフィルターはシリーズのどの扇風機にも合います。私たちが持つ最古の扇風機には、それを入れる場所がありません。",
+      "exampleRef": "L07-U12.worked"
+    },
+    {
+      "id": "L07-U12.scene.hook",
+      "lemma": "hook",
+      "pos": "名詞",
+      "forms": [
+        "hook"
+      ],
+      "ipa": "/hʊk/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U12-term-hook",
+        "rightsRef": "formant",
+        "sha256": "9907e1f66864db1930832aac98634163a0fa7c5ef996f310f38a81fe69dc80b0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "フック",
+      "register": "vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "selection": "NGSL 1.2 見出し順位 2690。語義別の順位ではありません。",
+      "pattern": "Was the hook attached to the vessel or the dock?　フックが取り付けられていたのは船ですか、岸壁ですか。",
+      "exampleRef": "L07-U12.usage.hook.example"
+    },
+    {
+      "id": "L07-U12.scene.vessel",
+      "lemma": "vessel",
+      "pos": "名詞",
+      "forms": [
+        "vessel"
+      ],
+      "ipa": "/ˈvɛsəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U12-term-vessel",
+        "rightsRef": "formant",
+        "sha256": "c389407e10d7330020313867a8caea25bec87cbcbf5c08d4940f0ae6c8db5bef",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "船舶",
+      "register": "vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "selection": "NGSL 1.2 見出し順位 2699。語義別の順位ではありません。",
+      "pattern": "Was the hook attached to the vessel or the dock?　フックが取り付けられていたのは船ですか、岸壁ですか。",
+      "exampleRef": "L07-U12.usage.hook.example"
+    },
+    {
+      "id": "L07-U12.scene.liquid",
+      "lemma": "liquid",
+      "pos": "名詞",
+      "forms": [
+        "liquid"
+      ],
+      "ipa": "/ˈlɪkwɪd/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U12-term-liquid",
+        "rightsRef": "formant",
+        "sha256": "a885cf7cc17cc03e42989d22913a8502b9cb0011b43f91d5cb74f2ec2186284d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "液体",
+      "register": "ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "selection": "NGSL 1.2 見出し順位 2692。語義別の順位ではありません。",
+      "pattern": "Did the liquid reach the bottom of the slope?　液体は斜面の一番下まで達しましたか。",
+      "exampleRef": "L07-U12.usage.liquid.example"
+    },
+    {
+      "id": "L07-U12.scene.slope",
+      "lemma": "slope",
+      "pos": "名詞",
+      "forms": [
+        "slope"
+      ],
+      "ipa": "/sloʊp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U12-term-slope",
+        "rightsRef": "formant",
+        "sha256": "e054908a4deff2b7ec26c0f785740a63d4b195485ec9c98ee39fda0c5b0c2f05",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "斜面",
+      "register": "ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "selection": "NGSL 1.2 見出し順位 2696。語義別の順位ではありません。",
+      "pattern": "Did the liquid reach the bottom of the slope?　液体は斜面の一番下まで達しましたか。",
+      "exampleRef": "L07-U12.usage.liquid.example"
+    },
+    {
+      "id": "L07-U12.scene.genuine",
+      "lemma": "genuine",
+      "pos": "形容詞",
+      "forms": [
+        "genuine"
+      ],
+      "ipa": "/ˈdʒɛnjuɪn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U12-term-genuine",
+        "rightsRef": "formant",
+        "sha256": "01c328d42685e7e6f25f323a30e881ec4721f4ae14bd78702574bbc18d525d37",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "本物の",
+      "register": "saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2698。語義別の順位ではありません。",
+      "pattern": "Was the smile a sign of panic or genuine happiness?　そのほほえみはうろたえたしるしですか、心からの喜びですか。",
+      "exampleRef": "L07-U12.usage.genuine.example"
+    },
+    {
+      "id": "L07-U12.scene.happiness",
+      "lemma": "happiness",
+      "pos": "名詞",
+      "forms": [
+        "happiness"
+      ],
+      "ipa": "/ˈhæpinəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U12-term-happiness",
+        "rightsRef": "formant",
+        "sha256": "cd25bea1f718c75868bab86c1abbcc08784451637fcbece68b858d5021d36528",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "幸福感",
+      "register": "saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2697。語義別の順位ではありません。",
+      "pattern": "Was the smile a sign of panic or genuine happiness?　そのほほえみはうろたえたしるしですか、心からの喜びですか。",
+      "exampleRef": "L07-U12.usage.genuine.example"
+    },
+    {
+      "id": "L07-U12.scene.panic",
+      "lemma": "panic",
+      "pos": "名詞",
+      "forms": [
+        "panic"
+      ],
+      "ipa": "/ˈpænɪk/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U12-term-panic",
+        "rightsRef": "formant",
+        "sha256": "1e6b91e1e393582bd3719be40aa76bd9c1b52201d58d75e571d0ff540fe27048",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "恐慌状態",
+      "register": "saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2693。語義別の順位ではありません。",
+      "pattern": "Was the smile a sign of panic or genuine happiness?　そのほほえみはうろたえたしるしですか、心からの喜びですか。",
+      "exampleRef": "L07-U12.usage.genuine.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U12.critique",
+      "form": "主語, 発言者 ＋ claims, 主節の動詞 … ／ 主語, as ＋ 発言者 ＋ notes, 主節の動詞 …",
+      "meaning": "文の途中に、誰の見解かを表す短い節を挟めます。as Lee notes なら「リーが指摘するように」です。発言者の表示と、実際に主張を限定する語句を分けて読みます。発言者が複数なら claim、note を使います。",
+      "conditions": "挿入節を外して残る主語と動詞をつなぎ、every や条件を表す語句まで含めて一文にします。次に挿入節の人物にその発言を戻します。記事の根拠と同じ範囲の主張かを確かめ、範囲内に一件でも例外があるか調べます。",
+      "contrast": "The test, the engineer claims, covers all sizes. は検査自体が全サイズを扱うという技師の主張です。The engineer tested all sizes. なら、技師自身が検査したことまで述べています。人名を見つけても作業者とは限りません。",
+      "exampleRef": "L07-U12.worked"
+    },
+    {
+      "id": "L07-U12.usage.hook",
+      "lexicalRefs": [
+        "L07-U12.scene.hook",
+        "L07-U12.scene.vessel"
+      ],
+      "form": "A hook hung from the side of the vessel.",
+      "meaning": "船の側面からフックが下がっていました。",
+      "conditions": "vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "contrast": "Was the hook attached to the vessel or the dock?　フックが取り付けられていたのは船ですか、岸壁ですか。",
+      "exampleRef": "L07-U12.usage.hook.example"
+    },
+    {
+      "id": "L07-U12.usage.liquid",
+      "lexicalRefs": [
+        "L07-U12.scene.liquid",
+        "L07-U12.scene.slope"
+      ],
+      "form": "The liquid ran down the slope.",
+      "meaning": "液体は斜面を流れ下りました。",
+      "conditions": "ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "contrast": "Did the liquid reach the bottom of the slope?　液体は斜面の一番下まで達しましたか。",
+      "exampleRef": "L07-U12.usage.liquid.example"
+    },
+    {
+      "id": "L07-U12.usage.genuine",
+      "lexicalRefs": [
+        "L07-U12.scene.genuine",
+        "L07-U12.scene.happiness",
+        "L07-U12.scene.panic"
+      ],
+      "form": "The writer saw genuine happiness where others saw panic.",
+      "meaning": "ほかの人にはうろたえているように見えたところに、筆者は心からの喜びを見ました。",
+      "conditions": "saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "contrast": "Was the smile a sign of panic or genuine happiness?　そのほほえみはうろたえたしるしですか、心からの喜びですか。",
+      "exampleRef": "L07-U12.usage.genuine.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U12.sound.critique",
+      "rule": "挿入節では声の高低の幅が狭まり、少し速くなることがあります。挿入の後で本来の音域に戻れるよう、まず主語と動詞を続けて読み、間に短いコメントを加えます。",
+      "contrast": "ずっと低い声になるという意味ではありません。高さの動く幅や速さは補助に使い、最初の主語に対応する動詞がまだ現れていないなら、後ろの動詞まで聞きます。",
+      "exampleRef": "L07-U12.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U12.worked",
+      "en": "The new filter, the maker claims, fits every fan in the series. Our oldest fan has no space for it.",
+      "ja": "メーカーの主張では、新しいフィルターはシリーズのどの扇風機にも合います。私たちが持つ最古の扇風機には、それを入れる場所がありません。",
+      "analysis": "filter と fits をつなぎ、maker の声の部分だけに気を取られないようにします。反例に使うには、私たちの扇風機がこのシリーズに属することも確かめます。",
+      "audio": {
+        "id": "L07-U12-line-0",
+        "rightsRef": "formant",
+        "sha256": "764c991eedca657895a68f4f56fb211eceda87cdc990b44d008fa4addd355d76",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.critique"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "filter",
+          "gloss": "フィルター"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "maker",
+          "gloss": "メーカー"
+        },
+        {
+          "surface": "claims",
+          "senseRef": "L07-U12.focus.claim"
+        },
+        {
+          "surface": "fits",
+          "gloss": "適合する"
+        },
+        {
+          "surface": "every",
+          "gloss": "どの〜にも"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に属する、〜の中で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "series",
+          "gloss": "シリーズ"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "oldest",
+          "gloss": "最も古い"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        },
+        {
+          "surface": "has",
+          "gloss": "備えている"
+        },
+        {
+          "surface": "no",
+          "gloss": "少しも〜ない"
+        },
+        {
+          "surface": "space",
+          "gloss": "場所、空き"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、その道具"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.listening.1",
+      "en": "The battery, the designer claims, lasts for a week on a single charge.",
+      "ja": "設計者の主張では、電池は一回の充電で一週間もちます。",
+      "analysis": "設計者と電池を混同しないように、挿入の後で lasts に戻ります。",
+      "audio": {
+        "id": "L07-U12-line-1",
+        "rightsRef": "formant",
+        "sha256": "e3a96ede15f0e31f6894662059f56b957150e175f9ebd09a600e4a92b73d55ca",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.critique"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "battery",
+          "gloss": "電池"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "designer",
+          "gloss": "設計者"
+        },
+        {
+          "surface": "claims",
+          "gloss": "主張する"
+        },
+        {
+          "surface": "lasts",
+          "gloss": "もつ、持続する"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "week",
+          "gloss": "一週間"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "single",
+          "gloss": "一回の"
+        },
+        {
+          "surface": "charge",
+          "gloss": "充電"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.listening.2",
+      "en": "The tool, as our editor notes, works well indoors. // That's true, but the article claims that it works equally well outdoors. We lost the signal outside the building.",
+      "ja": "一人目は「うちの編集者も指摘するように、道具は屋内できちんと使えます」。二人目は「そうです。ただ、記事は屋外でも同じように使えると主張しています。建物の外で信号が途切れました」。",
+      "analysis": "That's true が受ける内容と but の後の主張を分けます。記事と編集者の意見の範囲が違います。",
+      "audio": {
+        "id": "L07-U12-line-2",
+        "rightsRef": "formant",
+        "sha256": "aef6ec8cccd1ea1972dc1d5d4e054540114eb323f979f0cd116c9eba3f700933",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.critique"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "tool",
+          "gloss": "道具"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜が述べるように"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "editor",
+          "gloss": "編集者"
+        },
+        {
+          "surface": "notes",
+          "gloss": "指摘する"
+        },
+        {
+          "surface": "works",
+          "gloss": "機能する"
+        },
+        {
+          "surface": "well",
+          "gloss": "うまく"
+        },
+        {
+          "surface": "indoors",
+          "gloss": "屋内で"
+        },
+        {
+          "surface": "That's",
+          "gloss": "それは〜だ"
+        },
+        {
+          "surface": "true",
+          "gloss": "そのとおり"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "article",
+          "gloss": "記事"
+        },
+        {
+          "surface": "claims",
+          "gloss": "主張する"
+        },
+        {
+          "surface": "that",
+          "gloss": "主張の内容を導く"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、その道具"
+        },
+        {
+          "surface": "works",
+          "gloss": "機能する"
+        },
+        {
+          "surface": "equally",
+          "gloss": "同じ程度に"
+        },
+        {
+          "surface": "well",
+          "gloss": "うまく"
+        },
+        {
+          "surface": "outdoors",
+          "gloss": "屋外で"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "lost",
+          "gloss": "受け取れなくなった"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "signal",
+          "gloss": "信号"
+        },
+        {
+          "surface": "outside",
+          "gloss": "〜の外で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "building",
+          "gloss": "建物"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.listening.3",
+      "en": "The panels, the sellers claim, never need cleaning. A note in the guide says to wash them after a dust storm. We haven't had one here yet.",
+      "ja": "販売者たちの主張では、パネルは一切掃除が要りません。説明書の注意書きには砂ぼこりの嵐の後に洗うようあります。ここではまだその嵐はありません。",
+      "analysis": "規定にある手順と、実際に洗浄してみた結果とは違います。never の範囲を再確認する価値があります。",
+      "audio": {
+        "id": "L07-U12-line-3",
+        "rightsRef": "formant",
+        "sha256": "f1bdc2cc431fa2b364c4825bb08777119a4933930ec7f4290fd95c7db4fd7304",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.critique"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "panels",
+          "gloss": "パネル"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "sellers",
+          "gloss": "販売者たち"
+        },
+        {
+          "surface": "claim",
+          "gloss": "主張する"
+        },
+        {
+          "surface": "never",
+          "gloss": "決して〜ない"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "cleaning",
+          "gloss": "掃除"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "note",
+          "gloss": "注意書き"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に属する、〜の中で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "guide",
+          "gloss": "説明書"
+        },
+        {
+          "surface": "says",
+          "gloss": "〜と書いてある"
+        },
+        {
+          "surface": "to",
+          "gloss": "するように"
+        },
+        {
+          "surface": "wash",
+          "gloss": "洗う"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後に"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "dust",
+          "gloss": "砂ぼこりの"
+        },
+        {
+          "surface": "storm",
+          "gloss": "嵐"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "had",
+          "gloss": "経験した"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは嵐"
+        },
+        {
+          "surface": "here",
+          "gloss": "この場所で"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.listening.4",
+      "en": "The cover, our team found, kept rain out during a short shower. // During the long storm, though, the corners leaked. We only tested the large size.",
+      "ja": "一人目は「私たちの班の調査では、短いにわか雨の間、カバーは雨を通しませんでした」。二人目は「でも長い嵐の間、角から水が漏れました。調べたのは大型だけです」。",
+      "analysis": "雨が続いた状況を区別し、どこから漏れたかを残します。小型でも同じかは二人の話から決まりません。",
+      "audio": {
+        "id": "L07-U12-line-4",
+        "rightsRef": "formant",
+        "sha256": "5c57cff3bf057c7cbf7c9de2fd054adc773f3b037e95a381ef8100759347c6f4",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.critique"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "cover",
+          "gloss": "カバー"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "found",
+          "gloss": "調べて分かった"
+        },
+        {
+          "surface": "kept",
+          "gloss": "out と合わせて入れなかった"
+        },
+        {
+          "surface": "rain",
+          "gloss": "雨"
+        },
+        {
+          "surface": "out",
+          "gloss": "外に"
+        },
+        {
+          "surface": "during",
+          "gloss": "〜の間に"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "shower",
+          "gloss": "にわか雨"
+        },
+        {
+          "surface": "During",
+          "gloss": "〜の間に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "long",
+          "gloss": "長い"
+        },
+        {
+          "surface": "storm",
+          "gloss": "嵐"
+        },
+        {
+          "surface": "though",
+          "gloss": "だが"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "corners",
+          "gloss": "角"
+        },
+        {
+          "surface": "leaked",
+          "gloss": "漏れた"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試験した"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "large",
+          "gloss": "大きい"
+        },
+        {
+          "surface": "size",
+          "gloss": "大きさ"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.usage.hook.example",
+      "en": "A hook hung from the side of the vessel.",
+      "ja": "船の側面からフックが下がっていました。",
+      "analysis": "vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "audio": {
+        "id": "L07-U12-line-5",
+        "rightsRef": "formant",
+        "sha256": "731796547db33799aec4a4772ccd3dca21dc5177b7febcaadfcdc43d50d417db",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.usage.hook"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "hook",
+          "senseRef": "L07-U12.scene.hook"
+        },
+        {
+          "surface": "hung",
+          "gloss": "下がっていた"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "side",
+          "gloss": "側面"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "vessel",
+          "senseRef": "L07-U12.scene.vessel"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.usage.liquid.example",
+      "en": "The liquid ran down the slope.",
+      "ja": "液体は斜面を流れ下りました。",
+      "analysis": "ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "audio": {
+        "id": "L07-U12-line-6",
+        "rightsRef": "formant",
+        "sha256": "c89ff98188b0860e03cced618558ff06e3b0f7db176c1e41e41475aacac62cf0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.usage.liquid"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "liquid",
+          "senseRef": "L07-U12.scene.liquid"
+        },
+        {
+          "surface": "ran",
+          "gloss": "流れた"
+        },
+        {
+          "surface": "down",
+          "gloss": "〜を下って"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "slope",
+          "senseRef": "L07-U12.scene.slope"
+        }
+      ]
+    },
+    {
+      "id": "L07-U12.usage.genuine.example",
+      "en": "The writer saw genuine happiness where others saw panic.",
+      "ja": "ほかの人にはうろたえているように見えたところに、筆者は心からの喜びを見ました。",
+      "analysis": "saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "audio": {
+        "id": "L07-U12-line-7",
+        "rightsRef": "formant",
+        "sha256": "6811b3c68b74ebbb7f9ce8a08163dc34281ce013e2a81f1c5a7b97152269d251",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U12.usage.genuine"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "writer",
+          "gloss": "筆者"
+        },
+        {
+          "surface": "saw",
+          "gloss": "見いだした"
+        },
+        {
+          "surface": "genuine",
+          "senseRef": "L07-U12.scene.genuine"
+        },
+        {
+          "surface": "happiness",
+          "senseRef": "L07-U12.scene.happiness"
+        },
+        {
+          "surface": "where",
+          "gloss": "〜するところに"
+        },
+        {
+          "surface": "others",
+          "gloss": "ほかの人々"
+        },
+        {
+          "surface": "saw",
+          "gloss": "見いだした"
+        },
+        {
+          "surface": "panic",
+          "senseRef": "L07-U12.scene.panic"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The seats, the builder claims, last ten years. この文の中で十年もつのは何ですか。それを誰が主張していますか。",
+      "answer": "座席で、施工業者が主張しています。",
+      "reason": "seats は複数で last に結び付き、builder は一者で claims に結び付きます。十年たったという報告ではありません。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「B2前半総合・初見技術記事」の手掛かりを探します。",
+      "answer": "主語, 発言者 ＋ claims, 主節の動詞 … ／ 主語, as ＋ 発言者 ＋ notes, 主節の動詞 …",
+      "reason": "記事で他者の見解を紹介するときに使います。claim that の後に主語と動詞のある文を置けます。書き手が真偽の判断を保留する場合もあり、虚偽と認定したことにはなりません。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading",
+        "L07-U12-goal-listening",
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.scene.hook",
+        "L07-U12.scene.vessel",
+        "L07-U12.scene.liquid",
+        "L07-U12.scene.slope",
+        "L07-U12.scene.genuine",
+        "L07-U12.scene.happiness",
+        "L07-U12.scene.panic",
+        "L07-U12.critique",
+        "L07-U12.usage.hook",
+        "L07-U12.usage.liquid",
+        "L07-U12.usage.genuine",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。メーカーの主張では、新しいフィルターはシリーズのどの扇風機にも合います。私たちが持つ最古の扇風機には、それを入れる場所がありません。",
+      "answer": "The new filter, the maker claims, fits every fan in the series. Our oldest fan has no space for it.",
+      "reason": "filter と fits をつなぎ、maker の声の部分だけに気を取られないようにします。反例に使うには、私たちの扇風機がこのシリーズに属することも確かめます。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading",
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-completion",
+      "stage": "completion",
+      "prompt": "「調査員たちが指摘するように、この数値は夜間にだけ当てはまります」。The figure, as the researchers ___, applies only at night. の空所に note と notes のどちらを入れますか。",
+      "answer": "note",
+      "reason": "挿入節の主語は複数の researchers です。主節の動詞 applies は単数の figure に対応します。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading",
+        "L07-U12-goal-writing"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "挿入節を復唱し、残りを一文で読みます。どこで声の高低の幅を変えて読めますか。",
+      "answer": "the designer claims。The battery lasts for a week on a single charge. 設計者の主張だと添える所で音域を狭くしてみます。",
+      "reason": "設計者と電池を混同しないように、挿入の後で lasts に戻ります。　音声を確認　The battery, the designer claims, lasts for a week on a single charge.　設計者の主張では、電池は一回の充電で一週間もちます。",
+      "objectiveRefs": [
+        "L07-U12-goal-listening",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ],
+      "sentenceRef": "L07-U12.listening.1"
+    },
+    {
+      "id": "L07-U12.usage.hook.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。船の側面からフックが下がっていました。",
+      "answer": "A hook hung from the side of the vessel.",
+      "reason": "vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.usage.hook",
+        "L07-U12.scene.hook",
+        "L07-U12.scene.vessel"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.liquid.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。液体は斜面を流れ下りました。",
+      "answer": "The liquid ran down the slope.",
+      "reason": "ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.usage.liquid",
+        "L07-U12.scene.liquid",
+        "L07-U12.scene.slope"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.genuine.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ほかの人にはうろたえているように見えたところに、筆者は心からの喜びを見ました。",
+      "answer": "The writer saw genuine happiness where others saw panic.",
+      "reason": "saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.usage.genuine",
+        "L07-U12.scene.genuine",
+        "L07-U12.scene.happiness",
+        "L07-U12.scene.panic"
+      ]
+    },
+    {
+      "id": "L07-U12-processing",
+      "stage": "processing",
+      "prompt": "A magazine recommends a new set of wheels for delivery carts. The wheels, the writer claims, make a loaded cart easier to push on any surface. The article quotes drivers who now use less effort to move heavy boxes across a smooth floor.\n\nThe full test record describes the same drivers pushing the same load over loose stones. Four needed more effort with the new wheels and the rest noticed no change. Empty carts were not included in either test. 購入担当者は石の多い通路で満載の台車を使います。どの記述を優先して読みますか。記事に残せる内容と、購入前に求める比較を説明します。",
+      "answer": "同じ荷と運転者で石の上を試した記録を優先します。滑らかな床で楽になったとの報告は残せます。石の上では四人がより力を要し、ほかの人も改善を感じていないため、どんな路面でも楽だとは言えません。実際の通路で同じ荷を積んだ新旧の車輪を比べます。",
+      "reason": "空の台車は調査外なので反例にはできません。記事の主張に含まれる、荷物を積んだ状況に絞っても、石の上での結果が反証になります。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-audio-task-1",
+      "stage": "listening",
+      "prompt": "二人目が認めたのは誰のどの意見ですか。何を根拠に、どの範囲に異議を唱えましたか。",
+      "answer": "編集者が述べた屋内の評価を認めています。建物の外で信号が途切れたことから、屋外でも同様だとする記事の主張には疑問を示しています。",
+      "reason": "That's true が受ける内容と but の後の主張を分けます。記事と編集者の意見の範囲が違います。　音声を確認　The tool, as our editor notes, works well indoors. // That's true, but the article claims that it works equally well outdoors. We lost the signal outside the building.　一人目は「うちの編集者も指摘するように、道具は屋内できちんと使えます」。二人目は「そうです。ただ、記事は屋外でも同じように使えると主張しています。建物の外で信号が途切れました」。",
+      "objectiveRefs": [
+        "L07-U12-goal-listening"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ],
+      "sentenceRef": "L07-U12.listening.2"
+    },
+    {
+      "id": "L07-U12-writing",
+      "stage": "writing",
+      "prompt": "新しい箱は何度でも使えると製作者は述べています。記録では三度目に留め具が壊れた箱があります。これを挿入節で製作者を示す短い反論にします。二回目まではその箱を使えたことを明記します。",
+      "answer": "The boxes, the maker claims, can be used any number of times. One box worked twice, but its catch broke on the third use. That limits what we can promise.",
+      "reason": "一つの箱の三回目の問題で、全ての箱が二回しか使えないとまでは言えません。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-speaking",
+      "stage": "speaking",
+      "prompt": "紹介記事は印刷した地図の色が水に強いとしています。調査員が、乾いた後で文字は読めるが、赤と緑を区別できないと述べています。調査員の言葉を挿入節で示し、「地図は完全に読めませんか」に留保を付けて答えます。",
+      "answer": "The article claims that the colors can stand up to water. The text, as the researcher points out, is still readable once the map dries. We can't tell red from green, though. We can read the words, but we may miss a route marked by color.",
+      "reason": "文字の判読と色による区別は別の機能です。どの情報を失う可能性があるかを具体化します。",
+      "objectiveRefs": [
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。メーカーの主張では、新しいフィルターはシリーズのどの扇風機にも合います。私たちが持つ最古の扇風機には、それを入れる場所がありません。",
+      "answer": "The new filter, the maker claims, fits every fan in the series. Our oldest fan has no space for it.",
+      "reason": "挿入節では声の高低の幅が狭まり、少し速くなることがあります。挿入の後で本来の音域に戻れるよう、まず主語と動詞を続けて読み、間に短いコメントを加えます。",
+      "objectiveRefs": [
+        "L07-U12-goal-listening",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ],
+      "sentenceRef": "L07-U12.worked"
+    },
+    {
+      "id": "L07-U12-audio-task-2",
+      "stage": "revisit",
+      "prompt": "販売者の言葉と説明書の違いを挙げ、当地でその嵐の後の洗浄効果を確認済みか答えます。",
+      "answer": "販売者は掃除不要と言い、説明書は嵐の後の洗浄を指示しています。当地ではその状況が起きておらず、その条件での効果は未確認です。一般的な洗浄効果もこの話からは分かりません。",
+      "reason": "規定にある手順と、実際に洗浄してみた結果とは違います。never の範囲を再確認する価値があります。　音声を確認　The panels, the sellers claim, never need cleaning. A note in the guide says to wash them after a dust storm. We haven't had one here yet.　販売者たちの主張では、パネルは一切掃除が要りません。説明書の注意書きには砂ぼこりの嵐の後に洗うようあります。ここではまだその嵐はありません。",
+      "objectiveRefs": [
+        "L07-U12-goal-listening",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ],
+      "sentenceRef": "L07-U12.listening.3"
+    },
+    {
+      "id": "L07-U12.usage.hook.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。フックが取り付けられていたのは船ですか、岸壁ですか。",
+      "answer": "Was the hook attached to the vessel or the dock?",
+      "reason": "最初の用例と比べましょう。A hook hung from the side of the vessel.　vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing"
+      ],
+      "targets": [
+        "L07-U12.usage.hook",
+        "L07-U12.scene.hook",
+        "L07-U12.scene.vessel"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.liquid.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。液体は斜面の一番下まで達しましたか。",
+      "answer": "Did the liquid reach the bottom of the slope?",
+      "reason": "最初の用例と比べましょう。The liquid ran down the slope.　ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing"
+      ],
+      "targets": [
+        "L07-U12.usage.liquid",
+        "L07-U12.scene.liquid",
+        "L07-U12.scene.slope"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.genuine.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。そのほほえみはうろたえたしるしですか、心からの喜びですか。",
+      "answer": "Was the smile a sign of panic or genuine happiness?",
+      "reason": "最初の用例と比べましょう。The writer saw genuine happiness where others saw panic.　saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "objectiveRefs": [
+        "L07-U12-goal-writing"
+      ],
+      "targets": [
+        "L07-U12.usage.genuine",
+        "L07-U12.scene.genuine",
+        "L07-U12.scene.happiness",
+        "L07-U12.scene.panic"
+      ]
+    },
+    {
+      "id": "L07-U12-audio-task-3",
+      "stage": "transfer",
+      "prompt": "二人の報告を英語で記録し、調査対象の大きさを確認します。どの箇所に問題があったかを口頭で伝えます。",
+      "answer": "The cover kept rain out in a short shower, but water came in at the corners during a long storm. You tested only the large size, right? The corners leaked.",
+      "reason": "雨が続いた状況を区別し、どこから漏れたかを残します。小型でも同じかは二人の話から決まりません。　音声を確認　The cover, our team found, kept rain out during a short shower. // During the long storm, though, the corners leaked. We only tested the large size.　一人目は「私たちの班の調査では、短いにわか雨の間、カバーは雨を通しませんでした」。二人目は「でも長い嵐の間、角から水が漏れました。調べたのは大型だけです」。",
+      "objectiveRefs": [
+        "L07-U12-goal-listening",
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ],
+      "sentenceRef": "L07-U12.listening.4"
+    },
+    {
+      "id": "L07-U12-transfer",
+      "stage": "transfer",
+      "prompt": "最後の二人のカバーの報告は、この記事の実験に参加した人からの補足です。Our new cover keeps every bag dry in any weather. We put a dry paper bag inside a large cover before each test. The paper was still dry after a short shower. A smaller cover is due next month. 追加の記録では長い嵐の後に袋の角もぬれていました。記事への英語の反論を書き、編集者の「小型もお勧めできませんね」という発言に口頭で応じてください。",
+      "answer": "The cover, the article claims, keeps bags dry in any weather. The short test supports a narrower statement. One tester reported a leak during a long storm, and the bag was wet at the corners. We should withhold judgment on the small cover until we test it.",
+      "reason": "漏れた場所と実際に袋がぬれた記録が結び付きます。短い試験で確認できた結果は残し、未試験の小型については成否を決めません。",
+      "objectiveRefs": [
+        "L07-U12-goal-reading",
+        "L07-U12-goal-writing",
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.focus.claim",
+        "L07-U12.critique",
+        "L07-U12.sound.critique"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.hook.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。報告書には船の近くのフックが出てきます。その記述で所有者を特定できますか。",
+      "answer": "The report mentions a hook near the vessel. Can you identify its owner from that description?",
+      "reason": "最初の用例と比べましょう。A hook hung from the side of the vessel.　vessel は船を指すやや硬い言い方です。from はつり下がっている起点、near は位置の近さを示します。",
+      "objectiveRefs": [
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.usage.hook",
+        "L07-U12.scene.hook",
+        "L07-U12.scene.vessel"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.liquid.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。二つ目の斜面では液体が速く動きました。角度のほかに何が関係しそうですか。",
+      "answer": "The liquid moved faster on the second slope. What else besides the angle might matter?",
+      "reason": "最初の用例と比べましょう。The liquid ran down the slope.　ran はここでは液体が流れたこと。down は進んだ方向を示し、最後まで達したかは別の情報です。",
+      "objectiveRefs": [
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.usage.liquid",
+        "L07-U12.scene.liquid",
+        "L07-U12.scene.slope"
+      ]
+    },
+    {
+      "id": "L07-U12.usage.genuine.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。話者は動転から心からの喜びへの変化を語っています。その場面の解釈を裏付けるのは何ですか。",
+      "answer": "The speaker describes a shift from panic to genuine happiness. What supports that reading of the scene?",
+      "reason": "最初の用例と比べましょう。The writer saw genuine happiness where others saw panic.　saw の後ろには見た人の解釈が入ります。genuine と言い切る根拠が表情以外にあるかも確かめます。",
+      "objectiveRefs": [
+        "L07-U12-goal-speaking"
+      ],
+      "targets": [
+        "L07-U12.usage.genuine",
+        "L07-U12.scene.genuine",
+        "L07-U12.scene.happiness",
+        "L07-U12.scene.panic"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U12.column.1",
+      "title": "一つの報告と二つの訂正欄",
+      "category": "談話分析と情報の出所",
+      "depth": "phenomenon",
+      "summaryQuestion": "発言者を示す短い節を外しても文は読めるのに、なぜ記事の訂正先が変わってしまうか。",
+      "requiredUnitRefs": [
+        "L07-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U12-goal-reading",
+        "L07-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "発言者を示す短い節を外しても文は読めるのに、なぜ記事の訂正先が変わってしまうか。",
+          "answerRefs": [
+            "L07-U12.column.1.p2",
+            "L07-U12.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U12.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U12.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U12.column.1.p1",
+          "type": "connection",
+          "body": "朝の地域紙に The bridge, the mayor claims, will open on Friday.（市長の主張では、橋は金曜に開通する）と出ました。編集者が「この文は間違いです」と告げます。取材相手に最初に何を尋ねるでしょうか。もしかすると工事の担当者に電話し、いつ開通するかを聞きたくなるかもしれません。ところが編集者が手に持っているのは、市長の会見の録音です。"
+        },
+        {
+          "id": "L07-U12.column.1.p2",
+          "type": "mechanism",
+          "body": "二つの問いにそれぞれ丸かばつを付けます。市長は金曜に開通すると言ったか。橋は金曜に開通したか。市長が月曜の会見で金曜と予告した後、雨で一日延びたとします。最初の問いには丸、次にはばつです。逆に、市長が開通日には触れず、記者が別の人の発言を市長のものと取り違えたのに、橋は予定どおり金曜に開いたなら、最初にばつ、次に丸を付けられます。"
+        },
+        {
+          "id": "L07-U12.column.1.p3",
+          "type": "evidence",
+          "body": "Dehé の著書の導入部には、報告する動詞を含む短い表現を主語と動詞の間などに挿入する例が出てきます。辞書の Collins では、claim を使って他人の言葉を紹介するとき、その内容が本当かどうかに確信がない場合を説明しています。挿入部分を取ると橋の予告としては読めますが、どの人がそう述べたと記者が伝えたかを調べる手掛かりは、その一文から消えます。"
+        },
+        {
+          "id": "L07-U12.column.1.p4",
+          "type": "alternative",
+          "body": "「記者が疑っているから、きっと開通しないのだ」と取る読みも試してみましょう。金曜日、橋を渡った人から写真が届いたら、市長の発言まで確かになったでしょうか。先ほどの二通り目を思い出せば、写真では発言者を確かめられません。反対に、会見で市長が確かにそう述べたとしても、工事の遅れまでは排除できません。記者が慎重になることと、確認した結果が誤りであることにも距離があります。"
+        },
+        {
+          "id": "L07-U12.column.1.p5",
+          "type": "limitations",
+          "body": "どの訂正を出すか決めるには、発言の記録と工事の記録を別々に求めます。市長が予測した後で日程が変わったなら、会見の紹介を誤報とせず、変更を追って伝える方法があります。発言者を誤った場合は、開通日が合っていても訂正が必要です。ここでは実際の取材慣行を調査したわけではなく、読者が一文から検証できる問いを二つに分けたのです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U12.column.1.c1",
+          "statement": "発言を伝える動詞を含む句や短いコメント節が、周囲の文に挿入される例がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucParent",
+              "locator": "Dehé、Parentheticals in Spoken English §1.1、p.5 の例1.12–1.13",
+              "relation": "発言者を示す節を外したときに、何を確かめる情報が失われるか検査した。"
+            }
+          ],
+          "limitations": "原典の例は新聞の訂正手続や読者の解釈率を調査したものではない。",
+          "blockRef": "L07-U12.column.1.p3"
+        },
+        {
+          "id": "L07-U12.column.1.c2",
+          "statement": "claim である人の主張を伝えるとき、その内容の真偽に確信がない用法がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucClaim",
+              "locator": "COBUILD 第1義、claim の発言紹介",
+              "relation": "予告した事実と、予告どおり開通した事実を分け、疑いから虚偽を推測する読みも検査した。"
+            }
+          ],
+          "limitations": "語だけで書き手の疑いの強さや将来の事実は決まらない。",
+          "blockRef": "L07-U12.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucParent",
+        "ucClaim"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U12.column.2",
+      "title": "測定は百件、比べた工場はいくつか",
+      "category": "実験計画と擬似反復",
+      "depth": "phenomenon",
+      "summaryQuestion": "百枚の板で比べた二つの塗り方について、表の行を百から千に増やせば、工場が違っても同じ効果が出ると確信できるか。",
+      "requiredUnitRefs": [
+        "L07-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U12-goal-reading",
+        "L07-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "百枚の板で比べた二つの塗り方について、表の行を百から千に増やせば、工場が違っても同じ効果が出ると確信できるか。",
+          "answerRefs": [
+            "L07-U12.column.2.p2",
+            "L07-U12.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U12.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U12.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U12.column.2.p1",
+          "type": "connection",
+          "body": "One hundred boards were tested.（板を百枚試験した）という記事が、新しい塗り方の方が乾くのが速いと主張しています。実験では東の工場が新しい方法で五十枚、西の工場が従来の方法で五十枚を塗りました。調査員が「各板を十か所ずつ測って千件の記録を作りましょう」と提案します。知りたいのは、塗り方だけを替えたら別の工場でも乾燥を速められるかどうかです。"
+        },
+        {
+          "id": "L07-U12.column.2.p2",
+          "type": "mechanism",
+          "body": "現場を一つずつ訪ねたとします。東は乾いた風が吹き抜け、西では風が通りません。東の板がどれも速く乾くという記録は、塗り方の違いが効いた場合にも、風だけが効いた場合にも作れます。一枚の板の測定箇所を増やすと、端と中央の乾きむらを調べられます。しかし、東で古い塗り方をしたらどうかという欄は、千行の表を最後まで読んでも空白です。"
+        },
+        {
+          "id": "L07-U12.column.2.p3",
+          "type": "evidence",
+          "body": "Smith の統計の解説は、異なる条件を独立に割り当てる単位と、そこから得る複数の観測とを区別しています。学校ごとに異なる教材を割り当てた例では、同じ学校の生徒が同じ先生などの影響を受ける点を指摘しています。独立に繰り返した試行とはいえないものを、独立の繰り返しのように扱って統計的な判断をする問題を、擬似反復と呼びます。工場で方法を一つに決めたなら、何枚塗ってもその工場で方法を選んだのは一回です。"
+        },
+        {
+          "id": "L07-U12.column.2.p4",
+          "type": "alternative",
+          "body": "別の案では、どちらの工場でも、同じ種類の板を無作為に二組に分け、両方の方法を試します。仮に同じ工場の中でも新しい塗り方が速ければ、東西の風通しの違いだけが理由だという説明は弱まります。ただし、片方の組だけを窓際に置いたり、全てを一つの容器でまとめて処理したりすれば、並べ方や作業のまとまりも疑う必要があります。"
+        },
+        {
+          "id": "L07-U12.column.2.p5",
+          "type": "limitations",
+          "body": "最初の記録で比べた工場は二つで、方法ごとには一つずつです。測定を増やす価値を考えるには、板の中のむら、工場の中での方法の差、工場が変わった場合の差のどれを調べたいかを先に決めます。別の工場でも通じると記事に書く前に、複数の工場での比較結果を求める理由がここにあります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U12.column.2.c1",
+          "statement": "条件を独立に割り当てた単位とその中の観測は異なり、条件ごとに一校だけを使った比較では教材と学校の違いを分離できない。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucPseudo",
+              "locator": "Martha K. Smith、Pseudoreplication 冒頭の定義、例3、Comments の交絡",
+              "relation": "工場に方法を割り当てる状況に置き換え、一枚の中の測定を増やす案と、同一工場で両方の方法を比べる案を区別した。"
+            }
+          ],
+          "limitations": "工場の観測は自作で、乾燥時間に対する風や方法の実際の効果を示すものではない。",
+          "blockRef": "L07-U12.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucPseudo"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

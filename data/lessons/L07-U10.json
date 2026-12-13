@@ -1,0 +1,1694 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aSpeaker",
+    "basicSay",
+    "bPragmatics",
+    "aPresupposition",
+    "aIdentity",
+    "ngsl"
+  ],
+  "introduction": "討論の記録を引き継ぎます。賛成という言葉が一度出ても、何への賛成か、その後に条件を付けたかで、次の仕事が変わります。発言者ごとに行を分け、聞き直す必要のあるやり取りを選んで、合意できた範囲を確かめましょう。",
+  "summary": "最初の発言と最後の発言を、同じ人の行に書けましたか。提案への反対と、その人が出した別の案を分けます。声で迷った箇所では、前の発言を受ける語と、その後に誰がどんな返事をしたかを確かめ、本人に尋ねたい点を一つ残します。",
+  "words": [
+    {
+      "id": "L07-U10.focus.speaker",
+      "lemma": "speaker",
+      "pos": "名詞",
+      "forms": [
+        "speaker",
+        "speakers"
+      ],
+      "ipa": "/ˈspikɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U10-term-speaker",
+        "rightsRef": "formant",
+        "sha256": "13eaea796af2ee9207a11f369d9b1e76f34171b8f6cc4bcd0cff1163581da8be",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "話し手",
+      "register": "討論の記録や聞き取りの説明で、話した人を表します。the second speaker のように発言順で特定できます。一人が話し直したときは、発言の数と人の数が違います。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1241。語義別の順位ではありません。",
+      "pattern": "The guest speaker says the studio needs more light. // I agree about the light, but I don't think we need a new window.　一人目「招待講演者はスタジオにもっと光が必要だと言っています」。二人目「光については同感ですが、新しい窓は要らないと思います」。",
+      "exampleRef": "L07-U10.worked"
+    },
+    {
+      "id": "L07-U10.scene.firstly",
+      "lemma": "firstly",
+      "pos": "副詞",
+      "forms": [
+        "firstly"
+      ],
+      "ipa": "/ˈfɝstli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U10-term-firstly",
+        "rightsRef": "formant",
+        "sha256": "39c0b801153292fe94895990ce9220b7af55e0fc0def0441649a819559a0fb51",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "第一に",
+      "register": "firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "selection": "NGSL 1.2 見出し順位 2665。語義別の順位ではありません。",
+      "pattern": "Firstly, why are you anxious about this adventure? Secondly, what would help?　まず、この冒険の何が不安ですか。次に、何があれば助かりますか。",
+      "exampleRef": "L07-U10.usage.firstly.example"
+    },
+    {
+      "id": "L07-U10.scene.anxious",
+      "lemma": "anxious",
+      "pos": "形容詞",
+      "forms": [
+        "anxious"
+      ],
+      "ipa": "/ˈæŋkʃəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U10-term-anxious",
+        "rightsRef": "formant",
+        "sha256": "deee7fca66eb682a20583808d317b1a50bbc58b0eb2704767335a113291362c3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不安な",
+      "register": "firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "selection": "NGSL 1.2 見出し順位 2666。語義別の順位ではありません。",
+      "pattern": "Firstly, why are you anxious about this adventure? Secondly, what would help?　まず、この冒険の何が不安ですか。次に、何があれば助かりますか。",
+      "exampleRef": "L07-U10.usage.firstly.example"
+    },
+    {
+      "id": "L07-U10.scene.adventure",
+      "lemma": "adventure",
+      "pos": "名詞",
+      "forms": [
+        "adventure"
+      ],
+      "ipa": "/ədˈvɛntʃɚ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U10-term-adventure",
+        "rightsRef": "formant",
+        "sha256": "e853b1bb51d16f6f52603b5e02ebc67a3bb6e158bcdc1c127bed0abfc242acaa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "冒険",
+      "register": "firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "selection": "NGSL 1.2 見出し順位 2667。語義別の順位ではありません。",
+      "pattern": "Firstly, why are you anxious about this adventure? Secondly, what would help?　まず、この冒険の何が不安ですか。次に、何があれば助かりますか。",
+      "exampleRef": "L07-U10.usage.firstly.example"
+    },
+    {
+      "id": "L07-U10.scene.fence",
+      "lemma": "fence",
+      "pos": "名詞",
+      "forms": [
+        "fence"
+      ],
+      "ipa": "/fɛns/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U10-term-fence",
+        "rightsRef": "formant",
+        "sha256": "de939aeb17642fdce9db52898418b6dff959b719a176553449839de7a2eb8386",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "柵",
+      "register": "主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "selection": "NGSL 1.2 見出し順位 2668。語義別の順位ではありません。",
+      "pattern": "Is the main attraction the castle or the painted fence?　一番の見どころは城ですか、それとも絵入りの柵ですか。",
+      "exampleRef": "L07-U10.usage.fence.example"
+    },
+    {
+      "id": "L07-U10.scene.castle",
+      "lemma": "castle",
+      "pos": "名詞",
+      "forms": [
+        "castle"
+      ],
+      "ipa": "/ˈkæsəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U10-term-castle",
+        "rightsRef": "formant",
+        "sha256": "26d8e3c765a7f16903c8c305151813cead6e60c8ebd71f1d30eda9a01d296b90",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "城",
+      "register": "主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "selection": "NGSL 1.2 見出し順位 2673。語義別の順位ではありません。",
+      "pattern": "Is the main attraction the castle or the painted fence?　一番の見どころは城ですか、それとも絵入りの柵ですか。",
+      "exampleRef": "L07-U10.usage.fence.example"
+    },
+    {
+      "id": "L07-U10.scene.attraction",
+      "lemma": "attraction",
+      "pos": "名詞",
+      "forms": [
+        "attraction"
+      ],
+      "ipa": "/əˈtrækʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U10-term-attraction",
+        "rightsRef": "formant",
+        "sha256": "c41e3a73256db995880cfffa7b7377639406e6450142c0e1d312b6c6a57e8f69",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "呼び物",
+      "register": "主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "selection": "NGSL 1.2 見出し順位 2670。語義別の順位ではありません。",
+      "pattern": "Is the main attraction the castle or the painted fence?　一番の見どころは城ですか、それとも絵入りの柵ですか。",
+      "exampleRef": "L07-U10.usage.fence.example"
+    },
+    {
+      "id": "L07-U10.scene.exhaust",
+      "lemma": "exhaust",
+      "pos": "動詞",
+      "forms": [
+        "exhaust",
+        "exhausted"
+      ],
+      "ipa": "/ɪɡˈzɔst/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U10-term-exhaust",
+        "rightsRef": "formant",
+        "sha256": "3a93323885adb3d0ffac1d7bb5e42e25c5f8ca110bc95df878a9bd3007ca1403",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "疲れ果てさせる",
+      "register": "veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "selection": "NGSL 1.2 見出し順位 2669。語義別の順位ではありません。",
+      "pattern": "Did the long day exhaust even the veterans and leave no time for reflection?　長い一日でベテランまで疲れ切り、振り返りの時間もなかったのですか。",
+      "exampleRef": "L07-U10.usage.exhaust.example"
+    },
+    {
+      "id": "L07-U10.scene.veteran",
+      "lemma": "veteran",
+      "pos": "名詞",
+      "forms": [
+        "veteran",
+        "veterans"
+      ],
+      "ipa": "/ˈvɛtərən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U10-term-veteran",
+        "rightsRef": "formant",
+        "sha256": "53ef4b0b85d2c9ef2044e779b00bf3620cec3ca09007e061cc5676dea2d7b930",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "経験豊かな人",
+      "register": "veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "selection": "NGSL 1.2 見出し順位 2674。語義別の順位ではありません。",
+      "pattern": "Did the long day exhaust even the veterans and leave no time for reflection?　長い一日でベテランまで疲れ切り、振り返りの時間もなかったのですか。",
+      "exampleRef": "L07-U10.usage.exhaust.example"
+    },
+    {
+      "id": "L07-U10.scene.reflection",
+      "lemma": "reflection",
+      "pos": "名詞",
+      "forms": [
+        "reflection"
+      ],
+      "ipa": "/rɪˈflɛkʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U10-term-reflection",
+        "rightsRef": "formant",
+        "sha256": "fe6921db918894ed32ec0f45a660be4b891ec19cef05394042991404cd48af2f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "熟考",
+      "register": "veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "selection": "NGSL 1.2 見出し順位 2675。語義別の順位ではありません。",
+      "pattern": "Did the long day exhaust even the veterans and leave no time for reflection?　長い一日でベテランまで疲れ切り、振り返りの時間もなかったのですか。",
+      "exampleRef": "L07-U10.usage.exhaust.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U10.attribute",
+      "form": "The first speaker says that ... ／ The second agrees that ... but adds that ...",
+      "meaning": "話し手を主語にして、発言内容を節にまとめる間接話法です。賛成した部分を agrees の後ろに、付け加えた条件や別案を adds の後ろに置きます。",
+      "conditions": "各人の発言から判断とその理由を選びます。I や we は誰を指すかを確かめ、記録を読む人にも分かる表現に移します。進行中の討論を要約するなら says のような現在形を使えます。",
+      "contrast": "I agree that the room is small. は部屋の狭さへの同意です。I agree that we should move. は移転への賛成です。前の発言に両方あっても、片方の同意だけで他方まで引き受けたことにはなりません。",
+      "exampleRef": "L07-U10.worked"
+    },
+    {
+      "id": "L07-U10.usage.firstly",
+      "lexicalRefs": [
+        "L07-U10.scene.firstly",
+        "L07-U10.scene.anxious",
+        "L07-U10.scene.adventure"
+      ],
+      "form": "Firstly, I was anxious about the cost of the adventure. Secondly, I had no map.",
+      "meaning": "第一に冒険にかかる費用が不安でした。第二に地図がありませんでした。",
+      "conditions": "firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "contrast": "Firstly, why are you anxious about this adventure? Secondly, what would help?　まず、この冒険の何が不安ですか。次に、何があれば助かりますか。",
+      "exampleRef": "L07-U10.usage.firstly.example"
+    },
+    {
+      "id": "L07-U10.usage.fence",
+      "lexicalRefs": [
+        "L07-U10.scene.fence",
+        "L07-U10.scene.castle",
+        "L07-U10.scene.attraction"
+      ],
+      "form": "The fence around the castle became a tourist attraction. Visitors love the birds painted on the fence.",
+      "meaning": "城を囲む柵が観光名所になりました。来訪者には柵に描かれた鳥が人気です。",
+      "conditions": "主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "contrast": "Is the main attraction the castle or the painted fence?　一番の見どころは城ですか、それとも絵入りの柵ですか。",
+      "exampleRef": "L07-U10.usage.fence.example"
+    },
+    {
+      "id": "L07-U10.usage.exhaust",
+      "lexicalRefs": [
+        "L07-U10.scene.exhaust",
+        "L07-U10.scene.veteran",
+        "L07-U10.scene.reflection"
+      ],
+      "form": "After some reflection, the veteran said the climb had exhausted him.",
+      "meaning": "しばらく考えてから、ベテランは登りで疲れ切ったと言いました。",
+      "conditions": "veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "contrast": "Did the long day exhaust even the veterans and leave no time for reflection?　長い一日でベテランまで疲れ切り、振り返りの時間もなかったのですか。",
+      "exampleRef": "L07-U10.usage.exhaust.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U10.sound.speaker",
+      "rule": "二人が交互に話す練習音声を使います。声の響きが変わる所と、言葉が一段落して次の声が始まる所に印を付けます。同じ声に戻ったら、その人が初めの意見を保っているか聞きます。",
+      "contrast": "一人の声も強調や話し方で変わります。短い間や高さの変化を一回の交替とは数えず、I agree や but で何を受け直したかも確かめます。",
+      "exampleRef": "L07-U10.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U10.worked",
+      "en": "The guest speaker says the studio needs more light. // I agree about the light, but I don't think we need a new window.",
+      "ja": "一人目「招待講演者はスタジオにもっと光が必要だと言っています」。二人目「光については同感ですが、新しい窓は要らないと思います」。",
+      "analysis": "二人の声が切り替わる所で、前の報告への返答が始まります。一人目は別の発言者の意見を紹介しただけです。二人目の同意は明るさについてで、新しい窓については自分の反対意見を述べます。",
+      "audio": {
+        "id": "L07-U10-line-0",
+        "rightsRef": "formant",
+        "sha256": "b03c1e2705e31f8d8867bd843743c4e8978f3a3f1791815e53f0e473fca3faff",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.attribute"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guest",
+          "gloss": "招待された"
+        },
+        {
+          "surface": "speaker",
+          "senseRef": "L07-U10.focus.speaker"
+        },
+        {
+          "surface": "says",
+          "gloss": "述べている"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "studio",
+          "gloss": "スタジオ"
+        },
+        {
+          "surface": "needs",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "light",
+          "gloss": "光"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "agree",
+          "gloss": "同意する"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "light",
+          "gloss": "光"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "don't",
+          "gloss": "現在の否定を示す"
+        },
+        {
+          "surface": "think",
+          "gloss": "考える"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "window",
+          "gloss": "窓"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.listening.1",
+      "en": "We should print the program in color. // I agree about printing it, but black and white will do.",
+      "ja": "一人目「プログラムをカラーで印刷すべきです」。二人目「印刷には賛成ですけど、白黒で十分です」。",
+      "analysis": "声が変わってからの about の後ろに、同意する内容があります。",
+      "audio": {
+        "id": "L07-U10-line-1",
+        "rightsRef": "formant",
+        "sha256": "b0dc258fac1bde55312d72d3aa2ad4b084ffd5d1fcb2f3e370bc9d06cff52612",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.attribute"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜すべきだ"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "program",
+          "gloss": "プログラム"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で、〜の中に"
+        },
+        {
+          "surface": "color",
+          "gloss": "色"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "agree",
+          "gloss": "同意する"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "printing",
+          "gloss": "印刷すること"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、または天候や状況を受ける"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "black",
+          "gloss": "黒"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "white",
+          "gloss": "白"
+        },
+        {
+          "surface": "will",
+          "gloss": "見込みを示す"
+        },
+        {
+          "surface": "do",
+          "gloss": "ここでは十分である、または疑問文を作る"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.listening.2",
+      "en": "I want to run the tour in the rain. // The path is too steep when it's wet. // Then let's use the lower path. // That would work if we had a guide.",
+      "ja": "一人目「雨の中でもツアーを実施したいです」。二人目「ぬれると、道が急すぎます」。一人目「では下の道を使いましょう」。二人目「案内人がいればそれでいけそうです」。",
+      "analysis": "Then の後で最初の人が案を修正し、最後の That が下の道を使う案を受けます。",
+      "audio": {
+        "id": "L07-U10-line-2",
+        "rightsRef": "formant",
+        "sha256": "1db894152eddffb413a328253b40e26c4f9edf492fec9bb0a44cc12a1bd53cf6",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.attribute"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "want",
+          "gloss": "〜したい"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または行き先を示す"
+        },
+        {
+          "surface": "run",
+          "gloss": "実施する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "tour",
+          "gloss": "ツアー"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で、〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rain",
+          "gloss": "雨"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "path",
+          "gloss": "道"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "steep",
+          "gloss": "急な"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜のとき"
+        },
+        {
+          "surface": "it's",
+          "gloss": "it is の短縮形、道が〜である"
+        },
+        {
+          "surface": "wet",
+          "gloss": "ぬれた"
+        },
+        {
+          "surface": "Then",
+          "gloss": "それなら"
+        },
+        {
+          "surface": "let's",
+          "gloss": "〜しよう"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "lower",
+          "gloss": "低い方の"
+        },
+        {
+          "surface": "path",
+          "gloss": "道"
+        },
+        {
+          "surface": "That",
+          "gloss": "それ"
+        },
+        {
+          "surface": "would",
+          "gloss": "仮定の結果を示す"
+        },
+        {
+          "surface": "work",
+          "gloss": "うまくいく"
+        },
+        {
+          "surface": "if",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "had",
+          "gloss": "仮に確保できればの意味の過去形"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.listening.3",
+      "en": "The cooks say the lunch break is too short. // Do you agree with them? // I haven't asked how much time they need. // Let's find that out first.",
+      "ja": "一人目「調理担当者たちは昼休みが短すぎると言っています」。二人目「あなたも同感ですか」。一人目「どれくらい必要か、まだ聞いていません」。二人目「まずそれを調べましょう」。",
+      "analysis": "質問に続く発言が、必ずしも賛成や反対の答えとは限りません。最後の that は必要な時間を受けます。",
+      "audio": {
+        "id": "L07-U10-line-3",
+        "rightsRef": "formant",
+        "sha256": "124b4b669ae6071e55b6bd2010b8ec31fe06c36e0eaf831338267ee518ce9f48",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.attribute"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cooks",
+          "gloss": "調理担当者たち"
+        },
+        {
+          "surface": "say",
+          "gloss": "言う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "lunch",
+          "gloss": "昼の"
+        },
+        {
+          "surface": "break",
+          "gloss": "休憩"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "Do",
+          "gloss": "ここでは十分である、または疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "agree",
+          "gloss": "同意する"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に対して"
+        },
+        {
+          "surface": "them",
+          "gloss": "彼ら"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "have not の短縮形、まだ〜していない"
+        },
+        {
+          "surface": "asked",
+          "gloss": "尋ねた"
+        },
+        {
+          "surface": "how",
+          "gloss": "どれほど"
+        },
+        {
+          "surface": "much",
+          "gloss": "多くの"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        },
+        {
+          "surface": "they",
+          "gloss": "彼らは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "Let's",
+          "gloss": "〜しよう"
+        },
+        {
+          "surface": "find",
+          "gloss": "out と合わせて調べる"
+        },
+        {
+          "surface": "that",
+          "gloss": "それ"
+        },
+        {
+          "surface": "out",
+          "gloss": "find と合わせて調べる"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の、まず"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.listening.4",
+      "en": "Can we put the pictures in the hall? // Only if we leave room for the coats. // I'll move the large pictures to the library. // Good. We can hang the small ones here.",
+      "ja": "一人目「ホールに絵を置けますか」。二人目「コート用の場所を残せる場合だけですね」。一人目「大きな絵は図書室に移します」。二人目「いいですね。小さい絵はこちらに掛けられます」。",
+      "analysis": "二人目の最初の返事には条件があります。最後に小さい絵を掛ける案が出ますが、実際に置いたとは言っていません。",
+      "audio": {
+        "id": "L07-U10-line-4",
+        "rightsRef": "formant",
+        "sha256": "e27e7bba0a4bbbc676fd337ffa1a931146d30af649fefb4e3c794cd851e781ab",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.attribute"
+      ],
+      "tokens": [
+        {
+          "surface": "Can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "put",
+          "gloss": "置く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "pictures",
+          "gloss": "絵"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で、〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "if",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "leave",
+          "gloss": "残す"
+        },
+        {
+          "surface": "room",
+          "gloss": "空き場所"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "coats",
+          "gloss": "コート"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形、私は〜するつもりだ"
+        },
+        {
+          "surface": "move",
+          "gloss": "移す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "large",
+          "gloss": "大きな"
+        },
+        {
+          "surface": "pictures",
+          "gloss": "絵"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または行き先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "library",
+          "gloss": "図書室"
+        },
+        {
+          "surface": "Good",
+          "gloss": "いいですね"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "hang",
+          "gloss": "掛ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さな"
+        },
+        {
+          "surface": "ones",
+          "gloss": "もの、ここでは絵"
+        },
+        {
+          "surface": "here",
+          "gloss": "こちらに"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.usage.firstly.example",
+      "en": "Firstly, I was anxious about the cost of the adventure. Secondly, I had no map.",
+      "ja": "第一に冒険にかかる費用が不安でした。第二に地図がありませんでした。",
+      "analysis": "firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "audio": {
+        "id": "L07-U10-line-5",
+        "rightsRef": "formant",
+        "sha256": "38c2125357b9390f0e7e59cbfaefde2101503060a1a12470a8593c8db63558a5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.usage.firstly"
+      ],
+      "tokens": [
+        {
+          "surface": "Firstly",
+          "senseRef": "L07-U10.scene.firstly"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "anxious",
+          "senseRef": "L07-U10.scene.anxious"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "adventure",
+          "senseRef": "L07-U10.scene.adventure"
+        },
+        {
+          "surface": "Secondly",
+          "gloss": "第二に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "had",
+          "gloss": "持っていた"
+        },
+        {
+          "surface": "no",
+          "gloss": "全く〜ない"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.usage.fence.example",
+      "en": "The fence around the castle became a tourist attraction. Visitors love the birds painted on the fence.",
+      "ja": "城を囲む柵が観光名所になりました。来訪者には柵に描かれた鳥が人気です。",
+      "analysis": "主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "audio": {
+        "id": "L07-U10-line-6",
+        "rightsRef": "formant",
+        "sha256": "ae26a2d735fbfb54b4db60983c9ba0af388e37ae17ac5a243d6fd0d648329af3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.usage.fence"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "fence",
+          "senseRef": "L07-U10.scene.fence"
+        },
+        {
+          "surface": "around",
+          "gloss": "〜を囲む"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "castle",
+          "senseRef": "L07-U10.scene.castle"
+        },
+        {
+          "surface": "became",
+          "gloss": "〜になった"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "tourist",
+          "gloss": "観光客向けの"
+        },
+        {
+          "surface": "attraction",
+          "senseRef": "L07-U10.scene.attraction"
+        },
+        {
+          "surface": "Visitors",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "love",
+          "gloss": "大好きである"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "birds",
+          "gloss": "鳥"
+        },
+        {
+          "surface": "painted",
+          "gloss": "絵が描かれた"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の表面に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "fence",
+          "senseRef": "L07-U10.scene.fence"
+        }
+      ]
+    },
+    {
+      "id": "L07-U10.usage.exhaust.example",
+      "en": "After some reflection, the veteran said the climb had exhausted him.",
+      "ja": "しばらく考えてから、ベテランは登りで疲れ切ったと言いました。",
+      "analysis": "veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "audio": {
+        "id": "L07-U10-line-7",
+        "rightsRef": "formant",
+        "sha256": "38609371a71a18d74ce4411d7e0aca00619728949c0504eebb75ba3d0fb7bee0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U10.usage.exhaust"
+      ],
+      "tokens": [
+        {
+          "surface": "After",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "some",
+          "gloss": "いくらかの"
+        },
+        {
+          "surface": "reflection",
+          "senseRef": "L07-U10.scene.reflection"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "veteran",
+          "senseRef": "L07-U10.scene.veteran"
+        },
+        {
+          "surface": "said",
+          "gloss": "述べた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "climb",
+          "gloss": "登り"
+        },
+        {
+          "surface": "had",
+          "gloss": "発言より前のことを表す"
+        },
+        {
+          "surface": "exhausted",
+          "senseRef": "L07-U10.scene.exhaust"
+        },
+        {
+          "surface": "him",
+          "gloss": "彼を"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Mia reports that Leo supports the plan. How does Mia feel about it? ミア自身の賛否を英語で答えます。",
+      "answer": "We don't know. Mia reports Leo's view.",
+      "reason": "reports の主語と supports の主語は別です。前者が後者に同意したとは書いてありません。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「複数話者の聴解・要約」の手掛かりを探します。",
+      "answer": "The first speaker says that ... ／ The second agrees that ... but adds that ...",
+      "reason": "討論の記録や聞き取りの説明で、話した人を表します。the second speaker のように発言順で特定できます。一人が話し直したときは、発言の数と人の数が違います。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading",
+        "L07-U10-goal-listening",
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.scene.firstly",
+        "L07-U10.scene.anxious",
+        "L07-U10.scene.adventure",
+        "L07-U10.scene.fence",
+        "L07-U10.scene.castle",
+        "L07-U10.scene.attraction",
+        "L07-U10.scene.exhaust",
+        "L07-U10.scene.veteran",
+        "L07-U10.scene.reflection",
+        "L07-U10.attribute",
+        "L07-U10.usage.firstly",
+        "L07-U10.usage.fence",
+        "L07-U10.usage.exhaust",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「招待講演者はスタジオにもっと光が必要だと言っています」。二人目「光については同感ですが、新しい窓は要らないと思います」。",
+      "answer": "The guest speaker says the studio needs more light. // I agree about the light, but I don't think we need a new window.",
+      "reason": "二人の声が切り替わる所で、前の報告への返答が始まります。一人目は別の発言者の意見を紹介しただけです。二人目の同意は明るさについてで、新しい窓については自分の反対意見を述べます。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading",
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10-completion",
+      "stage": "completion",
+      "prompt": "一人目の発言に対し、二人目がその説明は正しいと同意してから別案を加えます。The second speaker ___ that the account is accurate but proposes a different solution. に agrees と denies のどちらが合いますか。",
+      "answer": "agrees",
+      "reason": "that 以下に入っているのは説明の正しさです。別案の内容は but より後です。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading",
+        "L07-U10-goal-writing"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二人目が賛成を明示した部分を復唱し、希望が分かれる点を答えます。",
+      "answer": "I agree about printing it. 色を付けるかどうかです。",
+      "reason": "声が変わってからの about の後ろに、同意する内容があります。　音声を確認　We should print the program in color. // I agree about printing it, but black and white will do.　一人目「プログラムをカラーで印刷すべきです」。二人目「印刷には賛成ですけど、白黒で十分です」。",
+      "objectiveRefs": [
+        "L07-U10-goal-listening",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ],
+      "sentenceRef": "L07-U10.listening.1"
+    },
+    {
+      "id": "L07-U10.usage.firstly.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。第一に冒険にかかる費用が不安でした。第二に地図がありませんでした。",
+      "answer": "Firstly, I was anxious about the cost of the adventure. Secondly, I had no map.",
+      "reason": "firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.usage.firstly",
+        "L07-U10.scene.firstly",
+        "L07-U10.scene.anxious",
+        "L07-U10.scene.adventure"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.fence.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。城を囲む柵が観光名所になりました。来訪者には柵に描かれた鳥が人気です。",
+      "answer": "The fence around the castle became a tourist attraction. Visitors love the birds painted on the fence.",
+      "reason": "主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.usage.fence",
+        "L07-U10.scene.fence",
+        "L07-U10.scene.castle",
+        "L07-U10.scene.attraction"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.exhaust.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。しばらく考えてから、ベテランは登りで疲れ切ったと言いました。",
+      "answer": "After some reflection, the veteran said the climb had exhausted him.",
+      "reason": "veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.usage.exhaust",
+        "L07-U10.scene.exhaust",
+        "L07-U10.scene.veteran",
+        "L07-U10.scene.reflection"
+      ]
+    },
+    {
+      "id": "L07-U10-processing",
+      "stage": "processing",
+      "prompt": "At a meeting about the town square, Jo argues that removing the fountain would create enough space for a market. Pat agrees that the market needs more space but says the fountain attracts visitors.\n\nJo then suggests moving two benches instead. The chair welcomes this idea and asks Pat to get a price for the work. Pat agrees to make the call. A draft headline says, “Both speakers back the removal of the fountain.” どこが不正確でしょうか。二人の立場と、電話をかける返事が示す範囲を英語で要約します。",
+      "answer": "Jo first suggests removing the fountain and later proposes moving two benches instead. Pat agrees that the market needs more space and agrees to ask about the cost. The account does not show that Pat supports either change.",
+      "reason": "Pat が同意したのは広さの問題と、費用を問い合わせる作業です。進行役の歓迎を Pat の支持と混同しないようにします。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10-audio-task-1",
+      "stage": "listening",
+      "prompt": "一人目が変えたことと、二人目の異論と最後の条件を報告してください。",
+      "answer": "一人目は雨の中で実施する意向を保ち、下の道を提案しました。二人目はぬれた道の傾斜を問題にし、下の道なら案内人がいることを条件にしています。",
+      "reason": "Then の後で最初の人が案を修正し、最後の That が下の道を使う案を受けます。　音声を確認　I want to run the tour in the rain. // The path is too steep when it's wet. // Then let's use the lower path. // That would work if we had a guide.　一人目「雨の中でもツアーを実施したいです」。二人目「ぬれると、道が急すぎます」。一人目「では下の道を使いましょう」。二人目「案内人がいればそれでいけそうです」。",
+      "objectiveRefs": [
+        "L07-U10-goal-listening"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ],
+      "sentenceRef": "L07-U10.listening.2"
+    },
+    {
+      "id": "L07-U10-writing",
+      "stage": "writing",
+      "prompt": "照明担当は映像に光が映り込むため照明を消したいと言います。撮影者は映り込みに同意し、消す代わりに位置を変えたいと言います。共通の判断と別々の提案を、間接話法で二、三文にまとめます。",
+      "answer": "Both speakers agree that the light appears in the shot. The lighting technician wants to turn it off, but the camera operator suggests moving it instead.",
+      "reason": "同意の後ろに問題点を置き、誰がどの解決策を望んでいるかは役割名を主語にして示します。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute"
+      ]
+    },
+    {
+      "id": "L07-U10-speaking",
+      "stage": "speaking",
+      "prompt": "発表者は屋外で演奏を録音したいと言い、技師は風がやめば可能だと答えました。英語で要約し、「技師は録音を断ったのですか」と聞かれたら条件を明示して応じてください。",
+      "answer": "The presenter wants to record the performance outside. The engineer says that's possible if the wind dies down. No, the engineer sets a condition.",
+      "reason": "録音そのものへの拒否とはせず、屋外で行うための条件を残します。",
+      "objectiveRefs": [
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「招待講演者はスタジオにもっと光が必要だと言っています」。二人目「光については同感ですが、新しい窓は要らないと思います」。",
+      "answer": "The guest speaker says the studio needs more light. // I agree about the light, but I don't think we need a new window.",
+      "reason": "二人が交互に話す練習音声を使います。声の響きが変わる所と、言葉が一段落して次の声が始まる所に印を付けます。同じ声に戻ったら、その人が初めの意見を保っているか聞きます。",
+      "objectiveRefs": [
+        "L07-U10-goal-listening",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ],
+      "sentenceRef": "L07-U10.worked"
+    },
+    {
+      "id": "L07-U10-audio-task-2",
+      "stage": "revisit",
+      "prompt": "短いと述べた人、必要な長さを調べる提案をした人を分け、一人目の賛否を判断してください。",
+      "answer": "短いというのは調理担当者の意見です。調べようと提案したのは二人目で、一人目の賛否は不明です。",
+      "reason": "質問に続く発言が、必ずしも賛成や反対の答えとは限りません。最後の that は必要な時間を受けます。　音声を確認　The cooks say the lunch break is too short. // Do you agree with them? // I haven't asked how much time they need. // Let's find that out first.　一人目「調理担当者たちは昼休みが短すぎると言っています」。二人目「あなたも同感ですか」。一人目「どれくらい必要か、まだ聞いていません」。二人目「まずそれを調べましょう」。",
+      "objectiveRefs": [
+        "L07-U10-goal-listening",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ],
+      "sentenceRef": "L07-U10.listening.3"
+    },
+    {
+      "id": "L07-U10.usage.firstly.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。まず、この冒険の何が不安ですか。次に、何があれば助かりますか。",
+      "answer": "Firstly, why are you anxious about this adventure? Secondly, what would help?",
+      "reason": "最初の用例と比べましょう。Firstly, I was anxious about the cost of the adventure. Secondly, I had no map.　firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing"
+      ],
+      "targets": [
+        "L07-U10.usage.firstly",
+        "L07-U10.scene.firstly",
+        "L07-U10.scene.anxious",
+        "L07-U10.scene.adventure"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.fence.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。一番の見どころは城ですか、それとも絵入りの柵ですか。",
+      "answer": "Is the main attraction the castle or the painted fence?",
+      "reason": "最初の用例と比べましょう。The fence around the castle became a tourist attraction. Visitors love the birds painted on the fence.　主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing"
+      ],
+      "targets": [
+        "L07-U10.usage.fence",
+        "L07-U10.scene.fence",
+        "L07-U10.scene.castle",
+        "L07-U10.scene.attraction"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.exhaust.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。長い一日でベテランまで疲れ切り、振り返りの時間もなかったのですか。",
+      "answer": "Did the long day exhaust even the veterans and leave no time for reflection?",
+      "reason": "最初の用例と比べましょう。After some reflection, the veteran said the climb had exhausted him.　veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "objectiveRefs": [
+        "L07-U10-goal-writing"
+      ],
+      "targets": [
+        "L07-U10.usage.exhaust",
+        "L07-U10.scene.exhaust",
+        "L07-U10.scene.veteran",
+        "L07-U10.scene.reflection"
+      ]
+    },
+    {
+      "id": "L07-U10-audio-task-3",
+      "stage": "transfer",
+      "prompt": "大きい絵と小さい絵の行き先を、提案者を分けて英語でメモします。二人目は初めから無条件で賛成したか聞かれたら、根拠を添えて返します。",
+      "answer": "The first speaker offers to move the large pictures to the library. The second says the small ones can go in the hall. At first the second speaker insists on leaving space for coats.",
+      "reason": "二人目の最初の返事には条件があります。最後に小さい絵を掛ける案が出ますが、実際に置いたとは言っていません。　音声を確認　Can we put the pictures in the hall? // Only if we leave room for the coats. // I'll move the large pictures to the library. // Good. We can hang the small ones here.　一人目「ホールに絵を置けますか」。二人目「コート用の場所を残せる場合だけですね」。一人目「大きな絵は図書室に移します」。二人目「いいですね。小さい絵はこちらに掛けられます」。",
+      "objectiveRefs": [
+        "L07-U10-goal-listening",
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ],
+      "sentenceRef": "L07-U10.listening.4"
+    },
+    {
+      "id": "L07-U10-transfer",
+      "stage": "transfer",
+      "prompt": "製本会議の速記です。Designer: The cover attracts attention, so let's keep it. Editor: I agree it stands out. The title is hard to read, though. Designer: How about a larger title? Editor: Show me a sample first. 会議記録用に両者の意見を英語で間接話法に直します。表紙の採用を発注先に知らせてよいか聞かれたら、保留中の点を伝えます。",
+      "answer": "The designer wants to keep the cover and suggests a larger title. The editor agrees that the cover stands out but wants to see a sample first because the title is hard to read. We should wait for approval.",
+      "reason": "目を引くという評価、表紙を残す提案、文字を大きくする案を分けます。見本を求めることと採用の決定は別です。",
+      "objectiveRefs": [
+        "L07-U10-goal-reading",
+        "L07-U10-goal-writing",
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.focus.speaker",
+        "L07-U10.attribute",
+        "L07-U10.sound.speaker"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.firstly.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。第一に冒険の出発は夜です。第二に一部の親が不安に感じています。日程に関わるのはどちらですか。",
+      "answer": "Firstly, the adventure starts at night. Secondly, some parents are anxious. Which point concerns the schedule?",
+      "reason": "最初の用例と比べましょう。Firstly, I was anxious about the cost of the adventure. Secondly, I had no map.　firstly は列挙の開始を告げます。anxious about の後ろは不安の対象です。列挙の順番と出来事の時間順を分けて聞きます。",
+      "objectiveRefs": [
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.usage.firstly",
+        "L07-U10.scene.firstly",
+        "L07-U10.scene.anxious",
+        "L07-U10.scene.adventure"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.fence.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ある案内人は城が一番の見どころだと言い、別の案内人は柵を薦めています。両方正しいことはありますか。",
+      "answer": "One guide calls the castle the main attraction. Another recommends the fence. Can both be right?",
+      "reason": "最初の用例と比べましょう。The fence around the castle became a tourist attraction. Visitors love the birds painted on the fence.　主語の中心は fence です。around the castle を外しても、何が見どころになったかは変わりません。",
+      "objectiveRefs": [
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.usage.fence",
+        "L07-U10.scene.fence",
+        "L07-U10.scene.castle",
+        "L07-U10.scene.attraction"
+      ]
+    },
+    {
+      "id": "L07-U10.usage.exhaust.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。そのベテランは以前は坂のせいにしていました。考え直すと一行が疲れ切ったのはペースのせいだと思っています。彼女の見方はどう変わりましたか。",
+      "answer": "The veteran used to blame the hills. On reflection, she thinks the pace exhausted the group. How has her view changed?",
+      "reason": "最初の用例と比べましょう。After some reflection, the veteran said the climb had exhausted him.　veteran は分野の経験が長い人にも使います。on reflection は考え直したあとの発言だと示す前置きです。",
+      "objectiveRefs": [
+        "L07-U10-goal-speaking"
+      ],
+      "targets": [
+        "L07-U10.usage.exhaust",
+        "L07-U10.scene.exhaust",
+        "L07-U10.scene.veteran",
+        "L07-U10.scene.reflection"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U10.column.1",
+      "title": "「知らなかった」で増える情報",
+      "category": "意味論・語用論",
+      "depth": "phenomenon",
+      "summaryQuestion": "会議録に「担当者は変更を知らなかった」と書くと、記録者は変更そのものにどんな態度を示すか。",
+      "requiredUnitRefs": [
+        "L07-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U10-goal-reading",
+        "L07-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "会議録に「担当者は変更を知らなかった」と書くと、記録者は変更そのものにどんな態度を示すか。",
+          "answerRefs": [
+            "L07-U10.column.1.p2",
+            "L07-U10.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U10.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U10.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U10.column.1.p1",
+          "type": "connection",
+          "body": "転居のうわさをめぐる会議で、ある人が The manager didn't know that the office had moved. と発言しました。「責任者は事務所が移転したことを知らなかった」です。あなたは会議録を読む人です。引っ越しを手伝う予定があるので、もう移転が済んだか気になります。発言者は、移転自体についても何かを伝えているでしょうか。didn't の働く範囲に注意して予想を立てます。"
+        },
+        {
+          "id": "L07-U10.column.1.p2",
+          "type": "mechanism",
+          "body": "この一文で表立って問題にしているのは、責任者が知っていたかどうかです。「いいえ、昨日伝えたので知っていました」と反論しても、移転したこと自体はそのままにできます。知っていた場合と知らなかった場合の両方で、話の土台に置かれた情報が残ります。このように、話し手が当然のこととして扱う情報を前提と呼びます。前提に疑問がある聞き手なら、「そもそも移転したんですか」と別の点で話を止めることもできます。"
+        },
+        {
+          "id": "L07-U10.column.1.p3",
+          "type": "evidence",
+          "body": "スタンフォード哲学百科事典の項目は、know のような動詞で、その後ろの内容が事実だと前提にされやすいことを説明しています。本編の記録係の仕事に戻ります。発言者が「移転したと聞きましたが、まだ確認していません」としか話していないのに、記録係が「発言者は移転したことを知らなかった」と書けば、移転そのものが確認済みという印象を新たに与えかねません。"
+        },
+        {
+          "id": "L07-U10.column.1.p4",
+          "type": "alternative",
+          "body": "それでは don't know that が出るたびに、後ろを事実として受け取ってよいでしょうか。同じ項目は、この前提が生じない場合を扱っています。I don't know that the office has moved. I don't know that it's still there either.（移転したと分かっているわけではないし、まだそこにあるとも分からない）なら、話し手は移転した場合としなかった場合を両方残せます。聞き手は次の一文を使って、最初の読みを調整できます。"
+        },
+        {
+          "id": "L07-U10.column.1.p5",
+          "type": "limitations",
+          "body": "冒頭で発言者は移転を前提として扱っているように聞こえます。しかし、これで実際の住所まで確かめたことにはなりません。確認が取れなければ、発言をその人に帰属させたまま、The move has not been confirmed.（移転は未確認です）と一行添えられます。どの表現で記録者自身の受け止め方まで伝わりそうか、動詞を替えるたびに確かめてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U10.column.1.c1",
+          "statement": "know に続く節の内容は話し手に事実として扱われやすいが、否定した発言の文脈によってはその前提が成立しないこともある。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "aPresupposition",
+              "locator": "冒頭の前提の定義と§3 Pragmatic presupposition の例15と解説",
+              "relation": "転居をめぐる作例で、知っていたかに対する反論と、転居自体を保留する発言を対照した。"
+            }
+          ],
+          "limitations": "ここで用いた語用論的な分析は前提を扱う立場の一つで、各話者の意図や現実の転居を確定するものではない。",
+          "blockRef": "L07-U10.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aPresupposition"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U10.column.2",
+      "title": "同じ人の声がいくつに分かれるか",
+      "category": "音声知覚・話者の認識",
+      "depth": "phenomenon",
+      "summaryQuestion": "二人の声を区別できることと、離れた箇所で同じ人だと気づくことは同じ能力か。",
+      "requiredUnitRefs": [
+        "L07-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U10-goal-reading",
+        "L07-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "二人の声を区別できることと、離れた箇所で同じ人だと気づくことは同じ能力か。",
+          "answerRefs": [
+            "L07-U10.column.2.p2",
+            "L07-U10.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U10.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U10.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U10.column.2.p1",
+          "type": "connection",
+          "body": "会議の録音を細切れにして順番を入れ替えました。緊張した声で提案していた人が、最後に笑いながら感想を話しています。別の人の発言も混じっています。いくつの声に分けるでしょうか。二人の違いがよく分かれば、同じ人の離れた二つの発言も正しくまとめられる、と予想しますか。本編で、声が変わったように聞こえた所を思い返してください。"
+        },
+        {
+          "id": "L07-U10.column.2.p2",
+          "type": "mechanism",
+          "body": "まず、三つの発言を想像します。赤い札が二枚、白い札が一枚で、色は実際に話した人を表しています。聞き手が三つとも別の人だと答えたら、赤と白を間違って同じ人にすることはありません。ところが二つの赤を一人にまとめる点では失敗です。別の人を分けることと、同じ人の中にあるばらつきを許して一緒にすることは、採点する発言の組が違います。"
+        },
+        {
+          "id": "L07-U10.column.2.p3",
+          "type": "evidence",
+          "body": "ラヴァンらは、テレビ番組の二人の登場人物について、異なる場面から各十五個ずつ、合計三十個の音声を使いました。二人の組み合わせは三通りです。参加者は担当する一組の音声を、同じ人と感じたものごとにまとめました。番組を見たことのない群では、分けた数の中央値が組によって四、七、九となりました。番組をよく見ていた群はどの組も三です。群による人数判断の差が有意だったのは三組のうち二組でした。"
+        },
+        {
+          "id": "L07-U10.column.2.p4",
+          "type": "alternative",
+          "body": "「よく知る人なら、とにかく二組に分けると決めていただけかもしれない」と疑う余地があります。人数だけを見ても、当てずっぽうで二つに分けた場合と正しくまとめた場合を見分けられません。研究では同じ人の二つの発言が同じ組に入ったかも別に調べています。どの組み合わせでも、番組をよく見ていた群の方が、同じ人の発言を一緒にする割合が有意に高かったと報告しています。"
+        },
+        {
+          "id": "L07-U10.column.2.p5",
+          "type": "limitations",
+          "body": "ただし、少ない組にまとめる方針そのものでも、この割合が上がる余地はあります。そこで別人の二つの発言を同じ組にした誤りを見ると、両群でこの誤りは少なく、群の差が有意だったのは一組だけでした。報告者は、違う人を分けるより同じ人をまとめる方が誤りやすいと考えています。視聴歴で分けた群の比較から、聞く練習の効果や、整った合成音声から自然な会話に移るときの正答率は求められません。実際の討論では、声だけに頼らず、その発言が誰のどんな言葉への返答かも確かめてみましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U10.column.2.c1",
+          "statement": "二人の声を分類する三組の課題で、視聴歴による群で人数の判断に有意差があったのは二組、同じ人の発言を同じ組に入れる割合に有意差があったのは三組、別人を一緒にした誤りで差が出たのは一組だった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aIdentity",
+              "locator": "Participants、Materials、Procedure、Results の図1の人数と図2の同じ人と別の人の発言をまとめる割合、Wilcoxon 検定",
+              "relation": "人数の中央値と発言の対ごとの分類を分け、同じ人のばらつきをどう扱うかを考えた。"
+            }
+          ],
+          "limitations": "視聴歴は自己申告で、異なる人を一緒にする誤りと、同じ人を分ける誤りは区別が必要。実際の会議での効果は直接測っていない。",
+          "blockRef": "L07-U10.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aIdentity"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

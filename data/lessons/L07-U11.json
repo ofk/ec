@@ -1,0 +1,1784 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U11",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bOption",
+    "bThan",
+    "ucContrast",
+    "bPoints",
+    "ngsl"
+  ],
+  "introduction": "二つの検査のうち、どちらを採用するか決めます。「こちらならたくさん見つかる」という説明に、誰が、何と比べて、どんな条件で、という問いを重ねてみます。最後に、見落としと余計な再確認のどちらを減らしたいかに応じて、選ぶ方法を提案します。",
+  "summary": "比較の後半を一文に戻すとき、前半と同じ部分と違う部分を言えましたか。相手が違う期間や基準を考えていたら、比較をそろえて結論を言い直します。次は、優先順位を一つ変えると推薦も変わるような二案を探してみましょう。",
+  "words": [
+    {
+      "id": "L07-U11.focus.option",
+      "lemma": "option",
+      "pos": "名詞",
+      "forms": [
+        "option",
+        "options"
+      ],
+      "ipa": "/ˈɑpʃən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U11-term-option",
+        "rightsRef": "formant",
+        "sha256": "1502eb2de9c8d30fca4e5c7e8d11806a2761683713722cdc032a410bb9b062ca",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "選択肢",
+      "register": "複数の可能性から選べる案を一つずつ数えます。the best option の後に for を使い、誰にとってか、何をするのに向くかを補えます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 860。語義別の順位ではありません。",
+      "pattern": "The first option catches more errors than the second does. It also sends more correct answers back for review.　最初の選択肢は二番目より多くの誤りを見つけます。一方で、正しい答えもより多く再確認に回します。",
+      "exampleRef": "L07-U11.worked"
+    },
+    {
+      "id": "L07-U11.scene.nerve",
+      "lemma": "nerve",
+      "pos": "名詞",
+      "forms": [
+        "nerve"
+      ],
+      "ipa": "/nɝv/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U11-term-nerve",
+        "rightsRef": "formant",
+        "sha256": "8962e05189b5168b552d3c9c72b3ab93dbcfaad28dc4e6563fb6d231980c3a7f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "度胸",
+      "register": "lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "selection": "NGSL 1.2 見出し順位 2676。語義別の順位ではありません。",
+      "pattern": "Did you lose your nerve in the hurry, or did your determination fade over time?　慌てて度胸を失ったのですか。それとも徐々に決意が薄れたのですか。",
+      "exampleRef": "L07-U11.usage.nerve.example"
+    },
+    {
+      "id": "L07-U11.scene.determination",
+      "lemma": "determination",
+      "pos": "名詞",
+      "forms": [
+        "determination"
+      ],
+      "ipa": "/dɪˌtɝməˈneɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L07-U11-term-determination",
+        "rightsRef": "formant",
+        "sha256": "c848813e1e1f079b257ed2bafd3ab584ec68edd4604c652a961c58d160f52092",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "決意",
+      "register": "lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "selection": "NGSL 1.2 見出し順位 2677。語義別の順位ではありません。",
+      "pattern": "Did you lose your nerve in the hurry, or did your determination fade over time?　慌てて度胸を失ったのですか。それとも徐々に決意が薄れたのですか。",
+      "exampleRef": "L07-U11.usage.nerve.example"
+    },
+    {
+      "id": "L07-U11.scene.hurry",
+      "lemma": "hurry",
+      "pos": "名詞",
+      "forms": [
+        "hurry"
+      ],
+      "ipa": "/ˈhɝi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U11-term-hurry",
+        "rightsRef": "formant",
+        "sha256": "5aac0f74a3598466fd1d4846c65924c90d92c2247c8aefa1a4ebd0ea797ecef0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "急ぎ",
+      "register": "lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "selection": "NGSL 1.2 見出し順位 2683。語義別の順位ではありません。",
+      "pattern": "Did you lose your nerve in the hurry, or did your determination fade over time?　慌てて度胸を失ったのですか。それとも徐々に決意が薄れたのですか。",
+      "exampleRef": "L07-U11.usage.nerve.example"
+    },
+    {
+      "id": "L07-U11.scene.altogether",
+      "lemma": "altogether",
+      "pos": "副詞",
+      "forms": [
+        "altogether"
+      ],
+      "ipa": "/ˌɔltəˈɡɛðɚ/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U11-term-altogether",
+        "rightsRef": "formant",
+        "sha256": "24d90f1df9eb51c22e92874cc302cf7f5cfc3be2f9c0c4d21276ca6380952975",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "まったく",
+      "register": "altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "selection": "NGSL 1.2 見出し順位 2678。語義別の順位ではありません。",
+      "pattern": "Would explaining the logic remove the confusion altogether?　論理を説明すれば混乱を完全に解消できますか。",
+      "exampleRef": "L07-U11.usage.altogether.example"
+    },
+    {
+      "id": "L07-U11.scene.logic",
+      "lemma": "logic",
+      "pos": "名詞",
+      "forms": [
+        "logic"
+      ],
+      "ipa": "/ˈlɑdʒɪk/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U11-term-logic",
+        "rightsRef": "formant",
+        "sha256": "14972d1d9a5ad4403059c45966af437c7f09a5ce382bdb059e2257ea6d265095",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "論理",
+      "register": "altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "selection": "NGSL 1.2 見出し順位 2684。語義別の順位ではありません。",
+      "pattern": "Would explaining the logic remove the confusion altogether?　論理を説明すれば混乱を完全に解消できますか。",
+      "exampleRef": "L07-U11.usage.altogether.example"
+    },
+    {
+      "id": "L07-U11.scene.confusion",
+      "lemma": "confusion",
+      "pos": "名詞",
+      "forms": [
+        "confusion"
+      ],
+      "ipa": "/kənˈfjuʒən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U11-term-confusion",
+        "rightsRef": "formant",
+        "sha256": "71e341ea52612fe4354195cad627719b76de3c7255fc62c07046912de781d826",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "混乱",
+      "register": "altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "selection": "NGSL 1.2 見出し順位 2682。語義別の順位ではありません。",
+      "pattern": "Would explaining the logic remove the confusion altogether?　論理を説明すれば混乱を完全に解消できますか。",
+      "exampleRef": "L07-U11.usage.altogether.example"
+    },
+    {
+      "id": "L07-U11.scene.fiction",
+      "lemma": "fiction",
+      "pos": "名詞",
+      "forms": [
+        "fiction"
+      ],
+      "ipa": "/ˈfɪkʃən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U11-term-fiction",
+        "rightsRef": "formant",
+        "sha256": "afa51f986679ec75021e6da7e4e07bb16206325564ebd98bee94855ec4c29b86",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "創作物",
+      "register": "raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2679。語義別の順位ではありません。",
+      "pattern": "Why did the raw recordings cause less debate than the controversial piece of fiction?　元の録音はなぜ論争を呼んだ創作作品ほど議論を招かなかったのでしょうか。",
+      "exampleRef": "L07-U11.usage.fiction.example"
+    },
+    {
+      "id": "L07-U11.scene.controversial",
+      "lemma": "controversial",
+      "pos": "形容詞",
+      "forms": [
+        "controversial"
+      ],
+      "ipa": "/ˌkɑntrəˈvɝʃəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U11-term-controversial",
+        "rightsRef": "formant",
+        "sha256": "f72cfd78c5b407e694036dfbc8602448533d897505a1b974d86976ea813d16e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "論争を呼ぶ",
+      "register": "raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2685。語義別の順位ではありません。",
+      "pattern": "Why did the raw recordings cause less debate than the controversial piece of fiction?　元の録音はなぜ論争を呼んだ創作作品ほど議論を招かなかったのでしょうか。",
+      "exampleRef": "L07-U11.usage.fiction.example"
+    },
+    {
+      "id": "L07-U11.scene.raw",
+      "lemma": "raw",
+      "pos": "形容詞",
+      "forms": [
+        "raw"
+      ],
+      "ipa": "/rɔ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U11-term-raw",
+        "rightsRef": "formant",
+        "sha256": "009c7aaf5f42369d0dd8c9e366315f3c98f10857dc526bee9266be093b126516",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "未加工の",
+      "register": "raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "selection": "NGSL 1.2 見出し順位 2686。語義別の順位ではありません。",
+      "pattern": "Why did the raw recordings cause less debate than the controversial piece of fiction?　元の録音はなぜ論争を呼んだ創作作品ほど議論を招かなかったのでしょうか。",
+      "exampleRef": "L07-U11.usage.fiction.example"
+    },
+    {
+      "id": "L07-U11.scene.carpet",
+      "lemma": "carpet",
+      "pos": "名詞",
+      "forms": [
+        "carpet"
+      ],
+      "ipa": "/ˈkɑrpət/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U11-term-carpet",
+        "rightsRef": "formant",
+        "sha256": "a6d9ecb89fabc662d7ba14478dc2b42326f5c4d8259872c799962ba739f87689",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "じゅうたん",
+      "register": "a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "selection": "NGSL 1.2 見出し順位 2680。語義別の順位ではありません。",
+      "pattern": "Which carpet has two clusters of stars?　星の集まりが二つあるじゅうたんはどれですか。",
+      "exampleRef": "L07-U11.usage.carpet.example"
+    },
+    {
+      "id": "L07-U11.scene.cluster",
+      "lemma": "cluster",
+      "pos": "名詞",
+      "forms": [
+        "cluster",
+        "clusters"
+      ],
+      "ipa": "/ˈklʌstɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U11-term-cluster",
+        "rightsRef": "formant",
+        "sha256": "05c8f0487715695b2a8faacf5e3349f52000bb738e12b83838dd11097853bca2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "集まり",
+      "register": "a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "selection": "NGSL 1.2 見出し順位 2681。語義別の順位ではありません。",
+      "pattern": "Which carpet has two clusters of stars?　星の集まりが二つあるじゅうたんはどれですか。",
+      "exampleRef": "L07-U11.usage.carpet.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U11.evaluate",
+      "form": "主語 ＋ 動詞 ＋ 比較表現 ＋ than ＋ 比較相手 ＋ do、does、did など",
+      "meaning": "比較の後半は、同じ動詞を繰り返さず短くできます。than の後には、前の動作を受ける do などが残ったり、相手だけが置かれたりします。比較している相手、量、期間を見極めます。",
+      "conditions": "than の直前までで、どんな量に差があると言っているかを確かめます。続く主語に合わせ、前の動詞を補います。does と did の違い、per hour（毎時）などの単位も残し、比較の条件が同じかを点検します。",
+      "contrast": "Our team checks more pages than theirs does.（うちの班のほうが相手の班より多くのページを調べる）では班同士を比べます。Our team checks more pages than it did last year. なら同じ班の昨年と今です。",
+      "exampleRef": "L07-U11.worked"
+    },
+    {
+      "id": "L07-U11.usage.nerve",
+      "lexicalRefs": [
+        "L07-U11.scene.nerve",
+        "L07-U11.scene.determination",
+        "L07-U11.scene.hurry"
+      ],
+      "form": "In my hurry, I lost my nerve but kept my determination to try again.",
+      "meaning": "焦って度胸を失いましたが、再挑戦する決意は持ち続けました。",
+      "conditions": "lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "contrast": "Did you lose your nerve in the hurry, or did your determination fade over time?　慌てて度胸を失ったのですか。それとも徐々に決意が薄れたのですか。",
+      "exampleRef": "L07-U11.usage.nerve.example"
+    },
+    {
+      "id": "L07-U11.usage.altogether",
+      "lexicalRefs": [
+        "L07-U11.scene.altogether",
+        "L07-U11.scene.logic",
+        "L07-U11.scene.confusion"
+      ],
+      "form": "The confusion is understandable. The logic of the second argument is altogether different.",
+      "meaning": "混乱するのも無理はありません。二つ目の議論は論理がまったく違います。",
+      "conditions": "altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "contrast": "Would explaining the logic remove the confusion altogether?　論理を説明すれば混乱を完全に解消できますか。",
+      "exampleRef": "L07-U11.usage.altogether.example"
+    },
+    {
+      "id": "L07-U11.usage.fiction",
+      "lexicalRefs": [
+        "L07-U11.scene.fiction",
+        "L07-U11.scene.controversial",
+        "L07-U11.scene.raw"
+      ],
+      "form": "The author used raw interview recordings as material for a controversial work of fiction.",
+      "meaning": "作家は論争を呼ぶ小説の材料に未編集のインタビューを使いました。",
+      "conditions": "raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "contrast": "Why did the raw recordings cause less debate than the controversial piece of fiction?　元の録音はなぜ論争を呼んだ創作作品ほど議論を招かなかったのでしょうか。",
+      "exampleRef": "L07-U11.usage.fiction.example"
+    },
+    {
+      "id": "L07-U11.usage.carpet",
+      "lexicalRefs": [
+        "L07-U11.scene.carpet",
+        "L07-U11.scene.cluster"
+      ],
+      "form": "A cluster of stars decorated the carpet.",
+      "meaning": "じゅうたんには星が集まった模様がありました。",
+      "conditions": "a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "contrast": "Which carpet has two clusters of stars?　星の集まりが二つあるじゅうたんはどれですか。",
+      "exampleRef": "L07-U11.usage.carpet.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U11.sound.comparison",
+      "rule": "比較したい二つの項目を両方際立たせます。than の後の比較相手に重みを置き、すでに出た動作を受ける does は軽く言ってみます。時の違いなら、後半に残った時を示す語を目立たせます。",
+      "contrast": "二番目に強く聞こえた案が推奨されているとは限りません。何と比べたかを聞き取ってから、利点か欠点かを判断します。",
+      "exampleRef": "L07-U11.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U11.worked",
+      "en": "The first option catches more errors than the second does. It also sends more correct answers back for review.",
+      "ja": "最初の選択肢は二番目より多くの誤りを見つけます。一方で、正しい答えもより多く再確認に回します。",
+      "analysis": "first と second を対にして読みます。does の所に catches を補い、誤りの発見数を比べます。次の文には比較相手がありませんが、同じ二案を比べると読めます。再確認の手間を重視する人の選択は変わり得ます。",
+      "audio": {
+        "id": "L07-U11-line-0",
+        "rightsRef": "formant",
+        "sha256": "916e9e6a5d67bf954dff75f7a1d29fb1b380b641f832fd4d7b3577befc69420e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.evaluate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の、最初の案"
+        },
+        {
+          "surface": "option",
+          "senseRef": "L07-U11.focus.option"
+        },
+        {
+          "surface": "catches",
+          "gloss": "見つける"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "errors",
+          "gloss": "複数の誤り"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "second",
+          "gloss": "二番目、二番目の案"
+        },
+        {
+          "surface": "does",
+          "gloss": "前の動作を受ける現在形"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "also",
+          "gloss": "さらに"
+        },
+        {
+          "surface": "sends",
+          "gloss": "送る"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "correct",
+          "gloss": "正しい"
+        },
+        {
+          "surface": "answers",
+          "gloss": "複数の答え"
+        },
+        {
+          "surface": "back",
+          "gloss": "戻す方向に"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "review",
+          "gloss": "再確認"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.listening.1",
+      "en": "The second option saves more water than the first does. It needs more space, though.",
+      "ja": "二番目の選択肢は最初の案より水を節約できます。ただし場所はより多く必要です。",
+      "analysis": "second と first の順を保ちます。does は saves を受けます。though がもう一つの評価軸を導きます。",
+      "audio": {
+        "id": "L07-U11-line-1",
+        "rightsRef": "formant",
+        "sha256": "b21592e3a7f3422e35e5f5f9aaa3991e67d46a9fa8911c1625cffe5589f80600",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.evaluate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "second",
+          "gloss": "二番目、二番目の案"
+        },
+        {
+          "surface": "option",
+          "gloss": "選択肢"
+        },
+        {
+          "surface": "saves",
+          "gloss": "節約する"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "water",
+          "gloss": "水"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の、最初の案"
+        },
+        {
+          "surface": "does",
+          "gloss": "前の動作を受ける現在形"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "needs",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "space",
+          "gloss": "場所、空間"
+        },
+        {
+          "surface": "though",
+          "gloss": "ただし"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.listening.2",
+      "en": "The new route takes less time than the old one does on weekdays. On Sundays, the new route takes longer than the old one because the bridge is closed.",
+      "ja": "平日は新しい経路のほうが古い経路より短時間で済みます。日曜は橋が閉まるので新しい経路のほうが古い経路より時間がかかります。",
+      "analysis": "二文目は比較相手の後の does を省いています。Sundays は weekdays に含まれませんが、週末全体を指すわけでもありません。",
+      "audio": {
+        "id": "L07-U11-line-2",
+        "rightsRef": "formant",
+        "sha256": "fb18eefa06d5324d84acf111a64a890c22d1fa01231e91d25cb183b8b690a90e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.evaluate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "route",
+          "gloss": "経路"
+        },
+        {
+          "surface": "takes",
+          "gloss": "時間がかかる"
+        },
+        {
+          "surface": "less",
+          "gloss": "より少ない"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "以前の"
+        },
+        {
+          "surface": "one",
+          "gloss": "同じ種類のもの"
+        },
+        {
+          "surface": "does",
+          "gloss": "前の動作を受ける現在形"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の日に"
+        },
+        {
+          "surface": "weekdays",
+          "gloss": "平日"
+        },
+        {
+          "surface": "On",
+          "gloss": "〜の日に"
+        },
+        {
+          "surface": "Sundays",
+          "gloss": "日曜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "route",
+          "gloss": "経路"
+        },
+        {
+          "surface": "takes",
+          "gloss": "時間がかかる"
+        },
+        {
+          "surface": "longer",
+          "gloss": "より長く"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "以前の"
+        },
+        {
+          "surface": "one",
+          "gloss": "同じ種類のもの"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bridge",
+          "gloss": "橋"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉まっている"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.listening.3",
+      "en": "This oven uses less power than the other one did last winter. We have no figures for the other one this year.",
+      "ja": "このオーブンの使用電力は、もう一台の昨冬の使用電力より少ないです。もう一台の今年の数値はありません。",
+      "analysis": "than の後が did で過去を表します。二台を同時に測った結果には戻せません。",
+      "audio": {
+        "id": "L07-U11-line-3",
+        "rightsRef": "formant",
+        "sha256": "7aeddffbad96c70e53063e08cd663f8b6fc83c18601f6553ba602d6ae436d48a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.evaluate"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "gloss": "この、今年の"
+        },
+        {
+          "surface": "oven",
+          "gloss": "オーブン"
+        },
+        {
+          "surface": "uses",
+          "gloss": "使う"
+        },
+        {
+          "surface": "less",
+          "gloss": "より少ない"
+        },
+        {
+          "surface": "power",
+          "gloss": "電力"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "other",
+          "gloss": "もう一方の"
+        },
+        {
+          "surface": "one",
+          "gloss": "同じ種類のもの"
+        },
+        {
+          "surface": "did",
+          "gloss": "前の動作を受ける過去形"
+        },
+        {
+          "surface": "last",
+          "gloss": "前の"
+        },
+        {
+          "surface": "winter",
+          "gloss": "冬"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ、to を伴えば〜する必要がある"
+        },
+        {
+          "surface": "no",
+          "gloss": "〜がない"
+        },
+        {
+          "surface": "figures",
+          "gloss": "数値、複数"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "other",
+          "gloss": "もう一方の"
+        },
+        {
+          "surface": "one",
+          "gloss": "同じ種類のもの"
+        },
+        {
+          "surface": "this",
+          "gloss": "この、今年の"
+        },
+        {
+          "surface": "year",
+          "gloss": "年"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.listening.4",
+      "en": "The first tent holds more people than the second does. The second is easier to carry. All four of us can fit in either tent, and we have to walk for hours.",
+      "ja": "最初のテントは二番目より多くの人が入れます。二番目は運びやすいです。どちらも私たち四人全員が入れます。何時間も歩く必要があります。",
+      "analysis": "人数に対してどちらも十分なので運びやすさを優先します。人が増えたときに入れる上限までは言えません。",
+      "audio": {
+        "id": "L07-U11-line-4",
+        "rightsRef": "formant",
+        "sha256": "d470ff2ca789d977d9fc3eccdf61d3fe19dbd503c1643a25d65bf6c672d79b69",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.evaluate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の、最初の案"
+        },
+        {
+          "surface": "tent",
+          "gloss": "テント"
+        },
+        {
+          "surface": "holds",
+          "gloss": "収容できる"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "than",
+          "gloss": "〜よりも"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "second",
+          "gloss": "二番目、二番目の案"
+        },
+        {
+          "surface": "does",
+          "gloss": "前の動作を受ける現在形"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "second",
+          "gloss": "二番目、二番目の案"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "easier",
+          "gloss": "より容易な"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "carry",
+          "gloss": "運ぶ"
+        },
+        {
+          "surface": "All",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "four",
+          "gloss": "四人"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "fit",
+          "gloss": "収まる"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "either",
+          "gloss": "どちらの〜でも"
+        },
+        {
+          "surface": "tent",
+          "gloss": "テント"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ、to を伴えば〜する必要がある"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "walk",
+          "gloss": "歩く"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "hours",
+          "gloss": "何時間も"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.usage.nerve.example",
+      "en": "In my hurry, I lost my nerve but kept my determination to try again.",
+      "ja": "焦って度胸を失いましたが、再挑戦する決意は持ち続けました。",
+      "analysis": "lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "audio": {
+        "id": "L07-U11-line-5",
+        "rightsRef": "formant",
+        "sha256": "9827c8cc9dfe4ffcd6b277600f6e7825e5f6d02268663edbff72e98101260ff6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.usage.nerve"
+      ],
+      "tokens": [
+        {
+          "surface": "In",
+          "gloss": "〜のあまり"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "hurry",
+          "senseRef": "L07-U11.scene.hurry"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "lost",
+          "gloss": "失った"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "nerve",
+          "senseRef": "L07-U11.scene.nerve"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "kept",
+          "gloss": "持ち続けた"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "determination",
+          "senseRef": "L07-U11.scene.determination"
+        },
+        {
+          "surface": "to",
+          "gloss": "後ろの行動を導く"
+        },
+        {
+          "surface": "try",
+          "gloss": "試みる"
+        },
+        {
+          "surface": "again",
+          "gloss": "もう一度"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.usage.altogether.example",
+      "en": "The confusion is understandable. The logic of the second argument is altogether different.",
+      "ja": "混乱するのも無理はありません。二つ目の議論は論理がまったく違います。",
+      "analysis": "altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "audio": {
+        "id": "L07-U11-line-6",
+        "rightsRef": "formant",
+        "sha256": "3eded8d45c1251feb0ec9de4d7931c86022f5ae6fc45bf2445c2928d3c6c18c4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.usage.altogether"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "confusion",
+          "senseRef": "L07-U11.scene.confusion"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "understandable",
+          "gloss": "理解できる"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "logic",
+          "senseRef": "L07-U11.scene.logic"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "second",
+          "gloss": "二つ目の"
+        },
+        {
+          "surface": "argument",
+          "gloss": "議論"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "altogether",
+          "senseRef": "L07-U11.scene.altogether"
+        },
+        {
+          "surface": "different",
+          "gloss": "異なる"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.usage.fiction.example",
+      "en": "The author used raw interview recordings as material for a controversial work of fiction.",
+      "ja": "作家は論争を呼ぶ小説の材料に未編集のインタビューを使いました。",
+      "analysis": "raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "audio": {
+        "id": "L07-U11-line-7",
+        "rightsRef": "formant",
+        "sha256": "8d400c930282f54324c35333c88fb5b59110a656272b4399593d1cb20df0d95b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.usage.fiction"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "author",
+          "gloss": "作家"
+        },
+        {
+          "surface": "used",
+          "gloss": "使った"
+        },
+        {
+          "surface": "raw",
+          "senseRef": "L07-U11.scene.raw"
+        },
+        {
+          "surface": "interview",
+          "gloss": "インタビューの"
+        },
+        {
+          "surface": "recordings",
+          "gloss": "録音"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "material",
+          "gloss": "材料"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "controversial",
+          "senseRef": "L07-U11.scene.controversial"
+        },
+        {
+          "surface": "work",
+          "gloss": "作品"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "fiction",
+          "senseRef": "L07-U11.scene.fiction"
+        }
+      ]
+    },
+    {
+      "id": "L07-U11.usage.carpet.example",
+      "en": "A cluster of stars decorated the carpet.",
+      "ja": "じゅうたんには星が集まった模様がありました。",
+      "analysis": "a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "audio": {
+        "id": "L07-U11-line-8",
+        "rightsRef": "formant",
+        "sha256": "9bc980fc06c209403843e2ebfdca1e49fee653dedd0d3d02495ec50b8d2da881",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U11.usage.carpet"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "cluster",
+          "senseRef": "L07-U11.scene.cluster"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "stars",
+          "gloss": "星"
+        },
+        {
+          "surface": "decorated",
+          "gloss": "飾った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "carpet",
+          "senseRef": "L07-U11.scene.carpet"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U11-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "This printer uses less ink than it did in May. 何と何を比べていますか。二台目の機器は必要ですか。",
+      "answer": "同じ印刷機の今と五月のインク使用量です。二台目は必要ありません。",
+      "reason": "it は this printer です。did は過去の used を受け、五月という比較時期が残っています。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「比較・説明・議論の産出」の手掛かりを探します。",
+      "answer": "主語 ＋ 動詞 ＋ 比較表現 ＋ than ＋ 比較相手 ＋ do、does、did など",
+      "reason": "複数の可能性から選べる案を一つずつ数えます。the best option の後に for を使い、誰にとってか、何をするのに向くかを補えます。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading",
+        "L07-U11-goal-listening",
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.scene.nerve",
+        "L07-U11.scene.determination",
+        "L07-U11.scene.hurry",
+        "L07-U11.scene.altogether",
+        "L07-U11.scene.logic",
+        "L07-U11.scene.confusion",
+        "L07-U11.scene.fiction",
+        "L07-U11.scene.controversial",
+        "L07-U11.scene.raw",
+        "L07-U11.scene.carpet",
+        "L07-U11.scene.cluster",
+        "L07-U11.evaluate",
+        "L07-U11.usage.nerve",
+        "L07-U11.usage.altogether",
+        "L07-U11.usage.fiction",
+        "L07-U11.usage.carpet",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。最初の選択肢は二番目より多くの誤りを見つけます。一方で、正しい答えもより多く再確認に回します。",
+      "answer": "The first option catches more errors than the second does. It also sends more correct answers back for review.",
+      "reason": "first と second を対にして読みます。does の所に catches を補い、誤りの発見数を比べます。次の文には比較相手がありませんが、同じ二案を比べると読めます。再確認の手間を重視する人の選択は変わり得ます。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading",
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11-completion",
+      "stage": "completion",
+      "prompt": "「先月は北店のほうが南店より多くの自転車を修理した」。Last month, the north shop repaired more bikes than the south shop ___. 空所は does と did のどちらですか。",
+      "answer": "did",
+      "reason": "両店について先月を比べています。repaired を受ける過去の形です。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading",
+        "L07-U11-goal-writing"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "最初の比較文を復唱し、比較の後半が表す動作と、二番目の案の欠点を答えます。",
+      "answer": "The second option saves more water than the first does. 水を節約することです。二番目の案は広い場所が必要です。",
+      "reason": "second と first の順を保ちます。does は saves を受けます。though がもう一つの評価軸を導きます。　音声を確認　The second option saves more water than the first does. It needs more space, though.　二番目の選択肢は最初の案より水を節約できます。ただし場所はより多く必要です。",
+      "objectiveRefs": [
+        "L07-U11-goal-listening",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ],
+      "sentenceRef": "L07-U11.listening.1"
+    },
+    {
+      "id": "L07-U11.usage.nerve.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。焦って度胸を失いましたが、再挑戦する決意は持ち続けました。",
+      "answer": "In my hurry, I lost my nerve but kept my determination to try again.",
+      "reason": "lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.nerve",
+        "L07-U11.scene.nerve",
+        "L07-U11.scene.determination",
+        "L07-U11.scene.hurry"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.altogether.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。混乱するのも無理はありません。二つ目の議論は論理がまったく違います。",
+      "answer": "The confusion is understandable. The logic of the second argument is altogether different.",
+      "reason": "altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.altogether",
+        "L07-U11.scene.altogether",
+        "L07-U11.scene.logic",
+        "L07-U11.scene.confusion"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.fiction.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。作家は論争を呼ぶ小説の材料に未編集のインタビューを使いました。",
+      "answer": "The author used raw interview recordings as material for a controversial work of fiction.",
+      "reason": "raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.fiction",
+        "L07-U11.scene.fiction",
+        "L07-U11.scene.controversial",
+        "L07-U11.scene.raw"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.carpet.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。じゅうたんには星が集まった模様がありました。",
+      "answer": "A cluster of stars decorated the carpet.",
+      "reason": "a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.carpet",
+        "L07-U11.scene.carpet",
+        "L07-U11.scene.cluster"
+      ]
+    },
+    {
+      "id": "L07-U11-processing",
+      "stage": "processing",
+      "prompt": "Our team is choosing how to check a hundred short reports. Both methods found all eight missing names in a trial. Reading the reports aloud took longer than checking them on screen did. However, the reader noticed three wrong dates that the person using the screen missed.\n\nThe two people checked the same reports, but only the reader had seen the original dates. The team needs to check dates as well as names. 時間の比較を省略のない二つの事実に分け、正確さでは何が同じで何が違うか示してください。再比較の前にそろえる条件も挙げます。",
+      "answer": "音読に時間がかかり、画面での確認はそれより短時間でした。名前の抜けは両方とも八件全て見つけました。音読した人は、画面で確認した人が見落とした日付の誤りを三件発見しました。両者に元の日付を見せて比べ直します。",
+      "reason": "did が受けるのは時間を要したことです。日付で差が付いた理由は、読み方だけでなく元の情報を知っていたかにも求められます。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11-audio-task-1",
+      "stage": "listening",
+      "prompt": "時間を最優先します。平日と日曜はどちらの経路にしますか。土曜の判断もできますか。",
+      "answer": "平日は新しい方、日曜は古い方です。土曜の時間は述べられていません。",
+      "reason": "二文目は比較相手の後の does を省いています。Sundays は weekdays に含まれませんが、週末全体を指すわけでもありません。　音声を確認　The new route takes less time than the old one does on weekdays. On Sundays, the new route takes longer than the old one because the bridge is closed.　平日は新しい経路のほうが古い経路より短時間で済みます。日曜は橋が閉まるので新しい経路のほうが古い経路より時間がかかります。",
+      "objectiveRefs": [
+        "L07-U11-goal-listening"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ],
+      "sentenceRef": "L07-U11.listening.2"
+    },
+    {
+      "id": "L07-U11-writing",
+      "stage": "writing",
+      "prompt": "紙の地図は電池を使いません。携帯の地図は紙より頻繁に更新されます。長時間電源のない遠足と、新しい街路を探す短い訪問での推薦を、比較の後半の動作を一度省いて英語で書きます。",
+      "answer": "The phone map is updated more often than the paper one. I'd use it to find new streets on a short visit. For a long walk with no power supply, I'd take the paper map because it needs no battery.",
+      "reason": "than 以下に is updated があると考えて何の頻度か確かめます。目的ごとに推薦を替えます。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate"
+      ]
+    },
+    {
+      "id": "L07-U11-speaking",
+      "stage": "speaking",
+      "prompt": "大小二つの店で行列を調べます。大きい店の方が客は多く、昨日は待ち時間も短めでした。英語で報告し、「大きい方ならいつでも早いですか」と聞かれたら理由とともに答えます。",
+      "answer": "The large shop gets more customers than the small one does. Yesterday the wait was shorter at the large shop. I can't say it's always faster. We only checked the wait on one day.",
+      "reason": "客数の比較と、一日だけの待ち時間の比較を分けます。二店のどちらを指すか、後半の店名に当たる語も強く言います。",
+      "objectiveRefs": [
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。最初の選択肢は二番目より多くの誤りを見つけます。一方で、正しい答えもより多く再確認に回します。",
+      "answer": "The first option catches more errors than the second does. It also sends more correct answers back for review.",
+      "reason": "比較したい二つの項目を両方際立たせます。than の後の比較相手に重みを置き、すでに出た動作を受ける does は軽く言ってみます。時の違いなら、後半に残った時を示す語を目立たせます。",
+      "objectiveRefs": [
+        "L07-U11-goal-listening",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ],
+      "sentenceRef": "L07-U11.worked"
+    },
+    {
+      "id": "L07-U11-audio-task-2",
+      "stage": "revisit",
+      "prompt": "昨冬の数値はどちらの物ですか。今年の二台の優劣を決められますか。",
+      "answer": "もう一台の昨冬の数値です。今年のもう一台の値がなく、決められません。",
+      "reason": "than の後が did で過去を表します。二台を同時に測った結果には戻せません。　音声を確認　This oven uses less power than the other one did last winter. We have no figures for the other one this year.　このオーブンの使用電力は、もう一台の昨冬の使用電力より少ないです。もう一台の今年の数値はありません。",
+      "objectiveRefs": [
+        "L07-U11-goal-listening",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ],
+      "sentenceRef": "L07-U11.listening.3"
+    },
+    {
+      "id": "L07-U11.usage.nerve.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。慌てて度胸を失ったのですか。それとも徐々に決意が薄れたのですか。",
+      "answer": "Did you lose your nerve in the hurry, or did your determination fade over time?",
+      "reason": "最初の用例と比べましょう。In my hurry, I lost my nerve but kept my determination to try again.　lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing"
+      ],
+      "targets": [
+        "L07-U11.usage.nerve",
+        "L07-U11.scene.nerve",
+        "L07-U11.scene.determination",
+        "L07-U11.scene.hurry"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.altogether.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。論理を説明すれば混乱を完全に解消できますか。",
+      "answer": "Would explaining the logic remove the confusion altogether?",
+      "reason": "最初の用例と比べましょう。The confusion is understandable. The logic of the second argument is altogether different.　altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing"
+      ],
+      "targets": [
+        "L07-U11.usage.altogether",
+        "L07-U11.scene.altogether",
+        "L07-U11.scene.logic",
+        "L07-U11.scene.confusion"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.fiction.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。元の録音はなぜ論争を呼んだ創作作品ほど議論を招かなかったのでしょうか。",
+      "answer": "Why did the raw recordings cause less debate than the controversial piece of fiction?",
+      "reason": "最初の用例と比べましょう。The author used raw interview recordings as material for a controversial work of fiction.　raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing"
+      ],
+      "targets": [
+        "L07-U11.usage.fiction",
+        "L07-U11.scene.fiction",
+        "L07-U11.scene.controversial",
+        "L07-U11.scene.raw"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.carpet.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。星の集まりが二つあるじゅうたんはどれですか。",
+      "answer": "Which carpet has two clusters of stars?",
+      "reason": "最初の用例と比べましょう。A cluster of stars decorated the carpet.　a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "objectiveRefs": [
+        "L07-U11-goal-writing"
+      ],
+      "targets": [
+        "L07-U11.usage.carpet",
+        "L07-U11.scene.carpet",
+        "L07-U11.scene.cluster"
+      ]
+    },
+    {
+      "id": "L07-U11-audio-task-3",
+      "stage": "transfer",
+      "prompt": "二点の違いを英語でメモし、今回の人数と旅程での推薦を口頭で述べます。人数が増えた場合に確認する点も答えます。",
+      "answer": "The first tent holds more people, but the second is easier to carry. I'd take the second for our long walk. For a larger group, I'd check how many people it holds.",
+      "reason": "人数に対してどちらも十分なので運びやすさを優先します。人が増えたときに入れる上限までは言えません。　音声を確認　The first tent holds more people than the second does. The second is easier to carry. All four of us can fit in either tent, and we have to walk for hours.　最初のテントは二番目より多くの人が入れます。二番目は運びやすいです。どちらも私たち四人全員が入れます。何時間も歩く必要があります。",
+      "objectiveRefs": [
+        "L07-U11-goal-listening",
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ],
+      "sentenceRef": "L07-U11.listening.4"
+    },
+    {
+      "id": "L07-U11-transfer",
+      "stage": "transfer",
+      "prompt": "園芸係からの提案です。The early variety produces more fruit per plant than the late one does. We can plant ten early plants or twenty late ones in the same space. 一株当たりの比較を英語でまとめます。「庭全体でも早く実る品種の方が多く取れますね」と言われたら、まだ決められない理由と追加で欲しい情報を述べてください。",
+      "answer": "Each early plant produces more fruit. But we can grow twice as many late plants. I need to know how much fruit each variety produces per plant before I can compare the totals.",
+      "reason": "一株当たりの収量が多くても、二倍の株数との差を埋めるかは分かりません。両品種の収量やその比が分かれば比べられます。",
+      "objectiveRefs": [
+        "L07-U11-goal-reading",
+        "L07-U11-goal-writing",
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.focus.option",
+        "L07-U11.evaluate",
+        "L07-U11.sound.comparison"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.nerve.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。始める度胸とやり抜く決意を比較し、急いでいるときに何が変わるか述べましょう。",
+      "answer": "Compare the nerve to start with the determination to finish. What changes when you are in a hurry?",
+      "reason": "最初の用例と比べましょう。In my hurry, I lost my nerve but kept my determination to try again.　lose one's nerve は怖くなってひるむこと。determination to try again は再挑戦する意志で、今ためらうこととは両立します。",
+      "objectiveRefs": [
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.nerve",
+        "L07-U11.scene.nerve",
+        "L07-U11.scene.determination",
+        "L07-U11.scene.hurry"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.altogether.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。あなたには論理が十分明瞭です。読み手が混乱しそうなのはどこですか。",
+      "answer": "The logic is altogether clear to you. Where might a reader experience confusion?",
+      "reason": "最初の用例と比べましょう。The confusion is understandable. The logic of the second argument is altogether different.　altogether は違いの程度や解消の度合いを強調します。複数の人が一緒にいるという all together と書き分けます。",
+      "objectiveRefs": [
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.altogether",
+        "L07-U11.scene.altogether",
+        "L07-U11.scene.logic",
+        "L07-U11.scene.confusion"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.fiction.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。元のメモと論争を呼んだ創作作品を比べ、変わった細部を挙げてください。",
+      "answer": "Compare the raw notes with the controversial work of fiction. Which details changed?",
+      "reason": "最初の用例と比べましょう。The author used raw interview recordings as material for a controversial work of fiction.　raw は編集前の資料を指します。実際の資料をもとにしても、a work of fiction の細部が事実だとは限りません。",
+      "objectiveRefs": [
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.fiction",
+        "L07-U11.scene.fiction",
+        "L07-U11.scene.controversial",
+        "L07-U11.scene.raw"
+      ]
+    },
+    {
+      "id": "L07-U11.usage.carpet.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。色を使わずにじゅうたんの中央にある模様の集まりを説明してください。",
+      "answer": "Describe the cluster in the middle of the carpet without naming the colors.",
+      "reason": "最初の用例と比べましょう。A cluster of stars decorated the carpet.　a cluster of stars の中心は cluster です。数を比べるときは星そのものの数と、まとまりの数を分けます。",
+      "objectiveRefs": [
+        "L07-U11-goal-speaking"
+      ],
+      "targets": [
+        "L07-U11.usage.carpet",
+        "L07-U11.scene.carpet",
+        "L07-U11.scene.cluster"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U11.column.1",
+      "title": "does を did に替えたら、一位が入れ替わるか",
+      "category": "比較構文の意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ二案を比べていても、than の後の短い語一つで、現在の数字に基づく推薦が変わることはあるか。",
+      "requiredUnitRefs": [
+        "L07-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U11-goal-reading",
+        "L07-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ二案を比べていても、than の後の短い語一つで、現在の数字に基づく推薦が変わることはあるか。",
+          "answerRefs": [
+            "L07-U11.column.1.p2",
+            "L07-U11.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U11.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U11.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U11.column.1.p1",
+          "type": "connection",
+          "body": "工房の二台の機械のうち、来年も使う一台を選びます。壁に The red machine makes more cups per hour than the blue one did. と書いてあります。赤い機械の方が一時間にたくさんのカップを作れるそうです。「青い方はもう撤去したんですか」と聞くと、係の人は「いいえ、先月整備して、今も使っています」と答えました。掲示を根拠に、現在の生産能力が高い赤い方を選ぶと書いてよいでしょうか。"
+        },
+        {
+          "id": "L07-U11.column.1.p2",
+          "type": "mechanism",
+          "body": "比較を二つの小さな記録に戻します。一つは The red machine makes cups.（赤い機械はカップを作る）。もう一つに The blue machine makes cups. と現在形を使うと、大事な情報を一つ落とします。元の語は does でなく did なので、後ろの機械については made を使った過去の記録が必要です。一時間に作れる個数の差は、この二つの記録を比べた結果として読みます。"
+        },
+        {
+          "id": "L07-U11.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの文法解説では、比較の後半に節を置けることと、そこに省略を含む形や動詞 do で置き換える形がよく出ることが説明されています。did が何を代わりに表しているかを確かめるには、前で出た動作に戻ります。ただし、前と同じなのは動作の意味で、時まで同じとは限りません。青い機械について記録を取った日が問題になります。"
+        },
+        {
+          "id": "L07-U11.column.1.p4",
+          "type": "alternative",
+          "body": "架空の表で確かめます。一時間当たりの個数は、赤は現在十個、青は整備の前に八個、今は十二個です。記録の did が整備前を指すとすれば、十は八より多いので文に合います。では担当者に尋ねた結果、現在同士の比較ならどう言うべきでしょう。The blue machine makes more cups per hour than the red one does.（青い機械の方が赤い機械より一時間に多くのカップを作る）。今度は十二と十です。同じ表から、名前の順番が逆の二文を作れます。"
+        },
+        {
+          "id": "L07-U11.column.1.p5",
+          "type": "limitations",
+          "body": "did で今と違う過去を示せても、それが整備の前か後かは文脈が要ります。しかも、その一語を does に直せば直ちに同じ材料、同じ製品の大きさ、同じ検査基準が保証されるわけでもありません。現在の記録で選ぶなら、比較相手に置いた語と、数字を取ってきた列の両方を指さしてみましょう。冒頭の一行からは、今も赤の方が多く作れるとは言えません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U11.column.1.c1",
+          "statement": "比較の後半には節を使うことがあり、一部を省く形や動詞 do で置き換える形を取れる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bThan",
+              "locator": "Comparison: clauses の Than-clauses、動詞 do で比較の後半を短くした例",
+              "relation": "did と does の使い分けがどの時点の記録を探すかに関わる作例で、同じ動作と異なる時を切り分けた。"
+            }
+          ],
+          "limitations": "時期と生産数は比較の解釈を検査するための自作の数値で、辞書は機械の優劣や適切な生産指標を示さない。",
+          "blockRef": "L07-U11.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bThan"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U11.column.2",
+      "title": "伸びたのは五か、五十か",
+      "category": "数量の表現と統計",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ登録率の表から、どちらがより大きく伸びたかについて逆の見出しが作れるのはなぜか。",
+      "requiredUnitRefs": [
+        "L07-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U11-goal-reading",
+        "L07-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ登録率の表から、どちらがより大きく伸びたかについて逆の見出しが作れるのはなぜか。",
+          "answerRefs": [
+            "L07-U11.column.2.p2",
+            "L07-U11.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U11.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U11.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U11.column.2.p1",
+          "type": "connection",
+          "body": "二つの読書会がオンラインの案内を試しました。会員のうち配信に登録した人は、Ａ会では一割から一割五分へ、Ｂ会では四割から五割へ増えました。The registration rate rose more in group A than it did in group B.（登録率はＢ会よりＡ会の方が大きく伸びた）という見出しを、編集者が「ＡとＢが逆では」と差し戻しました。どちらかの計算が間違っているのでしょうか。"
+        },
+        {
+          "id": "L07-U11.column.2.p2",
+          "type": "mechanism",
+          "body": "まず各会の会員が百人ずつで、期間中の入れ替わりもなかったとします。Ａ会では登録者が十人から十五人、Ｂ会では四十人から五十人になりました。百人当たりの増加数はそれぞれ五人と十人です。率の差もＡ会は五ポイント、Ｂ会は十ポイントで、Ｂ会の増加幅の方が大きくなります。Ｂ会を先に書きたい編集者の読みです。"
+        },
+        {
+          "id": "L07-U11.column.2.p3",
+          "type": "evidence",
+          "body": "英国の国家統計局の表記ガイドは、二つの百分率の差を表すパーセントポイントと、元の値に対する変化を百分率で伝える場合を比べています。Ａ会の増加を英語で rose by five percentage points と表すなら、十五から十を引いた値です。ところが元の登録率十％に対しては、増えた五ポイントは半分に当たります。rose by fifty percent と言えるわけです。Ｂ会の増加は四十に対する十で、二五％です。今度はＡ会の伸びの方が大きくなります。"
+        },
+        {
+          "id": "L07-U11.column.2.p4",
+          "type": "alternative",
+          "body": "「二つの読みで順位が替わるのは人数が違うから」という説明は、この例では会員数を百人にそろえても逆転することで退けられます。違ったのは開始時の登録率でした。仮に両会とも四〇％から始まり、Ａ会は四五％、Ｂ会は五〇％になったとします。差をそのまま比べても、共通の四十で割って比べても、Ｂ会の方が上です。しかも開始時が〇％なら、差は出せても元の率で割る計算はできません。"
+        },
+        {
+          "id": "L07-U11.column.2.p5",
+          "type": "limitations",
+          "body": "本編の方法で did を rose に戻しても、どちらの伸びを尋ねたかはまだ決まりません。会員百人当たりの増加を比べるなら、見出しに in percentage points を明記し、Ｂ会が大きいと書けます。元の率に対する成長なら、開始時の値ごと両会を示します。これは架空の表を二通りに読む比較で、オンラインの案内が登録者を増やしたという効果の検証ではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U11.column.2.c1",
+          "statement": "二つの百分率の差を示す percentage point と、元の値を基準にした変化の百分率は区別される。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bPoints",
+              "locator": "Percentages and percentage points、率の差の説明と表記例",
+              "relation": "会員数をそろえた表で、二つの尺度で増加の順位が入れ替わる場合と入れ替わらない場合を調べた。"
+            }
+          ],
+          "limitations": "二会の数値は自作で、案内方法と登録の因果関係や、どの比較目的を優先するかは決定できない。",
+          "blockRef": "L07-U11.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bPoints"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

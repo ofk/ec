@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L07-U12.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U12.column.2",
+  "contentHash": "5a1f9f6bd5514454ab2bdb2dd4069da08e3361aa97d96f1f651a07beafedbf83",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucPseudo",
+      "locator": "Smith の Pseudoreplication、定義、例3、推論上の問題と交絡の注意",
+      "check": "学校に教材を割り当てたとき、児童の数は独立に割り当てた学校の数にはならない。異なる工場で違う塗り方を試す作例でも割当と測定を区別した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験記録の loaded cart から満載とまでは判定できない。",
+      "resolution": "記録は荷物を積んだ状況とし、購入者側が必要とする満載条件から区別した。",
+      "blocking": false
+    },
+    {
+      "problem": "当地で砂ぼこりの嵐を経験していないことだけでは一般に洗浄効果が未確認とは言えない。",
+      "resolution": "設問と答えは当地でその嵐の後という条件に絞り、一般の効果は話から不明と明記した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "板の枚数と工場の数を区別し、測定点を増やしても工場と塗り方が交絡する問題を千件の表で示した。風通しという別解に対する再設計と、配置や一括処理の影響が残る場合も補う。"
+}

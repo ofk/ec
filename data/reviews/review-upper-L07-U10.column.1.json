@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L07-U10.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U10.column.1",
+  "contentHash": "046caa2eb7bfd6a0f3c1cef6706386a812ecf91119b8cab2a5fa5d6f2c21fd92",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aPresupposition",
+      "locator": "Presupposition 冒頭と§3 の例15",
+      "check": "know の補部が事実として扱われる傾向に対し、対となる否定発話で話し手がその内容を前提にしない場合を示せる。会議録で未確認とする作例に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "鳥の絵が城にあるとも柵にあるとも読めた。",
+      "resolution": "二文目で柵の上と明記し、絵を指す語の注を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "意見の変化を尋ねる課題に元の見解がなかった。",
+      "resolution": "坂のせいだと考えていた人がペースに見方を変えたと比較できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "知らないと知っていたを取り替えても残る前提を確認し、相反する可能性を両方保留する続きで例外を検討できる。前提が実在の確認を保証するとはしていない。"
+}
