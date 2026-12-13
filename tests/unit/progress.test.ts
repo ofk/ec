@@ -1,0 +1,98 @@
+import { test, expect } from "vitest";
+import { readFileSync } from "node:fs";
+import { plan } from "../../schemas/model.ts";
+import {
+  ruleOf,
+  slots,
+  restore,
+  empty,
+  addAttempt,
+  parseResult,
+  review,
+  summarize,
+  mastered,
+  localDay,
+} from "../../src/lib/progress.ts";
+import { prompt } from "../../tools/prompt.ts";
+const p = plan.parse(JSON.parse(readFileSync("data/curriculum/units/L00-U01.json", "utf8")));
+const rule = ruleOf(p, ["start"]),
+  catalog = { version: "0.1.0", rules: [rule] };
+const session = {
+  attemptId: crypto.randomUUID(),
+  assessmentId: rule.exam,
+  mode: "qualification" as const,
+};
+const items = slots(rule).map((q) => ({ ...q, earned: 4 }));
+const raw = {
+  ...session,
+  method: "audio-ai",
+  assessmentVersion: 1,
+  schemaVersion: 1,
+  curriculumVersion: "0.1.0",
+  items,
+};
+const parse = (obj: unknown) => parseResult(JSON.stringify(obj), catalog, session);
+const attempt = parse(raw);
+test("fixed contract is emitted without keys", () => {
+  const output = prompt(p, catalog.version)
+    .replaceAll("{attempt}", session.attemptId)
+    .replaceAll("{mode}", session.mode);
+  const json = JSON.parse(output.split("\n").at(-1)!);
+  expect(json.items.every((q: { earned: unknown }) => q.earned === null)).toBe(true);
+  expect(summarize(parse(json), rule).total).toBeNull();
+  expect(summarize(attempt, rule).total).toBe(80);
+  expect(summarize(attempt, rule).passed).toBe(true);
+  const below = { ...attempt, scores: items.map((_, i) => (i < 5 ? 2 : 5)) };
+  expect(summarize(below, rule).passed).toBe(false);
+  expect(summarize({ ...attempt, scores: items.map((_, i) => (i < 5 ? 3 : 5)) }, rule).passed).toBe(
+    true,
+  );
+});
+test("reject tampering, mismatched attempt, unassessed voice and omissions", () => {
+  for (const patch of [
+    { passed: true },
+    { mode: "practice" },
+    { attemptId: crypto.randomUUID() },
+    { method: "text-ai" },
+    { curriculumVersion: "0" },
+    { items: items.slice(1) },
+    { items: items.map(() => items[0]) },
+    ...[{ earned: 6 }, { earned: 0.5 }, { possible: 6 }, { objectiveRef: "other" }].map(
+      (patch) => ({ items: items.map((q) => ({ ...q, ...patch })) }),
+    ),
+  ])
+    expect(() => parse({ ...raw, ...patch })).toThrow();
+  expect(() => parseResult(" ".repeat(32001), catalog, session)).toThrow();
+  const missing = parse({
+    ...raw,
+    items: items.map((q, i) => (i === 19 ? { ...q, earned: null } : q)),
+  });
+  expect(summarize(missing, rule).passed).toBe(false);
+});
+test("backup replay cannot promote a practice or an old version", () => {
+  const s = empty(catalog);
+  addAttempt(s, { ...attempt, mode: "practice" });
+  expect(mastered(s, rule)).toBe(false);
+  expect(() => addAttempt(s, attempt)).toThrow();
+  s.attempts = [];
+  addAttempt(s, attempt);
+  addAttempt(s, attempt);
+  expect(s.attempts.length).toBe(1);
+  expect(mastered(restore(JSON.stringify(s), catalog), rule)).toBe(true);
+  for (const patch of [
+    { schemaVersion: 0 },
+    { passed: true },
+    { attempts: [attempt, attempt] },
+    { attempts: [{ ...attempt, method: "text-ai" }] },
+  ])
+    expect(() => restore(JSON.stringify({ ...s, ...patch }), catalog)).toThrow();
+});
+test("local calendar, leap day, repeated answers and lapse", () => {
+  const c = review("x", undefined, true, "2024-02-28");
+  expect(c.due).toBe("2024-02-29");
+  expect(review("x", c, true, c.day)).toEqual(c);
+  const d = review("x", c, true, c.due);
+  expect(d.due).toBe("2024-03-03");
+  expect(review("x", d, false, d.due).due).toBe("2024-03-04");
+  expect(localDay(new Date(2026, 11, 31, 23, 59))).toBe("2026-12-31");
+});

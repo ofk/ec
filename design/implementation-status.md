@@ -38,3 +38,7 @@ aed8a24 の後に ADR-0003。原 CSV の SHA-256 は 2098bab8955a120a9766c6282a5
 ## 初章の教材検証
 
 0ace892 の仕様に対する L00-U01 の開発用データ。2語義・1構文・1音声目標、6発話例、12活動、コラム1、合成音声8。mise exec -- node tools/synthesize.mjs data/lessons/L00-U01.json で再生成し全8本を cmp で照合。mise exec -- node tools/cli.ts compile preview は0エラー、要レビュー2件。mise run test は14件成功。独立レビュー・人による検聴・学習効果検証は未実施。全量未確定につき第2章以降の教材生成を開始しない。
+
+## 評価・状態の単体検証
+
+b72dcc1 に続き ADR-0005。mise run gate で18件成功。試験結果の固定20行・範囲・未評価・日時・復元・重複・技能別最低点・暦日を検査。外部AIは未実行。次に静的描画、ブラウザ操作とE2Eを検証。
