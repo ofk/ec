@@ -1,0 +1,1769 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U02",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bSolve",
+    "bBy",
+    "bVisiting",
+    "bMitTone",
+    "bPragmatics",
+    "ngsl"
+  ],
+  "introduction": "面接官が聞きたいのは、あなたが問題を解いた道筋です。ところが返ってきた答えには、製品を完成させたチームの話と検査の一覧しかありません。どの作業で何が分かり、誰がどう直したのかを、質問の形にして掘り下げましょう。",
+  "summary": "自分が確かめたことを一つ、チームで直したことを一つ、主語を替えて言えましたか。手元の作業記録から、結論の根拠になった手順を by の後ろに移し、まだ試していない条件を一つ尋ねてください。",
+  "words": [
+    {
+      "id": "L08-U02.focus.solve",
+      "lemma": "solve",
+      "pos": "動詞",
+      "forms": [
+        "solve",
+        "solves",
+        "solved",
+        "solving"
+      ],
+      "ipa": "/sɑlv/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U02-term-solve",
+        "rightsRef": "formant",
+        "sha256": "e6113752db5cb2dbc1ddfdc84e057f5e1de610322c23cad06200de940fe45da4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を解決する",
+      "register": "solve a problem で問題に対して答えや解決策を見つけることです。面接で We solved it. と伝えるなら、it が何で、どうなったら解決と呼べるのかも添えます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1221。語義別の順位ではありません。",
+      "pattern": "I checked the lamp, the cable and the switch. The switch was fine. I found a break in the cable by testing each section. We solved the problem by replacing that section.　ランプ、ケーブル、スイッチを調べました。スイッチに問題はありませんでした。区間ごとに検査してケーブルの断線を見つけました。私たちはその区間を取り替えて問題を解決しました。",
+      "exampleRef": "L08-U02.worked"
+    },
+    {
+      "id": "L08-U02.scene.lover",
+      "lemma": "lover",
+      "pos": "名詞",
+      "forms": [
+        "lover",
+        "lovers"
+      ],
+      "ipa": "/ˈlʌvɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U02-term-lover",
+        "rightsRef": "formant",
+        "sha256": "9f67d081aa44ed431d6d398fd398e6fcd223648be1e2b46cf80f533cc4909c00",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "愛好家",
+      "register": "art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "selection": "NGSL 1.2 見出し順位 2711。語義別の順位ではありません。",
+      "pattern": "Did the art lover ask for a portrait of an innocent child?　美術愛好家は無邪気な子どもの肖像画を注文したのですか。",
+      "exampleRef": "L08-U02.usage.lover.example"
+    },
+    {
+      "id": "L08-U02.scene.portrait",
+      "lemma": "portrait",
+      "pos": "名詞",
+      "forms": [
+        "portrait",
+        "portraits"
+      ],
+      "ipa": "/ˈpɔrtrət/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U02-term-portrait",
+        "rightsRef": "formant",
+        "sha256": "a1a67042010625899dabfafc6b484fb05d9b31717a4b8e45165b31d79ab3bcc2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "肖像画",
+      "register": "art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "selection": "NGSL 1.2 見出し順位 2713。語義別の順位ではありません。",
+      "pattern": "Did the art lover ask for a portrait of an innocent child?　美術愛好家は無邪気な子どもの肖像画を注文したのですか。",
+      "exampleRef": "L08-U02.usage.lover.example"
+    },
+    {
+      "id": "L08-U02.scene.innocent",
+      "lemma": "innocent",
+      "pos": "形容詞",
+      "forms": [
+        "innocent"
+      ],
+      "ipa": "/ˈɪnəsənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U02-term-innocent",
+        "rightsRef": "formant",
+        "sha256": "7bf9024ddf06bc3f1c6837f629a94cfe8d0c33330019ba6b87ee752c47a208bd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "無邪気な",
+      "register": "art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "selection": "NGSL 1.2 見出し順位 2714。語義別の順位ではありません。",
+      "pattern": "Did the art lover ask for a portrait of an innocent child?　美術愛好家は無邪気な子どもの肖像画を注文したのですか。",
+      "exampleRef": "L08-U02.usage.lover.example"
+    },
+    {
+      "id": "L08-U02.scene.rat",
+      "lemma": "rat",
+      "pos": "名詞",
+      "forms": [
+        "rat"
+      ],
+      "ipa": "/ræt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U02-term-rat",
+        "rightsRef": "formant",
+        "sha256": "9207e70d19284e4097250cc8e0c589e8e484030e3fb3d364d922b7cac8c62ecd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "大型のネズミ",
+      "register": "最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "selection": "NGSL 1.2 見出し順位 2712。語義別の順位ではありません。",
+      "pattern": "Did you see the rat or just the damaged filter?　ネズミを見ましたか、それとも破損したフィルターだけですか。",
+      "exampleRef": "L08-U02.usage.rat.example"
+    },
+    {
+      "id": "L08-U02.scene.filter",
+      "lemma": "filter",
+      "pos": "名詞",
+      "forms": [
+        "filter"
+      ],
+      "ipa": "/ˈfɪltɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U02-term-filter",
+        "rightsRef": "formant",
+        "sha256": "7c2a4622db07feab3ceff40743aa1a482fa35a1ef393336c3bfe5e4fc56ed4db",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "フィルター",
+      "register": "最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "selection": "NGSL 1.2 見出し順位 2719。語義別の順位ではありません。",
+      "pattern": "Did you see the rat or just the damaged filter?　ネズミを見ましたか、それとも破損したフィルターだけですか。",
+      "exampleRef": "L08-U02.usage.rat.example"
+    },
+    {
+      "id": "L08-U02.scene.substitute",
+      "lemma": "substitute",
+      "pos": "名詞",
+      "forms": [
+        "substitute"
+      ],
+      "ipa": "/ˈsʌbstətut/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U02-term-substitute",
+        "rightsRef": "formant",
+        "sha256": "b99416b48c6dd4f1585d6651d929e8ac2130156704bb0fa4b227dbbae5c158d5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "代わりとなるもの",
+      "register": "a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "selection": "NGSL 1.2 見出し順位 2715。語義別の順位ではありません。",
+      "pattern": "Did users want a substitute for the guide or a supplement to it?　利用者が求めたのは手引きの代用品ですか、それとも補足資料ですか。",
+      "exampleRef": "L08-U02.usage.substitute.example"
+    },
+    {
+      "id": "L08-U02.scene.supplement",
+      "lemma": "supplement",
+      "pos": "名詞",
+      "forms": [
+        "supplement"
+      ],
+      "ipa": "/ˈsʌpləmənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U02-term-supplement",
+        "rightsRef": "formant",
+        "sha256": "012ef342b17bc36e1bd3028c42b56973c02e5d999708fde63722fcee8dab8117",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "補足するもの",
+      "register": "a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "selection": "NGSL 1.2 見出し順位 2716。語義別の順位ではありません。",
+      "pattern": "Did users want a substitute for the guide or a supplement to it?　利用者が求めたのは手引きの代用品ですか、それとも補足資料ですか。",
+      "exampleRef": "L08-U02.usage.substitute.example"
+    },
+    {
+      "id": "L08-U02.scene.reasonably",
+      "lemma": "reasonably",
+      "pos": "副詞",
+      "forms": [
+        "reasonably"
+      ],
+      "ipa": "/ˈrizənəbli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U02-term-reasonably",
+        "rightsRef": "formant",
+        "sha256": "73cecf87540d85996e99bc950710123b66411e88fe2f3439c9864fa3cbc88233",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "かなり、まずまず",
+      "register": "reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "selection": "NGSL 1.2 見出し順位 2718。語義別の順位ではありません。",
+      "pattern": "What made you say the adjustment worked reasonably well?　調整がまずまずうまくいったと判断した理由は何ですか。",
+      "exampleRef": "L08-U02.usage.reasonably.example"
+    },
+    {
+      "id": "L08-U02.scene.adjustment",
+      "lemma": "adjustment",
+      "pos": "名詞",
+      "forms": [
+        "adjustment",
+        "adjustments"
+      ],
+      "ipa": "/əˈdʒʌstmənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U02-term-adjustment",
+        "rightsRef": "formant",
+        "sha256": "651894a3a6da1263f0e80a8ae1debfab66c925989a4054046bf252b34d7dcd4c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "調整",
+      "register": "reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "selection": "NGSL 1.2 見出し順位 2717。語義別の順位ではありません。",
+      "pattern": "What made you say the adjustment worked reasonably well?　調整がまずまずうまくいったと判断した理由は何ですか。",
+      "exampleRef": "L08-U02.usage.reasonably.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U02.interview",
+      "form": "主語 ＋ solved the problem by ＋ 動詞の -ing 形 …",
+      "meaning": "手段を導く前置詞 by の後ろに、動作をひとまとまりにした節を置きます。I found the error by reading the log. なら、記録を読むのも誤りを見つけるのも私です。by の後ろを取り出すと How? への答えになります。",
+      "conditions": "まず、見つけたのか、直したのか、効果を確かめたのかを主節の動詞で区別します。次にその人が用いた手段を結びます。別の人が直したなら、主語を替えて文を分けます。",
+      "contrast": "I found the error by noon. の by noon は「正午までに」です。発見の期限は分かりますが、記録を読んだかどうかは分かりません。",
+      "exampleRef": "L08-U02.worked"
+    },
+    {
+      "id": "L08-U02.usage.lover",
+      "lexicalRefs": [
+        "L08-U02.scene.lover",
+        "L08-U02.scene.portrait",
+        "L08-U02.scene.innocent"
+      ],
+      "form": "An art lover bought my portrait of an innocent child.",
+      "meaning": "美術愛好家が私の描いた無邪気な子どもの肖像画を購入しました。",
+      "conditions": "art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "contrast": "Did the art lover ask for a portrait of an innocent child?　美術愛好家は無邪気な子どもの肖像画を注文したのですか。",
+      "exampleRef": "L08-U02.usage.lover.example"
+    },
+    {
+      "id": "L08-U02.usage.rat",
+      "lexicalRefs": [
+        "L08-U02.scene.rat",
+        "L08-U02.scene.filter"
+      ],
+      "form": "A rat damaged the air filter.",
+      "meaning": "ネズミが空気清浄用のフィルターを傷めました。",
+      "conditions": "最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "contrast": "Did you see the rat or just the damaged filter?　ネズミを見ましたか、それとも破損したフィルターだけですか。",
+      "exampleRef": "L08-U02.usage.rat.example"
+    },
+    {
+      "id": "L08-U02.usage.substitute",
+      "lexicalRefs": [
+        "L08-U02.scene.substitute",
+        "L08-U02.scene.supplement"
+      ],
+      "form": "Is the video a substitute for practice or a supplement to it?",
+      "meaning": "映像は練習の代わりですか、それとも練習を補いますか。",
+      "conditions": "a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "contrast": "Did users want a substitute for the guide or a supplement to it?　利用者が求めたのは手引きの代用品ですか、それとも補足資料ですか。",
+      "exampleRef": "L08-U02.usage.substitute.example"
+    },
+    {
+      "id": "L08-U02.usage.reasonably",
+      "lexicalRefs": [
+        "L08-U02.scene.reasonably",
+        "L08-U02.scene.adjustment"
+      ],
+      "form": "The machine ran reasonably well after one adjustment.",
+      "meaning": "一度調整すると機械はまずまず順調に動きました。",
+      "conditions": "reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "contrast": "What made you say the adjustment worked reasonably well?　調整がまずまずうまくいったと判断した理由は何ですか。",
+      "exampleRef": "L08-U02.usage.reasonably.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U02.sound.interview",
+      "rule": "検査を三つ挙げるなら、最初の二つは語尾を上げて先を予告し、三つ目は下げて列挙を閉じてみます。結論を新しい声のまとまりで始め、判明した点を目立たせます。",
+      "contrast": "列挙が閉じても発言が終わるとは限りません。So や That showed me の後でどの検査が結論につながったかを聞きます。声が上がっただけで質問とも判定できません。",
+      "exampleRef": "L08-U02.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U02.worked",
+      "en": "I checked the lamp, the cable and the switch. The switch was fine. I found a break in the cable by testing each section. We solved the problem by replacing that section.",
+      "ja": "ランプ、ケーブル、スイッチを調べました。スイッチに問題はありませんでした。区間ごとに検査してケーブルの断線を見つけました。私たちはその区間を取り替えて問題を解決しました。",
+      "analysis": "lamp と cable を少し上げ、switch を下げても、スイッチが原因とは決まりません。I found に続く by testing が発見の手段です。交換は We solved に続き、私が一人で行ったとは言っていません。",
+      "audio": {
+        "id": "L08-U02-line-0",
+        "rightsRef": "formant",
+        "sha256": "479b91209e4f2ec11649e9041c145700efc2dd7ac7bf72a9d4572a4b80ca7eea",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.interview"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "checked",
+          "gloss": "調べた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "lamp",
+          "gloss": "ランプ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "cable",
+          "gloss": "ケーブル"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "switch",
+          "gloss": "スイッチ"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "switch",
+          "gloss": "スイッチ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "fine",
+          "gloss": "問題ない"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "break",
+          "gloss": "断線"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "cable",
+          "gloss": "ケーブル"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜することで、期限の〜までに"
+        },
+        {
+          "surface": "testing",
+          "gloss": "検査すること"
+        },
+        {
+          "surface": "each",
+          "gloss": "一つずつの"
+        },
+        {
+          "surface": "section",
+          "gloss": "区間"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "solved",
+          "senseRef": "L08-U02.focus.solve"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "problem",
+          "gloss": "問題"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜することで、期限の〜までに"
+        },
+        {
+          "surface": "replacing",
+          "gloss": "取り替えること"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "section",
+          "gloss": "区間"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.listening.1",
+      "en": "I solved the problem by moving the microphone away from the fan.",
+      "ja": "私はマイクを扇風機から遠ざけることで問題を解決しました。",
+      "analysis": "moving の目的語が動かした物で、from の後ろは離れる基準です。",
+      "audio": {
+        "id": "L08-U02-line-1",
+        "rightsRef": "formant",
+        "sha256": "1dd71558e92ba39ed9f63b3435501f1b2e0d1614d16e1c6d43865026fe0c3f1e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.interview"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "solved",
+          "gloss": "〜を解決する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "problem",
+          "gloss": "問題"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜することで、期限の〜までに"
+        },
+        {
+          "surface": "moving",
+          "gloss": "動かすこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "microphone",
+          "gloss": "マイク"
+        },
+        {
+          "surface": "away",
+          "gloss": "離して"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.listening.2",
+      "en": "I checked the wheels, the frame and the seat. I found the crack by removing the seat. // Who replaced the frame? // Our mechanic did. I tested the bike again.",
+      "ja": "一人目は「車輪、フレーム、座席を点検しました。座席を外してひびを見つけました」。二人目は「誰がフレームを交換しましたか」。一人目は「うちの整備士です。私がもう一度自転車を試しました」。",
+      "analysis": "列挙の最後が seat でも、交換したのは質問に出た frame です。did は replaced the frame の内容を受けます。",
+      "audio": {
+        "id": "L08-U02-line-2",
+        "rightsRef": "formant",
+        "sha256": "6f44b11103916d6ae9d86b6b8a830283ce1ed1d29b760047b8b5430e1dd9dcc9",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.interview"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "checked",
+          "gloss": "調べた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "wheels",
+          "gloss": "複数の車輪"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "frame",
+          "gloss": "フレーム"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "seat",
+          "gloss": "座席"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "crack",
+          "gloss": "ひび"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜することで、期限の〜までに"
+        },
+        {
+          "surface": "removing",
+          "gloss": "取り外すこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "seat",
+          "gloss": "座席"
+        },
+        {
+          "surface": "Who",
+          "gloss": "誰が"
+        },
+        {
+          "surface": "replaced",
+          "gloss": "交換した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "frame",
+          "gloss": "フレーム"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "mechanic",
+          "gloss": "整備士"
+        },
+        {
+          "surface": "did",
+          "gloss": "直前の動作を受ける過去形"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "again",
+          "gloss": "もう一度"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.listening.3",
+      "en": "We solved the problem by Monday. I can show you how we tested the new design, but I wasn't there when they built it.",
+      "ja": "私たちは月曜までに問題を解決しました。新しい設計をどう試したかはお見せできますが、製作時に私はその場にいませんでした。",
+      "analysis": "by の後ろは曜日です。試験を説明できることと、製作を目撃したことは別です。",
+      "audio": {
+        "id": "L08-U02-line-3",
+        "rightsRef": "formant",
+        "sha256": "04390c0c790d39a24875cc60f0ce26526f2003016cc3fa066511fe07b0198ca8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.interview"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "solved",
+          "gloss": "〜を解決する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "problem",
+          "gloss": "問題"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜することで、期限の〜までに"
+        },
+        {
+          "surface": "Monday",
+          "gloss": "月曜日"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "show",
+          "gloss": "示す"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたに"
+        },
+        {
+          "surface": "how",
+          "gloss": "どのように"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "design",
+          "gloss": "設計"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "wasn't",
+          "gloss": "いなかった"
+        },
+        {
+          "surface": "there",
+          "gloss": "その場に"
+        },
+        {
+          "surface": "when",
+          "gloss": "〜したとき"
+        },
+        {
+          "surface": "they",
+          "gloss": "彼らが"
+        },
+        {
+          "surface": "built",
+          "gloss": "製作した"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.listening.4",
+      "en": "I found the leak by filling each container with water. The team changed the lid. We tested the new lid on two small containers. // What about the large ones? // We haven't tried those yet.",
+      "ja": "一人目は「一つずつ容器に水を入れて漏れを発見しました。チームがふたを変えました。小さい容器二個で新しいふたを試しました」。二人目は「大きいほうは」。一人目は「そちらはまだです」。",
+      "analysis": "小さい二個は試した事実しか分かりません。結果の欠落と大型の未試験を区別します。",
+      "audio": {
+        "id": "L08-U02-line-4",
+        "rightsRef": "formant",
+        "sha256": "b6d6f3e6dbaa2a0ff950d495e820ec4d9dc075912d60313edee6c835a7760115",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.interview"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "leak",
+          "gloss": "漏れ"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜することで、期限の〜までに"
+        },
+        {
+          "surface": "filling",
+          "gloss": "満たすこと"
+        },
+        {
+          "surface": "each",
+          "gloss": "一つずつの"
+        },
+        {
+          "surface": "container",
+          "gloss": "容器"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "water",
+          "gloss": "水"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "team",
+          "gloss": "チーム"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変更した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "lid",
+          "gloss": "ふた"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "lid",
+          "gloss": "ふた"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜を対象に"
+        },
+        {
+          "surface": "two",
+          "gloss": "二個の"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さい"
+        },
+        {
+          "surface": "containers",
+          "gloss": "複数の容器"
+        },
+        {
+          "surface": "What",
+          "gloss": "about と続けて〜はどうですか"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "large",
+          "gloss": "大きい"
+        },
+        {
+          "surface": "ones",
+          "gloss": "ここでは複数の容器"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "tried",
+          "gloss": "試した"
+        },
+        {
+          "surface": "those",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.usage.lover.example",
+      "en": "An art lover bought my portrait of an innocent child.",
+      "ja": "美術愛好家が私の描いた無邪気な子どもの肖像画を購入しました。",
+      "analysis": "art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "audio": {
+        "id": "L08-U02-line-5",
+        "rightsRef": "formant",
+        "sha256": "f9cb9fd5f80453d451b7fee0804896cffe24e3916cdadee7029e47dd59c23607",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.usage.lover"
+      ],
+      "tokens": [
+        {
+          "surface": "An",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "art",
+          "gloss": "美術の"
+        },
+        {
+          "surface": "lover",
+          "senseRef": "L08-U02.scene.lover"
+        },
+        {
+          "surface": "bought",
+          "gloss": "購入した"
+        },
+        {
+          "surface": "my",
+          "gloss": "私が描いた"
+        },
+        {
+          "surface": "portrait",
+          "senseRef": "L08-U02.scene.portrait"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "innocent",
+          "senseRef": "L08-U02.scene.innocent"
+        },
+        {
+          "surface": "child",
+          "gloss": "子ども"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.usage.rat.example",
+      "en": "A rat damaged the air filter.",
+      "ja": "ネズミが空気清浄用のフィルターを傷めました。",
+      "analysis": "最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "audio": {
+        "id": "L08-U02-line-6",
+        "rightsRef": "formant",
+        "sha256": "d6b16b7218b55b1a8644b6b7c194ec1e8d0c63a211799c2d920e588529889418",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.usage.rat"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "rat",
+          "senseRef": "L08-U02.scene.rat"
+        },
+        {
+          "surface": "damaged",
+          "gloss": "傷めた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "air",
+          "gloss": "空気用の"
+        },
+        {
+          "surface": "filter",
+          "senseRef": "L08-U02.scene.filter"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.usage.substitute.example",
+      "en": "Is the video a substitute for practice or a supplement to it?",
+      "ja": "映像は練習の代わりですか、それとも練習を補いますか。",
+      "analysis": "a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "audio": {
+        "id": "L08-U02-line-7",
+        "rightsRef": "formant",
+        "sha256": "321c8508bf9fdf61068697168245902467bf3ac8cdcc9da839072651ebd7a57e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.usage.substitute"
+      ],
+      "tokens": [
+        {
+          "surface": "Is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "video",
+          "gloss": "映像"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "substitute",
+          "senseRef": "L08-U02.scene.substitute"
+        },
+        {
+          "surface": "for",
+          "gloss": "代わりになる対象を示す"
+        },
+        {
+          "surface": "practice",
+          "gloss": "練習"
+        },
+        {
+          "surface": "or",
+          "gloss": "または"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "supplement",
+          "senseRef": "L08-U02.scene.supplement"
+        },
+        {
+          "surface": "to",
+          "gloss": "補う対象を示す"
+        },
+        {
+          "surface": "it",
+          "gloss": "練習"
+        }
+      ]
+    },
+    {
+      "id": "L08-U02.usage.reasonably.example",
+      "en": "The machine ran reasonably well after one adjustment.",
+      "ja": "一度調整すると機械はまずまず順調に動きました。",
+      "analysis": "reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "audio": {
+        "id": "L08-U02-line-8",
+        "rightsRef": "formant",
+        "sha256": "b8787c1aba25467c6a402689d2c16fdab86a13d4ee513522618190a1414fca33",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U02.usage.reasonably"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "machine",
+          "gloss": "機械"
+        },
+        {
+          "surface": "ran",
+          "gloss": "動いた"
+        },
+        {
+          "surface": "reasonably",
+          "senseRef": "L08-U02.scene.reasonably"
+        },
+        {
+          "surface": "well",
+          "gloss": "うまく"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "one",
+          "gloss": "一度の"
+        },
+        {
+          "surface": "adjustment",
+          "senseRef": "L08-U02.scene.adjustment"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U02-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I solved the problem by Friday. の一文で、どのように解決したかという問いに答えていますか。",
+      "answer": "いいえ。金曜までには解決したという情報です。",
+      "reason": "曜日の直前の by はここでは期限です。What did you change? と聞き直せば手を加えた箇所を確かめられます。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「技術面接・経験に関する追質問」の手掛かりを探します。",
+      "answer": "主語 ＋ solved the problem by ＋ 動詞の -ing 形 …",
+      "reason": "solve a problem で問題に対して答えや解決策を見つけることです。面接で We solved it. と伝えるなら、it が何で、どうなったら解決と呼べるのかも添えます。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading",
+        "L08-U02-goal-listening",
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.scene.lover",
+        "L08-U02.scene.portrait",
+        "L08-U02.scene.innocent",
+        "L08-U02.scene.rat",
+        "L08-U02.scene.filter",
+        "L08-U02.scene.substitute",
+        "L08-U02.scene.supplement",
+        "L08-U02.scene.reasonably",
+        "L08-U02.scene.adjustment",
+        "L08-U02.interview",
+        "L08-U02.usage.lover",
+        "L08-U02.usage.rat",
+        "L08-U02.usage.substitute",
+        "L08-U02.usage.reasonably",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。ランプ、ケーブル、スイッチを調べました。スイッチに問題はありませんでした。区間ごとに検査してケーブルの断線を見つけました。私たちはその区間を取り替えて問題を解決しました。",
+      "answer": "I checked the lamp, the cable and the switch. The switch was fine. I found a break in the cable by testing each section. We solved the problem by replacing that section.",
+      "reason": "lamp と cable を少し上げ、switch を下げても、スイッチが原因とは決まりません。I found に続く by testing が発見の手段です。交換は We solved に続き、私が一人で行ったとは言っていません。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading",
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-completion",
+      "stage": "completion",
+      "prompt": "「私は二枚の地図を重ねてずれを見つけました」。I spotted the difference by ___ one map over the other. には placing と placed のどちらが入りますか。",
+      "answer": "placing",
+      "reason": "手段を表す動作を by に続けます。過去であることは spotted が表します。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading",
+        "L08-U02-goal-writing"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "手段を表す部分を by から最後まで復唱し、動かした物を答えます。",
+      "answer": "by moving the microphone away from the fan。マイクです。",
+      "reason": "moving の目的語が動かした物で、from の後ろは離れる基準です。　音声を確認　I solved the problem by moving the microphone away from the fan.　私はマイクを扇風機から遠ざけることで問題を解決しました。",
+      "objectiveRefs": [
+        "L08-U02-goal-listening",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ],
+      "sentenceRef": "L08-U02.listening.1"
+    },
+    {
+      "id": "L08-U02.usage.lover.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。美術愛好家が私の描いた無邪気な子どもの肖像画を購入しました。",
+      "answer": "An art lover bought my portrait of an innocent child.",
+      "reason": "art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.lover",
+        "L08-U02.scene.lover",
+        "L08-U02.scene.portrait",
+        "L08-U02.scene.innocent"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.rat.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ネズミが空気清浄用のフィルターを傷めました。",
+      "answer": "A rat damaged the air filter.",
+      "reason": "最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.rat",
+        "L08-U02.scene.rat",
+        "L08-U02.scene.filter"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.substitute.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。映像は練習の代わりですか、それとも練習を補いますか。",
+      "answer": "Is the video a substitute for practice or a supplement to it?",
+      "reason": "a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.substitute",
+        "L08-U02.scene.substitute",
+        "L08-U02.scene.supplement"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.reasonably.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。一度調整すると機械はまずまず順調に動きました。",
+      "answer": "The machine ran reasonably well after one adjustment.",
+      "reason": "reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.reasonably",
+        "L08-U02.scene.reasonably",
+        "L08-U02.scene.adjustment"
+      ]
+    },
+    {
+      "id": "L08-U02-processing",
+      "stage": "processing",
+      "prompt": "At an interview, a candidate described a fault in a printer. “Every third label came out blank. I tried a fresh roll of paper, cleaned the glass and ran a test. The fault was still there. I traced it to one setting by comparing the printer with another machine that worked.”\n\nThe interviewer asked what happened next. “My colleague changed that setting. We printed thirty labels with no gaps. At the same time we switched back to the original roll. Nobody tried the new setting with the fresh roll.” 本人の手柄として記録できることと、同僚の作業を分けます。変更の効果を絞って調べるため、どの試験をどう追加しますか。",
+      "answer": "本人は不調を再確認し、正常な別機との比較から原因と考えた設定を特定しました。同僚がその設定を変えました。新しい紙のまま旧設定と新設定とでほかの条件をそろえて三十枚ずつ印刷し、白紙の発生を比べます。",
+      "reason": "結果が改善したときには設定と紙の両方が変わりました。traced it to は本人の判断です。二台を比べたという説明から、どの設定値だったかまでは読み取れません。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-audio-task-1",
+      "stage": "listening",
+      "prompt": "点検した三箇所を拾い、ひびを発見した方法、交換をした人、その後の本人の作業を答えます。",
+      "answer": "車輪、フレーム、座席を調べ、座席を外してひびを発見。フレームを交換したのは整備士で、本人は再度試しました。",
+      "reason": "列挙の最後が seat でも、交換したのは質問に出た frame です。did は replaced the frame の内容を受けます。　音声を確認　I checked the wheels, the frame and the seat. I found the crack by removing the seat. // Who replaced the frame? // Our mechanic did. I tested the bike again.　一人目は「車輪、フレーム、座席を点検しました。座席を外してひびを見つけました」。二人目は「誰がフレームを交換しましたか」。一人目は「うちの整備士です。私がもう一度自転車を試しました」。",
+      "objectiveRefs": [
+        "L08-U02-goal-listening"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ],
+      "sentenceRef": "L08-U02.listening.2"
+    },
+    {
+      "id": "L08-U02-writing",
+      "stage": "writing",
+      "prompt": "発表会で二台の画面に出る字幕が左右逆でした。あなたは左右に別々の色を表示して接続ミスを発見、係が接続を直し、あなたが同じ色の試験を繰り返して正しい配置を確認しました。面接の補足資料として、手段を示して英語で書きます。",
+      "answer": "I found a connection error by showing a different color on each screen. A technician corrected the connections. I repeated the color test and confirmed that the colors appeared on the intended sides.",
+      "reason": "I の担当は発見と再確認で、配線の変更は係の行為です。字幕そのものを再試験したとは書いていません。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-speaking",
+      "stage": "speaking",
+      "prompt": "候補者として、展示模型の部品が合わず、長さ、幅、高さを測り、幅だけが図面と違うと発見した経緯を英語で説明します。「自分で作り直しましたか」と聞かれたら、制作班に寸法を渡しただけと補ってください。",
+      "answer": "I measured the length, width and height. I found the problem by comparing those measurements with the drawing. Only the width was wrong. No, I just passed the measurements on to the team that made the part.",
+      "reason": "三項目の列挙を声でまとめ、判明した一項目を目立たせます。原因を発見した人が作り直したとは限りません。",
+      "objectiveRefs": [
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。ランプ、ケーブル、スイッチを調べました。スイッチに問題はありませんでした。区間ごとに検査してケーブルの断線を見つけました。私たちはその区間を取り替えて問題を解決しました。",
+      "answer": "I checked the lamp, the cable and the switch. The switch was fine. I found a break in the cable by testing each section. We solved the problem by replacing that section.",
+      "reason": "検査を三つ挙げるなら、最初の二つは語尾を上げて先を予告し、三つ目は下げて列挙を閉じてみます。結論を新しい声のまとまりで始め、判明した点を目立たせます。",
+      "objectiveRefs": [
+        "L08-U02-goal-listening",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ],
+      "sentenceRef": "L08-U02.worked"
+    },
+    {
+      "id": "L08-U02-audio-task-2",
+      "stage": "revisit",
+      "prompt": "解決方法まで聞けましたか。本人が説明できる作業と、その場にいなかった作業を分けてください。",
+      "answer": "月曜までには解決したと分かりますが方法は不明です。試験の仕方は説明でき、製作時には立ち会っていません。",
+      "reason": "by の後ろは曜日です。試験を説明できることと、製作を目撃したことは別です。　音声を確認　We solved the problem by Monday. I can show you how we tested the new design, but I wasn't there when they built it.　私たちは月曜までに問題を解決しました。新しい設計をどう試したかはお見せできますが、製作時に私はその場にいませんでした。",
+      "objectiveRefs": [
+        "L08-U02-goal-listening",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ],
+      "sentenceRef": "L08-U02.listening.3"
+    },
+    {
+      "id": "L08-U02.usage.lover.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。美術愛好家は無邪気な子どもの肖像画を注文したのですか。",
+      "answer": "Did the art lover ask for a portrait of an innocent child?",
+      "reason": "最初の用例と比べましょう。An art lover bought my portrait of an innocent child.　art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing"
+      ],
+      "targets": [
+        "L08-U02.usage.lover",
+        "L08-U02.scene.lover",
+        "L08-U02.scene.portrait",
+        "L08-U02.scene.innocent"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.rat.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。ネズミを見ましたか、それとも破損したフィルターだけですか。",
+      "answer": "Did you see the rat or just the damaged filter?",
+      "reason": "最初の用例と比べましょう。A rat damaged the air filter.　最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing"
+      ],
+      "targets": [
+        "L08-U02.usage.rat",
+        "L08-U02.scene.rat",
+        "L08-U02.scene.filter"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.substitute.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。利用者が求めたのは手引きの代用品ですか、それとも補足資料ですか。",
+      "answer": "Did users want a substitute for the guide or a supplement to it?",
+      "reason": "最初の用例と比べましょう。Is the video a substitute for practice or a supplement to it?　a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing"
+      ],
+      "targets": [
+        "L08-U02.usage.substitute",
+        "L08-U02.scene.substitute",
+        "L08-U02.scene.supplement"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.reasonably.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。調整がまずまずうまくいったと判断した理由は何ですか。",
+      "answer": "What made you say the adjustment worked reasonably well?",
+      "reason": "最初の用例と比べましょう。The machine ran reasonably well after one adjustment.　reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "objectiveRefs": [
+        "L08-U02-goal-writing"
+      ],
+      "targets": [
+        "L08-U02.usage.reasonably",
+        "L08-U02.scene.reasonably",
+        "L08-U02.scene.adjustment"
+      ]
+    },
+    {
+      "id": "L08-U02-audio-task-3",
+      "stage": "transfer",
+      "prompt": "面接記録に候補者の調べ方と変更後の試験範囲を英語で残します。漏れが解消したと言えるか、次に何を尋ねるかを口頭で伝えます。",
+      "answer": "The candidate found a leak by filling each container with water. The team changed the lid and tested it on two small containers. I need the results. Did either container leak with the new lid? When will you test the large ones?",
+      "reason": "小さい二個は試した事実しか分かりません。結果の欠落と大型の未試験を区別します。　音声を確認　I found the leak by filling each container with water. The team changed the lid. We tested the new lid on two small containers. // What about the large ones? // We haven't tried those yet.　一人目は「一つずつ容器に水を入れて漏れを発見しました。チームがふたを変えました。小さい容器二個で新しいふたを試しました」。二人目は「大きいほうは」。一人目は「そちらはまだです」。",
+      "objectiveRefs": [
+        "L08-U02-goal-listening",
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ],
+      "sentenceRef": "L08-U02.listening.4"
+    },
+    {
+      "id": "L08-U02-transfer",
+      "stage": "transfer",
+      "prompt": "記録を読みます。The camera kept shaking. I steadied it by adding weight to the base. My partner filmed the same scene again. The second recording looked steady, but the wind had dropped. 本人が行った工夫と相方の確認を短い英文で書き、風があるときにも効果があるか尋ねる追加試験を提案します。",
+      "answer": "The candidate added weight to the base, and a partner recorded the scene again. The wind had dropped, so the result is hard to interpret. Could you compare the two setups in the same wind?",
+      "reason": "元の説明が述べる効果と、動画からほかの可能性を排除できるかを分けて伝えます。",
+      "objectiveRefs": [
+        "L08-U02-goal-reading",
+        "L08-U02-goal-writing",
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.focus.solve",
+        "L08-U02.interview",
+        "L08-U02.sound.interview"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.lover.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。音楽愛好家から無邪気な若い歌手の肖像画を依頼されました。どうポーズを選びましたか。",
+      "answer": "A music lover commissioned this portrait of an innocent young singer. How did you choose the pose?",
+      "reason": "最初の用例と比べましょう。An art lover bought my portrait of an innocent child.　art lover は美術を愛する人。portrait of の後には絵に描かれた人物を置きます。描いた人や買った人と分けましょう。",
+      "objectiveRefs": [
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.lover",
+        "L08-U02.scene.lover",
+        "L08-U02.scene.portrait",
+        "L08-U02.scene.innocent"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.rat.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。報告書ではフィルター破損の原因をネズミとしています。あなた自身が見たのは何ですか。",
+      "answer": "The report blames a rat for the broken filter. What did you observe yourself?",
+      "reason": "最初の用例と比べましょう。A rat damaged the air filter.　最初の例では破損を起こした動物まで明示しています。a damaged filter だけなら破損した状態を伝えるにとどまります。",
+      "objectiveRefs": [
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.rat",
+        "L08-U02.scene.rat",
+        "L08-U02.scene.filter"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.substitute.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。図は補足だとおっしゃいました。どんな場合なら書面の指示に代えられますか。",
+      "answer": "You called the diagram a supplement. When could it be a substitute for written instructions?",
+      "reason": "最初の用例と比べましょう。Is the video a substitute for practice or a supplement to it?　a substitute for A は A に代えて使い、a supplement to A は A と一緒に使います。前置詞ごと対比させます。",
+      "objectiveRefs": [
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.substitute",
+        "L08-U02.scene.substitute",
+        "L08-U02.scene.supplement"
+      ]
+    },
+    {
+      "id": "L08-U02.usage.reasonably.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。最初の調整にはそれなりの効果がありました。どう変化を測ったか説明します。",
+      "answer": "The first adjustment was reasonably effective. Explain how you measured the change.",
+      "reason": "最初の用例と比べましょう。The machine ran reasonably well after one adjustment.　reasonably well は一定の評価を示します。追質問には、どの動作を何回確認したかなどの具体例を添えます。",
+      "objectiveRefs": [
+        "L08-U02-goal-speaking"
+      ],
+      "targets": [
+        "L08-U02.usage.reasonably",
+        "L08-U02.scene.reasonably",
+        "L08-U02.scene.adjustment"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U02.column.1",
+      "title": "問題を解決したのは客員教授か",
+      "category": "統語論",
+      "depth": "phenomenon",
+      "summaryQuestion": "by visiting professors が解決者の答えにも、解決方法の答えにもなるのはなぜか。",
+      "requiredUnitRefs": [
+        "L08-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U02-goal-reading",
+        "L08-U02-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "by visiting professors が解決者の答えにも、解決方法の答えにもなるのはなぜか。",
+          "answerRefs": [
+            "L08-U02.column.1.p2",
+            "L08-U02.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U02.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U02.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U02.column.1.p1",
+          "type": "connection",
+          "body": "大学の時間割を組む係が、面接でこう言いました。The problem was solved by visiting professors. 面接官のメモは「客員教授たちが問題を解決した」です。ところが応募者は、自分たちが教授たちの研究室を回って都合を聞いた話をしたつもりでした。教授たちが誰かを訪ねたという誤解なのでしょうか。それとも文を区切るところが違ったのでしょうか。"
+        },
+        {
+          "id": "L08-U02.column.1.p2",
+          "type": "mechanism",
+          "body": "受け身の主語は the problem です。by の後ろで、まず professors を中心にして読みましょう。どんな教授かを visiting が前から説明します。二語で「客員教授たち」という人を表し、Visiting professors solved the problem. と主語の位置に戻せます。人の肩書を述べたのであって、その人たちが問題を解くためによそを訪ねたとは言っていません。"
+        },
+        {
+          "id": "L08-U02.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの辞書では、期間を限って大学などに招かれて教える人について、名詞の前に置く形容詞 visiting を挙げています。同社の文法解説では、受け身で動作主を示す by のほかに、動詞の -ing 形を伴って方法を示す by も扱います。今度は visiting を動作として読んでみましょう。誰を訪ねるのかという問いに professors が答えます。解決した人は文に出ていません。"
+        },
+        {
+          "id": "L08-U02.column.1.p4",
+          "type": "alternative",
+          "body": "二つの読み方を試すため、同じ二語の間に the を挟みます。by visiting the professors なら「その教授たちを訪ねて」です。形容詞としての visiting を残したいときは位置を変え、by the visiting professors と言えば「その客員教授たちによって」と読めます。受け身の形は保ったまま、the でひとまとまりにする範囲を替えて、教授たちの役を入れ替えられました。"
+        },
+        {
+          "id": "L08-U02.column.1.p5",
+          "type": "limitations",
+          "body": "では冒頭の文は二通りの読みが同じくらい自然なのでしょうか。辞書の語義と文型だけでは、どちらを先に思いつく人が多いかまでは答えられません。面接では Did the professors solve it, or did you go and see them?（解決したのは教授たちですか、それともあなたが会いに行ったのですか）と尋ねれば、抜けていた主語を確かめられます。訪問だけで話が済んだか、提案ももらったかは次の問いです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U02.column.1.c1",
+          "statement": "受け身の行為者と、-ing 形を伴う動作の方法をそれぞれ by で導ける。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bBy",
+              "locator": "By and the passive、By meaning ‘how to do something’",
+              "relation": "教授が解決者の場合と、訪問という手段の対象になる場合を比較した。"
+            }
+          ],
+          "limitations": "この使い分けから個別の文の解釈の頻度までは分からない。",
+          "blockRef": "L08-U02.column.1.p3"
+        },
+        {
+          "id": "L08-U02.column.1.c2",
+          "statement": "大学などに期間を限って招かれて教える場合に、名詞の前で visiting を使う。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bVisiting",
+              "locator": "visiting の adjective、大学などでの用法",
+              "relation": "professors の肩書を示すときには訪ねる動作が解決方法とは限らない。"
+            }
+          ],
+          "limitations": "辞書にある形容詞の意味で読むか、訪問する動作と読むかは文脈にもよる。",
+          "blockRef": "L08-U02.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bBy",
+        "bVisiting"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U02.column.2",
+      "title": "リストの最後と、話の最後",
+      "category": "音声学と談話",
+      "depth": "phenomenon",
+      "summaryQuestion": "三つ目の検査名で声が下がったら、ほかには何も検査しなかったと書けるか。",
+      "requiredUnitRefs": [
+        "L08-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U02-goal-reading",
+        "L08-U02-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "三つ目の検査名で声が下がったら、ほかには何も検査しなかったと書けるか。",
+          "answerRefs": [
+            "L08-U02.column.2.p2",
+            "L08-U02.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U02.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U02.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U02.column.2.p1",
+          "type": "connection",
+          "body": "橋の模型を作った人に、どこを確認したかを尋ねます。I checked the base, the sides and the top.（土台、側面、上面を確かめました）。本編のように最初の二項目で声を上げ、最後の top で下げましょう。記録係が「確認箇所は以上の三つに限る」と書き始めました。声で閉じたのは、今の列挙でしょうか。その人が実施した検査の全体でしょうか。"
+        },
+        {
+          "id": "L08-U02.column.2.p2",
+          "type": "mechanism",
+          "body": "区切りが聞こえたときには、その先に何が続き得るか考えます。base の後で声を上げれば、同じ種類の語がもう一つ来ると期待できます。top で下げれば、次は別のことを言い始めてもよさそうです。ところが、次の発言には I also checked each joint.（接合部も一つずつ確かめました）も、Those were the only checks I made.（点検はそれだけです）も続けられます。両者で記録の内容は違ってきます。"
+        },
+        {
+          "id": "L08-U02.column.2.p3",
+          "type": "evidence",
+          "body": "マサチューセッツ工科大学の発音教材は、三つの品を挙げて最後で下降する読み方を図示しています。ハーシュバーグの概説では、続きがあると伝える上昇が列挙にも現れるとしています。さらに、高さをしばらく保ってから下がる別の型が、まだほかにも挙げられる事柄を例として並べている印象を与えると紹介します。後者については詳しい研究が少ないことも明記しています。"
+        },
+        {
+          "id": "L08-U02.column.2.p4",
+          "type": "alternative",
+          "body": "ここで話し手の冒頭に For example（例えば）を付けてみましょう。最後をきっぱりと下げても、三つだけだと言い切る根拠は弱まります。反対に、最初に「全部で三つ試しました」と隠さず予告すれば、途中を上げずに一つずつ短く区切っても、三つ聞こえたところで数が合います。声の高さの効果を調べるには、こうした前置きをそろえた上で読み方だけを替える必要があります。"
+        },
+        {
+          "id": "L08-U02.column.2.p5",
+          "type": "limitations",
+          "body": "記録に残せるのは、少なくとも三箇所が明示されたことです。声が下がったところで一息つき、結論や補足を待ちます。Was that the full list?（それで全部ですか）という問いは、聞き手が順番を追えたかとは別の確認です。模型のやり取りは教材の例です。誰が何項目で話し終えるかを音調から当てる実験結果ではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U02.column.2.c1",
+          "statement": "列挙の途中で声を上げ、最後で下げる読み方がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bMitTone",
+              "locator": "Intonation、Series の三項目の例",
+              "relation": "模型の三箇所を挙げたところで列挙を閉じる読み方を試した。"
+            }
+          ],
+          "limitations": "図は練習用の一例であり、検査の全項目を挙げた証拠にはならない。",
+          "blockRef": "L08-U02.column.2.p3"
+        },
+        {
+          "id": "L08-U02.column.2.c2",
+          "statement": "列挙途中の継続を示す上昇のほか、例示の印象を与える別の音調が論じられている。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "bPragmatics",
+              "locator": "§5.4、例28・29付近の continuation rise と plateau",
+              "relation": "列挙がまだ続くかと、挙げた項目が全てかを分けて確かめた。"
+            }
+          ],
+          "limitations": "後者の詳しい研究は少ないとされ、音調から網羅性を断定できない。",
+          "blockRef": "L08-U02.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bMitTone",
+        "bPragmatics"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

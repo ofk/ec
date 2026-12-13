@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L08-U02",
+  "schemaVersion": 1,
+  "entityId": "L08-U02",
+  "contentHash": "46c1906024150698bc7f85924443ed5ead031b8707cf76e8059d00d4cec61f4d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSolve",
+      "locator": "solve、他動詞のB1の語義、発音と共起",
+      "check": "問題への答えを見つける意味の他動詞と solve a problem の形を確認。解決手段と試験の結果を別に問うことに無理がない。"
+    },
+    {
+      "sourceRef": "bBy",
+      "locator": "By and time、By and the passive、By meaning ‘how to do something’",
+      "check": "手段を表す by と -ing 形、受け身で行為者を示す by、期限を示す使い方を確認。作例の visiting の二通りの働きに対応する。"
+    },
+    {
+      "sourceRef": "bVisiting",
+      "locator": "visiting、名詞の前に置く形容詞の定義",
+      "check": "大学などで期間を限って教える招聘者の意味と visiting professor の例を確認。訪問を表す動詞の用法と区別。"
+    },
+    {
+      "sourceRef": "bMitTone",
+      "locator": "Intonation、Series の三項目",
+      "check": "初めの二つを上げ、末尾を下げる読み方の図に照合。列挙での発音練習に限定。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.4 例28、29と前後の解説",
+      "check": "列挙での継続上昇、例示を連想させる高い平坦部のある型についての記述と、後者には研究が少ないとの留保を確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "solve 1221位と lover 2711位から filter 2719位までの9語の順位を原表に照合。substitute と supplement は名詞の用法で前置詞まで区別している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "別紙試験の solved the delay は解決する対象の示し方が不自然だった。",
+      "resolution": "solved the problem of delays by ... に改めた読解アンカーを確認。見出し語と手段の両方が自然に読める。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "found と solved を異なる主語で用い、検査で見つけた箇所と交換した箇所を別に聞き取らせる。面接官の問いに対し Our mechanic did. と受けるのも自然。",
+  "translation": "by Monday は期限で、テストを説明できても製作に立ち会ったとはしない。容器の試験の結果がないことと、大きい容器で試していないことを区別する。",
+  "scope": "面接で見つけ方と解決方法を別々に示し、複数の変更を同時に行ったとき、何を固定して比べ直すかまで答えられる。",
+  "audio": "solve の音節と substitute、reasonably の主強勢、二つの対話の話者の戻りと列挙、単語・文・復習の割当を確認。実音声は試聴していない。",
+  "assessment": "印刷ラベルで設定と紙を、動画で重さと風を区別する課題が成立。試験の処理順、形式、音声の遅れ、二重通知では既存解答をそのまま写せない。"
+}

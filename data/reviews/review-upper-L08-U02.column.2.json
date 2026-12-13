@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L08-U02.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U02.column.2",
+  "contentHash": "de9c8759591310052e1e50d117a1bb2ff1a329c66d876778fc992ea12b671dba",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bMitTone",
+      "locator": "Intonation、Series の三項目",
+      "check": "初めの二つを上げ、末尾を下げる読み方の図に照合。列挙での発音練習に限定。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.4 例28、29と前後の解説",
+      "check": "列挙での継続上昇、例示を連想させる高い平坦部のある型についての記述と、後者には研究が少ないとの留保を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "別紙試験の solved the delay は解決する対象の示し方が不自然だった。",
+      "resolution": "solved the problem of delays by ... に改めた読解アンカーを確認。見出し語と手段の両方が自然に読める。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一つの列挙を閉じることと実際の検査の全てを述べたことの差に着目する。列挙の前置きとその後の補足を操作し、項目数と音調の結び付きを固定しない。一つの現象の練習と解説に範囲を限定した。"
+}

@@ -1,0 +1,1779 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aLead",
+    "aYears",
+    "aSince",
+    "basicPerf",
+    "aPlural",
+    "aRole",
+    "ngsl"
+  ],
+  "introduction": "技術面接で、経験年数だけを答えたら「では、ずっと責任者だったのですか」と聞き返されました。仕事に加わった年、判断を任された期間、今も続けている作業を整理します。自分の役割について尋ねられた場合と、班の活動期間を聞かれた場合とで、答えの出だしを替えてみましょう。",
+  "summary": "一つの年表に所属と役割を別の線で描きます。英語の答えを聞いた相手が同じ線を引けそうですか。開始年だけ分かって終わりが不明な仕事は、続いているかを質問にします。次は自分の経験か架空の経歴を選び、短い回答と、追加で聞かれたときだけ説明する内容に分けます。",
+  "words": [
+    {
+      "id": "L08-U01.focus.lead",
+      "lemma": "lead",
+      "pos": "動詞",
+      "forms": [
+        "lead",
+        "leads",
+        "led",
+        "leading"
+      ],
+      "ipa": "/lid/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U01-term-lead",
+        "rightsRef": "formant",
+        "sha256": "37e6b7e34921a1807895f0cbb737ca1204623615a2c4f2a47efa936e63704aed",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を率いる、主導する",
+      "register": "面接で lead a team なら班を率いること、lead a project ならその事業を主導することです。動詞の原形は /lid/、過去形と過去分詞は led /lɛd/ です。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 241。語義別の順位ではありません。",
+      "pattern": "I've worked in publishing since twenty sixteen. I led a design team in twenty twenty. I now train new editors.　二〇一六年から出版の仕事をしています。二〇二〇年にはデザイン班を率いました。今は新人編集者の研修を担当しています。",
+      "exampleRef": "L08-U01.worked"
+    },
+    {
+      "id": "L08-U01.scene.reckon",
+      "lemma": "reckon",
+      "pos": "動詞",
+      "forms": [
+        "reckon",
+        "reckoned"
+      ],
+      "ipa": "/ˈrɛkən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U01-term-reckon",
+        "rightsRef": "formant",
+        "sha256": "74d514785ba415654720a30b997a8d94a71788554a3d13ad9d339e6dbbf0181e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "見積もる",
+      "register": "reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "selection": "NGSL 1.2 見出し順位 2701。語義別の順位ではありません。",
+      "pattern": "Did you reckon transportation from the harbor at the same rate?　港からの輸送も同じ料金で見積もりましたか。",
+      "exampleRef": "L08-U01.usage.reckon.example"
+    },
+    {
+      "id": "L08-U01.scene.transportation",
+      "lemma": "transportation",
+      "pos": "名詞",
+      "forms": [
+        "transportation"
+      ],
+      "ipa": "/ˌtrænspɚˈteɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U01-term-transportation",
+        "rightsRef": "formant",
+        "sha256": "4443852823a1cb2e925c29c60e744cf67d2407efc381fe8a4e59072e7af6d0d6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "輸送",
+      "register": "reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "selection": "NGSL 1.2 見出し順位 2703。語義別の順位ではありません。",
+      "pattern": "Did you reckon transportation from the harbor at the same rate?　港からの輸送も同じ料金で見積もりましたか。",
+      "exampleRef": "L08-U01.usage.reckon.example"
+    },
+    {
+      "id": "L08-U01.scene.harbor",
+      "lemma": "harbor",
+      "pos": "名詞",
+      "forms": [
+        "harbor"
+      ],
+      "ipa": "/ˈhɑrbɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U01-term-harbor",
+        "rightsRef": "formant",
+        "sha256": "d3e1ceeaac794fd4e6d56470841f0de60aa78d41a2cbb9196b29af6f784b1b86",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "港",
+      "register": "reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "selection": "NGSL 1.2 見出し順位 2704。語義別の順位ではありません。",
+      "pattern": "Did you reckon transportation from the harbor at the same rate?　港からの輸送も同じ料金で見積もりましたか。",
+      "exampleRef": "L08-U01.usage.reckon.example"
+    },
+    {
+      "id": "L08-U01.scene.silly",
+      "lemma": "silly",
+      "pos": "形容詞",
+      "forms": [
+        "silly"
+      ],
+      "ipa": "/ˈsɪli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U01-term-silly",
+        "rightsRef": "formant",
+        "sha256": "3dd4681f7a3a02a3668f7ff028985dc08f2fd70a9234a5f6f71e49f33c5ca5ac",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ばかばかしい",
+      "register": "a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "selection": "NGSL 1.2 見出し順位 2702。語義別の順位ではありません。",
+      "pattern": "Who wrote the silly song in the comedy about sheep?　羊を題材にした喜劇のばかばかしい歌は誰が書きましたか。",
+      "exampleRef": "L08-U01.usage.silly.example"
+    },
+    {
+      "id": "L08-U01.scene.comedy",
+      "lemma": "comedy",
+      "pos": "名詞",
+      "forms": [
+        "comedy"
+      ],
+      "ipa": "/ˈkɑmədi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U01-term-comedy",
+        "rightsRef": "formant",
+        "sha256": "f11ea135acaf87a8be53266d7d949b797c1c054197301819efb2c34e0446f230",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "喜劇",
+      "register": "a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "selection": "NGSL 1.2 見出し順位 2705。語義別の順位ではありません。",
+      "pattern": "Who wrote the silly song in the comedy about sheep?　羊を題材にした喜劇のばかばかしい歌は誰が書きましたか。",
+      "exampleRef": "L08-U01.usage.silly.example"
+    },
+    {
+      "id": "L08-U01.scene.sheep",
+      "lemma": "sheep",
+      "pos": "名詞",
+      "forms": [
+        "sheep"
+      ],
+      "ipa": "/ʃip/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U01-term-sheep",
+        "rightsRef": "formant",
+        "sha256": "1a5693496db2c15a8331eb97af56dd74ef79db80894220c02a7ed28762c05f5b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "羊",
+      "register": "a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "selection": "NGSL 1.2 見出し順位 2710。語義別の順位ではありません。",
+      "pattern": "Who wrote the silly song in the comedy about sheep?　羊を題材にした喜劇のばかばかしい歌は誰が書きましたか。",
+      "exampleRef": "L08-U01.usage.silly.example"
+    },
+    {
+      "id": "L08-U01.scene.chase",
+      "lemma": "chase",
+      "pos": "動詞",
+      "forms": [
+        "chase",
+        "chased"
+      ],
+      "ipa": "/tʃeɪs/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U01-term-chase",
+        "rightsRef": "formant",
+        "sha256": "424ca7d125d9c7a9cb56e552ae21390e1e4c7789ca29441c98f7d89e1ae6986b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "追いかける",
+      "register": "chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "selection": "NGSL 1.2 見出し順位 2706。語義別の順位ではありません。",
+      "pattern": "Did the horrible noise chase the audience away?　ひどい音で観客が逃げてしまったのですか。",
+      "exampleRef": "L08-U01.usage.chase.example"
+    },
+    {
+      "id": "L08-U01.scene.horrible",
+      "lemma": "horrible",
+      "pos": "形容詞",
+      "forms": [
+        "horrible"
+      ],
+      "ipa": "/ˈhɔrəbəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U01-term-horrible",
+        "rightsRef": "formant",
+        "sha256": "7e819a23f77c045215df9b4a7be93d8d3b4be5a6cda8d2da572f651dd1ed2bd7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ひどい",
+      "register": "chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "selection": "NGSL 1.2 見出し順位 2709。語義別の順位ではありません。",
+      "pattern": "Did the horrible noise chase the audience away?　ひどい音で観客が逃げてしまったのですか。",
+      "exampleRef": "L08-U01.usage.chase.example"
+    },
+    {
+      "id": "L08-U01.scene.universe",
+      "lemma": "universe",
+      "pos": "名詞",
+      "forms": [
+        "universe"
+      ],
+      "ipa": "/ˈjunəvɝs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U01-term-universe",
+        "rightsRef": "formant",
+        "sha256": "6113ac68912c2fa7ca77b342f882a2606f422d9e9189e4e6ba80012df038634a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "宇宙",
+      "register": "storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "selection": "NGSL 1.2 見出し順位 2708。語義別の順位ではありません。",
+      "pattern": "How much storage did the film about the universe require?　宇宙を扱う映画にはどれほどの保存容量が必要でしたか。",
+      "exampleRef": "L08-U01.usage.universe.example"
+    },
+    {
+      "id": "L08-U01.scene.storage",
+      "lemma": "storage",
+      "pos": "名詞",
+      "forms": [
+        "storage"
+      ],
+      "ipa": "/ˈstɔrɪdʒ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U01-term-storage",
+        "rightsRef": "formant",
+        "sha256": "f1bc7032f198957afd2f4749fef19df17a61254aa7b3660a24ab507052fdac50",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "保管",
+      "register": "storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "selection": "NGSL 1.2 見出し順位 2707。語義別の順位ではありません。",
+      "pattern": "How much storage did the film about the universe require?　宇宙を扱う映画にはどれほどの保存容量が必要でしたか。",
+      "exampleRef": "L08-U01.usage.universe.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U01.career",
+      "form": "I have worked ... since ＋ 開始点 ／ I have led ... twice ／ I led ... in ＋ 終わった時期",
+      "meaning": "今も続く仕事は現在完了で開始点を示せます。これまでに何度率いたかも現在完了で言えますが、それだけでは今の役職は分かりません。過去の特定の期間に終わった役割を説明するときは過去形にします。",
+      "conditions": "在籍、指揮、支援を別々に並べます。それぞれに始まりと終わりを記入し、今も続いている線、回数で示す経験、過去の期間内の実績で言い方を選びます。役職が同じでも、誰がどの決定をしたかを補います。",
+      "contrast": "I've led two projects. はこれまでに二件を率いた経験です。I led both projects in 2018. なら二件とも取り組んだ年を過去の一点に定めて報告しています。",
+      "exampleRef": "L08-U01.worked"
+    },
+    {
+      "id": "L08-U01.usage.reckon",
+      "lexicalRefs": [
+        "L08-U01.scene.reckon",
+        "L08-U01.scene.transportation",
+        "L08-U01.scene.harbor"
+      ],
+      "form": "I reckoned the cost of transportation to the harbor at fifty dollars.",
+      "meaning": "港までの輸送費を五十ドルと見積もりました。",
+      "conditions": "reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "contrast": "Did you reckon transportation from the harbor at the same rate?　港からの輸送も同じ料金で見積もりましたか。",
+      "exampleRef": "L08-U01.usage.reckon.example"
+    },
+    {
+      "id": "L08-U01.usage.silly",
+      "lexicalRefs": [
+        "L08-U01.scene.silly",
+        "L08-U01.scene.comedy",
+        "L08-U01.scene.sheep"
+      ],
+      "form": "We made a silly comedy about a sheep.",
+      "meaning": "私たちは羊が登場するばかばかしい喜劇を作りました。",
+      "conditions": "a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "contrast": "Who wrote the silly song in the comedy about sheep?　羊を題材にした喜劇のばかばかしい歌は誰が書きましたか。",
+      "exampleRef": "L08-U01.usage.silly.example"
+    },
+    {
+      "id": "L08-U01.usage.chase",
+      "lexicalRefs": [
+        "L08-U01.scene.chase",
+        "L08-U01.scene.horrible"
+      ],
+      "form": "A horrible smell chased us out of the room.",
+      "meaning": "ひどい臭いに追い立てられて部屋を出ました。",
+      "conditions": "chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "contrast": "Did the horrible noise chase the audience away?　ひどい音で観客が逃げてしまったのですか。",
+      "exampleRef": "L08-U01.usage.chase.example"
+    },
+    {
+      "id": "L08-U01.usage.universe",
+      "lexicalRefs": [
+        "L08-U01.scene.universe",
+        "L08-U01.scene.storage"
+      ],
+      "form": "My job was to plan storage for images of the universe.",
+      "meaning": "私の仕事は宇宙の画像の保管計画を立てることでした。",
+      "conditions": "storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "contrast": "How much storage did the film about the universe require?　宇宙を扱う映画にはどれほどの保存容量が必要でしたか。",
+      "exampleRef": "L08-U01.usage.universe.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U01.sound.career",
+      "rule": "西暦を二つの数に分ける読み方を練習します。二〇一八年なら twenty と eighteen です。語頭の twenty で年を予想しても、後半の数を聞いてから年表に書きます。",
+      "contrast": "twenty twenty と二回聞こえたら二〇二〇年とも読めます。聞き直すときは、年だけでなく、since で始まりを示したのか、in で実施年を示したのかも復唱して確かめます。",
+      "exampleRef": "L08-U01.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U01.worked",
+      "en": "I've worked in publishing since twenty sixteen. I led a design team in twenty twenty. I now train new editors.",
+      "ja": "二〇一六年から出版の仕事をしています。二〇二〇年にはデザイン班を率いました。今は新人編集者の研修を担当しています。",
+      "analysis": "継続している分野は since に続く年からです。twenty が二回続く年には率いた班を述べ、今の担当は now で明示します。現在も班を率いているかは、この答えだけでは分かりません。",
+      "audio": {
+        "id": "L08-U01-line-0",
+        "rightsRef": "formant",
+        "sha256": "3a375af18e484e0861d922f6622c8c14237a3e605ff0eee99a1677b4b5b7cedd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.career"
+      ],
+      "tokens": [
+        {
+          "surface": "I've",
+          "gloss": "I have の短縮形、現在完了を作る"
+        },
+        {
+          "surface": "worked",
+          "gloss": "働いた、関わった"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の分野で、年を示す"
+        },
+        {
+          "surface": "publishing",
+          "gloss": "出版"
+        },
+        {
+          "surface": "since",
+          "gloss": "〜から今まで"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "sixteen",
+          "gloss": "十六"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "led",
+          "senseRef": "L08-U01.focus.lead"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある"
+        },
+        {
+          "surface": "design",
+          "gloss": "デザインの"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の分野で、年を示す"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "train",
+          "gloss": "研修する"
+        },
+        {
+          "surface": "new",
+          "gloss": "新人の"
+        },
+        {
+          "surface": "editors",
+          "gloss": "編集者たち"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.listening.1",
+      "en": "I joined the support team in twenty seventeen. I've led two training sessions since twenty twenty-three.",
+      "ja": "二〇一七年に支援班に加わりました。二〇二三年以降に研修を二回主導しています。",
+      "analysis": "加わった年と、回数を数え始める年が別です。",
+      "audio": {
+        "id": "L08-U01-line-1",
+        "rightsRef": "formant",
+        "sha256": "3d0cc2003920fd3443407915f161861ab1a18c9df5c8fc8ee108c4f1468fa847",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.career"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "joined",
+          "gloss": "加わった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "support",
+          "gloss": "支援の"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の分野で、年を示す"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "seventeen",
+          "gloss": "十七"
+        },
+        {
+          "surface": "I've",
+          "gloss": "I have の短縮形、現在完了を作る"
+        },
+        {
+          "surface": "led",
+          "gloss": "〜を率いる、主導する"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "training",
+          "gloss": "研修"
+        },
+        {
+          "surface": "sessions",
+          "gloss": "会合や活動の回"
+        },
+        {
+          "surface": "since",
+          "gloss": "〜から今まで"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "twenty-three",
+          "gloss": "二十三"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.listening.2",
+      "en": "How long have you worked at the port? // Since twenty fourteen. I led a safety review in twenty eighteen. // Is that still your job? // No. I maintain the booking system now.",
+      "ja": "一人目「港で働き始めてどのくらいですか」。二人目「二〇一四年からです。二〇一八年に安全性の見直しを主導しました」。一人目「今もその仕事ですか」。二人目「いいえ。現在は予約システムを保守しています」。",
+      "analysis": "二人目の Since だけの答えは、最初の質問の worked at the port を受けます。次の質問は直前の見直しの仕事についてです。",
+      "audio": {
+        "id": "L08-U01-line-2",
+        "rightsRef": "formant",
+        "sha256": "348e27c5f1529178fd8f4144593e90c0e286881e025479ed8895f363ca527b54",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.career"
+      ],
+      "tokens": [
+        {
+          "surface": "How",
+          "gloss": "どれほど"
+        },
+        {
+          "surface": "long",
+          "gloss": "長く"
+        },
+        {
+          "surface": "have",
+          "gloss": "現在完了を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "worked",
+          "gloss": "働いた、関わった"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "port",
+          "gloss": "港"
+        },
+        {
+          "surface": "Since",
+          "gloss": "〜から今まで"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "fourteen",
+          "gloss": "十四"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "led",
+          "gloss": "〜を率いる、主導する"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある"
+        },
+        {
+          "surface": "safety",
+          "gloss": "安全性"
+        },
+        {
+          "surface": "review",
+          "gloss": "見直し"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の分野で、年を示す"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "eighteen",
+          "gloss": "十八"
+        },
+        {
+          "surface": "Is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "that",
+          "gloss": "それ"
+        },
+        {
+          "surface": "still",
+          "gloss": "今も"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "job",
+          "gloss": "仕事"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "maintain",
+          "gloss": "保守する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "booking",
+          "gloss": "予約の"
+        },
+        {
+          "surface": "system",
+          "gloss": "システム"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.listening.3",
+      "en": "I've led the night team since twenty twenty-two. // Did you hire the team? // No. I set the schedule, but the director hires new staff.",
+      "ja": "一人目「二〇二二年から夜勤班を率いています」。二人目「その班の採用もしましたか」。一人目「いいえ。私が勤務表を決めていますが、新しい人を採用するのは部長です」。",
+      "analysis": "最初の年は班を率い始めた年です。率いるという語だけから、人事の権限まで広げられません。",
+      "audio": {
+        "id": "L08-U01-line-3",
+        "rightsRef": "formant",
+        "sha256": "354afd64e4475bb0822a9f5936a869a830f25bcd3645bed465ce6e8c436d5278",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.career"
+      ],
+      "tokens": [
+        {
+          "surface": "I've",
+          "gloss": "I have の短縮形、現在完了を作る"
+        },
+        {
+          "surface": "led",
+          "gloss": "〜を率いる、主導する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "night",
+          "gloss": "夜勤の"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "since",
+          "gloss": "〜から今まで"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "twenty-two",
+          "gloss": "二十二"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "hire",
+          "gloss": "雇う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "set",
+          "gloss": "決める"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "schedule",
+          "gloss": "勤務表"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "director",
+          "gloss": "部長"
+        },
+        {
+          "surface": "hires",
+          "gloss": "雇う"
+        },
+        {
+          "surface": "new",
+          "gloss": "新人の"
+        },
+        {
+          "surface": "staff",
+          "gloss": "職員"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.listening.4",
+      "en": "You've worked on this exhibition since twenty sixteen. Have you always chosen the photographs? // No. Two years later, I led the selection panel. Since then I've written the captions. The panel still chooses the photographs.",
+      "ja": "一人目「二〇一六年からこの展示に関わっていますね。ずっと写真も選んでいるのですか」。二人目「いいえ。その二年後に選考委員会を率いました。その後は写真の説明文を書いています。写真を選ぶのは今も委員会です」。",
+      "analysis": "二〇一六年の二年後は二〇一八年です。選考を主導した年と今の執筆作業は明示されました。現在の委員名簿は示されていません。",
+      "audio": {
+        "id": "L08-U01-line-4",
+        "rightsRef": "formant",
+        "sha256": "c8cc500bc9fec51965af2d72f3bfa3175fd41a491b40bc2db16125e9b16a7d90",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.career"
+      ],
+      "tokens": [
+        {
+          "surface": "You've",
+          "gloss": "you have の短縮形、現在完了を作る"
+        },
+        {
+          "surface": "worked",
+          "gloss": "働いた、関わった"
+        },
+        {
+          "surface": "on",
+          "gloss": "関わる対象を示す"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "exhibition",
+          "gloss": "展示"
+        },
+        {
+          "surface": "since",
+          "gloss": "〜から今まで"
+        },
+        {
+          "surface": "twenty",
+          "gloss": "二十、年の前半にも使う"
+        },
+        {
+          "surface": "sixteen",
+          "gloss": "十六"
+        },
+        {
+          "surface": "Have",
+          "gloss": "現在完了を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "always",
+          "gloss": "ずっと"
+        },
+        {
+          "surface": "chosen",
+          "gloss": "選んだ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "photographs",
+          "gloss": "写真"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "Two",
+          "gloss": "二"
+        },
+        {
+          "surface": "years",
+          "gloss": "年"
+        },
+        {
+          "surface": "later",
+          "gloss": "後に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "led",
+          "gloss": "〜を率いる、主導する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "selection",
+          "gloss": "選考の"
+        },
+        {
+          "surface": "panel",
+          "gloss": "委員会"
+        },
+        {
+          "surface": "Since",
+          "gloss": "〜から今まで"
+        },
+        {
+          "surface": "then",
+          "gloss": "その時"
+        },
+        {
+          "surface": "I've",
+          "gloss": "I have の短縮形、現在完了を作る"
+        },
+        {
+          "surface": "written",
+          "gloss": "書いた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "captions",
+          "gloss": "写真の説明文"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "panel",
+          "gloss": "委員会"
+        },
+        {
+          "surface": "still",
+          "gloss": "今も"
+        },
+        {
+          "surface": "chooses",
+          "gloss": "選ぶ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "photographs",
+          "gloss": "写真"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.usage.reckon.example",
+      "en": "I reckoned the cost of transportation to the harbor at fifty dollars.",
+      "ja": "港までの輸送費を五十ドルと見積もりました。",
+      "analysis": "reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "audio": {
+        "id": "L08-U01-line-5",
+        "rightsRef": "formant",
+        "sha256": "aeddddc311f52d4145fe34b1b61965893f2fff27d22595ce30ca2cf96a8105eb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.usage.reckon"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "reckoned",
+          "senseRef": "L08-U01.scene.reckon"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "transportation",
+          "senseRef": "L08-U01.scene.transportation"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜まで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "harbor",
+          "senseRef": "L08-U01.scene.harbor"
+        },
+        {
+          "surface": "at",
+          "gloss": "見積額を示す"
+        },
+        {
+          "surface": "fifty",
+          "gloss": "五十"
+        },
+        {
+          "surface": "dollars",
+          "gloss": "ドル"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.usage.silly.example",
+      "en": "We made a silly comedy about a sheep.",
+      "ja": "私たちは羊が登場するばかばかしい喜劇を作りました。",
+      "analysis": "a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "audio": {
+        "id": "L08-U01-line-6",
+        "rightsRef": "formant",
+        "sha256": "c44463dfb7d59ea6bba7c758928a67d0e9c615166e3d25aabf52175c785e0288",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.usage.silly"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "made",
+          "gloss": "作った"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "silly",
+          "senseRef": "L08-U01.scene.silly"
+        },
+        {
+          "surface": "comedy",
+          "senseRef": "L08-U01.scene.comedy"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "sheep",
+          "senseRef": "L08-U01.scene.sheep"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.usage.chase.example",
+      "en": "A horrible smell chased us out of the room.",
+      "ja": "ひどい臭いに追い立てられて部屋を出ました。",
+      "analysis": "chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "audio": {
+        "id": "L08-U01-line-7",
+        "rightsRef": "formant",
+        "sha256": "3cfe7b1be114e550a260a180bf3ad97065aeb0136d41b60184ec8e9a468a6767",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.usage.chase"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "horrible",
+          "senseRef": "L08-U01.scene.horrible"
+        },
+        {
+          "surface": "smell",
+          "gloss": "臭い"
+        },
+        {
+          "surface": "chased",
+          "senseRef": "L08-U01.scene.chase"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちを"
+        },
+        {
+          "surface": "out",
+          "gloss": "外へ"
+        },
+        {
+          "surface": "of",
+          "gloss": "出ていく場所を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        }
+      ]
+    },
+    {
+      "id": "L08-U01.usage.universe.example",
+      "en": "My job was to plan storage for images of the universe.",
+      "ja": "私の仕事は宇宙の画像の保管計画を立てることでした。",
+      "analysis": "storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "audio": {
+        "id": "L08-U01-line-8",
+        "rightsRef": "formant",
+        "sha256": "6b89923b7d4b87b16d29710f9c0c492a65b3f0c32d4c3cde235bdf809db2c7cf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U01.usage.universe"
+      ],
+      "tokens": [
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "job",
+          "gloss": "仕事"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "to",
+          "gloss": "仕事の内容を導く"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画する"
+        },
+        {
+          "surface": "storage",
+          "senseRef": "L08-U01.scene.storage"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の"
+        },
+        {
+          "surface": "images",
+          "gloss": "画像"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "universe",
+          "senseRef": "L08-U01.scene.universe"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I've led three reviews since April. Can we conclude that the speaker has been in charge of every review since April? 根拠も答えます。",
+      "answer": "No. The speaker tells us how many reviews they led. We need the total number of reviews held.",
+      "reason": "三回はその人が率いた数です。四月からに限っても、別の人が率いた回があったかもしれません。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「職務経歴・専門領域の説明」の手掛かりを探します。",
+      "answer": "I have worked ... since ＋ 開始点 ／ I have led ... twice ／ I led ... in ＋ 終わった時期",
+      "reason": "面接で lead a team なら班を率いること、lead a project ならその事業を主導することです。動詞の原形は /lid/、過去形と過去分詞は led /lɛd/ です。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading",
+        "L08-U01-goal-listening",
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.scene.reckon",
+        "L08-U01.scene.transportation",
+        "L08-U01.scene.harbor",
+        "L08-U01.scene.silly",
+        "L08-U01.scene.comedy",
+        "L08-U01.scene.sheep",
+        "L08-U01.scene.chase",
+        "L08-U01.scene.horrible",
+        "L08-U01.scene.universe",
+        "L08-U01.scene.storage",
+        "L08-U01.career",
+        "L08-U01.usage.reckon",
+        "L08-U01.usage.silly",
+        "L08-U01.usage.chase",
+        "L08-U01.usage.universe",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。二〇一六年から出版の仕事をしています。二〇二〇年にはデザイン班を率いました。今は新人編集者の研修を担当しています。",
+      "answer": "I've worked in publishing since twenty sixteen. I led a design team in twenty twenty. I now train new editors.",
+      "reason": "継続している分野は since に続く年からです。twenty が二回続く年には率いた班を述べ、今の担当は now で明示します。現在も班を率いているかは、この答えだけでは分かりません。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading",
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01-completion",
+      "stage": "completion",
+      "prompt": "四年前に終えた設計の確認だけを示します。I ___ the design review four years ago. に led と have led のどちらを入れますか。",
+      "answer": "led",
+      "reason": "four years ago が、今まで続く期間から切り離された過去の時点を示します。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading",
+        "L08-U01-goal-writing"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二つの年を前置詞から英語で復唱し、二回とは何の数か答えます。",
+      "answer": "in twenty seventeen、since twenty twenty-three。主導した研修の数です。",
+      "reason": "加わった年と、回数を数え始める年が別です。　音声を確認　I joined the support team in twenty seventeen. I've led two training sessions since twenty twenty-three.　二〇一七年に支援班に加わりました。二〇二三年以降に研修を二回主導しています。",
+      "objectiveRefs": [
+        "L08-U01-goal-listening",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ],
+      "sentenceRef": "L08-U01.listening.1"
+    },
+    {
+      "id": "L08-U01.usage.reckon.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。港までの輸送費を五十ドルと見積もりました。",
+      "answer": "I reckoned the cost of transportation to the harbor at fifty dollars.",
+      "reason": "reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.reckon",
+        "L08-U01.scene.reckon",
+        "L08-U01.scene.transportation",
+        "L08-U01.scene.harbor"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.silly.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。私たちは羊が登場するばかばかしい喜劇を作りました。",
+      "answer": "We made a silly comedy about a sheep.",
+      "reason": "a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.silly",
+        "L08-U01.scene.silly",
+        "L08-U01.scene.comedy",
+        "L08-U01.scene.sheep"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.chase.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ひどい臭いに追い立てられて部屋を出ました。",
+      "answer": "A horrible smell chased us out of the room.",
+      "reason": "chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.chase",
+        "L08-U01.scene.chase",
+        "L08-U01.scene.horrible"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.universe.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。私の仕事は宇宙の画像の保管計画を立てることでした。",
+      "answer": "My job was to plan storage for images of the universe.",
+      "reason": "storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.universe",
+        "L08-U01.scene.universe",
+        "L08-U01.scene.storage"
+      ]
+    },
+    {
+      "id": "L08-U01-processing",
+      "stage": "processing",
+      "prompt": "An applicant writes, “I have worked for a mapping company since 2015. As a survey assistant I visited sites with the field team. In 2019 I took charge of a project to replace our paper maps. The project ended in 2021, and I stayed in charge until then. Since then I have trained staff to use the digital maps. Our director approved all purchases, including the tablets I recommended.”\n\nA recruiter adds a note: “Responsible for field operations and purchasing since 2015.” 応募者自身の発言で裏付けられる情報だけで、採用担当のメモを二、三文の英語に直します。",
+      "answer": "The applicant has worked for the company since 2015 and led a map project from 2019 to 2021. The applicant has trained staff since the project ended. The director approved purchases.",
+      "reason": "現地に同行したことを現場全体の指揮とは言えません。購入の推薦と承認、会社での勤務開始とプロジェクトの開始を分けます。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01-audio-task-1",
+      "stage": "listening",
+      "prompt": "在籍の起点、主導した仕事とその年、現在の担当を報告してください。",
+      "answer": "港には二〇一四年から在籍し、二〇一八年に安全性の見直しを率いました。今は予約システムの保守です。",
+      "reason": "二人目の Since だけの答えは、最初の質問の worked at the port を受けます。次の質問は直前の見直しの仕事についてです。　音声を確認　How long have you worked at the port? // Since twenty fourteen. I led a safety review in twenty eighteen. // Is that still your job? // No. I maintain the booking system now.　一人目「港で働き始めてどのくらいですか」。二人目「二〇一四年からです。二〇一八年に安全性の見直しを主導しました」。一人目「今もその仕事ですか」。二人目「いいえ。現在は予約システムを保守しています」。",
+      "objectiveRefs": [
+        "L08-U01-goal-listening"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ],
+      "sentenceRef": "L08-U01.listening.2"
+    },
+    {
+      "id": "L08-U01-writing",
+      "stage": "writing",
+      "prompt": "架空の職務記録です。二〇一六年に印刷会社に入り、二〇二〇年から二〇二二年まで検査班を率い、今は検査機器を整備しています。社歴を聞かれたときの回答と、どの期間に誰を率いたかを聞かれたときの回答を別々に書きます。",
+      "answer": "I've worked for the printing company since 2016. I now maintain the inspection equipment. ／ I led the inspection team from 2020 to 2022.",
+      "reason": "社歴への答えは今までの継続、指揮した期間への答えは終わった役割に焦点を当てます。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career"
+      ]
+    },
+    {
+      "id": "L08-U01-speaking",
+      "stage": "speaking",
+      "prompt": "二〇二〇年から地図アプリに関わり、二回の更新で利用者調査を主導しました。最終的な公開日は製品責任者が決めます。年と調査の経験を述べ、「公開日も決めたのですか」と尋ねられたら、誰のどの判断かを答えます。",
+      "answer": "I've worked on the map app since twenty twenty. I've led user research for two updates. No, the product manager decides when to release each update.",
+      "reason": "開始年の二つの twenty を保ちます。二回の更新に関わった職務と公開の決定権の所在を分けます。",
+      "objectiveRefs": [
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。二〇一六年から出版の仕事をしています。二〇二〇年にはデザイン班を率いました。今は新人編集者の研修を担当しています。",
+      "answer": "I've worked in publishing since twenty sixteen. I led a design team in twenty twenty. I now train new editors.",
+      "reason": "西暦を二つの数に分ける読み方を練習します。二〇一八年なら twenty と eighteen です。語頭の twenty で年を予想しても、後半の数を聞いてから年表に書きます。",
+      "objectiveRefs": [
+        "L08-U01-goal-listening",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ],
+      "sentenceRef": "L08-U01.worked"
+    },
+    {
+      "id": "L08-U01-audio-task-2",
+      "stage": "revisit",
+      "prompt": "一人目が今も続ける役割と、部長の判断を分けてください。",
+      "answer": "二〇二二年から夜勤班を率い、勤務表を決めています。採用は部長の担当です。",
+      "reason": "最初の年は班を率い始めた年です。率いるという語だけから、人事の権限まで広げられません。　音声を確認　I've led the night team since twenty twenty-two. // Did you hire the team? // No. I set the schedule, but the director hires new staff.　一人目「二〇二二年から夜勤班を率いています」。二人目「その班の採用もしましたか」。一人目「いいえ。私が勤務表を決めていますが、新しい人を採用するのは部長です」。",
+      "objectiveRefs": [
+        "L08-U01-goal-listening",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ],
+      "sentenceRef": "L08-U01.listening.3"
+    },
+    {
+      "id": "L08-U01.usage.reckon.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。港からの輸送も同じ料金で見積もりましたか。",
+      "answer": "Did you reckon transportation from the harbor at the same rate?",
+      "reason": "最初の用例と比べましょう。I reckoned the cost of transportation to the harbor at fifty dollars.　reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing"
+      ],
+      "targets": [
+        "L08-U01.usage.reckon",
+        "L08-U01.scene.reckon",
+        "L08-U01.scene.transportation",
+        "L08-U01.scene.harbor"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.silly.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。羊を題材にした喜劇のばかばかしい歌は誰が書きましたか。",
+      "answer": "Who wrote the silly song in the comedy about sheep?",
+      "reason": "最初の用例と比べましょう。We made a silly comedy about a sheep.　a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing"
+      ],
+      "targets": [
+        "L08-U01.usage.silly",
+        "L08-U01.scene.silly",
+        "L08-U01.scene.comedy",
+        "L08-U01.scene.sheep"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.chase.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。ひどい音で観客が逃げてしまったのですか。",
+      "answer": "Did the horrible noise chase the audience away?",
+      "reason": "最初の用例と比べましょう。A horrible smell chased us out of the room.　chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing"
+      ],
+      "targets": [
+        "L08-U01.usage.chase",
+        "L08-U01.scene.chase",
+        "L08-U01.scene.horrible"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.universe.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。宇宙を扱う映画にはどれほどの保存容量が必要でしたか。",
+      "answer": "How much storage did the film about the universe require?",
+      "reason": "最初の用例と比べましょう。My job was to plan storage for images of the universe.　storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "objectiveRefs": [
+        "L08-U01-goal-writing"
+      ],
+      "targets": [
+        "L08-U01.usage.universe",
+        "L08-U01.scene.universe",
+        "L08-U01.scene.storage"
+      ]
+    },
+    {
+      "id": "L08-U01-audio-task-3",
+      "stage": "transfer",
+      "prompt": "英語で面接記録を書きます。「二人目は今は委員会にいないのですね」と聞かれたら、言えることと分からない点を答えます。",
+      "answer": "The applicant led the panel in 2018 and has written captions since then. The panel still selects the photos. We don't know whether the applicant is still a member.",
+      "reason": "二〇一六年の二年後は二〇一八年です。選考を主導した年と今の執筆作業は明示されました。現在の委員名簿は示されていません。　音声を確認　You've worked on this exhibition since twenty sixteen. Have you always chosen the photographs? // No. Two years later, I led the selection panel. Since then I've written the captions. The panel still chooses the photographs.　一人目「二〇一六年からこの展示に関わっていますね。ずっと写真も選んでいるのですか」。二人目「いいえ。その二年後に選考委員会を率いました。その後は写真の説明文を書いています。写真を選ぶのは今も委員会です」。",
+      "objectiveRefs": [
+        "L08-U01-goal-listening",
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ],
+      "sentenceRef": "L08-U01.listening.4"
+    },
+    {
+      "id": "L08-U01-transfer",
+      "stage": "transfer",
+      "prompt": "取材用メモです。Joined the theatre in 2017. Led the costume team for one show in 2023. Still repairs costumes. The director sets the budget. 本人として英文の自己紹介に直します。聞き手が予算を管理できる人を探していると分かったら、メモから答えられる範囲で発言を補い、何を任せたいか尋ねます。",
+      "answer": "I've worked at the theatre since 2017 and still repair costumes. I led the costume team for one show in 2023. The director sets the budget. Would you like me to track expenses or decide how much to spend?",
+      "reason": "一公演に限った指揮を述べ、予算を決める人を明示します。使った額の記録と支出枠の決定を分け、求められる権限を質問します。",
+      "objectiveRefs": [
+        "L08-U01-goal-reading",
+        "L08-U01-goal-writing",
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.focus.lead",
+        "L08-U01.career",
+        "L08-U01.sound.career"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.reckon.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。港までの輸送費を三十ドルと見積もりました。何を含めたか説明しましょう。",
+      "answer": "We reckoned the cost of transportation to the harbor at thirty dollars. Explain what that included.",
+      "reason": "最初の用例と比べましょう。I reckoned the cost of transportation to the harbor at fifty dollars.　reckon A at B は A を B と見積もることです。仕事の説明では、自分が見積もった費用と実際に支払った費用を分けます。",
+      "objectiveRefs": [
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.reckon",
+        "L08-U01.scene.reckon",
+        "L08-U01.scene.transportation",
+        "L08-U01.scene.harbor"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.silly.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。おかしな羊の喜劇での役割と、場面がうまくいった理由を述べてください。",
+      "answer": "Describe your role in the comedy about a silly sheep. What made the scene work?",
+      "reason": "最初の用例と比べましょう。We made a silly comedy about a sheep.　a silly comedy では作品を、a silly sheep では登場する動物を評します。sheep は複数でも同じ形です。",
+      "objectiveRefs": [
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.silly",
+        "L08-U01.scene.silly",
+        "L08-U01.scene.comedy",
+        "L08-U01.scene.sheep"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.chase.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。俳優がひどい天気の中を犬を追いかけました。その場面をどう撮影しましたか。",
+      "answer": "The actor chased a dog through horrible weather. How did you film the scene?",
+      "reason": "最初の用例と比べましょう。A horrible smell chased us out of the room.　chase A out of B で A を追い立てて B から出す意味です。臭いを主語にすると、その場を離れたくなる強さを表せます。",
+      "objectiveRefs": [
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.chase",
+        "L08-U01.scene.chase",
+        "L08-U01.scene.horrible"
+      ]
+    },
+    {
+      "id": "L08-U01.usage.universe.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。初期宇宙を研究する事業で保管を担当しました。何をどんな理由で残しましたか。",
+      "answer": "You managed storage for a project on the early universe. What did you keep and why?",
+      "reason": "最初の用例と比べましょう。My job was to plan storage for images of the universe.　storage はデータを保存することにも必要な容量にも使います。for の後ろで何を保存するためかを示します。",
+      "objectiveRefs": [
+        "L08-U01-goal-speaking"
+      ],
+      "targets": [
+        "L08-U01.usage.universe",
+        "L08-U01.scene.universe",
+        "L08-U01.scene.storage"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U01.column.1",
+      "title": "加わったからか、加わってからか",
+      "category": "接続詞の意味と談話",
+      "depth": "phenomenon",
+      "summaryQuestion": "Since I joined the team, sales have risen. は、話し手が売上増に貢献したという主張なのか。",
+      "requiredUnitRefs": [
+        "L08-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U01-goal-reading",
+        "L08-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "Since I joined the team, sales have risen. は、話し手が売上増に貢献したという主張なのか。",
+          "answerRefs": [
+            "L08-U01.column.1.p2",
+            "L08-U01.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U01.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U01.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U01.column.1.p1",
+          "type": "connection",
+          "body": "採用面接で Since I joined the team, sales have risen. と聞きました。一人の面接官は「私が加わってから売り上げが増えた」とメモし、もう一人は「私が加わったおかげで売り上げが増えた」と書きました。二枚目を読んだ人は、応募者自身に効果の裏付けを求めるかもしれません。二つの記録には、どれほどの違いがあるでしょうか。"
+        },
+        {
+          "id": "L08-U01.column.1.p2",
+          "type": "mechanism",
+          "body": "本編では since の後ろに開始年を置きました。ここでは I joined the team という一つの出来事が、年の代わりに目印になります。話し手が加わった時点から今までの区間を考え、その間に売り上げが伸びたと言えます。店の前に駅ができて来客が増えたのか、値上げがあったのかまでは、区間を定めることからは分かりません。"
+        },
+        {
+          "id": "L08-U01.column.1.p3",
+          "type": "evidence",
+          "body": "ケンブリッジの文法解説で since を調べると、時の始まりを示す用法と理由の節を導く用法が別々に出てきます。そこで二つの聞き返しを比べます。Since when?（いつからですか）には入社の日付が答えになります。Why?（どうしてですか）への答えなら、加入が売り上げにどう結び付くかを説明してほしくなります。冒頭の文は、時を尋ねられた直後の返事だと考えれば、後者まで答えたとする必要はありません。"
+        },
+        {
+          "id": "L08-U01.column.1.p4",
+          "type": "alternative",
+          "body": "それでも、採用の面接でわざわざ売り上げの話をしたのだから自分の功績だと言いたいのだ、という読みは残ります。ここで、応募者が But I can't take credit for that. The station opened next door.（でもそれは私の功績とは言えません。すぐ隣に駅ができたんです）と続けたらどうでしょう。自分の影響を主張した読みは見直す必要が出ますが、いつからという記録はそのまま残せます。"
+        },
+        {
+          "id": "L08-U01.column.1.p5",
+          "type": "limitations",
+          "body": "原文だけでは、売り上げが伸びたことを自分の手柄とする主張までは確定しません。理由に読む頻度を調べた実験でもありません。記録者は Sales have risen since the applicant joined. と時間の関係を残し、本人の判断や行動を別に尋ねられます。もし本人が理由を述べたいなら、I think my work helped because ... と根拠を添え、どの部分を自分の見立てとしているか示せます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U01.column.1.c1",
+          "statement": "since は過去の出来事を時間の起点とする節にも、理由を述べる節にも使える。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aSince",
+              "locator": "Since を用いた時の起点、過去の出来事を導く節、理由を導く従属接続詞の説明",
+              "relation": "時間を問う答えと、自分の貢献を否定する続きが両立するかで、面接場面からの推測を検査した。"
+            }
+          ],
+          "limitations": "自作例の読みの割合や、話し手が因果を意図したかを決定する資料ではない。",
+          "blockRef": "L08-U01.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aSince"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U01.column.2",
+      "title": "二人で一件か、一人一件か",
+      "category": "複数形の意味・面接の記録",
+      "depth": "phenomenon",
+      "summaryQuestion": "We designed a test. を I designed a test. に直しても、伝えた実績は同じになるか。",
+      "requiredUnitRefs": [
+        "L08-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U01-goal-reading",
+        "L08-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "We designed a test. を I designed a test. に直しても、伝えた実績は同じになるか。",
+          "answerRefs": [
+            "L08-U01.column.2.p2",
+            "L08-U01.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U01.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U01.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U01.column.2.p1",
+          "type": "connection",
+          "body": "二人の技術者が同じ面接を受け、どちらも We designed a test.（私たちは試験を一つ設計しました）と言いました。試験の仕様書は合計何件あると予想しますか。ここでの we はその二人だけを指し、一つの試験につき一件の仕様書があるものとします。次に、もし二人とも I designed a test. と答えたとしたら、何が変わるでしょうか。"
+        },
+        {
+          "id": "L08-U01.column.2.p2",
+          "type": "mechanism",
+          "body": "二人で一つの試験を作るなら、一人が温度の条件を決め、もう一人が記録の方法を決めることができます。二人を合わせた組について述べる読みを集合的な読みと呼びます。反対に、各人がそれぞれ試験を一つずつ担当したという分配的な読みも考えられます。We each designed a test. と each を加えると、今度は各人に設計した試験を尋ねやすくなります。"
+        },
+        {
+          "id": "L08-U01.column.2.p3",
+          "type": "evidence",
+          "body": "スタンフォード哲学百科事典の「曖昧さ」の項目には、複数の人についての一つの文が、共同で行った場合にも、一人ずつ行った場合にも当てはまる例が出てきます。一方、英国の内務省の採用案内は、応募者自身の役割と寄与が分かるよう、自分を主語にして話すことを勧めています。面接の助言を生かすには、代名詞の置き換えで何を主張することになるかの見直しが要ります。"
+        },
+        {
+          "id": "L08-U01.column.2.p4",
+          "type": "alternative",
+          "body": "共同設計の場合に、二人がそれぞれ「私が試験を設計した」と言ったら、二件の仕様書を期待する人もいるでしょう。でも一人称に直しても、二人が同じ試験を話題にしている可能性は消えません。また、共同設計だから各人が必ず全ての条件を決めたとする推論には、分担の例が反例になります。本人がどんな判断に関わったかを知るには、代名詞を数えるだけでは不十分です。"
+        },
+        {
+          "id": "L08-U01.column.2.p5",
+          "type": "limitations",
+          "body": "面接で We designed a test together. I set the temperature limits.（二人で試験を設計しました。温度の上限と下限は私が決めました）と二つに分ければ、共同の成果と自分の役割を残せます。最初の報告の数だけで仕様書の数は決まりません。この説明で採用されやすくなると測ったわけでもありません。次の問いを、何件担当したかと、どこを自分で決めたかに分けてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U01.column.2.c1",
+          "statement": "複数の人に関する述語には、全員をまとめた組について真になる読みと、一人ずつについて真になる読みを持つものがある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aPlural",
+              "locator": "例27〜28の集合的・分配的な読み、§4.1の例52〜54",
+              "relation": "設計を分担する場合と一人ずつ設計する場合に、同じ英語の報告から何が分かるかを検討した。"
+            }
+          ],
+          "limitations": "全ての述語がどちらの読みも持つわけではなく、どの試験を指すかも状況による。",
+          "blockRef": "L08-U01.column.2.p3"
+        },
+        {
+          "id": "L08-U01.column.2.c2",
+          "statement": "英国の内務省の採用案内は、仕事に対する自分の役割と影響を明確にするため一人称単数を用いるよう勧めている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aRole",
+              "locator": "Hints and Tips for Applying、応募者の寄与の示し方",
+              "relation": "一人称に替えるだけで足りるかを考え、共同と分担を二文で区別する案にした。"
+            }
+          ],
+          "limitations": "特定の応募案内であり、他の職場での選考基準や採用の確率を示さない。",
+          "blockRef": "L08-U01.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aPlural",
+        "aRole"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

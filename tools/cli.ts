@@ -329,7 +329,7 @@ for (const [path, hash] of Object.entries(pins))
 for (const [start, end, hash] of [
   [0, 36, "eac2eac2356c0f1108b66360d8b61bb952a20f45142ec564f9094237162e6181"],
   [60, 84, "ec19e96a67a1beab7e69c2c12fdc8f1fbbfebd42ffd5450612dfa0a573a9562f"],
-  [84, 108, "5f17d53a1fe08db065f62b293c96bbdeb33062fef57926b9942df69dcbe57760"],
+  [84, 108, "cb54e6e2c76b17fd5d826736cb68b3254a0cc8b6cd60b98c9b70ca2ec0301dfb"],
   [108, 120, "8c1ef258ae0a0e2939022ce0c10330f7eac4bcf3ea8399d704b9e8780fe1398c"],
   [36, 60, "e4375a5e687ea8f17579e1ca895335aed34125aa660e7eb54af22373913d51e4"],
 ] as const) {

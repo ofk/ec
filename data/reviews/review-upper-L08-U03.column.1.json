@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L08-U03.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U03.column.1",
+  "contentHash": "d035ef76a1c5cd96f772ab12950b774bc64efd09987f1506e143b7756904b351",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucAlt",
+      "locator": "Meertens・Egger・Romero §1 の対照と §3.1 の下降調の例",
+      "check": "選択肢ごとの卓立と最後の下降を伴う例、諾否を問う形でも下降し得る例を原典と照合。語尾だけで決定しない説明は妥当。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "会話を他人に聞かれない場所という要望を防音とすると、実装手段まで指定されたように読める。",
+      "resolution": "要望の解答が、ヘッドセットと会話をほかの人に聞かれない場所に変わった。",
+      "blocking": false
+    },
+    {
+      "problem": "In that case に空間の語注があり、補助例の We の注に不要な句点が付いていた。",
+      "resolution": "前者に「その場合」が加わり、後者も「私たちは」となった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "筆記具の有無とどの紙を配るかで、同じ返答が十分かを比べさせる。諾否の問いでも下降する原典の例と、両方を持つ人がいる状況を独立に取り上げた。"
+}

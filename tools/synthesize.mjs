@@ -1,33 +1,47 @@
-import { createRequire } from "node:module";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { sha } from "./validate.ts";
+import { mkdirSync, readdirSync, readFileSync } from "node:fs";
+import { renderBatch } from "./audio-batch.ts";
 import { readJson } from "./json.ts";
 import { lesson } from "../schemas/model.ts";
 import { spiral } from "../schemas/spiral.ts";
-const require = createRequire(import.meta.url);
-const synth = require("mespeak");
-synth.loadConfig(require("mespeak/src/mespeak_config.json"));
-synth.loadVoice(require("mespeak/voices/en/en-us.json"));
-const input = readJson(readFileSync(process.argv[2], "utf8"));
-const recap = spiral.safeParse(input);
-function original() {
+import { finalExam } from "../schemas/final.ts";
+
+const target = process.argv[2];
+const audit = target === "--audit";
+if (!target) throw Error("教材ファイルまたは --audit を指定");
+function recordings(path) {
+  const input = readJson(readFileSync(path, "utf8"));
+  if (input?.levelRef) {
+    const exam = finalExam.parse(input);
+    return { level: exam.levelRef, exam: true, rows: [exam.listening] };
+  }
+  if (input?.entries) {
+    const block = spiral.parse(input);
+    return { level: block.id.slice(0, 3), exam: false, rows: block.entries };
+  }
   const unit = lesson.parse(input);
-  return [...unit.words, ...unit.sentences];
+  return { level: unit.id.slice(0, 3), exam: false, rows: [...unit.words, ...unit.sentences] };
 }
-const rows = recap.success ? recap.data.entries : original();
-mkdirSync("generated/audio", { recursive: true });
-for (const row of rows) {
-  if (
-    row.audio.method !== "TTS" ||
-    row.audio.voice !== "meSpeak 2.0.2 en-us" ||
-    row.audio.rightsRef !== "formant"
-  )
-    throw Error("unsupported voice");
-  const bytes = Buffer.from(
-    synth.speak("en" in row ? row.en : row.lemma, { rawdata: "buffer", speed: 140 }),
-  );
-  if (recap.success && sha(bytes) !== row.audio.sha256)
-    throw Error("recap audio does not match " + row.audio.id);
-  console.log(row.audio.id, sha(bytes));
-  writeFileSync("generated/audio/" + row.audio.id + ".wav", bytes);
+const directories = ["data/lessons", "data/spiral", "data/curriculum/finals"];
+const files = audit
+  ? directories.flatMap((dir) =>
+      readdirSync(dir)
+        .filter((n) => n.endsWith(".json"))
+        .map((n) => dir + "/" + n),
+    )
+  : [target];
+if (!audit) mkdirSync("generated/audio", { recursive: true });
+const seen = new Set();
+const rowsToRender = [];
+for (const file of files) {
+  const { level, exam, rows } = recordings(file);
+  for (const row of rows) {
+    const { audio } = row;
+    if (seen.has(audio.id)) throw Error("重複 " + audio.id);
+    seen.add(audio.id);
+    const text = row.en ?? row.lemma ?? row.passage;
+    rowsToRender.push({ audio, text, level, exam });
+  }
 }
+renderBatch(rowsToRender, audit);
+if (!seen.size) throw Error("対象音声なし");
+console.log(audit ? "Verified" : "Rendered", seen.size);

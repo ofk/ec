@@ -1,0 +1,1751 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucAssume",
+    "ucAssuming",
+    "ucAlt",
+    "ucNeed",
+    "dailyChoice",
+    "ngsl"
+  ],
+  "introduction": "参加者を迎える設備を借ります。「誰でも使える」という要望を、打ち合わせにいなかった人が費用の見積もりに使いました。見積もった人が置いた前提を一つ取り出し、相手が望んだことと本当に同じかを確かめます。",
+  "summary": "見積もりが決定事項にすり替わっていませんか。前提と、相手の返答によって変わる費用や作業の範囲を対応させます。どちらの案か決められないと言われたときは、選択肢そのものを変えられるか検討します。",
+  "words": [
+    {
+      "id": "L08-U03.focus.assume",
+      "lemma": "assume",
+      "pos": "動詞",
+      "forms": [
+        "assume",
+        "assumes",
+        "assumed",
+        "assuming"
+      ],
+      "ipa": "/əˈsum/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U03-term-assume",
+        "rightsRef": "formant",
+        "sha256": "29d4189e55ca2c7eeb1d1a227e4664ee05cec5c3ca1c9e7782f3becb93970125",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜だと仮定する",
+      "register": "assume that に続けて、検討のためにいったん正しいとおく内容を示します。報告の中でも、個人の思い込みを説明する場合にも使えます。確認した事実とは区別します。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 870。語義別の順位ではありません。",
+      "pattern": "I assumed that guests could use the lift. Do you need access to the top floor or just the ground floor? // Both. Can we test the lift before we book?　一人目は「来客はエレベーターを使えると考えていました。最上階への出入りが必要ですか、それとも一階だけですか」。二人目は「両方です。予約前にエレベーターを試せますか」。",
+      "exampleRef": "L08-U03.worked"
+    },
+    {
+      "id": "L08-U03.scene.flexible",
+      "lemma": "flexible",
+      "pos": "形容詞",
+      "forms": [
+        "flexible"
+      ],
+      "ipa": "/ˈflɛksəbəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U03-term-flexible",
+        "rightsRef": "formant",
+        "sha256": "e6ee2cc42ea50a0855282f909c8b1649f5ef53f89e237f60b1066e7b106f2147",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "柔軟な",
+      "register": "precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "selection": "NGSL 1.2 見出し順位 2720。語義別の順位ではありません。",
+      "pattern": "Can you turn this abstract goal into a precise target with a flexible deadline?　この抽象的な目標を期限に幅を持たせた明確な達成目標にできますか。",
+      "exampleRef": "L08-U03.usage.flexible.example"
+    },
+    {
+      "id": "L08-U03.scene.precise",
+      "lemma": "precise",
+      "pos": "形容詞",
+      "forms": [
+        "precise"
+      ],
+      "ipa": "/prɪˈsaɪs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U03-term-precise",
+        "rightsRef": "formant",
+        "sha256": "f31aa01f02033975692d7f1e75a5abfd14ba158fbcbc856da2ceabfcd1f5a0fe",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "正確な",
+      "register": "precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "selection": "NGSL 1.2 見出し順位 2723。語義別の順位ではありません。",
+      "pattern": "Can you turn this abstract goal into a precise target with a flexible deadline?　この抽象的な目標を期限に幅を持たせた明確な達成目標にできますか。",
+      "exampleRef": "L08-U03.usage.flexible.example"
+    },
+    {
+      "id": "L08-U03.scene.abstract",
+      "lemma": "abstract",
+      "pos": "形容詞",
+      "forms": [
+        "abstract"
+      ],
+      "ipa": "/ˈæbstrækt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U03-term-abstract",
+        "rightsRef": "formant",
+        "sha256": "08903aca2ffd9af640938cfb61675f944c21879c3d2012b2c00c01971c6d8a30",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "抽象的な",
+      "register": "precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "selection": "NGSL 1.2 見出し順位 2721。語義別の順位ではありません。",
+      "pattern": "Can you turn this abstract goal into a precise target with a flexible deadline?　この抽象的な目標を期限に幅を持たせた明確な達成目標にできますか。",
+      "exampleRef": "L08-U03.usage.flexible.example"
+    },
+    {
+      "id": "L08-U03.scene.distant",
+      "lemma": "distant",
+      "pos": "形容詞",
+      "forms": [
+        "distant"
+      ],
+      "ipa": "/ˈdɪstənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U03-term-distant",
+        "rightsRef": "formant",
+        "sha256": "0b9fad94b783590262f8bbf3f069b879d2f0055d73a8c240bf7e361bd229c679",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "遠くの",
+      "register": "a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2724。語義別の順位ではありません。",
+      "pattern": "Which distant light did the stranger point to?　見知らぬ人が指さしたのは遠くのどの明かりでしたか。",
+      "exampleRef": "L08-U03.usage.distant.example"
+    },
+    {
+      "id": "L08-U03.scene.stranger",
+      "lemma": "stranger",
+      "pos": "名詞",
+      "forms": [
+        "stranger",
+        "strangers"
+      ],
+      "ipa": "/ˈstreɪndʒɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U03-term-stranger",
+        "rightsRef": "formant",
+        "sha256": "8dcd24559f50a68f88704aa5d154629531c6950c0d3de4e594e83f79eaa75ff4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "見知らぬ人",
+      "register": "a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2725。語義別の順位ではありません。",
+      "pattern": "Which distant light did the stranger point to?　見知らぬ人が指さしたのは遠くのどの明かりでしたか。",
+      "exampleRef": "L08-U03.usage.distant.example"
+    },
+    {
+      "id": "L08-U03.scene.shade",
+      "lemma": "shade",
+      "pos": "名詞",
+      "forms": [
+        "shade"
+      ],
+      "ipa": "/ʃeɪd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U03-term-shade",
+        "rightsRef": "formant",
+        "sha256": "949d8463161be38676b37c2e983031dc2a8505d69dfd117dee102bf4d8858d80",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "日陰",
+      "register": "be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "selection": "NGSL 1.2 見出し順位 2726。語義別の順位ではありません。",
+      "pattern": "Could we situate the grain store in the shade of those trees?　あの木立の日陰に穀物倉庫を置けますか。",
+      "exampleRef": "L08-U03.usage.shade.example"
+    },
+    {
+      "id": "L08-U03.scene.grain",
+      "lemma": "grain",
+      "pos": "名詞",
+      "forms": [
+        "grain"
+      ],
+      "ipa": "/ɡreɪn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U03-term-grain",
+        "rightsRef": "formant",
+        "sha256": "83dc078cb764afa27676d8fcaffa3326043c09f206cedc059d47a529ff4ab3de",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "穀物",
+      "register": "be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "selection": "NGSL 1.2 見出し順位 2727。語義別の順位ではありません。",
+      "pattern": "Could we situate the grain store in the shade of those trees?　あの木立の日陰に穀物倉庫を置けますか。",
+      "exampleRef": "L08-U03.usage.shade.example"
+    },
+    {
+      "id": "L08-U03.scene.situate",
+      "lemma": "situate",
+      "pos": "動詞",
+      "forms": [
+        "situate",
+        "situated"
+      ],
+      "ipa": "/ˈsɪtʃueɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U03-term-situate",
+        "rightsRef": "formant",
+        "sha256": "e47827bc6d1e8ccbd6ad594dfd831eb35e6ae3b2c5e34f534ae1078ea663fbe3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "配置する",
+      "register": "be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "selection": "NGSL 1.2 見出し順位 2728。語義別の順位ではありません。",
+      "pattern": "Could we situate the grain store in the shade of those trees?　あの木立の日陰に穀物倉庫を置けますか。",
+      "exampleRef": "L08-U03.usage.shade.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U03.constraint",
+      "form": "We assume that ＋ 前提。／ Assuming that ＋ 前提, we can ＋ 動詞の原形 …",
+      "meaning": "文頭の Assuming that は「もし〜と仮定すれば」と条件を置きます。後半はその条件で可能と考えることです。that を省く場合があります。話し手がこの条件を検討しているだけでも使えます。",
+      "conditions": "予定を決める前に、前提に別の解釈がないかを試します。Do you need A or B? と選択を求め、どちらで何が変わるかを伝えます。返答が選択肢に収まらなければ、前提を修正して再確認します。",
+      "contrast": "Assuming we have a printer, we can make copies here.（印刷機があるなら、ここで複製できます）では印刷機の有無は未確定のままです。We have a printer. は印刷機があるという報告です。",
+      "exampleRef": "L08-U03.worked"
+    },
+    {
+      "id": "L08-U03.usage.flexible",
+      "lexicalRefs": [
+        "L08-U03.scene.flexible",
+        "L08-U03.scene.precise",
+        "L08-U03.scene.abstract"
+      ],
+      "form": "The goal is abstract. We need precise limits and a flexible schedule.",
+      "meaning": "目標は抽象的です。正確な上限と柔軟な日程が必要です。",
+      "conditions": "precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "contrast": "Can you turn this abstract goal into a precise target with a flexible deadline?　この抽象的な目標を期限に幅を持たせた明確な達成目標にできますか。",
+      "exampleRef": "L08-U03.usage.flexible.example"
+    },
+    {
+      "id": "L08-U03.usage.distant",
+      "lexicalRefs": [
+        "L08-U03.scene.distant",
+        "L08-U03.scene.stranger"
+      ],
+      "form": "A stranger pointed to a distant building.",
+      "meaning": "見知らぬ人が遠くの建物を指さしました。",
+      "conditions": "a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "contrast": "Which distant light did the stranger point to?　見知らぬ人が指さしたのは遠くのどの明かりでしたか。",
+      "exampleRef": "L08-U03.usage.distant.example"
+    },
+    {
+      "id": "L08-U03.usage.shade",
+      "lexicalRefs": [
+        "L08-U03.scene.shade",
+        "L08-U03.scene.grain",
+        "L08-U03.scene.situate"
+      ],
+      "form": "The grain store is situated in the shade of a hill.",
+      "meaning": "穀物倉庫は丘の日陰にあります。",
+      "conditions": "be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "contrast": "Could we situate the grain store in the shade of those trees?　あの木立の日陰に穀物倉庫を置けますか。",
+      "exampleRef": "L08-U03.usage.shade.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U03.sound.clarify",
+      "rule": "二つを選ぶ候補として示すなら、最初の候補の強い音節から声を上げて、まだ続くと示してみます。次の候補も目立たせ、終わりで下げます。or の前だけを平らに急いで読まず、最初の候補を聞き取れる長さに保ちます。",
+      "contrast": "高さの動きだけで答え方は決まりません。選択を求めているのか、どれかに当てはまる人がいるかを聞いているのか、相手が次に使う情報まで考えます。",
+      "exampleRef": "L08-U03.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U03.worked",
+      "en": "I assumed that guests could use the lift. Do you need access to the top floor or just the ground floor? // Both. Can we test the lift before we book?",
+      "ja": "一人目は「来客はエレベーターを使えると考えていました。最上階への出入りが必要ですか、それとも一階だけですか」。二人目は「両方です。予約前にエレベーターを試せますか」。",
+      "analysis": "top と ground を対にし、最初の floor で声を上げてみます。返答は両階を使いたいということです。エレベーターの使用可否は別途確認します。",
+      "audio": {
+        "id": "L08-U03-line-0",
+        "rightsRef": "formant",
+        "sha256": "cd5899bbb7c14bf2d820ca58bf130859797f1d93b859a5bfb71c6288cbcf54e2",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.constraint"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "assumed",
+          "senseRef": "L08-U03.focus.assume"
+        },
+        {
+          "surface": "that",
+          "gloss": "前提の内容やそのことを示す"
+        },
+        {
+          "surface": "guests",
+          "gloss": "来客たち"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できる、〜できますか"
+        },
+        {
+          "surface": "use",
+          "gloss": "利用する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "lift",
+          "gloss": "エレベーター"
+        },
+        {
+          "surface": "Do",
+          "gloss": "質問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "access",
+          "gloss": "出入りすること"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜への、または動作を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "top",
+          "gloss": "最上の"
+        },
+        {
+          "surface": "floor",
+          "gloss": "階"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "ground",
+          "gloss": "地面と同じ高さの"
+        },
+        {
+          "surface": "floor",
+          "gloss": "階"
+        },
+        {
+          "surface": "Both",
+          "gloss": "両方、二つとも"
+        },
+        {
+          "surface": "Can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "lift",
+          "gloss": "エレベーター"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "book",
+          "gloss": "予約する"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.listening.1",
+      "en": "Do you need a desk or a table? // A table, please. I need to spread out several plans.",
+      "ja": "一人目は「事務机とテーブルのどちらが必要ですか」。二人目は「テーブルをお願いします。何枚も図面を広げたいのです」。",
+      "analysis": "desk で上げ、table の終わりで下げる読みを試せます。必要な広さは枚数や図面の大きさによります。",
+      "audio": {
+        "id": "L08-U03-line-1",
+        "rightsRef": "formant",
+        "sha256": "83ff6e9a19375abe47b7eaa3c7f5b5431ebfd9200b861a7f0a1a097c7afc4104",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.constraint"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "質問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "desk",
+          "gloss": "事務机または受付"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "table",
+          "gloss": "テーブル"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜への、または動作を導く"
+        },
+        {
+          "surface": "spread",
+          "gloss": "out と合わせて広げる"
+        },
+        {
+          "surface": "out",
+          "gloss": "spread out で広げる"
+        },
+        {
+          "surface": "several",
+          "gloss": "いくつかの"
+        },
+        {
+          "surface": "plans",
+          "gloss": "図面"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.listening.2",
+      "en": "Our price assumes that we can leave the boxes overnight. Should we leave them in the hall or in the office? // Neither. Take them away each evening. // In that case, I'll check the cost of transport.",
+      "ja": "一人目は「箱を一晩置いておける前提の金額です。置き場所はホールと事務室のどちらですか」。二人目は「どちらでもありません。毎晩持ち帰ってください」。一人目は「それなら運搬費を調べます」。",
+      "analysis": "hall と office の選択肢は両方とも夜間の保管が可能という前提を含みます。Neither はそのどちらも選びません。",
+      "audio": {
+        "id": "L08-U03-line-2",
+        "rightsRef": "formant",
+        "sha256": "11a1fd5023779f8a912cf795b3c49e6418a011d330d11d0c6d12997cafda3e44",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.constraint"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "price",
+          "gloss": "料金"
+        },
+        {
+          "surface": "assumes",
+          "gloss": "前提とする"
+        },
+        {
+          "surface": "that",
+          "gloss": "前提の内容やそのことを示す"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "leave",
+          "gloss": "置いておく"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "boxes",
+          "gloss": "箱"
+        },
+        {
+          "surface": "overnight",
+          "gloss": "一晩"
+        },
+        {
+          "surface": "Should",
+          "gloss": "〜するのがよいか"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "leave",
+          "gloss": "置いておく"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に、in that case でその場合"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に、in that case でその場合"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "office",
+          "gloss": "事務室"
+        },
+        {
+          "surface": "Neither",
+          "gloss": "どちらも違う"
+        },
+        {
+          "surface": "Take",
+          "gloss": "away と合わせて持ち帰る"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "away",
+          "gloss": "take away で持ち去る"
+        },
+        {
+          "surface": "each",
+          "gloss": "毎〜"
+        },
+        {
+          "surface": "evening",
+          "gloss": "晩"
+        },
+        {
+          "surface": "In",
+          "gloss": "〜の中に、in that case でその場合"
+        },
+        {
+          "surface": "that",
+          "gloss": "前提の内容やそのことを示す"
+        },
+        {
+          "surface": "case",
+          "gloss": "場合"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形"
+        },
+        {
+          "surface": "check",
+          "gloss": "調べる"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "transport",
+          "gloss": "運搬"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.listening.3",
+      "en": "Assuming the lights come on automatically, one person can open the gallery. // Is that true at both entrances? // I only checked the front. Should I test the side entrance today or tomorrow? // Today, before we set the schedule.",
+      "ja": "一人目は「照明が自動でつくなら、一人で展示室を開けられます」。二人目は「両方の入り口でそうなのですか」。一人目は「正面しか確かめていません。横の入り口を試すのは今日ですか、明日ですか」。二人目は「今日、予定を決める前に」。",
+      "analysis": "today と tomorrow は確認の日です。一人で開けられるかの答えは出ていません。",
+      "audio": {
+        "id": "L08-U03-line-3",
+        "rightsRef": "formant",
+        "sha256": "aa9a2787e5d0fe390e3462718cebe0c730149fd446df1a18c291614264b33223",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.constraint"
+      ],
+      "tokens": [
+        {
+          "surface": "Assuming",
+          "gloss": "〜と仮定すれば"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "lights",
+          "gloss": "照明"
+        },
+        {
+          "surface": "come",
+          "gloss": "on と合わせて点灯する"
+        },
+        {
+          "surface": "on",
+          "gloss": "come on でつく"
+        },
+        {
+          "surface": "automatically",
+          "gloss": "自動的に"
+        },
+        {
+          "surface": "one",
+          "gloss": "一人の"
+        },
+        {
+          "surface": "person",
+          "gloss": "人"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "open",
+          "gloss": "開ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "gallery",
+          "gloss": "展示室"
+        },
+        {
+          "surface": "Is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "that",
+          "gloss": "前提の内容やそのことを示す"
+        },
+        {
+          "surface": "true",
+          "gloss": "本当の"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方、二つとも"
+        },
+        {
+          "surface": "entrances",
+          "gloss": "入り口"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確かめた"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "front",
+          "gloss": "正面、受付の"
+        },
+        {
+          "surface": "Should",
+          "gloss": "〜するのがよいか"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "side",
+          "gloss": "横の"
+        },
+        {
+          "surface": "entrance",
+          "gloss": "入り口"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "tomorrow",
+          "gloss": "明日"
+        },
+        {
+          "surface": "Today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "set",
+          "gloss": "決める"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "schedule",
+          "gloss": "予定"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.listening.4",
+      "en": "I assumed the price included copies for everyone. // Which would you prefer, printed copies or a link to the file? // A link for most people. Could we get five printed copies for the front desk? // I'll ask whether the extra copies are included.",
+      "ja": "一人目は「全員分の複製が料金に含まれると思っていました」。二人目は「紙の配布とファイルへのリンクのどちらがよいですか」。一人目は「大半にはリンクで。受付用に印刷したものを五部もらえますか」。二人目は「その追加分が含まれるか尋ねます」。",
+      "analysis": "配布方法の希望が分かっても、その費用を含むかの確認は残ります。五部を全員に一部ずつ渡すと聞き違えないようにします。",
+      "audio": {
+        "id": "L08-U03-line-4",
+        "rightsRef": "formant",
+        "sha256": "0563d550eb85ca45747d6899cfecf16d6681ae8f2b9218cb0d6021b4b3867087",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.constraint"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "assumed",
+          "gloss": "前提にした"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "price",
+          "gloss": "料金"
+        },
+        {
+          "surface": "included",
+          "gloss": "含んでいた"
+        },
+        {
+          "surface": "copies",
+          "gloss": "複製、印刷物"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜にとって"
+        },
+        {
+          "surface": "everyone",
+          "gloss": "全員"
+        },
+        {
+          "surface": "Which",
+          "gloss": "どちらを"
+        },
+        {
+          "surface": "would",
+          "gloss": "希望を丁寧に尋ねる"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "prefer",
+          "gloss": "より好む"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷した"
+        },
+        {
+          "surface": "copies",
+          "gloss": "複製、印刷物"
+        },
+        {
+          "surface": "or",
+          "gloss": "それとも"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "link",
+          "gloss": "リンク"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜への、または動作を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "link",
+          "gloss": "リンク"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜にとって"
+        },
+        {
+          "surface": "most",
+          "gloss": "大半の"
+        },
+        {
+          "surface": "people",
+          "gloss": "人たち"
+        },
+        {
+          "surface": "Could",
+          "gloss": "〜できる、〜できますか"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "get",
+          "gloss": "もらう"
+        },
+        {
+          "surface": "five",
+          "gloss": "五部の"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷した"
+        },
+        {
+          "surface": "copies",
+          "gloss": "複製、印刷物"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜にとって"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "front",
+          "gloss": "正面、受付の"
+        },
+        {
+          "surface": "desk",
+          "gloss": "事務机または受付"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "extra",
+          "gloss": "追加の"
+        },
+        {
+          "surface": "copies",
+          "gloss": "複製、印刷物"
+        },
+        {
+          "surface": "are",
+          "gloss": "受動態を作る"
+        },
+        {
+          "surface": "included",
+          "gloss": "含んでいた"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.usage.flexible.example",
+      "en": "The goal is abstract. We need precise limits and a flexible schedule.",
+      "ja": "目標は抽象的です。正確な上限と柔軟な日程が必要です。",
+      "analysis": "precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "audio": {
+        "id": "L08-U03-line-5",
+        "rightsRef": "formant",
+        "sha256": "acf9d317acba7390c6b56968a20d23781453c4053d6ffa828044c87d4d85c22a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.usage.flexible"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "goal",
+          "gloss": "目標"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "abstract",
+          "senseRef": "L08-U03.scene.abstract"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "precise",
+          "senseRef": "L08-U03.scene.precise"
+        },
+        {
+          "surface": "limits",
+          "gloss": "上限"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "flexible",
+          "senseRef": "L08-U03.scene.flexible"
+        },
+        {
+          "surface": "schedule",
+          "gloss": "日程"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.usage.distant.example",
+      "en": "A stranger pointed to a distant building.",
+      "ja": "見知らぬ人が遠くの建物を指さしました。",
+      "analysis": "a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "audio": {
+        "id": "L08-U03-line-6",
+        "rightsRef": "formant",
+        "sha256": "6b07f24c78615f10f8e25db422a97deab55bb3e4c969205e752c987a88d0afb3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.usage.distant"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "stranger",
+          "senseRef": "L08-U03.scene.stranger"
+        },
+        {
+          "surface": "pointed",
+          "gloss": "指さした"
+        },
+        {
+          "surface": "to",
+          "gloss": "指す先を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "distant",
+          "senseRef": "L08-U03.scene.distant"
+        },
+        {
+          "surface": "building",
+          "gloss": "建物"
+        }
+      ]
+    },
+    {
+      "id": "L08-U03.usage.shade.example",
+      "en": "The grain store is situated in the shade of a hill.",
+      "ja": "穀物倉庫は丘の日陰にあります。",
+      "analysis": "be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "audio": {
+        "id": "L08-U03-line-7",
+        "rightsRef": "formant",
+        "sha256": "92f59a443c1c0ba9d910309411c5d6dd6be164580bb86a1e5a0e3c34fb3b82d7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U03.usage.shade"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "grain",
+          "senseRef": "L08-U03.scene.grain"
+        },
+        {
+          "surface": "store",
+          "gloss": "倉庫"
+        },
+        {
+          "surface": "is",
+          "gloss": "過去分詞とともに位置を示す"
+        },
+        {
+          "surface": "situated",
+          "senseRef": "L08-U03.scene.situate"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "shade",
+          "senseRef": "L08-U03.scene.shade"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "hill",
+          "gloss": "丘"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U03-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Assuming the doors open at nine, we can start at ten. Has anyone checked the opening time? 英文から確かめられることを答えます。",
+      "answer": "九時開場を条件に十時開始が可能だとしています。確認したかは不明です。",
+      "reason": "Assuming の後ろを根拠のある報告と区別します。最後の問いに答える情報はありません。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「要件の確認・曖昧さの解消」の手掛かりを探します。",
+      "answer": "We assume that ＋ 前提。／ Assuming that ＋ 前提, we can ＋ 動詞の原形 …",
+      "reason": "assume that に続けて、検討のためにいったん正しいとおく内容を示します。報告の中でも、個人の思い込みを説明する場合にも使えます。確認した事実とは区別します。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading",
+        "L08-U03-goal-listening",
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.scene.flexible",
+        "L08-U03.scene.precise",
+        "L08-U03.scene.abstract",
+        "L08-U03.scene.distant",
+        "L08-U03.scene.stranger",
+        "L08-U03.scene.shade",
+        "L08-U03.scene.grain",
+        "L08-U03.scene.situate",
+        "L08-U03.constraint",
+        "L08-U03.usage.flexible",
+        "L08-U03.usage.distant",
+        "L08-U03.usage.shade",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目は「来客はエレベーターを使えると考えていました。最上階への出入りが必要ですか、それとも一階だけですか」。二人目は「両方です。予約前にエレベーターを試せますか」。",
+      "answer": "I assumed that guests could use the lift. Do you need access to the top floor or just the ground floor? // Both. Can we test the lift before we book?",
+      "reason": "top と ground を対にし、最初の floor で声を上げてみます。返答は両階を使いたいということです。エレベーターの使用可否は別途確認します。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading",
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03-completion",
+      "stage": "completion",
+      "prompt": "参加者は全て大人と仮定し、その場合にできることを述べます。___ that all participants are adults, we can use the larger room. に Assuming と Assumed のどちらを入れますか。",
+      "answer": "Assuming",
+      "reason": "that を含む前提を条件として置く形です。後半に we can が続きます。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading",
+        "L08-U03-goal-writing"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "最初の選択肢でまだ先があると伝わるよう、質問を英語で復唱します。相手の目的も答えます。",
+      "answer": "Do you need a desk or a table? 図面を何枚も広げたいと答えました。",
+      "reason": "desk で上げ、table の終わりで下げる読みを試せます。必要な広さは枚数や図面の大きさによります。　音声を確認　Do you need a desk or a table? // A table, please. I need to spread out several plans.　一人目は「事務机とテーブルのどちらが必要ですか」。二人目は「テーブルをお願いします。何枚も図面を広げたいのです」。",
+      "objectiveRefs": [
+        "L08-U03-goal-listening",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ],
+      "sentenceRef": "L08-U03.listening.1"
+    },
+    {
+      "id": "L08-U03.usage.flexible.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。目標は抽象的です。正確な上限と柔軟な日程が必要です。",
+      "answer": "The goal is abstract. We need precise limits and a flexible schedule.",
+      "reason": "precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.usage.flexible",
+        "L08-U03.scene.flexible",
+        "L08-U03.scene.precise",
+        "L08-U03.scene.abstract"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.distant.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。見知らぬ人が遠くの建物を指さしました。",
+      "answer": "A stranger pointed to a distant building.",
+      "reason": "a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.usage.distant",
+        "L08-U03.scene.distant",
+        "L08-U03.scene.stranger"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.shade.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。穀物倉庫は丘の日陰にあります。",
+      "answer": "The grain store is situated in the shade of a hill.",
+      "reason": "be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.usage.shade",
+        "L08-U03.scene.shade",
+        "L08-U03.scene.grain",
+        "L08-U03.scene.situate"
+      ]
+    },
+    {
+      "id": "L08-U03-processing",
+      "stage": "processing",
+      "prompt": "The client asked for a quiet place to work during the festival. Our first proposal assumes that visitors will bring their own computers. It includes desks, power and a separate entrance, but no equipment for making calls.\n\nA staff member recalls that several visitors had to give interviews online last year. She has requested headsets and a space where conversations cannot be overheard. The client has approved the desks but has asked to see different arrangements before choosing the rest. 机を確保しただけで要望に応えたと報告できますか。端末と静かさについて、それぞれ誰の情報を何の根拠に使えるかを説明し、見積もりを固める前の確認を一つ英語で書きます。",
+      "answer": "机だけが承認済みです。端末持参は提案側の前提です。昨年の面談は職員の記憶で、ヘッドセットと会話をほかの人に聞かれない場所の要望はその職員からです。Do visitors need a quiet place to read, a private place for calls, or both? などと顧客に尋ねます。",
+      "reason": "静かに集中できることと、会話が外に漏れないことは別です。昨年使った人と今年の利用者が同じとは限りません。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03-audio-task-1",
+      "stage": "listening",
+      "prompt": "見積もりのどの条件が崩れましたか。二択では分からなかった制約と次の行動を答えます。",
+      "answer": "箱を一晩置ける前提が崩れました。毎晩持ち帰るので、運搬費を確認します。",
+      "reason": "hall と office の選択肢は両方とも夜間の保管が可能という前提を含みます。Neither はそのどちらも選びません。　音声を確認　Our price assumes that we can leave the boxes overnight. Should we leave them in the hall or in the office? // Neither. Take them away each evening. // In that case, I'll check the cost of transport.　一人目は「箱を一晩置いておける前提の金額です。置き場所はホールと事務室のどちらですか」。二人目は「どちらでもありません。毎晩持ち帰ってください」。一人目は「それなら運搬費を調べます」。",
+      "objectiveRefs": [
+        "L08-U03-goal-listening"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ],
+      "sentenceRef": "L08-U03.listening.2"
+    },
+    {
+      "id": "L08-U03-writing",
+      "stage": "writing",
+      "prompt": "音楽会の下見で「早めに会場を使いたい」と言われました。手配は開演一時間前からで、楽器の搬入だけなら二時間前から可能です。リハーサルか搬入かで早めに入れる範囲が違うことを示し、確認のメールを書いてください。",
+      "answer": "We assumed that you needed the hall for one hour before the concert. Do you need extra time to rehearse or just to bring in the instruments? We can let you in two hours early for delivery only. Please let us know what you plan to do.",
+      "reason": "作業の内容を選べる形にし、二時間前から自由に演奏できるという誤解を防ぎます。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint"
+      ]
+    },
+    {
+      "id": "L08-U03-speaking",
+      "stage": "speaking",
+      "prompt": "依頼主は画面の文字を「もっと大きく」と希望しています。見出しと本文のどちらか英語で確認します。「数字を大きくしたいのです」と返されたら、画面上のどの数字かを尋ね、変更前に見本で確認する案を伝えます。",
+      "answer": "Do you mean the headings or the main text? Which numbers would you like us to enlarge? We could show you a sample before we change the whole screen.",
+      "reason": "相手が注目する単位は見出しと本文の二つにまたがる可能性があります。初めの二択に縛られず、対象を聞き直します。",
+      "objectiveRefs": [
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目は「来客はエレベーターを使えると考えていました。最上階への出入りが必要ですか、それとも一階だけですか」。二人目は「両方です。予約前にエレベーターを試せますか」。",
+      "answer": "I assumed that guests could use the lift. Do you need access to the top floor or just the ground floor? // Both. Can we test the lift before we book?",
+      "reason": "二つを選ぶ候補として示すなら、最初の候補の強い音節から声を上げて、まだ続くと示してみます。次の候補も目立たせ、終わりで下げます。or の前だけを平らに急いで読まず、最初の候補を聞き取れる長さに保ちます。",
+      "objectiveRefs": [
+        "L08-U03-goal-listening",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ],
+      "sentenceRef": "L08-U03.worked"
+    },
+    {
+      "id": "L08-U03-audio-task-2",
+      "stage": "revisit",
+      "prompt": "二人目の二つの発言を聞き分け、どちらへの返事で選択肢が示され、何が決まって何が保留か整理します。",
+      "answer": "両方で自動点灯するかという最初の問いに対して、確認済みは正面だけと答え、横を試す日を二択で示しました。決まったのは今日試すことです。",
+      "reason": "today と tomorrow は確認の日です。一人で開けられるかの答えは出ていません。　音声を確認　Assuming the lights come on automatically, one person can open the gallery. // Is that true at both entrances? // I only checked the front. Should I test the side entrance today or tomorrow? // Today, before we set the schedule.　一人目は「照明が自動でつくなら、一人で展示室を開けられます」。二人目は「両方の入り口でそうなのですか」。一人目は「正面しか確かめていません。横の入り口を試すのは今日ですか、明日ですか」。二人目は「今日、予定を決める前に」。",
+      "objectiveRefs": [
+        "L08-U03-goal-listening",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ],
+      "sentenceRef": "L08-U03.listening.3"
+    },
+    {
+      "id": "L08-U03.usage.flexible.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この抽象的な目標を期限に幅を持たせた明確な達成目標にできますか。",
+      "answer": "Can you turn this abstract goal into a precise target with a flexible deadline?",
+      "reason": "最初の用例と比べましょう。The goal is abstract. We need precise limits and a flexible schedule.　precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing"
+      ],
+      "targets": [
+        "L08-U03.usage.flexible",
+        "L08-U03.scene.flexible",
+        "L08-U03.scene.precise",
+        "L08-U03.scene.abstract"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.distant.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。見知らぬ人が指さしたのは遠くのどの明かりでしたか。",
+      "answer": "Which distant light did the stranger point to?",
+      "reason": "最初の用例と比べましょう。A stranger pointed to a distant building.　a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing"
+      ],
+      "targets": [
+        "L08-U03.usage.distant",
+        "L08-U03.scene.distant",
+        "L08-U03.scene.stranger"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.shade.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。あの木立の日陰に穀物倉庫を置けますか。",
+      "answer": "Could we situate the grain store in the shade of those trees?",
+      "reason": "最初の用例と比べましょう。The grain store is situated in the shade of a hill.　be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "objectiveRefs": [
+        "L08-U03-goal-writing"
+      ],
+      "targets": [
+        "L08-U03.usage.shade",
+        "L08-U03.scene.shade",
+        "L08-U03.scene.grain",
+        "L08-U03.scene.situate"
+      ]
+    },
+    {
+      "id": "L08-U03-audio-task-3",
+      "stage": "transfer",
+      "prompt": "最初の想定と現在の希望を英語のメモにします。費用について二人目が確かめることを、印刷担当者への英語の質問にします。",
+      "answer": "The first speaker expected copies for everyone but now wants a link for most people and five printed copies for reception. Does the price include those five copies?",
+      "reason": "配布方法の希望が分かっても、その費用を含むかの確認は残ります。五部を全員に一部ずつ渡すと聞き違えないようにします。　音声を確認　I assumed the price included copies for everyone. // Which would you prefer, printed copies or a link to the file? // A link for most people. Could we get five printed copies for the front desk? // I'll ask whether the extra copies are included.　一人目は「全員分の複製が料金に含まれると思っていました」。二人目は「紙の配布とファイルへのリンクのどちらがよいですか」。一人目は「大半にはリンクで。受付用に印刷したものを五部もらえますか」。二人目は「その追加分が含まれるか尋ねます」。",
+      "objectiveRefs": [
+        "L08-U03-goal-listening",
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ],
+      "sentenceRef": "L08-U03.listening.4"
+    },
+    {
+      "id": "L08-U03-transfer",
+      "stage": "transfer",
+      "prompt": "予約の引き継ぎです。We assumed the room was for a public talk. We arranged thirty seats in rows. 依頼主の追記には We want everyone to work in small groups. Half the participants will join online. とあります。配置を決め直す英語のメモを書きます。続いて「対面だけで組を作りますか」と相手に確認し、「各組に遠隔参加者が必要です」と言われたら次に確かめる点を提案します。",
+      "answer": "We arranged rows of seats for a talk, but the client wants group work. Half the participants will join online. Should the people in the room work together, or should each group include people online? If every group needs a link, let's check how many separate calls the room can support.",
+      "reason": "客席数から総参加者数を確定せず、混成のグループなら何通話を同時に扱えるかが新たな確認になると説明できます。",
+      "objectiveRefs": [
+        "L08-U03-goal-reading",
+        "L08-U03-goal-writing",
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.focus.assume",
+        "L08-U03.constraint",
+        "L08-U03.sound.clarify"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.flexible.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。チームが柔軟な支援を求めました。表現が抽象的です。どんな具体的な質問をしますか。",
+      "answer": "The team called for flexible support. The phrase is abstract. What precise question would you ask?",
+      "reason": "最初の用例と比べましょう。The goal is abstract. We need precise limits and a flexible schedule.　precise と flexible が異なる条件にかかることがあります。動かせない上限と調整できる日程を分けて確認します。",
+      "objectiveRefs": [
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.usage.flexible",
+        "L08-U03.scene.flexible",
+        "L08-U03.scene.precise",
+        "L08-U03.scene.abstract"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.distant.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。見知らぬ人が遠くの町に触れました。特定できるだけの情報を聞きましょう。",
+      "answer": "A stranger mentioned a distant town. Ask for enough detail to identify it.",
+      "reason": "最初の用例と比べましょう。A stranger pointed to a distant building.　a stranger は話し手が知らない人です。distant だけでは基準点も具体的な距離も決まりません。",
+      "objectiveRefs": [
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.usage.distant",
+        "L08-U03.scene.distant",
+        "L08-U03.scene.stranger"
+      ]
+    },
+    {
+      "id": "L08-U03.usage.shade.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。穀物倉庫を日陰に置く必要があります。一日中という意味でしょうか。",
+      "answer": "The grain store must be situated in the shade. Does that mean all day?",
+      "reason": "最初の用例と比べましょう。The grain store is situated in the shade of a hill.　be situated in でどこに位置するかを示せます。grain store の store はここでは貯蔵用の建物です。",
+      "objectiveRefs": [
+        "L08-U03-goal-speaking"
+      ],
+      "targets": [
+        "L08-U03.usage.shade",
+        "L08-U03.scene.shade",
+        "L08-U03.scene.grain",
+        "L08-U03.scene.situate"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U03.column.1",
+      "title": "二択に「はい」と答えて十分なとき",
+      "category": "疑問文の意味と音調",
+      "depth": "phenomenon",
+      "summaryQuestion": "or のある質問で、答えた人が片方を選ばなくても用が済むのはどんなときか。",
+      "requiredUnitRefs": [
+        "L08-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U03-goal-reading",
+        "L08-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "or のある質問で、答えた人が片方を選ばなくても用が済むのはどんなときか。",
+          "answerRefs": [
+            "L08-U03.column.1.p2",
+            "L08-U03.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U03.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U03.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U03.column.1.p1",
+          "type": "connection",
+          "body": "受付で Do you have a pen or a pencil?（ペンか鉛筆を持っていますか）と聞かれました。Yes. と言って通り過ぎてよいでしょうか。机には紙があり、係の人は参加者がその場で簡単なメモを取れるか調べています。一方、別の受付では、ペン専用の紙と鉛筆専用の紙を別々に配ります。同じ質問を聞いたとき、二人目の係に足りない情報は何でしょうか。"
+        },
+        {
+          "id": "L08-U03.column.1.p2",
+          "type": "mechanism",
+          "body": "最初の人の欄には「何か書く物がある」に丸を付ければ足ります。ペンだけを持つ人も、鉛筆だけを持つ人も同じ扱いです。二人目にはペン用か鉛筆用かという別の欄があります。Yes. は、どちらの欄に丸を付けるべきかを伝えません。文字にすると同じ疑問文でも、答えによって聞き手が区別する必要のある場合の数が変わります。"
+        },
+        {
+          "id": "L08-U03.column.1.p3",
+          "type": "evidence",
+          "body": "Meertens らは、英語で or を使う疑問文について、二つの候補から選ぶ読みと、どちらかが成り立つのかを問う読みを比べています。前者ではそれぞれの候補に声の高さの動きがあり、終わりで下がる形が示されています。後者は終わりで上がることが多いと説明されています。受付でも、二人目の係が pen の所でいったん声を上げ、pencil で下げたなら、選択を求めているという予測に合います。"
+        },
+        {
+          "id": "L08-U03.column.1.p4",
+          "type": "alternative",
+          "body": "「最後の音さえ聞けば答え方を決められる」という近道も考えられます。しかし同じ論文は、どちらかが成り立てばよいと確認する場面にも、最後が下がる問いがあることを具体例で示します。さらに二人目の受付に両方を持つ人が来たら、持っている物を一つ選ばせるだけでは必要な紙が分からない場合もあります。Which one will you use?（どちらを使いますか）なら、紙を決めるための違いを直接聞けます。"
+        },
+        {
+          "id": "L08-U03.column.1.p5",
+          "type": "limitations",
+          "body": "Yes. だけで十分かを判断するには、その返事をした後に係の作業が進むかを想像します。声の動きと相手の目的が合わなければ、どちらを使う予定かまで答えると、すれ違いを小さくできます。この受付は作例で、最後の音が上がったり下がったりする割合を実測したものではありません。全ての話し方に通用する高さの境界も、ここからは決まりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U03.column.1.c1",
+          "statement": "or を使って候補を選ばせる読みと、候補のいずれかが該当するかを尋ねる読みがあり、後者にも語尾が下がる例がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucAlt",
+              "locator": "Meertens・Egger・Romero §1 例1と §3.1 英語の下降調を再検討する冒頭",
+              "relation": "同じ筆記用具の質問を二つの受付で比べ、語尾の下がり方だけで答えを決める予測を検討した。"
+            }
+          ],
+          "limitations": "自作例では語尾の高さを測っておらず、個別の話者や音声の解釈を保証しない。",
+          "blockRef": "L08-U03.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucAlt"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U03.column.2",
+      "title": "二つから選べない理由を尋ねる",
+      "category": "サービス設計と要件の検証",
+      "depth": "phenomenon",
+      "summaryQuestion": "利用者自身が「検索が必要」と答えたら、どんな検索を作るかだけ決めればよいか。",
+      "requiredUnitRefs": [
+        "L08-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U03-goal-reading",
+        "L08-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "利用者自身が「検索が必要」と答えたら、どんな検索を作るかだけ決めればよいか。",
+          "answerRefs": [
+            "L08-U03.column.2.p2",
+            "L08-U03.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U03.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U03.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U03.column.2.p1",
+          "type": "connection",
+          "body": "資料室でこんな希望を受けました。We need a search box.（検索欄が要ります）。あなたは Do you want to search by title or by author?（題名と著者名のどちらで探したいですか）と聞きます。ここで相手が黙りました。試しに We assumed you knew one of the two.（どちらかはご存じだと仮定していました）と前提を明かすと、どんな返事が出てきそうでしょうか。"
+        },
+        {
+          "id": "L08-U03.column.2.p2",
+          "type": "mechanism",
+          "body": "ある利用者は「先週の相談で開いた資料をもう一度見たい。赤い表紙で、題名も著者も覚えていない」と言います。二択で聞く前には少なくとも二つの仮定がありました。利用者の目的には検索欄が必要なこと、検索するための情報を持っていることです。一つ目の仮定が役立つとしても、二つ目が成り立たない場合には、題名でしか探せない検索欄を置いても、その人は最初の一文字を入力できません。"
+        },
+        {
+          "id": "L08-U03.column.2.p3",
+          "type": "evidence",
+          "body": "英国政府のサービス設計の手引きは、利用者が達成したいことを調査の根拠に基づいて記し、考えられる解決手段と、利用者が直面する問題を区別するよう促しています。ここで利用者の希望そのものを退ける必要はありません。何に困ったかの手掛かりとして聞いた上で、「この前開いた資料を、題名を思い出さず見つけたい」という説明も並べられます。"
+        },
+        {
+          "id": "L08-U03.column.2.p4",
+          "type": "alternative",
+          "body": "では、前に開いた資料の表紙を順に並べる試作品があれば、検索は不要でしょうか。同じ利用者に二つの課題を試してもらいます。一つは先週の赤い資料を再び開くことです。もう一つは、著者の名だけを聞いた、まだ開いていない資料を探すことです。二つ目の資料は過去の一覧には現れません。逆に一つ目も、同じ色の表紙が何十冊もあるなら選び直しにくいかもしれません。"
+        },
+        {
+          "id": "L08-U03.column.2.p5",
+          "type": "limitations",
+          "body": "最初に受け取った要望のうち、どこまでを前提として残すかは、誰がいつ何を知って探し始めたかで違います。二つの試作品で、目的の一冊を本当に選べたかを確認します。今回の二課題は提案で、実際の利用者に試した結果はありません。題名を既に知る人の多さも分かりません。それでも、二択に答えられなかった理由から、次に確認すべき前提を見つけられます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U03.column.2.c1",
+          "statement": "利用者の必要を調査で確かめ、利用者の課題を特定の解決手段と区別するよう勧めている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucNeed",
+              "locator": "GOV.UK Service Manual、Researching users and their needs と Validating user needs",
+              "relation": "検索欄を求める発言から題名を知っているとの仮定を取り出し、再発見と初回探索で異なる案を比較した。"
+            }
+          ],
+          "limitations": "手引きは個別の蔵書検索の優劣や利用者の割合を実験で示した資料ではない。",
+          "blockRef": "L08-U03.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucNeed"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

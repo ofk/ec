@@ -52,3 +52,18 @@ export function speakers(audio: Lesson["sentences"][number]["audio"]) {
     throw Error("話者の出典を確認");
   return audio.voice.slice("meSpeak 2.0.2 ".length).split(" / ");
 }
+/** Use the same speaking rate for every turn of one recording. */
+export function renderRecording(
+  text: string,
+  audio: Lesson["sentences"][number]["audio"],
+  level: string,
+  exam: boolean,
+) {
+  if (!/^L0\d$/.test(level)) throw Error("段階を確認");
+  const voices = speakers(audio);
+  const speed =
+    level < "L05" ? 140 : level < "L07" ? (exam ? 150 : 145) : exam && level === "L09" ? 185 : 165;
+  return text.includes(" // ") || voices.length > 1
+    ? dialogue(text, voices, speed)
+    : spokenTurn(text, voices[0], speed);
+}

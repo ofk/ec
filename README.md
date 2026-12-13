@@ -68,7 +68,8 @@ mise run preview:school
 - `mise run format` で整形します。`mise run gate` は全入力の部分検証、整形確認、lint、型検査、単体・統合テストを実行します。コミット時にも自動実行します。`mise run test:astro` で不正な Astro の検出を確認します。
 - 学校版は `mise run verify:school` で整形・lint・全60章の検証・テスト・静的生成・ブラウザ検査を順に実行します。`reports/school/coverage.json` の `recap` に全語義の再使用先と不足、`reports/school/reviews/index.json` に現行本文・コラムの審査状況が出ます。
 - B1課程までの累積84章には `mise run verify:b1`、B2課程までの累積108章には `mise run verify:b2` を使います。未完成の課程は検証に失敗します。制作中の上位章は `mise run build:preview` と `mise run preview:partial` で閲覧できます。別紙試験は `generated/finals-preview/` にあります。
-- `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → build → test:e2e の順で、失敗時に停止します。
+- `mise run verify:audio` では正本の全語彙・例文・復習・別紙聴解を再合成し、登録したSHA-256と保存した波形に照合します。単独で再生成する例は `mise exec -- node tools/synthesize.mjs data/lessons/L07-U10.json` です。出力先は `generated/audio/` で、正本と保存音声は上書きしません。発音の自然さや聞き取りやすさは別途試聴が必要です。
+- `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → verify:audio → build → test:e2e の順で、失敗時に停止します。
 - `mise run report` は正式版の不足も検出して非ゼロ終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
 - `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文、`data/spiral/` が章をまたぐ復習、`data/spiral-reviews/` がその独立審査です。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。
 - [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) は Browne, Culligan & Phillips 作成、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) です。配布 CSV をそのまま保持し、派生した見出し語の章割当表にも同じ条件を適用します。語義・CEFR との対応は教材側の判断です。

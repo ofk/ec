@@ -59,12 +59,16 @@ run = "node tools/cli.ts validate personal preview"
 [tasks.report]
 run = "node tools/cli.ts report personal"
 
+[tasks."verify:audio"]
+run = "node tools/synthesize.mjs --audit"
+
 [tasks.verify]
 run = [
   "mise run format:check",
   "mise run lint",
   "mise run validate",
   "mise run test",
+  "mise run verify:audio",
   "mise run build",
   "mise run test:e2e",
 ]

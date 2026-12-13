@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L08-U03.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U03.column.2",
+  "contentHash": "0308f3fd76379e6ca2aaf3c8e1704f003634e5e7eee79a009c8dfafeec265534",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucNeed",
+      "locator": "GOV.UK Service Manual の Researching users and their needs、Validating user needs、満たす機能への対応",
+      "check": "利用者の必要に調査による裏付けを求め、問題と解決方法を分ける手順を資料室の検索と再発見に移した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "会話を他人に聞かれない場所という要望を防音とすると、実装手段まで指定されたように読める。",
+      "resolution": "要望の解答が、ヘッドセットと会話をほかの人に聞かれない場所に変わった。",
+      "blocking": false
+    },
+    {
+      "problem": "In that case に空間の語注があり、補助例の We の注に不要な句点が付いていた。",
+      "resolution": "前者に「その場合」が加わり、後者も「私たちは」となった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一冊を再び探す場合と未閲覧の資料を探す場合で成功条件が変わる。表紙が似ている場合の留保や実際の試験は未実施という限界も示し、手段を要求と取り違えない。"
+}
