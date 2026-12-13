@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U03.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U03.column.1",
+  "contentHash": "c9337aa9170ab8e6704e14c1d129d85d6b5205b60474900f24a89054d62bbd43",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucNow",
+      "locator": "Hirschberg & Litman §4、表1前後と表2",
+      "check": "電話相談番組の48例、合図31例とそれ以外17例、合図の13例のみが一語の音調句または内部の句を構成。出現位置の違いも照合。抽出精度と取り逃しの分母を正しく区別する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "プールの later opening が開始時刻を遅らせる意味に取れた。",
+      "resolution": "stay open later と後続の語注を再確認し、営業時間の延長にそろった。",
+      "blocking": false
+    },
+    {
+      "problem": "短問の料金への寄り道が更新率を扱う試験読解と重なった。",
+      "resolution": "鍵の発見を尋ねる文に替わり、日程の保留と別件を取り出せる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一語の now を手掛かりにすると13例を全て正しく拾えても18例を逃すと計算し、標本内の逆条件の差を示す。いつかを問う直前の発話があれば単独でも時点を示せる反例を置き、合図と復帰先の混同を戒める。"
+}

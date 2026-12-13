@@ -1,0 +1,1582 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aAppreciate",
+    "aPolite",
+    "aSentenceStress",
+    "aPlease",
+    "aChoice",
+    "ngsl"
+  ],
+  "introduction": "会合の準備中に、同僚に送った「写真を選んで」というメモを、会場を提供してくれる方への依頼に書き直します。どこまで手間を掛けてもらう必要があるでしょう。締め切りを落とさずに、先方が別の方法を提案できる余地を残しましょう。",
+  "summary": "相手の立場で読み返し、すぐに引き受けられないときの返事を書いてみます。その返事では準備が進まなければ、頼んだ行為か時刻のどちらが曖昧だったか見直します。次は強く読む語を一つ動かし、何を譲れないと感じるか確かめます。",
+  "words": [
+    {
+      "id": "L09-U01.focus.appreciate",
+      "lemma": "appreciate",
+      "pos": "動詞",
+      "forms": [
+        "appreciate",
+        "appreciates",
+        "appreciated",
+        "appreciating"
+      ],
+      "ipa": "/əˈpriʃiˌeɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U01-term-appreciate",
+        "rightsRef": "formant",
+        "sha256": "37ffbc53d0f500c1ac6a41a9ce0f76c7e66f7a8cfcf951e6281e40b30ca70a14",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜をありがたく思う",
+      "register": "手助けへの感謝を表します。I appreciate your help. と既に受けた助けにも言えます。I would appreciate it if … は、これからしてもらえるとありがたいことを依頼するときにも使います。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1274。語義別の順位ではありません。",
+      "pattern": "I would appreciate it if you could choose a photo for the program by noon tomorrow. If you're short of time, just tell me which folder to look in. I can make the selection myself.　明日の正午までにプログラム用の写真を一枚選んでいただけると助かります。お時間がなければ、どのフォルダーを見ればよいかだけ教えてください。写真は私のほうで選べます。",
+      "exampleRef": "L09-U01.worked"
+    },
+    {
+      "id": "L09-U01.scene.inconvenience",
+      "lemma": "inconvenience",
+      "pos": "名詞",
+      "forms": [
+        "inconvenience"
+      ],
+      "ipa": "/ˌɪnkənˈvinjəns/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U01-term-inconvenience",
+        "rightsRef": "formant",
+        "sha256": "bdcf301fe2a503848450fd05ed6063ac5ff26e7443702068f2f994f76f312583",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不便",
+      "register": "regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Could you accommodate a later start without causing too much inconvenience?　大きなご迷惑にならなければ、開始を遅らせることはできますか。",
+      "exampleRef": "L09-U01.usage.inconvenience.example"
+    },
+    {
+      "id": "L09-U01.scene.accommodate",
+      "lemma": "accommodate",
+      "pos": "動詞",
+      "forms": [
+        "accommodate",
+        "accommodated"
+      ],
+      "ipa": "/əˈkɑmədeɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U01-term-accommodate",
+        "rightsRef": "formant",
+        "sha256": "e1ebe1230b45e861197aafe39096757d225d4cf370d2b5659ea83f22ce099f45",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "要望に応じる",
+      "register": "regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Could you accommodate a later start without causing too much inconvenience?　大きなご迷惑にならなければ、開始を遅らせることはできますか。",
+      "exampleRef": "L09-U01.usage.inconvenience.example"
+    },
+    {
+      "id": "L09-U01.scene.discretion",
+      "lemma": "discretion",
+      "pos": "名詞",
+      "forms": [
+        "discretion"
+      ],
+      "ipa": "/dɪˈskrɛʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U01-term-discretion",
+        "rightsRef": "formant",
+        "sha256": "2ddad58a2d37473070aa87faa5029d2c23e4fdb5606fa29f7dafcab41f987892",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "裁量",
+      "register": "as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Whose discretion allowed you to offer this courtesy?　このような配慮ができたのはどなたの裁量によるものですか。",
+      "exampleRef": "L09-U01.usage.discretion.example"
+    },
+    {
+      "id": "L09-U01.scene.courtesy",
+      "lemma": "courtesy",
+      "pos": "名詞",
+      "forms": [
+        "courtesy"
+      ],
+      "ipa": "/ˈkɝtəsi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U01-term-courtesy",
+        "rightsRef": "formant",
+        "sha256": "d4339cf8902bf49e223cdcfc97fe287ac750b95826b76b5f7ac196febc7f78a6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "厚意",
+      "register": "as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Whose discretion allowed you to offer this courtesy?　このような配慮ができたのはどなたの裁量によるものですか。",
+      "exampleRef": "L09-U01.usage.discretion.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U01.courtesy",
+      "form": "I was hoping you could … ／ I would appreciate it if you could …",
+      "meaning": "いま相手にしてほしいことを、希望や感謝の形で少し控えめに伝えます。過去進行形 was hoping は、現在の依頼を直接ぶつけるのを避けるためにも使えます。後者の it は、ありがたいと考えることを受け、if 以下で具体的な行為を示します。",
+      "conditions": "誰に何を頼むのかを動詞で決め、could の後ろに原形を置きます。現在の依頼か過去の経緯の説明かは、相手が行動できる時点と後続のやり取りで判断します。先方が断れるようにするには、不都合な場合の対応も別に伝えます。",
+      "contrast": "I was hoping you could join us, but the event was cancelled. なら予定していた催しは中止です。I was hoping you could join us next month. Is that possible? は来月への参加をいま打診しています。",
+      "exampleRef": "L09-U01.worked"
+    },
+    {
+      "id": "L09-U01.usage.inconvenience",
+      "lexicalRefs": [
+        "L09-U01.scene.inconvenience",
+        "L09-U01.scene.accommodate"
+      ],
+      "form": "We regret the inconvenience and will try to accommodate your request.",
+      "meaning": "ご不便をおかけして申し訳ありません。ご要望に沿えるよう努めます。",
+      "conditions": "regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "contrast": "Could you accommodate a later start without causing too much inconvenience?　大きなご迷惑にならなければ、開始を遅らせることはできますか。",
+      "exampleRef": "L09-U01.usage.inconvenience.example"
+    },
+    {
+      "id": "L09-U01.usage.discretion",
+      "lexicalRefs": [
+        "L09-U01.scene.discretion",
+        "L09-U01.scene.courtesy"
+      ],
+      "form": "As a courtesy, we used our discretion to extend the deadline.",
+      "meaning": "配慮の一環として、私たちの裁量で期限を延ばしました。",
+      "conditions": "as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "contrast": "Whose discretion allowed you to offer this courtesy?　このような配慮ができたのはどなたの裁量によるものですか。",
+      "exampleRef": "L09-U01.usage.discretion.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U01.sound.courtesy",
+      "rule": "同じ文でも、行為の語を際立たせると何を頼むかに、時刻を際立たせるといつまでかに注意を向けられます。相手が既に難しいと答えた時刻を重ねて強めると、催促と受け取られる恐れもあります。",
+      "contrast": "強く言った語が必須条件かどうかは、続く代案との関係まで聞いて試します。強勢だけから相手の感じる負担や同意の有無は分かりません。",
+      "exampleRef": "L09-U01.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U01.worked",
+      "en": "I would appreciate it if you could choose a photo for the program by noon tomorrow. If you're short of time, just tell me which folder to look in. I can make the selection myself.",
+      "ja": "明日の正午までにプログラム用の写真を一枚選んでいただけると助かります。お時間がなければ、どのフォルダーを見ればよいかだけ教えてください。写真は私のほうで選べます。",
+      "analysis": "choose に強勢を置いてから後半を聞くと、選ぶ作業を依頼者が引き取れると分かります。どのフォルダーかを知らせる期限は明示されていません。間に合うか判断できなければ、そこを確認します。",
+      "audio": {
+        "id": "L09-U01-line-0",
+        "rightsRef": "formant",
+        "sha256": "ed3d7a3554b31041ae779a475ea237d6cdaae02a26d5ec7eb6ad31b43f95ecf1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.courtesy"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "would",
+          "gloss": "〜ならありがたいなど控えめに伝える"
+        },
+        {
+          "surface": "appreciate",
+          "senseRef": "L09-U01.focus.appreciate"
+        },
+        {
+          "surface": "it",
+          "gloss": "依頼すること、または録音内容"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜してくれれば、または〜なら"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたに"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "choose",
+          "gloss": "選ぶ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "photo",
+          "gloss": "写真"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "program",
+          "gloss": "催しのプログラム"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        },
+        {
+          "surface": "tomorrow",
+          "gloss": "明日、明日の"
+        },
+        {
+          "surface": "If",
+          "gloss": "〜してくれれば、または〜なら"
+        },
+        {
+          "surface": "you're",
+          "gloss": "あなたは〜だ"
+        },
+        {
+          "surface": "short",
+          "gloss": "short of time で時間に余裕がない"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜が不足することを示す"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        },
+        {
+          "surface": "just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "tell",
+          "gloss": "教える"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "which",
+          "gloss": "どの"
+        },
+        {
+          "surface": "folder",
+          "gloss": "フォルダー"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作や行き先を導く"
+        },
+        {
+          "surface": "look",
+          "gloss": "見る"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中で、〜の場合に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "make",
+          "gloss": "行う"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "selection",
+          "gloss": "選択"
+        },
+        {
+          "surface": "myself",
+          "gloss": "自分で"
+        }
+      ]
+    },
+    {
+      "id": "L09-U01.listening.1",
+      "en": "I was hoping you could send the map before lunch. I don't need a printed copy. A link will do.",
+      "ja": "お昼前までに地図を送っていただけないでしょうか。印刷物は要りません。リンクで結構です。",
+      "analysis": "過去の形でも現在の依頼です。手段を緩めても昼食前の希望は撤回していません。",
+      "audio": {
+        "id": "L09-U01-line-1",
+        "rightsRef": "formant",
+        "sha256": "92781962806a3df88619ba84bcef00d7db89cf57950caf99b433868ec8ad7c8d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.courtesy"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "was",
+          "gloss": "過去の形で控えめに言う"
+        },
+        {
+          "surface": "hoping",
+          "gloss": "〜をお願いしたいと思う"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたに"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "lunch",
+          "gloss": "昼食"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "don't",
+          "gloss": "否定を作る"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "printed",
+          "gloss": "印刷された"
+        },
+        {
+          "surface": "copy",
+          "gloss": "複製、写し"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "link",
+          "gloss": "リンク"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜で足りることを示す"
+        },
+        {
+          "surface": "do",
+          "gloss": "足りる"
+        }
+      ]
+    },
+    {
+      "id": "L09-U01.listening.2",
+      "en": "We would appreciate it if you could test the microphone at nine. // We can't get into the hall until ten. // Could someone meet our technician outside at nine instead? She could take the microphone back to the studio.",
+      "ja": "一人目「九時にマイクを試していただけると助かります」。二人目「十時まで会場に入れません」。一人目「代わりに九時に外でうちの技術者に会える方はいませんか。その者がマイクをスタジオに持ち帰れます」。",
+      "analysis": "outside と instead の周辺で提案が変わります。代案を出した人と、承諾する必要がある人を混同しません。",
+      "audio": {
+        "id": "L09-U01-line-2",
+        "rightsRef": "formant",
+        "sha256": "7d54f76cbe741bc995001b913ede9f60e2317900da2b4f0e6ac3a1941c900195",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.courtesy"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "would",
+          "gloss": "〜ならありがたいなど控えめに伝える"
+        },
+        {
+          "surface": "appreciate",
+          "gloss": "〜をありがたく思う"
+        },
+        {
+          "surface": "it",
+          "gloss": "依頼すること、または録音内容"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜してくれれば、または〜なら"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたに"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "microphone",
+          "gloss": "マイク"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻や場所を示す"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九時"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can't",
+          "gloss": "〜できない"
+        },
+        {
+          "surface": "get",
+          "gloss": "into と合わせて入る"
+        },
+        {
+          "surface": "into",
+          "gloss": "〜の中へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "hall",
+          "gloss": "会場"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜まで、〜になるまで"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十時"
+        },
+        {
+          "surface": "Could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "someone",
+          "gloss": "誰か"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "technician",
+          "gloss": "技術者"
+        },
+        {
+          "surface": "outside",
+          "gloss": "外で"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻や場所を示す"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九時"
+        },
+        {
+          "surface": "instead",
+          "gloss": "代わりに"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "take",
+          "gloss": "持っていく"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "microphone",
+          "gloss": "マイク"
+        },
+        {
+          "surface": "back",
+          "gloss": "元の場所へ"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作や行き先を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "studio",
+          "gloss": "スタジオ"
+        }
+      ]
+    },
+    {
+      "id": "L09-U01.listening.3",
+      "en": "We did ask for the original drawing, but the exhibition starts tomorrow. A clear copy would help for now. Please keep the original until we agree on a delivery date.",
+      "ja": "確かに原画をお願いしましたが、展示は明日始まります。今は鮮明な複製でも助かります。受け渡し日を決めるまで原画はお手元に置いてください。",
+      "analysis": "did ask で以前の依頼を認めた後、for now と until で扱う期間を分けています。",
+      "audio": {
+        "id": "L09-U01-line-3",
+        "rightsRef": "formant",
+        "sha256": "04a18d6dba4de2c7568b3bc06f0dfbeea6d254047f63cd6f9d9fe1ae1dcc89fb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.courtesy"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の動作を強調する"
+        },
+        {
+          "surface": "ask",
+          "gloss": "依頼する"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "original",
+          "gloss": "原画、元の"
+        },
+        {
+          "surface": "drawing",
+          "gloss": "絵"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "exhibition",
+          "gloss": "展示"
+        },
+        {
+          "surface": "starts",
+          "gloss": "始まる"
+        },
+        {
+          "surface": "tomorrow",
+          "gloss": "明日、明日の"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "clear",
+          "gloss": "鮮明な"
+        },
+        {
+          "surface": "copy",
+          "gloss": "複製、写し"
+        },
+        {
+          "surface": "would",
+          "gloss": "〜ならありがたいなど控えめに伝える"
+        },
+        {
+          "surface": "help",
+          "gloss": "役に立つ"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜のために、〜の間"
+        },
+        {
+          "surface": "now",
+          "gloss": "今、当座"
+        },
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "keep",
+          "gloss": "手元に置く"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "original",
+          "gloss": "原画、元の"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜まで、〜になるまで"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "agree",
+          "gloss": "合意する"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "delivery",
+          "gloss": "受け渡し"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        }
+      ]
+    },
+    {
+      "id": "L09-U01.listening.4",
+      "en": "I was hoping you could stay for the discussion after the tour. // I have to leave as soon as the tour ends. // In that case, could we record your introduction before we start? We would only play it for this group. // I'd have to see the questions first.",
+      "ja": "一人目「見学後の話し合いまで残っていただけないでしょうか」。二人目「見学が終わり次第出なくてはなりません」。一人目「では始める前にご紹介のお話を録音してもよろしいでしょうか。この一団だけに聞かせます」。二人目「まず質問を拝見しないといけません」。",
+      "analysis": "録音への承諾は得ていません。質問の提示は相手の条件であり、それだけで録音してよいことにはなりません。",
+      "audio": {
+        "id": "L09-U01-line-4",
+        "rightsRef": "formant",
+        "sha256": "85af577618ceafa82328964a32c3fd1b36b1d6f4f364904c33ae9c2464cd0a0a",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.courtesy"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "was",
+          "gloss": "過去の形で控えめに言う"
+        },
+        {
+          "surface": "hoping",
+          "gloss": "〜をお願いしたいと思う"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたに"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "stay",
+          "gloss": "残る"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "discussion",
+          "gloss": "話し合い"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "tour",
+          "gloss": "見学"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "gloss": "have to で〜しなければならない"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作や行き先を導く"
+        },
+        {
+          "surface": "leave",
+          "gloss": "出発する"
+        },
+        {
+          "surface": "as",
+          "gloss": "as soon as で〜するとすぐに"
+        },
+        {
+          "surface": "soon",
+          "gloss": "as soon as ですぐに"
+        },
+        {
+          "surface": "as",
+          "gloss": "as soon as で〜するとすぐに"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "tour",
+          "gloss": "見学"
+        },
+        {
+          "surface": "ends",
+          "gloss": "終わる"
+        },
+        {
+          "surface": "In",
+          "gloss": "〜の中で、〜の場合に"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "case",
+          "gloss": "場合"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜していただける、または〜できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "record",
+          "gloss": "録音する"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "introduction",
+          "gloss": "導入の話"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "start",
+          "gloss": "始める"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "would",
+          "gloss": "〜ならありがたいなど控えめに伝える"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "play",
+          "gloss": "再生する"
+        },
+        {
+          "surface": "it",
+          "gloss": "依頼すること、または録音内容"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の、〜のために、〜の間"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "group",
+          "gloss": "一団"
+        },
+        {
+          "surface": "I'd",
+          "gloss": "私なら〜する、ここでは I would"
+        },
+        {
+          "surface": "have",
+          "gloss": "have to で〜しなければならない"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作や行き先を導く"
+        },
+        {
+          "surface": "see",
+          "gloss": "目を通す"
+        },
+        {
+          "surface": "the",
+          "gloss": "事物を特定する"
+        },
+        {
+          "surface": "questions",
+          "gloss": "質問"
+        },
+        {
+          "surface": "first",
+          "gloss": "先に"
+        }
+      ]
+    },
+    {
+      "id": "L09-U01.usage.inconvenience.example",
+      "en": "We regret the inconvenience and will try to accommodate your request.",
+      "ja": "ご不便をおかけして申し訳ありません。ご要望に沿えるよう努めます。",
+      "analysis": "regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "audio": {
+        "id": "L09-U01-line-5",
+        "rightsRef": "formant",
+        "sha256": "ecd43aaa94b26635cf5b788f289d996a639234559e5cb22ce5baea33d46a8eb6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.usage.inconvenience"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "regret",
+          "gloss": "申し訳なく思う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "inconvenience",
+          "senseRef": "L09-U01.scene.inconvenience"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "will",
+          "gloss": "今後の意思を示す"
+        },
+        {
+          "surface": "try",
+          "gloss": "努める"
+        },
+        {
+          "surface": "to",
+          "gloss": "努める内容を導く"
+        },
+        {
+          "surface": "accommodate",
+          "senseRef": "L09-U01.scene.accommodate"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "request",
+          "gloss": "要望"
+        }
+      ]
+    },
+    {
+      "id": "L09-U01.usage.discretion.example",
+      "en": "As a courtesy, we used our discretion to extend the deadline.",
+      "ja": "配慮の一環として、私たちの裁量で期限を延ばしました。",
+      "analysis": "as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "audio": {
+        "id": "L09-U01-line-6",
+        "rightsRef": "formant",
+        "sha256": "e6b06aa7fef9d917e21c4ef1ed02f57ef90743a6d0f90917f7bacfe124ec25d1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U01.usage.discretion"
+      ],
+      "tokens": [
+        {
+          "surface": "As",
+          "gloss": "〜として"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "courtesy",
+          "senseRef": "L09-U01.scene.courtesy"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "used",
+          "gloss": "行使した"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "discretion",
+          "senseRef": "L09-U01.scene.discretion"
+        },
+        {
+          "surface": "to",
+          "gloss": "裁量で行う内容を示す"
+        },
+        {
+          "surface": "extend",
+          "gloss": "延ばす"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "deadline",
+          "gloss": "期限"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I was hoping you could join the call in an hour. Would a later start work better for you? 既に出席を断られた話ですか。時制以外の手掛かりを挙げてください。",
+      "answer": "No refusal is mentioned. The call is still ahead of us, and the speaker is offering to change the start time.",
+      "reason": "in an hour と直後の問いは、今から参加の都合を尋ねているという読みを支えます。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「レジスター・語用・丁寧さの精密化」の手掛かりを探します。",
+      "answer": "I was hoping you could … ／ I would appreciate it if you could …",
+      "reason": "手助けへの感謝を表します。I appreciate your help. と既に受けた助けにも言えます。I would appreciate it if … は、これからしてもらえるとありがたいことを依頼するときにも使います。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading",
+        "L09-U01-goal-listening",
+        "L09-U01-goal-writing",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.scene.inconvenience",
+        "L09-U01.scene.accommodate",
+        "L09-U01.scene.discretion",
+        "L09-U01.scene.courtesy",
+        "L09-U01.courtesy",
+        "L09-U01.usage.inconvenience",
+        "L09-U01.usage.discretion",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。明日の正午までにプログラム用の写真を一枚選んでいただけると助かります。お時間がなければ、どのフォルダーを見ればよいかだけ教えてください。写真は私のほうで選べます。",
+      "answer": "I would appreciate it if you could choose a photo for the program by noon tomorrow. If you're short of time, just tell me which folder to look in. I can make the selection myself.",
+      "reason": "choose に強勢を置いてから後半を聞くと、選ぶ作業を依頼者が引き取れると分かります。どのフォルダーかを知らせる期限は明示されていません。間に合うか判断できなければ、そこを確認します。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading",
+        "L09-U01-goal-writing",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-completion",
+      "stage": "completion",
+      "prompt": "「行き方を送っていただけると助かります」を I would appreciate ___ if you could send me directions. と書きます。it と you のどちらを補いますか。",
+      "answer": "it",
+      "reason": "この依頼の形では感謝の対象を it で受けます。相手は if 以下の主語です。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading",
+        "L09-U01-goal-writing"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "依頼の出だしを復唱します。紙を用意できないと言われたら、どの語を際立たせて答えますか。希望時刻も残します。",
+      "answer": "I was hoping you could send the map before lunch. 続いて A link will do. の link を強め、印刷なしでよいと伝えます。",
+      "reason": "過去の形でも現在の依頼です。手段を緩めても昼食前の希望は撤回していません。　音声を確認　I was hoping you could send the map before lunch. I don't need a printed copy. A link will do.　お昼前までに地図を送っていただけないでしょうか。印刷物は要りません。リンクで結構です。",
+      "objectiveRefs": [
+        "L09-U01-goal-listening",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ],
+      "sentenceRef": "L09-U01.listening.1"
+    },
+    {
+      "id": "L09-U01.usage.inconvenience.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ご不便をおかけして申し訳ありません。ご要望に沿えるよう努めます。",
+      "answer": "We regret the inconvenience and will try to accommodate your request.",
+      "reason": "regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "objectiveRefs": [
+        "L09-U01-goal-writing",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.usage.inconvenience",
+        "L09-U01.scene.inconvenience",
+        "L09-U01.scene.accommodate"
+      ]
+    },
+    {
+      "id": "L09-U01.usage.discretion.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。配慮の一環として、私たちの裁量で期限を延ばしました。",
+      "answer": "As a courtesy, we used our discretion to extend the deadline.",
+      "reason": "as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "objectiveRefs": [
+        "L09-U01-goal-writing",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.usage.discretion",
+        "L09-U01.scene.discretion",
+        "L09-U01.scene.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The rehearsal starts in ten minutes. I was hoping you could stay. Can you? 過去の話か、今の依頼かを判断します。",
+      "answer": "今からのリハーサルに残れるかという依頼です。",
+      "reason": "進行形の過去形だけで決めず、十分後という予定と最後の現在の問いを合わせます。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading"
+      ],
+      "targets": [
+        "L09-U01.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-processing",
+      "stage": "processing",
+      "prompt": "A coordinator had written to a colleague, “Pick two speakers for the final session by Tuesday.” The host later explained that only the guest organization could nominate speakers. Its committee could not meet until Wednesday.\n\nThe coordinator checked the printing schedule. The printer needed a session title and the name of one contact by Tuesday. Speaker names could be added online on Friday, but the printed page would be final. The coordinator proposed this message to the guest organization. “I was hoping you could make an exception and choose both speakers by Tuesday. I would really appreciate it.”\n\n先方の事情と印刷条件を踏まえ、この案が必要以上に強い理由を指摘します。紙面に残る制約と、今後の調整の余地を明示する英文に直してください。",
+      "answer": "The draft asks the committee to move its decision forward even though the printer doesn't need the speakers' names. I would appreciate it if you could send a session title and one contact name by Tuesday. We won't be able to change the printed page after that. Could you let me know whether we can add the speakers' names online on Friday, after your meeting?",
+      "reason": "控えめな言い方を二つ使っていても、先方には通常の手順の変更を求めています。火曜までに要る内容を絞り、会合後の金曜の掲載については同意を確かめます。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-audio-task-1",
+      "stage": "listening",
+      "prompt": "同じ時刻を二度使った理由を、作業の変更と結び付けて説明します。新しい案に残る問題も一つ挙げてください。",
+      "answer": "九時の試験から九時に会うことへの打診に替わりました。会場に入らずマイクを渡せる場所にあるか、または対応者がいるかは未確認です。",
+      "reason": "outside と instead の周辺で提案が変わります。代案を出した人と、承諾する必要がある人を混同しません。　音声を確認　We would appreciate it if you could test the microphone at nine. // We can't get into the hall until ten. // Could someone meet our technician outside at nine instead? She could take the microphone back to the studio.　一人目「九時にマイクを試していただけると助かります」。二人目「十時まで会場に入れません」。一人目「代わりに九時に外でうちの技術者に会える方はいませんか。その者がマイクをスタジオに持ち帰れます」。",
+      "objectiveRefs": [
+        "L09-U01-goal-listening"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ],
+      "sentenceRef": "L09-U01.listening.2"
+    },
+    {
+      "id": "L09-U01-writing",
+      "stage": "writing",
+      "prompt": "同僚向けの Bring the samples to our office at ten. を、初めて会う出展者宛てに書き直します。十時は事務所で担当者が受け取れる時刻です。その時刻に来られなければ、正午までに展示受付に預けてもらえます。相手の都合を確認する一文を添えてください。",
+      "answer": "I was hoping you could bring the samples to our office at ten, when our coordinator will be there to collect them. If that isn't convenient, you can leave them at the exhibition desk by noon. Would either option work for you?",
+      "reason": "時刻ごとに場所と受け渡し方法が違います。十時だけを強制する書き方を避けます。",
+      "objectiveRefs": [
+        "L09-U01-goal-writing"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-speaking",
+      "stage": "speaking",
+      "prompt": "来場者への発表でお客様の写真を一枚紹介したいと打診します。使用先を強調して明示し、「配布物にも載せますか」と聞かれたら、口頭発表の投影だけだと説明し、希望されなければ図に差し替えると伝えます。",
+      "answer": "I was hoping we could show one of your photos during the talk. Would you be comfortable with that? No, it wouldn't go in the handout. We would only show it on the screen during the talk. We can use a diagram instead if you prefer.",
+      "reason": "talk と handout の対照を声に出します。許可を得る前に使用が決まったことにしません。",
+      "objectiveRefs": [
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。明日の正午までにプログラム用の写真を一枚選んでいただけると助かります。お時間がなければ、どのフォルダーを見ればよいかだけ教えてください。写真は私のほうで選べます。",
+      "answer": "I would appreciate it if you could choose a photo for the program by noon tomorrow. If you're short of time, just tell me which folder to look in. I can make the selection myself.",
+      "reason": "同じ文でも、行為の語を際立たせると何を頼むかに、時刻を際立たせるといつまでかに注意を向けられます。相手が既に難しいと答えた時刻を重ねて強めると、催促と受け取られる恐れもあります。",
+      "objectiveRefs": [
+        "L09-U01-goal-listening",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ],
+      "sentenceRef": "L09-U01.worked"
+    },
+    {
+      "id": "L09-U01-audio-task-2",
+      "stage": "revisit",
+      "prompt": "最初の依頼のうち、今すぐ満たさなくてよい条件は何ですか。原画自体が不要になったと言えますか。",
+      "answer": "当座は複製でよく、原画は受け渡し日を合意するまで保管してもらいます。今後も不要とは言えません。",
+      "reason": "did ask で以前の依頼を認めた後、for now と until で扱う期間を分けています。　音声を確認　We did ask for the original drawing, but the exhibition starts tomorrow. A clear copy would help for now. Please keep the original until we agree on a delivery date.　確かに原画をお願いしましたが、展示は明日始まります。今は鮮明な複製でも助かります。受け渡し日を決めるまで原画はお手元に置いてください。",
+      "objectiveRefs": [
+        "L09-U01-goal-listening",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ],
+      "sentenceRef": "L09-U01.listening.3"
+    },
+    {
+      "id": "L09-U01.usage.inconvenience.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。大きなご迷惑にならなければ、開始を遅らせることはできますか。",
+      "answer": "Could you accommodate a later start without causing too much inconvenience?",
+      "reason": "最初の用例と比べましょう。We regret the inconvenience and will try to accommodate your request.　regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "objectiveRefs": [
+        "L09-U01-goal-writing"
+      ],
+      "targets": [
+        "L09-U01.usage.inconvenience",
+        "L09-U01.scene.inconvenience",
+        "L09-U01.scene.accommodate"
+      ]
+    },
+    {
+      "id": "L09-U01.usage.discretion.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。このような配慮ができたのはどなたの裁量によるものですか。",
+      "answer": "Whose discretion allowed you to offer this courtesy?",
+      "reason": "最初の用例と比べましょう。As a courtesy, we used our discretion to extend the deadline.　as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "objectiveRefs": [
+        "L09-U01-goal-writing"
+      ],
+      "targets": [
+        "L09-U01.usage.discretion",
+        "L09-U01.scene.discretion",
+        "L09-U01.scene.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-read-revisit",
+      "stage": "revisit",
+      "prompt": "I would appreciate it if you could lend me a microphone. If you need yours, I can borrow one upstairs. 相手は何を理由に断れますか。",
+      "answer": "自分で使う必要がある場合です。",
+      "reason": "依頼の後で別の借り先を示し、断っても対応できることを伝えています。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading"
+      ],
+      "targets": [
+        "L09-U01.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01-audio-task-3",
+      "stage": "transfer",
+      "prompt": "変更した案を英語で記録します。質問を先に提示し、録音を断ってもよいことと、断った場合の別案を相手に伝えてください。",
+      "answer": "We've suggested recording the introduction before the tour for this group only. Here's what we'd like to ask. If you'd prefer not to be recorded, we can leave the questions with you and follow up in writing.",
+      "reason": "録音への承諾は得ていません。質問の提示は相手の条件であり、それだけで録音してよいことにはなりません。　音声を確認　I was hoping you could stay for the discussion after the tour. // I have to leave as soon as the tour ends. // In that case, could we record your introduction before we start? We would only play it for this group. // I'd have to see the questions first.　一人目「見学後の話し合いまで残っていただけないでしょうか」。二人目「見学が終わり次第出なくてはなりません」。一人目「では始める前にご紹介のお話を録音してもよろしいでしょうか。この一団だけに聞かせます」。二人目「まず質問を拝見しないといけません」。",
+      "objectiveRefs": [
+        "L09-U01-goal-listening",
+        "L09-U01-goal-writing",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ],
+      "sentenceRef": "L09-U01.listening.4"
+    },
+    {
+      "id": "L09-U01-transfer",
+      "stage": "transfer",
+      "prompt": "受け取ったメモは Send a team member to demonstrate the machine at both workshops. です。The first workshop is for new users. The second is for staff who have already seen the machine. Only the first group needs a live demonstration. という追記を踏まえ、協力先に頼む英文を改めます。「二回目は誰も行けません」と言われたら、要件を短く言い直し、補足資料を受け取れるか尋ねます。",
+      "answer": "We would appreciate it if you could send someone to demonstrate the machine at the first workshop for new users. We can run the second workshop ourselves. Could we have a copy of your guide for the staff to refer to?",
+      "reason": "出席の必要を最初の会だけに絞ります。手引きの提供は別の依頼で、出席を引き受けた人への追加の義務とはしません。",
+      "objectiveRefs": [
+        "L09-U01-goal-reading",
+        "L09-U01-goal-writing",
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.focus.appreciate",
+        "L09-U01.courtesy",
+        "L09-U01.sound.courtesy"
+      ]
+    },
+    {
+      "id": "L09-U01.usage.inconvenience.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。その変更には対応できますが、多少の不便が生じます。顧客にどう説明しますか。",
+      "answer": "We can accommodate the change, but it will cause some inconvenience. How would you explain this to a client?",
+      "reason": "最初の用例と比べましょう。We regret the inconvenience and will try to accommodate your request.　regret the inconvenience は改まったお詫びの気持ちを伝えます。try to accommodate は努力を約束する表現です。要望を受け入れると決めた場合には can accommodate と区別します。",
+      "objectiveRefs": [
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.usage.inconvenience",
+        "L09-U01.scene.inconvenience",
+        "L09-U01.scene.accommodate"
+      ]
+    },
+    {
+      "id": "L09-U01.usage.discretion.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ホテルでは責任者の裁量で、厚意として退出時間を遅らせてもらえることがあります。確約されていると思い込まずにどう尋ねますか。",
+      "answer": "A hotel may offer a late checkout as a courtesy at the manager's discretion. How would you ask without assuming it is guaranteed?",
+      "reason": "最初の用例と比べましょう。As a courtesy, we used our discretion to extend the deadline.　as a courtesy で相手への配慮を、at someone's discretion で決める権限がどこにあるかを示します。同じ措置に両方が当てはまることもあります。",
+      "objectiveRefs": [
+        "L09-U01-goal-speaking"
+      ],
+      "targets": [
+        "L09-U01.usage.discretion",
+        "L09-U01.scene.discretion",
+        "L09-U01.scene.courtesy"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U01.column.1",
+      "title": "please が増えた理由を探る",
+      "category": "会話分析・依頼の順序",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ頼み事を二度繰り返したとき、二度目にだけ please が現れたら、頼む仕事が重くなったのか。",
+      "requiredUnitRefs": [
+        "L09-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U01-goal-reading",
+        "L09-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ頼み事を二度繰り返したとき、二度目にだけ please が現れたら、頼む仕事が重くなったのか。",
+          "answerRefs": [
+            "L09-U01.column.1.p2",
+            "L09-U01.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U01.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U01.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U01.column.1.p1",
+          "type": "connection",
+          "body": "夕食の片付けで、Can you put these away?（これ、しまってくれる）と聞きました。相手は In a minute.（ちょっと待って）と言って、皿を洗い続けます。今度は Can you put these away, please? と聞きます。持っていく皿は二枚のままです。頼む量が大きいほど please が必要だという仮説では、何を説明しにくいでしょうか。"
+        },
+        {
+          "id": "L09-U01.column.1.p2",
+          "type": "mechanism",
+          "body": "頼み事を皿の枚数で測れば、最初の発言と次の発言には差がありません。そこで、二度の発言の間に起きたことを書き加えます。相手はすぐにはできないと示し、別の作業を続けました。再び頼む人は相手がそのまま作業する可能性を知っています。二回目の please は、すんなり引き受けてもらえないかもしれない状況に応じて現れたと考える余地があります。"
+        },
+        {
+          "id": "L09-U01.column.1.p3",
+          "type": "evidence",
+          "body": "チャルファウンらが調べた日常のやり取りでは、依頼を試みた千六十件のうち、please を含んだのは六十九件でした。すぐできる軽い頼み事と、時間や費用などを要する大きな頼み事で、出現率はそれぞれ約六％と九％でしたが、統計的に明確な差は検出されませんでした。一方、六十九件中の三十五件では、相手が既にその行為に抵抗を示していました。"
+        },
+        {
+          "id": "L09-U01.column.1.p4",
+          "type": "alternative",
+          "body": "この三十五件を使って、「一度断った人には約半分の確率で please を付けて頼み直す」と予想する人がいます。ここで数えた分母はどれでしょう。please が出た六十九件です。断ったりためらったりした人が全部で何人いたかは、六十九という数からは分かりません。また、先に抵抗が見られなかった例も残っており、please だけを手掛かりに前の返事は復元できません。"
+        },
+        {
+          "id": "L09-U01.column.1.p5",
+          "type": "limitations",
+          "body": "冒頭で変わったのは皿の数より先に、相手の事情について話し手が知っていることです。とはいえ、作業を途中で止める負担は皿の枚数では測れません。重さと会話の経緯を完全に切り離すのも無理があります。本編の顧客宛ての依頼に戻ると、please の語数を調整する前に、相手がすでに難しいと伝えた条件を自分の文が繰り返していないかを見直せます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U01.column.1.c1",
+          "statement": "日常会話の依頼の試み千六十件のうち六十九件に please があり、そのうち三十五件では相手が先に抵抗を示していた。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aPlease",
+              "locator": "小さな依頼と大きな依頼の比較、When Requesters Mark Requests with Please の Unwillingness",
+              "relation": "同じ皿をしまう依頼に二度目だけ please を加える場面を作り、先行する応答と依頼量の二つの説明を検討した。"
+            }
+          ],
+          "limitations": "出現率の差が検出されなかったことは依頼量が無関係という証明にならず、顧客対応での比率も推定できない。",
+          "blockRef": "L09-U01.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aPlease"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U01.column.2",
+      "title": "丁寧に聞こえた声に応じたくなるか",
+      "category": "音声知覚・評価課題",
+      "depth": "phenomenon",
+      "summaryQuestion": "依頼の読み方を二通り試し、一方が丁寧だと評価された。その声なら実際に依頼を引き受けてもらえるのか。",
+      "requiredUnitRefs": [
+        "L09-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U01-goal-reading",
+        "L09-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "依頼の読み方を二通り試し、一方が丁寧だと評価された。その声なら実際に依頼を引き受けてもらえるのか。",
+          "answerRefs": [
+            "L09-U01.column.2.p2",
+            "L09-U01.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U01.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U01.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U01.column.2.p1",
+          "type": "connection",
+          "body": "Could you check the date before we print this?（これを印刷する前に日付を確認していただけますか）を録音するつもりで二通りに読みます。片方は date のところをはっきり、もう片方は全体をゆっくりと。聞き手が「後の方が丁寧」と言いました。これで、引き受けてもらいたいときは二番目を選べばよいと分かったでしょうか。"
+        },
+        {
+          "id": "L09-U01.column.2.p2",
+          "type": "mechanism",
+          "body": "丁寧さを採点する人には、日付を調べるための予定表は要りません。一方で、引き受ける役を演じる人には、印刷まであと一分しかないか、明日まで待てるかが気になるでしょう。聞き手が声から急ぎだと感じれば、丁寧さを低く採点しても先に応じる可能性があります。これは今回立てた仮説です。二種類の評価を同じものとして集めると、こうしたずれは見えなくなります。"
+        },
+        {
+          "id": "L09-U01.column.2.p3",
+          "type": "evidence",
+          "body": "セーケイらは、話す速さや声を出す際の力の入れ方を変えた合成音声で依頼を作りました。ある実験では一つずつ聞いて、どれほど丁寧に聞こえるかを五段階で評価します。別の実験では、同じ文言を読み方の違う二通りで聞き、想定された状況で、どちらの依頼ならより応じそうかを比べます。どちらも同じ程度という選択肢もありました。"
+        },
+        {
+          "id": "L09-U01.column.2.p4",
+          "type": "alternative",
+          "body": "二番目の実験の分析では、速さや発声の力が増すと、その読み方の方に応じそうだという評価が高まる傾向が見られました。ゆっくり話せば必ず頼みを聞いてもらえる、という説明には合いません。ここで「だから date を強めよう」と考えるのも早計です。語のどこを強めるかという条件だけを動かした実験ではなく、著者らも強調位置を残る課題に挙げています。"
+        },
+        {
+          "id": "L09-U01.column.2.p5",
+          "type": "limitations",
+          "body": "さらに、応じそうだという判断と、実際に日付を調べてくれたことにも距離があります。最初の二通りの読み比べで分かるのは、丁寧さを尋ねた相手の評価までです。実務で確かめたいのが締め切りに間に合うかなら、相手に必要な作業と時刻を伝え、実行できるかを答えてもらいます。声で依頼を伝える練習も、相手の返事まで含めると点検の対象が変わります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U01.column.2.c1",
+          "statement": "合成音声の依頼を二通り比べる課題では、速さと発声の力が増すと相対的に応じそうだという評価も高くなる傾向が報告された。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aChoice",
+              "locator": "§§5.3〜6.2 の実験1と2、表3の説明、および強調位置に関する限界",
+              "relation": "丁寧さの評定と、どちらに応じるかの評定を分け、日付確認の依頼を読み比べる自作例に戻った。"
+            }
+          ],
+          "limitations": "聞き手の判断を扱っており、強調位置のみを変えた場合の効果や、職場で実際に引き受ける率は示せない。",
+          "blockRef": "L09-U01.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aChoice"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

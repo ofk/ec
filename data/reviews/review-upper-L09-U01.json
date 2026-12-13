@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L09-U01",
+  "schemaVersion": 1,
+  "entityId": "L09-U01",
+  "contentHash": "e4a6ebeb975bb81625768252a1d01696ca5de7312a16ed0f9b3535adcb55ae1c",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aAppreciate",
+      "locator": "Cambridge Dictionary の米音、感謝と依頼の形",
+      "check": "感謝の対象を受ける it と if you could による依頼の例、感謝を表す語義と発音の指定箇所を確認した。"
+    },
+    {
+      "sourceRef": "aPolite",
+      "locator": "Politeness、過去形と現在の依頼、if を使う依頼",
+      "check": "hope などの過去進行形で現在の依頼を控えめに示せる点と、if を伴う形を確認。催しの中止のような過去にもなり得るため後続の情報を使う。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "British Council、Sentence stress 定義・例・指導例",
+      "check": "話者が示したい内容によって文中で際立たせる語が動く説明を確認。強勢一つで受諾や負担が判別できるとはしていない。"
+    },
+    {
+      "sourceRef": "aPlease",
+      "locator": "Chalfoun ほか、minor と major の依頼、Unwillingness",
+      "check": "69/1060と抵抗の先行35/69、6％と9％に有意差を検出しなかったという記載を原論文と再照合。逆向きの割合へ誤って置き換えるのを防ぐ。"
+    },
+    {
+      "sourceRef": "aChoice",
+      "locator": "§§5.3〜6.3 の二つの評定、表3と限界",
+      "check": "一件ずつの五段階の丁寧さ評定と、二通りで応じそうな方を比べる評定を区別。速さと発声の力への傾向、強調位置についての未検討を確認した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "appreciate は1274位。inconvenience など課題補充4語にはNGSLの順位を付しておらず、L09の語彙配当と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "写真を選ぶ主体を述べた日本語が不自然だった。",
+      "resolution": "「写真は私のほうで選べます」に修正し、依頼を引き受け直す人を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "追加短問が章試験での依頼構文・期限・見積もりと重なり、過去の形だけで依頼の時を決めていた。",
+      "resolution": "開始前の確認を含むリハーサルと、貸せない場合の別の借り先に変更。現在の依頼の根拠と、相手が断る事情が確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "依頼構文と期限、選ぶ写真・使用先の代案を対応させた。改稿後のリハーサルとマイクの短問では、現在の依頼である根拠と断る余地が読み取れる。",
+  "translation": "プログラムの写真選び、原画を当面手元に置くこと、見学前に録音する音声の利用者の限定を確認。accommodate、discretion の語注と訳も対応している。",
+  "scope": "委員の指名と紙面に要る情報の違いを説明し、相手の負担を文法形式だけで判断せず、協力者が行える範囲へ提案を改められる。",
+  "audio": "マイクを受け取る場所や見学前後の依頼が変わる二人のやり取り、強調する語と担当話者、IPAを文字で照合。合成音声の試聴はしていない。",
+  "assessment": "見積もりと数値を扱う章試験から追加短問を切り離した。録音前に質問を確認できることを求めても録音の承諾とは限らず、返答に応じて再調整する転移課題がある。"
+}

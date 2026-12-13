@@ -1,0 +1,1748 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucThread",
+    "ucAnyway",
+    "bPragmatics",
+    "ucNow",
+    "ucMemory",
+    "ngsl"
+  ],
+  "introduction": "一つの事業から、費用を問う話と公平さを問う話が同時に伸びています。途中で前の質問に戻ったり、横から別の説明が入ったりしたとき、何をもって答えが出たとみなせますか。議論を聞き直せるなら、どの論点を誰が引き取った所に戻るかを決めてください。",
+  "summary": "論点の名前だけを並べたメモから、それぞれの結論まで復元できますか。難しければ、各論点を疑問文にしておき、同じ問いに答えている発言だけを下に集め直します。発言者が戻ったと言った場所と、実際に答えが見つかった場所も比べます。",
+  "words": [
+    {
+      "id": "L09-U03.focus.thread",
+      "lemma": "thread",
+      "pos": "名詞",
+      "forms": [
+        "thread",
+        "threads"
+      ],
+      "ipa": "/θrɛd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L09-U03-term-thread",
+        "rightsRef": "formant",
+        "sha256": "2215716d2b0d3350c3221787f82938e7b1f3ddb000330f86b7a65c3e2b4c0dd8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "議論や話の筋",
+      "register": "議論の途中の一言よりも、離れた部分に通うつながりに注目する語です。lose the thread は筋を見失うこと、pick up the thread は話の筋を拾って続けることです。",
+      "selection": "本章の重点語。課題の文脈で選んだ補充語です。",
+      "pattern": "We've lost the thread. The question was whether to renew the lease. // Before we return to that, the lift has been repaired. // Good. Anyway, the rent is still beyond our budget.　一人目「話がそれてしまいました。問題は賃貸契約を更新するかどうかでした」。二人目「そこに戻る前に、エレベーターは修理が済みました」。一人目「よかった。さて、家賃はまだ予算を超えています」。",
+      "exampleRef": "L09-U03.worked"
+    },
+    {
+      "id": "L09-U03.scene.digression",
+      "lemma": "digression",
+      "pos": "名詞",
+      "forms": [
+        "digression"
+      ],
+      "ipa": "/daɪˈɡrɛʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U03-term-digression",
+        "rightsRef": "formant",
+        "sha256": "8f3ab8da452f3a034a53549bf58d64effcb4f331574c7d45746b46d6d01bbcbf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "脱線",
+      "register": "resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Where did the main argument resume after the digression?　脱線後に主な議論が再開したのはどこですか。",
+      "exampleRef": "L09-U03.usage.digression.example"
+    },
+    {
+      "id": "L09-U03.scene.resume",
+      "lemma": "resume",
+      "pos": "動詞",
+      "forms": [
+        "resume",
+        "resumed"
+      ],
+      "ipa": "/rɪˈzum/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U03-term-resume",
+        "rightsRef": "formant",
+        "sha256": "218d6350625763fc972f9230cae0a422ff7da300367ccb9bc85c193df9b36528",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "再開する",
+      "register": "resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Where did the main argument resume after the digression?　脱線後に主な議論が再開したのはどこですか。",
+      "exampleRef": "L09-U03.usage.digression.example"
+    },
+    {
+      "id": "L09-U03.scene.tangent",
+      "lemma": "tangent",
+      "pos": "名詞",
+      "forms": [
+        "tangent"
+      ],
+      "ipa": "/ˈtændʒənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U03-term-tangent",
+        "rightsRef": "formant",
+        "sha256": "54691cb9437f953db9c055bba0829b02bfe24b59a7d3adc77915247de5d0f46e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "脇道",
+      "register": "go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Was the budget a recurring concern or just a tangent?　予算は何度も取り上げられた懸念でしたか、それとも単なる脱線でしたか。",
+      "exampleRef": "L09-U03.usage.tangent.example"
+    },
+    {
+      "id": "L09-U03.scene.recurring",
+      "lemma": "recurring",
+      "pos": "形容詞",
+      "forms": [
+        "recurring"
+      ],
+      "ipa": "/rɪˈkɝɪŋ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U03-term-recurring",
+        "rightsRef": "formant",
+        "sha256": "11edcbd9a46ba6c4436debf05429f0074ed2cb1409b34cfa36a471a80c99c191",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "繰り返し現れる",
+      "register": "go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Was the budget a recurring concern or just a tangent?　予算は何度も取り上げられた懸念でしたか、それとも単なる脱線でしたか。",
+      "exampleRef": "L09-U03.usage.tangent.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U03.thread",
+      "form": "Before we return to ＋ 論点, … ／ Anyway, where were we? ／ To pick up the thread, …",
+      "meaning": "話の流れを案内する語句を談話標識と呼びます。初めの形は復帰を予告しながら、主節で別の話を続けられます。二つ目は会話でどこまで話したかを振り返る問い、三つ目は中断した議論を引き取ると告げる言い方です。",
+      "conditions": "中断前に答えの出ていない問いを控えます。戻るという合図があっても、まず動詞と目的語から今答えようとしている問いを推定します。最初の問いと合わなければ、話し手が同じ話題の別の点に移った可能性を残します。",
+      "contrast": "Anyway, I have to go. ではそのまま会話を終えることもできます。Anyway, we were discussing the rent. なら、脱線の前に扱っていた家賃の話に戻れます。",
+      "exampleRef": "L09-U03.worked"
+    },
+    {
+      "id": "L09-U03.usage.digression",
+      "lexicalRefs": [
+        "L09-U03.scene.digression",
+        "L09-U03.scene.resume"
+      ],
+      "form": "After a brief digression, the speaker resumed the argument about funding.",
+      "meaning": "短い脱線の後、話者は資金をめぐる議論を再開しました。",
+      "conditions": "resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "contrast": "Where did the main argument resume after the digression?　脱線後に主な議論が再開したのはどこですか。",
+      "exampleRef": "L09-U03.usage.digression.example"
+    },
+    {
+      "id": "L09-U03.usage.tangent",
+      "lexicalRefs": [
+        "L09-U03.scene.tangent",
+        "L09-U03.scene.recurring"
+      ],
+      "form": "Her story seemed like a tangent, but trust became a recurring theme.",
+      "meaning": "彼女の話は脇道に思えましたが、信頼がその後何度も現れる主題になりました。",
+      "conditions": "go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "contrast": "Was the budget a recurring concern or just a tangent?　予算は何度も取り上げられた懸念でしたか、それとも単なる脱線でしたか。",
+      "exampleRef": "L09-U03.usage.tangent.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U03.sound.thread",
+      "rule": "いったんここで補足が終わるという所で声の高低の幅を狭め、戻る論点の名前で再び高い所から始める読みを試します。このように声の高さの使い方を切り替えるのが、ここでのピッチの再設定です。",
+      "contrast": "自分の低い声を基準に幅を比べます。別の人の声が高いことを、議論が戻った証拠にはできません。話題の切り替えに伴う傾向を応用した練習で、合成音声にいつも現れるとは限りません。",
+      "exampleRef": "L09-U03.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U03.worked",
+      "en": "We've lost the thread. The question was whether to renew the lease. // Before we return to that, the lift has been repaired. // Good. Anyway, the rent is still beyond our budget.",
+      "ja": "一人目「話がそれてしまいました。問題は賃貸契約を更新するかどうかでした」。二人目「そこに戻る前に、エレベーターは修理が済みました」。一人目「よかった。さて、家賃はまだ予算を超えています」。",
+      "analysis": "一人目が二度目に話す所で rent の高さを出し直し、家賃の議論を続けてみます。修理の完了は更新の判断に関係し得ますが、家賃の問題が解消したとは述べていません。",
+      "audio": {
+        "id": "L09-U03-line-0",
+        "rightsRef": "formant",
+        "sha256": "bae503ed34e41b17f47ac26cf4be5a02753a76d673f832eb53f32370121a60fd",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.thread"
+      ],
+      "tokens": [
+        {
+          "surface": "We've",
+          "gloss": "we have の短縮形、現在完了を作る"
+        },
+        {
+          "surface": "lost",
+          "gloss": "見失った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "thread",
+          "senseRef": "L09-U03.focus.thread"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "question",
+          "gloss": "論点、質問"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "renew",
+          "gloss": "更新する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "lease",
+          "gloss": "賃貸契約"
+        },
+        {
+          "surface": "Before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "return",
+          "gloss": "戻る"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "that",
+          "gloss": "それ、または内容の導入"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "lift",
+          "gloss": "エレベーター"
+        },
+        {
+          "surface": "has",
+          "gloss": "現在完了を作る"
+        },
+        {
+          "surface": "been",
+          "gloss": "受け身の be の過去分詞"
+        },
+        {
+          "surface": "repaired",
+          "gloss": "修理された"
+        },
+        {
+          "surface": "Good",
+          "gloss": "よかった"
+        },
+        {
+          "surface": "Anyway",
+          "gloss": "さて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "rent",
+          "gloss": "家賃"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "beyond",
+          "gloss": "〜を超えて"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "budget",
+          "gloss": "予算"
+        }
+      ]
+    },
+    {
+      "id": "L09-U03.listening.1",
+      "en": "Before we return to the waiting list, one correction. The hall seats ninety, not nineteen. Anyway, where were we? // We were deciding who should get the last three places.",
+      "ja": "一人目「順番待ちの名簿に戻る前に、一点訂正します。会場の定員は十九人ではなく九十人です。さて、どこまで話しましたか」。二人目「最後の三席を誰に割り当てるか決めていたところです」。",
+      "analysis": "where were we の返答では作業中の決定を示しました。名簿に何人いるかは述べていません。",
+      "audio": {
+        "id": "L09-U03-line-1",
+        "rightsRef": "formant",
+        "sha256": "ffa24470063ebedacde6dfbcfdbe4670db82e170057509b27133fe8188f2677d",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.thread"
+      ],
+      "tokens": [
+        {
+          "surface": "Before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "return",
+          "gloss": "戻る"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "waiting",
+          "gloss": "待っている"
+        },
+        {
+          "surface": "list",
+          "gloss": "名簿"
+        },
+        {
+          "surface": "one",
+          "gloss": "一つ、前に出た部屋"
+        },
+        {
+          "surface": "correction",
+          "gloss": "訂正"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "hall",
+          "gloss": "会場"
+        },
+        {
+          "surface": "seats",
+          "gloss": "〜人座れる"
+        },
+        {
+          "surface": "ninety",
+          "gloss": "九十人"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではなく"
+        },
+        {
+          "surface": "nineteen",
+          "gloss": "十九人"
+        },
+        {
+          "surface": "Anyway",
+          "gloss": "さて"
+        },
+        {
+          "surface": "where",
+          "gloss": "どこに"
+        },
+        {
+          "surface": "were",
+          "gloss": "過去の状態や進行を示す"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "were",
+          "gloss": "過去の状態や進行を示す"
+        },
+        {
+          "surface": "deciding",
+          "gloss": "決めるところ"
+        },
+        {
+          "surface": "who",
+          "gloss": "誰が"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜したらよい"
+        },
+        {
+          "surface": "get",
+          "gloss": "得る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "three",
+          "gloss": "三つの"
+        },
+        {
+          "surface": "places",
+          "gloss": "席"
+        }
+      ]
+    },
+    {
+      "id": "L09-U03.listening.2",
+      "en": "We need a fair way to assign rehearsal rooms. One moment. Is the piano still in the small room? // It is, but the lock is broken. // Can we use the room? // Yes, if someone stays by the door. // Good. Back to the rooms. Can we give each group a turn in the larger one?",
+      "ja": "一人目「練習室の割り当てを公平にする必要があります。少し待ってください。ピアノはまだ小さい部屋ですか」。二人目「そうです。ただ、鍵が壊れています」。一人目「その部屋は使えますか」。二人目「誰かが扉のそばにいれば使えます」。一人目「よかった。では部屋の話に戻ります。各グループが大きい部屋を順番に使えるようにできますか」。",
+      "analysis": "同じ rooms でも、鍵の相談は小さい部屋の利用条件、最後の問いは大きい部屋の配分に関わります。",
+      "audio": {
+        "id": "L09-U03-line-2",
+        "rightsRef": "formant",
+        "sha256": "dd6fdb3c1fc74aa7a02c00b2e26a7dbdef6062e254e977b4f922d70dddf5b398",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.thread"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "fair",
+          "gloss": "公平な"
+        },
+        {
+          "surface": "way",
+          "gloss": "方法"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "assign",
+          "gloss": "割り当てる"
+        },
+        {
+          "surface": "rehearsal",
+          "gloss": "練習用の"
+        },
+        {
+          "surface": "rooms",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "One",
+          "gloss": "一つ、前に出た部屋"
+        },
+        {
+          "surface": "moment",
+          "gloss": "少しの間"
+        },
+        {
+          "surface": "Is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "piano",
+          "gloss": "ピアノ"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さい"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "lock",
+          "gloss": "錠"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "broken",
+          "gloss": "壊れた"
+        },
+        {
+          "surface": "Can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜なら"
+        },
+        {
+          "surface": "someone",
+          "gloss": "誰か"
+        },
+        {
+          "surface": "stays",
+          "gloss": "とどまる"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜のそばに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "door",
+          "gloss": "扉"
+        },
+        {
+          "surface": "Good",
+          "gloss": "よかった"
+        },
+        {
+          "surface": "Back",
+          "gloss": "話を戻して"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "rooms",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "Can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "give",
+          "gloss": "与える"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "group",
+          "gloss": "グループ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "turn",
+          "gloss": "順番"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "larger",
+          "gloss": "より大きい"
+        },
+        {
+          "surface": "one",
+          "gloss": "一つ、前に出た部屋"
+        }
+      ]
+    },
+    {
+      "id": "L09-U03.listening.3",
+      "en": "The survey found that readers wanted longer articles. Now, a word about the price. It hasn't changed. // Was that in the survey too? // No, I checked the bills. Anyway, back to the survey. Only subscribers were invited to reply.",
+      "ja": "一人目「調査では、読者がもっと長い記事を求めていると分かりました。さて、価格について一言。変わっていません」。二人目「それも調査に載っていたのですか」。一人目「いいえ、請求書で確認しました。調査に戻ります。回答を求めたのは定期購読者だけです」。",
+      "analysis": "that は価格の話です。back to の後ろで戻った対象を確認し、Only がどの情報に制約を加えるかを取り直します。",
+      "audio": {
+        "id": "L09-U03-line-3",
+        "rightsRef": "formant",
+        "sha256": "15f7dc29e06068016b03974901ff4a28deaf524f9831a5dbd044eaea115f6842",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.thread"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "found",
+          "gloss": "明らかにした"
+        },
+        {
+          "surface": "that",
+          "gloss": "それ、または内容の導入"
+        },
+        {
+          "surface": "readers",
+          "gloss": "読者"
+        },
+        {
+          "surface": "wanted",
+          "gloss": "求めた"
+        },
+        {
+          "surface": "longer",
+          "gloss": "もっと長い"
+        },
+        {
+          "surface": "articles",
+          "gloss": "記事"
+        },
+        {
+          "surface": "Now",
+          "gloss": "さて"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "word",
+          "gloss": "一言"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "price",
+          "gloss": "価格"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは"
+        },
+        {
+          "surface": "hasn't",
+          "gloss": "has not の短縮形、現在完了の否定"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変わった"
+        },
+        {
+          "surface": "Was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "that",
+          "gloss": "それ、または内容の導入"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜も"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確認した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bills",
+          "gloss": "請求書"
+        },
+        {
+          "surface": "Anyway",
+          "gloss": "さて"
+        },
+        {
+          "surface": "back",
+          "gloss": "話を戻して"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "subscribers",
+          "gloss": "定期購読者"
+        },
+        {
+          "surface": "were",
+          "gloss": "過去の状態や進行を示す"
+        },
+        {
+          "surface": "invited",
+          "gloss": "回答を求められた"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "reply",
+          "gloss": "回答する"
+        }
+      ]
+    },
+    {
+      "id": "L09-U03.listening.4",
+      "en": "We're trying to keep the pool open longer. Before I forget, did we settle the question of school visits? // Yes, they'll stay on Mondays. But the extra bus will only run until June. // Let's pick up the thread. We have enough staff to stay open later on weekdays. // Except on Mondays. The school groups need a second instructor then.",
+      "ja": "一人目「プールの営業時間を延ばそうとしています。忘れないうちに、学校の利用は決まりましたか」。二人目「はい、月曜のままです。ただ増便は六月までです」。一人目「本題に戻りましょう。営業時間を延ばすなら、平日の人手は十分です」。二人目「月曜は別です。その日は学校の団体に指導員がもう一人必要です」。",
+      "analysis": "交通の補足に出た六月を学校利用の終了日にはできません。一方、月曜の指導員という情報は、補足で出た学校利用と復帰後の営業時間を結び付けます。",
+      "audio": {
+        "id": "L09-U03-line-4",
+        "rightsRef": "formant",
+        "sha256": "7a9a5a2cca8c619f356be148c27afe215aa754cdd2650b8c71b63b245ac30ed4",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.thread"
+      ],
+      "tokens": [
+        {
+          "surface": "We're",
+          "gloss": "we are の短縮形、進行中を示す"
+        },
+        {
+          "surface": "trying",
+          "gloss": "試みている"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "keep",
+          "gloss": "〜の状態にする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "pool",
+          "gloss": "プール"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "longer",
+          "gloss": "もっと長い"
+        },
+        {
+          "surface": "Before",
+          "gloss": "〜する前に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "forget",
+          "gloss": "忘れる"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "settle",
+          "gloss": "決着をつける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "question",
+          "gloss": "論点、質問"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校の"
+        },
+        {
+          "surface": "visits",
+          "gloss": "訪問"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "they'll",
+          "gloss": "they will の短縮形、今後の予定"
+        },
+        {
+          "surface": "stay",
+          "gloss": "そのままでいる、状態を続ける"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Mondays",
+          "gloss": "月曜ごとに"
+        },
+        {
+          "surface": "But",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "extra",
+          "gloss": "追加の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "will",
+          "gloss": "今後の動作を示す"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "run",
+          "gloss": "運行する"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜まで"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        },
+        {
+          "surface": "Let's",
+          "gloss": "〜しましょう"
+        },
+        {
+          "surface": "pick",
+          "gloss": "pick up で再び取り上げる"
+        },
+        {
+          "surface": "up",
+          "gloss": "pick up で再び取り上げる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "thread",
+          "gloss": "議論や話の筋"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "いる、ある"
+        },
+        {
+          "surface": "enough",
+          "gloss": "十分な"
+        },
+        {
+          "surface": "staff",
+          "gloss": "人員"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作、向かう先を示す"
+        },
+        {
+          "surface": "stay",
+          "gloss": "そのままでいる、状態を続ける"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "later",
+          "gloss": "より遅くまで"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "weekdays",
+          "gloss": "平日"
+        },
+        {
+          "surface": "Except",
+          "gloss": "〜を除き"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Mondays",
+          "gloss": "月曜ごとに"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校の"
+        },
+        {
+          "surface": "groups",
+          "gloss": "団体"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "second",
+          "gloss": "もう一人の"
+        },
+        {
+          "surface": "instructor",
+          "gloss": "指導員"
+        },
+        {
+          "surface": "then",
+          "gloss": "そのとき"
+        }
+      ]
+    },
+    {
+      "id": "L09-U03.usage.digression.example",
+      "en": "After a brief digression, the speaker resumed the argument about funding.",
+      "ja": "短い脱線の後、話者は資金をめぐる議論を再開しました。",
+      "analysis": "resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "audio": {
+        "id": "L09-U03-line-5",
+        "rightsRef": "formant",
+        "sha256": "30b6c0d0e68a7b89c21247cc75421aab22d422eb057fe2cf75cfc1b4ba40bbad",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.usage.digression"
+      ],
+      "tokens": [
+        {
+          "surface": "After",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "brief",
+          "gloss": "短い"
+        },
+        {
+          "surface": "digression",
+          "senseRef": "L09-U03.scene.digression"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "speaker",
+          "gloss": "話者"
+        },
+        {
+          "surface": "resumed",
+          "senseRef": "L09-U03.scene.resume"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "argument",
+          "gloss": "議論"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜をめぐる"
+        },
+        {
+          "surface": "funding",
+          "gloss": "資金"
+        }
+      ]
+    },
+    {
+      "id": "L09-U03.usage.tangent.example",
+      "en": "Her story seemed like a tangent, but trust became a recurring theme.",
+      "ja": "彼女の話は脇道に思えましたが、信頼がその後何度も現れる主題になりました。",
+      "analysis": "go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "audio": {
+        "id": "L09-U03-line-6",
+        "rightsRef": "formant",
+        "sha256": "b95df6eb7a52df39c9ff5fdb3a1513e636351dc84063e0f12d599cff523e13f2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U03.usage.tangent"
+      ],
+      "tokens": [
+        {
+          "surface": "Her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "story",
+          "gloss": "話"
+        },
+        {
+          "surface": "seemed",
+          "gloss": "〜のようだった"
+        },
+        {
+          "surface": "like",
+          "gloss": "〜のように"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "tangent",
+          "senseRef": "L09-U03.scene.tangent"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "trust",
+          "gloss": "信頼"
+        },
+        {
+          "surface": "became",
+          "gloss": "〜になった"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "recurring",
+          "senseRef": "L09-U03.scene.recurring"
+        },
+        {
+          "surface": "theme",
+          "gloss": "主題"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U03-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Before I go back to the vote, let me correct the attendance figures. We had forty members in the room. Forty は投票数として引用できますか。",
+      "answer": "できません。四十人はその場にいた会員です。",
+      "reason": "go back が見えても Before の中です。今の発言で訂正している対象は出席者数です。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「長い談話の構造・複数の論点」の手掛かりを探します。",
+      "answer": "Before we return to ＋ 論点, … ／ Anyway, where were we? ／ To pick up the thread, …",
+      "reason": "議論の途中の一言よりも、離れた部分に通うつながりに注目する語です。lose the thread は筋を見失うこと、pick up the thread は話の筋を拾って続けることです。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading",
+        "L09-U03-goal-listening",
+        "L09-U03-goal-writing",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.scene.digression",
+        "L09-U03.scene.resume",
+        "L09-U03.scene.tangent",
+        "L09-U03.scene.recurring",
+        "L09-U03.thread",
+        "L09-U03.usage.digression",
+        "L09-U03.usage.tangent",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「話がそれてしまいました。問題は賃貸契約を更新するかどうかでした」。二人目「そこに戻る前に、エレベーターは修理が済みました」。一人目「よかった。さて、家賃はまだ予算を超えています」。",
+      "answer": "We've lost the thread. The question was whether to renew the lease. // Before we return to that, the lift has been repaired. // Good. Anyway, the rent is still beyond our budget.",
+      "reason": "一人目が二度目に話す所で rent の高さを出し直し、家賃の議論を続けてみます。修理の完了は更新の判断に関係し得ますが、家賃の問題が解消したとは述べていません。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading",
+        "L09-U03-goal-writing",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-completion",
+      "stage": "completion",
+      "prompt": "議論を一時中断してから元の話を再開します。To pick ___ the thread, how much paint do we need? に up と out のどちらを入れますか。",
+      "answer": "up",
+      "reason": "pick up the thread が中断していた議論を続ける合図です。前に出た塗料の必要量の問いを取り直します。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading",
+        "L09-U03-goal-writing"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "数字を復唱し、訂正と元の論点を別々の英語の文にします。",
+      "answer": "The hall seats ninety, not nineteen. We still need to decide who gets the last three places.",
+      "reason": "where were we の返答では作業中の決定を示しました。名簿に何人いるかは述べていません。　音声を確認　Before we return to the waiting list, one correction. The hall seats ninety, not nineteen. Anyway, where were we? // We were deciding who should get the last three places.　一人目「順番待ちの名簿に戻る前に、一点訂正します。会場の定員は十九人ではなく九十人です。さて、どこまで話しましたか」。二人目「最後の三席を誰に割り当てるか決めていたところです」。",
+      "objectiveRefs": [
+        "L09-U03-goal-listening",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ],
+      "sentenceRef": "L09-U03.listening.1"
+    },
+    {
+      "id": "L09-U03.usage.digression.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。短い脱線の後、話者は資金をめぐる議論を再開しました。",
+      "answer": "After a brief digression, the speaker resumed the argument about funding.",
+      "reason": "resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "objectiveRefs": [
+        "L09-U03-goal-writing",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.usage.digression",
+        "L09-U03.scene.digression",
+        "L09-U03.scene.resume"
+      ]
+    },
+    {
+      "id": "L09-U03.usage.tangent.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼女の話は脇道に思えましたが、信頼がその後何度も現れる主題になりました。",
+      "answer": "Her story seemed like a tangent, but trust became a recurring theme.",
+      "reason": "go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "objectiveRefs": [
+        "L09-U03-goal-writing",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.usage.tangent",
+        "L09-U03.scene.tangent",
+        "L09-U03.scene.recurring"
+      ]
+    },
+    {
+      "id": "L09-U03-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Before we settle the timetable, has anyone found the key? 中断した議題と割り込んだ質問を分けます。",
+      "answer": "未決の日程の話に、鍵が見つかったかという質問が入ります。",
+      "reason": "before の中に先送りした話題を置き、主節で別件を尋ねます。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading"
+      ],
+      "targets": [
+        "L09-U03.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-processing",
+      "stage": "processing",
+      "prompt": "The archive committee is considering a permanent ban on removing original letters from the reading room. Before we come back to the condition of the paper, which prompted the proposal, let me answer a question about insurance. Our policy covers material in transit, provided a member of staff accompanies it. Paying a courier does not satisfy that condition.\n\nNow, the paper. In a sample of eighty letters, six showed damage along the folds. All six had been exhibited, but so had most of the undamaged letters. We have no record of which letters were opened during transport.\n\nA colleague has asked whether insurance would pay for repairs. I'll leave that to the insurer. To pick up the thread, our conservator wants to compare photographs taken before and after each exhibition before recommending a ban. 何が最初の問題で、途中で同じ分野の別の問いがどこまで処理されましたか。委員会向けの英語の記録で、提案から最終判断に進めない理由を、比較の不足と補償の範囲に分けてください。",
+      "answer": "The proposal concerned possible damage to the paper. The policy covers transport with a member of staff, but payment for repairs remains unconfirmed. Most undamaged letters had also been exhibited, so exhibition alone does not identify the cause. The conservator wants photographs from before and after each exhibition compared before recommending a ban.",
+      "reason": "最初の復帰後は紙の損傷、次の横道では修理代の補償に移りました。最後の復帰が引き取るのは保存の専門家の判断です。保険の条件を満たしても、展示や輸送と損傷の因果は決まりません。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-audio-task-1",
+      "stage": "listening",
+      "prompt": "一人目はどこで元の目的に戻りましたか。二人目が答えた条件だけで最後の案が実現すると言えますか。",
+      "answer": "Back to the rooms. の後で、公平に利用する方法を検討し直しました。小さい部屋を使える条件だけでは、大きい部屋を全員で順番に使えるかは決まりません。",
+      "reason": "同じ rooms でも、鍵の相談は小さい部屋の利用条件、最後の問いは大きい部屋の配分に関わります。　音声を確認　We need a fair way to assign rehearsal rooms. One moment. Is the piano still in the small room? // It is, but the lock is broken. // Can we use the room? // Yes, if someone stays by the door. // Good. Back to the rooms. Can we give each group a turn in the larger one?　一人目「練習室の割り当てを公平にする必要があります。少し待ってください。ピアノはまだ小さい部屋ですか」。二人目「そうです。ただ、鍵が壊れています」。一人目「その部屋は使えますか」。二人目「誰かが扉のそばにいれば使えます」。一人目「よかった。では部屋の話に戻ります。各グループが大きい部屋を順番に使えるようにできますか」。",
+      "objectiveRefs": [
+        "L09-U03-goal-listening"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ],
+      "sentenceRef": "L09-U03.listening.2"
+    },
+    {
+      "id": "L09-U03-writing",
+      "stage": "writing",
+      "prompt": "古書店で、予約済みの本を棚に何日残すか検討中です。途中で引き取りの本人確認を尋ねられ、控えの番号で照合する方式だと答えました。本題に戻り、遠方の人は来店に一週間かかるとの発言がありました。英語の報告を書き、保管期間が合意済みか、これから確かめる点が何かを明記します。",
+      "answer": "The discussion concerned how long to hold reserved books. A question about collection came up. We explained that staff check the number on the receipt. One speaker brought us back to the holding period by noting that distant customers need a week to get here. We haven't settled on a period. How many reservations come from outside town?",
+      "reason": "確認方法は既存の仕組み、一週間は来店に要すると一人が述べた日数です。保管期間を一週間以上にすることもまだ決まっていません。",
+      "objectiveRefs": [
+        "L09-U03-goal-writing"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-speaking",
+      "stage": "speaking",
+      "prompt": "司会として、外国語の講座を増やすか討議しています。会場を尋ねられたら、今期は二階で来期は未定と答えます。本題に戻る合図で声の幅を取り直し、希望言語の調査に進んでください。「では講座を増やすのですね」に、まだ決まっていない点を二つ整理して応じます。",
+      "answer": "We're considering more language classes. On the question of space, we're on the second floor this term. We don't have a room for next term yet. Now, back to demand. Which languages have people requested? We haven't decided whether to add classes, and we haven't settled on a room for next term.",
+      "reason": "授業内容の検討を会場の説明で中断し、demand を一段高く出す練習ができます。需要を確かめることは増設を決めることと違います。",
+      "objectiveRefs": [
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「話がそれてしまいました。問題は賃貸契約を更新するかどうかでした」。二人目「そこに戻る前に、エレベーターは修理が済みました」。一人目「よかった。さて、家賃はまだ予算を超えています」。",
+      "answer": "We've lost the thread. The question was whether to renew the lease. // Before we return to that, the lift has been repaired. // Good. Anyway, the rent is still beyond our budget.",
+      "reason": "いったんここで補足が終わるという所で声の高低の幅を狭め、戻る論点の名前で再び高い所から始める読みを試します。このように声の高さの使い方を切り替えるのが、ここでのピッチの再設定です。",
+      "objectiveRefs": [
+        "L09-U03-goal-listening",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ],
+      "sentenceRef": "L09-U03.worked"
+    },
+    {
+      "id": "L09-U03-audio-task-2",
+      "stage": "revisit",
+      "prompt": "最初の人の二つの根拠を区別し、復帰後の情報でどの主張を限定しますか。",
+      "answer": "価格は請求書、記事の長さへの希望は調査に基づきます。調査の対象は定期購読者だけで、全読者が長い記事を望むとは言えません。",
+      "reason": "that は価格の話です。back to の後ろで戻った対象を確認し、Only がどの情報に制約を加えるかを取り直します。　音声を確認　The survey found that readers wanted longer articles. Now, a word about the price. It hasn't changed. // Was that in the survey too? // No, I checked the bills. Anyway, back to the survey. Only subscribers were invited to reply.　一人目「調査では、読者がもっと長い記事を求めていると分かりました。さて、価格について一言。変わっていません」。二人目「それも調査に載っていたのですか」。一人目「いいえ、請求書で確認しました。調査に戻ります。回答を求めたのは定期購読者だけです」。",
+      "objectiveRefs": [
+        "L09-U03-goal-listening",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ],
+      "sentenceRef": "L09-U03.listening.3"
+    },
+    {
+      "id": "L09-U03.usage.digression.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。脱線後に主な議論が再開したのはどこですか。",
+      "answer": "Where did the main argument resume after the digression?",
+      "reason": "最初の用例と比べましょう。After a brief digression, the speaker resumed the argument about funding.　resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "objectiveRefs": [
+        "L09-U03-goal-writing"
+      ],
+      "targets": [
+        "L09-U03.usage.digression",
+        "L09-U03.scene.digression",
+        "L09-U03.scene.resume"
+      ]
+    },
+    {
+      "id": "L09-U03.usage.tangent.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。予算は何度も取り上げられた懸念でしたか、それとも単なる脱線でしたか。",
+      "answer": "Was the budget a recurring concern or just a tangent?",
+      "reason": "最初の用例と比べましょう。Her story seemed like a tangent, but trust became a recurring theme.　go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "objectiveRefs": [
+        "L09-U03-goal-writing"
+      ],
+      "targets": [
+        "L09-U03.usage.tangent",
+        "L09-U03.scene.tangent",
+        "L09-U03.scene.recurring"
+      ]
+    },
+    {
+      "id": "L09-U03-read-revisit",
+      "stage": "revisit",
+      "prompt": "To pick up the thread, we still need a venue. The chairs, incidentally, have arrived. 再開した論点と挿話を区別します。",
+      "answer": "主題は会場の確保、椅子の到着は付記です。",
+      "reason": "pick up the thread は復帰を示し、incidentally が補足を区切ります。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading"
+      ],
+      "targets": [
+        "L09-U03.thread"
+      ]
+    },
+    {
+      "id": "L09-U03-audio-task-3",
+      "stage": "transfer",
+      "prompt": "運営向けに復帰後の訂正を英語で記します。「六月で月曜の学校利用も終わりますか」と聞かれたら、根拠と次の確認を英語で返します。",
+      "answer": "Staffing looks adequate for longer hours from Tuesday to Friday. Monday needs a second instructor for school groups. June refers to the extra bus. Can we check the schools' plans for July?",
+      "reason": "交通の補足に出た六月を学校利用の終了日にはできません。一方、月曜の指導員という情報は、補足で出た学校利用と復帰後の営業時間を結び付けます。　音声を確認　We're trying to keep the pool open longer. Before I forget, did we settle the question of school visits? // Yes, they'll stay on Mondays. But the extra bus will only run until June. // Let's pick up the thread. We have enough staff to stay open later on weekdays. // Except on Mondays. The school groups need a second instructor then.　一人目「プールの営業時間を延ばそうとしています。忘れないうちに、学校の利用は決まりましたか」。二人目「はい、月曜のままです。ただ増便は六月までです」。一人目「本題に戻りましょう。営業時間を延ばすなら、平日の人手は十分です」。二人目「月曜は別です。その日は学校の団体に指導員がもう一人必要です」。",
+      "objectiveRefs": [
+        "L09-U03-goal-listening",
+        "L09-U03-goal-writing",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ],
+      "sentenceRef": "L09-U03.listening.4"
+    },
+    {
+      "id": "L09-U03-transfer",
+      "stage": "transfer",
+      "prompt": "調査委員長の走り書きです。Main question — Should the market open earlier? Aside — deliveries delayed by parking restrictions. Return — sellers favor it, buyers not asked. 追加の連絡は Parking rules change next week. です。翌週になれば早朝営業を支持できるか、出店者と買い物客の両方が読む英語の要約を作ります。「駐車の件はもう無関係ですね」に、元の問いとつながる情報を一つ尋ねてください。",
+      "answer": "The committee considered an earlier opening. A separate discussion concerned parking delays. When the committee returned to opening hours, members heard that sellers favored the change but buyers had not been consulted. The new parking rules alone won't tell us whether buyers will come earlier. Will the rules allow sellers to unload before the proposed opening time?",
+      "reason": "駐車規則の変更と買い物客の意見は別です。一方で搬入が間に合うかは営業時間の実現性に関係します。",
+      "objectiveRefs": [
+        "L09-U03-goal-reading",
+        "L09-U03-goal-writing",
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.focus.thread",
+        "L09-U03.thread",
+        "L09-U03.sound.thread"
+      ]
+    },
+    {
+      "id": "L09-U03.usage.digression.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。議長はその逸話を脱線と呼びました。話者を軽んじずに討論をどう再開しますか。",
+      "answer": "The chair called the story a digression. How would you resume the debate without dismissing the speaker?",
+      "reason": "最初の用例と比べましょう。After a brief digression, the speaker resumed the argument about funding.　resume の後に再開するものを直接置く形と、議論自体を主語にして再開を伝える形があります。何に戻ったかを聞き取ります。",
+      "objectiveRefs": [
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.usage.digression",
+        "L09-U03.scene.digression",
+        "L09-U03.scene.resume"
+      ]
+    },
+    {
+      "id": "L09-U03.usage.tangent.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。脇道に聞こえた話が、繰り返される問いを導入しました。討論の中でその問いをたどってください。",
+      "answer": "What sounded like a tangent introduced a recurring question. Trace that question across the debate.",
+      "reason": "最初の用例と比べましょう。Her story seemed like a tangent, but trust became a recurring theme.　go off on a tangent は話が脇道にそれることです。後の発言で同じ話題が繰り返されると、初めの位置付けを見直せます。",
+      "objectiveRefs": [
+        "L09-U03-goal-speaking"
+      ],
+      "targets": [
+        "L09-U03.usage.tangent",
+        "L09-U03.scene.tangent",
+        "L09-U03.scene.recurring"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U03.column.1",
+      "title": "Now だけで一つのまとまりなら「さて」か",
+      "category": "談話標識と音声のまとまり",
+      "depth": "phenomenon",
+      "summaryQuestion": "一語だけ区切って聞こえる now に印を付ければ、話の流れを変える合図を拾えるか。",
+      "requiredUnitRefs": [
+        "L09-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U03-goal-reading",
+        "L09-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "一語だけ区切って聞こえる now に印を付ければ、話の流れを変える合図を拾えるか。",
+          "answerRefs": [
+            "L09-U03.column.1.p2",
+            "L09-U03.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U03.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U03.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U03.column.1.p1",
+          "type": "connection",
+          "body": "途中で会場の空き具合を確認した司会者が、Now, we need a chair. と言いました。chair はここでは議長役です。「さて、議長役が要ります」と話を進めたのでしょうか。それとも「今は議長役が要ります」と、以前とは違う事情を述べたのでしょうか。文章を見ないで聞いたときに now が単独で一つのまとまりを作ったように感じるなら、前者として書き留めてよいでしょうか。"
+        },
+        {
+          "id": "L09-U03.column.1.p2",
+          "type": "mechanism",
+          "body": "声の高さやリズムで区切られるまとまりを調べます。単語が別々に書かれることや、必ず前後に無音を置くこととは違います。now だけでひとまとまりなら議論の区切りだという仮説を、二つの向きから試します。区切って発音した now はみな合図として使われるか。合図として使った now はみな一語で区切って発音されるか。この二問は同じように見えて、数え始める集合が違います。"
+        },
+        {
+          "id": "L09-U03.column.1.p3",
+          "type": "evidence",
+          "body": "ハーシュバーグとリットマンは、ラジオの電話相談番組から得た四十八例を扱いました。論文の第四節では、談話の流れを示す合図としての用例が三十一件、そうでない用例が十七件です。前者のうち、音調上のまとまりか、その中の一段小さいまとまりを一語で作った例が十三件ありました。後者にはその形がありませんでした。"
+        },
+        {
+          "id": "L09-U03.column.1.p4",
+          "type": "alternative",
+          "body": "この資料で一語に区切ることだけを判定に使えば、拾った十三件は全て合図の側です。ところが、合図三十一件から見ると十八件を拾い損ねます。そこで著者らがさらに調べたのが、より長いまとまりのどの位置に現れ、声の高さがどう動くかです。単独でない例でも、最初に現れやすいか、後ろの方に来るかに傾向の違いがありました。"
+        },
+        {
+          "id": "L09-U03.column.1.p5",
+          "type": "limitations",
+          "body": "番組内の小さな標本で十三件に誤りがないことを、他の会議での保証にはできません。Now の前で「いつ必要ですか」と問われていたら、一語で Now. と返して時を言うこともできます。逆に合図と判断できても、本題への復帰か別件の導入かまでは決まりません。議長を決める問いが前に残っていたかを確認してから、メモのどこに足すか決めましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U03.column.1.c1",
+          "statement": "電話相談番組からの四十八例中、談話標識の三十一例のうち十三例は音調上の句またはその内部の句を単独でなし、談話標識でない十七例には単独例がなかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucNow",
+              "locator": "§4 表1前後と節内での位置の検討、表4の前後",
+              "relation": "拾った例が正しいかという問いと、必要な例を全て拾えるかという問いを、抽出方向を変えて計算した。"
+            }
+          ],
+          "limitations": "この標本での区切り方だけの結果であり、別の発話環境での正確さや復帰先まで保証しない。",
+          "blockRef": "L09-U03.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucNow"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U03.column.2",
+      "title": "割り込みの後、議題名だけで戻れるか",
+      "category": "認知心理学と作業の再開",
+      "depth": "phenomenon",
+      "summaryQuestion": "議題を一つ書き残せるなら、割り込みが終わってから見る単語と、割り込みの前にも見た単語では、戻りやすさに違いが生じ得るか。",
+      "requiredUnitRefs": [
+        "L09-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U03-goal-reading",
+        "L09-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "議題を一つ書き残せるなら、割り込みが終わってから見る単語と、割り込みの前にも見た単語では、戻りやすさに違いが生じ得るか。",
+          "answerRefs": [
+            "L09-U03.column.2.p2",
+            "L09-U03.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U03.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U03.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U03.column.2.p1",
+          "type": "connection",
+          "body": "委員会の記録役です。貸出条件について、費用を話し合った後、返却期限を決めるところで急な電話が入りました。電話の後に画面へ出す語は Loan（貸出）か Return date（返却日）のどちらにしますか。後者なら、費用と期限を混同しにくいと予測できます。では、同じ Return date を後で出す場合でも、電話に出る前に表示しておく意味があるでしょうか。"
+        },
+        {
+          "id": "L09-U03.column.2.p2",
+          "type": "mechanism",
+          "body": "話を再開するには、どこまで決まり、次に何をするつもりだったかを思い出す必要があります。覚えておく作業と、そのとき目の前にある手がかりとを結び付けられれば、後で同じ手がかりを見た時点で、途中の作業を呼び戻しやすいかもしれません。この考え方では、後から見て詳しい言葉かどうかに加え、中断前に何と結び付いていたかが問題になります。"
+        },
+        {
+          "id": "L09-U03.column.2.p3",
+          "type": "evidence",
+          "body": "ホジェッツとジョーンズの実験報告の抄録には、「ロンドン塔」と呼ばれる問題を解く途中に別の課題を入れた例があります。中断前に準備できると、再開に伴う時間の負担が小さくなりました。中断に入るまでの短い時間に視覚的な手がかりを覚えられた場合は元の目標を思い出しやすく、後でその手がかりを変えると妨げになったと報告されています。"
+        },
+        {
+          "id": "L09-U03.column.2.p4",
+          "type": "alternative",
+          "body": "別の説明は、単に作業を止める前の時間が長ければ、頭の中で次の作業を繰り返せるというものです。会議で試すなら、中断前の時間をそろえ、どの人にも後では Return date と見せます。一方には前にも Return date、もう一方には意味の近い Due date（期限）を見せます。同じ語を繰り返した方だけが早ければ、準備時間の長さだけでは説明しにくくなります。単語のなじみやすさを分けるには、後で見せる語も入れ替えて比べます。"
+        },
+        {
+          "id": "L09-U03.column.2.p5",
+          "type": "limitations",
+          "body": "これは会議への応用を調べるための自作の案です。元の研究で表示語を比べたわけではなく、ここで確認できたのは抄録です。早く話し始めても、決まった費用を再び議題にしたのなら再開に成功したとは言えません。中断前から同じ問いを見える所に残す意味はあり得ますが、戻るまでの時間と、正しい問いに戻れたかを別々に測る必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U03.column.2.c1",
+          "statement": "ロンドン塔課題で中断前に準備できる場合の再開時間の負担軽減と、手がかりの変更による目標の想起の妨げが報告された。",
+          "status": "pedagogical_analogy",
+          "evidence": [
+            {
+              "sourceRef": "ucMemory",
+              "locator": "PubMed 掲載の抄録、準備機会と視覚的手がかりを変更した場合",
+              "relation": "会議の中断前後で同じ語を見せる場合と類義語に替える場合を比べる独自案を組み立てた。"
+            }
+          ],
+          "limitations": "抄録のみを確認した。原実験は英語会議の再開を測ったものではなく、この方法の有効性や最適な表示語を支持する実測はない。",
+          "blockRef": "L09-U03.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucMemory"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

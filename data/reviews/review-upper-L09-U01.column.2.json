@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U01.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U01.column.2",
+  "contentHash": "11f319b7d678f454cf2eab9030e77ad6ea74569c41332a1abd780e0e8877d855",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aChoice",
+      "locator": "§§5.3〜6.3 の二つの評定、表3と限界",
+      "check": "一件ずつの五段階の丁寧さ評定と、二通りで応じそうな方を比べる評定を区別。速さと発声の力への傾向、強調位置についての未検討を確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "写真を選ぶ主体を述べた日本語が不自然だった。",
+      "resolution": "「写真は私のほうで選べます」に修正し、依頼を引き受け直す人を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "追加短問が章試験での依頼構文・期限・見積もりと重なり、過去の形だけで依頼の時を決めていた。",
+      "resolution": "開始前の確認を含むリハーサルと、貸せない場合の別の借り先に変更。現在の依頼の根拠と、相手が断る事情が確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "声をどう読むかの問いを丁寧さ、応じる見込み、実際の行動に分けた。例文中の語の位置と速度の差が交絡することに沿って、原論文の効果を強勢位置には広げない。"
+}

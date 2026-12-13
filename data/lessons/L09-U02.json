@@ -1,0 +1,1505 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U02",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bImply",
+    "aPresupposition",
+    "bSarcasm",
+    "ngsl"
+  ],
+  "introduction": "博物館が夜間の催しを「続ける」と発表しました。地元の案内人がそんな催しは初めてだと反論します。開催の予定を否定したのか、それとも発表の一語が前提にした過去を争ったのか。取材メモから確かめられる部分を取り出し、相手の意図を決めつけずに尋ねます。",
+  "summary": "話し手が当然のことと扱った内容を、反論が向けられた箇所と照らし合わせましたか。強調した読み方から評価を決めたくなったら、同じ言葉がほめ言葉として成り立つ状況と皮肉になる状況を一つずつ考え、両者を区別できる質問を作り直してください。",
+  "words": [
+    {
+      "id": "L09-U02.focus.imply",
+      "lemma": "imply",
+      "pos": "動詞",
+      "forms": [
+        "imply",
+        "implies",
+        "implied",
+        "implying"
+      ],
+      "ipa": "/ɪmˈplaɪ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U02-term-imply",
+        "rightsRef": "formant",
+        "sha256": "945df0d33a3cc4466cb26afa46473f621ac7befbbe110e881523b8c6d0f34ad2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を暗に示す",
+      "register": "この章では人が直接には述べずに伝えようとする内容に使います。Are you implying that …? という確認は非難にも響き得ます。まず自分がどの部分から何を読み取ったかを示すと、相手もそこを訂正できます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1818。語義別の順位ではありません。",
+      "pattern": "The director said the museum would continue offering evening tours. // How impressive. We've never had one. // Are you implying that the director made it up? // No. I think she meant the daytime tours.　一人目は「館長は夜の見学ツアーを続けると話していました」。二人目は「それは感心ですね。一度もやっていませんよ」。一人目は「館長が作り話をしたと言いたいのですか」。二人目は「いいえ。昼間のツアーのことを言ったのだと思います」。",
+      "exampleRef": "L09-U02.worked"
+    },
+    {
+      "id": "L09-U02.scene.presuppose",
+      "lemma": "presuppose",
+      "pos": "動詞",
+      "forms": [
+        "presuppose",
+        "presupposes"
+      ],
+      "ipa": "/ˌprisəˈpoʊz/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U02-term-presuppose",
+        "rightsRef": "formant",
+        "sha256": "678dfd797ecd03e49fb531e445e443952895709f7bbf1b4a7ddc620721115731",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "前提とする",
+      "register": "presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Does the proposal presuppose a budget increase, or would adopting it entail one?　提案は予算増を前提にしていますか。それとも採用すると予算増が必然的に生じますか。",
+      "exampleRef": "L09-U02.usage.presuppose.example"
+    },
+    {
+      "id": "L09-U02.scene.entail",
+      "lemma": "entail",
+      "pos": "動詞",
+      "forms": [
+        "entail",
+        "entails"
+      ],
+      "ipa": "/ɪnˈteɪl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U02-term-entail",
+        "rightsRef": "formant",
+        "sha256": "a25da8ee0671eb5efba45b2038bbce433ec4089f0f44e8182c8272f4a95bc240",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "必然的に伴う",
+      "register": "presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Does the proposal presuppose a budget increase, or would adopting it entail one?　提案は予算増を前提にしていますか。それとも採用すると予算増が必然的に生じますか。",
+      "exampleRef": "L09-U02.usage.presuppose.example"
+    },
+    {
+      "id": "L09-U02.scene.implicit",
+      "lemma": "implicit",
+      "pos": "形容詞",
+      "forms": [
+        "implicit"
+      ],
+      "ipa": "/ɪmˈplɪsət/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U02-term-implicit",
+        "rightsRef": "formant",
+        "sha256": "6156f784e94e6acef9621c3422a76d53bfd7b3de983ed72cb45c895aac392dc8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "暗に示された",
+      "register": "implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Which implicit assumption makes that inference possible?　どのような暗黙の前提があるとその推論ができますか。",
+      "exampleRef": "L09-U02.usage.implicit.example"
+    },
+    {
+      "id": "L09-U02.scene.inference",
+      "lemma": "inference",
+      "pos": "名詞",
+      "forms": [
+        "inference"
+      ],
+      "ipa": "/ˈɪnfərəns/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U02-term-inference",
+        "rightsRef": "formant",
+        "sha256": "5b9e87d171d4d2bd6820c6212a06d439baecf90f20c5e99f9bad45ff3d92f0d0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "推論",
+      "register": "implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Which implicit assumption makes that inference possible?　どのような暗黙の前提があるとその推論ができますか。",
+      "exampleRef": "L09-U02.usage.implicit.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U02.implication",
+      "form": "主語 ＋ continue、stop ＋ 動詞の -ing 形 … ／ Did ＋ 主語 ＋ continue、stop ＋ 動詞の -ing 形 …?",
+      "meaning": "ある活動を続ける、やめると言うと、以前にはしていたことを前提にしやすくなります。前提とは、今回の報告の中心から外し、話の土台として扱っている情報です。問いにも残ります。",
+      "conditions": "Did they continue selling tickets?（切符を売り続けましたか）と尋ね、以前に売っていたかどうかまで相手に伝えたつもりがあるか考えます。以前の販売自体が不確かなら、まず Did they ever sell tickets? と尋ねます。",
+      "contrast": "They continued selling tickets. だけでは、売上が良かったから続けたとまでは言えません。以前の販売、継続の事実、続けた理由の推測を別々に記録します。",
+      "exampleRef": "L09-U02.worked"
+    },
+    {
+      "id": "L09-U02.usage.presuppose",
+      "lexicalRefs": [
+        "L09-U02.scene.presuppose",
+        "L09-U02.scene.entail"
+      ],
+      "form": "The question presupposes a delay. A delay does not entail failure.",
+      "meaning": "その質問は遅れを前提としています。遅れは必ずしも失敗を意味しません。",
+      "conditions": "presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "contrast": "Does the proposal presuppose a budget increase, or would adopting it entail one?　提案は予算増を前提にしていますか。それとも採用すると予算増が必然的に生じますか。",
+      "exampleRef": "L09-U02.usage.presuppose.example"
+    },
+    {
+      "id": "L09-U02.usage.implicit",
+      "lexicalRefs": [
+        "L09-U02.scene.implicit",
+        "L09-U02.scene.inference"
+      ],
+      "form": "Your inference depends on an implicit assumption about cost.",
+      "meaning": "あなたの推論は費用についての暗黙の仮定に依存しています。",
+      "conditions": "implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "contrast": "Which implicit assumption makes that inference possible?　どのような暗黙の前提があるとその推論ができますか。",
+      "exampleRef": "L09-U02.usage.implicit.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U02.sound.implication",
+      "rule": "That was wonderful. の wonderful をわざとゆっくり大げさに言ってみます。直前の失敗を受けていれば皮肉の候補です。予想以上の成功を受けて喜びを表す場合にも、強調できます。",
+      "contrast": "音域が広ければ皮肉、狭ければ本心と決められません。表現と出来事の食い違い、その後で話し手が肯定した部分を探します。合成音声の調子から人物像や意図を断定しません。",
+      "exampleRef": "L09-U02.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U02.worked",
+      "en": "The director said the museum would continue offering evening tours. // How impressive. We've never had one. // Are you implying that the director made it up? // No. I think she meant the daytime tours.",
+      "ja": "一人目は「館長は夜の見学ツアーを続けると話していました」。二人目は「それは感心ですね。一度もやっていませんよ」。一人目は「館長が作り話をしたと言いたいのですか」。二人目は「いいえ。昼間のツアーのことを言ったのだと思います」。",
+      "analysis": "二人目は以前の夜間開催を否定します。impressive をゆっくり言うと皮肉に聞こえる可能性がありますが、故意の作り話まで指摘したかは別です。最後の答えは取り違えの可能性を示すにとどまります。",
+      "audio": {
+        "id": "L09-U02-line-0",
+        "rightsRef": "formant",
+        "sha256": "a08d99bd707de54bf604a99630bba7a8334f6c0ed252b780e1eb1e9936177321",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.implication"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "director",
+          "gloss": "館長"
+        },
+        {
+          "surface": "said",
+          "gloss": "述べた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "museum",
+          "gloss": "博物館"
+        },
+        {
+          "surface": "would",
+          "gloss": "当時から見た予定"
+        },
+        {
+          "surface": "continue",
+          "gloss": "続ける"
+        },
+        {
+          "surface": "offering",
+          "gloss": "提供すること"
+        },
+        {
+          "surface": "evening",
+          "gloss": "夜の"
+        },
+        {
+          "surface": "tours",
+          "gloss": "見学ツアー、複数"
+        },
+        {
+          "surface": "How",
+          "gloss": "なんと"
+        },
+        {
+          "surface": "impressive",
+          "gloss": "感心するほどの"
+        },
+        {
+          "surface": "We've",
+          "gloss": "私たちは〜したことがある、we have の短縮"
+        },
+        {
+          "surface": "never",
+          "gloss": "一度も〜ない"
+        },
+        {
+          "surface": "had",
+          "gloss": "開いた、持っていた、過去完了にも使う"
+        },
+        {
+          "surface": "one",
+          "gloss": "一つの夜間ツアー"
+        },
+        {
+          "surface": "Are",
+          "gloss": "進行の問いを作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "implying",
+          "senseRef": "L09-U02.focus.imply"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、それ、そのこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "director",
+          "gloss": "館長"
+        },
+        {
+          "surface": "made",
+          "gloss": "up と合わせて作り上げた"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "up",
+          "gloss": "作り話や上昇の表現に使う"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "think",
+          "gloss": "思う"
+        },
+        {
+          "surface": "she",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "meant",
+          "gloss": "〜のつもりだった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "daytime",
+          "gloss": "昼間の"
+        },
+        {
+          "surface": "tours",
+          "gloss": "見学ツアー、複数"
+        }
+      ]
+    },
+    {
+      "id": "L09-U02.listening.1",
+      "en": "They stopped renting the hall in June. I didn't mean to imply that the rent had gone up.",
+      "ja": "六月に彼らはホールを借りるのをやめました。賃料が上がったとほのめかすつもりはありませんでした。",
+      "analysis": "否定しているのは話し手の意図です。賃料が実際に変わらなかったとの報告にはなりません。",
+      "audio": {
+        "id": "L09-U02-line-1",
+        "rightsRef": "formant",
+        "sha256": "9277d00128677b79d80445f2107be39de97b2f4141e29c9772779705749b0484",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.implication"
+      ],
+      "tokens": [
+        {
+          "surface": "They",
+          "gloss": "彼らは"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "やめた"
+        },
+        {
+          "surface": "renting",
+          "gloss": "借りること"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に、入る方向へ"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "didn't",
+          "gloss": "過去の否定"
+        },
+        {
+          "surface": "mean",
+          "gloss": "意図する"
+        },
+        {
+          "surface": "to",
+          "gloss": "次の動作を導く"
+        },
+        {
+          "surface": "imply",
+          "gloss": "〜を暗に示す"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、それ、そのこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "rent",
+          "gloss": "賃料"
+        },
+        {
+          "surface": "had",
+          "gloss": "開いた、持っていた、過去完了にも使う"
+        },
+        {
+          "surface": "gone",
+          "gloss": "up と合わせて上がった"
+        },
+        {
+          "surface": "up",
+          "gloss": "作り話や上昇の表現に使う"
+        }
+      ]
+    },
+    {
+      "id": "L09-U02.listening.2",
+      "en": "What an incredibly useful guide. It tells us exactly where the trail ends, but not where it starts. // So you want to throw it away? // Hardly. The last section is excellent. I just want a map of the way in.",
+      "ja": "一人目は「なんて便利な案内書でしょう。道の終点は正確に分かりますが、出発点が分かりません」。二人目は「では捨てたいのですか」。一人目は「とんでもない。最後の部分はすばらしいです。入口までの地図が欲しいだけです」。",
+      "analysis": "皮肉なら案内全体を否定するという推論は、最後のやり取りに合いません。何に対する評価かを分けます。",
+      "audio": {
+        "id": "L09-U02-line-2",
+        "rightsRef": "formant",
+        "sha256": "7452858b5b76fc878dbba23b1b36f7b9fe1fd8c7a03e8245b08048e69c676790",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.implication"
+      ],
+      "tokens": [
+        {
+          "surface": "What",
+          "gloss": "なんという、何を"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "incredibly",
+          "gloss": "驚くほど"
+        },
+        {
+          "surface": "useful",
+          "gloss": "役に立つ"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内書"
+        },
+        {
+          "surface": "It",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "tells",
+          "gloss": "教える"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちに"
+        },
+        {
+          "surface": "exactly",
+          "gloss": "正確に"
+        },
+        {
+          "surface": "where",
+          "gloss": "どこで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "trail",
+          "gloss": "小道"
+        },
+        {
+          "surface": "ends",
+          "gloss": "終わる"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "where",
+          "gloss": "どこで"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "starts",
+          "gloss": "始まる"
+        },
+        {
+          "surface": "So",
+          "gloss": "それでは"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "want",
+          "gloss": "望む"
+        },
+        {
+          "surface": "to",
+          "gloss": "次の動作を導く"
+        },
+        {
+          "surface": "throw",
+          "gloss": "away と合わせて捨てる"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを、それは"
+        },
+        {
+          "surface": "away",
+          "gloss": "離して、捨てる方向に"
+        },
+        {
+          "surface": "Hardly",
+          "gloss": "まさか、ほとんど〜ない"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の、前の"
+        },
+        {
+          "surface": "section",
+          "gloss": "部分"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "excellent",
+          "gloss": "すばらしい"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "just",
+          "gloss": "ただ〜だけ"
+        },
+        {
+          "surface": "want",
+          "gloss": "望む"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "way",
+          "gloss": "道"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に、入る方向へ"
+        }
+      ]
+    },
+    {
+      "id": "L09-U02.listening.3",
+      "en": "Does the orchestra still pay for your travel? // They never paid for mine. The host covered my expenses. // I see. Has the host stopped doing that? // I haven't asked this year.",
+      "ja": "一人目は「今でも楽団があなたの旅費を出すのですか」。二人目は「私の分は一度も。主催者が負担しました」。一人目は「なるほど。主催者はもう負担しなくなりましたか」。二人目は「今年は尋ねていません」。",
+      "analysis": "mine は本人の旅費だけを受けます。ほかの人の旅費まで楽団が一切払わないとは決まりません。",
+      "audio": {
+        "id": "L09-U02-line-3",
+        "rightsRef": "formant",
+        "sha256": "66d7b84d88faac0f40d14daac1843ddbb0b7bc9bd9452e29d788ce7ca454d595",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.implication"
+      ],
+      "tokens": [
+        {
+          "surface": "Does",
+          "gloss": "現在形の質問を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "orchestra",
+          "gloss": "楽団"
+        },
+        {
+          "surface": "still",
+          "gloss": "今も"
+        },
+        {
+          "surface": "pay",
+          "gloss": "払う"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を対象として"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "travel",
+          "gloss": "移動、旅費"
+        },
+        {
+          "surface": "They",
+          "gloss": "彼らは"
+        },
+        {
+          "surface": "never",
+          "gloss": "一度も〜ない"
+        },
+        {
+          "surface": "paid",
+          "gloss": "支払った"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を対象として"
+        },
+        {
+          "surface": "mine",
+          "gloss": "私の旅費"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "host",
+          "gloss": "主催者"
+        },
+        {
+          "surface": "covered",
+          "gloss": "負担した"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "expenses",
+          "gloss": "費用、複数"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "see",
+          "gloss": "理解する"
+        },
+        {
+          "surface": "Has",
+          "gloss": "完了の疑問を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "host",
+          "gloss": "主催者"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "やめた"
+        },
+        {
+          "surface": "doing",
+          "gloss": "すること"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、それ、そのこと"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "asked",
+          "gloss": "尋ねた"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "year",
+          "gloss": "年"
+        }
+      ]
+    },
+    {
+      "id": "L09-U02.listening.4",
+      "en": "The farmers agreed to continue sharing the equipment. // That's a miracle. Last month each farm had its own machine. // They shared a truck, though. Today's agreement covers the truck and the machines.",
+      "ja": "一人目は「農家の人たちが機材の共用を続けることに合意しました」。二人目は「それは奇跡ですね。先月は農場ごとに自前の機械があったのに」。一人目は「でもトラックは共同で使っていました。今日の合意はトラックも機械も対象です」。",
+      "analysis": "自前の機械があっても貸し借りは可能です。共用の継続がトラックだけに当てはまるかは未確認で、miracle からも驚きの理由は決まりません。",
+      "audio": {
+        "id": "L09-U02-line-4",
+        "rightsRef": "formant",
+        "sha256": "d9c2b854a6fbd12cda9985b6c01e19c24801c16d50e876d712aac495f27596e6",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.implication"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "farmers",
+          "gloss": "農家の人たち"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "合意した"
+        },
+        {
+          "surface": "to",
+          "gloss": "次の動作を導く"
+        },
+        {
+          "surface": "continue",
+          "gloss": "続ける"
+        },
+        {
+          "surface": "sharing",
+          "gloss": "共用すること"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "equipment",
+          "gloss": "機材"
+        },
+        {
+          "surface": "That's",
+          "gloss": "それは〜だ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "miracle",
+          "gloss": "奇跡"
+        },
+        {
+          "surface": "Last",
+          "gloss": "最後の、前の"
+        },
+        {
+          "surface": "month",
+          "gloss": "月"
+        },
+        {
+          "surface": "each",
+          "gloss": "一つ一つの"
+        },
+        {
+          "surface": "farm",
+          "gloss": "農場"
+        },
+        {
+          "surface": "had",
+          "gloss": "開いた、持っていた、過去完了にも使う"
+        },
+        {
+          "surface": "its",
+          "gloss": "その農場の"
+        },
+        {
+          "surface": "own",
+          "gloss": "自前の"
+        },
+        {
+          "surface": "machine",
+          "gloss": "機械"
+        },
+        {
+          "surface": "They",
+          "gloss": "彼らは"
+        },
+        {
+          "surface": "shared",
+          "gloss": "共用した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "truck",
+          "gloss": "トラック"
+        },
+        {
+          "surface": "though",
+          "gloss": "でも"
+        },
+        {
+          "surface": "Today's",
+          "gloss": "今日の"
+        },
+        {
+          "surface": "agreement",
+          "gloss": "合意"
+        },
+        {
+          "surface": "covers",
+          "gloss": "対象に含む"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "truck",
+          "gloss": "トラック"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを指す"
+        },
+        {
+          "surface": "machines",
+          "gloss": "機械、複数"
+        }
+      ]
+    },
+    {
+      "id": "L09-U02.usage.presuppose.example",
+      "en": "The question presupposes a delay. A delay does not entail failure.",
+      "ja": "その質問は遅れを前提としています。遅れは必ずしも失敗を意味しません。",
+      "analysis": "presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "audio": {
+        "id": "L09-U02-line-5",
+        "rightsRef": "formant",
+        "sha256": "8f341d09579c64634b101b176958463c2b0280d3d91bf679cd0970362afa0701",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.usage.presuppose"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "question",
+          "gloss": "質問"
+        },
+        {
+          "surface": "presupposes",
+          "senseRef": "L09-U02.scene.presuppose"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "does",
+          "gloss": "否定の助動詞"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を表す"
+        },
+        {
+          "surface": "entail",
+          "senseRef": "L09-U02.scene.entail"
+        },
+        {
+          "surface": "failure",
+          "gloss": "失敗"
+        }
+      ]
+    },
+    {
+      "id": "L09-U02.usage.implicit.example",
+      "en": "Your inference depends on an implicit assumption about cost.",
+      "ja": "あなたの推論は費用についての暗黙の仮定に依存しています。",
+      "analysis": "implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "audio": {
+        "id": "L09-U02-line-6",
+        "rightsRef": "formant",
+        "sha256": "53885298e3c3578ff6df7d23e89de5b9e1d39827e8482e7e3201df9f40ee795c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U02.usage.implicit"
+      ],
+      "tokens": [
+        {
+          "surface": "Your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "inference",
+          "senseRef": "L09-U02.scene.inference"
+        },
+        {
+          "surface": "depends",
+          "gloss": "on と合わせて依存する"
+        },
+        {
+          "surface": "on",
+          "gloss": "依存先を示す"
+        },
+        {
+          "surface": "an",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "implicit",
+          "senseRef": "L09-U02.scene.implicit"
+        },
+        {
+          "surface": "assumption",
+          "gloss": "仮定"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜に関する"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U02-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Has the city stopped cleaning the beach? に The city has never been responsible for cleaning it. と答えれば、実際に清掃したことがないと示せますか。",
+      "answer": "責任がなかったと述べただけです。実際に清掃したかは残ります。",
+      "reason": "責任がなくても市が一度引き受けた可能性があります。以前の活動と役割の区別が必要です。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「暗示・含意・前提・話者の立場」の手掛かりを探します。",
+      "answer": "主語 ＋ continue、stop ＋ 動詞の -ing 形 … ／ Did ＋ 主語 ＋ continue、stop ＋ 動詞の -ing 形 …?",
+      "reason": "この章では人が直接には述べずに伝えようとする内容に使います。Are you implying that …? という確認は非難にも響き得ます。まず自分がどの部分から何を読み取ったかを示すと、相手もそこを訂正できます。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading",
+        "L09-U02-goal-listening",
+        "L09-U02-goal-writing",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.scene.presuppose",
+        "L09-U02.scene.entail",
+        "L09-U02.scene.implicit",
+        "L09-U02.scene.inference",
+        "L09-U02.implication",
+        "L09-U02.usage.presuppose",
+        "L09-U02.usage.implicit",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目は「館長は夜の見学ツアーを続けると話していました」。二人目は「それは感心ですね。一度もやっていませんよ」。一人目は「館長が作り話をしたと言いたいのですか」。二人目は「いいえ。昼間のツアーのことを言ったのだと思います」。",
+      "answer": "The director said the museum would continue offering evening tours. // How impressive. We've never had one. // Are you implying that the director made it up? // No. I think she meant the daytime tours.",
+      "reason": "二人目は以前の夜間開催を否定します。impressive をゆっくり言うと皮肉に聞こえる可能性がありますが、故意の作り話まで指摘したかは別です。最後の答えは取り違えの可能性を示すにとどまります。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading",
+        "L09-U02-goal-writing",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-completion",
+      "stage": "completion",
+      "prompt": "「以前はこの船で郵便を運んでいたという前提で、今も続けているか」を尋ねます。Do they ___ carrying mail on this boat? に continue と consider のどちらを入れますか。",
+      "answer": "continue",
+      "reason": "consider は検討するという意味で、初めての運搬を考える場合にも使えます。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading",
+        "L09-U02-goal-writing"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二文目を復唱し、以前していたこと、六月の変化、まだ確かめる必要があることを示します。",
+      "answer": "I didn't mean to imply that the rent had gone up. 以前は借りていて六月にやめました。値上げの有無も、やめた理由も未確認です。",
+      "reason": "否定しているのは話し手の意図です。賃料が実際に変わらなかったとの報告にはなりません。　音声を確認　They stopped renting the hall in June. I didn't mean to imply that the rent had gone up.　六月に彼らはホールを借りるのをやめました。賃料が上がったとほのめかすつもりはありませんでした。",
+      "objectiveRefs": [
+        "L09-U02-goal-listening",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ],
+      "sentenceRef": "L09-U02.listening.1"
+    },
+    {
+      "id": "L09-U02.usage.presuppose.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その質問は遅れを前提としています。遅れは必ずしも失敗を意味しません。",
+      "answer": "The question presupposes a delay. A delay does not entail failure.",
+      "reason": "presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "objectiveRefs": [
+        "L09-U02-goal-writing",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.usage.presuppose",
+        "L09-U02.scene.presuppose",
+        "L09-U02.scene.entail"
+      ]
+    },
+    {
+      "id": "L09-U02.usage.implicit.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。あなたの推論は費用についての暗黙の仮定に依存しています。",
+      "answer": "Your inference depends on an implicit assumption about cost.",
+      "reason": "implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "objectiveRefs": [
+        "L09-U02-goal-writing",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.usage.implicit",
+        "L09-U02.scene.implicit",
+        "L09-U02.scene.inference"
+      ]
+    },
+    {
+      "id": "L09-U02-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Has the editor stopped rewriting your conclusions? 問いそのものが前提とすることは何ですか。",
+      "answer": "編集者が以前は結論を書き直していたことです。",
+      "reason": "stop は先行する行為を前提にします。今も続くかは問われています。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading"
+      ],
+      "targets": [
+        "L09-U02.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-processing",
+      "stage": "processing",
+      "prompt": "A notice in the theatre lobby reads, “We will continue to reserve the front row for local students.” The director points to a series of school visits last season. For each visit, the students arrived early and sat in the front row. A teacher recalls being told that those seats could not be guaranteed.\n\nIn an interview the director comments, “It's extraordinary how quickly people forget what we do for them.” A former usher says that on one occasion he turned other visitors away from those seats. He cannot remember whether he did so on his own initiative or under instructions.\n\nThe newspaper proposes the headline “The theatre will keep its promise to local schools despite unfair criticism.” 記事で確かめられる過去の利用、予約を続けるという前提、約束の存在、館長の評価を分けます。見出しを英語で修正し、係員の記憶からなお分からない点を説明します。",
+      "answer": "学生の最前列利用と一度は他の客を断った証言があります。以前から劇場が席を確保する方針だったか、学校に約束したかは不明です。館長は忘れられたと評価していますが、批判の不当性は別です。Theatre announces plans to reserve front row for local students. 係員個人の判断か劇場の指示かを確認します。",
+      "reason": "continue が以前の確保を前提としても、早く来たため座れた説明が残ります。教師の記憶は保証がなかった可能性を支えますが、毎回どう対応したかまでは示しません。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-audio-task-1",
+      "stage": "listening",
+      "prompt": "大げさな評価を額面どおりと皮肉の両方で読み、どの情報がそれぞれを支えるか、相手がどこまで読みすぎたか答えます。",
+      "answer": "終点の正確さや最終部分への称賛を素直に読めます。一方、出発点がない不便への皮肉もあり得ます。破棄の希望まではなく、必要なのは入口までの地図です。",
+      "reason": "皮肉なら案内全体を否定するという推論は、最後のやり取りに合いません。何に対する評価かを分けます。　音声を確認　What an incredibly useful guide. It tells us exactly where the trail ends, but not where it starts. // So you want to throw it away? // Hardly. The last section is excellent. I just want a map of the way in.　一人目は「なんて便利な案内書でしょう。道の終点は正確に分かりますが、出発点が分かりません」。二人目は「では捨てたいのですか」。一人目は「とんでもない。最後の部分はすばらしいです。入口までの地図が欲しいだけです」。",
+      "objectiveRefs": [
+        "L09-U02-goal-listening"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ],
+      "sentenceRef": "L09-U02.listening.2"
+    },
+    {
+      "id": "L09-U02-writing",
+      "stage": "writing",
+      "prompt": "地域紙に「施設は食器の無料貸出を続ける」と書かれました。以前の記録には食器の貸出が載っていますが、料金欄は空白です。前提を含む表現を引用し、読み取れる範囲と未確認の点を分け、追加で求める記録を英語で書きます。",
+      "answer": "The paper says the center will continue lending dishes free of charge. That takes earlier free loans for granted. Our records confirm that people borrowed dishes, but the fee column is blank. Could we check the old price list?",
+      "reason": "以前の貸出があったことと、それが無料だったことは別です。空欄が無料を示すという決まりを勝手に置きません。",
+      "objectiveRefs": [
+        "L09-U02-goal-writing"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-speaking",
+      "stage": "speaking",
+      "prompt": "発表者の実演が途中で止まり、同僚が「完璧な実演でしたね」と言いました。皮肉と読む場合の声を試し、最後の復旧手順を評価した可能性も英語で示します。「非難されたと報告しますか」と聞かれたら、確認方法を答えます。",
+      "answer": "What a perfect demonstration. That could be a joke about the interruption, or praise for the way she got it working again. I'd ask which part stood out before reporting it as criticism.",
+      "reason": "perfect を引き伸ばす練習は読みを試す手段です。発言者が意図したことを確定する証拠にはなりません。",
+      "objectiveRefs": [
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目は「館長は夜の見学ツアーを続けると話していました」。二人目は「それは感心ですね。一度もやっていませんよ」。一人目は「館長が作り話をしたと言いたいのですか」。二人目は「いいえ。昼間のツアーのことを言ったのだと思います」。",
+      "answer": "The director said the museum would continue offering evening tours. // How impressive. We've never had one. // Are you implying that the director made it up? // No. I think she meant the daytime tours.",
+      "reason": "That was wonderful. の wonderful をわざとゆっくり大げさに言ってみます。直前の失敗を受けていれば皮肉の候補です。予想以上の成功を受けて喜びを表す場合にも、強調できます。",
+      "objectiveRefs": [
+        "L09-U02-goal-listening",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ],
+      "sentenceRef": "L09-U02.worked"
+    },
+    {
+      "id": "L09-U02-audio-task-2",
+      "stage": "revisit",
+      "prompt": "問い直す前後で誰についての前提が訂正されましたか。最後の返答は支払いの中止を意味しますか。",
+      "answer": "楽団が本人に払っていたという前提が崩れ、主催者が過去に負担したという情報に替わります。今年尋ねなかっただけで中止かどうかは分かりません。",
+      "reason": "mine は本人の旅費だけを受けます。ほかの人の旅費まで楽団が一切払わないとは決まりません。　音声を確認　Does the orchestra still pay for your travel? // They never paid for mine. The host covered my expenses. // I see. Has the host stopped doing that? // I haven't asked this year.　一人目は「今でも楽団があなたの旅費を出すのですか」。二人目は「私の分は一度も。主催者が負担しました」。一人目は「なるほど。主催者はもう負担しなくなりましたか」。二人目は「今年は尋ねていません」。",
+      "objectiveRefs": [
+        "L09-U02-goal-listening",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ],
+      "sentenceRef": "L09-U02.listening.3"
+    },
+    {
+      "id": "L09-U02.usage.presuppose.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。提案は予算増を前提にしていますか。それとも採用すると予算増が必然的に生じますか。",
+      "answer": "Does the proposal presuppose a budget increase, or would adopting it entail one?",
+      "reason": "最初の用例と比べましょう。The question presupposes a delay. A delay does not entail failure.　presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "objectiveRefs": [
+        "L09-U02-goal-writing"
+      ],
+      "targets": [
+        "L09-U02.usage.presuppose",
+        "L09-U02.scene.presuppose",
+        "L09-U02.scene.entail"
+      ]
+    },
+    {
+      "id": "L09-U02.usage.implicit.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。どのような暗黙の前提があるとその推論ができますか。",
+      "answer": "Which implicit assumption makes that inference possible?",
+      "reason": "最初の用例と比べましょう。Your inference depends on an implicit assumption about cost.　implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "objectiveRefs": [
+        "L09-U02-goal-writing"
+      ],
+      "targets": [
+        "L09-U02.usage.implicit",
+        "L09-U02.scene.implicit",
+        "L09-U02.scene.inference"
+      ]
+    },
+    {
+      "id": "L09-U02-read-revisit",
+      "stage": "revisit",
+      "prompt": "If she ever used that name, she has stopped using it. 以前その名前を使っていたことは確定しますか。",
+      "answer": "確定しません。",
+      "reason": "条件節で以前の使用自体を仮定にしており、後半の stopped だけで実際の使用を断定できません。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading"
+      ],
+      "targets": [
+        "L09-U02.implication"
+      ]
+    },
+    {
+      "id": "L09-U02-audio-task-3",
+      "stage": "transfer",
+      "prompt": "前提に異議が出た理由、最後に確認された範囲を英語のメモにします。先月から機械も共用だったか、二人目は何に驚いたかを口頭で尋ねます。",
+      "answer": "Each farm had its own machine, but the farms shared a truck. The agreement now covers both. Did they share the machines last month as well? What surprised you about the agreement?",
+      "reason": "自前の機械があっても貸し借りは可能です。共用の継続がトラックだけに当てはまるかは未確認で、miracle からも驚きの理由は決まりません。　音声を確認　The farmers agreed to continue sharing the equipment. // That's a miracle. Last month each farm had its own machine. // They shared a truck, though. Today's agreement covers the truck and the machines.　一人目は「農家の人たちが機材の共用を続けることに合意しました」。二人目は「それは奇跡ですね。先月は農場ごとに自前の機械があったのに」。一人目は「でもトラックは共同で使っていました。今日の合意はトラックも機械も対象です」。",
+      "objectiveRefs": [
+        "L09-U02-goal-listening",
+        "L09-U02-goal-writing",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ],
+      "sentenceRef": "L09-U02.listening.4"
+    },
+    {
+      "id": "L09-U02-transfer",
+      "stage": "transfer",
+      "prompt": "寄贈品の台帳です。The curator has stopped listing every donor by name. A letter adds, “How wonderfully transparent.” Earlier lists show initials for several donors. 以前の実務と手紙の評価を混ぜず英語で編集メモを書きます。イニシャルにも氏名の記載と同じ扱いをしていたらどう答えが変わるか説明し、照会先への質問を口頭で述べます。",
+      "answer": "The entry assumes that every donor used to be named. Some earlier lists give initials. If initials counted as names, those entries alone would not challenge that assumption. The letter may be ironic. What did the curator count as naming a donor, and were any donors missing altogether?",
+      "reason": "氏名記載の定義、名簿からの漏れ、評価の皮肉という三点を切り分けます。イニシャルの発見が決定的な反例かは扱いによります。",
+      "objectiveRefs": [
+        "L09-U02-goal-reading",
+        "L09-U02-goal-writing",
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.focus.imply",
+        "L09-U02.implication",
+        "L09-U02.sound.implication"
+      ]
+    },
+    {
+      "id": "L09-U02.usage.presuppose.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。招待は会員であることを前提としています。会員なら必ず出席する義務がありますか。",
+      "answer": "Our invitation presupposes membership. Does membership entail a duty to attend?",
+      "reason": "最初の用例と比べましょう。The question presupposes a delay. A delay does not entail failure.　presuppose で出発点にある前提、entail でそこから必ず付いてくることを表します。何が既に決まっている扱いかに注意します。",
+      "objectiveRefs": [
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.usage.presuppose",
+        "L09-U02.scene.presuppose",
+        "L09-U02.scene.entail"
+      ]
+    },
+    {
+      "id": "L09-U02.usage.implicit.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。話者は比較を暗示するにとどめました。あなたの推論と別の解釈を一つ挙げてください。",
+      "answer": "The speaker left the comparison implicit. Give your inference and one alternative reading.",
+      "reason": "最初の用例と比べましょう。Your inference depends on an implicit assumption about cost.　implicit は言葉にされていない内容の性質です。inference は手掛かりから導く判断で、話者がそう明言したとは限りません。",
+      "objectiveRefs": [
+        "L09-U02-goal-speaking"
+      ],
+      "targets": [
+        "L09-U02.usage.implicit",
+        "L09-U02.scene.implicit",
+        "L09-U02.scene.inference"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U02.column.1",
+      "title": "「もし」の届かない荷物",
+      "category": "意味論と談話の前提",
+      "depth": "phenomenon",
+      "summaryQuestion": "条件文の中で前提にしたことを、文全体でも前提にしたと考えてよいか。",
+      "requiredUnitRefs": [
+        "L09-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U02-goal-reading",
+        "L09-U02-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "条件文の中で前提にしたことを、文全体でも前提にしたと考えてよいか。",
+          "answerRefs": [
+            "L09-U02.column.1.p2",
+            "L09-U02.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U02.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U02.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U02.column.1.p1",
+          "type": "connection",
+          "body": "配送をめぐる取材中に、こんな証言がありました。If the shop hired a courier, the courier continued making deliveries during the storm.（もし店が配達員を雇ったのなら、その配達員は嵐の間も配達を続けた）。担当者は「配達員を雇ったことは確認済み。嵐の前からの配達も確認済み」と書きました。二つの「確認済み」を、発言者がどこまで当然のことと扱ったかという観点で点検します。"
+        },
+        {
+          "id": "L09-U02.column.1.p2",
+          "type": "mechanism",
+          "body": "the courier で、どの配達員か聞き手にも見当が付くように話しています。ただし、話を理解するのに店が本当に人を雇ったと知る必要はありません。条件として雇った場合を考えると、その想定の中には配達員がいます。では、雇ってすぐに嵐になり、それまで一件も配達していなかった場合を考えます。continued には違和感があります。雇ったという条件だけでは、すでに配達していたところまで準備できていません。"
+        },
+        {
+          "id": "L09-U02.column.1.p3",
+          "type": "evidence",
+          "body": "ビーバーらの前提の解説では、条件文の後半にある表現が求める前提のうち、条件を置いたことで満たされるものは、全文を使うために外から補う必要がなくなるという分析が紹介されています。しかも、同じ後半にある別の前提は残ることがあります。これを配達の文に当てはめると、ある一人の配達員を想定できることと、その人が仕事を始めていたことは別々に調べる必要があります。"
+        },
+        {
+          "id": "L09-U02.column.1.p4",
+          "type": "alternative",
+          "body": "「もしが付けば後半の前提は全部なくなる」という説明と比べるため、前半だけ替えましょう。If the shop hired a courier and sent him out on his rounds before the storm, …（もし店が配達員を雇い、嵐の前に配達に送り出したのなら）とし、配達の途中で嵐が来たと想定します。今度は、配達を始めていたことも、条件と状況の中で用意できます。後半の動詞を替えなくても、聞き手が補う背景が変わるのです。"
+        },
+        {
+          "id": "L09-U02.column.1.p5",
+          "type": "limitations",
+          "body": "最初のメモは二箇所とも「確認済み」を外します。雇用自体は仮定です。配達歴は、雇ったとすればその人が以前から配達していたという読みを支えますが、実績の記録ではありません。配達員が何人もいた場合や、別の配達員が先に話題に上っていた場合は、the courier で誰を指すかも確かめ直します。前提の分析は取材先の事実確認を代行しません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U02.column.1.c1",
+          "statement": "継続や中断を表す動詞は前提を伴い得る。条件を置いたことで一部の前提が満たされ、条件文全体ではその前提を求めない分析がある。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "aPresupposition",
+              "locator": "§1 の aspectual verbs と §4.2 Satisfaction in local contexts、例12への議論",
+              "relation": "配達員を雇う仮定と仕事の開始を明示した仮定で、続けるという表現がどの背景を要するかを比べた。"
+            }
+          ],
+          "limitations": "条件文の解釈についての一つの分析で、実際の配達歴や特定の人の同定を保証するものではない。",
+          "blockRef": "L09-U02.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aPresupposition"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U02.column.2",
+      "title": "ほめ言葉の手前で皮肉は聞こえるか",
+      "category": "実験音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "皮肉の決め手が評価を表す一語だけなら、その直前で音声を切ったときに何が起きるか。",
+      "requiredUnitRefs": [
+        "L09-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U02-goal-reading",
+        "L09-U02-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "皮肉の決め手が評価を表す一語だけなら、その直前で音声を切ったときに何が起きるか。",
+          "answerRefs": [
+            "L09-U02.column.2.p2",
+            "L09-U02.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U02.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U02.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U02.column.2.p1",
+          "type": "connection",
+          "body": "リハーサルの後で同僚が That was a truly spectacular finish.（本当に見事な締めくくりだったね）と言いました。大成功の夜も、全員が最後の音を外した夜もありました。もし spectacular の発音だけに皮肉の合図があるとしたら、That was a truly … の所で録音を切り、当夜の出来事も知らせなければ、本気の称賛かどうかの判別は難しくなるはずです。"
+        },
+        {
+          "id": "L09-U02.column.2.p2",
+          "type": "mechanism",
+          "body": "別の可能性は、話し始めから普段よりゆっくりになる、声の上下が大げさになるなど、前の部分にも聞き手が使える特徴があるというものです。評価語まで含めると、その一語の意味や発音だけで答えた人がいても区別できません。そこで、評価語を聞く前の判断と、その区間で実際に測った声の特徴を対応させます。"
+        },
+        {
+          "id": "L09-U02.column.2.p3",
+          "type": "evidence",
+          "body": "タタールらの研究では、米語話者の女性八人を選んで音声を分析し、評価の鍵になる語より前を切り出しました。聞き手の分析対象は九十五人で、皮肉か本心かを二択で判断しました。皮肉の音声を皮肉と答えた割合は全体で約六二％、本心を本心と答えた割合は約八四％でした。評価語が聞こえる前から、両方の意図について半数を超えて当たっていました。話す速さ、特に一音節にかかる時間の長さが有力な手掛かりでした。"
+        },
+        {
+          "id": "L09-U02.column.2.p4",
+          "type": "alternative",
+          "body": "一方、皮肉なら声の高低を派手に変えるという見方だけでは、話者ごとの違いが残ります。高さの動き方は人によって異なりました。しかも聞き手がいつでも「本気だ」と答える傾向を持っていたら、本心を当てる割合だけは高くなります。その説明だけで皮肉の方も半数を超えるのは難しく、二種類の割合を一緒に読む必要があります。"
+        },
+        {
+          "id": "L09-U02.column.2.p5",
+          "type": "limitations",
+          "body": "ただしこの成績は、話し方を引き出すための状況を用意し、短い断片から二択で答えてもらった条件でのものです。発表でゆっくり話す人は、聞き手に配慮しているだけかもしれません。冒頭の作例なら、最後の音について言ったのか、舞台からの退場をほめたのかも未確定です。皮肉に聞こえたという自分の判断と、同僚が実際に何を評価したかを分けて伝えましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U02.column.2.c1",
+          "statement": "評価語より前の米語音声断片でも皮肉と本心を区別する手掛かりがあり、話速が有力だったが、声の高さの使い方には話者差があった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bSarcasm",
+              "locator": "Tatár ら、§2.1.4 で選んだ話者、§3.1〜3.2 二択課題と正答率、Discussion の話者差",
+              "relation": "評価語そのものを唯一の合図とする説明や、片方ばかり選んだという解釈を条件別の正答率から検討した。"
+            }
+          ],
+          "limitations": "特定の話者群と刺激・二択課題についての結果で、自然な会議で個々の話者の意図を判定できることまでは示さない。",
+          "blockRef": "L09-U02.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bSarcasm"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

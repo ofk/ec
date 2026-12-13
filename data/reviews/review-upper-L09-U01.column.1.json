@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U01.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U01.column.1",
+  "contentHash": "b5518e3a24552cf4f996540679b106e50fc117647bb73e7dad66f556a87477f9",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aPlease",
+      "locator": "Chalfoun ほか、minor と major の依頼、Unwillingness",
+      "check": "69/1060と抵抗の先行35/69、6％と9％に有意差を検出しなかったという記載を原論文と再照合。逆向きの割合へ誤って置き換えるのを防ぐ。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "写真を選ぶ主体を述べた日本語が不自然だった。",
+      "resolution": "「写真は私のほうで選べます」に修正し、依頼を引き受け直す人を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "追加短問が章試験での依頼構文・期限・見積もりと重なり、過去の形だけで依頼の時を決めていた。",
+      "resolution": "開始前の確認を含むリハーサルと、貸せない場合の別の借り先に変更。現在の依頼の根拠と、相手が断る事情が確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ皿で二度の依頼を比べ、行為の量と先行する抵抗を分ける。分母の逆転と、依頼量に差がないとまでは言えない点を正しく示した。"
+}

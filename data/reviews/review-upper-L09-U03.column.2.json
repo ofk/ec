@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U03.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U03.column.2",
+  "contentHash": "96aa620579eda1acd0188648095706de0ca070be20d48f7b7a05d85fd226c160",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucMemory",
+      "locator": "Hodgetts & Jones, PubMed 抄録のみ",
+      "check": "ロンドン塔課題を中断する前の準備と、視覚的手掛かりを変更した場合の再開への影響を確認。表示語の比較を会議への応用案と明記し、原実験や効果の実測と取り違えない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "プールの later opening が開始時刻を遅らせる意味に取れた。",
+      "resolution": "stay open later と後続の語注を再確認し、営業時間の延長にそろった。",
+      "blocking": false
+    },
+    {
+      "problem": "短問の料金への寄り道が更新率を扱う試験読解と重なった。",
+      "resolution": "鍵の発見を尋ねる文に替わり、日程の保留と別件を取り出せる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "貸出と返却日を比較した後、準備時間をそろえた同語と類義語の比較に進む。元の抄録が支持する再開と視覚的手掛かりの関連から、会議への転用は仮説にとどめた。語のなじみ、速さ、正しい問いへの復帰を別々に検討できる。"
+}

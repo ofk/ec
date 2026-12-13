@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L09-U03",
+  "schemaVersion": 1,
+  "entityId": "L09-U03",
+  "contentHash": "1c2d72a27ffaedf9fc209742f4ccd3ce4666ea581488ffacd42188c715ec62fe",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucThread",
+      "locator": "Collins thread 第二義、lose と関連する例",
+      "check": "議論や話の異なる部分をつなぐ筋と、それを見失う用法を照合。賃料の話を再開する場面と二つの論考の共通性に適切。"
+    },
+    {
+      "sourceRef": "ucAnyway",
+      "locator": "Cambridge English Grammar Today, Anyway 談話標識",
+      "check": "冒頭で聞き手に話の流れを案内でき、中断前の話への復帰にも会話を閉じるときにも使える。賃料の例と終話の対照に一致する。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "Hirschberg §5.3 話題構造、音域、話者別の傾向",
+      "check": "話題の境での音域変化を傾向として確認。補足の後に高さを再設定する提案を練習に限定し、別の人の高い声や合成音で復帰を判定させない。"
+    },
+    {
+      "sourceRef": "ucNow",
+      "locator": "Hirschberg & Litman §4、表1前後と表2",
+      "check": "電話相談番組の48例、合図31例とそれ以外17例、合図の13例のみが一語の音調句または内部の句を構成。出現位置の違いも照合。抽出精度と取り逃しの分母を正しく区別する。"
+    },
+    {
+      "sourceRef": "ucMemory",
+      "locator": "Hodgetts & Jones, PubMed 抄録のみ",
+      "check": "ロンドン塔課題を中断する前の準備と、視覚的手掛かりを変更した場合の再開への影響を確認。表示語の比較を会議への応用案と明記し、原実験や効果の実測と取り違えない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2統計 Lemma 列・ファイル指紋",
+      "check": "thread、digression、resume、tangent、recurring は同綴りの見出しがないことを確認。議論の筋を追い直す場面の補充語とし、架空の順位を与えていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "プールの later opening が開始時刻を遅らせる意味に取れた。",
+      "resolution": "stay open later と後続の語注を再確認し、営業時間の延長にそろった。",
+      "blocking": false
+    },
+    {
+      "problem": "短問の料金への寄り道が更新率を扱う試験読解と重なった。",
+      "resolution": "鍵の発見を尋ねる文に替わり、日程の保留と別件を取り出せる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Before で予告しただけの復帰と、Anyway 以降に実際にどの問いに戻ったかを、賃貸借と会場の対話で区別できる。プールの話は stay open later で閉場時刻の延長を明確にした。",
+  "translation": "家賃と修理、小さい練習室の鍵と大きい部屋の順番、定期購読者と価格を調査した資料の違いを保つ。バスの期限と学校の来場日、月曜の例外も後の説明に一致する。",
+  "scope": "中断前後の問いの対応を長文・複数の対話・短問・産出で確認する。now の句境界と中断前の手掛かりという別々の観点で発展させ、再開できたと判断する根拠を補う。",
+  "audio": "thread の一音節と子音、digression や recurring の強勢、語と文のID、交互の二声台本を確認。ピッチは練習上の仮説、復帰先の特定は後続の内容に基づく。音声自体は聴取していない。",
+  "assessment": "損傷と輸送時の補償、予約本の期間、早朝の市場の提案で本題と未確認事項を分けられる。短問は鍵の確認と椅子の到着へ切り分け、試験の更新率と料金、週末配達費、研究費、橋の騒音とは素材と結論が異なる。"
+}
