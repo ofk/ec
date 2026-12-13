@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## L01・L02の別文脈の復習（2026-12-13）
+
+前回 `f849e96`。[ADR-0022](decisions/0022-spiral.md) の24章262問・636語義を追加。L00と合わせて36章327問・762語義。独立AI審査で8件の指摘を修正後に確認。新しい音声は `mise exec -- node tools/synthesize.mjs data/spiral/L01-U01.json` のように1章ずつ再合成できる。36章327件で指紋一致（`generated/redoAudio01.log` と `generated/redoAudio2.log`）。連続した長い合成でmeSpeakが停止したため章ごとに別プロセスで再生成した。`mise run gate` 66件成功（`generated/recapPrimaryFinal.log`）。L03とL04は別バッチ。
+
 ## 事前知識・時間・初見読解の任意記録（2026-12-13）
 
 前回 `1091d9c`。[ADR-0025](decisions/0025-observations.md) で章別・日別の学習分数、初日の自己評価、段階試験での初見読解秒と分速を追加。測らなかった値は未記録。再受験と初見を分離。v1の旧履歴を読み込み、取消可能。合否とコラムには影響しない。`mise run gate` 65件、`build:preview` と記録・取消のブラウザ検証2件に成功（`generated/observationGate.log` と `generated/observationE.log`）。実際の学習者のデータは未取得。

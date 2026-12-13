@@ -84,3 +84,12 @@ test("dropping, duplicating or relabelling a target, leaking answers, missing no
     ).issues.map((i) => i.code),
   ).toContain("PED-01");
 });
+test("each primary sense is retrieved once, including the bridge to L03", () => {
+  const primary = expectedUnits.slice(0, 36);
+  const groups = primary.map((id) => spiral.parse(read("spiral/" + id)));
+  const required = primary.flatMap((id) => plan.parse(read("curriculum/units/" + id)).senseRefs);
+  const scheduled = reviewSets(groups);
+  const targets = [...scheduled.values()].flatMap((rows) => rows.flatMap((r) => r.targets));
+  expect(targets.toSorted()).toEqual(required.toSorted());
+  expect(scheduled.get("L03-U01")!.some((r) => r.source === "L02-U12")).toBe(true);
+});
