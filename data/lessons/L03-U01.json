@@ -1,0 +1,603 @@
+{
+  "id": "L03-U01",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv1"
+  ],
+  "introduction": "会議室が閉鎖されたのか、ドアが一つ閉まっただけか。案内文の最後に出た名詞だけを拾うと、同じ場所でも違う判断をしてしまいます。",
+  "summary": "対象を一語で答え、そのあとに位置を足してみましょう。次の連絡文では主語の終わりに縦線を入れてみてください。",
+  "words": [
+    {
+      "id": "L03-U01.room.space",
+      "lemma": "room",
+      "forms": [
+        "room",
+        "rooms"
+      ],
+      "ipa": "/ruːm/",
+      "pos": "名詞",
+      "syllables": 1,
+      "stress": "一音節。母音には /ʊ/ もある。",
+      "meaning": "部屋",
+      "register": "建物の中の一区画。余地の意味は別。",
+      "selection": "NGSL 1.2 見出し順位 254。語義別頻度は不明。句の境界・主要部・修飾の対象。",
+      "pattern": "a room with a desk",
+      "exampleRef": "L03-U01-line1",
+      "audio": {
+        "id": "L03-U01-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "617272c5dc5a1b55eaa24d8330e8fd1dbbbe0d53913b5ebfe3c0ca80f5669ab3"
+      }
+    },
+    {
+      "id": "L03-U01.door.entry",
+      "lemma": "door",
+      "forms": [
+        "door",
+        "doors"
+      ],
+      "ipa": "/dɔr/",
+      "pos": "名詞",
+      "syllables": 1,
+      "stress": "一音節。末尾で舌を引く米語の例。",
+      "meaning": "扉・ドア",
+      "register": "出入口を開閉する物。",
+      "selection": "NGSL 1.2 見出し順位 490。語義別頻度は不明。句の境界・主要部・修飾の対象。",
+      "pattern": "the door to the room",
+      "exampleRef": "L03-U01-line2",
+      "audio": {
+        "id": "L03-U01-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "04a553e6042fbc7837e5fb33c1aeb19a64273adaa3cb73cb9ffe14e491ad00ff"
+      }
+    },
+    {
+      "id": "L03-U01.next.beside",
+      "lemma": "next",
+      "forms": [
+        "next"
+      ],
+      "ipa": "/nekst/",
+      "pos": "副詞",
+      "syllables": 1,
+      "stress": "一音節。末尾の子音の間に母音を足さない。",
+      "meaning": "隣に",
+      "register": "ここでは next to のまとまり。順番の「次の」と区別。",
+      "selection": "NGSL 1.2 見出し順位 151。語義別頻度は不明。句の境界・主要部・修飾の対象。",
+      "pattern": "next to the door",
+      "exampleRef": "L03-U01-line1",
+      "audio": {
+        "id": "L03-U01-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5e7f7948fd1a98162eadcd9cc2b7c9e6e2f8c6e74b5fbb80a3966f54c7979776"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U01-line1",
+      "en": "The room next to the office has a desk.",
+      "ja": "事務室の隣の部屋には机があります。",
+      "analysis": "has の主語の中心は room。office は位置の手掛かり。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L03-U01.room.space"
+        },
+        {
+          "surface": "next",
+          "senseRef": "L03-U01.next.beside"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ・〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "office",
+          "gloss": "事務所"
+        },
+        {
+          "surface": "has",
+          "gloss": "持つ・完了の助動詞"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "desk",
+          "gloss": "机"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U01.modifier"
+      ],
+      "audio": {
+        "id": "L03-U01-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4a9a4fee87ac83a264c5b5519c142810a0ac3485bed80c043d2d31a2f0b521e9"
+      }
+    },
+    {
+      "id": "L03-U01-line2",
+      "en": "The door to the meeting room is open.",
+      "ja": "会議室のドアは開いています。",
+      "analysis": "開いているのは会議そのものでも部屋全体でもなく、ドア。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "door",
+          "senseRef": "L03-U01.door.entry"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ・〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L03-U01.room.space"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜だ・いる"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いている"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U01.modifier"
+      ],
+      "audio": {
+        "id": "L03-U01-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d5a2cd83b1da67cccc317849342c73c24471f8531f2b4e8c1dddc7cf7a20adb8"
+      }
+    },
+    {
+      "id": "L03-U01-line3",
+      "en": "Go right. The room next to the blue door is closed.",
+      "ja": "右へ進んでください。青いドアの隣の部屋は閉まっています。",
+      "analysis": "進行方向の right と位置の手掛かり blue door を別に取る。",
+      "tokens": [
+        {
+          "surface": "Go",
+          "gloss": "行く"
+        },
+        {
+          "surface": "right",
+          "gloss": "右へ"
+        },
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L03-U01.room.space"
+        },
+        {
+          "surface": "next",
+          "senseRef": "L03-U01.next.beside"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ・〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い"
+        },
+        {
+          "surface": "door",
+          "senseRef": "L03-U01.door.entry"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜だ・いる"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉まっている"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U01.modifier"
+      ],
+      "audio": {
+        "id": "L03-U01-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a3db90bbb0f3849fc6731540d5a6f13727cabe425361cd480c9ac9f8ee8ce106"
+      }
+    },
+    {
+      "id": "L03-U01-line4",
+      "en": "The meeting room has two doors.",
+      "ja": "会議室にはドアが二つあります。",
+      "analysis": "meeting が用途を絞る。room が建物の一区画だと示す。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会議"
+        },
+        {
+          "surface": "room",
+          "senseRef": "L03-U01.room.space"
+        },
+        {
+          "surface": "has",
+          "gloss": "持つ・完了の助動詞"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つ"
+        },
+        {
+          "surface": "doors",
+          "senseRef": "L03-U01.door.entry"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U01.modifier"
+      ],
+      "audio": {
+        "id": "L03-U01-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a24b5b52697c0b4979f2bea6e274ba2593070b53504a8290d66c6b200775773b"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U01.modifier",
+      "form": "名詞＋位置を示す前置詞句",
+      "meaning": "中心となる名詞を主要部と呼びます。the room next to the office なら、room を選んでから next to 以下で候補を絞ります。",
+      "conditions": "まず動詞を探し、その前の名詞のまとまりを一つの箱として見ます。短い案内では場所の補足が名詞の直後に来ます。",
+      "contrast": "the room with a blue door は青いドアのある部屋。the door to the blue room は青い部屋に通じるドアです。",
+      "exampleRef": "L03-U01-line1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U01.sound.headStress",
+      "rule": "meeting room は一つの用途名として言うとき、しばしば初めの MEET に山を置きます。",
+      "contrast": "どの部屋かを色で訂正するなら BLUE room の BLUE にも山が来ます。音の強さだけで中心語を決めず、語の関係を見ます。",
+      "exampleRef": "L03-U01-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The door to the office is red. 赤いのは何でしょう。",
+      "answer": "ドア。",
+      "reason": "office は行き先の目印です。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading"
+      ],
+      "targets": [
+        "L03-U01.modifier"
+      ]
+    },
+    {
+      "id": "L03-U01-explanation",
+      "stage": "explanation",
+      "prompt": "「名詞＋位置を示す前置詞句」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "中心となる名詞を主要部と呼びます。the room next to the office なら、room を選んでから next to 以下で候補を絞ります。　a room with a desk ／ the door to the room ／ next to the door",
+      "reason": "the room with a blue door は青いドアのある部屋。the door to the blue room は青い部屋に通じるドアです。 どの部屋かを色で訂正するなら BLUE room の BLUE にも山が来ます。音の強さだけで中心語を決めず、語の関係を見ます。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-listening",
+        "L03-U01-goal-writing",
+        "L03-U01-goal-speaking"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.door.entry",
+        "L03-U01.next.beside",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ]
+    },
+    {
+      "id": "L03-U01-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。The room next to the office has a desk.",
+      "answer": "The room next to the office has a desk.　事務室の隣の部屋には机があります。",
+      "reason": "has の主語の中心は room。office は位置の手掛かり。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-writing"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.next.beside",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ],
+      "sentenceRef": "L03-U01-line1"
+    },
+    {
+      "id": "L03-U01-completion",
+      "stage": "completion",
+      "prompt": "「部屋の隣のドア」に。The ___ next to the room.",
+      "answer": "door",
+      "reason": "隣を示す next to の前が選びたい対象です。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-writing"
+      ],
+      "targets": [
+        "L03-U01.modifier"
+      ]
+    },
+    {
+      "id": "L03-U01-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「部屋、扉・ドア、隣に」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「meeting room は一つの用途名として言うとき、しばしば初めの MEET に山を置きます。」を意識します。",
+      "answer": "room /ruːm/ ／ door /dɔr/ ／ next /nekst/。例　a room with a desk ／ the door to the room ／ next to the door",
+      "reason": "まず動詞を探し、その前の名詞のまとまりを一つの箱として見ます。短い案内では場所の補足が名詞の直後に来ます。 どの部屋かを色で訂正するなら BLUE room の BLUE にも山が来ます。音の強さだけで中心語を決めず、語の関係を見ます。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-listening",
+        "L03-U01-goal-writing",
+        "L03-U01-goal-speaking"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.door.entry",
+        "L03-U01.next.beside",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ]
+    },
+    {
+      "id": "L03-U01-processing",
+      "stage": "processing",
+      "prompt": "掲示に The room with two doors is open. The room with one door is closed. 入れるのはどちらの部屋？",
+      "answer": "ドア二つのほう。",
+      "reason": "二つの room を with 以下で絞り、初めの文の open と結びます。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading"
+      ],
+      "targets": [
+        "L03-U01.modifier"
+      ]
+    },
+    {
+      "id": "L03-U01-listening",
+      "stage": "listening",
+      "prompt": "再生し、最初に進む向きと、閉まっている部屋の目印を答えます。",
+      "answer": "右、青いドアの隣。　Go right. The room next to the blue door is closed.　右へ進んでください。青いドアの隣の部屋は閉まっています。",
+      "reason": "色はドア、閉まっているのは部屋です。",
+      "objectiveRefs": [
+        "L03-U01-goal-listening"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.next.beside",
+        "L03-U01.door.entry",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ],
+      "sentenceRef": "L03-U01-line3"
+    },
+    {
+      "id": "L03-U01-writing",
+      "stage": "writing",
+      "prompt": "「事務室の隣の部屋は空いています」を、利用可能という意味の open を使って掲示してください。",
+      "answer": "The room next to the office is open.",
+      "reason": "room から office までが一つの主語です。",
+      "objectiveRefs": [
+        "L03-U01-goal-writing"
+      ],
+      "targets": [
+        "L03-U01.modifier"
+      ]
+    },
+    {
+      "id": "L03-U01-speaking",
+      "stage": "speaking",
+      "prompt": "会議室のドアを探す相手に、青いドアだと伝え、赤かと聞き返されて訂正してください。",
+      "answer": "The door to the meeting room is blue. No, blue.",
+      "reason": "どのドアかを先に指定し、訂正では色に焦点を置きます。",
+      "objectiveRefs": [
+        "L03-U01-goal-speaking"
+      ],
+      "targets": [
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ]
+    },
+    {
+      "id": "L03-U01-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。どの部屋かを色で訂正するなら BLUE room の BLUE にも山が来ます。音の強さだけで中心語を決めず、語の関係を見ます。",
+      "answer": "The meeting room has two doors.　会議室にはドアが二つあります。",
+      "reason": "meeting が用途を絞る。room が建物の一区画だと示す。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U01-goal-listening",
+        "L03-U01-goal-speaking"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.door.entry",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ],
+      "sentenceRef": "L03-U01-line4"
+    },
+    {
+      "id": "L03-U01-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「名詞＋位置を示す前置詞句」を口頭で再現します。さらに room・door・next を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "a room with a desk ／ the door to the room ／ next to the door。音の確認　room /ruːm/ ／ door /dɔr/ ／ next /nekst/",
+      "reason": "部屋、扉・ドア、隣に。meeting room は一つの用途名として言うとき、しばしば初めの MEET に山を置きます。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-listening",
+        "L03-U01-goal-writing",
+        "L03-U01-goal-speaking"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.door.entry",
+        "L03-U01.next.beside",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ]
+    },
+    {
+      "id": "L03-U01-transfer",
+      "stage": "transfer",
+      "prompt": "別の建物で会議室を探す人に、赤いドアの隣の部屋が会議室だと案内します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "The room next to the red door is the meeting room.",
+      "reason": "赤いのは目印で、探す物は room。同じ名詞が位置と用途の二方向から説明されています。 meeting room は一つの用途名として言うとき、しばしば初めの MEET に山を置きます。",
+      "objectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-listening",
+        "L03-U01-goal-writing",
+        "L03-U01-goal-speaking"
+      ],
+      "targets": [
+        "L03-U01.room.space",
+        "L03-U01.door.entry",
+        "L03-U01.next.beside",
+        "L03-U01.modifier",
+        "L03-U01.sound.headStress"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U01-column",
+      "title": "動詞から離れた名詞が数を決める",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "「ドアの隣の部屋」を複数にしたとき、なぜ動詞のすぐ前の door が単数でも are を選ぶのか。",
+      "requiredUnitRefs": [
+        "L03-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "「ドアの隣の部屋」を複数にしたとき、なぜ動詞のすぐ前の door が単数でも are を選ぶのか。",
+          "answerRefs": [
+            "L03-U01-column-b1",
+            "L03-U01-column-b2",
+            "L03-U01-column-b3",
+            "L03-U01-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U01-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U01-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U01-column-b0",
+          "type": "connection",
+          "body": "掲示の一部を入れ替えます。The room next to the doors is open. は「ドア群の隣の部屋は開いている」。The rooms next to the door are open. は「ドアの隣の部屋は複数開いている」。is と are は、すぐ左の名詞の数と二回とも食い違います。声に出して語を左から順に処理するなら、直前の名詞を覚えておくほうが簡単そうです。ところがこの手掛かりでは案内を読み違えます。"
+        },
+        {
+          "id": "L03-U01-column-b1",
+          "type": "mechanism",
+          "body": "二つの予測を区別してみましょう。近さを重視する手順なら doors の直後は are、door の直後は is です。一方、主語全体が指すものの数に合わせる手順なら、まず位置を表す next to the doors を名詞の後につく小さなまとまりとして組み立て、それを room に付けます。位置の情報が増えても、全体が指すのは一室のままです。主語として文の外側に渡る数も単数になります。この外側との関係に効く性質を決める語が主要部です。"
+        },
+        {
+          "id": "L03-U01-column-b2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、名詞句を中心語とその前後に付く要素に分け、中心語の後に場所や範囲を示す語群を伴う例を表に並べています。この分け方で独自の二例から位置情報だけを外すと、The room is open.（部屋は開いている）と The rooms are open.（複数の部屋が開いている）が残ります。逆に位置情報をそのままにして room の数だけを変えると動詞も替わります。二か所を別々に変える操作が、候補を切り分ける鍵です。"
+        },
+        {
+          "id": "L03-U01-column-b3",
+          "type": "alternative",
+          "body": "「ならば最初の名詞を選べばよい」という案も、この二文には適合します。ところが The meeting rooms are open.（複数の会議室が開いている）では、用途を示す meeting が先にあり、複数の印は rooms に付きます。前からも後ろからも名詞を限定できるため、端からの距離を一つ決めるだけでは足りません。"
+        },
+        {
+          "id": "L03-U01-column-b4",
+          "type": "limitations",
+          "body": "これは通常の平叙文で、数がはっきりした部屋やドアを扱ったときの根拠です。主語の内部でどの語から理解が進むか、読んでいる途中で近い名詞に引かれて選択を誤るかどうかは別の問題です。正しい組み立て方の記述から、人間の処理速度や誤りの頻度までは分かりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U01-column-claim",
+          "statement": "英語の名詞句では中心語の前後にそれを限定する要素を置ける。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv1",
+              "locator": "Noun phrases 冒頭の定義と三列の名詞句表",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "表は構造の記述で、処理実験の結果ではない。",
+          "blockRef": "L03-U01-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv1"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

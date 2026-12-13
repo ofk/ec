@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyPast"
+  ],
+  "introduction": "訪問記録には普段の担当と昨日の実績が混在します。動詞の形を照合して、昨日会った相手だけを抜き出しましょう。",
+  "summary": "手帳を閉じて、いつもの訪問先と直近に会った人を一文ずつ言ってみましょう。",
+  "words": [
+    {
+      "id": "L02-U01.visit.go",
+      "lemma": "visit",
+      "forms": [
+        "visit",
+        "visits",
+        "visited",
+        "visiting"
+      ],
+      "ipa": "/ˈvɪzɪt/",
+      "syllables": 2,
+      "stress": "最初を強く。",
+      "meaning": "訪ねる",
+      "pos": "動詞",
+      "register": "人にも場所にも使えます。",
+      "pattern": "visit Sam",
+      "selection": "NGSL 1.2 見出し順位 333。語義別の順位は不明。昨日と普段の訪問先を区別するために選んだ語。",
+      "exampleRef": "L02-U01.line0",
+      "audio": {
+        "id": "L02-U01-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1663ce33079b8412cc9267c6f55973e7209468aec91864b0f4491e1e77ac4257"
+      }
+    },
+    {
+      "id": "L02-U01.see.meet",
+      "lemma": "see",
+      "forms": [
+        "see",
+        "sees",
+        "saw",
+        "seen",
+        "seeing"
+      ],
+      "ipa": "/siː/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "会う、顔を合わせる",
+      "pos": "動詞",
+      "register": "ここでは面会の意味です。",
+      "pattern": "see Jo",
+      "selection": "NGSL 1.2 見出し順位 50。語義別の順位は不明。昨日と普段の訪問先を区別するために選んだ語。",
+      "exampleRef": "L02-U01.line1",
+      "audio": {
+        "id": "L02-U01-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a4bb871872ec968185a37c0fa10491f9c7e9ee340257b21b0e497e56a3694c12"
+      }
+    },
+    {
+      "id": "L02-U01.yesterday.time",
+      "lemma": "yesterday",
+      "forms": [
+        "yesterday"
+      ],
+      "ipa": "/ˈjɛstɚdeɪ/",
+      "syllables": 3,
+      "stress": "最初に主強勢。",
+      "meaning": "昨日",
+      "pos": "副詞",
+      "register": "会話でも日報でも使えます。",
+      "pattern": "yesterday I visited Jo",
+      "selection": "NGSL 1.2 見出し順位 703。語義別の順位は不明。昨日と普段の訪問先を区別するために選んだ語。",
+      "exampleRef": "L02-U01.line0",
+      "audio": {
+        "id": "L02-U01-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "893f10084393d48279e2a50580307fe5df90b7ee700289d2e05632a5c68fc48e"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U01.past",
+      "form": "主語＋動詞の過去形＋相手",
+      "meaning": "普段の習慣には現在形、話す時点より前の一回の訪問には過去形を使います。",
+      "conditions": "規則形 visit → visited に対し、see は saw に替わります。疑問文では過去を did に移し、Did you see ...? と原形を使います。",
+      "contrast": "現在は I visit と she visits が分かれます。過去は主語を替えても両方 visited です。",
+      "exampleRef": "L02-U01.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U01.sound.pastEnding",
+      "rule": "規則語尾は直前の音が /t, d/ なら visited のように /ɪd/、それ以外の無声音なら worked の /t/、有声音なら called の /d/ です。",
+      "contrast": "綴りの最後より、声帯の振動の有無と閉鎖の位置を先に確かめます。saw に語尾はありません。",
+      "exampleRef": "L02-U01.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U01.line0",
+      "en": "I visited Jo yesterday.",
+      "ja": "私は昨日ジョーを訪ねた。",
+      "analysis": "visited が完了した訪問を表し、末尾で日を絞ります。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "visited",
+          "senseRef": "L02-U01.visit.go"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "yesterday",
+          "senseRef": "L02-U01.yesterday.time"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U01.past"
+      ],
+      "audio": {
+        "id": "L02-U01-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5e624641b27745e2e98aeac1e344e31f84788c0a83ed5cb39784c81600a02b0f"
+      }
+    },
+    {
+      "id": "L02-U01.line1",
+      "en": "I see Max on Mondays.",
+      "ja": "私は毎週月曜にマックスに会う。",
+      "analysis": "現在形 see と複数形 Mondays の組が習慣を示します。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "see",
+          "senseRef": "L02-U01.see.meet"
+        },
+        {
+          "surface": "Max",
+          "gloss": "人名"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Mondays",
+          "gloss": "月曜ごと"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U01.past"
+      ],
+      "audio": {
+        "id": "L02-U01-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7df6b1abc19c10a906755f92e3a861a228d1abd808f082a0b1069830a34cb376"
+      }
+    },
+    {
+      "id": "L02-U01.line2",
+      "en": "Yesterday I saw Sam.",
+      "ja": "昨日私はサムに会った。",
+      "analysis": "語頭の時の指定と saw が一致します。",
+      "tokens": [
+        {
+          "surface": "Yesterday",
+          "senseRef": "L02-U01.yesterday.time"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "saw",
+          "senseRef": "L02-U01.see.meet"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U01.past"
+      ],
+      "audio": {
+        "id": "L02-U01-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6978a7abc35b61e1822c5a07914c71004b355af51960e8f4f0e08e27e1d27266"
+      }
+    },
+    {
+      "id": "L02-U01.line3",
+      "en": "We visit Lee on Sundays. Yesterday we saw Kim.",
+      "ja": "私たちは日曜にリーを訪ねる。昨日はキムに会った。",
+      "analysis": "普段の記述と一回の報告を分離します。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "visit",
+          "senseRef": "L02-U01.visit.go"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Sundays",
+          "gloss": "日曜ごと"
+        },
+        {
+          "surface": "Yesterday",
+          "senseRef": "L02-U01.yesterday.time"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "saw",
+          "senseRef": "L02-U01.see.meet"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U01.past"
+      ],
+      "audio": {
+        "id": "L02-U01-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0e61b1513c948b56fa15d548fb631e06bebfb82aa93f81aa7b3125c3fef50c9d"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U01.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "日報の I saw Ann. は毎日の報告ですか。",
+      "answer": "過去にアンに会ったという報告です。",
+      "reason": "saw は see の過去形。時を示す副詞がなくても現在形と区別できます。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading"
+      ],
+      "targets": [
+        "L02-U01.past"
+      ]
+    },
+    {
+      "id": "L02-U01.explanation",
+      "stage": "explanation",
+      "prompt": "昨日と普段の訪問先を区別するとき、何に注目するか。",
+      "answer": "普段の習慣には現在形、話す時点より前の一回の訪問には過去形を使います。 規則語尾は直前の音が /t, d/ なら visited のように /ɪd/、それ以外の無声音なら worked の /t/、有声音なら called の /d/ です。",
+      "reason": "規則形 visit → visited に対し、see は saw に替わります。疑問文では過去を did に移し、Did you see ...? と原形を使います。 綴りの最後より、声帯の振動の有無と閉鎖の位置を先に確かめます。saw に語尾はありません。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading",
+        "L02-U01.goal.listening",
+        "L02-U01.goal.writing",
+        "L02-U01.goal.speaking"
+      ],
+      "targets": [
+        "L02-U01.visit.go",
+        "L02-U01.see.meet",
+        "L02-U01.yesterday.time",
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ]
+    },
+    {
+      "id": "L02-U01.worked",
+      "stage": "worked",
+      "prompt": "I visited Jo yesterday. を区切って意味を取る。",
+      "answer": "私は昨日ジョーを訪ねた。",
+      "reason": "visited が完了した訪問を表し、末尾で日を絞ります。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading"
+      ],
+      "targets": [
+        "L02-U01.past"
+      ]
+    },
+    {
+      "id": "L02-U01.completion",
+      "stage": "completion",
+      "prompt": "We ___ Lee yesterday. に visit を入れると？",
+      "answer": "visited",
+      "reason": "昨日の一回を記録するので -ed を付けます。",
+      "objectiveRefs": [
+        "L02-U01.goal.writing"
+      ],
+      "targets": [
+        "L02-U01.past"
+      ]
+    },
+    {
+      "id": "L02-U01.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、訪ねる／会う、顔を合わせる／昨日 に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "visit、see、yesterday。主語＋動詞の過去形＋相手。規則語尾は直前の音が /t, d/ なら visited のように /ɪd/、それ以外の無声音なら worked の /t/、有声音なら called の /d/ です。",
+      "reason": "現在は I visit と she visits が分かれます。過去は主語を替えても両方 visited です。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading",
+        "L02-U01.goal.listening",
+        "L02-U01.goal.writing",
+        "L02-U01.goal.speaking"
+      ],
+      "targets": [
+        "L02-U01.visit.go",
+        "L02-U01.see.meet",
+        "L02-U01.yesterday.time",
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ]
+    },
+    {
+      "id": "L02-U01.processing",
+      "stage": "processing",
+      "prompt": "I visit Pat on Mondays. Yesterday I saw Jo. 普段訪ねる人と昨日会った人は？",
+      "answer": "普段はパット、昨日はジョー。",
+      "reason": "visit と saw の時間の違いを、曜日と yesterday も支えます。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading"
+      ],
+      "targets": [
+        "L02-U01.past"
+      ]
+    },
+    {
+      "id": "L02-U01.listening",
+      "stage": "listening",
+      "prompt": "いつ、誰に会ったかを聞き取り、使われた動詞を原形に戻す。",
+      "answer": "昨日サムに会った。原形は see。",
+      "reason": "語頭の Yesterday と、名前の直前の saw に注目します。",
+      "objectiveRefs": [
+        "L02-U01.goal.listening"
+      ],
+      "targets": [
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ],
+      "sentenceRef": "L02-U01.line2"
+    },
+    {
+      "id": "L02-U01.writing",
+      "stage": "writing",
+      "prompt": "昨日はメグを訪ね、トムに会ったと日報に書く。",
+      "answer": "I visited Meg and saw Tom yesterday.",
+      "reason": "二つの動詞は別の形で過去を示します。and は「そして」です。",
+      "objectiveRefs": [
+        "L02-U01.goal.writing"
+      ],
+      "targets": [
+        "L02-U01.past"
+      ]
+    },
+    {
+      "id": "L02-U01.speaking",
+      "stage": "speaking",
+      "prompt": "昨日の訪問先を一つ述べ、相手が誰に会ったか聞き返す。",
+      "answer": "I visited Ken yesterday. Who did you see?",
+      "reason": "前半は visited、後半は did が過去を表します。",
+      "objectiveRefs": [
+        "L02-U01.goal.speaking"
+      ],
+      "targets": [
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ]
+    },
+    {
+      "id": "L02-U01.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「昨日私はサムに会った。」を文字を見ずに復唱する。",
+      "answer": "Yesterday I saw Sam.",
+      "reason": "語頭の時の指定と saw が一致します。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U01.goal.speaking"
+      ],
+      "targets": [
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ],
+      "sentenceRef": "L02-U01.line2"
+    },
+    {
+      "id": "L02-U01.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、visit、see、yesterday の意味と使い方を思い出し、「私は毎週月曜にマックスに会う。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "visit Sam（訪ねる）、see Jo（会う、顔を合わせる）、yesterday I visited Jo（昨日）。I see Max on Mondays.",
+      "reason": "現在形 see と複数形 Mondays の組が習慣を示します。 綴りの最後より、声帯の振動の有無と閉鎖の位置を先に確かめます。saw に語尾はありません。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading",
+        "L02-U01.goal.listening",
+        "L02-U01.goal.writing",
+        "L02-U01.goal.speaking"
+      ],
+      "targets": [
+        "L02-U01.visit.go",
+        "L02-U01.see.meet",
+        "L02-U01.yesterday.time",
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ]
+    },
+    {
+      "id": "L02-U01.transfer",
+      "stage": "transfer",
+      "prompt": "日曜の訪問ルートと昨日の実績が違いました。リーとキムを使い分けて引き継ぎ、規則語尾を付ける場合の音も示す。",
+      "answer": "We visit Lee on Sundays. Yesterday we saw Kim. 訪問を過去にすれば visited /ɪd/。",
+      "reason": "現在の習慣と昨日だけの実績を分けると、普段の担当が変わったと誤解されません。",
+      "objectiveRefs": [
+        "L02-U01.goal.reading",
+        "L02-U01.goal.listening",
+        "L02-U01.goal.writing",
+        "L02-U01.goal.speaking"
+      ],
+      "targets": [
+        "L02-U01.visit.go",
+        "L02-U01.see.meet",
+        "L02-U01.yesterday.time",
+        "L02-U01.past",
+        "L02-U01.sound.pastEnding"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U01.column",
+      "title": "初めて聞く動詞の過去",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "新しい動詞には必ず -ed を付けるのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U01.goal.reading",
+        "L02-U01.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "新しい動詞には必ず -ed を付けるのでしょうか。",
+          "answerRefs": [
+            "L02-U01.block0",
+            "L02-U01.block1",
+            "L02-U01.block2",
+            "L02-U01.block3",
+            "L02-U01.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U01.block1"
+      ],
+      "connectionRefs": [
+        "L02-U01.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U01.block0",
+          "type": "connection",
+          "body": "visited は語尾で作れます。saw は see に語尾を加えても出てきません。そこで「辞書に特殊な形があればそれを取り出し、なければ一律に規則形を作る」という処理を考えます。これは学習の手順として便利です。ただし、未知語の発音を少し変えたときまで、この単純な仕組みで説明できるでしょうか。"
+        },
+        {
+          "id": "L02-U01.block1",
+          "type": "mechanism",
+          "body": "初めての動詞には覚えた過去形がありません。それでも語末の音の並びが既知の動詞群とよく似ていれば、その群で多く見られる変化を新しい語にも広げられます。ここで二つのモデルを区別します。記憶した語一つ一つとの似かよりを足し合わせる方法と、同じ音環境の語をまとめ「この条件ならこの変化」という複数の規則を作り、当てはまった例の多さと反例から信頼度を変える方法です。同じ語尾に注目しても、たまたま一つだけ極端に似た既知語がある場合に両者の予測が分かれます。"
+        },
+        {
+          "id": "L02-U01.block2",
+          "type": "evidence",
+          "body": "Albright と Hayes は架空の動詞で、過去形を自分で作る課題と、候補を評価する課題を調べました。二実験を合わせて自発的に出された形の81.5%は規則形でした。一方、研究者が提示した規則形の評価にも語幹の音の形による差がありました。多数派が規則形であることと、すべての規則形が同程度に自然だと感じられることは別です。"
+        },
+        {
+          "id": "L02-U01.block3",
+          "type": "alternative",
+          "body": "ただし参加者が不規則形を出した比率は第1実験で8.7%、第2実験で18.5%でした。後者では自分で作る試行と候補を評定する試行が交互にありました。候補に現れる不規則形が「そういう答えも求められている」という手掛かりになった可能性を著者は挙げます。語の記憶だけでなく、課題への構えも出力を左右しえます。"
+        },
+        {
+          "id": "L02-U01.block4",
+          "type": "limitations",
+          "body": "この研究が比較したのは特定の実装です。あらゆる類推モデルが排除されたとは言えません。自分の誤答を分析するときにも、visited の語尾の音を誤ったのか、saw の代わりに規則形を作ったのかを分けてください。前者は選んだ語尾の発音、後者は語形の選択です。未知語実験の割合をそのまま学習者の誤答率には使えません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U01.claim",
+          "statement": "架空の動詞に対する規則形の評定にも、語幹の音による差が報告されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyPast",
+              "locator": "Abstract、§4.1.1 The Preference for Regulars",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "課題構成による産出率の違いがあり、日常会話の使用率は決まらない。",
+          "blockRef": "L02-U01.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyPast"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

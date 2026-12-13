@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "linguistics2"
+  ],
+  "introduction": "港で受け取る小包の中身が船の模型なのか、電子部品なのかを確かめます。前章では真ん中の母音を変えました。ここでは反対に、後半を固定して出だしを変えます。",
+  "words": [
+    {
+      "id": "ship.vessel",
+      "lemma": "ship",
+      "pos": "名詞",
+      "ipa": "/ʃɪp/",
+      "forms": [
+        "ship"
+      ],
+      "syllables": 1,
+      "stress": "一音節。sh の摩擦から始める。",
+      "meaning": "船。模型の名前にも使う。",
+      "register": "ここでは動詞の「発送する」と区別。",
+      "pattern": "a ship",
+      "exampleRef": "L00-U03.s1",
+      "selection": "NGSL 1.2 見出し順位 1093。語義別の順位は不明。配送品と部品の札を取り違えず読み上げるために選んだ語。",
+      "audio": {
+        "id": "L00-U03-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ef683df286d0d26b6364be7c2aa78bfee8a8152b81199baac0efa3f0dfd824cc"
+      }
+    },
+    {
+      "id": "chip.component",
+      "lemma": "chip",
+      "pos": "名詞",
+      "ipa": "/tʃɪp/",
+      "forms": [
+        "chip"
+      ],
+      "syllables": 1,
+      "stress": "一音節。閉鎖を解いてから母音へ。",
+      "meaning": "小さな電子部品、チップ。",
+      "register": "部品表での語義。食品を指す用法もある。",
+      "pattern": "a chip",
+      "exampleRef": "L00-U03.s2",
+      "selection": "NGSL 1.2 見出し順位 1910。語義別の順位は不明。配送品と部品の札を取り違えず読み上げるために選んだ語。",
+      "audio": {
+        "id": "L00-U03-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "008e0de284c6c838aae7108ffddae77232819684461f2fd8732264b76e6700ef"
+      }
+    },
+    {
+      "id": "a.indefinite",
+      "lemma": "a",
+      "pos": "冠詞",
+      "ipa": "/ə/",
+      "forms": [
+        "a"
+      ],
+      "syllables": 1,
+      "stress": "通常は後ろの名詞より弱い。単独の字名は /eɪ/。",
+      "meaning": "種類の中から一つを指す。",
+      "register": "会話と文章の両方で使う。",
+      "pattern": "a ＋ 数えられる物の単数形",
+      "exampleRef": "L00-U03.s1",
+      "selection": "NGSL 1.2 見出し順位 6。語義別の順位は不明。配送品と部品の札を取り違えず読み上げるために選んだ語。",
+      "audio": {
+        "id": "L00-U03-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "84fbf4e70afa703aa7614ea1c8c8f01eb9f56e40bc8065ae810e352d14ee501f"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U03.noun-label",
+      "form": "a ＋ 品名",
+      "meaning": "品目を初めて一つ挙げる名詞のまとまりです。",
+      "conditions": "直後が子音の音で始まる場合に a を使います。",
+      "contrast": "棚札の Ship は分類、箱に何が入っているかの返答 A ship. は一つの物を挙げます。個数を特に強調する表現は別にあります。",
+      "exampleRef": "L00-U03.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U03.sound.digraph",
+      "rule": "sh の /ʃ/ は狭いすき間に息を通して始めます。ch の /tʃ/ は舌で一度通路をふさぎ、摩擦を伴って解放します。",
+      "contrast": "両方とも最後は /ɪp/。終わりに「プ」と母音を添えず唇を閉じます。ch が常にこの音になるわけではありません。",
+      "exampleRef": "L00-U03.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U03.s1",
+      "en": "A ship.",
+      "ja": "船が一隻。",
+      "analysis": "一つの品名を挙げます。sh の二文字を一組で読みます。",
+      "constructionRefs": [
+        "L00-U03.noun-label"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "ship",
+          "senseRef": "ship.vessel"
+        }
+      ],
+      "audio": {
+        "id": "L00-U03-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e50915da05e5834c542dae7f0171747837b86c0b3083af520c8b96be2d3f5a2f"
+      }
+    },
+    {
+      "id": "L00-U03.s2",
+      "en": "A chip.",
+      "ja": "チップが一個。",
+      "analysis": "ch の直前に小さな閉鎖が入ります。",
+      "constructionRefs": [
+        "L00-U03.noun-label"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "chip",
+          "senseRef": "chip.component"
+        }
+      ],
+      "audio": {
+        "id": "L00-U03-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "950ebe5c2c60c29e6f88c61920aafce69bc8e07ab1b2a9f325e4170ac31753e7"
+      }
+    },
+    {
+      "id": "L00-U03.s3",
+      "en": "A chip. A ship.",
+      "ja": "チップ一個。船一隻。",
+      "analysis": "後半だけに頼ると区別できません。",
+      "constructionRefs": [
+        "L00-U03.noun-label"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "chip",
+          "senseRef": "chip.component"
+        },
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "ship",
+          "senseRef": "ship.vessel"
+        }
+      ],
+      "audio": {
+        "id": "L00-U03-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cc56b83959f5b3ab340a4034e1407a3568937cc5228a6375044acb909a4a4d1c"
+      }
+    },
+    {
+      "id": "L00-U03.s4",
+      "en": "A ship. A pen.",
+      "ja": "船一隻とペン一本。",
+      "analysis": "二つの品名の前にそれぞれ a が付きます。",
+      "constructionRefs": [
+        "L00-U03.noun-label"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "ship",
+          "senseRef": "ship.vessel"
+        },
+        {
+          "surface": "A",
+          "senseRef": "a.indefinite"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U03-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "417145d69f650098b0e416f8b8d45b588256979afd9af99f8db98ff3208fa8da"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U03.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "ship、chip。二つの綴りで違う文字は何個ですか。違う音はどこですか。",
+      "answer": "違う字は先頭の一字。比較する音の範囲は sh と ch。",
+      "reason": "同じ h が両方の組に入ります。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.explanation",
+      "stage": "explanation",
+      "prompt": "小箱の中身が一つなら、品目の前に何を付け、どこから区別を聞き取りますか。",
+      "answer": "a を弱く添えます。次の音の始まりで船か部品かを判断します。",
+      "reason": "摩擦を持続させて始められるのが ship。閉鎖から解放するのが chip です。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading",
+        "L00-U03.goal.listening",
+        "L00-U03.goal.writing",
+        "L00-U03.goal.speaking"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.worked",
+      "stage": "worked",
+      "prompt": "A ship. を a と ship に分けます。何文字あっても音節はいくつでしょう。",
+      "answer": "二つ。a で一つ、ship で一つ。",
+      "reason": "子音字を二つ使う sh 自体は音節の核になりません。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.completion",
+      "stage": "completion",
+      "prompt": "電子部品を一個です。A _ _ ip. の空所を埋めてください。",
+      "answer": "ch。A chip.",
+      "reason": "最初に舌で息を止めて解放する方です。",
+      "objectiveRefs": [
+        "L00-U03.goal.writing"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠し、船一隻とチップ一個を英語で書き、どちらが閉鎖で始まるか声で確かめます。",
+      "answer": "A ship. A chip. 閉鎖は後者。",
+      "reason": "母音と最後の p を同じにして比べます。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading",
+        "L00-U03.goal.listening",
+        "L00-U03.goal.writing",
+        "L00-U03.goal.speaking"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.processing",
+      "stage": "processing",
+      "prompt": "札の SHIP、CHIP、PIN のうち口を閉じて終わる二語を選び、意味を答えます。",
+      "answer": "SHIP は船、CHIP はチップ。",
+      "reason": "どちらも最後は両唇を閉じる p。PIN は n です。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.listening",
+      "stage": "listening",
+      "prompt": "二つ目の箱が部品なら受け取ります。受け取りますか。",
+      "answer": "いいえ。A chip. A ship. なので部品は一つ目。",
+      "reason": "二つ目は a の直後から息の摩擦が続きます。",
+      "objectiveRefs": [
+        "L00-U03.goal.listening"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ],
+      "sentenceRef": "L00-U03.s3"
+    },
+    {
+      "id": "L00-U03.writing",
+      "stage": "writing",
+      "prompt": "箱の中身欄に、チップが一個、留め針が一本の順で二つの返答を書いてください。",
+      "answer": "A chip. A pin.",
+      "reason": "どちらも一つずつ数えられ、子音で始まります。",
+      "objectiveRefs": [
+        "L00-U03.goal.writing"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.speaking",
+      "stage": "speaking",
+      "prompt": "船の模型が欲しいので一言頼みます。相手がチップと復唱したら、語頭を少し長くして言い直します。",
+      "answer": "A ship. Ship.",
+      "reason": "伸ばすのは摩擦の部分。間に母音を入れると語が崩れます。",
+      "objectiveRefs": [
+        "L00-U03.goal.speaking"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.repetition",
+      "stage": "repetition",
+      "prompt": "模範の二品を順に復唱し、先頭が入れ替わらなくなったら録音なしで逆順に。",
+      "answer": "A chip. A ship. → A ship. A chip.",
+      "reason": "a を同じ強さにそろえると次の子音に集中できます。",
+      "objectiveRefs": [
+        "L00-U03.goal.speaking"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ],
+      "sentenceRef": "L00-U03.s3"
+    },
+    {
+      "id": "L00-U03.revisit",
+      "stage": "revisit",
+      "prompt": "船とチップの札を大文字で復元して、二つの一品注文として発音します。",
+      "answer": "SHIP、CHIP。A ship. A chip.",
+      "reason": "四字の品名をそれぞれ一音節でまとめます。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading",
+        "L00-U03.goal.listening",
+        "L00-U03.goal.writing",
+        "L00-U03.goal.speaking"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ]
+    },
+    {
+      "id": "L00-U03.transfer",
+      "stage": "transfer",
+      "prompt": "展示担当が最初に読み上げる品物だけを部品一個に交換します。交換後の両方をメモし、口頭でも知らせてください。",
+      "answer": "A chip. A pen.",
+      "reason": "聞こえた船をチップへ替え、二つ目のペンは保ちます。",
+      "objectiveRefs": [
+        "L00-U03.goal.reading",
+        "L00-U03.goal.listening",
+        "L00-U03.goal.writing",
+        "L00-U03.goal.speaking"
+      ],
+      "targets": [
+        "ship.vessel",
+        "chip.component",
+        "a.indefinite",
+        "L00-U03.noun-label",
+        "L00-U03.sound.digraph"
+      ],
+      "sentenceRef": "L00-U03.s4"
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U03.column",
+      "title": "一つの子音に二つの動き",
+      "category": "音声と言語分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "chip の冒頭に閉鎖と摩擦があるのに、一つの音と数える根拠は何か。",
+      "requiredUnitRefs": [
+        "L00-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U03.goal.reading",
+        "L00-U03.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "chip の冒頭に閉鎖と摩擦があるのに、一つの音と数える根拠は何か。",
+          "answerRefs": [
+            "L00-U03.b1",
+            "L00-U03.b2",
+            "L00-U03.b3",
+            "L00-U03.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U03.b1"
+      ],
+      "connectionRefs": [
+        "L00-U03.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U03.b0",
+          "type": "connection",
+          "body": "出だしの /ʃ/ を引き伸ばしてから /ɪp/ を足せば ship と聞こえる。一方 chip では、摩擦が始まる前に舌で息をいったん止めた。二つの段階があるのだから /t/ と /ʃ/ を別々に書く方が正確に思える。ところが発音の中にいくつの動作があるかと、語の中で何個分の場所を占めるかとは違う問いだ。"
+        },
+        {
+          "id": "L00-U03.b1",
+          "type": "mechanism",
+          "body": "まず息を完全に止めて急に解放すれば、短い破裂が生じる。舌が離れきる前に狭い通路を保てば、そこを通る空気が乱れ、摩擦が続く。一つの閉鎖の解き方を変えるだけで、破裂に続く摩擦が生まれる。このような解放を伴う子音を破擦音と呼ぶ。逆に、先行する語の終わりで閉鎖し、次の語の頭で摩擦を作っても、物理的にはよく似た順ができる。"
+        },
+        {
+          "id": "L00-U03.b2",
+          "type": "evidence",
+          "body": "Anderson らの教科書の調音図3.10は通路の閉鎖と狭めを比較している。さらに同節は、英語で破擦音と二子音の並びが問題になる例を紹介する。ここで別の観察を加えよう。chip と ship の頭をそれぞれ一組として交換すれば、どちらも同じ残り /ɪp/ と結合して一音節の語を作れる。これは語頭に一つのまとまりを置く分析と相性がよい。"
+        },
+        {
+          "id": "L00-U03.b3",
+          "type": "alternative",
+          "body": "ただし「一音節だから一子音」は成り立たない。英語の stop（止まる）も一音節だが、冒頭に /s/ と /t/ がある。英語で許される他の語頭の並びに照らして /t/ と /ʃ/ の組を独立に予測できるか、語の途中で区切りを変えたときに長さや聞き分けが変わるかまで比べたい。綴りの二文字も発音記号の二つの字体も、それだけで結論にはならない。"
+        },
+        {
+          "id": "L00-U03.b4",
+          "type": "limitations",
+          "body": "本章の表記は ch を一つの単位として扱う入門用の分析である。二つの音が連続する場合との境界を一組の合成音声から決定したわけではない。練習で使えるのは、閉鎖から摩擦までの間に余分な母音を置かずに移る、という動作上の予測である。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U03.evidence0",
+          "statement": "完全な閉鎖を摩擦とともに解放することが破擦音の調音の特徴である。",
+          "limitations": "音の並びとの分析上の区別には言語ごとの検討が要る。",
+          "status": "established",
+          "blockRef": "L00-U03.b2",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§3.4 図3.10、Affricates",
+              "relation": "本文の照合対象は「完全な閉鎖を摩擦とともに解放することが破擦音の調音の特徴である。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "linguistics2"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "語頭に閉鎖があるか、後半は同じかを順に確認します。翌日は pen、pin も混ぜ、どの位置の差が品名を変えたか説明してみましょう。"
+}

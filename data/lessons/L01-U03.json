@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U03",
+  "sourceRefs": [
+    "basicPron",
+    "basicClause",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "同僚の机にある鍵を実際に使うのは誰でしょう。必要としている人が使えるとは限りません。",
+  "summary": "動詞の直後から対象を拾い、it なら何を指すか前の文へ戻ります。",
+  "words": [
+    {
+      "id": "L01-U03.need.require",
+      "lemma": "need",
+      "pos": "動詞",
+      "ipa": "/nid/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "need",
+        "needs",
+        "needed",
+        "needing"
+      ],
+      "meaning": "〜を必要とする。",
+      "pattern": "need a key",
+      "exampleRef": "L01-U03.s1",
+      "register": "日常的な必要性の表現。",
+      "selection": "NGSL 1.2 見出し順位 90。語義別の順位は不明。「必要な道具の用途を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U03-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "074c7d2463e4bffe71440357dd2277eeab748e124e1e897bddf5387e2a2f9f4f"
+      }
+    },
+    {
+      "id": "L01-U03.use.operate",
+      "lemma": "use",
+      "pos": "動詞",
+      "ipa": "/juz/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "use",
+        "uses",
+        "used",
+        "using"
+      ],
+      "meaning": "道具などを使う。",
+      "pattern": "use it",
+      "exampleRef": "L01-U03.s2",
+      "register": "同じ綴りの名詞では語末が /s/ です。",
+      "selection": "NGSL 1.2 見出し順位 68。語義別の順位は不明。「必要な道具の用途を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U03-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c8c268bd4bd6730627ed337b26e542ead47e5e8f4261d10c6f48b9be7eb470cf"
+      }
+    },
+    {
+      "id": "L01-U03.key.lock",
+      "lemma": "key",
+      "pos": "名詞",
+      "ipa": "/ki/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "key",
+        "keys"
+      ],
+      "meaning": "錠を開ける鍵。",
+      "pattern": "the key",
+      "exampleRef": "L01-U03.s1",
+      "register": "ここでは物理的な鍵。",
+      "selection": "NGSL 1.2 見出し順位 659。語義別の順位は不明。「必要な道具の用途を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U03-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "01034c34de53b4617541e79eafac757ae9f99517c935ee84c3c97ebdcc8732d7"
+      }
+    },
+    {
+      "id": "L01-U03.it.object",
+      "lemma": "it",
+      "pos": "代名詞",
+      "ipa": "/ɪt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "it"
+      ],
+      "meaning": "その物を。",
+      "pattern": "need it",
+      "exampleRef": "L01-U03.s2",
+      "register": "話し手と聞き手に分かる単数の物。",
+      "selection": "NGSL 1.2 見出し順位 9。語義別の順位は不明。「必要な道具の用途を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U03-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c30ec08c113cd492989a2313b7b269b892b9cbfe36eed3a020d2b7276f5f6bfe"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U03.svo",
+      "form": "主語 ＋ need / use ＋ 目的語",
+      "meaning": "動詞の後ろの目的語は必要とする物や使う物を指定します。",
+      "conditions": "I need a key. で鍵を初めて示し、同じ物を I use it. と受けられます。for ＋ 名詞で用途を補います。",
+      "contrast": "need は必要という関係、use は使用という行為です。必要とするだけでは手に入ったとは言えません。",
+      "exampleRef": "L01-U03.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U03.sound.object",
+      "rule": "use は動詞なら末尾が /z/。use it は /z/ から短い /ɪ/ へつなげます。",
+      "contrast": "it は目立たないことがあります。子音の直後を聞き、全く発音しないと決めつけないでください。",
+      "exampleRef": "L01-U03.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U03.s1",
+      "en": "I need a key.",
+      "ja": "私は鍵が一本必要です。",
+      "analysis": "必要な物は need の後ろです。",
+      "constructionRefs": [
+        "L01-U03.svo"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "need",
+          "senseRef": "L01-U03.need.require"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "senseRef": "L01-U03.key.lock"
+        }
+      ],
+      "audio": {
+        "id": "L01-U03-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "32ac0c403253bc5bc92e3a4f035937a7f273f3cace883bf8a85519c137280373"
+      }
+    },
+    {
+      "id": "L01-U03.s2",
+      "en": "I use it for the door.",
+      "ja": "私はそれをドアに使います。",
+      "analysis": "it が使う物を、for the door が用途を示します。",
+      "constructionRefs": [
+        "L01-U03.svo"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "use",
+          "senseRef": "L01-U03.use.operate"
+        },
+        {
+          "surface": "it",
+          "senseRef": "L01-U03.it.object"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        }
+      ],
+      "audio": {
+        "id": "L01-U03-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d48982169e785f2cf0234ee79f29e6109e9251536f0ee56de97f8b185b59d96a"
+      }
+    },
+    {
+      "id": "L01-U03.s3",
+      "en": "I use the key. You need it.",
+      "ja": "私がその鍵を使います。あなたにはそれが必要です。",
+      "analysis": "主語が変わっても同じ鍵の話が続きます。",
+      "constructionRefs": [
+        "L01-U03.svo"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "use",
+          "senseRef": "L01-U03.use.operate"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "senseRef": "L01-U03.key.lock"
+        },
+        {
+          "surface": "You",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "need",
+          "senseRef": "L01-U03.need.require"
+        },
+        {
+          "surface": "it",
+          "senseRef": "L01-U03.it.object"
+        }
+      ],
+      "audio": {
+        "id": "L01-U03-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "16b0187cdf08357195d95b8761f06c041a4c545631f19f527f30d3e658e21826"
+      }
+    },
+    {
+      "id": "L01-U03.s4",
+      "en": "We need a pen. They use it.",
+      "ja": "私たちにはペンが必要です。彼らがそれを使います。",
+      "analysis": "ここでの it は a pen を指します。",
+      "constructionRefs": [
+        "L01-U03.svo"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "need",
+          "senseRef": "L01-U03.need.require"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "They",
+          "gloss": "彼ら"
+        },
+        {
+          "surface": "use",
+          "senseRef": "L01-U03.use.operate"
+        },
+        {
+          "surface": "it",
+          "senseRef": "L01-U03.it.object"
+        }
+      ],
+      "audio": {
+        "id": "L01-U03-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3b775b8a3f5b81a09a47453b8cbf2dc149626a4ff06756d5f9b1eb6c006c2991"
+      }
+    },
+    {
+      "id": "L01-U03.s5",
+      "en": "You use it.",
+      "ja": "あなたがそれを使います。",
+      "analysis": "use の最後の摩擦から it に移ります。",
+      "constructionRefs": [
+        "L01-U03.svo"
+      ],
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "use",
+          "senseRef": "L01-U03.use.operate"
+        },
+        {
+          "surface": "it",
+          "senseRef": "L01-U03.it.object"
+        }
+      ],
+      "audio": {
+        "id": "L01-U03-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "07bb6be0fe0d727fdc736ae6597b748f7441d19c690506797550cfb12685ee8f"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U03.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I need it. の it だけを見て「鍵」と断定できますか。",
+      "answer": "できません。",
+      "reason": "物を一つに絞れる前後の情報が必要です。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.it.object",
+        "L01-U03.svo"
+      ]
+    },
+    {
+      "id": "L01-U03.explanation",
+      "stage": "explanation",
+      "prompt": "必要な道具の用途を説明するときに、何を先に判断しますか。",
+      "answer": "I need a key. で鍵を初めて示し、同じ物を I use it. と受けられます。for ＋ 名詞で用途を補います。",
+      "reason": "need は必要という関係、use は使用という行為です。必要とするだけでは手に入ったとは言えません。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading",
+        "L01-U03.goal.listening",
+        "L01-U03.goal.writing",
+        "L01-U03.goal.speaking"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    },
+    {
+      "id": "L01-U03.worked",
+      "stage": "worked",
+      "prompt": "I use the key. You need it.　文を区切り、意味を追います。",
+      "answer": "私がその鍵を使います。あなたにはそれが必要です。",
+      "reason": "主語が変わっても同じ鍵の話が続きます。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo"
+      ]
+    },
+    {
+      "id": "L01-U03.completion",
+      "stage": "completion",
+      "prompt": "I need a key. I use ___ for the door. 同じ鍵を一語で受けます。",
+      "answer": "it",
+      "reason": "単数の鍵を再度指します。",
+      "objectiveRefs": [
+        "L01-U03.goal.writing"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo"
+      ]
+    },
+    {
+      "id": "L01-U03.retrieval",
+      "stage": "retrieval",
+      "prompt": "「あなたは鍵が必要です。私はそれを使います」を書き、最後をつなげて言います。",
+      "answer": "You need a key. I use it.",
+      "reason": "二文目で同じ鍵を it にします。use の /z/ を落とさないようにします。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading",
+        "L01-U03.goal.writing",
+        "L01-U03.goal.speaking"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    },
+    {
+      "id": "L01-U03.processing",
+      "stage": "processing",
+      "prompt": "I use a pen. We need it. の目的語二つと指す物を答えます。",
+      "answer": "a pen と it。どちらも同じペンです。",
+      "reason": "I と We は動詞より前の主語です。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.it.object",
+        "L01-U03.svo"
+      ]
+    },
+    {
+      "id": "L01-U03.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「必要な道具の用途を説明する」場面の内容を日本語で復元してください。",
+      "answer": "We need a pen. They use it.　私たちにはペンが必要です。彼らがそれを使います。",
+      "reason": "ここでの it は a pen を指します。 it は目立たないことがあります。子音の直後を聞き、全く発音しないと決めつけないでください。",
+      "sentenceRef": "L01-U03.s4",
+      "objectiveRefs": [
+        "L01-U03.goal.listening"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    },
+    {
+      "id": "L01-U03.writing",
+      "stage": "writing",
+      "prompt": "「私たちは鍵を使う。彼らはそれが必要だ」を名詞と代名詞の目的語で書きます。",
+      "answer": "We use a key. They need it.",
+      "reason": "一度導入した鍵を it で受けます。",
+      "objectiveRefs": [
+        "L01-U03.goal.writing"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo"
+      ]
+    },
+    {
+      "id": "L01-U03.speaking",
+      "stage": "speaking",
+      "prompt": "ドア用に必要な物を一つ挙げ、用途もそれを指す語で説明します。",
+      "answer": "I need a key. I use it for the door.",
+      "reason": "物と用途の順を分け、it を短くつなげます。",
+      "objectiveRefs": [
+        "L01-U03.goal.speaking"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    },
+    {
+      "id": "L01-U03.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、目的語の弱形に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "You use it.　あなたがそれを使います。",
+      "reason": "use は動詞なら末尾が /z/。use it は /z/ から短い /ɪ/ へつなげます。",
+      "sentenceRef": "L01-U03.s5",
+      "objectiveRefs": [
+        "L01-U03.goal.listening",
+        "L01-U03.goal.speaking"
+      ],
+      "targets": [
+        "L01-U03.use.operate",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    },
+    {
+      "id": "L01-U03.revisit",
+      "stage": "revisit",
+      "prompt": "あなたが鍵を使い私たちにそれが必要な状況を、先の例と主語を入れ替えて声にします。",
+      "answer": "You use the key. We need it.",
+      "reason": "動詞は主語と対象の間です。need it の /d/ から母音に移ります。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading",
+        "L01-U03.goal.writing",
+        "L01-U03.goal.speaking"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    },
+    {
+      "id": "L01-U03.transfer",
+      "stage": "transfer",
+      "prompt": "ホテルで自分が指定の鍵を必要とし、別の人たちがその鍵を使う予定です。日課の説明を二文で引き継ぎます。",
+      "answer": "I need the key. They use it.",
+      "reason": "同じ鍵を共有するので it で受けます。予定自体を表す表現はここでは求めません。use it を一続きで読みます。",
+      "objectiveRefs": [
+        "L01-U03.goal.reading",
+        "L01-U03.goal.writing",
+        "L01-U03.goal.speaking"
+      ],
+      "targets": [
+        "L01-U03.need.require",
+        "L01-U03.use.operate",
+        "L01-U03.key.lock",
+        "L01-U03.it.object",
+        "L01-U03.svo",
+        "L01-U03.sound.object"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U03.column",
+      "title": "二つの it を見分ける",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "I use it. の it と It stops. の It は、同じ形なのにどうして役割が変わるのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U03.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "I use it. の it と It stops. の It は、同じ形なのにどうして役割が変わるのでしょうか。",
+          "answerRefs": [
+            "L01-U03.connection",
+            "L01-U03.mechanism",
+            "L01-U03.evidence",
+            "L01-U03.alternative",
+            "L01-U03.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U03.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U03.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U03.connection",
+          "type": "connection",
+          "body": "扇風機について I use it.（私がそれを使う）と It stops.（それが止まる）を並べます。二つの it は同じ物を指し、文字も同じなのに、一方は使われる物、もう一方は停止する物です。単語帳の it に日本語の「それを」とだけ登録していると、二つ目で読み違えます。"
+        },
+        {
+          "id": "L01-U03.mechanism",
+          "type": "mechanism",
+          "body": "手掛かりを分けます。まず、どの物について話しているかは会話の前後と場面から探します。次に、その物を今回の出来事のどこに置くかは動詞と並びから判断します。use の前には使い手、後ろには使う物が来ます。stop を「止まる」という自動詞で使うとき、停止する物は前に置きます。語の形に差がなくても、構造の違いは観察できます。"
+        },
+        {
+          "id": "L01-U03.evidence",
+          "type": "evidence",
+          "body": "British Council の Personal pronouns の表で I と me、we と us を比べると、主語用と目的語用に異なる形を使う組が見えます。対して it と you は左右の欄が同じです。Clause structure and verb patterns の自動詞と他動詞の型をこの表と組み合わせると、形で区別できない箇所を語順で点検できます。"
+        },
+        {
+          "id": "L01-U03.alternative",
+          "type": "alternative",
+          "body": "「物だから形が変わらない」という説明を試してみましょう。You help me.（あなたが私を助ける）と I help you.（私があなたを助ける）では、人を指す you の形も変わりません。逆に同じ人を指す I と me は変わります。人か物かの二分だけでは予測できず、どの代名詞のどの位置かを知る必要があります。"
+        },
+        {
+          "id": "L01-U03.limitations",
+          "type": "limitations",
+          "body": "それでも、机に一本の鍵と一本のペンがあって I need it.（私はそれが必要です）とだけ言われたら、文の構造から対象を一つに決めることはできません。it が目的語であるという判断と、どの実物を取り出すべきかという判断は別です。候補が二つ生き残る場合は、名詞で言い直す、指さす、相手に確認するといった情報の追加が必要になります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U03.claim",
+          "statement": "人称代名詞の主語形と目的語形が同じ組と異なる組が英語にはある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPron",
+              "locator": "人称代名詞の主格・目的格の表と it の節",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure と Verb patterns、Other patterns",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "位置だけでは曖昧な指示先を確定できない。",
+          "blockRef": "L01-U03.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPron",
+        "basicClause"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyState"
+  ],
+  "introduction": "同じ「今」でも、駅を知っていることと駅で待っていることでは動詞の形が分かれます。",
+  "summary": "待ち合わせの連絡では、知識と目の前で進んでいることを一度分けてから形を選びます。",
+  "words": [
+    {
+      "id": "L02-U03.know.familiar",
+      "lemma": "know",
+      "forms": [
+        "know",
+        "knows",
+        "knew",
+        "known",
+        "knowing"
+      ],
+      "ipa": "/noʊ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "知っている",
+      "pos": "動詞",
+      "register": "人や場所を知る場合にも使います。",
+      "pattern": "know the station",
+      "selection": "NGSL 1.2 見出し順位 41。語義別の順位は不明。待ち合わせの現在地と状況を伝えるために選んだ語。",
+      "exampleRef": "L02-U03.line1",
+      "audio": {
+        "id": "L02-U03-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2a4445bc3a60ef56e4307d3b86afab31251d9ef6e72df8ac906d058ac06b6243"
+      }
+    },
+    {
+      "id": "L02-U03.wait.stay",
+      "lemma": "wait",
+      "forms": [
+        "wait",
+        "waits",
+        "waited",
+        "waiting"
+      ],
+      "ipa": "/weɪt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "待つ",
+      "pos": "動詞",
+      "register": "待つ人の前に for を置きます。",
+      "pattern": "wait for Jo",
+      "selection": "NGSL 1.2 見出し順位 403。語義別の順位は不明。待ち合わせの現在地と状況を伝えるために選んだ語。",
+      "exampleRef": "L02-U03.line0",
+      "audio": {
+        "id": "L02-U03-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0b8ca2657494c7426ac18c9d381abd093ab8fcd4a1b6062cd4c31c05539013a7"
+      }
+    },
+    {
+      "id": "L02-U03.station.train",
+      "lemma": "station",
+      "forms": [
+        "station",
+        "stations"
+      ],
+      "ipa": "/ˈsteɪʃən/",
+      "syllables": 2,
+      "stress": "前半に強勢。",
+      "meaning": "駅",
+      "pos": "名詞",
+      "register": "特定の駅を共有していれば the を付けます。",
+      "pattern": "at the station",
+      "selection": "NGSL 1.2 見出し順位 709。語義別の順位は不明。待ち合わせの現在地と状況を伝えるために選んだ語。",
+      "exampleRef": "L02-U03.line0",
+      "audio": {
+        "id": "L02-U03-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5731b71eaf33bd2faaba653bdad2e5d690a07a7e47fe1dbae8cdc7982b64d4d1"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U03.progressive",
+      "form": "主語＋be＋動詞の -ing 形／主語＋know＋対象",
+      "meaning": "進行中の行動は be と -ing で内側から描きます。今持つ知識は通常、現在形 know で表します。",
+      "conditions": "一人称単数なら am waiting、三人称単数なら is waiting。wait for 人 は「人を待つ」です。",
+      "contrast": "She knows と She is waiting を比較します。進行形では is が人称を受け持ちます。",
+      "exampleRef": "L02-U03.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U03.sound.nasal",
+      "rule": "waiting の末尾 /ŋ/ は舌の奥を上げて鼻に息を抜きます。",
+      "contrast": "末尾に「グ」の母音を足さず、station の /n/ では舌先を使います。",
+      "exampleRef": "L02-U03.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U03.line0",
+      "en": "We are waiting at the station.",
+      "ja": "私たちは駅で待っている。",
+      "analysis": "are waiting が進行中の行動、at 以下はその場所です。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L02-U03.wait.stay"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "senseRef": "L02-U03.station.train"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U03.progressive"
+      ],
+      "audio": {
+        "id": "L02-U03-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "17e99c6fca1724597d8718f061b5a51ecc72467dbdd0d38ec86cfd97aa277551"
+      }
+    },
+    {
+      "id": "L02-U03.line1",
+      "en": "I know the station.",
+      "ja": "私はその駅を知っています。",
+      "analysis": "知識は現在の状態です。the はどの駅かを共有している印です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "know",
+          "senseRef": "L02-U03.know.familiar"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "senseRef": "L02-U03.station.train"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U03.progressive"
+      ],
+      "audio": {
+        "id": "L02-U03-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c970b7c43795c693a3c2aae3bfda951a49606dcdcb67da626966a5d5b994fced"
+      }
+    },
+    {
+      "id": "L02-U03.line2",
+      "en": "Kim is waiting for Ben near the station.",
+      "ja": "キムは駅の近くでベンを待っています。",
+      "analysis": "for は相手を示し、near は「〜の近くで」です。",
+      "tokens": [
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "waiting",
+          "senseRef": "L02-U03.wait.stay"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近くで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "senseRef": "L02-U03.station.train"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U03.progressive"
+      ],
+      "audio": {
+        "id": "L02-U03-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3ca5d01563a373e889630eafce39694dca091b86ca8e1c9b31de53a24cba04c6"
+      }
+    },
+    {
+      "id": "L02-U03.line3",
+      "en": "Ben knows the station.",
+      "ja": "ベンはその駅を知っています。",
+      "analysis": "主語が三人称単数なので knows です。",
+      "tokens": [
+        {
+          "surface": "Ben",
+          "gloss": "人名"
+        },
+        {
+          "surface": "knows",
+          "senseRef": "L02-U03.know.familiar"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "senseRef": "L02-U03.station.train"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U03.progressive"
+      ],
+      "audio": {
+        "id": "L02-U03-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6c69d179daf6f92f81497c94d8eb2f7da0c8c9ceb3f16c647e5021dd153a8fc1"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U03.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I know Jo. は今ジョーと会っている意味でしょうか。",
+      "answer": "ジョーを知っています。今一緒にいるとは限りません。",
+      "reason": "知識や面識と目の前の行動を区別します。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading"
+      ],
+      "targets": [
+        "L02-U03.progressive"
+      ]
+    },
+    {
+      "id": "L02-U03.explanation",
+      "stage": "explanation",
+      "prompt": "待ち合わせの現在地と状況を伝えるとき、何に注目するか。",
+      "answer": "進行中の行動は be と -ing で内側から描きます。今持つ知識は通常、現在形 know で表します。 waiting の末尾 /ŋ/ は舌の奥を上げて鼻に息を抜きます。",
+      "reason": "一人称単数なら am waiting、三人称単数なら is waiting。wait for 人 は「人を待つ」です。 末尾に「グ」の母音を足さず、station の /n/ では舌先を使います。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading",
+        "L02-U03.goal.listening",
+        "L02-U03.goal.writing",
+        "L02-U03.goal.speaking"
+      ],
+      "targets": [
+        "L02-U03.know.familiar",
+        "L02-U03.wait.stay",
+        "L02-U03.station.train",
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ]
+    },
+    {
+      "id": "L02-U03.worked",
+      "stage": "worked",
+      "prompt": "We are waiting at the station. を区切って意味を取る。",
+      "answer": "私たちは駅で待っている。",
+      "reason": "are waiting が進行中の行動、at 以下はその場所です。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading"
+      ],
+      "targets": [
+        "L02-U03.progressive"
+      ]
+    },
+    {
+      "id": "L02-U03.completion",
+      "stage": "completion",
+      "prompt": "We ___ waiting for Leo. に必要な語は？",
+      "answer": "are",
+      "reason": "主語 we に対応する be が要ります。",
+      "objectiveRefs": [
+        "L02-U03.goal.writing"
+      ],
+      "targets": [
+        "L02-U03.progressive"
+      ]
+    },
+    {
+      "id": "L02-U03.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、知っている／待つ／駅 に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "know、wait、station。主語＋be＋動詞の -ing 形／主語＋know＋対象。waiting の末尾 /ŋ/ は舌の奥を上げて鼻に息を抜きます。",
+      "reason": "She knows と She is waiting を比較します。進行形では is が人称を受け持ちます。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading",
+        "L02-U03.goal.listening",
+        "L02-U03.goal.writing",
+        "L02-U03.goal.speaking"
+      ],
+      "targets": [
+        "L02-U03.know.familiar",
+        "L02-U03.wait.stay",
+        "L02-U03.station.train",
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ]
+    },
+    {
+      "id": "L02-U03.processing",
+      "stage": "processing",
+      "prompt": "We know the station. Ken is waiting for us. 知っているのは誰で、待っているのは誰？",
+      "answer": "駅を知るのは私たち。待つのはケンです。",
+      "reason": "us は「私たちを」。for の後ろは待つ相手です。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading"
+      ],
+      "targets": [
+        "L02-U03.progressive"
+      ]
+    },
+    {
+      "id": "L02-U03.listening",
+      "stage": "listening",
+      "prompt": "駅の中か近くか。誰が誰を待っていますか。",
+      "answer": "駅の近くでキムがベンを待っています。",
+      "reason": "near と for の役割を区別します。駅の中とは述べていません。",
+      "objectiveRefs": [
+        "L02-U03.goal.listening"
+      ],
+      "targets": [
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ],
+      "sentenceRef": "L02-U03.line2"
+    },
+    {
+      "id": "L02-U03.writing",
+      "stage": "writing",
+      "prompt": "メグは駅を知っている。私は今メグを待っていると書く。",
+      "answer": "Meg knows the station. I am waiting for Meg now.",
+      "reason": "know は現在形。進行中の wait には am と -ing を付けます。",
+      "objectiveRefs": [
+        "L02-U03.goal.writing"
+      ],
+      "targets": [
+        "L02-U03.progressive"
+      ]
+    },
+    {
+      "id": "L02-U03.speaking",
+      "stage": "speaking",
+      "prompt": "駅を知っているか聞かれ、肯定して今いる場所と待つ相手を伝える。",
+      "answer": "Yes, I know the station. I’m waiting for Sam here.",
+      "reason": "here は今いる場所。waiting は鼻から息を抜いて終えます。",
+      "objectiveRefs": [
+        "L02-U03.goal.speaking"
+      ],
+      "targets": [
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ]
+    },
+    {
+      "id": "L02-U03.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「キムは駅の近くでベンを待っています。」を文字を見ずに復唱する。",
+      "answer": "Kim is waiting for Ben near the station.",
+      "reason": "for は相手を示し、near は「〜の近くで」です。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U03.goal.speaking"
+      ],
+      "targets": [
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ],
+      "sentenceRef": "L02-U03.line2"
+    },
+    {
+      "id": "L02-U03.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、know、wait、station の意味と使い方を思い出し、「私はその駅を知っています。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "know the station（知っている）、wait for Jo（待つ）、at the station（駅）。I know the station.",
+      "reason": "知識は現在の状態です。the はどの駅かを共有している印です。 末尾に「グ」の母音を足さず、station の /n/ では舌先を使います。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading",
+        "L02-U03.goal.listening",
+        "L02-U03.goal.writing",
+        "L02-U03.goal.speaking"
+      ],
+      "targets": [
+        "L02-U03.know.familiar",
+        "L02-U03.wait.stay",
+        "L02-U03.station.train",
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ]
+    },
+    {
+      "id": "L02-U03.transfer",
+      "stage": "transfer",
+      "prompt": "駅を知らない友人の代わりに、駅を知っているナオがジョーを待っていると連絡する。",
+      "answer": "Nao knows the station. She’s waiting for Jo.",
+      "reason": "Nao の知識は knows。She’s は She is の短縮。進行中の待機と区別します。",
+      "objectiveRefs": [
+        "L02-U03.goal.reading",
+        "L02-U03.goal.listening",
+        "L02-U03.goal.writing",
+        "L02-U03.goal.speaking"
+      ],
+      "targets": [
+        "L02-U03.know.familiar",
+        "L02-U03.wait.stay",
+        "L02-U03.station.train",
+        "L02-U03.progressive",
+        "L02-U03.sound.nasal"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U03.column",
+      "title": "一時的な知識と進行中の行動",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "「今だけ」に限定しても know が進行形になりにくいのはなぜでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U03.goal.reading",
+        "L02-U03.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "「今だけ」に限定しても know が進行形になりにくいのはなぜでしょうか。",
+          "answerRefs": [
+            "L02-U03.block0",
+            "L02-U03.block1",
+            "L02-U03.block2",
+            "L02-U03.block3",
+            "L02-U03.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U03.block1"
+      ],
+      "connectionRefs": [
+        "L02-U03.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U03.block0",
+          "type": "connection",
+          "body": "駅で待つ時間を時計で測ってください。五分目で友人に電話をかけて「まだ待っている」と報告できます。その電話で駅の場所も知っていると伝えます。どちらの事実も電話をしている今この時に成り立つのに、英語では I’m waiting. と I know the station. の形が違います。この差を、成り立つ時間の長さだけで説明できるでしょうか。"
+        },
+        {
+          "id": "L02-U03.block1",
+          "type": "mechanism",
+          "body": "進行形は出来事が展開する途中に視点を置く手段です。待つ行為なら、始めてから相手が来るまでの途中という段階が問題になります。体を動かさずベンチに座ったままでも、待機という活動は進行しています。一方、ある駅の場所を知るという状態には、開始直後の知識と終了直前の知識という進行段階を普通は作りません。情報を得ていく作業と、既にその情報を持つことを分けます。"
+        },
+        {
+          "id": "L02-U03.block2",
+          "type": "evidence",
+          "body": "British Council の状態動詞の解説には、know を含む知識・意見の表現に加え、同じ think でも、意見を持つ場合と、問題について考えを巡らせている場合を対比した説明があります。前者は「そう思う」、後者は「検討している」です。同じ動詞に異なる状況の捉え方が結び付くと、選ぶ形も変わり得ます。"
+        },
+        {
+          "id": "L02-U03.block3",
+          "type": "alternative",
+          "body": "単に「短ければ進行形」とすると、数秒だけ答えを思い出している瞬間にも進行形を求め、何時間も続く待機では現在形を選びたくなります。実際には一瞬だけ答えが分かった場面でも I know!（分かった！）と発話できます。長く待っている人も、その途中を報告するなら I’m waiting. と言えます。時間の長さという予測は両方向で外れます。"
+        },
+        {
+          "id": "L02-U03.block4",
+          "type": "limitations",
+          "body": "もっとも「途中を考えられるか」は判断の補助です。話し手の工夫で状態を一時的な振る舞いとして描く表現もあります。語ごとの慣用を無視してあらゆる動詞を進行形にできるとは言えません。新しい例に出会ったら、同じ語が同じ意味で使われているかを先に照合しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U03.claim",
+          "statement": "think は意見と進行中の思考で用法が異なると解説されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyState",
+              "locator": "Grammar explanation の know と think の対比",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "状態動詞の一覧だけから全ての発話の自然さを機械判定することはできない。",
+          "blockRef": "L02-U03.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyState"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

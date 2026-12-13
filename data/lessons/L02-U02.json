@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U02",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyFuture"
+  ],
+  "introduction": "電話当番の予定表にない仕事を引き受けます。決まっていたことと今の申し出を分けてみましょう。",
+  "summary": "頼むときは主語の前、引き受けるときは主語の後ろに will を置けたか確かめましょう。",
+  "words": [
+    {
+      "id": "L02-U02.will.decision",
+      "lemma": "will",
+      "forms": [
+        "will",
+        "i'll",
+        "we'll",
+        "he'll",
+        "she'll"
+      ],
+      "ipa": "/wɪl/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜するよ、〜しよう",
+      "pos": "助動詞",
+      "register": "申し出や意思を表します。",
+      "pattern": "I will call",
+      "selection": "NGSL 1.2 見出し順位 28。語義別の順位は不明。予定とその場での決定を伝えるために選んだ語。",
+      "exampleRef": "L02-U02.line0",
+      "audio": {
+        "id": "L02-U02-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "71490633450f1c79622d064271d67143045863b3d30beac3efae78cd0dc3007a"
+      }
+    },
+    {
+      "id": "L02-U02.tomorrow.next",
+      "lemma": "tomorrow",
+      "forms": [
+        "tomorrow"
+      ],
+      "ipa": "/təˈmɑroʊ/",
+      "syllables": 3,
+      "stress": "第2音節に強勢。",
+      "meaning": "明日",
+      "pos": "副詞",
+      "register": "前置詞を付けず時を示せます。",
+      "pattern": "call tomorrow",
+      "selection": "NGSL 1.2 見出し順位 726。語義別の順位は不明。予定とその場での決定を伝えるために選んだ語。",
+      "exampleRef": "L02-U02.line0",
+      "audio": {
+        "id": "L02-U02-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0113adde2c02c74521c0edff41fddf9f53ffa1d9bd80ea589b549dd1540bed59"
+      }
+    },
+    {
+      "id": "L02-U02.call.phone",
+      "lemma": "call",
+      "forms": [
+        "call",
+        "calls",
+        "called",
+        "calling"
+      ],
+      "ipa": "/kɔl/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "電話をかける",
+      "pos": "動詞",
+      "register": "相手をすぐ後ろに置けます。",
+      "pattern": "call Lee",
+      "selection": "NGSL 1.2 見出し順位 105。語義別の順位は不明。予定とその場での決定を伝えるために選んだ語。",
+      "exampleRef": "L02-U02.line0",
+      "audio": {
+        "id": "L02-U02-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "93f5df5109fd81d719a8435c8d82fe1a197b230464e2deb28a53850e8bd372e7"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U02.future",
+      "form": "主語＋will＋原形／主語＋be going to＋原形",
+      "meaning": "予定が先にあるときは be going to、会話の中で決めて引き受けるときは will が便利です。",
+      "conditions": "will は主語で変化せず、疑問では Will you ...? と前へ。be は主語に合わせ I am、she is、we are を選びます。",
+      "contrast": "Will you call ...? は今後の意向を問うほか、電話を頼む表現にもなります。意図は場面で確かめます。",
+      "exampleRef": "L02-U02.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U02.sound.futureWeak",
+      "rule": "I will は I’ll /aɪl/ と一音節になります。語末の /l/ は舌先を上の歯の後ろに寄せます。",
+      "contrast": "I call は習慣を述べられます。I’ll call では母音の後ろに /l/ が残ります。",
+      "exampleRef": "L02-U02.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U02.line0",
+      "en": "I'll call Meg tomorrow.",
+      "ja": "明日メグに電話するよ。",
+      "analysis": "担当が必要だと言われて自分から申し出ています。",
+      "tokens": [
+        {
+          "surface": "I'll",
+          "senseRef": "L02-U02.will.decision"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L02-U02.call.phone"
+        },
+        {
+          "surface": "Meg",
+          "gloss": "人名"
+        },
+        {
+          "surface": "tomorrow",
+          "senseRef": "L02-U02.tomorrow.next"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U02.future"
+      ],
+      "audio": {
+        "id": "L02-U02-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7f13de5a63be99183fa5d0f51a8cf81a6b0e399e84a42b27812d5141ef58533a"
+      }
+    },
+    {
+      "id": "L02-U02.line1",
+      "en": "I'm going to call Kim tomorrow.",
+      "ja": "私は明日キムに電話する予定です。",
+      "analysis": "前から予定表に入れていた用件です。",
+      "tokens": [
+        {
+          "surface": "I'm",
+          "gloss": "私は"
+        },
+        {
+          "surface": "going",
+          "gloss": "行く"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L02-U02.call.phone"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名"
+        },
+        {
+          "surface": "tomorrow",
+          "senseRef": "L02-U02.tomorrow.next"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U02.future"
+      ],
+      "audio": {
+        "id": "L02-U02-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c9bb1d28c2d868194bf66ef56781f9bf5e0c5a6bb3711367e66be73683aab5d1"
+      }
+    },
+    {
+      "id": "L02-U02.line2",
+      "en": "Will you call Sam tomorrow?",
+      "ja": "明日サムに電話してくれますか。",
+      "analysis": "will が主語 you の前にあり、相手への依頼として使えます。",
+      "tokens": [
+        {
+          "surface": "Will",
+          "senseRef": "L02-U02.will.decision"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L02-U02.call.phone"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名"
+        },
+        {
+          "surface": "tomorrow",
+          "senseRef": "L02-U02.tomorrow.next"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U02.future"
+      ],
+      "audio": {
+        "id": "L02-U02-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d45636861ee4abe917a51008aa47b78d71b3bc901282aaf0242c3265bbd19a6f"
+      }
+    },
+    {
+      "id": "L02-U02.line3",
+      "en": "We will call Lee today.",
+      "ja": "今日リーに電話します。",
+      "analysis": "we は複数でも will の形は変わりません。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "will",
+          "senseRef": "L02-U02.will.decision"
+        },
+        {
+          "surface": "call",
+          "senseRef": "L02-U02.call.phone"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U02.future"
+      ],
+      "audio": {
+        "id": "L02-U02-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3c5fbd936def22e6d004cb4394cf8f46cd147cceb72b0f73d929db4bcdd1cce1"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U02.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "人手が足りないと言われて I’ll call. 何を申し出ていますか。",
+      "answer": "自分から電話すると申し出ています。",
+      "reason": "I と will を縮めても、主語は話し手です。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading"
+      ],
+      "targets": [
+        "L02-U02.future"
+      ]
+    },
+    {
+      "id": "L02-U02.explanation",
+      "stage": "explanation",
+      "prompt": "予定とその場での決定を伝えるとき、何に注目するか。",
+      "answer": "予定が先にあるときは be going to、会話の中で決めて引き受けるときは will が便利です。 I will は I’ll /aɪl/ と一音節になります。語末の /l/ は舌先を上の歯の後ろに寄せます。",
+      "reason": "will は主語で変化せず、疑問では Will you ...? と前へ。be は主語に合わせ I am、she is、we are を選びます。 I call は習慣を述べられます。I’ll call では母音の後ろに /l/ が残ります。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading",
+        "L02-U02.goal.listening",
+        "L02-U02.goal.writing",
+        "L02-U02.goal.speaking"
+      ],
+      "targets": [
+        "L02-U02.will.decision",
+        "L02-U02.tomorrow.next",
+        "L02-U02.call.phone",
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ]
+    },
+    {
+      "id": "L02-U02.worked",
+      "stage": "worked",
+      "prompt": "I'll call Meg tomorrow. を区切って意味を取る。",
+      "answer": "明日メグに電話するよ。",
+      "reason": "担当が必要だと言われて自分から申し出ています。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading"
+      ],
+      "targets": [
+        "L02-U02.future"
+      ]
+    },
+    {
+      "id": "L02-U02.completion",
+      "stage": "completion",
+      "prompt": "She ___ going to call Sam. 予定を表す一語は？",
+      "answer": "is",
+      "reason": "she に合わせます。going の直前に be が必要です。",
+      "objectiveRefs": [
+        "L02-U02.goal.writing"
+      ],
+      "targets": [
+        "L02-U02.future"
+      ]
+    },
+    {
+      "id": "L02-U02.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、〜するよ、〜しよう／明日／電話をかける に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "will、tomorrow、call。主語＋will＋原形／主語＋be going to＋原形。I will は I’ll /aɪl/ と一音節になります。語末の /l/ は舌先を上の歯の後ろに寄せます。",
+      "reason": "Will you call ...? は今後の意向を問うほか、電話を頼む表現にもなります。意図は場面で確かめます。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading",
+        "L02-U02.goal.listening",
+        "L02-U02.goal.writing",
+        "L02-U02.goal.speaking"
+      ],
+      "targets": [
+        "L02-U02.will.decision",
+        "L02-U02.tomorrow.next",
+        "L02-U02.call.phone",
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ]
+    },
+    {
+      "id": "L02-U02.processing",
+      "stage": "processing",
+      "prompt": "名簿を前に I’m going to call Lin. と話すと、相手が Then I’ll call Jo. と返しました。どちらがその場で申し出た？",
+      "answer": "後者。ジョーに電話する方です。",
+      "reason": "Then は「それなら」。前の発話を受け、新しく役を買って出ています。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading"
+      ],
+      "targets": [
+        "L02-U02.future"
+      ]
+    },
+    {
+      "id": "L02-U02.listening",
+      "stage": "listening",
+      "prompt": "電話するのは話し手と聞き手のどちらで、いつですか。",
+      "answer": "聞き手に明日の電話を頼んでいます。",
+      "reason": "Will の直後は you、Sam は電話の相手です。",
+      "objectiveRefs": [
+        "L02-U02.goal.listening"
+      ],
+      "targets": [
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ],
+      "sentenceRef": "L02-U02.line2"
+    },
+    {
+      "id": "L02-U02.writing",
+      "stage": "writing",
+      "prompt": "あすトムに電話する予定を書き、メグには相手から電話してくれるか尋ねる。",
+      "answer": "I’m going to call Tom tomorrow. Will you call Meg?",
+      "reason": "既定の予定を明かした後で役割を頼みます。",
+      "objectiveRefs": [
+        "L02-U02.goal.writing"
+      ],
+      "targets": [
+        "L02-U02.future"
+      ]
+    },
+    {
+      "id": "L02-U02.speaking",
+      "stage": "speaking",
+      "prompt": "友人から今すぐ電話する人が必要だと聞き、引き受ける。翌日の分は相手に頼む。",
+      "answer": "I’ll call now. Will you call tomorrow?",
+      "reason": "自分の申し出は I’ll、相手の意思確認は Will you です。",
+      "objectiveRefs": [
+        "L02-U02.goal.speaking"
+      ],
+      "targets": [
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ]
+    },
+    {
+      "id": "L02-U02.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「明日サムに電話してくれますか。」を文字を見ずに復唱する。",
+      "answer": "Will you call Sam tomorrow?",
+      "reason": "will が主語 you の前にあり、相手への依頼として使えます。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U02.goal.speaking"
+      ],
+      "targets": [
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ],
+      "sentenceRef": "L02-U02.line2"
+    },
+    {
+      "id": "L02-U02.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、will、tomorrow、call の意味と使い方を思い出し、「私は明日キムに電話する予定です。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "I will call（〜するよ、〜しよう）、call tomorrow（明日）、call Lee（電話をかける）。I'm going to call Kim tomorrow.",
+      "reason": "前から予定表に入れていた用件です。 I call は習慣を述べられます。I’ll call では母音の後ろに /l/ が残ります。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading",
+        "L02-U02.goal.listening",
+        "L02-U02.goal.writing",
+        "L02-U02.goal.speaking"
+      ],
+      "targets": [
+        "L02-U02.will.decision",
+        "L02-U02.tomorrow.next",
+        "L02-U02.call.phone",
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ]
+    },
+    {
+      "id": "L02-U02.transfer",
+      "stage": "transfer",
+      "prompt": "明日の客先への電話は既に予定済み。今日も必要と聞き、自分から追加を引き受ける。Lin を相手にして短く発話。",
+      "answer": "I’m going to call Lin tomorrow. I’ll call today too.",
+      "reason": "あらかじめ決めた行動と、今の返答で決まった行動を分けます。too は「〜も」です。",
+      "objectiveRefs": [
+        "L02-U02.goal.reading",
+        "L02-U02.goal.listening",
+        "L02-U02.goal.writing",
+        "L02-U02.goal.speaking"
+      ],
+      "targets": [
+        "L02-U02.will.decision",
+        "L02-U02.tomorrow.next",
+        "L02-U02.call.phone",
+        "L02-U02.future",
+        "L02-U02.sound.futureWeak"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U02.column",
+      "title": "未来と決定時点の二つの時計",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ明日の電話を伝えるのに、なぜ言い分けが役に立つのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U02.goal.reading",
+        "L02-U02.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "同じ明日の電話を伝えるのに、なぜ言い分けが役に立つのでしょうか。",
+          "answerRefs": [
+            "L02-U02.block0",
+            "L02-U02.block1",
+            "L02-U02.block2",
+            "L02-U02.block3",
+            "L02-U02.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U02.block1"
+      ],
+      "connectionRefs": [
+        "L02-U02.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U02.block0",
+          "type": "connection",
+          "body": "I’ll call Meg tomorrow. と I’m going to call Meg tomorrow. を、どちらも「明日メグに電話します」と訳せます。予定表に記入する情報は同じです。ところが「誰がメグに電話する？」と職場で尋ねられた場面では、前者で新たに仕事を引き受けることも、後者で既に担当が決まっていると知らせることもできます。話すことでその場の分担が変わるのかに注目しましょう。"
+        },
+        {
+          "id": "L02-U02.block1",
+          "type": "mechanism",
+          "body": "時間軸に、電話する時、発言する時、予定を決める時の三つを置きます。明日は電話する時を定めます。しかし決めた時が発言より前か、発言と同時かまでは分かりません。発言を聞いた側は、前の発言で何が求められていたかと表現の選択を組み合わせて、三つ目の位置を推論します。新しい仕事を募集中なら、返事自体が引き受けの表明として働けます。"
+        },
+        {
+          "id": "L02-U02.block2",
+          "type": "evidence",
+          "body": "British Council の未来表現の解説は、その場での選択に will、事前の決定に going to を対応させています。時と場所を相手と既に調整している場合には、進行形を使う例も示しています。三つとも発言より後の行動を扱えるので、「未来の出来事なら一つの形」という対応では提示例を整理できません。"
+        },
+        {
+          "id": "L02-U02.block3",
+          "type": "alternative",
+          "body": "逆に、形が決定の瞬間を必ず指定するという仮説も強すぎます。昨日から決まっていた当番をめぐって、心配する同僚に I’ll call Meg. と改めて約束する場面を作れます。実行を請け合う発言は今ここで行い、分担そのものは昨日決まりました。「初めて決めた時」と「責任を引き受けると明言した時」を一つにすると、この例がこぼれます。"
+        },
+        {
+          "id": "L02-U02.block4",
+          "type": "limitations",
+          "body": "ここでの分析は意図的な予定についてのものです。天気など話し手が決定できない出来事を扱うときには、この三点だけでは選択を説明できません。また文法教材の例から職場での使用頻度も推計できません。実務で分担が重要なら、時の表現に加えて誰が担当かを明示し、相手に確かめる方が確実です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U02.claim",
+          "statement": "英語教材には決めた時点や調整の有無に応じた未来表現の使い分けがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyFuture",
+              "locator": "Grammar explanation の will、going to、present continuous",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "決定の日時を文法形式から一意に逆算できるわけではない。",
+          "blockRef": "L02-U02.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyFuture"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

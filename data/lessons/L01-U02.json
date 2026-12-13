@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U02",
+  "sourceRefs": [
+    "basicPron",
+    "basicLink",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "送迎の待ち合わせです。電話の相手が自分を名乗る部分と、出発できるかを伝える部分を聞き分けます。",
+  "summary": "be の形を主語で選び、後ろが職業・本人・状態のどれを示すか確認します。",
+  "words": [
+    {
+      "id": "L01-U02.be.link",
+      "lemma": "be",
+      "pos": "動詞",
+      "ipa": "/bi/",
+      "syllables": 1,
+      "stress": "原形は一音節。",
+      "forms": [
+        "be",
+        "am",
+        "is",
+        "are",
+        "was",
+        "were",
+        "being",
+        "been"
+      ],
+      "meaning": "人や物をその説明に結び付ける。",
+      "pattern": "I am ready.",
+      "exampleRef": "L01-U02.s1",
+      "register": "現在形は主語で変わります。",
+      "selection": "NGSL 1.2 見出し順位 2。語義別の順位は不明。「担当者を特定して準備状況を答える」課題に使う。",
+      "audio": {
+        "id": "L01-U02-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "57b32a1ab504e2cb3d755f5f731e725a1a40c83e47a57ded69a8dc0816cda36a"
+      }
+    },
+    {
+      "id": "L01-U02.ready.prepared",
+      "lemma": "ready",
+      "pos": "形容詞",
+      "ipa": "/ˈrɛdi/",
+      "syllables": 2,
+      "stress": "前の音節が強い。",
+      "forms": [
+        "ready"
+      ],
+      "meaning": "準備ができた。",
+      "pattern": "be ready",
+      "exampleRef": "L01-U02.s2",
+      "register": "人と物の両方に使います。",
+      "selection": "NGSL 1.2 見出し順位 774。語義別の順位は不明。「担当者を特定して準備状況を答える」課題に使う。",
+      "audio": {
+        "id": "L01-U02-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c51fa799e6b44ede5142ddef989d434449bc55db245926c822835dd46d6d21cd"
+      }
+    },
+    {
+      "id": "L01-U02.driver.person",
+      "lemma": "driver",
+      "pos": "名詞",
+      "ipa": "/ˈdraɪvɚ/",
+      "syllables": 2,
+      "stress": "前の音節が強い。",
+      "forms": [
+        "driver",
+        "drivers"
+      ],
+      "meaning": "運転手。",
+      "pattern": "a driver",
+      "exampleRef": "L01-U02.s1",
+      "register": "職業を表すとき単数なら通常 a を置きます。",
+      "selection": "NGSL 1.2 見出し順位 1200。語義別の順位は不明。「担当者を特定して準備状況を答える」課題に使う。",
+      "audio": {
+        "id": "L01-U02-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b3d8529aff364234464c46c2dcf2a07ebddc2be412d0fffe1f367a51b86654b2"
+      }
+    },
+    {
+      "id": "L01-U02.me.identity",
+      "lemma": "me",
+      "pos": "代名詞",
+      "ipa": "/mi/",
+      "syllables": 1,
+      "stress": "本人を強調する一音節。",
+      "forms": [
+        "me"
+      ],
+      "meaning": "私。ここでは本人を指す。",
+      "pattern": "It's me.",
+      "exampleRef": "L01-U02.s3",
+      "register": "日常の名乗り。",
+      "selection": "NGSL 1.2 の独立した見出し外。「担当者を特定して準備状況を答える」課題に使う。",
+      "audio": {
+        "id": "L01-U02-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6e9ea1c59ab088dfe2488a78571a02c51408c54da8621cfb45e7fd0a9b71f7aa"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U02.copula",
+      "form": "主語 ＋ be ＋ 補語",
+      "meaning": "補語は主語の身元や性質を説明します。",
+      "conditions": "I には am、一人の名前や it には is、you や複数には are を使います。a driver は職業、me は話者本人、ready は状態を示します。",
+      "contrast": "人を指す名詞でも I am a driver. の a driver は自分の職業です。動作が及ぶ別の人ではありません。",
+      "exampleRef": "L01-U02.s5"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U02.sound.weakBe",
+      "rule": "I am を I'm、it is を it's、you are を you're に縮めると be が主語の音にくっつきます。",
+      "contrast": "I'm ready. の /m/ を唇の閉じで確かめます。はっきり否定を打ち消すなら I AM ready. と am を独立させられます。",
+      "exampleRef": "L01-U02.s2"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U02.s1",
+      "en": "I am a driver.",
+      "ja": "私は運転手です。",
+      "analysis": "I と a driver は同じ人についての情報です。",
+      "constructionRefs": [
+        "L01-U02.copula"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "am",
+          "senseRef": "L01-U02.be.link"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "driver",
+          "senseRef": "L01-U02.driver.person"
+        }
+      ],
+      "audio": {
+        "id": "L01-U02-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "089f50a6f66d295096ab1c4cc085bec4b37945d3cf9efcc0d8be46db7dd2feb4"
+      }
+    },
+    {
+      "id": "L01-U02.s2",
+      "en": "I'm ready.",
+      "ja": "私は準備ができています。",
+      "analysis": "I'm を I am に戻せます。ready に a は付きません。",
+      "constructionRefs": [
+        "L01-U02.copula"
+      ],
+      "tokens": [
+        {
+          "surface": "I'm",
+          "gloss": "私は〜です"
+        },
+        {
+          "surface": "ready",
+          "senseRef": "L01-U02.ready.prepared"
+        }
+      ],
+      "audio": {
+        "id": "L01-U02-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "85ad339527edb65fc2688192d522f0c809a08d83eca9453885ac74e8883ee7d3"
+      }
+    },
+    {
+      "id": "L01-U02.s3",
+      "en": "It's me.",
+      "ja": "私です。",
+      "analysis": "ドア越しなど相手が自分を知っているときの名乗りです。",
+      "constructionRefs": [
+        "L01-U02.copula"
+      ],
+      "tokens": [
+        {
+          "surface": "It's",
+          "gloss": "それは〜です"
+        },
+        {
+          "surface": "me",
+          "senseRef": "L01-U02.me.identity"
+        }
+      ],
+      "audio": {
+        "id": "L01-U02-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3899c95ccd945b9b10b128bbf306bd1952b97d6c9984b0f4b4095a04bf342dc2"
+      }
+    },
+    {
+      "id": "L01-U02.s4",
+      "en": "You're a driver. I'm ready.",
+      "ja": "あなたは運転手ですね。私は準備ができています。",
+      "analysis": "主語が切り替わります。最初の発話は確認の言い方です。",
+      "constructionRefs": [
+        "L01-U02.copula"
+      ],
+      "tokens": [
+        {
+          "surface": "You're",
+          "gloss": "あなたは〜です"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "driver",
+          "senseRef": "L01-U02.driver.person"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "私は〜です"
+        },
+        {
+          "surface": "ready",
+          "senseRef": "L01-U02.ready.prepared"
+        }
+      ],
+      "audio": {
+        "id": "L01-U02-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "47b11eeb3aada1274d28abebd908854a885df7214825a0de53cf3a9b1a83ba03"
+      }
+    },
+    {
+      "id": "L01-U02.s5",
+      "en": "The driver is ready.",
+      "ja": "その運転手は準備ができています。",
+      "analysis": "The driver を主語にすると is で状態につなぎます。",
+      "constructionRefs": [
+        "L01-U02.copula"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "driver",
+          "senseRef": "L01-U02.driver.person"
+        },
+        {
+          "surface": "is",
+          "senseRef": "L01-U02.be.link"
+        },
+        {
+          "surface": "ready",
+          "senseRef": "L01-U02.ready.prepared"
+        }
+      ],
+      "audio": {
+        "id": "L01-U02-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8124047487a08c649e792226f58d8318ab25f4e3255579b7bb3a793a1c606b7b"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U02.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I'm a driver. と I'm ready. で a が残るのはなぜ片方だけですか。",
+      "answer": "一人の職業を表す driver は数えられる名詞。ready は状態を表す形容詞です。",
+      "reason": "補語という同じ席に別の品詞が来ています。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading"
+      ],
+      "targets": [
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.copula"
+      ]
+    },
+    {
+      "id": "L01-U02.explanation",
+      "stage": "explanation",
+      "prompt": "担当者を特定して準備状況を答えるときに、何を先に判断しますか。",
+      "answer": "I には am、一人の名前や it には is、you や複数には are を使います。a driver は職業、me は話者本人、ready は状態を示します。",
+      "reason": "人を指す名詞でも I am a driver. の a driver は自分の職業です。動作が及ぶ別の人ではありません。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading",
+        "L01-U02.goal.listening",
+        "L01-U02.goal.writing",
+        "L01-U02.goal.speaking"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.me.identity",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    },
+    {
+      "id": "L01-U02.worked",
+      "stage": "worked",
+      "prompt": "The driver is ready.　文を区切り、意味を追います。",
+      "answer": "その運転手は準備ができています。",
+      "reason": "The driver を主語にすると is で状態につなぎます。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.copula"
+      ]
+    },
+    {
+      "id": "L01-U02.completion",
+      "stage": "completion",
+      "prompt": "Jo ___ ready. に am, is, are のどれを入れますか。",
+      "answer": "is",
+      "reason": "一人の名前は三人称単数です。",
+      "objectiveRefs": [
+        "L01-U02.goal.writing"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.copula"
+      ]
+    },
+    {
+      "id": "L01-U02.retrieval",
+      "stage": "retrieval",
+      "prompt": "電話で「私です。運転手です。準備できました」を三文で思い出し、縮めた形を声にします。",
+      "answer": "It's me. I'm a driver. I'm ready.",
+      "reason": "本人、職業、状態です。it's は it is、I'm は I am です。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading",
+        "L01-U02.goal.writing",
+        "L01-U02.goal.speaking"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.me.identity",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    },
+    {
+      "id": "L01-U02.processing",
+      "stage": "processing",
+      "prompt": "Pat is a driver. I am ready. で出発の準備が確認できるのは誰ですか。",
+      "answer": "話者だけ。",
+      "reason": "Pat の文で述べたのは職業だけです。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.copula"
+      ]
+    },
+    {
+      "id": "L01-U02.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「担当者を特定して準備状況を答える」場面の内容を日本語で復元してください。",
+      "answer": "You're a driver. I'm ready.　あなたは運転手ですね。私は準備ができています。",
+      "reason": "主語が切り替わります。最初の発話は確認の言い方です。 I'm ready. の /m/ を唇の閉じで確かめます。はっきり否定を打ち消すなら I AM ready. と am を独立させられます。",
+      "sentenceRef": "L01-U02.s4",
+      "objectiveRefs": [
+        "L01-U02.goal.listening"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    },
+    {
+      "id": "L01-U02.writing",
+      "stage": "writing",
+      "prompt": "自分の職業は運転手、準備できたのは Lee として二文を書いてください。",
+      "answer": "I am a driver. Lee is ready.",
+      "reason": "主語を替えると am が is に替わります。",
+      "objectiveRefs": [
+        "L01-U02.goal.writing"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.copula"
+      ]
+    },
+    {
+      "id": "L01-U02.speaking",
+      "stage": "speaking",
+      "prompt": "声だけで分かる友人の玄関で「私です」と声を掛け、運転手が準備済みと続けます。",
+      "answer": "It's me. The driver is ready.",
+      "reason": "me は自分を特定し、次の主語は別の運転手です。",
+      "objectiveRefs": [
+        "L01-U02.goal.speaking"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.me.identity",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    },
+    {
+      "id": "L01-U02.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、短縮と独立した beに注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "I'm ready.　私は準備ができています。",
+      "reason": "I am を I'm、it is を it's、you are を you're に縮めると be が主語の音にくっつきます。",
+      "sentenceRef": "L01-U02.s2",
+      "objectiveRefs": [
+        "L01-U02.goal.listening",
+        "L01-U02.goal.speaking"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    },
+    {
+      "id": "L01-U02.revisit",
+      "stage": "revisit",
+      "prompt": "「私です、準備できました、あなたが運転手ですね」を短縮して言い、完全形でも言い直します。",
+      "answer": "It's me. I'm ready. You're the driver. → It is me. I am ready. You are the driver.",
+      "reason": "ここでは特定の運転手なので the。I と you は be の形が違います。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading",
+        "L01-U02.goal.writing",
+        "L01-U02.goal.speaking"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.me.identity",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    },
+    {
+      "id": "L01-U02.transfer",
+      "stage": "transfer",
+      "prompt": "無線の声に「私です」と答え、自分が担当の運転手だが準備済みなのは相手だと伝えます。",
+      "answer": "It's me. I'm the driver. You're ready.",
+      "reason": "運転手と準備済みの人を逆にしないよう、短縮形の /m/ にも注意します。",
+      "objectiveRefs": [
+        "L01-U02.goal.reading",
+        "L01-U02.goal.writing",
+        "L01-U02.goal.speaking"
+      ],
+      "targets": [
+        "L01-U02.be.link",
+        "L01-U02.ready.prepared",
+        "L01-U02.driver.person",
+        "L01-U02.me.identity",
+        "L01-U02.copula",
+        "L01-U02.sound.weakBe"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U02.column",
+      "title": "名乗るときの me の正体",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "It's me. の me が目的格の形なら、be は誰かに働きかけているのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U02.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "It's me. の me が目的格の形なら、be は誰かに働きかけているのでしょうか。",
+          "answerRefs": [
+            "L01-U02.connection",
+            "L01-U02.mechanism",
+            "L01-U02.evidence",
+            "L01-U02.alternative",
+            "L01-U02.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U02.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U02.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U02.connection",
+          "type": "connection",
+          "body": "It's me.（私です）の me は、Help me.（私を助けて）の me と同じ形です。後者では助けを受ける人を指します。では前者でも私が何かの働きかけを受けているでしょうか。インターホンで友人を訪ねた場面を使って考えます。"
+        },
+        {
+          "id": "L01-U02.mechanism",
+          "type": "mechanism",
+          "body": "目の前にいる人なら指で示せますが、声の主が見えないとき、受け手の側には「今声を掛けたのは誰か」という空いた情報があります。it はこの場で正体を尋ねられている相手を取り上げ、me はその人が話している自分だと埋めます。二人の間に作用が生じる必要はありません。同じ話者を職業で説明する I am a driver.（私は運転手です）では、個人の特定から職業による分類へと説明の種類が変わります。"
+        },
+        {
+          "id": "L01-U02.evidence",
+          "type": "evidence",
+          "body": "British Council の Personal pronouns は I と me を主語用と目的語用の表に載せる一方、it の節で見えない相手への名乗りに It's me. を載せています。Link verbs の節では名詞と形容詞が be の後で主語の説明に使えることも確認できます。表の分類と実例を同時に扱うには、単語の形と文中の役割を別に記録する必要があります。"
+        },
+        {
+          "id": "L01-U02.alternative",
+          "type": "alternative",
+          "body": "「動詞の後ろだから目的語」という位置の仮説には、もう一つ反例があります。The driver is ready.（運転手は準備済みです）の ready です。ready を名詞に取り替えても、運転手と別の人や物に動作が及ぶわけではありません。逆に Help me. では助ける人と助けを受ける人に別々の役を与えられます。動詞を確かめたうえで、何について述べているかを調べる方が見通しがよくなります。"
+        },
+        {
+          "id": "L01-U02.limitations",
+          "type": "limitations",
+          "body": "ここで説明したのは、me を使う実例を文全体の意味と矛盾せず読める理由です。なぜ英語史のある段階でこの形が広がったのか、改まった文体でも常に同じかまでは、二つの教材資料から決められません。初対面で声を知らない相手なら、文として通じる It's me. でも本人の特定には足りず、名前を言うほうが有効です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U02.claim",
+          "statement": "相手に姿の見えない名乗りには it と me の組が使われ、be は名詞や形容詞を補語に取る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPron",
+              "locator": "人称代名詞の主格・目的格の表と it の節",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicLink",
+              "locator": "名詞と形容詞を許す動詞、形容詞だけを許す用法",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "形式と機能の違いを示す。すべての時代や文体の格選択は扱わない。",
+          "blockRef": "L01-U02.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPron",
+        "basicLink"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U02",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "pinTrajectory"
+  ],
+  "introduction": "窓口でペンを頼むと、留め針が出てきました。つづりを伝え直すときに使う「文字の名前」と、単語を発音するときの「音」を分けて覚えましょう。",
+  "words": [
+    {
+      "id": "pen.ink",
+      "lemma": "pen",
+      "pos": "名詞",
+      "ipa": "/pɛn/",
+      "forms": [
+        "pen"
+      ],
+      "syllables": 1,
+      "stress": "一音節。中央の母音を核にする。",
+      "meaning": "インクで書くペン。",
+      "register": "道具の一般名。",
+      "pattern": "pen（棚札）",
+      "exampleRef": "L00-U02.s1",
+      "selection": "NGSL 1.2 見出し順位 2320。語義別の順位は不明。文具のラベルを聞いて大小の活字体で転記するために選んだ語。",
+      "audio": {
+        "id": "L00-U02-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6fbd9b4d8736607acf12a40ae40cb3f940ea5b32a1eddaaeede2431b126f12de"
+      }
+    },
+    {
+      "id": "pin.fastener",
+      "lemma": "pin",
+      "pos": "名詞",
+      "ipa": "/pɪn/",
+      "forms": [
+        "pin"
+      ],
+      "syllables": 1,
+      "stress": "一音節。語末まで余分な母音を足さない。",
+      "meaning": "布などを留めるピン。",
+      "register": "ここでは留め具。暗証番号の略語とは別。",
+      "pattern": "pin（棚札）",
+      "exampleRef": "L00-U02.s2",
+      "selection": "NGSL 1.2 の独立見出し外。文具のラベルを聞いて大小の活字体で転記するために選んだ語。",
+      "audio": {
+        "id": "L00-U02-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "35791b04e54cb0a576e794c686ad6ba4c479ab38327462d26ca9b7dc03cc5499"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U02.label",
+      "form": "名詞一語のラベル",
+      "meaning": "棚札では物の種類だけを示せます。",
+      "conditions": "大文字にしても普通の品名の読みは同じです。",
+      "contrast": "PIN を暗証番号の意味で読む場合もあります。この章の場面は文具庫です。",
+      "exampleRef": "L00-U02.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U02.sound.vowelPair",
+      "rule": "/ / は意味の区別に使う音の記号です。口を少し開いた /ɛ/ から、舌をやや上げて /ɪ/ へ。どちらも短母音です。",
+      "contrast": "文字 E の名前は /iː/、I は /aɪ/。pen の e、pin の i を字名で読むと道具の名が伝わりません。母音を区別しない地域もあります。",
+      "exampleRef": "L00-U02.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U02.s1",
+      "en": "Pen.",
+      "ja": "ペン。",
+      "analysis": "p と n の間は /ɛ/。",
+      "constructionRefs": [
+        "L00-U02.label"
+      ],
+      "tokens": [
+        {
+          "surface": "Pen",
+          "senseRef": "pen.ink"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1b70ea9cec5272cc454a24d2afbee82154c08338c8a3b4a5b24fd6b917521390"
+      }
+    },
+    {
+      "id": "L00-U02.s2",
+      "en": "Pin.",
+      "ja": "留め針。",
+      "analysis": "初めと終わりを保ち、中央を /ɪ/ に替えます。",
+      "constructionRefs": [
+        "L00-U02.label"
+      ],
+      "tokens": [
+        {
+          "surface": "Pin",
+          "senseRef": "pin.fastener"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "57c0afc577aca8c1447da2c77c65fb2fd90e0d74fabd1fa135db7d0b555f072d"
+      }
+    },
+    {
+      "id": "L00-U02.s3",
+      "en": "E. I.",
+      "ja": "文字のイー、アイ。",
+      "analysis": "文字名の順に注目。",
+      "constructionRefs": [
+        "L00-U02.label"
+      ],
+      "tokens": [
+        {
+          "surface": "E",
+          "gloss": "E の字名"
+        },
+        {
+          "surface": "I",
+          "gloss": "I の字名"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "750de3308c6b4a1480e51976f1611ce6c2985c7cf85271c048dc31c5fb5fe77c"
+      }
+    },
+    {
+      "id": "L00-U02.s4",
+      "en": "Pin. Pen.",
+      "ja": "留め針、ペン。",
+      "analysis": "一つ目の母音がやや狭い発音例です。",
+      "constructionRefs": [
+        "L00-U02.label"
+      ],
+      "tokens": [
+        {
+          "surface": "Pin",
+          "senseRef": "pin.fastener"
+        },
+        {
+          "surface": "Pen",
+          "senseRef": "pen.ink"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "90b35f763a3197877c7ce74332e132ce7fb063a7c65274c639cf8c7f9d92db95"
+      }
+    },
+    {
+      "id": "L00-U02.s5",
+      "en": "Pen. Pin. Pin.",
+      "ja": "ペン、留め針、留め針。",
+      "analysis": "二番目と三番目が同じ品物です。",
+      "constructionRefs": [
+        "L00-U02.label"
+      ],
+      "tokens": [
+        {
+          "surface": "Pen",
+          "senseRef": "pen.ink"
+        },
+        {
+          "surface": "Pin",
+          "senseRef": "pin.fastener"
+        },
+        {
+          "surface": "Pin",
+          "senseRef": "pin.fastener"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "46bd85c852ceae0d69aa9fa8ec441d0357b48677a1faded82d22d14a2fd73e48"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U02.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I の字名を言えれば pin も読めるでしょうか。中央だけを発音して予想してください。",
+      "answer": "I の名は /aɪ/、ここでは /ɪ/。",
+      "reason": "文字を指定する場面と品名を伝える場面で仕事が違います。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.explanation",
+      "stage": "explanation",
+      "prompt": "活字体を一組ずつ指で追い、右側を隠して小文字を書きましょう。",
+      "answer": "Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz",
+      "reason": "字名の手掛かりは順に エイ、ビー、スィー、ディー、イー、エフ、ジー、エイチ、アイ、ジェイ、ケイ、エル、エム、エヌ、オウ、ピー、キュー、アール、エス、ティー、ユー、ヴィー、ダブリュー、エックス、ワイ、ズィー（米）。カナは近似です。今度は小文字から大文字を書き、P・E・N、P・I・N の順で字名を言ってから単語で発音します。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.listening",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.worked",
+      "stage": "worked",
+      "prompt": "PEN を一字ずつ伝えた後、品名を読むと何が変わりますか。",
+      "answer": "/piː iː ɛn/ から /pɛn/ へ。",
+      "reason": "三つの名前が一つの音節にまとまります。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.completion",
+      "stage": "completion",
+      "prompt": "布を留める道具の札 P_N に入る大文字と小文字は何ですか。",
+      "answer": "I と i。",
+      "reason": "語の中で /ɪ/ と読む位置です。",
+      "objectiveRefs": [
+        "L00-U02.goal.writing"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を伏せ、書く道具、留める道具の順に小文字で書き、中央の字名と単語を交互に言います。",
+      "answer": "pen、pin。E → pen、I → pin。",
+      "reason": "先頭と末尾は固定し、二つの母音だけを取り出して比べます。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.listening",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.processing",
+      "stage": "processing",
+      "prompt": "PEN・pin・pen・PIN を二つの品目に分類し、各札を声で読んでください。",
+      "answer": "PEN と pen はペン、pin と PIN は留め針。",
+      "reason": "活字体の大小と語の区別は独立です。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.listening",
+      "stage": "listening",
+      "prompt": "二つの字名を聞き、大文字と小文字を組にして再現してください。",
+      "answer": "Ee、Ii。",
+      "reason": "品名の発音に変換する前に文字を確定します。",
+      "objectiveRefs": [
+        "L00-U02.goal.listening"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ],
+      "sentenceRef": "L00-U02.s3"
+    },
+    {
+      "id": "L00-U02.writing",
+      "stage": "writing",
+      "prompt": "二品を聞き、先を小文字、後を大文字で棚札に書きます。",
+      "answer": "pin、PEN。",
+      "reason": "大小は音声で分からないので、書式の指示に従います。",
+      "objectiveRefs": [
+        "L00-U02.goal.writing"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ],
+      "sentenceRef": "L00-U02.s4"
+    },
+    {
+      "id": "L00-U02.speaking",
+      "stage": "speaking",
+      "prompt": "筆記用具を口頭で頼みます。留め針を差し出されたら、中央の字名を添えてもう一度。",
+      "answer": "Pen. E. Pen.",
+      "reason": "一語が曖昧でも字名で絞り込めます。",
+      "objectiveRefs": [
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.repetition",
+      "stage": "repetition",
+      "prompt": "三品の順を聞き取ってから、余計な母音を入れず、順番を保てるまで一息ずつ復唱します。",
+      "answer": "Pen. Pin. Pin.",
+      "reason": "最後の二品をひとまとめにして落とさないようにします。",
+      "objectiveRefs": [
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ],
+      "sentenceRef": "L00-U02.s5"
+    },
+    {
+      "id": "L00-U02.revisit",
+      "stage": "revisit",
+      "prompt": "今度は留め針から始め、両方の品名を大文字で書き、字名でなく単語で読んでください。",
+      "answer": "PIN /pɪn/、PEN /pɛn/。",
+      "reason": "文字数と音節数を別々に確かめます。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.listening",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.transfer",
+      "stage": "transfer",
+      "prompt": "電話で「一番目と三番目が書く道具、真ん中が留め具」と伝え、文字の違いを聞き返されたら小文字で返信してください。",
+      "answer": "Pen. Pin. Pen. 返信は e, i, e。",
+      "reason": "聞き手に必要なのは共通部分ではなく、取り違えた位置の情報です。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.listening",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "pen.ink",
+        "pin.fastener",
+        "L00-U02.label",
+        "L00-U02.sound.vowelPair"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U02.column",
+      "title": "同じに聞こえる母音をどこで測るか",
+      "category": "音声と言語分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "pen と pin の母音の真ん中が同じなら、発音は合流したと言えるか。",
+      "requiredUnitRefs": [
+        "L00-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "pen と pin の母音の真ん中が同じなら、発音は合流したと言えるか。",
+          "answerRefs": [
+            "L00-U02.b1",
+            "L00-U02.b2",
+            "L00-U02.b3",
+            "L00-U02.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U02.b1"
+      ],
+      "connectionRefs": [
+        "L00-U02.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U02.b0",
+          "type": "connection",
+          "body": "さっきの二つの棚札から文字を取り除こう。前後はどちらも /p/ と /n/ なので、中央の母音を取り出して比べたくなる。実際、鼻音の前でこの二群の区別が弱まる英語がある。ここで「中央」に二つの解釈があることに注意したい。語の中央にある母音を選ぶことと、その母音が続いている時間のちょうど半分だけを測ることだ。"
+        },
+        {
+          "id": "L00-U02.b1",
+          "type": "mechanism",
+          "body": "母音では、声帯から来た音のうち、声の通り道の形に応じた周波数帯が強くなる。この共鳴の低い方から二つを F1、F2 と呼ぶ。横軸に一方、縦軸に他方を取ると、発音の途中で舌や顎が動くにつれ点も動く。二つの道が交差する地点で写真を撮れば、そこに至る距離が違っても位置は同じに写る。時刻を変えて二点を取り、その間の直線距離を比べると、中央の一枚では失った情報の一部が戻る。"
+        },
+        {
+          "id": "L00-U02.b2",
+          "type": "evidence",
+          "body": "Scanlon と Wassink はシアトルで聞き手を務めた一人の話者 J の18の面接から、鼻音前の母音を調べた。pen 型91例、pin 型37例は同じ二語だけの反復回数ではなく、二群に属する語の出現数だ。中央の F1 と F2 の比較では明確な群差が出なかった。一方、母音の20%時点と80%時点を結ぶ距離を分析すると、ほかの要因を調整した推定値で pin 型の方が平均95 Hz 短く、持続時間も約30ミリ秒短かった。"
+        },
+        {
+          "id": "L00-U02.b3",
+          "type": "alternative",
+          "body": "では舌の動かし方だけが違うのか。長く続く母音ほど動ける時間も増える。実際にこの二つの指標には相関があり、独立の証拠が二つそろったとは数えにくい。二点の距離が小さくても途中で往復していれば運動量は大きい。また、区別が聞こえるかは聞き手にもよる。長さだけをそろえた刺激と、音質の変化だけをそろえた刺激で聞き取りを比べれば、それぞれがどれほど手掛かりになるかを切り分けられる。これは次に試せる実験案だ。"
+        },
+        {
+          "id": "L00-U02.b4",
+          "type": "limitations",
+          "body": "一人の発話から地域全体の区別を決めることはできない。中央の差が有意でないことも同一性の証明にはならない。教材の合成音声はこの研究の録音ではない。実際の窓口で判断に迷ったら E と I のように、別の情報を取りに行く方が確実だ。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U02.evidence0",
+          "statement": "話者 J の鼻音前母音群では、中点の比較と時間変化の分析で異なる結果が得られた。",
+          "limitations": "語群の推定差は個々の発音を分類する閾値ではない。",
+          "status": "attested",
+          "blockRef": "L00-U02.b2",
+          "evidence": [
+            {
+              "sourceRef": "pinTrajectory",
+              "locator": "§§2.1–2.3、図2、§4",
+              "relation": "本文の照合対象は「話者 J の鼻音前母音群では、中点の比較と時間変化の分析で異なる結果が得られた。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "pinTrajectory"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "文字名は綴りの伝達に使い、語中の音は単語を区別するために使います。明日、手元の文具を見て名前と綴りを別々に取り出してください。"
+}

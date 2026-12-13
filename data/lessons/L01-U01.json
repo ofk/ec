@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U01",
+  "sourceRefs": [
+    "basicErg",
+    "basicClause",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "試運転の手順を英語で記録します。「動くのは何か」と「動かすのは誰か」は別の問いです。まず前者だけを報告できる形を作ります。",
+  "summary": "一つの主語と現在の動詞で出来事を一つ述べます。次に機器の数を変え、名詞と動詞のどちらに s が残るか確かめます。",
+  "words": [
+    {
+      "id": "L01-U01.start.run",
+      "lemma": "start",
+      "pos": "動詞",
+      "ipa": "/stɑrt/",
+      "syllables": 1,
+      "stress": "一音節。母音を一つの山に。",
+      "forms": [
+        "start",
+        "starts",
+        "started",
+        "starting"
+      ],
+      "meaning": "動き始める、起動する。",
+      "pattern": "The motor starts.",
+      "exampleRef": "L01-U01.s1",
+      "register": "試運転の手順にも日常の説明にも使います。",
+      "selection": "NGSL 1.2 見出し順位 136。語義別の順位は不明。「装置の起動と停止を実況する」課題に使う。",
+      "audio": {
+        "id": "L01-U01-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f53722c8ae4025a870c1eaebc5737c4d7d4289612011ee598804adedb51924d0"
+      }
+    },
+    {
+      "id": "L01-U01.stop.halt",
+      "lemma": "stop",
+      "pos": "動詞",
+      "ipa": "/stɑp/",
+      "syllables": 1,
+      "stress": "一音節。語末で唇を閉じる。",
+      "forms": [
+        "stop",
+        "stops",
+        "stopped",
+        "stopping"
+      ],
+      "meaning": "動きが止まる。",
+      "pattern": "The fan stops.",
+      "exampleRef": "L01-U01.s2",
+      "register": "停止の原因は指定しません。",
+      "selection": "NGSL 1.2 見出し順位 347。語義別の順位は不明。「装置の起動と停止を実況する」課題に使う。",
+      "audio": {
+        "id": "L01-U01-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "421893515f2ec2b0784c51d51ed033dee68550c2631876b6cb50d9e41ecc98a9"
+      }
+    },
+    {
+      "id": "L01-U01.fan.machine",
+      "lemma": "fan",
+      "pos": "名詞",
+      "ipa": "/fæn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "fan",
+        "fans"
+      ],
+      "meaning": "扇風機、送風機。",
+      "pattern": "the fans",
+      "exampleRef": "L01-U01.s1",
+      "register": "ここでは機器。応援する人の意味もあります。",
+      "selection": "NGSL 1.2 見出し順位 1306。語義別の順位は不明。「装置の起動と停止を実況する」課題に使う。",
+      "audio": {
+        "id": "L01-U01-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "976cdbc7a832571d5eb2022707fc32aaafda73185014b81afe90e79db885fec9"
+      }
+    },
+    {
+      "id": "L01-U01.motor.device",
+      "lemma": "motor",
+      "pos": "名詞",
+      "ipa": "/ˈmoʊtɚ/",
+      "syllables": 2,
+      "stress": "前の音節を強く。",
+      "forms": [
+        "motor",
+        "motors"
+      ],
+      "meaning": "モーター、動力を生む装置。",
+      "pattern": "the motor",
+      "exampleRef": "L01-U01.s2",
+      "register": "機器の部品を説明する場面。",
+      "selection": "NGSL 1.2 見出し順位 2410。語義別の順位は不明。「装置の起動と停止を実況する」課題に使う。",
+      "audio": {
+        "id": "L01-U01-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "994aea83551c9c1f6b64fa9e231383ec7bab4faffa7ae87161442ee6c6fa385c"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U01.sv",
+      "form": "S ＋ V",
+      "meaning": "S は主語、V は時制を示す動詞。start と stop はここでは装置の変化だけを述べる自動詞です。",
+      "conditions": "一台なら The fan starts. 複数なら The fans start. 主語が第三者で単数の現在形では動詞に s を加えます。主語から書き、平叙文の末尾はピリオドです。",
+      "contrast": "Stop! は「止まれ」という命令。The motor stops. はモーターの停止を述べる肯定の文です。停止という意味でも文法上は否定ではありません。",
+      "exampleRef": "L01-U01.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U01.sound.cluster",
+      "rule": "start と stop は /s/ の後すぐに /t/ の閉鎖に移ります。息の通路を細くした状態から舌先で一度ふさいでください。",
+      "contrast": "間に母音を挟むと一音節のまとまりが崩れます。どちらの語かは後続の母音と末尾まで聞いて判断します。",
+      "exampleRef": "L01-U01.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U01.s1",
+      "en": "The fan starts.",
+      "ja": "その扇風機が動き出します。",
+      "analysis": "The fan が一台の主語。starts がその変化を示します。",
+      "constructionRefs": [
+        "L01-U01.sv"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "fan",
+          "senseRef": "L01-U01.fan.machine"
+        },
+        {
+          "surface": "starts",
+          "senseRef": "L01-U01.start.run"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "aa58195dca58d6537a2f2935e9988fa1b01e4984374bce0afea0161e5757e9db"
+      }
+    },
+    {
+      "id": "L01-U01.s2",
+      "en": "The motor stops.",
+      "ja": "そのモーターが止まります。",
+      "analysis": "stops の s はモーターの数に対応し、停止の回数ではありません。",
+      "constructionRefs": [
+        "L01-U01.sv"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "motor",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b97cbed688def8cdd83bb1d122a0cd7563d69f83d8b045fd4283d12b5078d4a6"
+      }
+    },
+    {
+      "id": "L01-U01.s3",
+      "en": "The motors start.",
+      "ja": "モーターが複数、動き出します。",
+      "analysis": "名詞の複数形 motors を受け、動詞は start のままです。",
+      "constructionRefs": [
+        "L01-U01.sv"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "motors",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "start",
+          "senseRef": "L01-U01.start.run"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "282a9b500aa1a1983055f045b7cf0257f3368f9e97c9c42b77ebd38834510857"
+      }
+    },
+    {
+      "id": "L01-U01.s4",
+      "en": "The fan stops. The motors stop.",
+      "ja": "扇風機が止まり、モーターも複数止まります。",
+      "analysis": "二つの主語と二つの動詞を別の文に置き、数を聞き分けます。",
+      "constructionRefs": [
+        "L01-U01.sv"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "fan",
+          "senseRef": "L01-U01.fan.machine"
+        },
+        {
+          "surface": "stops",
+          "senseRef": "L01-U01.stop.halt"
+        },
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "motors",
+          "senseRef": "L01-U01.motor.device"
+        },
+        {
+          "surface": "stop",
+          "senseRef": "L01-U01.stop.halt"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "24fc919f6b2fde05f3d0219d81a95d9ae7eaa1400a739d43869cdc7e113ceefa"
+      }
+    },
+    {
+      "id": "L01-U01.s5",
+      "en": "The fans start.",
+      "ja": "扇風機が複数、動き出します。",
+      "analysis": "fans の末尾は /z/。続く start に母音を足さずつなげます。",
+      "constructionRefs": [
+        "L01-U01.sv"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "その"
+        },
+        {
+          "surface": "fans",
+          "senseRef": "L01-U01.fan.machine"
+        },
+        {
+          "surface": "start",
+          "senseRef": "L01-U01.start.run"
+        }
+      ],
+      "audio": {
+        "id": "L01-U01-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "44abae496b695eeefdfdca699621400ba8818d24abb3f0ca60a7a84fd3bcfb1b"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U01.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The fans stop. を「扇風機を止めなさい」と訳せますか。",
+      "answer": "扇風機が複数止まるという説明です。",
+      "reason": "fans が先頭の名詞句の中心で、止まる側です。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading"
+      ],
+      "targets": [
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.sv"
+      ]
+    },
+    {
+      "id": "L01-U01.explanation",
+      "stage": "explanation",
+      "prompt": "装置の起動と停止を実況するときに、何を先に判断しますか。",
+      "answer": "一台なら The fan starts. 複数なら The fans start. 主語が第三者で単数の現在形では動詞に s を加えます。主語から書き、平叙文の末尾はピリオドです。",
+      "reason": "Stop! は「止まれ」という命令。The motor stops. はモーターの停止を述べる肯定の文です。停止という意味でも文法上は否定ではありません。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading",
+        "L01-U01.goal.listening",
+        "L01-U01.goal.writing",
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.motor.device",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    },
+    {
+      "id": "L01-U01.worked",
+      "stage": "worked",
+      "prompt": "The motors start.　文を区切り、意味を追います。",
+      "answer": "モーターが複数、動き出します。",
+      "reason": "名詞の複数形 motors を受け、動詞は start のままです。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.motor.device",
+        "L01-U01.sv"
+      ]
+    },
+    {
+      "id": "L01-U01.completion",
+      "stage": "completion",
+      "prompt": "The motor ___ . 「モーターが動き出す」を start から作ると？",
+      "answer": "starts",
+      "reason": "motor が単数の第三者です。",
+      "objectiveRefs": [
+        "L01-U01.goal.writing"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.motor.device",
+        "L01-U01.sv"
+      ]
+    },
+    {
+      "id": "L01-U01.retrieval",
+      "stage": "retrieval",
+      "prompt": "「扇風機が一台動き出し、モーターが複数止まる」を二文で書き、語頭を詰めて読みます。",
+      "answer": "The fan starts. The motors stop.",
+      "reason": "一台では動詞に、複数ではここでの名詞に s が付きます。両動詞とも /st/ で始まります。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading",
+        "L01-U01.goal.writing",
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.motor.device",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    },
+    {
+      "id": "L01-U01.processing",
+      "stage": "processing",
+      "prompt": "The motor starts. The fan stops. を読み、二つの単文の主語と自動詞をそれぞれ指してください。",
+      "answer": "The motor と starts、The fan と stops。",
+      "reason": "動作を受ける別の物を補わず、各文の中で出来事が完結します。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.motor.device",
+        "L01-U01.sv"
+      ]
+    },
+    {
+      "id": "L01-U01.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「装置の起動と停止を実況する」場面の内容を日本語で復元してください。",
+      "answer": "The fan stops. The motors stop.　扇風機が止まり、モーターも複数止まります。",
+      "reason": "二つの主語と二つの動詞を別の文に置き、数を聞き分けます。 間に母音を挟むと一音節のまとまりが崩れます。どちらの語かは後続の母音と末尾まで聞いて判断します。",
+      "sentenceRef": "L01-U01.s4",
+      "objectiveRefs": [
+        "L01-U01.goal.listening"
+      ],
+      "targets": [
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.motor.device",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    },
+    {
+      "id": "L01-U01.writing",
+      "stage": "writing",
+      "prompt": "モーター二台が止まるという肯定の単文を点検票に書いてください。",
+      "answer": "The motors stop.",
+      "reason": "二台は複数なので motors にします。台数を明示するなら Two motors stop. でも構いません。",
+      "objectiveRefs": [
+        "L01-U01.goal.writing"
+      ],
+      "targets": [
+        "L01-U01.stop.halt",
+        "L01-U01.motor.device",
+        "L01-U01.sv"
+      ]
+    },
+    {
+      "id": "L01-U01.speaking",
+      "stage": "speaking",
+      "prompt": "扇風機一台が起動し、直後に止まります。二文で実況してください。",
+      "answer": "The fan starts. The fan stops.",
+      "reason": "二度とも同じ単数の機械を主語に置きます。st の間に母音を挟みません。",
+      "objectiveRefs": [
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    },
+    {
+      "id": "L01-U01.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、語頭の子音連続に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "The fans start.　扇風機が複数、動き出します。",
+      "reason": "start と stop は /s/ の後すぐに /t/ の閉鎖に移ります。息の通路を細くした状態から舌先で一度ふさいでください。",
+      "sentenceRef": "L01-U01.s5",
+      "objectiveRefs": [
+        "L01-U01.goal.listening",
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    },
+    {
+      "id": "L01-U01.revisit",
+      "stage": "revisit",
+      "prompt": "例を隠して、扇風機の停止、モーターの起動をどちらも複数で言い、次に単数に直します。",
+      "answer": "The fans stop. The motors start. → The fan stops. The motor starts.",
+      "reason": "台数が変わると s の位置が移ります。起動と停止の語末まで区別します。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading",
+        "L01-U01.goal.writing",
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.motor.device",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    },
+    {
+      "id": "L01-U01.transfer",
+      "stage": "transfer",
+      "prompt": "換気制御の説明で、先にモーター一台が起動、その後に扇風機数台が停止する仕様を二文で書き、口頭でも伝えます。",
+      "answer": "The motor starts. The fans stop.",
+      "reason": "文を挙げた順が手順です。単独の動詞だけでは装置も数も伝わりません。語頭の二子音も確認します。",
+      "objectiveRefs": [
+        "L01-U01.goal.reading",
+        "L01-U01.goal.writing",
+        "L01-U01.goal.speaking"
+      ],
+      "targets": [
+        "L01-U01.start.run",
+        "L01-U01.stop.halt",
+        "L01-U01.fan.machine",
+        "L01-U01.motor.device",
+        "L01-U01.sv",
+        "L01-U01.sound.cluster"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U01.column",
+      "title": "止まる側はなぜ主語にも目的語にもなるか",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "The fan stops. に、操作者を表す主語が隠れていると考える必要はあるでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U01.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "The fan stops. に、操作者を表す主語が隠れていると考える必要はあるでしょうか。",
+          "answerRefs": [
+            "L01-U01.connection",
+            "L01-U01.mechanism",
+            "L01-U01.evidence",
+            "L01-U01.alternative",
+            "L01-U01.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U01.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U01.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U01.connection",
+          "type": "connection",
+          "body": "同じ扇風機の映像から二枚の記録を作ります。The fan stops.（扇風機が止まる）と I stop the fan.（私が扇風機を止める）です。文字を一語追加しただけに見えて、fan の位置が動詞の左から右へ移り、stops の s まで消えています。この変化を「私は」の言い忘れと考えると、残った語の並び替えまで説明しなければなりません。"
+        },
+        {
+          "id": "L01-U01.mechanism",
+          "type": "mechanism",
+          "body": "出来事を二段に切ってみましょう。結果側には装置が動作中から停止状態へ移る変化があり、原因側には誰かの操作があります。自動詞の形は結果側だけを取り上げ、変化した物を主語にします。他動詞の形は原因側も述べ、その原因を主語、変化した物を目的語にします。目的語とはここでは動詞の後で変化を受ける物を示す名詞句です。この対応なら、現在形の s が操作者 I の登場とともに落ちることも予測できます。動詞の形を決めるのは変化の受け手ではなく、選んだ文の主語だからです。"
+        },
+        {
+          "id": "L01-U01.evidence",
+          "type": "evidence",
+          "body": "British Council の Ergative verbs は start と stop をこの交替を示す動詞に挙げます。紹介されている開閉や沸騰の組でも、変化する物を追うと同じ対応が見えます。一方、同じ資料群の Clause structure and verb patterns では歌う動作の例を別に扱います。I sing a song.（私が一曲歌う）から I sing.（私は歌う）にしても、歌う人が主語のままです。"
+        },
+        {
+          "id": "L01-U01.alternative",
+          "type": "alternative",
+          "body": "この対照が、単なる省略という説明を試す手掛かりになります。目的語を言わずに済ませたのなら、残った主語は通常、前と同じ役割を担えるはずです。しかし I stop.（私は止まる）では私自身の動きが止まると解釈できます。扇風機を止めたとは限りません。語の数だけを数えても二種類を区別できません。"
+        },
+        {
+          "id": "L01-U01.limitations",
+          "type": "limitations",
+          "body": "自動詞で記録しても、誰も触らなかったという証明にはなりません。自動制御であれ手動であれ、停止が観察できれば使えるからです。二段に切る説明も、話し手が実際に頭の中で長い文を組み立ててから削ると主張するものではありません。障害の記録なら、観察できた変化と原因の判断を分ける道具として使えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U01.claim",
+          "statement": "start と stop には自動詞文の主語が他動詞文の目的語に対応する使い方がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicErg",
+              "locator": "冒頭と Common ergative verbs（start, stop）",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure と Verb patterns、Other patterns",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "英語の交替を記述したもの。全動詞の派生規則や出来事の物理的原因は確定しない。",
+          "blockRef": "L01-U01.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicErg",
+        "basicClause"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}
