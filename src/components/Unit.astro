@@ -4,6 +4,8 @@ import type { Lesson, Plan } from "../../schemas/model.ts";
 interface Props {
   lesson: Lesson;
   plan: Plan;
+  recapCount?: number | undefined;
+  lastReview?: boolean | undefined;
 }
 const confidence = {
   attested: "文献で確認",
@@ -15,7 +17,7 @@ const confidence = {
   counterfactual: "反実仮想",
   pedagogical_analogy: "学習用の比喩",
 };
-const { lesson: l, plan: p } = Astro.props;
+const { lesson: l, plan: p, recapCount, lastReview } = Astro.props;
 const contexts = l.constructions.filter((g) => g.lexicalRefs);
 const contextual = new Set(contexts.flatMap((g) => g.lexicalRefs!));
 const core = l.words.filter((w) => !contextual.has(w.id));
@@ -193,6 +195,18 @@ const labels = {
     振り返り
   </h2>
   <p>{l.summary}</p>
+  {recapCount && (
+    <p>
+      <a href={"/recap/" + p.id + "/"}>前の章の語彙を使う（{recapCount}問）</a>
+      　任意 · 1組5問まで
+    </p>
+  )}
+  {lastReview && (
+    <p>
+      <a href="/recap/school-end/">学校課程の総復習へ</a>
+      　最後の3章で学んだ語を使ってみましょう。
+    </p>
+  )}
   <button id="read" type="button">
     既読にする
   </button>{" "}

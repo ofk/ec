@@ -1,0 +1,23 @@
+{
+  "id": "L00-U11",
+  "schemaVersion": 1,
+  "author": "codex-root",
+  "reviewer": "codex-scenes_b",
+  "method": "independent-ai",
+  "reviewedAt": "2026-12-13",
+  "fingerprint": "c0c088cba2b7f3c41f5982ad4de366e379b84df93b827a3c8317336489b54582",
+  "status": "accepted",
+  "assessment": "かばんを受ける it、一覧の使用と電話の順番、かばんの個数の比較、店内へ運ぶ追加指示を照合。語注に入れた箱と店も別の物と場所を示す。",
+  "findings": [
+    {
+      "problem": "for Kim を所有と読める「キムのかばん」と訳していた。",
+      "resolution": "キム用のかばんと明示した訳を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "追加指示が旧例のペンを本にするだけだった。",
+      "resolution": "箱を店内へ運ぶ指示に変わり、also と into は元の語義を保つ。",
+      "blocking": false
+    }
+  ]
+}

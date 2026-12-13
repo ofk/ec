@@ -1,5 +1,6 @@
 ---
 import Layout from "../components/Layout.astro";
+import Recap from "../components/Recap.astro";
 import Unit from "../components/Unit.astro";
 import Exam from "../components/Exam.astro";
 import History from "../components/History.astro";
@@ -8,7 +9,18 @@ export function getStaticPaths() {
   return routes(readCourse());
 }
 type Props = ReturnType<typeof routes>[number]["props"];
-const { slug, title, unit, level, sense, catalog, prompt } = Astro.props;
+const {
+  slug,
+  title,
+  unit,
+  recap,
+  recapCount,
+  lastReview,
+  level,
+  sense,
+  catalog,
+  prompt,
+} = Astro.props;
 const { outline, lessons, plans, edition, sources, school } = readCourse();
 const lesson = lessons.find((l) => l.id === unit);
 const plan = plans.find((p) => p.id === unit);
@@ -27,6 +39,7 @@ const position = lessons.findIndex((l) => l.id === unit);
 ---
 
 <Layout title={title} catalog={catalog} edition={edition}>
+  {recap && <Recap at={recap} title={title} />}
   {slug === "" && (
     <>
       <p class="eyebrow" id="studying">
@@ -125,7 +138,12 @@ const position = lessons.findIndex((l) => l.id === unit);
   {plan && lesson && prompt && <Exam plan={plan} prompt={prompt} />}
   {lesson && plan && !prompt && !word && (
     <>
-      <Unit lesson={lesson} plan={plan} />
+      <Unit
+        lesson={lesson}
+        plan={plan}
+        recapCount={recapCount}
+        lastReview={lastReview}
+      />
       {plan.id.endsWith("U12") && (
         <section class="callout">
           <h2>この段階のまとめ</h2>

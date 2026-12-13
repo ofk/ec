@@ -1,0 +1,80 @@
+---
+import { endReview, reviewSets, cloze } from "../../tools/spiral.ts";
+import { readCourse } from "../../tools/site.ts";
+interface Props {
+  at: string;
+  title: string;
+}
+const { at, title } = Astro.props;
+const { lessons, recaps } = readCourse();
+const end = at === endReview;
+const back = "/units/" + (end ? "L04-U12" : at) + "/#review";
+const entries = reviewSets(recaps).get(at)!;
+const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
+  entries.slice(i * 5, i * 5 + 5),
+);
+---
+
+<a href={back}>{end ? "← 最終章の振り返り" : "← " + at + " の振り返り"}</a>
+<h1>{title}</h1>
+<p>
+  まず音だけで場面を思い浮かべます。音声を使わないときは「日本語の手がかり」を開き、空欄に入る語を考えましょう。答えを閉じ、場所や相手を変えて一文作ってみてください。
+</p>
+<p>全{entries.length}問 · 合否に影響しません。合成音声は参考です。</p>
+<nav aria-label="復習する組">
+  {groups.map((_, i) => (
+    <a href={"#set-" + (i + 1)}>{i + 1}組目</a>
+  ))}
+</nav>
+{groups.map((rows, i) => (
+  <section id={"set-" + (i + 1)}>
+    <h2>{i + 1}組目</h2>
+    {rows.map((row, j) => {
+      const words = lessons.find((l) => l.id === row.source)!.words;
+      const n = i * 5 + j + 1;
+      return (
+        <div class="panel" data-recap={row.id}>
+          <h3>問{n}</h3>
+          <audio
+            preload="none"
+            controls
+            aria-label={"問" + n + "の英文"}
+            src={"/audio/" + row.audio.id + ".wav"}
+          ></audio>
+          <p lang="en">{cloze(row, words)}</p>
+          <details>
+            <summary>日本語の手がかり</summary>
+            <p>{row.ja}</p>
+            {row.notes.map((note) => (
+              <p>
+                <span lang="en">{note.form}</span>　{note.meaning}
+              </p>
+            ))}
+          </details>
+          <details>
+            <summary>英文と語義を確認する</summary>
+            <p lang="en">{row.en}</p>
+            <p>{row.ja}</p>
+            <ul>
+              {row.targets.map((ref) => {
+                const w = words.find((w) => w.id === ref)!;
+                return (
+                  <li>
+                    <a href={"/words/" + ref + "/"} lang="en">
+                      {w.lemma}
+                    </a>
+                    　{w.meaning}
+                  </li>
+                );
+              })}
+            </ul>
+            <a href={"/units/" + row.source + "/"}>{row.source} の例に戻る</a>
+          </details>
+        </div>
+      );
+    })}
+  </section>
+))}
+<a class="primary" href={end ? "/progress/#record-final" : back}>
+  {end ? "段階試験の記録へ" : at + " の振り返りへ"}
+</a>

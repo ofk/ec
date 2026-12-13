@@ -14,21 +14,19 @@ writeFileSync("generated/progress-catalog.json", JSON.stringify(progressCatalog(
 execFileSync("pnpm", ["exec", "astro", "build"], { stdio: "inherit" });
 const files: Record<string, string> = {};
 mkdirSync(out + "/audio", { recursive: true });
-for (const l of course.lessons) {
-  for (const { audio } of [...l.words, ...l.sentences]) {
-    const bytes = readFileSync("assets/" + audio.id + ".wav");
-    if (sha(bytes) !== audio.sha256) throw Error("audio changed");
-    writeFileSync(out + "/audio/" + audio.id + ".wav", bytes);
-  }
+const recordings = [
+  ...course.lessons.flatMap((l) => [...l.words, ...l.sentences]),
+  ...course.recaps.flatMap((b) => b.entries),
+];
+for (const { audio } of recordings) {
+  const bytes = readFileSync("assets/" + audio.id + ".wav");
+  if (sha(bytes) !== audio.sha256) throw Error("audio changed");
+  writeFileSync(out + "/audio/" + audio.id + ".wav", bytes);
 }
 const paths = new Set(
   routes(course).map((r) => (r.params.path ? r.params.path + "/" : "") + "index.html"),
 );
-const wav = new Set(
-  course.lessons.flatMap((l) =>
-    [...l.words, ...l.sentences].map((r) => "audio/" + r.audio.id + ".wav"),
-  ),
-);
+const wav = new Set(recordings.map((r) => "audio/" + r.audio.id + ".wav"));
 for (const name of readdirSync(out, { recursive: true, encoding: "utf8", withFileTypes: true })) {
   if (name.isDirectory()) continue;
   const relative = name.parentPath.slice(out.length + 1);

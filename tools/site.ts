@@ -2,6 +2,8 @@ import { settingsFromEnv, type BuildSettings } from "./build-settings.ts";
 import { readFileSync } from "node:fs";
 import type { Plan, Lesson, Source } from "../schemas/model.ts";
 import type { Outline } from "../schemas/catalog.ts";
+import type { Spiral } from "../schemas/spiral.ts";
+import { reviewSets, endReview } from "./spiral.ts";
 import { prompt } from "./prompt.ts";
 import { ruleOf, type Catalog } from "../src/lib/progress.ts";
 export function citationOf(source: Source) {
@@ -13,6 +15,7 @@ export function citationOf(source: Source) {
 type Course = Pick<BuildSettings, "profile" | "edition"> & {
   outline: Outline;
   lessons: Lesson[];
+  recaps: Spiral[];
   plans: Plan[];
   finals: NonNullable<Catalog["finals"]>;
   mapped: NonNullable<Catalog["mapped"]>;
@@ -65,6 +68,9 @@ export function routes(course: Course) {
     slug: string;
     title: string;
     unit?: string;
+    recap?: string;
+    recapCount?: number;
+    lastReview?: boolean;
     level?: string;
     sense?: string;
     prompt?: { standard: string; written: string };
@@ -80,9 +86,25 @@ export function routes(course: Course) {
   ];
   for (const level of outline.levels)
     pages.push({ slug: "levels/" + level.id, title: level.id + " の目標", level: level.id });
+  const sets = reviewSets(course.recaps);
+  for (const [id, entries] of sets) {
+    if (id === endReview || plans.some((p) => p.id === id))
+      pages.push({
+        slug: "recap/" + id,
+        title: id === endReview ? "学校課程の総復習" : "前の章の語彙を使う",
+        recap: id,
+        recapCount: entries.length,
+      });
+  }
   for (const p of plans) {
     pages.push(
-      { slug: "units/" + p.id, title: p.title, unit: p.id },
+      {
+        slug: "units/" + p.id,
+        title: p.title,
+        unit: p.id,
+        recapCount: sets.get(p.id)?.length,
+        lastReview: p.id === "L04-U12" && sets.has(endReview),
+      },
       {
         slug: "exam/" + p.id,
         title: "章試験",

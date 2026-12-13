@@ -473,3 +473,22 @@ test("save and cancel an examiner sheet without awarding chapter or school credi
   await page.locator("#result-L00 button").first().click();
   await expect(page.locator("#result-L00")).toContainText("段階試験未受験");
 });
+test("recap offers silent retrieval and links back to the right sense and the current lesson", async ({
+  page,
+}) => {
+  await page.goto("/units/L00-U03/");
+  await page.getByRole("link", { name: /前の章の語彙/ }).click();
+  await expect(page).toHaveURL("/recap/L00-U03/");
+  const card = page.locator('[data-recap="L00-U02.recap.1"]');
+  await expect(card.locator("audio")).toHaveAttribute("preload", "none");
+  await expect(card.getByText("A pen for Max.", { exact: true })).toBeHidden();
+  await card.getByText("日本語の手がかり").click();
+  await expect(card.getByText("マックス用のペンが一本。").first()).toBeVisible();
+  await expect(card.getByText("A pen for Max.", { exact: true })).toBeHidden();
+  await card.getByText("英文と語義を確認する").click();
+  await expect(card.getByText("A pen for Max.", { exact: true })).toBeVisible();
+  await expect(card.locator("a").first()).toHaveAttribute("href", "/words/pen.ink/");
+  await page.getByRole("link", { name: "L00-U03 の振り返りへ" }).click();
+  await expect(page).toHaveURL("/units/L00-U03/#review");
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+});

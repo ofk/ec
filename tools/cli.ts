@@ -19,6 +19,8 @@ import {
 import { checkContexts, checkEssentials } from "./contexts.ts";
 import { inputProfile } from "./vocabulary-planning.ts";
 import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
+import { spiral, spiralReview } from "../schemas/spiral.ts";
+import { checkSpiral } from "./spiral.ts";
 import { reviewRecord } from "../schemas/review.ts";
 import { reviewTargets, accepted } from "./reviews.ts";
 import { permitted } from "./validate.ts";
@@ -90,7 +92,7 @@ for (const dir of ["data", "reference-data", "assets"]) {
     if (entry.isSymbolicLink()) throw Error("入力リンク禁止 " + path);
     if (
       !recognized.has(path) &&
-      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
+      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|spiral|spiral-reviews|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
         path,
       ) &&
       !/^assets\/[A-Za-z][A-Za-z0-9._-]*\.wav$/.test(path)
@@ -132,6 +134,20 @@ const finalIssues = course
   ? checkFinals(finals, course, plans, lessons, licenses, profile, asset)
   : [];
 issues.push(...finalIssues);
+const recaps = files("data/spiral", spiral);
+const recapReviews = files("data/spiral-reviews", spiralReview);
+const recap = checkSpiral(
+  recaps,
+  recapReviews,
+  plans,
+  lessons,
+  finals,
+  licenses,
+  profile,
+  asset,
+  !preview,
+);
+issues.push(...recap.issues);
 for (const file of existsSync("assets") ? readdirSync("assets") : []) {
   if (!inputs["assets/" + file] && !outsideAudio.has(file))
     issues.push(issue("RGT-01", file, "audio", "参照・権利記録がない音声"));
@@ -401,6 +417,8 @@ const counts = {
   levelExams: finals.length,
   levelExamReviews: examReviews.length,
   levelAudio: finals.length,
+  recapAudio: recaps.flatMap((b) => b.entries).length,
+  recapReviews: recapReviews.length,
   sentences: lessons.flatMap((l) => l.sentences).length,
   activities: lessons.flatMap((l) => l.activities).length,
   phonology: lessons.flatMap((l) => l.phonology).length,
@@ -455,6 +473,7 @@ output(reportDir + "coverage.json", {
   counts,
   expectedUnits: required,
   missing,
+  recap: recap.coverage,
   lexemes,
   deadlines: lexemes?.byUnit.filter((row) => required.includes(row.unitRef)),
   inputProfile: inputProfile(lessons, finals),
@@ -503,6 +522,7 @@ if (errors.length) {
       .map((row) => ({ id: row.id, unit: row.unitRef, objective: row.mapping!.objectiveRef })),
     plans: used,
     lessons,
+    recaps,
     sources: sources
       .filter(
         (s) =>
