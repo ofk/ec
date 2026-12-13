@@ -269,9 +269,7 @@ if (exam) {
     const weak = prev ? summarize(prev, r).weak : [];
     const weakness =
       session.mode === "practice" && weak.length
-        ? "重点練習 " +
-          weak.join("、") +
-          "。この技能の新作4問は前回のつまずきに焦点を合わせ、一問ごとに解説する。\n"
+        ? "重点練習 " + weak.join("、") + "。この技能の新作4問は前回のつまずきに焦点を合わせ。\n"
         : "";
     const written = session.mode === "written";
     find("standard-guide").hidden = written;

@@ -138,6 +138,13 @@ test("written prompt includes only reading and writing, with matching rubric and
   const output = prompt(p, catalog.version, "written")
     .replaceAll("{attempt}", writtenSession.attemptId)
     .replaceAll("{mode}", writtenSession.mode);
+  expect(output).toContain("読解・作文の全10問をまとめて提示");
+  expect(output).toContain("全10問を1メッセージで送る");
+  expect(output).not.toContain("聴解・発話をそれぞれ5問単位で実施");
+  const standard = prompt(p, catalog.version);
+  expect(standard).toContain("読解・作文の全10問をまとめて提示");
+  expect(standard).toContain("聴解・発話をそれぞれ5問単位で実施");
+  expect(standard).toContain("聴解の素材は音声のみで提示");
   for (const section of p.exam.sections) {
     const active = section.skill === "reading" || section.skill === "writing";
     expect(output.includes(section.anchor)).toBe(active);
