@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L07-U03.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U03.column.1",
+  "contentHash": "7bfe008d7b86de8e6a7787901eb7b6db8fc7a8bec89bcc72ea797ef6ec5ba8f7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucParticiple",
+      "locator": "British Council Grammar explanation、現在分詞節・過去分詞節",
+      "check": "主節の主語と同じ主体を取れる形、独自の時制を指定しないこと、現在分詞の能動と過去分詞の通常受動という区別を確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "形を戻す手順が全ての分詞節に While と進行形を当てはめるように読めた。",
+      "resolution": "過去の同時進行を表す -ing に限定し、受け身の Asked を別の例で確かめる形になった。",
+      "blocking": false
+    },
+    {
+      "problem": "第1コラムで一つの写真と二つの説明の数え方が混ざっていた。",
+      "resolution": "写真の説明二通りに一貫して言及する文に修正された。",
+      "blocking": false
+    },
+    {
+      "problem": "補助6の再訪で、何に使ったか明示のない公費の使途まで評価していた。",
+      "resolution": "管理を怠った判断が賢明かどうかを問う形に絞った修正を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "thank の役割が主語の特定だけでは決まらないことを、分詞の切り替えと by 句の除去で検査する。写真の瞬間と別録音の対応は文法で確定しないという競合の余地を示し、対象を thank に絞った。"
+}

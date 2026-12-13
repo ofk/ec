@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L07-U01.column.1",
+  "schemaVersion": 1,
+  "entityId": "L07-U01.column.1",
+  "contentHash": "67517cd1b59a10e2b7f2b72ca5c4a3a99c884991ce81ca4a0f4666865a4d2a94",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRoles",
+      "locator": "Bruening §§2.2.1–2.2.3、例19、21–24",
+      "check": "受領を示す名詞に by で受け手を加える用例を、許容性に否定的な先行判断と対比。実在の文書を調べた論文に基づき、全名詞への拡張や使用頻度の主張を控えた。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "読解で記事と根拠記録が一続きの段落だった。",
+      "resolution": "記録公表の文の後で段落を替え、見出しを評価するために再読する範囲を分けた。",
+      "blocking": false
+    },
+    {
+      "problem": "could undergo の可能性が訳で確定済みに読めた。",
+      "resolution": "計画が変更される可能性と、その際の範囲の変化を二段階で明示した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ by の位置とスタジオ名を保ち、発着の方向を名詞から判断する。発送の否定を追加した反例と許容判断の違いを押さえる。検索例は特定の名詞の可能性を支え、話者集団の頻度を示さない。"
+}

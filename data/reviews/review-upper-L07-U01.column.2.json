@@ -1,0 +1,50 @@
+{
+  "id": "review-upper-L07-U01.column.2",
+  "schemaVersion": 1,
+  "entityId": "L07-U01.column.2",
+  "contentHash": "bcbd8e344ede72ede2385743650ea0882fe4a9b75d9808b4ea599a167c7a160b",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aIntell",
+      "locator": "Ghosh・Levis、Methods の Participants と Materials、Results の LD と WI、方向別の比較",
+      "check": "発音判定と文字入力による同定を分け、両群で母音誤りなしの両方向と一つの左移動に標準との差を認めず、一つの右移動で低下した結果を確認。群ごとの交互作用の違いや単語単位の結果にまで拡張していない。"
+    },
+    {
+      "sourceRef": "aAnalysis",
+      "locator": "American Dictionary の analysis 名詞と発音",
+      "check": "分析を示す意味と初めの二音節の母音、二音節目の主強勢を確認。母音を仮に入れ替えるコラムの出発点とも一致。"
+    },
+    {
+      "sourceRef": "aAnalyze",
+      "locator": "analyze 他動詞、American Dictionary の発音と語義",
+      "check": "他動詞の対象が analysis of に対応し、動詞の語頭に主強勢がある。名詞との母音の対照は確認できるが、単語ごとの識別成績を保証しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "読解で記事と根拠記録が一続きの段落だった。",
+      "resolution": "記録公表の文の後で段落を替え、見出しを評価するために再読する範囲を分けた。",
+      "blocking": false
+    },
+    {
+      "problem": "could undergo の可能性が訳で確定済みに読めた。",
+      "resolution": "計画が変更される可能性と、その際の範囲の変化を二段階で明示した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "発音判定と単語同定の成功条件の違いを明示し、母音の違いの数を保って移動方向を替えた比較がある。群別集計の限界と、有意差がないことの意味を限定し、初めの語に戻れる。"
+}

@@ -1,0 +1,1673 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U03",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucRemain",
+    "ucParticiple",
+    "ucDangling",
+    "ucLength",
+    "ngsl"
+  ],
+  "introduction": "自然観察会の会報を校正します。冒頭の「岸に近づきながら」の後で、読者は鳥が動いたと思い、書き手は自分が動いたつもりです。誰の目で見た記録かを確かめるには、どの語の前後を読み直すとよいでしょう。",
+  "summary": "冒頭の動作に主語を補ったとき、書き手が意図した人物や物と一致しましたか。分詞の前後で動作者を入れ替えた文を作り、読者に取り違えられないように直します。音で迷ったら、伸びた語の直後にどんな主語と動詞が現れるかを聞き直してください。",
+  "words": [
+    {
+      "id": "L07-U03.focus.remain",
+      "lemma": "remain",
+      "pos": "動詞",
+      "forms": [
+        "remain",
+        "remains",
+        "remained",
+        "remaining"
+      ],
+      "ipa": "/rɪˈmeɪn/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U03-term-remain",
+        "rightsRef": "formant",
+        "sha256": "58f68629b5a447af2e6bc3458aadba215f2a4cf9268c0dcf767ad9ac5b8de394",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜のままである",
+      "register": "報告文で remain の後に状態を表す形容詞を置くと、その状態の持続を述べられます。何がそのままで、別の何が変わったかを対にして読みます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 374。語義別の順位ではありません。",
+      "pattern": "Approaching the shore, we saw that the birds remained still.　岸に近づくと、私たちには鳥がじっとしたままなのが見えました。",
+      "exampleRef": "L07-U03.worked"
+    },
+    {
+      "id": "L07-U03.scene.stability",
+      "lemma": "stability",
+      "pos": "名詞",
+      "forms": [
+        "stability"
+      ],
+      "ipa": "/stəˈbɪləti/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U03-term-stability",
+        "rightsRef": "formant",
+        "sha256": "35050b8362759c2a8057d15d021c90fb45c87c8b73f88ad746b9f60f0b7c2779",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "安定性",
+      "register": "carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "selection": "NGSL 1.2 見出し順位 2576。語義別の順位ではありません。",
+      "pattern": "Does this device regulate carbon dioxide levels for greater stability?　この機器は安定性を高めるために二酸化炭素濃度を調節しますか。",
+      "exampleRef": "L07-U03.usage.stability.example"
+    },
+    {
+      "id": "L07-U03.scene.carbon",
+      "lemma": "carbon",
+      "pos": "名詞",
+      "forms": [
+        "carbon"
+      ],
+      "ipa": "/ˈkɑrbən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U03-term-carbon",
+        "rightsRef": "formant",
+        "sha256": "e778a8f391e5894d401fd94530e4bddde8cb3753d271491b8506ea45c7dc808f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "炭素",
+      "register": "carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "selection": "NGSL 1.2 見出し順位 2583。語義別の順位ではありません。",
+      "pattern": "Does this device regulate carbon dioxide levels for greater stability?　この機器は安定性を高めるために二酸化炭素濃度を調節しますか。",
+      "exampleRef": "L07-U03.usage.stability.example"
+    },
+    {
+      "id": "L07-U03.scene.regulate",
+      "lemma": "regulate",
+      "pos": "動詞",
+      "forms": [
+        "regulate",
+        "regulates"
+      ],
+      "ipa": "/ˈrɛɡjəleɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U03-term-regulate",
+        "rightsRef": "formant",
+        "sha256": "c4717ec3f0b0085c18d5037ac3bbfbba2d31d57396be6864af53ae2ece3b2b4b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "調節する",
+      "register": "carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "selection": "NGSL 1.2 見出し順位 2584。語義別の順位ではありません。",
+      "pattern": "Does this device regulate carbon dioxide levels for greater stability?　この機器は安定性を高めるために二酸化炭素濃度を調節しますか。",
+      "exampleRef": "L07-U03.usage.stability.example"
+    },
+    {
+      "id": "L07-U03.scene.wise",
+      "lemma": "wise",
+      "pos": "形容詞",
+      "forms": [
+        "wise"
+      ],
+      "ipa": "/waɪz/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U03-term-wise",
+        "rightsRef": "formant",
+        "sha256": "2bddaf51262d1b8d2bbfff46f2bf2b528bf3633d24137fc76f8e1d0a5d1b3acf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "賢明な",
+      "register": "it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "selection": "NGSL 1.2 見出し順位 2577。語義別の順位ではありません。",
+      "pattern": "The city neglected the jail. Was that wise?　市は拘置施設の管理を怠りました。それは賢明でしたか。",
+      "exampleRef": "L07-U03.usage.wise.example"
+    },
+    {
+      "id": "L07-U03.scene.neglect",
+      "lemma": "neglect",
+      "pos": "動詞",
+      "forms": [
+        "neglect",
+        "neglected"
+      ],
+      "ipa": "/nɪˈɡlɛkt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U03-term-neglect",
+        "rightsRef": "formant",
+        "sha256": "18c760313f8678dbc22d2a2db61de8914e70b84063f965683d2f1677eb259173",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "怠る",
+      "register": "it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "selection": "NGSL 1.2 見出し順位 2578。語義別の順位ではありません。",
+      "pattern": "The city neglected the jail. Was that wise?　市は拘置施設の管理を怠りました。それは賢明でしたか。",
+      "exampleRef": "L07-U03.usage.wise.example"
+    },
+    {
+      "id": "L07-U03.scene.jail",
+      "lemma": "jail",
+      "pos": "名詞",
+      "forms": [
+        "jail"
+      ],
+      "ipa": "/dʒeɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U03-term-jail",
+        "rightsRef": "formant",
+        "sha256": "5863499880fde8f4a3cd0fb16c6f2d1b7d6561be0ec5d97ed3c72dbf3ec37457",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "拘置施設",
+      "register": "it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "selection": "NGSL 1.2 見出し順位 2580。語義別の順位ではありません。",
+      "pattern": "The city neglected the jail. Was that wise?　市は拘置施設の管理を怠りました。それは賢明でしたか。",
+      "exampleRef": "L07-U03.usage.wise.example"
+    },
+    {
+      "id": "L07-U03.scene.compose",
+      "lemma": "compose",
+      "pos": "動詞",
+      "forms": [
+        "compose",
+        "composed"
+      ],
+      "ipa": "/kəmˈpoʊz/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U03-term-compose",
+        "rightsRef": "formant",
+        "sha256": "de1752e3db5690db15741760ba4b7fd8fa3905f4b55cef0735f0189e880cc12d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "作曲する",
+      "register": "a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "selection": "NGSL 1.2 見出し順位 2579。語義別の順位ではありません。",
+      "pattern": "Could you compose a tune in a mere ten minutes?　たった十分で曲を作れますか。",
+      "exampleRef": "L07-U03.usage.compose.example"
+    },
+    {
+      "id": "L07-U03.scene.mere",
+      "lemma": "mere",
+      "pos": "形容詞",
+      "forms": [
+        "mere"
+      ],
+      "ipa": "/mɪr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U03-term-mere",
+        "rightsRef": "formant",
+        "sha256": "fa5a4d0079a9c4314899089b39c6df0995575ddb931e926f2070465260d354a8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "わずかの",
+      "register": "a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "selection": "NGSL 1.2 見出し順位 2582。語義別の順位ではありません。",
+      "pattern": "Could you compose a tune in a mere ten minutes?　たった十分で曲を作れますか。",
+      "exampleRef": "L07-U03.usage.compose.example"
+    },
+    {
+      "id": "L07-U03.scene.trigger",
+      "lemma": "trigger",
+      "pos": "動詞",
+      "forms": [
+        "trigger",
+        "triggered"
+      ],
+      "ipa": "/ˈtrɪɡɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U03-term-trigger",
+        "rightsRef": "formant",
+        "sha256": "1453efb6af50510d27e90ad88b60c0cd857203c5922c753abcce2333e83f01c3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "引き起こす",
+      "register": "trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "selection": "NGSL 1.2 見出し順位 2586。語義別の順位ではありません。",
+      "pattern": "Did the destruction of the pipe trigger the alarm?　配管の破壊で警報が作動したのですか。",
+      "exampleRef": "L07-U03.usage.trigger.example"
+    },
+    {
+      "id": "L07-U03.scene.pipe",
+      "lemma": "pipe",
+      "pos": "名詞",
+      "forms": [
+        "pipe"
+      ],
+      "ipa": "/paɪp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U03-term-pipe",
+        "rightsRef": "formant",
+        "sha256": "84bfa60d4d851a911ebe6bc7fdc6eb71f973780716e8617766443a60b3d085ef",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "配管",
+      "register": "trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "selection": "NGSL 1.2 見出し順位 2587。語義別の順位ではありません。",
+      "pattern": "Did the destruction of the pipe trigger the alarm?　配管の破壊で警報が作動したのですか。",
+      "exampleRef": "L07-U03.usage.trigger.example"
+    },
+    {
+      "id": "L07-U03.scene.destruction",
+      "lemma": "destruction",
+      "pos": "名詞",
+      "forms": [
+        "destruction"
+      ],
+      "ipa": "/dɪˈstrʌkʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U03-term-destruction",
+        "rightsRef": "formant",
+        "sha256": "a8da08a3bb0a0294388ebc6d5f0c908bd14c6f90ba3fdc4dd3ad086950da7fd4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "破壊",
+      "register": "trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "selection": "NGSL 1.2 見出し順位 2588。語義別の順位ではありません。",
+      "pattern": "Did the destruction of the pipe trigger the alarm?　配管の破壊で警報が作動したのですか。",
+      "exampleRef": "L07-U03.usage.trigger.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U03.reduced",
+      "form": "動詞の -ing 形から始まる節, 主語 ＋ 時制のある動詞 …",
+      "meaning": "主語と時制を独立に示さない形の動詞が中心になる節を非定形節と呼びます。ここでは報告文で、主節と主語を共有して、同じころに進行していた動作を冒頭に置く分詞節を扱います。過去分詞で始まる場合は主語が動作を受ける側かを確かめます。",
+      "conditions": "コンマまでの動作を取り、主節の主語を探します。過去の同時進行を表す -ing 形なら、冒頭に While ＋ その主語 ＋ was または were を補います。受け身の過去分詞なら別に考えます。例えば Asked about the cost, he … は、費用を聞かれたときの話なら When he was asked about the cost, he … と戻せます。動作が記録と合わなければ、主節の主語を選び直すか、二つの主語を両方とも示します。",
+      "contrast": "Watching the sky, the stars remained bright. では、星が空を見上げていたような書き方になります。While we were watching the sky, the stars remained bright. とすれば、見上げた人と明るいままだった星を分けられます。",
+      "exampleRef": "L07-U03.worked"
+    },
+    {
+      "id": "L07-U03.usage.stability",
+      "lexicalRefs": [
+        "L07-U03.scene.stability",
+        "L07-U03.scene.carbon",
+        "L07-U03.scene.regulate"
+      ],
+      "form": "We regulate the flow of carbon dioxide to test the stability of the system.",
+      "meaning": "装置の安定性を試すため二酸化炭素の流量を調節します。",
+      "conditions": "carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "contrast": "Does this device regulate carbon dioxide levels for greater stability?　この機器は安定性を高めるために二酸化炭素濃度を調節しますか。",
+      "exampleRef": "L07-U03.usage.stability.example"
+    },
+    {
+      "id": "L07-U03.usage.wise",
+      "lexicalRefs": [
+        "L07-U03.scene.wise",
+        "L07-U03.scene.neglect",
+        "L07-U03.scene.jail"
+      ],
+      "form": "Was it wise to delay repairs after the city neglected the jail for years?",
+      "meaning": "市が何年も拘置施設の管理を怠った後に修繕を延ばしたのは賢明でしたか。",
+      "conditions": "it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "contrast": "The city neglected the jail. Was that wise?　市は拘置施設の管理を怠りました。それは賢明でしたか。",
+      "exampleRef": "L07-U03.usage.wise.example"
+    },
+    {
+      "id": "L07-U03.usage.compose",
+      "lexicalRefs": [
+        "L07-U03.scene.compose",
+        "L07-U03.scene.mere"
+      ],
+      "form": "She composed the song in a mere hour.",
+      "meaning": "彼女はその曲をわずか一時間で作りました。",
+      "conditions": "a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "contrast": "Could you compose a tune in a mere ten minutes?　たった十分で曲を作れますか。",
+      "exampleRef": "L07-U03.usage.compose.example"
+    },
+    {
+      "id": "L07-U03.usage.trigger",
+      "lexicalRefs": [
+        "L07-U03.scene.trigger",
+        "L07-U03.scene.pipe",
+        "L07-U03.scene.destruction"
+      ],
+      "form": "A broken pipe triggered a flood that caused widespread destruction.",
+      "meaning": "配管の破損が引き金で洪水が起き、広い範囲に甚大な被害が出ました。",
+      "conditions": "trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "contrast": "Did the destruction of the pipe trigger the alarm?　配管の破壊で警報が作動したのですか。",
+      "exampleRef": "L07-U03.usage.trigger.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U03.sound.reduced",
+      "rule": "冒頭の分詞節を一つの音のまとまりにして読むと、終わりの音が少し伸びることがあります。語を切って余分な母音を足さず、節の最後の語をやや長く保ってから主語へ移ってみます。",
+      "contrast": "伸びは切れ目の候補です。同じ語を途中で言う場合と聞き比べ、長く聞こえなければ次の主語と動詞からさかのぼります。声が止まる時間が必要という決まりはありません。",
+      "exampleRef": "L07-U03.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U03.worked",
+      "en": "Approaching the shore, we saw that the birds remained still.",
+      "ja": "岸に近づくと、私たちには鳥がじっとしたままなのが見えました。",
+      "analysis": "shore を区切りの候補とすると、次が we saw です。While we were approaching the shore と補えます。birds は that に続く節で動かずにいたものを表します。",
+      "audio": {
+        "id": "L07-U03-line-0",
+        "rightsRef": "formant",
+        "sha256": "4bd67671eece4f7210a6b75e7e0b82a86645bd3db43bc578553813fa68b7cb12",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.reduced"
+      ],
+      "tokens": [
+        {
+          "surface": "Approaching",
+          "gloss": "〜に近づきながら"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "shore",
+          "gloss": "岸"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちが"
+        },
+        {
+          "surface": "saw",
+          "gloss": "見た、見て分かった"
+        },
+        {
+          "surface": "that",
+          "gloss": "続く事実を示す、またはあの"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "birds",
+          "gloss": "鳥たち"
+        },
+        {
+          "surface": "remained",
+          "senseRef": "L07-U03.focus.remain"
+        },
+        {
+          "surface": "still",
+          "gloss": "動かずに"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.listening.1",
+      "en": "Waiting for the lights to change, the runners remained silent.",
+      "ja": "信号が変わるのを待ちながら、走者たちは黙ったままでした。",
+      "analysis": "change の末尾を手掛かりにできます。その次に現れる主語が、待つ人と黙っていた人を兼ねます。",
+      "audio": {
+        "id": "L07-U03-line-1",
+        "rightsRef": "formant",
+        "sha256": "4b43fe37485b0d21160626f9fcadb1dbefdb515ef3602e471132f29f7e221549",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.reduced"
+      ],
+      "tokens": [
+        {
+          "surface": "Waiting",
+          "gloss": "待ちながら"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のことで"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "lights",
+          "gloss": "信号"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、〜に"
+        },
+        {
+          "surface": "change",
+          "gloss": "変わる"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "runners",
+          "gloss": "走者たち"
+        },
+        {
+          "surface": "remained",
+          "gloss": "〜のままだった"
+        },
+        {
+          "surface": "silent",
+          "gloss": "黙っている"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.listening.2",
+      "en": "Following the river, a young guide led us to a small farm. The older guide remained out of sight until noon.",
+      "ja": "川に沿って進み、若い案内人が私たちを小さな農場に連れていきました。年上の案内人は正午まで姿が見えないままでした。",
+      "analysis": "river の後で a young guide が led の主語になります。us は案内された側です。見えないという情報だけで別の人の経路は決まりません。",
+      "audio": {
+        "id": "L07-U03-line-2",
+        "rightsRef": "formant",
+        "sha256": "314fd905c9bc0ac6fac01fef80796105d036d88f296c5897448e50c1b44e7994",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.reduced"
+      ],
+      "tokens": [
+        {
+          "surface": "Following",
+          "gloss": "〜に沿って進んで"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "river",
+          "gloss": "川"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある、一人の"
+        },
+        {
+          "surface": "young",
+          "gloss": "若い"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "led",
+          "gloss": "案内した"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちを"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、〜に"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある、一人の"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さな"
+        },
+        {
+          "surface": "farm",
+          "gloss": "農場"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "older",
+          "gloss": "年上の"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "remained",
+          "gloss": "〜のままだった"
+        },
+        {
+          "surface": "out",
+          "gloss": "sight とともに視界の外に"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "sight",
+          "gloss": "視界"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜まで"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.listening.3",
+      "en": "Asked about the delay, the director remained calm. She thanked the driver for reporting the problem but gave no reason for the delay.",
+      "ja": "遅れについて尋ねられても、責任者は落ち着いたままでした。問題を報告した運転手に礼を言いましたが、遅れの理由は述べませんでした。",
+      "analysis": "Asked は過去分詞です。When the director was asked とすれば、主節の主語が質問を受ける側になることを確かめられます。",
+      "audio": {
+        "id": "L07-U03-line-3",
+        "rightsRef": "formant",
+        "sha256": "769b1ad34478a27a1b5e407dbe9ca8b7179669ccf8dff84e84c09c313ca436a5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.reduced"
+      ],
+      "tokens": [
+        {
+          "surface": "Asked",
+          "gloss": "尋ねられて"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "director",
+          "gloss": "責任者"
+        },
+        {
+          "surface": "remained",
+          "gloss": "〜のままだった"
+        },
+        {
+          "surface": "calm",
+          "gloss": "冷静な"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "thanked",
+          "gloss": "礼を言った"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のことで"
+        },
+        {
+          "surface": "reporting",
+          "gloss": "報告したこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "problem",
+          "gloss": "問題"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "gave",
+          "gloss": "与えた、述べた"
+        },
+        {
+          "surface": "no",
+          "gloss": "全く〜ない"
+        },
+        {
+          "surface": "reason",
+          "gloss": "理由"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を、または〜のことで"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅れ"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.listening.4",
+      "en": "Our notes say that the guests carried the boxes. // Really? Carrying the boxes upstairs, the staff remained close together. The guests were already in the room.",
+      "ja": "一人目は「私たちの記録では客が箱を運びました」。二人目は「本当ですか。箱を上に運ぶ間、職員は互いに近くにいたままでした。客はもう部屋にいました」。",
+      "analysis": "二人目の upstairs の後で主節の主語を確認します。別の区間で客が運んだ可能性もあるので、両者が同じ場面を指すかを尋ねます。",
+      "audio": {
+        "id": "L07-U03-line-4",
+        "rightsRef": "formant",
+        "sha256": "4e2f48df8e56f6f477e6d17827f86fbd6c00e6a9822ab11211d49d246b8e9130",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.reduced"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "notes",
+          "gloss": "記録"
+        },
+        {
+          "surface": "say",
+          "gloss": "〜と述べている"
+        },
+        {
+          "surface": "that",
+          "gloss": "続く事実を示す、またはあの"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "guests",
+          "gloss": "客たち"
+        },
+        {
+          "surface": "carried",
+          "gloss": "運んだ"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "boxes",
+          "gloss": "箱"
+        },
+        {
+          "surface": "Really",
+          "gloss": "本当ですか"
+        },
+        {
+          "surface": "Carrying",
+          "gloss": "運びながら"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "boxes",
+          "gloss": "箱"
+        },
+        {
+          "surface": "upstairs",
+          "gloss": "上の階に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "staff",
+          "gloss": "職員たち"
+        },
+        {
+          "surface": "remained",
+          "gloss": "〜のままだった"
+        },
+        {
+          "surface": "close",
+          "gloss": "近くに"
+        },
+        {
+          "surface": "together",
+          "gloss": "一緒に、互いに"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "guests",
+          "gloss": "客たち"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった、〜にいた"
+        },
+        {
+          "surface": "already",
+          "gloss": "既に"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.usage.stability.example",
+      "en": "We regulate the flow of carbon dioxide to test the stability of the system.",
+      "ja": "装置の安定性を試すため二酸化炭素の流量を調節します。",
+      "analysis": "carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "audio": {
+        "id": "L07-U03-line-5",
+        "rightsRef": "formant",
+        "sha256": "ce15e403ca4cf0e2789c3e8babd774ce70a3271e9c61dfc0e8f0a9d14b381109",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.usage.stability"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "regulate",
+          "senseRef": "L07-U03.scene.regulate"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "flow",
+          "gloss": "流量"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "carbon",
+          "senseRef": "L07-U03.scene.carbon"
+        },
+        {
+          "surface": "dioxide",
+          "gloss": "二酸化物"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "test",
+          "gloss": "試す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "stability",
+          "senseRef": "L07-U03.scene.stability"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "system",
+          "gloss": "装置"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.usage.wise.example",
+      "en": "Was it wise to delay repairs after the city neglected the jail for years?",
+      "ja": "市が何年も拘置施設の管理を怠った後に修繕を延ばしたのは賢明でしたか。",
+      "analysis": "it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "audio": {
+        "id": "L07-U03-line-6",
+        "rightsRef": "formant",
+        "sha256": "51c0bd2f899f3c09ac51973aeefc80c9dcb6815808df67d5de3e44e33bbbbcc4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.usage.wise"
+      ],
+      "tokens": [
+        {
+          "surface": "Was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "it",
+          "gloss": "後の行為を指す仮の主語"
+        },
+        {
+          "surface": "wise",
+          "senseRef": "L07-U03.scene.wise"
+        },
+        {
+          "surface": "to",
+          "gloss": "評価する行為を導く"
+        },
+        {
+          "surface": "delay",
+          "gloss": "先延ばしにする"
+        },
+        {
+          "surface": "repairs",
+          "gloss": "修繕"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "city",
+          "gloss": "市"
+        },
+        {
+          "surface": "neglected",
+          "senseRef": "L07-U03.scene.neglect"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "jail",
+          "senseRef": "L07-U03.scene.jail"
+        },
+        {
+          "surface": "for",
+          "gloss": "期間を示す"
+        },
+        {
+          "surface": "years",
+          "gloss": "何年も"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.usage.compose.example",
+      "en": "She composed the song in a mere hour.",
+      "ja": "彼女はその曲をわずか一時間で作りました。",
+      "analysis": "a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "audio": {
+        "id": "L07-U03-line-7",
+        "rightsRef": "formant",
+        "sha256": "b7983569f05dee16e278923cb1f52d85dd499bbb7f977215293b217225995d2c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.usage.compose"
+      ],
+      "tokens": [
+        {
+          "surface": "She",
+          "gloss": "彼女。"
+        },
+        {
+          "surface": "composed",
+          "senseRef": "L07-U03.scene.compose"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "song",
+          "gloss": "曲"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の時間で"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "mere",
+          "senseRef": "L07-U03.scene.mere"
+        },
+        {
+          "surface": "hour",
+          "gloss": "一時間"
+        }
+      ]
+    },
+    {
+      "id": "L07-U03.usage.trigger.example",
+      "en": "A broken pipe triggered a flood that caused widespread destruction.",
+      "ja": "配管の破損が引き金で洪水が起き、広い範囲に甚大な被害が出ました。",
+      "analysis": "trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "audio": {
+        "id": "L07-U03-line-8",
+        "rightsRef": "formant",
+        "sha256": "60e00b852aafa9542c01d21a0aa3cb28e90662d7bfd6d9c2f65a500d1334b4d9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U03.usage.trigger"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "broken",
+          "gloss": "破損した"
+        },
+        {
+          "surface": "pipe",
+          "senseRef": "L07-U03.scene.pipe"
+        },
+        {
+          "surface": "triggered",
+          "senseRef": "L07-U03.scene.trigger"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "flood",
+          "gloss": "洪水"
+        },
+        {
+          "surface": "that",
+          "gloss": "洪水を説明する"
+        },
+        {
+          "surface": "caused",
+          "gloss": "もたらした"
+        },
+        {
+          "surface": "widespread",
+          "gloss": "広範囲の"
+        },
+        {
+          "surface": "destruction",
+          "senseRef": "L07-U03.scene.destruction"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U03-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Leaving the office, Kim called Pat. 事務所を出たのは誰ですか。もう一人の居場所も分かりますか。",
+      "answer": "キムです。パットの居場所は不明です。",
+      "reason": "主節の主語 Kim を Leaving の前に補って読みます。電話の相手は動作の主体ではありません。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「分詞構文・非定形節の拡張」の手掛かりを探します。",
+      "answer": "動詞の -ing 形から始まる節, 主語 ＋ 時制のある動詞 …",
+      "reason": "報告文で remain の後に状態を表す形容詞を置くと、その状態の持続を述べられます。何がそのままで、別の何が変わったかを対にして読みます。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading",
+        "L07-U03-goal-listening",
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.scene.stability",
+        "L07-U03.scene.carbon",
+        "L07-U03.scene.regulate",
+        "L07-U03.scene.wise",
+        "L07-U03.scene.neglect",
+        "L07-U03.scene.jail",
+        "L07-U03.scene.compose",
+        "L07-U03.scene.mere",
+        "L07-U03.scene.trigger",
+        "L07-U03.scene.pipe",
+        "L07-U03.scene.destruction",
+        "L07-U03.reduced",
+        "L07-U03.usage.stability",
+        "L07-U03.usage.wise",
+        "L07-U03.usage.compose",
+        "L07-U03.usage.trigger",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。岸に近づくと、私たちには鳥がじっとしたままなのが見えました。",
+      "answer": "Approaching the shore, we saw that the birds remained still.",
+      "reason": "shore を区切りの候補とすると、次が we saw です。While we were approaching the shore と補えます。birds は that に続く節で動かずにいたものを表します。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading",
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-completion",
+      "stage": "completion",
+      "prompt": "「舞台で待っている間も、歌手たちは落ち着いたままだった」。Waiting on stage, ___ remained calm. を the singers と the audience のどちらで完成させますか。",
+      "answer": "the singers",
+      "reason": "客席の人たちが主語だと、舞台で待つ役もその人たちに移ります。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading",
+        "L07-U03-goal-writing"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "冒頭から区切りの候補までを復唱し、待っていた人を主語にした節に直します。",
+      "answer": "Waiting for the lights to change. While the runners were waiting for the lights to change.",
+      "reason": "change の末尾を手掛かりにできます。その次に現れる主語が、待つ人と黙っていた人を兼ねます。　音声を確認　Waiting for the lights to change, the runners remained silent.　信号が変わるのを待ちながら、走者たちは黙ったままでした。",
+      "objectiveRefs": [
+        "L07-U03-goal-listening",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ],
+      "sentenceRef": "L07-U03.listening.1"
+    },
+    {
+      "id": "L07-U03.usage.stability.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。装置の安定性を試すため二酸化炭素の流量を調節します。",
+      "answer": "We regulate the flow of carbon dioxide to test the stability of the system.",
+      "reason": "carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.stability",
+        "L07-U03.scene.stability",
+        "L07-U03.scene.carbon",
+        "L07-U03.scene.regulate"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.wise.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。市が何年も拘置施設の管理を怠った後に修繕を延ばしたのは賢明でしたか。",
+      "answer": "Was it wise to delay repairs after the city neglected the jail for years?",
+      "reason": "it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.wise",
+        "L07-U03.scene.wise",
+        "L07-U03.scene.neglect",
+        "L07-U03.scene.jail"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.compose.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼女はその曲をわずか一時間で作りました。",
+      "answer": "She composed the song in a mere hour.",
+      "reason": "a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.compose",
+        "L07-U03.scene.compose",
+        "L07-U03.scene.mere"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.trigger.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。配管の破損が引き金で洪水が起き、広い範囲に甚大な被害が出ました。",
+      "answer": "A broken pipe triggered a flood that caused widespread destruction.",
+      "reason": "trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.trigger",
+        "L07-U03.scene.trigger",
+        "L07-U03.scene.pipe",
+        "L07-U03.scene.destruction"
+      ]
+    },
+    {
+      "id": "L07-U03-processing",
+      "stage": "processing",
+      "prompt": "A team of volunteers took turns watching the entrance to a cave. The camera outside was fixed to a tree. It recorded a fox entering the cave at dusk. It could not show what happened inside.\n\nThe first draft read, “Looking into the cave, the camera caught a family of foxes.” An editor asked for the full field notes. The notes said, “Walking past the entrance at sunrise, two volunteers heard several calls. One of them saw a second fox looking into the cave.” 何匹いたかを確定する前に、誰が何を見聞きした記録なのかを整理してください。初稿の冒頭と、観察メモ末尾の looking がそれぞれ何を指すように読めるかも説明します。",
+      "answer": "初稿はカメラが中をのぞいたように読めます。映像にあるのは夕暮れに入る一匹だけです。朝は通りかかった二人が複数の鳴き声を聞き、一人が別のキツネの姿を見ました。メモ末尾はキツネが中をのぞく姿を見たと読めます。家族関係や総数は決まりません。",
+      "reason": "初稿では直後の主節の主語が the camera です。末尾では saw の後に、見た対象とその動きを続けています。鳴き声の数も匹数の保証にはなりません。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-audio-task-1",
+      "stage": "listening",
+      "prompt": "川沿いを進んだことを文の形で直接述べているのは誰についてですか。年上の人も同行したと記してよいですか。",
+      "answer": "若い案内人です。年上の案内人は正午まで見えず、同行したかは決まりません。",
+      "reason": "river の後で a young guide が led の主語になります。us は案内された側です。見えないという情報だけで別の人の経路は決まりません。　音声を確認　Following the river, a young guide led us to a small farm. The older guide remained out of sight until noon.　川に沿って進み、若い案内人が私たちを小さな農場に連れていきました。年上の案内人は正午まで姿が見えないままでした。",
+      "objectiveRefs": [
+        "L07-U03-goal-listening"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ],
+      "sentenceRef": "L07-U03.listening.2"
+    },
+    {
+      "id": "L07-U03-writing",
+      "stage": "writing",
+      "prompt": "見学客に彫刻を説明する間も、学芸員は出入り口の近くにいました。学芸員を主語にした分詞節のある英文を書きます。次に、説明役は助手で学芸員は動かなかった場合に合わせて改稿してください。",
+      "answer": "Describing the statue to the visitors, the curator remained near the entrance. While the assistant was describing the statue to the visitors, the curator remained near the entrance.",
+      "reason": "彫刻を説明する人を入れ替えるときは、while の節にその人を明示します。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-speaking",
+      "stage": "speaking",
+      "prompt": "司会者から原稿を渡された記者と、記者に原稿を渡した司会者の双方を、Given と Giving を使って一度ずつ文の主語にします。どちらも冷静でした。「渡したのは記者ですか」と聞かれたら、主語を明示して答えます。",
+      "answer": "Given the script by the host, the reporter remained calm. Giving the reporter the script, the host remained calm. The host gave it to the reporter.",
+      "reason": "主節が同じ状態を述べても、主語が渡す側か受け取る側かによって冒頭の動詞の形が変わります。",
+      "objectiveRefs": [
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。岸に近づくと、私たちには鳥がじっとしたままなのが見えました。",
+      "answer": "Approaching the shore, we saw that the birds remained still.",
+      "reason": "冒頭の分詞節を一つの音のまとまりにして読むと、終わりの音が少し伸びることがあります。語を切って余分な母音を足さず、節の最後の語をやや長く保ってから主語へ移ってみます。",
+      "objectiveRefs": [
+        "L07-U03-goal-listening",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ],
+      "sentenceRef": "L07-U03.worked"
+    },
+    {
+      "id": "L07-U03-audio-task-2",
+      "stage": "revisit",
+      "prompt": "質問を受けた人と報告した人を挙げます。質問した人の名前を記録できますか。",
+      "answer": "責任者が質問を受け、運転手が報告しました。質問した人は不明です。",
+      "reason": "Asked は過去分詞です。When the director was asked とすれば、主節の主語が質問を受ける側になることを確かめられます。　音声を確認　Asked about the delay, the director remained calm. She thanked the driver for reporting the problem but gave no reason for the delay.　遅れについて尋ねられても、責任者は落ち着いたままでした。問題を報告した運転手に礼を言いましたが、遅れの理由は述べませんでした。",
+      "objectiveRefs": [
+        "L07-U03-goal-listening",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ],
+      "sentenceRef": "L07-U03.listening.3"
+    },
+    {
+      "id": "L07-U03.usage.stability.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。この機器は安定性を高めるために二酸化炭素濃度を調節しますか。",
+      "answer": "Does this device regulate carbon dioxide levels for greater stability?",
+      "reason": "最初の用例と比べましょう。We regulate the flow of carbon dioxide to test the stability of the system.　carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing"
+      ],
+      "targets": [
+        "L07-U03.usage.stability",
+        "L07-U03.scene.stability",
+        "L07-U03.scene.carbon",
+        "L07-U03.scene.regulate"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.wise.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。市は拘置施設の管理を怠りました。それは賢明でしたか。",
+      "answer": "The city neglected the jail. Was that wise?",
+      "reason": "最初の用例と比べましょう。Was it wise to delay repairs after the city neglected the jail for years?　it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing"
+      ],
+      "targets": [
+        "L07-U03.usage.wise",
+        "L07-U03.scene.wise",
+        "L07-U03.scene.neglect",
+        "L07-U03.scene.jail"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.compose.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。たった十分で曲を作れますか。",
+      "answer": "Could you compose a tune in a mere ten minutes?",
+      "reason": "最初の用例と比べましょう。She composed the song in a mere hour.　a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing"
+      ],
+      "targets": [
+        "L07-U03.usage.compose",
+        "L07-U03.scene.compose",
+        "L07-U03.scene.mere"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.trigger.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。配管の破壊で警報が作動したのですか。",
+      "answer": "Did the destruction of the pipe trigger the alarm?",
+      "reason": "最初の用例と比べましょう。A broken pipe triggered a flood that caused widespread destruction.　trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "objectiveRefs": [
+        "L07-U03-goal-writing"
+      ],
+      "targets": [
+        "L07-U03.usage.trigger",
+        "L07-U03.scene.trigger",
+        "L07-U03.scene.pipe",
+        "L07-U03.scene.destruction"
+      ]
+    },
+    {
+      "id": "L07-U03-audio-task-3",
+      "stage": "transfer",
+      "prompt": "二人が伝えた運搬役の違いを英語で記録し、二人目の言葉を主語のある節に広げて、どの場面が記録にあるかを一人目に口頭で確認します。",
+      "answer": "The notes name the guests. The second speaker says the staff carried the boxes upstairs. While the staff were carrying the boxes upstairs, they stayed close together. Do your notes cover that part of the trip?",
+      "reason": "二人目の upstairs の後で主節の主語を確認します。別の区間で客が運んだ可能性もあるので、両者が同じ場面を指すかを尋ねます。　音声を確認　Our notes say that the guests carried the boxes. // Really? Carrying the boxes upstairs, the staff remained close together. The guests were already in the room.　一人目は「私たちの記録では客が箱を運びました」。二人目は「本当ですか。箱を上に運ぶ間、職員は互いに近くにいたままでした。客はもう部屋にいました」。",
+      "objectiveRefs": [
+        "L07-U03-goal-listening",
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ],
+      "sentenceRef": "L07-U03.listening.4"
+    },
+    {
+      "id": "L07-U03-transfer",
+      "stage": "transfer",
+      "prompt": "研究会の要旨です。Working alone at night, the sound of the engine remained clear. 実験記録には The recorder was running all night. Mina listened to the recording alone the next morning. She could hear the engine clearly from start to finish. とあります。二つの時点を混同しない要旨を英語で作り、冒頭の句をそのまま残せるか編集者に説明します。",
+      "answer": "The recorder ran all night. Listening to the recording alone the next morning, Mina found that the sound of the engine remained clear. The original opening makes the sound itself seem to be working alone at night.",
+      "reason": "記録上、夜に動作を続けた機器と、朝に聞いた人は別です。主節に人の名前を移しただけでは夜に作業したという誤解が残ります。",
+      "objectiveRefs": [
+        "L07-U03-goal-reading",
+        "L07-U03-goal-writing",
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.focus.remain",
+        "L07-U03.reduced",
+        "L07-U03.sound.reduced"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.stability.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。二酸化炭素濃度を調節する機器の安定性をどう確かめるか説明してください。",
+      "answer": "Explain how you would check the stability of a device that regulates carbon dioxide levels.",
+      "reason": "最初の用例と比べましょう。We regulate the flow of carbon dioxide to test the stability of the system.　carbon dioxide で二酸化炭素。調節する対象は flow、試す対象は stability です。to test から目的を読み取ります。",
+      "objectiveRefs": [
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.stability",
+        "L07-U03.scene.stability",
+        "L07-U03.scene.carbon",
+        "L07-U03.scene.regulate"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.wise.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。旧拘置施設が博物館になった今、修繕を怠ってよいのでしょうか。",
+      "answer": "Is it wise to neglect repairs to the old jail now that it houses a museum?",
+      "reason": "最初の用例と比べましょう。Was it wise to delay repairs after the city neglected the jail for years?　it は後ろの to 以下を受けます。wise は行為への評価で、neglect は必要な世話や作業をしないことです。",
+      "objectiveRefs": [
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.wise",
+        "L07-U03.scene.wise",
+        "L07-U03.scene.neglect",
+        "L07-U03.scene.jail"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.compose.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。彼には劇伴を作るのに一週間しかありませんでした。最初に書いたのはどの部分でしたか。",
+      "answer": "He had a mere week to compose the score. Which part did he write first?",
+      "reason": "最初の用例と比べましょう。She composed the song in a mere hour.　a mere hour は一時間を短いと評価しています。in は完成にかかった時間を表します。",
+      "objectiveRefs": [
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.compose",
+        "L07-U03.scene.compose",
+        "L07-U03.scene.mere"
+      ]
+    },
+    {
+      "id": "L07-U03.usage.trigger.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。洪水の前に配管が壊れました。それだけで被害を引き起こしたと言えますか。",
+      "answer": "The pipe failed before the flood. Is that enough to say it triggered the destruction?",
+      "reason": "最初の用例と比べましょう。A broken pipe triggered a flood that caused widespread destruction.　trigger は前後関係に因果の判断を加えます。that の後ろで被害をもたらしたものは直前の flood です。",
+      "objectiveRefs": [
+        "L07-U03-goal-speaking"
+      ],
+      "targets": [
+        "L07-U03.usage.trigger",
+        "L07-U03.scene.trigger",
+        "L07-U03.scene.pipe",
+        "L07-U03.scene.destruction"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U03.column.1",
+      "title": "同じ主語で、お礼の向きが変わる",
+      "category": "統語論と意味役割",
+      "depth": "phenomenon",
+      "summaryQuestion": "主節の主語を同じ人に固定しても、冒頭の節で行為の向きが反対になるのはなぜか。",
+      "requiredUnitRefs": [
+        "L07-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U03-goal-reading",
+        "L07-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "主節の主語を同じ人に固定しても、冒頭の節で行為の向きが反対になるのはなぜか。",
+          "answerRefs": [
+            "L07-U03.column.1.p2",
+            "L07-U03.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U03.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U03.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U03.column.1.p1",
+          "type": "connection",
+          "body": "賞の授与式の写真に、二通りの説明を付けました。Thanking the coach, Lee remained seated.（監督に礼を言いながら、リーは座ったままだった）。次に Thanked by the coach, Lee remained seated.（監督から礼を言われても、リーは座ったままだった）。お礼を言う声だけを別に録音したとします。係から「録音にはリーの声が入っています」と聞いたら、説明を一つ選べますか。"
+        },
+        {
+          "id": "L07-U03.column.1.p2",
+          "type": "mechanism",
+          "body": "動作を表す語に、役割ごとの空欄を二つ描きます。一つはお礼を言う人、もう一つはお礼を言われる人です。最初の英文は Lee was thanking the coach と広げられます。the coach は動詞が直接取る相手です。二番目は Lee was thanked by the coach と広げられます。by the coach にお礼を言った人が現れ、残る役割にリーが入ります。主語になることと、動作を引き起こす側になることは別々に決まります。"
+        },
+        {
+          "id": "L07-U03.column.1.p3",
+          "type": "evidence",
+          "body": "British Council の分詞節の説明には、主節と主語を共有させる形と、現在分詞が能動、過去分詞が通常受動の意味をもつという対照が示されています。ここでは同じ thank を使って二通りを作り、主語を探すだけの方法と、役割まで戻して考える方法を比べています。「主語はリーです」という答えだけなら両方の説明で正解ですが、「リーが礼を言いました」では二つ目の説明と合いません。"
+        },
+        {
+          "id": "L07-U03.column.1.p4",
+          "type": "alternative",
+          "body": "違いは by の一語が作ると考えてみましょう。二番目から by the coach を取り除き、Thanked for the advice, Lee remained seated.（助言へのお礼を言われても、リーは座ったままだった）とします。お礼を述べた人は分からなくなりました。それでもリーが述べた側には変わりません。by を探すだけでは、誰かがリーに礼を言ったことを読み落とします。"
+        },
+        {
+          "id": "L07-U03.column.1.p5",
+          "type": "limitations",
+          "body": "声の主だけで写真の説明を選ぶには、どの瞬間の音かも必要です。監督の礼にリーがお礼を返したなら、両方の声が残るからです。一回のお礼だけを切り出し、それが写真に写る瞬間の発言だと確認できれば、リーの声には最初の説明が合います。この検査は二人が関わる thank のような動詞に絞っています。語尾だけを見て、あらゆる過去分詞の背後に行為者を探す方法ではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U03.column.1.c1",
+          "statement": "主節と主語を共有する分詞節を作れ、現在分詞は能動、過去分詞は通常受動に相当する意味を表す。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucParticiple",
+              "locator": "Grammar explanation、Present participle clauses と Past participle clauses",
+              "relation": "thank の主語を固定したまま言う側と言われる側を入れ替え、行為者の句を消した場合も検査した。"
+            }
+          ],
+          "limitations": "写真と音声の対応は自作の場面であり、時刻や発話の同一性を文法からは保証できない。",
+          "blockRef": "L07-U03.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucParticiple"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U03.column.2",
+      "title": "節の終わりで、長くなるのは母音だけか",
+      "category": "音響音声学",
+      "depth": "phenomenon",
+      "summaryQuestion": "まとまりの末尾で長く聞こえた一語の、どの部分を測れば二つの説明を区別できるか。",
+      "requiredUnitRefs": [
+        "L07-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U03-goal-reading",
+        "L07-U03-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "まとまりの末尾で長く聞こえた一語の、どの部分を測れば二つの説明を区別できるか。",
+          "answerRefs": [
+            "L07-U03.column.2.p2",
+            "L07-U03.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U03.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U03.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U03.column.2.p1",
+          "type": "connection",
+          "body": "Closing the gate, we turned back.（門を閉め、私たちは引き返しました）と Closing the gate behind us, we turned back.（後ろで門を閉め、私たちは引き返しました）を読み比べます。最初は gate の直後、次は us の直後で区切ります。gate が最初の文で長く聞こえたとして、語の中のどこに時間が足されたのでしょう。母音を引き伸ばしたのなら、最後の子音にかかる時間は同じはずです。"
+        },
+        {
+          "id": "L07-U03.column.2.p2",
+          "type": "mechanism",
+          "body": "あえて語を変えて考えます。fin（魚などのひれ）の末尾なら、母音の次に鼻に息が抜ける n の音が続きます。母音だけを長くしてみた後に、今度は n の音だけを少し保ってください。どちらも語全体は長くできます。母音を核と呼び、その後の子音部分を末尾子音と呼んで、別々に時間を比べれば、二つの伸ばし方を区別できます。語全体を一つの時計で測るだけでは分かりません。"
+        },
+        {
+          "id": "L07-U03.column.2.p3",
+          "type": "evidence",
+          "body": "Turk の英語の研究では、同じ語の並びを異なる組に分けて読む課題が用いられました。米語を母語とする二人について、二音節の語がまとまりの端に来るときと途中に来るときの音の長さが比べられました。論文の図五の説明と結論では、最後の音節内で伸びが一様ではなく、核よりも末尾子音の方で相対的な伸びが大きかったと報告されています。"
+        },
+        {
+          "id": "L07-U03.column.2.p4",
+          "type": "alternative",
+          "body": "相対的に大きいとは、増えた時間そのものが長いということでしょうか。自作の数で試すと、百ミリ秒の部分が百二十になれば二割増し、五十ミリ秒の部分が六十五になれば三割増しです。後者で増えた時間は十五ミリ秒と短くても、割合は大きくなります。話す速さ全体が一律に変わっただけなら、同じ割合で伸びるはずです。どの音がより大きな割合で変わったかには、語全体の速さ以上の情報があります。"
+        },
+        {
+          "id": "L07-U03.column.2.p5",
+          "type": "limitations",
+          "body": "この研究で扱った二音節語の結果は、母音だけを伸ばすという説明には収まりません。最初の gate や fin は仕組みを考えるための一音節語で、論文の測定対象とは異なります。話者数も限られ、論文では最後の音節より前への伸びについて、強調の位置の影響を切り分ける課題も残しています。聞き取りでは、母音が長く聞こえないことを理由に節の切れ目を除外しないでください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U03.column.2.c1",
+          "statement": "二人の米語話者の英語二音節語の比較で、末尾の音節内では母音の核より末尾子音の方が境界での相対的な伸びが大きかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucLength",
+              "locator": "ICPhS 1999、§2.1.2–4、§2.2.3 の図5の説明と §3",
+              "relation": "語全体が長くなる仕組みを二通りに分け、増加時間と増加率を例示用の数字で区別した。"
+            }
+          ],
+          "limitations": "研究は教材の分詞節や一音節語を直接測ったものではない。末尾以外に広がる場合の強調の影響も未解決。",
+          "blockRef": "L07-U03.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucLength"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

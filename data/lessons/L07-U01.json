@@ -1,0 +1,1921 @@
+{
+  "schemaVersion": 1,
+  "id": "L07-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aAnalysis",
+    "aAnalyze",
+    "aAction",
+    "aRoles",
+    "aIntell",
+    "ngsl"
+  ],
+  "introduction": "報告会の記事に「分析を発表した」とあります。発表者を、分析の手順についての取材先に選んでもよいでしょうか。英語の名詞のかたまりには、手を動かした人と扱った資料の両方が入ることも、片方しか出ないこともあります。記事を読み、誰に何を確かめるかを決めましょう。",
+  "summary": "動詞を使う短い文に戻し、誰が何をしたのかを説明できましたか。役割が空欄なら、不明とする根拠も確かめます。明日はニュースの見出しから動作を表す名詞を一つ取り出し、本文を読むと埋まる欄と読み終えても残る欄を調べてみましょう。",
+  "words": [
+    {
+      "id": "L07-U01.focus.analysis",
+      "lemma": "analysis",
+      "pos": "名詞",
+      "forms": [
+        "analysis",
+        "analyses"
+      ],
+      "ipa": "/əˈnæləsɪs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U01-term-analysis",
+        "rightsRef": "formant",
+        "sha256": "cf8274a3d83c60aa31dfb13ea4012835789e6a33d60948c10f573d3828cac369",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "分析、詳しく調べること",
+      "register": "報告や研究の話で analysis of に続けて何を調べたかを示します。まとまりのある一件として数えるなら an analysis、複数は analyses です。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 756。語義別の順位ではありません。",
+      "pattern": "The crew analyzed the water samples. The mayor presented the crew's analysis of the samples at a public meeting.　作業班が水の試料を分析しました。市長は公開の会合で作業班による試料の分析を発表しました。",
+      "exampleRef": "L07-U01.worked"
+    },
+    {
+      "id": "L07-U01.scene.cow",
+      "lemma": "cow",
+      "pos": "名詞",
+      "forms": [
+        "cow",
+        "cows"
+      ],
+      "ipa": "/kaʊ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U01-term-cow",
+        "rightsRef": "formant",
+        "sha256": "86bd136eed6d58e3716b5c418deb1cbd691cd85d8dcbae0433e308ad4793c6ca",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "牛",
+      "register": "cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "selection": "NGSL 1.2 見出し順位 2551。語義別の順位ではありません。",
+      "pattern": "Who folded the cow feed bags beside the bin?　容器の横の牛の飼料袋を畳んだのは誰ですか。",
+      "exampleRef": "L07-U01.usage.cow.example"
+    },
+    {
+      "id": "L07-U01.scene.bin",
+      "lemma": "bin",
+      "pos": "名詞",
+      "forms": [
+        "bin"
+      ],
+      "ipa": "/bɪn/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U01-term-bin",
+        "rightsRef": "formant",
+        "sha256": "52d94b9d0d2d9c562c6d1e0e4047cc9c1b1e8229a461f0cde886aa03bb3fbd79",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "容器",
+      "register": "cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "selection": "NGSL 1.2 見出し順位 2556。語義別の順位ではありません。",
+      "pattern": "Who folded the cow feed bags beside the bin?　容器の横の牛の飼料袋を畳んだのは誰ですか。",
+      "exampleRef": "L07-U01.usage.cow.example"
+    },
+    {
+      "id": "L07-U01.scene.fold",
+      "lemma": "fold",
+      "pos": "動詞",
+      "forms": [
+        "fold",
+        "folded"
+      ],
+      "ipa": "/foʊld/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U01-term-fold",
+        "rightsRef": "formant",
+        "sha256": "5b6114d1b9cd1d5106e284a2c85b74839a285ef5ebb8194cbf664982d730896e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "折り畳む",
+      "register": "cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "selection": "NGSL 1.2 見出し順位 2555。語義別の順位ではありません。",
+      "pattern": "Who folded the cow feed bags beside the bin?　容器の横の牛の飼料袋を畳んだのは誰ですか。",
+      "exampleRef": "L07-U01.usage.cow.example"
+    },
+    {
+      "id": "L07-U01.scene.strengthen",
+      "lemma": "strengthen",
+      "pos": "動詞",
+      "forms": [
+        "strengthen",
+        "strengthened"
+      ],
+      "ipa": "/ˈstrɛŋθən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U01-term-strengthen",
+        "rightsRef": "formant",
+        "sha256": "542c9142da0e03b9692011e3303140794b436eb05ffc3e733709aa95c1d402d4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "強化する",
+      "register": "whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "selection": "NGSL 1.2 見出し順位 2552。語義別の順位ではありません。",
+      "pattern": "Can we strengthen the frame whilst meeting the weight constraint?　重量の制約を守りながら骨組みを補強できますか。",
+      "exampleRef": "L07-U01.usage.strengthen.example"
+    },
+    {
+      "id": "L07-U01.scene.whilst",
+      "lemma": "whilst",
+      "pos": "接続詞",
+      "forms": [
+        "whilst"
+      ],
+      "ipa": "/waɪlst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U01-term-whilst",
+        "rightsRef": "formant",
+        "sha256": "5cdf736a6ee9341c25e0533085e8ff6b8a8c3fe7567a6233f99786c38564f28f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜する一方で",
+      "register": "whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "selection": "NGSL 1.2 見出し順位 2553。語義別の順位ではありません。",
+      "pattern": "Can we strengthen the frame whilst meeting the weight constraint?　重量の制約を守りながら骨組みを補強できますか。",
+      "exampleRef": "L07-U01.usage.strengthen.example"
+    },
+    {
+      "id": "L07-U01.scene.constraint",
+      "lemma": "constraint",
+      "pos": "名詞",
+      "forms": [
+        "constraint",
+        "constraints"
+      ],
+      "ipa": "/kənˈstreɪnt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U01-term-constraint",
+        "rightsRef": "formant",
+        "sha256": "9f4fa8c9219750d26b650961b8651f2490e3348300c2b6f00f0896d921ff8c44",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "制約",
+      "register": "whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "selection": "NGSL 1.2 見出し順位 2554。語義別の順位ではありません。",
+      "pattern": "Can we strengthen the frame whilst meeting the weight constraint?　重量の制約を守りながら骨組みを補強できますか。",
+      "exampleRef": "L07-U01.usage.strengthen.example"
+    },
+    {
+      "id": "L07-U01.scene.undergo",
+      "lemma": "undergo",
+      "pos": "動詞",
+      "forms": [
+        "undergo",
+        "underwent"
+      ],
+      "ipa": "/ˌʌndɚˈɡoʊ/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L07-U01-term-undergo",
+        "rightsRef": "formant",
+        "sha256": "14ade88aaa6f16ca84ca863c067696ab0808a67f8e48f5815d2f7cd3b2676a47",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "受ける",
+      "register": "undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "selection": "NGSL 1.2 見出し順位 2557。語義別の順位ではありません。",
+      "pattern": "Will the project undergo a review that could potentially expand its scope?　事業は対象範囲の拡大にもつながるような見直しを受けますか。",
+      "exampleRef": "L07-U01.usage.undergo.example"
+    },
+    {
+      "id": "L07-U01.scene.potentially",
+      "lemma": "potentially",
+      "pos": "副詞",
+      "forms": [
+        "potentially"
+      ],
+      "ipa": "/pəˈtɛnʃəli/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U01-term-potentially",
+        "rightsRef": "formant",
+        "sha256": "3fc09566de853d77e3ad8be2471c89add42157a09755d2a8ba35e58ce49d5faa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "場合によっては",
+      "register": "undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "selection": "NGSL 1.2 見出し順位 2558。語義別の順位ではありません。",
+      "pattern": "Will the project undergo a review that could potentially expand its scope?　事業は対象範囲の拡大にもつながるような見直しを受けますか。",
+      "exampleRef": "L07-U01.usage.undergo.example"
+    },
+    {
+      "id": "L07-U01.scene.scope",
+      "lemma": "scope",
+      "pos": "名詞",
+      "forms": [
+        "scope"
+      ],
+      "ipa": "/skoʊp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U01-term-scope",
+        "rightsRef": "formant",
+        "sha256": "ea72f78716dd481ef179fe47ff4e0ebbc12c828aaa9e474d39d7ba313404e221",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "範囲",
+      "register": "undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "selection": "NGSL 1.2 見出し順位 2559。語義別の順位ではありません。",
+      "pattern": "Will the project undergo a review that could potentially expand its scope?　事業は対象範囲の拡大にもつながるような見直しを受けますか。",
+      "exampleRef": "L07-U01.usage.undergo.example"
+    },
+    {
+      "id": "L07-U01.scene.pretend",
+      "lemma": "pretend",
+      "pos": "動詞",
+      "forms": [
+        "pretend",
+        "pretended"
+      ],
+      "ipa": "/prɪˈtɛnd/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U01-term-pretend",
+        "rightsRef": "formant",
+        "sha256": "ac6cd4eb13b581f07ffbef2e440b4168b5ad2259dab9674b09c3aa44a9196822",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ふりをする",
+      "register": "pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "selection": "NGSL 1.2 見出し順位 2560。語義別の順位ではありません。",
+      "pattern": "Why pretend to take pride in a job you dislike?　嫌いな仕事に誇りを持っているふりをなぜするのですか。",
+      "exampleRef": "L07-U01.usage.pretend.example"
+    },
+    {
+      "id": "L07-U01.scene.pride",
+      "lemma": "pride",
+      "pos": "名詞",
+      "forms": [
+        "pride"
+      ],
+      "ipa": "/praɪd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L07-U01-term-pride",
+        "rightsRef": "formant",
+        "sha256": "6fbdacf618d88e19796140897a232362658af9a39ad9426e485ccf692a64bb2a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "誇り",
+      "register": "pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "selection": "NGSL 1.2 見出し順位 2563。語義別の順位ではありません。",
+      "pattern": "Why pretend to take pride in a job you dislike?　嫌いな仕事に誇りを持っているふりをなぜするのですか。",
+      "exampleRef": "L07-U01.usage.pretend.example"
+    },
+    {
+      "id": "L07-U01.scene.diversity",
+      "lemma": "diversity",
+      "pos": "名詞",
+      "forms": [
+        "diversity"
+      ],
+      "ipa": "/dəˈvɝsəti/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L07-U01-term-diversity",
+        "rightsRef": "formant",
+        "sha256": "ec28edbd43891676d9da3a08e66a417f9fc3091c45b4f401a0a14fbc9f830cc4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "多様性",
+      "register": "allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2561。語義別の順位ではありません。",
+      "pattern": "Did the students allege a lack of diversity in the reading list?　学生たちは読書リストに多様性が欠けていると訴えましたか。",
+      "exampleRef": "L07-U01.usage.diversity.example"
+    },
+    {
+      "id": "L07-U01.scene.allege",
+      "lemma": "allege",
+      "pos": "動詞",
+      "forms": [
+        "allege",
+        "alleged"
+      ],
+      "ipa": "/əˈlɛdʒ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L07-U01-term-allege",
+        "rightsRef": "formant",
+        "sha256": "24d58659d1106cba5d0dee5eee3704bfd9de703619cb2f5af5f0cbf9ae0c74ca",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "申し立てる",
+      "register": "allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2562。語義別の順位ではありません。",
+      "pattern": "Did the students allege a lack of diversity in the reading list?　学生たちは読書リストに多様性が欠けていると訴えましたか。",
+      "exampleRef": "L07-U01.usage.diversity.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L07-U01.nominal",
+      "form": "A's analysis of B ／ the analysis of B by A を A analyzed B. に展開する",
+      "meaning": "名詞化は、動詞などで述べる内容を名詞の形で扱うことです。分析した人を A、調べた資料を B として読めるとき、この名詞のまとまり全体を一つの主語や目的語にできます。",
+      "conditions": "名詞を一つ選び、「誰が」「何を」の欄を作ります。of や by の後ろと名詞の前を調べ、動詞の文に戻します。元の文の動詞にも同じ欄を作り、担当者が一致するかを確認します。時制は前後の出来事から補います。",
+      "contrast": "The report describes the analysis of the samples.（報告書は試料の分析を説明する）からは、誰が分析したかは分かりません。名詞の前の所有形も、資料の持ち主を表すことがあります。",
+      "exampleRef": "L07-U01.worked"
+    },
+    {
+      "id": "L07-U01.usage.cow",
+      "lexicalRefs": [
+        "L07-U01.scene.cow",
+        "L07-U01.scene.bin",
+        "L07-U01.scene.fold"
+      ],
+      "form": "Fold the empty bag and put it in the bin for cow feed bags.",
+      "meaning": "空の袋を折り畳み、牛の飼料袋用の容器に入れてください。",
+      "conditions": "cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "contrast": "Who folded the cow feed bags beside the bin?　容器の横の牛の飼料袋を畳んだのは誰ですか。",
+      "exampleRef": "L07-U01.usage.cow.example"
+    },
+    {
+      "id": "L07-U01.usage.strengthen",
+      "lexicalRefs": [
+        "L07-U01.scene.strengthen",
+        "L07-U01.scene.whilst",
+        "L07-U01.scene.constraint"
+      ],
+      "form": "We strengthened the roof whilst working within tight budget constraints.",
+      "meaning": "厳しい予算の制約の中で作業しながら屋根を補強しました。",
+      "conditions": "whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "contrast": "Can we strengthen the frame whilst meeting the weight constraint?　重量の制約を守りながら骨組みを補強できますか。",
+      "exampleRef": "L07-U01.usage.strengthen.example"
+    },
+    {
+      "id": "L07-U01.usage.undergo",
+      "lexicalRefs": [
+        "L07-U01.scene.undergo",
+        "L07-U01.scene.potentially",
+        "L07-U01.scene.scope"
+      ],
+      "form": "The plan could undergo changes, potentially reducing its scope.",
+      "meaning": "計画は変更されるかもしれず、その場合は対象範囲も狭まる可能性があります。",
+      "conditions": "undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "contrast": "Will the project undergo a review that could potentially expand its scope?　事業は対象範囲の拡大にもつながるような見直しを受けますか。",
+      "exampleRef": "L07-U01.usage.undergo.example"
+    },
+    {
+      "id": "L07-U01.usage.pretend",
+      "lexicalRefs": [
+        "L07-U01.scene.pretend",
+        "L07-U01.scene.pride"
+      ],
+      "form": "He pretended to feel no pride in his work.",
+      "meaning": "彼は仕事に誇りを感じていないふりをしました。",
+      "conditions": "pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "contrast": "Why pretend to take pride in a job you dislike?　嫌いな仕事に誇りを持っているふりをなぜするのですか。",
+      "exampleRef": "L07-U01.usage.pretend.example"
+    },
+    {
+      "id": "L07-U01.usage.diversity",
+      "lexicalRefs": [
+        "L07-U01.scene.diversity",
+        "L07-U01.scene.allege"
+      ],
+      "form": "Two authors alleged that the report ignored language diversity.",
+      "meaning": "著者二人は報告書が言語の多様性を無視していると申し立てました。",
+      "conditions": "allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "contrast": "Did the students allege a lack of diversity in the reading list?　学生たちは読書リストに多様性が欠けていると訴えましたか。",
+      "exampleRef": "L07-U01.usage.diversity.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L07-U01.sound.nominal",
+      "rule": "米語で動詞 analyze は三音節の初め、名詞 analysis は四音節の二つ目に主強勢があります。はじめの二つの母音は、動詞が /æ/、/ə/ の順、名詞は /ə/、/æ/ の順です。",
+      "contrast": "語頭を強く聞いたら動詞か、二つ目を強く聞いたら名詞か、直後の音と文中の位置でも確かめます。終わりが /aɪz/ か /əsɪs/ かを比べ、一語ずつ読んでから文に戻します。",
+      "exampleRef": "L07-U01.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L07-U01.worked",
+      "en": "The crew analyzed the water samples. The mayor presented the crew's analysis of the samples at a public meeting.",
+      "ja": "作業班が水の試料を分析しました。市長は公開の会合で作業班による試料の分析を発表しました。",
+      "analysis": "一文目の主語と目的語は、二文目では analysis の前の crew's と of の後ろの the samples です。presented の主語は市長です。analyzed の最初の音節と analysis の二つ目を目立たせて読みます。",
+      "audio": {
+        "id": "L07-U01-line-0",
+        "rightsRef": "formant",
+        "sha256": "0c7f4959afee249e2b1c721d7f628fcd5caa18a8c422d009ede35193e6300508",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.nominal"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "crew",
+          "gloss": "作業班"
+        },
+        {
+          "surface": "analyzed",
+          "gloss": "分析した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "water",
+          "gloss": "水の"
+        },
+        {
+          "surface": "samples",
+          "gloss": "試料"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mayor",
+          "gloss": "市長"
+        },
+        {
+          "surface": "presented",
+          "gloss": "発表した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "crew's",
+          "gloss": "作業班による"
+        },
+        {
+          "surface": "analysis",
+          "senseRef": "L07-U01.focus.analysis"
+        },
+        {
+          "surface": "of",
+          "gloss": "分析や測定の対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "samples",
+          "gloss": "試料"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある"
+        },
+        {
+          "surface": "public",
+          "gloss": "公開の"
+        },
+        {
+          "surface": "meeting",
+          "gloss": "会合"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.listening.1",
+      "en": "We analyzed the soil in April. Our analysis of the soil appeared in a magazine in June.",
+      "ja": "私たちは四月に土を分析しました。その分析が六月に雑誌に載りました。",
+      "analysis": "土の話は同じです。強勢の移る二語を目印に、appeared が述べる別の出来事を拾います。",
+      "audio": {
+        "id": "L07-U01-line-1",
+        "rightsRef": "formant",
+        "sha256": "48410a71ac7cd20ffc933352b2d9365a63e630ba5f67742f4a7443f96a496bb7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.nominal"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "analyzed",
+          "gloss": "分析した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "soil",
+          "gloss": "土"
+        },
+        {
+          "surface": "in",
+          "gloss": "時期や掲載先を示す"
+        },
+        {
+          "surface": "April",
+          "gloss": "四月"
+        },
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "analysis",
+          "gloss": "分析、詳しく調べること"
+        },
+        {
+          "surface": "of",
+          "gloss": "分析や測定の対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "soil",
+          "gloss": "土"
+        },
+        {
+          "surface": "appeared",
+          "gloss": "掲載された"
+        },
+        {
+          "surface": "in",
+          "gloss": "時期や掲載先を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある"
+        },
+        {
+          "surface": "magazine",
+          "gloss": "雑誌"
+        },
+        {
+          "surface": "in",
+          "gloss": "時期や掲載先を示す"
+        },
+        {
+          "surface": "June",
+          "gloss": "六月"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.listening.2",
+      "en": "The captain reported the engineer's measurement of the wind speed. The captain had checked the clock but had taken no measurements.",
+      "ja": "船長は技師による風速の測定を報告しました。船長は時計を確かめていましたが、測定は一度もしていませんでした。",
+      "analysis": "測定を表す名詞の前の人が、後半で測定していないと明示された人とは別です。",
+      "audio": {
+        "id": "L07-U01-line-2",
+        "rightsRef": "formant",
+        "sha256": "30f68817013f889218b39bd43e4198f3cd82921815c3ffbe813ae2088dddd598",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.nominal"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "captain",
+          "gloss": "船長"
+        },
+        {
+          "surface": "reported",
+          "gloss": "報告した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "engineer's",
+          "gloss": "技師による"
+        },
+        {
+          "surface": "measurement",
+          "gloss": "測定"
+        },
+        {
+          "surface": "of",
+          "gloss": "分析や測定の対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wind",
+          "gloss": "風の"
+        },
+        {
+          "surface": "speed",
+          "gloss": "速さ"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "captain",
+          "gloss": "船長"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去のある時点より前の出来事を示す、または役割を持っていた"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確かめた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "clock",
+          "gloss": "時計"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去のある時点より前の出来事を示す、または役割を持っていた"
+        },
+        {
+          "surface": "taken",
+          "gloss": "measurements と合わせて測定した"
+        },
+        {
+          "surface": "no",
+          "gloss": "全くない"
+        },
+        {
+          "surface": "measurements",
+          "gloss": "測定"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.listening.3",
+      "en": "The library paid for an analysis of borrowing patterns. A student presented the findings, but the program did not name the analyst.",
+      "ja": "図書館が貸し出し傾向の分析費を負担しました。学生が結果を発表しましたが、プログラムに分析者の名前は出ていませんでした。",
+      "analysis": "払うことと発表することはどちらも分析を実施した証拠になりません。名前がないという情報が最後にあります。",
+      "audio": {
+        "id": "L07-U01-line-3",
+        "rightsRef": "formant",
+        "sha256": "86a3da29c0084257b3415e18fa166c12298dbfcc23651ee2467be37a2d6eb5ba",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.nominal"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "library",
+          "gloss": "図書館"
+        },
+        {
+          "surface": "paid",
+          "gloss": "費用を払った"
+        },
+        {
+          "surface": "for",
+          "gloss": "費用を負担する対象を示す"
+        },
+        {
+          "surface": "an",
+          "gloss": "一件の"
+        },
+        {
+          "surface": "analysis",
+          "gloss": "分析、詳しく調べること"
+        },
+        {
+          "surface": "of",
+          "gloss": "分析や測定の対象を示す"
+        },
+        {
+          "surface": "borrowing",
+          "gloss": "借り出しの"
+        },
+        {
+          "surface": "patterns",
+          "gloss": "傾向"
+        },
+        {
+          "surface": "A",
+          "gloss": "ある"
+        },
+        {
+          "surface": "student",
+          "gloss": "学生"
+        },
+        {
+          "surface": "presented",
+          "gloss": "発表した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "findings",
+          "gloss": "調べて分かったこと"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "program",
+          "gloss": "発表会のプログラム"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の否定を作る"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定を示す"
+        },
+        {
+          "surface": "name",
+          "gloss": "名前を挙げる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "analyst",
+          "gloss": "分析した人"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.listening.4",
+      "en": "Our coach announced a change in training after the players' analysis of the race video. A photographer had supplied the video but had no part in the analysis.",
+      "ja": "選手たちがレースの映像を分析した後、コーチが練習の変更を発表しました。映像は写真家が提供しましたが、分析には参加していませんでした。",
+      "analysis": "参加を否定したのは写真家についてです。選手が分析したとは分かりますが、ほかに誰も加わらなかったとは言っていません。",
+      "audio": {
+        "id": "L07-U01-line-4",
+        "rightsRef": "formant",
+        "sha256": "8bfd402b11a1daa953db9965dc6b2fde9c3a9f6ee33b01064e81314e4747595b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.nominal"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "coach",
+          "gloss": "コーチ"
+        },
+        {
+          "surface": "announced",
+          "gloss": "発表した"
+        },
+        {
+          "surface": "a",
+          "gloss": "ある"
+        },
+        {
+          "surface": "change",
+          "gloss": "変更"
+        },
+        {
+          "surface": "in",
+          "gloss": "変更の対象、または関わる対象を示す"
+        },
+        {
+          "surface": "training",
+          "gloss": "練習"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "players'",
+          "gloss": "選手たちによる"
+        },
+        {
+          "surface": "analysis",
+          "gloss": "分析、詳しく調べること"
+        },
+        {
+          "surface": "of",
+          "gloss": "分析や測定の対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "race",
+          "gloss": "レースの"
+        },
+        {
+          "surface": "video",
+          "gloss": "映像"
+        },
+        {
+          "surface": "A",
+          "gloss": "ある"
+        },
+        {
+          "surface": "photographer",
+          "gloss": "写真家"
+        },
+        {
+          "surface": "had",
+          "gloss": "先の出来事を表す、または関わりがある"
+        },
+        {
+          "surface": "supplied",
+          "gloss": "提供した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "video",
+          "gloss": "映像"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "had",
+          "gloss": "先の出来事を表す、または関わりがある"
+        },
+        {
+          "surface": "no",
+          "gloss": "関与の否定"
+        },
+        {
+          "surface": "part",
+          "gloss": "had no part in で〜に関わらなかった"
+        },
+        {
+          "surface": "in",
+          "gloss": "変更の対象、または関わる対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "analysis",
+          "gloss": "分析、詳しく調べること"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.usage.cow.example",
+      "en": "Fold the empty bag and put it in the bin for cow feed bags.",
+      "ja": "空の袋を折り畳み、牛の飼料袋用の容器に入れてください。",
+      "analysis": "cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "audio": {
+        "id": "L07-U01-line-5",
+        "rightsRef": "formant",
+        "sha256": "a3face620b89e0d8ad0ad14820f72ff4c05bc32807c3edc5b93b36dfc685520a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.usage.cow"
+      ],
+      "tokens": [
+        {
+          "surface": "Fold",
+          "senseRef": "L07-U01.scene.fold"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "empty",
+          "gloss": "空の"
+        },
+        {
+          "surface": "bag",
+          "gloss": "袋"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "put",
+          "gloss": "入れる"
+        },
+        {
+          "surface": "it",
+          "gloss": "その袋を"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bin",
+          "senseRef": "L07-U01.scene.bin"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜用の"
+        },
+        {
+          "surface": "cow",
+          "senseRef": "L07-U01.scene.cow"
+        },
+        {
+          "surface": "feed",
+          "gloss": "飼料"
+        },
+        {
+          "surface": "bags",
+          "gloss": "袋"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.usage.strengthen.example",
+      "en": "We strengthened the roof whilst working within tight budget constraints.",
+      "ja": "厳しい予算の制約の中で作業しながら屋根を補強しました。",
+      "analysis": "whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "audio": {
+        "id": "L07-U01-line-6",
+        "rightsRef": "formant",
+        "sha256": "6de28c98d40fdd3036e37715009cd1e21a9827dbb3ef582a4fb8fc4b351e1d37",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.usage.strengthen"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "strengthened",
+          "senseRef": "L07-U01.scene.strengthen"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "roof",
+          "gloss": "屋根"
+        },
+        {
+          "surface": "whilst",
+          "senseRef": "L07-U01.scene.whilst"
+        },
+        {
+          "surface": "working",
+          "gloss": "作業しながら"
+        },
+        {
+          "surface": "within",
+          "gloss": "〜の範囲内で"
+        },
+        {
+          "surface": "tight",
+          "gloss": "厳しい"
+        },
+        {
+          "surface": "budget",
+          "gloss": "予算の"
+        },
+        {
+          "surface": "constraints",
+          "senseRef": "L07-U01.scene.constraint"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.usage.undergo.example",
+      "en": "The plan could undergo changes, potentially reducing its scope.",
+      "ja": "計画は変更されるかもしれず、その場合は対象範囲も狭まる可能性があります。",
+      "analysis": "undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "audio": {
+        "id": "L07-U01-line-7",
+        "rightsRef": "formant",
+        "sha256": "5514854287be9d0e84b692ab0ef064af451864bd404f7809b6695a95a0d470c5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.usage.undergo"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜する可能性がある"
+        },
+        {
+          "surface": "undergo",
+          "senseRef": "L07-U01.scene.undergo"
+        },
+        {
+          "surface": "changes",
+          "gloss": "変更"
+        },
+        {
+          "surface": "potentially",
+          "senseRef": "L07-U01.scene.potentially"
+        },
+        {
+          "surface": "reducing",
+          "gloss": "狭めて"
+        },
+        {
+          "surface": "its",
+          "gloss": "その"
+        },
+        {
+          "surface": "scope",
+          "senseRef": "L07-U01.scene.scope"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.usage.pretend.example",
+      "en": "He pretended to feel no pride in his work.",
+      "ja": "彼は仕事に誇りを感じていないふりをしました。",
+      "analysis": "pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "audio": {
+        "id": "L07-U01-line-8",
+        "rightsRef": "formant",
+        "sha256": "c1aeb4a65731444a56f410e95759f0adccb7771cb45a2a9117fde24179cece4d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.usage.pretend"
+      ],
+      "tokens": [
+        {
+          "surface": "He",
+          "gloss": "彼。"
+        },
+        {
+          "surface": "pretended",
+          "senseRef": "L07-U01.scene.pretend"
+        },
+        {
+          "surface": "to",
+          "gloss": "ふりをする内容を導く"
+        },
+        {
+          "surface": "feel",
+          "gloss": "感じる"
+        },
+        {
+          "surface": "no",
+          "gloss": "全く〜ない"
+        },
+        {
+          "surface": "pride",
+          "senseRef": "L07-U01.scene.pride"
+        },
+        {
+          "surface": "in",
+          "gloss": "誇りの対象を示す"
+        },
+        {
+          "surface": "his",
+          "gloss": "彼の"
+        },
+        {
+          "surface": "work",
+          "gloss": "仕事"
+        }
+      ]
+    },
+    {
+      "id": "L07-U01.usage.diversity.example",
+      "en": "Two authors alleged that the report ignored language diversity.",
+      "ja": "著者二人は報告書が言語の多様性を無視していると申し立てました。",
+      "analysis": "allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "audio": {
+        "id": "L07-U01-line-9",
+        "rightsRef": "formant",
+        "sha256": "011c9bc7616269e7e8f7dc860451233ac6bd0601e791547eeed6de45448dc460",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L07-U01.usage.diversity"
+      ],
+      "tokens": [
+        {
+          "surface": "Two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "authors",
+          "gloss": "著者たち"
+        },
+        {
+          "surface": "alleged",
+          "senseRef": "L07-U01.scene.allege"
+        },
+        {
+          "surface": "that",
+          "gloss": "主張の内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "report",
+          "gloss": "報告書"
+        },
+        {
+          "surface": "ignored",
+          "gloss": "無視した"
+        },
+        {
+          "surface": "language",
+          "gloss": "言語の"
+        },
+        {
+          "surface": "diversity",
+          "senseRef": "L07-U01.scene.diversity"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L07-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Our host described the visitors' inspection of the stage. 舞台を点検したのは案内役ですか。",
+      "answer": "点検したのは来訪者です。案内役はその様子を説明しました。",
+      "reason": "inspection を動詞にすると The visitors inspected the stage. です。described の主語とは異なります。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「複雑な名詞句・名詞化」の手掛かりを探します。",
+      "answer": "A's analysis of B ／ the analysis of B by A を A analyzed B. に展開する",
+      "reason": "報告や研究の話で analysis of に続けて何を調べたかを示します。まとまりのある一件として数えるなら an analysis、複数は analyses です。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading",
+        "L07-U01-goal-listening",
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.scene.cow",
+        "L07-U01.scene.bin",
+        "L07-U01.scene.fold",
+        "L07-U01.scene.strengthen",
+        "L07-U01.scene.whilst",
+        "L07-U01.scene.constraint",
+        "L07-U01.scene.undergo",
+        "L07-U01.scene.potentially",
+        "L07-U01.scene.scope",
+        "L07-U01.scene.pretend",
+        "L07-U01.scene.pride",
+        "L07-U01.scene.diversity",
+        "L07-U01.scene.allege",
+        "L07-U01.nominal",
+        "L07-U01.usage.cow",
+        "L07-U01.usage.strengthen",
+        "L07-U01.usage.undergo",
+        "L07-U01.usage.pretend",
+        "L07-U01.usage.diversity",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。作業班が水の試料を分析しました。市長は公開の会合で作業班による試料の分析を発表しました。",
+      "answer": "The crew analyzed the water samples. The mayor presented the crew's analysis of the samples at a public meeting.",
+      "reason": "一文目の主語と目的語は、二文目では analysis の前の crew's と of の後ろの the samples です。presented の主語は市長です。analyzed の最初の音節と analysis の二つ目を目立たせて読みます。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading",
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-completion",
+      "stage": "completion",
+      "prompt": "A nurse measured the room temperature. これを the measurement of the room temperature ___ a nurse にまとめます。of と by のどちらを補いますか。",
+      "answer": "by",
+      "reason": "測った人を示します。of 以下に測定の対象が既にあります。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading",
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "分析の時期と掲載の時期を答え、動詞と名詞を聞いた順に復唱します。",
+      "answer": "分析は四月、掲載は六月です。analyzed、analysis の順です。",
+      "reason": "土の話は同じです。強勢の移る二語を目印に、appeared が述べる別の出来事を拾います。　音声を確認　We analyzed the soil in April. Our analysis of the soil appeared in a magazine in June.　私たちは四月に土を分析しました。その分析が六月に雑誌に載りました。",
+      "objectiveRefs": [
+        "L07-U01-goal-listening",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ],
+      "sentenceRef": "L07-U01.listening.1"
+    },
+    {
+      "id": "L07-U01.usage.cow.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。空の袋を折り畳み、牛の飼料袋用の容器に入れてください。",
+      "answer": "Fold the empty bag and put it in the bin for cow feed bags.",
+      "reason": "cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.cow",
+        "L07-U01.scene.cow",
+        "L07-U01.scene.bin",
+        "L07-U01.scene.fold"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.strengthen.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。厳しい予算の制約の中で作業しながら屋根を補強しました。",
+      "answer": "We strengthened the roof whilst working within tight budget constraints.",
+      "reason": "whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.strengthen",
+        "L07-U01.scene.strengthen",
+        "L07-U01.scene.whilst",
+        "L07-U01.scene.constraint"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.undergo.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。計画は変更されるかもしれず、その場合は対象範囲も狭まる可能性があります。",
+      "answer": "The plan could undergo changes, potentially reducing its scope.",
+      "reason": "undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.undergo",
+        "L07-U01.scene.undergo",
+        "L07-U01.scene.potentially",
+        "L07-U01.scene.scope"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.pretend.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼は仕事に誇りを感じていないふりをしました。",
+      "answer": "He pretended to feel no pride in his work.",
+      "reason": "pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.pretend",
+        "L07-U01.scene.pretend",
+        "L07-U01.scene.pride"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.diversity.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。著者二人は報告書が言語の多様性を無視していると申し立てました。",
+      "answer": "Two authors alleged that the report ignored language diversity.",
+      "reason": "allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.diversity",
+        "L07-U01.scene.diversity",
+        "L07-U01.scene.allege"
+      ]
+    },
+    {
+      "id": "L07-U01-processing",
+      "stage": "processing",
+      "prompt": "A local paper credited a museum director with discovering a link between ticket prices and the length of visits. The museum later released the records behind the story.\n\nTwo volunteers had timed each visit, and an economist had compared those times with ticket prices. The director's presentation of the economist's analysis drew a large audience. Nothing in the records says who first noticed the link. 新聞の記述をどこまで裏付けられますか。時間の測定・比較・発表を英語の短い文に戻し、見出しから外すべき情報を説明してください。",
+      "answer": "Two volunteers timed the visits. An economist compared the times with ticket prices. The director presented the analysis. 館長が関連の第一発見者だったという部分は記録から確認できません。",
+      "reason": "presentation と analysis は入れ子です。それぞれの直前の所有形から発表者と分析者を取り出せます。誰が最初に気づいたかは、分析した人が判明しても確定しません。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-audio-task-1",
+      "stage": "listening",
+      "prompt": "風速を測った人、時計を確かめた人、報告した人を区別してください。",
+      "answer": "測定は技師、時計の確認と報告は船長です。",
+      "reason": "測定を表す名詞の前の人が、後半で測定していないと明示された人とは別です。　音声を確認　The captain reported the engineer's measurement of the wind speed. The captain had checked the clock but had taken no measurements.　船長は技師による風速の測定を報告しました。船長は時計を確かめていましたが、測定は一度もしていませんでした。",
+      "objectiveRefs": [
+        "L07-U01-goal-listening"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ],
+      "sentenceRef": "L07-U01.listening.2"
+    },
+    {
+      "id": "L07-U01-writing",
+      "stage": "writing",
+      "prompt": "音響班が客席の音量を測り、劇場支配人がその測定結果を発表しました。測定を名詞にした報告と、測定したのは誰かへの答えを合わせて二文で書きます。",
+      "answer": "The manager presented the results of the sound team's measurement of the volume in the seating area. The sound team measured it.",
+      "reason": "測定を表す名詞の前に担当者を指定します。二文目でその人を主語に戻すと、支配人との区別を確認できます。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-speaking",
+      "stage": "speaking",
+      "prompt": "風景写真の色の変化を画家が分析し、書店員が分析を紹介しました。紹介した人を主語にして述べ、「店員が分析したのですね」と聞かれたら、動詞を使って訂正します。",
+      "answer": "The bookseller introduced the artist's analysis of the color changes in the photos. No, the artist analyzed the changes.",
+      "reason": "紹介する動詞と、分析を名詞にまとめた所の主語の違いを示します。最後に動詞を言うときは強勢を語頭に移します。",
+      "objectiveRefs": [
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。作業班が水の試料を分析しました。市長は公開の会合で作業班による試料の分析を発表しました。",
+      "answer": "The crew analyzed the water samples. The mayor presented the crew's analysis of the samples at a public meeting.",
+      "reason": "米語で動詞 analyze は三音節の初め、名詞 analysis は四音節の二つ目に主強勢があります。はじめの二つの母音は、動詞が /æ/、/ə/ の順、名詞は /ə/、/æ/ の順です。",
+      "objectiveRefs": [
+        "L07-U01-goal-listening",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ],
+      "sentenceRef": "L07-U01.worked"
+    },
+    {
+      "id": "L07-U01-audio-task-2",
+      "stage": "revisit",
+      "prompt": "費用を払った側と発表者のどちらが分析をしましたか。分かることと断定できないことを分けます。",
+      "answer": "支払いは図書館、発表は学生です。誰が分析したかは不明です。",
+      "reason": "払うことと発表することはどちらも分析を実施した証拠になりません。名前がないという情報が最後にあります。　音声を確認　The library paid for an analysis of borrowing patterns. A student presented the findings, but the program did not name the analyst.　図書館が貸し出し傾向の分析費を負担しました。学生が結果を発表しましたが、プログラムに分析者の名前は出ていませんでした。",
+      "objectiveRefs": [
+        "L07-U01-goal-listening",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ],
+      "sentenceRef": "L07-U01.listening.3"
+    },
+    {
+      "id": "L07-U01.usage.cow.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。容器の横の牛の飼料袋を畳んだのは誰ですか。",
+      "answer": "Who folded the cow feed bags beside the bin?",
+      "reason": "最初の用例と比べましょう。Fold the empty bag and put it in the bin for cow feed bags.　cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.usage.cow",
+        "L07-U01.scene.cow",
+        "L07-U01.scene.bin",
+        "L07-U01.scene.fold"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.strengthen.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。重量の制約を守りながら骨組みを補強できますか。",
+      "answer": "Can we strengthen the frame whilst meeting the weight constraint?",
+      "reason": "最初の用例と比べましょう。We strengthened the roof whilst working within tight budget constraints.　whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.usage.strengthen",
+        "L07-U01.scene.strengthen",
+        "L07-U01.scene.whilst",
+        "L07-U01.scene.constraint"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.undergo.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。事業は対象範囲の拡大にもつながるような見直しを受けますか。",
+      "answer": "Will the project undergo a review that could potentially expand its scope?",
+      "reason": "最初の用例と比べましょう。The plan could undergo changes, potentially reducing its scope.　undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.usage.undergo",
+        "L07-U01.scene.undergo",
+        "L07-U01.scene.potentially",
+        "L07-U01.scene.scope"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.pretend.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。嫌いな仕事に誇りを持っているふりをなぜするのですか。",
+      "answer": "Why pretend to take pride in a job you dislike?",
+      "reason": "最初の用例と比べましょう。He pretended to feel no pride in his work.　pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.usage.pretend",
+        "L07-U01.scene.pretend",
+        "L07-U01.scene.pride"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.diversity.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。学生たちは読書リストに多様性が欠けていると訴えましたか。",
+      "answer": "Did the students allege a lack of diversity in the reading list?",
+      "reason": "最初の用例と比べましょう。Two authors alleged that the report ignored language diversity.　allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "objectiveRefs": [
+        "L07-U01-goal-writing"
+      ],
+      "targets": [
+        "L07-U01.usage.diversity",
+        "L07-U01.scene.diversity",
+        "L07-U01.scene.allege"
+      ]
+    },
+    {
+      "id": "L07-U01-audio-task-3",
+      "stage": "transfer",
+      "prompt": "英語で、映像を提供した人と分析した人を書き分けます。発表した人も分析したのか聞かれたら、分かる範囲を口頭で答えます。",
+      "answer": "A photographer supplied the video. The players analyzed it. The coach announced the change. We don't know whether the coach helped with the analysis.",
+      "reason": "参加を否定したのは写真家についてです。選手が分析したとは分かりますが、ほかに誰も加わらなかったとは言っていません。　音声を確認　Our coach announced a change in training after the players' analysis of the race video. A photographer had supplied the video but had no part in the analysis.　選手たちがレースの映像を分析した後、コーチが練習の変更を発表しました。映像は写真家が提供しましたが、分析には参加していませんでした。",
+      "objectiveRefs": [
+        "L07-U01-goal-listening",
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ],
+      "sentenceRef": "L07-U01.listening.4"
+    },
+    {
+      "id": "L07-U01-transfer",
+      "stage": "transfer",
+      "prompt": "工房からの知らせです。The supplier tested the paint. An assistant measured the drying time. The owner published both results without naming the people involved. 写真の説明を直すため、測定を名詞にして実施者を含む一文を書きます。口頭で公表者も説明し、「塗料を試したのも測定者ですか」と問われたら答えます。",
+      "answer": "The assistant's measurement of the drying time was one part of the work. The owner published both results. No, the supplier tested the paint.",
+      "reason": "塗料そのものの試験と乾くまでの時間の測定を分けます。公表時に名前が出なかった事実も、元の知らせにある担当の情報を消すものではありません。",
+      "objectiveRefs": [
+        "L07-U01-goal-reading",
+        "L07-U01-goal-writing",
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.focus.analysis",
+        "L07-U01.nominal",
+        "L07-U01.sound.nominal"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.cow.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。牛の飼料を入れる容器が空です。大袋を畳みますか、それともまた詰めますか。",
+      "answer": "The cow feed bin is empty. Should we fold the sack or fill it again?",
+      "reason": "最初の用例と比べましょう。Fold the empty bag and put it in the bin for cow feed bags.　cow feed bags は牛の飼料を入れる袋です。最後の名詞を決めて、何に使うものかを前から補います。",
+      "objectiveRefs": [
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.cow",
+        "L07-U01.scene.cow",
+        "L07-U01.scene.bin",
+        "L07-U01.scene.fold"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.strengthen.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。新たな時間の制約を受けながらどうチームを強化しましたか。",
+      "answer": "How did you strengthen the team whilst facing new time constraints?",
+      "reason": "最初の用例と比べましょう。We strengthened the roof whilst working within tight budget constraints.　whilst は特に英国で使う形で、ここでは while と同じ同時進行を表します。作業の主語は文頭の we です。",
+      "objectiveRefs": [
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.strengthen",
+        "L07-U01.scene.strengthen",
+        "L07-U01.scene.whilst",
+        "L07-U01.scene.constraint"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.undergo.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。規則の変更で適用範囲が狭まった可能性があります。何が対象外になり得ますか。",
+      "answer": "The rule underwent a change, potentially limiting its scope. Which cases might now fall outside it?",
+      "reason": "最初の用例と比べましょう。The plan could undergo changes, potentially reducing its scope.　undergo の主語は変化を受ける側です。potentially はここでは範囲への影響を可能性として述べる印です。",
+      "objectiveRefs": [
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.undergo",
+        "L07-U01.scene.undergo",
+        "L07-U01.scene.potentially",
+        "L07-U01.scene.scope"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.pretend.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。俳優が誇らしい気持ちを隠すふりをどう演じたか説明しましょう。",
+      "answer": "Describe how the actor pretended to hide her pride.",
+      "reason": "最初の用例と比べましょう。He pretended to feel no pride in his work.　pretend to の後ろが演じて見せる部分です。no が pride にかかるので、見せかけたのは誇りを感じない様子です。",
+      "objectiveRefs": [
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.pretend",
+        "L07-U01.scene.pretend",
+        "L07-U01.scene.pride"
+      ]
+    },
+    {
+      "id": "L07-U01.usage.diversity.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。批評家は調査が地域の多様性を見えなくしていると述べています。どんなデータで検証できますか。",
+      "answer": "Critics allege that the survey hides regional diversity. What data could test that claim?",
+      "reason": "最初の用例と比べましょう。Two authors alleged that the report ignored language diversity.　allege that は多くの場合、問題の指摘をその人の主張として紹介します。主張の真偽は文自体から決まりません。",
+      "objectiveRefs": [
+        "L07-U01-goal-speaking"
+      ],
+      "targets": [
+        "L07-U01.usage.diversity",
+        "L07-U01.scene.diversity",
+        "L07-U01.scene.allege"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L07-U01.column.1",
+      "title": "荷物の向きを変える一語",
+      "category": "統語論・意味役割",
+      "depth": "phenomenon",
+      "summaryQuestion": "by の後ろに同じ名前があるのに、受け渡しの向きが反対になるのはなぜか。",
+      "requiredUnitRefs": [
+        "L07-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U01-goal-reading",
+        "L07-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "by の後ろに同じ名前があるのに、受け渡しの向きが反対になるのはなぜか。",
+          "answerRefs": [
+            "L07-U01.column.1.p2",
+            "L07-U01.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U01.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L07-U01.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U01.column.1.p1",
+          "type": "connection",
+          "body": "楽器を公演の前後に貸し借りしています。台帳に the shipment of the piano by the studio とあったら、ピアノを発送したのはスタジオです。次の行には the receipt of the piano by the studio とあります。同じピアノ、同じスタジオで、of と by の並びも同じです。二行目を入荷と出荷のどちらの欄に移しますか。スタジオを起点にして矢印を描いてみてください。"
+        },
+        {
+          "id": "L07-U01.column.1.p2",
+          "type": "mechanism",
+          "body": "ここでの receipt は店でもらう紙という意味を離れ、「受け取ること」を指します。動詞で短く書くと、一行目は The studio shipped the piano.、二行目は The studio received the piano. です。主語はどちらもスタジオです。それでも品物は一行目でスタジオから出て行き、二行目で入って来ます。主語に戻せる人と、物がそこを出発するという意味での送り手を区別する必要があります。"
+        },
+        {
+          "id": "L07-U01.column.1.p3",
+          "type": "evidence",
+          "body": "言語学者ブルーニングは、受け取りを表す名詞に by で受け手を加えられるかについて、研究者の判断が分かれたことを紹介しています。そこで彼は、自分の判断に加えて、実際に書かれた英語を検索しました。手続きの日付の起点を定めた文書などに、receipt の後で by が受け手を示す例を見つけています。規則としてその読みを全て排除すると、実際の用例を取り逃すことになります。"
+        },
+        {
+          "id": "L07-U01.column.1.p4",
+          "type": "alternative",
+          "body": "それでも「by があるから、そこに書かれた組織が何かを動かしたはずだ」と思うかもしれません。ここで The studio received the piano but never sent it anywhere.（スタジオはピアノを受け取ったが、どこにも発送しなかった）と記録できる別の取引を想像します。二行目だけなら、この記録と両立します。発送したと書く一行目を同じ取引に足すと、初めて矛盾が生じます。"
+        },
+        {
+          "id": "L07-U01.column.1.p5",
+          "type": "limitations",
+          "body": "台帳の二行目は入荷です。もっとも、by the studio の位置だけで全ての名詞に同じ操作ができるわけではありません。同じ論文には、この形を取れないと判断された名詞も出てきます。また、書き手が何人この言い方を選ぶかも、少数の用例からは分かりません。動詞の文に戻したら、矢印の根拠をその動詞の意味からもう一度説明してみましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U01.column.1.c1",
+          "statement": "受け取りを表す名詞 receipt に by で受け手を示すことを疑う判断に対し、著者はその読みができる文書例を挙げている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aRoles",
+              "locator": "§2.2.1〜2.2.3、特に例19と21〜24",
+              "relation": "同じ形で発送と受領を記した架空の台帳を動詞に戻し、主語と送り手の区別を試した。"
+            }
+          ],
+          "limitations": "実例は頻度や全話者の許容度を示さず、あらゆる名詞にこの形を使えるとは言えない。",
+          "blockRef": "L07-U01.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aRoles"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L07-U01.column.2",
+      "title": "強勢を移しても、何の語か分かるのはなぜか",
+      "category": "音声知覚",
+      "depth": "phenomenon",
+      "summaryQuestion": "話し手が強勢の位置を取り違えると、聞き手が意図された単語を当てるのも一律に難しくなるのか。",
+      "requiredUnitRefs": [
+        "L07-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L07-U01-goal-reading",
+        "L07-U01-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "話し手が強勢の位置を取り違えると、聞き手が意図された単語を当てるのも一律に難しくなるのか。",
+          "answerRefs": [
+            "L07-U01.column.2.p2",
+            "L07-U01.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L07-U01.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L07-U01.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L07-U01.column.2.p1",
+          "type": "connection",
+          "body": "analysis の最初の二つの母音を思い出してください。初めに弱い /ə/、次に強い /æ/ が来ます。では、読み手が強勢を一つ前にずらしたらどうでしょう。母音の種類はできるだけ保って、初めを長く高くする場合と、動詞 analyze を思い浮かべて母音まで /æ/、/ə/ の順に替える場合を考えます。同じ「一つ前へのずれ」なら、聞き違いも同じだけ増えるでしょうか。"
+        },
+        {
+          "id": "L07-U01.column.2.p2",
+          "type": "mechanism",
+          "body": "まず、答えてもらう質問を選びます。「今の発音は標準的でしたか」に対して「いいえ」と答えた人でも、「何という語でしたか」には正しく答えられるかもしれません。耳慣れない音の配置だと判断することと、その音から記憶にある単語を探し当てることは、同じ成否の欄には記録できません。母音が残っていれば、単語を探す手掛かりの一つが残ります。"
+        },
+        {
+          "id": "L07-U01.column.2.p3",
+          "type": "evidence",
+          "body": "ゴーシュとレヴィスは英語を第一言語とする学生と、第二言語として使う学生に、単語の発音が正しいかの判断と、意図された単語を文字で入力する課題を課しました。強勢の位置を変えた音声には、母音も違うものと、母音の誤りがないものがありました。どちらの学生群でも、母音の誤りがないとき、強勢を左右どちらへ移した場合も単語を当てる正確さに標準の発音との有意な差は見られませんでした。"
+        },
+        {
+          "id": "L07-U01.column.2.p4",
+          "type": "alternative",
+          "body": "それなら「母音が一つでも違うと単語が分からなくなる」と予測できるでしょうか。研究では、母音の誤りが一つで強勢が前に移った区分も、標準の発音との差が明瞭ではありませんでした。一方、同じ一つでも後ろへの移動を含む区分では正確さが下がりました。ずれた音節の数だけでなく、母音の違いを数えるだけでも説明しきれません。どちらへ動いたかも残す価値があります。"
+        },
+        {
+          "id": "L07-U01.column.2.p5",
+          "type": "limitations",
+          "body": "冒頭の二通りは、この研究に倣った予想用の作例です。実験の区分は複数の単語をまとめたものですから、analysis 一語の正答率も、会議の文脈で意味を取り戻せる割合も分かりません。差が明瞭でないことも同じ成績の保証にはなりません。聞き返された語を練習するときは、強勢の山を動かすのと一緒に、山の前後の母音を確かめてみてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L07-U01.column.2.c1",
+          "statement": "両群の単語同定で、母音の誤りがない条件と一つで左へ移る条件は標準との有意差を認めず、一つで右へ移る条件で成績低下が報告された。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aIntell",
+              "locator": "Materials、Results の単語同定と強勢移動方向の分析、Discussion 冒頭",
+              "relation": "単語を当てる課題を発音の正しさの判定と区別し、強勢を移す方向と母音の誤りを別に記録した。"
+            }
+          ],
+          "limitations": "調べた単語群の傾向から特定の語の通じやすさや文脈中の理解率は求められない。",
+          "blockRef": "L07-U01.column.2.p3"
+        },
+        {
+          "id": "L07-U01.column.2.c2",
+          "statement": "名詞 analysis は初めの二つの母音が /ə/、/æ/ の順で二つ目に主強勢がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aAnalysis",
+              "locator": "American Dictionary、analysis の発音",
+              "relation": "作例で発音を変更する前の出発点を確認した。"
+            }
+          ],
+          "limitations": "聞き手が誤った発音をどう処理するかは辞書から推測できない。",
+          "blockRef": "L07-U01.column.2.p3"
+        },
+        {
+          "id": "L07-U01.column.2.c3",
+          "statement": "動詞 analyze は語頭に主強勢があり、最初の二つの母音は /æ/、/ə/ の順である。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aAnalyze",
+              "locator": "American Dictionary、analyze の発音",
+              "relation": "名詞に動詞の母音を持ち込んだ場合を仮定した。"
+            }
+          ],
+          "limitations": "動詞に引かれる誤りの発生率を示す資料ではない。",
+          "blockRef": "L07-U01.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aIntell",
+        "aAnalysis",
+        "aAnalyze"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
