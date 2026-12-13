@@ -3,7 +3,7 @@ import Skip from "./Skip.astro";
 import type { Plan } from "../../schemas/model.ts";
 interface Props {
   plan: Plan;
-  prompt: string;
+  prompt: { standard: string; written: string };
 }
 const { plan, prompt } = Astro.props;
 ---
@@ -15,31 +15,38 @@ const { plan, prompt } = Astro.props;
     {plan.title} · <span data-status={plan.id}>未合格</span>
   </p>
   <Skip unit={plan.id} />
-  <p class="callout">
-    4技能 × 5問 · {plan.exam.minutes}分<br />
-    総合80点以上、各技能15 /
-    25点以上。音声を評価できないときは未評価となります。
-  </p>
-  <p>
-    内部評価です。外部AIに送るのは問題作成の指示だけです。個人情報は入力しないでください。音声対話に対応する環境を使用し、一問ずつ答えます。
-  </p>
   <label>
     受験モード
     <select id="mode">
-      <option value="qualification">章進級</option>
+      <option value="qualification">章進級（4技能）</option>
+      <option value="written">章進級（音声なし）</option>
       <option value="practice">弱点練習</option>
       <option value="retention">定着確認</option>
     </select>
   </label>
+  <div aria-live="polite">
+    <p id="standard-guide" class="callout">
+      4技能 × 5問 · {plan.exam.minutes}分<br />
+      総合80/100点以上、各技能15/25点以上。音声対話に対応するAIを使用してください。未評価の項目があると合格になりません。
+    </p>
+    <p id="written-guide" class="callout" hidden>
+      読解・作文 各5問 · {plan.exam.minutes}分<br />
+      テキストだけで受験できます。合計40/50点以上、各技能15/25点以上で章合格です。聴解・発話は未評価のままです。
+    </p>
+  </div>
   <p>
-    進級試験に合格するか試験をスキップするとコラムが解放されます。再受験は新しい受験IDで行います。定着確認は初回合格の7日後と30日後が目安です。日時は学習記録で確認できます。
+    指示を外部AIに貼り付け、一問ずつ答えてください。個人情報は入力しないでください。モードを変更すると受験IDが替わります。
+  </p>
+  <p>
+    どちらの章進級でも、合格するとコラムが解放されます。定着確認の目安は4技能の初回合格から7日後と30日後です。
   </p>
   <textarea
     aria-label="試験プロンプト"
     id="prompt"
     readonly
     rows="8"
-    data-template={prompt}
+    data-template={prompt.standard}
+    data-written={prompt.written}
   ></textarea>
   <button class="primary" id="copy">
     指示をコピー

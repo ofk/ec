@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { plan } from "../../schemas/model.ts";
 import {
   chapterPass,
+  retention,
   setSkipped,
   ruleOf,
   slots,
@@ -126,6 +127,93 @@ test("restore migrates previous v1 and validates each skip", () => {
   ])
     expect(() => restore(JSON.stringify({ ...s, skips }), catalog)).toThrow();
 });
+const writtenSession = { ...session, mode: "written" as const, attemptId: crypto.randomUUID() };
+const writtenItems = items.filter((i) => i.skill === "reading" || i.skill === "writing");
+const writtenResult = { ...raw, ...writtenSession, method: "text-ai", items: writtenItems };
+const parseWritten = (value: unknown) =>
+  parseResult(JSON.stringify(value), catalog, writtenSession);
+const writtenAttempt = parseWritten(writtenResult);
+
+test("written prompt includes only reading and writing, with matching rubric and scoring slots", () => {
+  const output = prompt(p, catalog.version, "written")
+    .replaceAll("{attempt}", writtenSession.attemptId)
+    .replaceAll("{mode}", writtenSession.mode);
+  for (const section of p.exam.sections) {
+    const active = section.skill === "reading" || section.skill === "writing";
+    expect(output.includes(section.anchor)).toBe(active);
+    expect(output.includes(section.rubric)).toBe(active);
+  }
+  for (const ref of p.phonologyRefs) expect(output).not.toContain(ref);
+  const json = JSON.parse(output.split("\n").at(-1)!);
+  expect(json).toEqual({
+    ...writtenResult,
+    items: writtenItems.map((q) => ({ ...q, earned: null })),
+  });
+  expect(summarize(parseWritten(json), rule).passed).toBe(false);
+});
+test("written score out of 50, minimum score and missing result", () => {
+  expect(summarize(writtenAttempt, rule)).toEqual({
+    totals: [20, null, 20, null],
+    total: 40,
+    maximum: 50,
+    passed: true,
+    weak: [],
+  });
+  const boundary = [3, 3, 3, 3, 3, 5, 5, 5, 5, 5];
+  expect(summarize({ ...writtenAttempt, scores: boundary }, rule)).toMatchObject({
+    total: 40,
+    passed: true,
+    weak: [rule.objectives[0]],
+  });
+  expect(
+    summarize({ ...writtenAttempt, scores: [...boundary.slice(0, 9), 4] }, rule),
+  ).toMatchObject({ total: 39, passed: false });
+  expect(
+    summarize({ ...writtenAttempt, scores: [...boundary.slice(0, 9), null] }, rule),
+  ).toMatchObject({ total: null, passed: false });
+});
+test("written mode is bound to the session and can't be inferred from a text-only submission", () => {
+  for (const patch of [
+    { method: "audio-ai" },
+    { mode: "qualification" },
+    { items },
+    { items: writtenItems.slice(1) },
+    { items: items.slice(0, 10) },
+    { attemptId: session.attemptId },
+    { passed: true },
+  ])
+    expect(() => parseWritten({ ...writtenResult, ...patch })).toThrow();
+  const incomplete = parse({
+    ...raw,
+    method: "text-ai",
+    items: items.map((q) => (writtenItems.includes(q) ? q : { ...q, earned: null })),
+  });
+  const s = empty(catalog);
+  addAttempt(s, incomplete);
+  expect(mastered(restore(JSON.stringify(s), catalog), rule)).toBe(false);
+  for (const patch of [
+    { method: "audio-ai" },
+    { mode: "qualification" },
+    { scores: attempt.scores },
+    { scores: Array(10).fill(6) },
+  ])
+    expect(() =>
+      restore(JSON.stringify({ ...s, attempts: [{ ...writtenAttempt, ...patch }] }), catalog),
+    ).toThrow();
+});
+test("written passes survive restore and skip removal, only full passes initiate delayed assessments", () => {
+  const s = empty(catalog);
+  setSkipped(s, rule, true);
+  addAttempt(s, writtenAttempt);
+  const restored = restore(JSON.stringify(s), catalog);
+  expect(chapterPass(restored, rule)).toBe("written");
+  setSkipped(restored, rule, false);
+  expect(mastered(restored, rule)).toBe(true);
+  expect(retention(restored, rule)).toHaveLength(0);
+  addAttempt(restored, attempt);
+  expect(chapterPass(restored, rule)).toBe("qualification");
+  expect(retention(restored, rule)).toHaveLength(2);
+});
 test("local calendar, leap day, repeated answers and lapse", () => {
   const c = review("x", undefined, true, "2024-02-28");
   expect(c.due).toBe("2024-02-29");
@@ -136,7 +224,6 @@ test("local calendar, leap day, repeated answers and lapse", () => {
   expect(localDay(new Date(2026, 11, 31, 23, 59))).toBe("2026-12-31");
 });
 
-import { retention } from "../../src/lib/progress.ts";
 test("only the first complete assessment per elapsed interval measures retention", () => {
   const start = Date.parse("2026-12-01T01:00:00Z"),
     day = 86400000;

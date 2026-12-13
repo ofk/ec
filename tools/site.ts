@@ -41,7 +41,7 @@ export function routes(course: Course) {
     unit?: string;
     level?: string;
     sense?: string;
-    prompt?: string;
+    prompt?: { standard: string; written: string };
   }[] = [
     { slug: "", title: "今日の英語" },
     { slug: "course", title: "課程一覧" },
@@ -57,7 +57,15 @@ export function routes(course: Course) {
   for (const p of plans) {
     pages.push(
       { slug: "units/" + p.id, title: p.title, unit: p.id },
-      { slug: "exam/" + p.id, title: "章試験", unit: p.id, prompt: prompt(p, outline.version) },
+      {
+        slug: "exam/" + p.id,
+        title: "章試験",
+        unit: p.id,
+        prompt: {
+          standard: prompt(p, outline.version),
+          written: prompt(p, outline.version, "written"),
+        },
+      },
     );
   }
   for (const l of lessons)

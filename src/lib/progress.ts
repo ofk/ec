@@ -1,7 +1,7 @@
 import type { Plan } from "../../schemas/model.ts";
 import { readJson } from "../../tools/json.ts";
 export const key = "english-curriculum:state:v1";
-export const modes = ["qualification", "practice", "retention"] as const;
+export const modes = ["qualification", "written", "practice", "retention"] as const;
 type Mode = (typeof modes)[number];
 export const domains = ["reading", "listening", "writing", "speaking"] as const;
 export type Rule = {
@@ -23,12 +23,17 @@ export function ruleOf(p: Plan, blocks: string[]): Rule {
     cards: p.senseRefs.flatMap((id) => ["meaning", "word", "sound"].map((dir) => id + "." + dir)),
   };
 }
-export function slots(rule: Rule) {
-  return domains.flatMap((skill, index) =>
+type Skill = (typeof domains)[number];
+const writtenSkills: readonly Skill[] = ["reading", "writing"];
+export function assessedSkills(mode: Mode): readonly Skill[] {
+  return mode === "written" ? writtenSkills : domains;
+}
+export function slots(rule: Rule, mode: Mode = "qualification") {
+  return assessedSkills(mode).flatMap((skill) =>
     Array.from({ length: 5 }, (_, j) => ({
       id: skill + "-" + (j + 1),
       skill,
-      objectiveRef: rule.objectives[index],
+      objectiveRef: rule.objectives[domains.indexOf(skill)],
       possible: 5,
     })),
   );
@@ -81,27 +86,38 @@ function validScore(n: unknown) {
   return n === null || (typeof n === "number" && Number.isInteger(n) && n >= 0 && n <= 5);
 }
 export function summarize(a: Attempt, rule: Rule) {
-  check(a.assessmentId === rule.exam && a.scores.length === 20 && a.scores.every(validScore));
-  const totals = domains.map((_, i) => {
+  const skills = assessedSkills(a.mode);
+  check(
+    a.assessmentId === rule.exam &&
+      a.scores.length === skills.length * 5 &&
+      a.scores.every(validScore),
+  );
+  check(a.method === "text-ai" || (a.method === "audio-ai" && a.mode !== "written"));
+  const scores = skills.map((skill, i) => {
     const part = a.scores.slice(i * 5, i * 5 + 5);
+    if (a.method === "text-ai" && !writtenSkills.includes(skill))
+      check(part.every((n) => n === null));
     return part.includes(null) ? null : part.reduce<number>((sum, n) => sum + (n ?? 0), 0);
   });
-  const total = totals.includes(null) ? null : totals.reduce<number>((sum, n) => sum + (n ?? 0), 0);
+  const total = scores.includes(null) ? null : scores.reduce<number>((sum, n) => sum + (n ?? 0), 0);
+  const maximum = skills.length * 25;
   const passed =
-    total !== null &&
-    total >= 80 &&
-    totals.every((n) => n !== null && n >= 15) &&
-    a.method === "audio-ai";
-  return { total, totals, passed, weak: rule.objectives.filter((_, i) => (totals[i] ?? 0) < 20) };
+    total !== null && total >= maximum * 0.8 && scores.every((n) => n !== null && n >= 15);
+  const totals = domains.map((skill) => scores[skills.indexOf(skill)] ?? null);
+  const weak = rule.objectives.filter(
+    (_, i) => skills.includes(domains[i]) && (totals[i] ?? 0) < 20,
+  );
+  return { total, maximum, totals, passed, weak };
 }
 export function chapterPass(state: Progress, rule: Rule) {
-  if (
-    state.attempts.some(
-      (a) =>
-        a.mode === "qualification" && a.assessmentId === rule.exam && summarize(a, rule).passed,
+  for (const mode of ["qualification", "written"] as const) {
+    if (
+      state.attempts.some(
+        (a) => a.mode === mode && a.assessmentId === rule.exam && summarize(a, rule).passed,
+      )
     )
-  )
-    return "qualification";
+      return mode;
+  }
   if (state.skips.some((s) => s.unit === rule.unit)) return "skip";
   return undefined;
 }
@@ -129,23 +145,20 @@ export function parseResult(input: string, catalog: Catalog, session: Session): 
     ...session,
   });
   const rule = catalog.rules.find((r) => r.exam === session.assessmentId);
-  check(
-    rule &&
-      Array.isArray(items) &&
-      items.length === 20 &&
-      (method === "audio-ai" || method === "text-ai"),
-  );
-  const scores = slots(rule).map((slot, i) => {
+  check(rule && Array.isArray(items) && (method === "audio-ai" || method === "text-ai"));
+  const expected = slots(rule, session.mode);
+  check(items.length === expected.length);
+  const scores = expected.map((slot, i) => {
     const row: unknown = items[i];
     shape(row, "id skill objectiveRef possible earned");
     const { earned, ...required } = row;
     same(required, slot);
-    check((earned === null || typeof earned === "number") && validScore(earned));
-    if (method === "text-ai" && (slot.skill === "speaking" || slot.skill === "listening"))
-      check(earned === null);
+    check(earned === null || typeof earned === "number");
     return earned;
   });
-  return { ...session, scores, method, at: new Date().toISOString() };
+  const attempt: Attempt = { ...session, scores, method, at: new Date().toISOString() };
+  summarize(attempt, rule);
+  return attempt;
 }
 const intervals = [1, 3, 7, 14, 30];
 export function localDay(now: Date) {
@@ -207,11 +220,6 @@ export function restore(input: string, catalog: Catalog): Progress {
         Array.isArray(a.scores),
     );
     unique(a.attemptId);
-    check(
-      a.method === "audio-ai" ||
-        (a.method === "text-ai" &&
-          a.scores.every((n, i) => i < 5 || (i >= 10 && i < 15) || n === null)),
-    );
     summarize(a as Attempt, rule);
   }
   for (const v of visits) {

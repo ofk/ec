@@ -147,6 +147,69 @@ test("confirm or cancel a skip and undo it on the exam screen", async ({ page })
   await page.goto(unit);
   await expect(page.locator("[data-required] details")).toHaveCount(0);
 });
+test("written mode offers a text-only pass without crediting voice or starting retention", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto(unit);
+  await page.getByText("音声なしで章試験を受ける").click();
+  await expect(page.locator("#mode")).toHaveValue("written");
+  await expect(page.locator("#written-guide")).toBeVisible();
+  await expect(page.locator("#standard-guide")).toBeHidden();
+  const data = await result(page, "written");
+  expect(data.method).toBe("text-ai");
+  expect(data.items).toHaveLength(10);
+  expect(await page.inputValue("#prompt")).not.toMatch(/speaking|listening|audio-ai/);
+  await submit(page, data, false);
+  await expect(page.locator("#score")).toContainText("40 / 50");
+  await expect(page.locator("#score")).toContainText("聞 未評価");
+  await expect(page.locator("#score")).toContainText("話 未評価");
+  await expect(page.locator("[data-status]")).toHaveText("未合格");
+  await page.click("#save");
+  await expect(page.locator("[data-status]")).toHaveText("章合格（音声なし）");
+  await expect(page.locator("#skip")).toBeHidden();
+  await page.getByText("章に戻る・コラムを読む").click();
+  await expect(page.locator("[data-required] details")).toHaveCount(2);
+  await expect(page.locator("[data-required] details[open]")).toHaveCount(0);
+  await page.goto("/progress/");
+  await expect(page.locator("#history")).toContainText("進級（音声なし）");
+  await expect(page.locator("#history")).not.toContainText("7日後");
+  await page.click("#export");
+  const backup = await page.inputValue("#backup-text");
+  await page.evaluate((k) => localStorage.removeItem(k), key);
+  await page.reload();
+  await page.fill("#backup-text", backup);
+  await page.click("#inspect");
+  await page.click("#replace");
+  await page.goto("/");
+  await expect(page.locator("#count")).toHaveText("1 章合格");
+  await page.goto(unit);
+  await expect(page.locator("[data-status]")).toHaveText("章合格（音声なし）");
+});
+test("mode changes clear unsaved results and reject responses from a different exam", async ({
+  page,
+}) => {
+  const data = await result(page, "written");
+  await submit(page, data, false);
+  await expect(page.locator("#save")).toBeVisible();
+  await page.selectOption("#mode", "qualification");
+  await expect(page.locator("#save")).toBeHidden();
+  await expect(page.locator("#result")).toHaveValue("");
+  await expect(page.locator("#standard-guide")).toBeVisible();
+  await submit(page, data, false);
+  await expect(page.locator("#score")).toContainText("全20問");
+  await page.selectOption("#mode", "written");
+  await submit(page, data, false);
+  await expect(page.locator("#score")).toContainText("全10問");
+  await expect(page.locator("#save")).toBeHidden();
+  const below = await result(page, "written");
+  below.items[0].earned = 3;
+  await submit(page, below);
+  await expect(page.locator("#score")).toContainText("39 / 50");
+  await expect(page.locator("[data-status]")).toHaveText("未合格");
+  await page.goto(column);
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+});
 test("audio, recall and next local day", async ({ page }) => {
   await page.clock.setFixedTime(new Date(2026, 11, 13, 12));
   await page.goto(unit);

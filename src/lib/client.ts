@@ -76,6 +76,7 @@ function gates() {
 }
 function statusLabel(rule: Rule) {
   const pass = chapterPass(state, rule);
+  if (pass === "written") return "章合格（音声なし）";
   if (pass === "skip") return "章合格（スキップ）";
   return pass ? "章合格" : "未合格";
 }
@@ -175,7 +176,12 @@ function draw() {
         entry.textContent =
           a.at.slice(0, 10) +
           " " +
-          { qualification: "進級", practice: "練習", retention: "定着" }[a.mode] +
+          {
+            qualification: "進級（4技能）",
+            written: "進級（音声なし）",
+            practice: "練習",
+            retention: "定着",
+          }[a.mode] +
           " · " +
           describe(a);
         find("history").append(entry);
@@ -193,7 +199,9 @@ function describe(a: Attempt) {
   const r = catalog.rules.find((rule) => rule.exam === a.assessmentId)!;
   const s = summarize(a, r);
   return (
-    (s.total === null ? "未評価あり" : s.total + " / 100　" + (s.passed ? "基準到達" : "再練習")) +
+    (s.total === null
+      ? "未評価あり"
+      : s.total + " / " + s.maximum + "　" + (s.passed ? "基準到達" : "再練習")) +
     "　" +
     s.totals.map((n, i) => ["読", "聞", "書", "話"][i] + " " + (n ?? "未評価")).join(" · ") +
     (s.weak.length ? "　復習 " + s.weak.join("、") : "")
@@ -240,7 +248,8 @@ if (current) {
 const exam = document.querySelector<HTMLElement>("[data-exam]")?.dataset.exam;
 if (exam) {
   const mode = find<HTMLSelectElement>("mode");
-  if (new URL(location.href).searchParams.get("mode") === "retention") mode.value = "retention";
+  const initial = new URL(location.href).searchParams.get("mode");
+  if (initial === "retention" || initial === "written") mode.value = initial;
   let session: Session;
   let pending: Attempt | undefined;
   function clear() {
@@ -264,11 +273,13 @@ if (exam) {
           weak.join("、") +
           "。この技能の新作4問は前回のつまずきに焦点を合わせ、一問ごとに解説する。\n"
         : "";
+    const written = session.mode === "written";
+    find("standard-guide").hidden = written;
+    find("written-guide").hidden = !written;
+    const template = area("prompt").dataset[written ? "written" : "template"]!;
     area("prompt").value =
       weakness +
-      area("prompt")
-        .dataset.template!.replaceAll("{attempt}", session.attemptId)
-        .replaceAll("{mode}", session.mode);
+      template.replaceAll("{attempt}", session.attemptId).replaceAll("{mode}", session.mode);
     area("result").value = "";
     find("copy-status").textContent = "";
   }
@@ -294,7 +305,9 @@ if (exam) {
       find("save").hidden = false;
     } catch {
       find("score").textContent =
-        "取り込めません。受験ID、版、配点、技能、全20問の形式を確認してください。";
+        "取り込めません。受験ID、モード、版、配点、技能、全" +
+        (session.mode === "written" ? 10 : 20) +
+        "問の形式を確認してください。";
     }
   };
   find("save").onclick = () => {
