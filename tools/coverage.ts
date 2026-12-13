@@ -1,6 +1,13 @@
 import type { Outline, School, Lexicon, Sequence } from "../schemas/catalog.ts";
 import type { Source, Plan, Lesson } from "../schemas/model.ts";
 import { expectedUnits, issue, sha, type Issue } from "./validate.ts";
+import {
+  primaryEnd,
+  juniorEnd,
+  primaryMinimum,
+  juniorMinimum,
+  schoolPlanning,
+} from "./vocabulary-planning.ts";
 export function checkOutline(course: Outline, sources: Source[], plans: Plan[]) {
   const issues: Issue[] = [];
   const seen = new Set<string>();
@@ -149,6 +156,7 @@ export function vocabulary(csv: Buffer, baseline: Lexicon, lessons: Lesson[]) {
     attribution:
       "NGSL 1.2, Browne, Culligan & Phillips (2023), https://www.newgeneralservicelist.com/new-general-service-list / 章割当を追加 / https://creativecommons.org/licenses/by-sa/4.0/",
     assignments,
+    schoolPlanning: schoolPlanning(lessons, assignments),
     byLevel,
     byUnit,
     missing: assignments.filter((a) => !introduced.has(a.lemma)).map((a) => a.lemma),
@@ -199,8 +207,8 @@ export function schoolWords(lessons: Pick<Lesson, "id" | "words">[]) {
     new Set(
       lessons.filter((l) => l.id <= unit).flatMap((l) => l.words.map((w) => w.lemma.toLowerCase())),
     );
-  const primary = through("L02-U12"),
-    all = through("L04-U12");
+  const primary = through(primaryEnd),
+    all = through(juniorEnd);
   return {
     unit: "本教材の重複しない見出し語。学校の公的な語彙一覧ではない",
     primary: primary.size,
@@ -263,8 +271,8 @@ export function coverage(
         const m = p?.schoolMappings.find((row) => row.itemRef === r.id);
         const activities = lessons.find((l) => l.id === r.unitRef)?.activities ?? [];
         const enoughWords =
-          (r.id !== "primary-022" || wordCounts.primary >= 600) &&
-          (r.id !== "junior-023" || wordCounts.juniorNew >= 1600);
+          (r.id !== "primary-022" || wordCounts.primary >= primaryMinimum) &&
+          (r.id !== "junior-023" || wordCounts.juniorNew >= juniorMinimum);
         const taught =
           !!m &&
           enoughWords &&
