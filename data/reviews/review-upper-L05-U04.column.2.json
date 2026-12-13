@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L05-U04.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U04.column.2",
+  "contentHash": "06a75e694af5823b8970c2a7dc187e8e8cfd6717415d70f1f307e4a9266fc5a0",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPerf",
+      "locator": "British Council, Present perfect、冒頭の形、have been and have gone、Present perfect with time adverbials",
+      "check": "have と過去分詞、帰着の有無、訪問経験、since と yesterday の違いを実読した。既存指紋は別節である現在完了進行形の129〜141行のもので、リンクを表示語に戻して再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "電話を二度かけた直後の picked it up は電話に出るという解釈と品物を受け取るという解釈が競合する。",
+      "resolution": "注文の品を明示する改稿を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "降雪の It を指示語の「それ」としか説明していなかった。",
+      "resolution": "天候を述べる主語の用法を含む語注を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一往復の完了と書き置きを読んだ時点の所在を切り分ける。been の帰着後に再び出かける場合と、gone の古い記録が残る場合を対照し、出発地点が固定された仮定を明示する。資料は帰着と経験の区別までで、三つの地点の検査は作例だと判別できる。"
+}

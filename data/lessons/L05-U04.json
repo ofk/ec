@@ -1,0 +1,1864 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "basicSay",
+    "basicPerf",
+    "aSentenceStress",
+    "ngsl"
+  ],
+  "introduction": "朝の連絡に返信しようとすると、昼の追記が届きました。荷物が足りないと書いた人に、今も探してもらう必要があるでしょうか。まず二つの連絡を読み上げて、どこで場面が今に戻るかを示します。",
+  "summary": "一度、元の報告だけを残して、まだ決められないことを挙げましょう。追記を戻すと、今すべきことを決められましたか。明日は別の進捗を「いつの報告か」「今の確認は何か」の二文にして、時の対比が聞こえるように言ってみましょう。",
+  "words": [
+    {
+      "id": "L05-U04.focus.report",
+      "lemma": "report",
+      "pos": "動詞",
+      "forms": [
+        "report",
+        "reports",
+        "reported",
+        "reporting"
+      ],
+      "ipa": "/rɪˈpɔrt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-report",
+        "rightsRef": "formant",
+        "sha256": "1b130a159fa4fc209bdc4aca689d9e98ac1e9294dea7218636b94899f6a51296",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "報告する",
+      "register": "仕事の引き継ぎや調査で、確かめた内容を伝えるときに使います。report の後ろに問題を表す名詞を直接置く形と、that に続けて一つの文を入れる形があります。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 166。語義別の順位ではありません。",
+      "pattern": "Yesterday the driver reported that one bag was missing. Now we have all the bags.　昨日、運転手がかばんが一つ見当たらないと報告しました。今は全部そろっています。",
+      "exampleRef": "L05-U04.worked"
+    },
+    {
+      "id": "L05-U04.scene.subsequent",
+      "lemma": "subsequent",
+      "pos": "形容詞",
+      "forms": [
+        "subsequent"
+      ],
+      "ipa": "/ˈsʌbsɪkwənt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U04-term-subsequent",
+        "rightsRef": "formant",
+        "sha256": "c1dd1da1edc228c0c139ab913706abf95b76c7545e4e8b77a6b869d329670afe",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "その後の",
+      "register": "subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "selection": "NGSL 1.2 見出し順位 2251。語義別の順位ではありません。",
+      "pattern": "Did the nurse mention the dirty floor in her subsequent report on infections?　その後に書いた感染に関する報告で、看護師は汚れた床に触れましたか。",
+      "exampleRef": "L05-U04.usage.subsequent.example"
+    },
+    {
+      "id": "L05-U04.scene.infection",
+      "lemma": "infection",
+      "pos": "名詞",
+      "forms": [
+        "infection",
+        "infections"
+      ],
+      "ipa": "/ɪnˈfɛkʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U04-term-infection",
+        "rightsRef": "formant",
+        "sha256": "ecbcf629ad822afdaf496273a2aae3995952518cdad25645070ee8b5a9f86029",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "感染",
+      "register": "subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "selection": "NGSL 1.2 見出し順位 2252。語義別の順位ではありません。",
+      "pattern": "Did the nurse mention the dirty floor in her subsequent report on infections?　その後に書いた感染に関する報告で、看護師は汚れた床に触れましたか。",
+      "exampleRef": "L05-U04.usage.subsequent.example"
+    },
+    {
+      "id": "L05-U04.scene.dirty",
+      "lemma": "dirty",
+      "pos": "形容詞",
+      "forms": [
+        "dirty"
+      ],
+      "ipa": "/ˈdɝti/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-dirty",
+        "rightsRef": "formant",
+        "sha256": "8a3726274c9e9f8d1013919290e5407c9969dd45cbdec443841cfefb18078d31",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "汚れた",
+      "register": "subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "selection": "NGSL 1.2 見出し順位 2255。語義別の順位ではありません。",
+      "pattern": "Did the nurse mention the dirty floor in her subsequent report on infections?　その後に書いた感染に関する報告で、看護師は汚れた床に触れましたか。",
+      "exampleRef": "L05-U04.usage.subsequent.example"
+    },
+    {
+      "id": "L05-U04.scene.broadcast",
+      "lemma": "broadcast",
+      "pos": "動詞",
+      "forms": [
+        "broadcast",
+        "broadcasts"
+      ],
+      "ipa": "/ˈbrɔdkæst/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-broadcast",
+        "rightsRef": "formant",
+        "sha256": "5387e0ff81d981e0d3b5d57756fad9f5807507aab71153e420027cc7b91fb64b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "放送する",
+      "register": "一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2260。語義別の順位ではありません。",
+      "pattern": "Do they broadcast the latest trade statistics regularly?　最新の貿易統計を定期的に放送していますか。",
+      "exampleRef": "L05-U04.usage.broadcast.example"
+    },
+    {
+      "id": "L05-U04.scene.regularly",
+      "lemma": "regularly",
+      "pos": "副詞",
+      "forms": [
+        "regularly"
+      ],
+      "ipa": "/ˈrɛɡjəlɚli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U04-term-regularly",
+        "rightsRef": "formant",
+        "sha256": "9d32ba84047851a07823432025c96c46abd3d26f2f1248230b8dfb7800277248",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "定期的に",
+      "register": "一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2257。語義別の順位ではありません。",
+      "pattern": "Do they broadcast the latest trade statistics regularly?　最新の貿易統計を定期的に放送していますか。",
+      "exampleRef": "L05-U04.usage.broadcast.example"
+    },
+    {
+      "id": "L05-U04.scene.statistic",
+      "lemma": "statistic",
+      "pos": "名詞",
+      "forms": [
+        "statistic",
+        "statistics"
+      ],
+      "ipa": "/stəˈtɪstɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U04-term-statistic",
+        "rightsRef": "formant",
+        "sha256": "5c7ed70544f878aba2e4f3c3aa95e70a5aa73314bd349b9e58f826cebf588b95",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "統計値",
+      "register": "一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2256。語義別の順位ではありません。",
+      "pattern": "Do they broadcast the latest trade statistics regularly?　最新の貿易統計を定期的に放送していますか。",
+      "exampleRef": "L05-U04.usage.broadcast.example"
+    },
+    {
+      "id": "L05-U04.scene.membership",
+      "lemma": "membership",
+      "pos": "名詞",
+      "forms": [
+        "membership"
+      ],
+      "ipa": "/ˈmɛmbɚʃɪp/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U04-term-membership",
+        "rightsRef": "formant",
+        "sha256": "34e7f599f906ac36918ed18087bdaee4ebd22f34bd7155eccff75cfabc572784",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "会員資格",
+      "register": "without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2261。語義別の順位ではありません。",
+      "pattern": "Does the resort offer free membership to blind guests?　そのリゾートには目の見えない宿泊客向けの無料会員制度がありますか。",
+      "exampleRef": "L05-U04.usage.membership.example"
+    },
+    {
+      "id": "L05-U04.scene.resort",
+      "lemma": "resort",
+      "pos": "名詞",
+      "forms": [
+        "resort",
+        "resorts"
+      ],
+      "ipa": "/rɪˈzɔrt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-resort",
+        "rightsRef": "formant",
+        "sha256": "381d0533d44d3cdfb6f926e3ba26039a985d7db4ccad16149c22bdf9e1d5f37c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "行楽地",
+      "register": "without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2258。語義別の順位ではありません。",
+      "pattern": "Does the resort offer free membership to blind guests?　そのリゾートには目の見えない宿泊客向けの無料会員制度がありますか。",
+      "exampleRef": "L05-U04.usage.membership.example"
+    },
+    {
+      "id": "L05-U04.scene.blind",
+      "lemma": "blind",
+      "pos": "形容詞",
+      "forms": [
+        "blind"
+      ],
+      "ipa": "/blaɪnd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U04-term-blind",
+        "rightsRef": "formant",
+        "sha256": "ac8aca989f1d4f7f922b6db083ee6a5eb73107f7bd552d2d2687546538cc048b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "目の見えない",
+      "register": "without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2263。語義別の順位ではありません。",
+      "pattern": "Does the resort offer free membership to blind guests?　そのリゾートには目の見えない宿泊客向けの無料会員制度がありますか。",
+      "exampleRef": "L05-U04.usage.membership.example"
+    },
+    {
+      "id": "L05-U04.scene.iron",
+      "lemma": "iron",
+      "pos": "名詞",
+      "forms": [
+        "iron"
+      ],
+      "ipa": "/ˈaɪɚn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-iron",
+        "rightsRef": "formant",
+        "sha256": "9726cc3039d5ddd1cbd96afa7548ddf1e378147c70c507b6c609272ca444c5e4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "鉄",
+      "register": "物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "selection": "NGSL 1.2 見出し順位 2259。語義別の順位ではありません。",
+      "pattern": "How much would a larger quantity of pure iron cost?　もっと多くの純鉄を買うといくらですか。",
+      "exampleRef": "L05-U04.usage.iron.example"
+    },
+    {
+      "id": "L05-U04.scene.pure",
+      "lemma": "pure",
+      "pos": "形容詞",
+      "forms": [
+        "pure"
+      ],
+      "ipa": "/pjʊr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U04-term-pure",
+        "rightsRef": "formant",
+        "sha256": "7077fe60140cb3366748f9878109e20038a2a218f37fcf4435d9195039b48a9e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "純粋な",
+      "register": "物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "selection": "NGSL 1.2 見出し順位 2264。語義別の順位ではありません。",
+      "pattern": "How much would a larger quantity of pure iron cost?　もっと多くの純鉄を買うといくらですか。",
+      "exampleRef": "L05-U04.usage.iron.example"
+    },
+    {
+      "id": "L05-U04.scene.quantity",
+      "lemma": "quantity",
+      "pos": "名詞",
+      "forms": [
+        "quantity",
+        "quantities"
+      ],
+      "ipa": "/ˈkwɑntəti/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U04-term-quantity",
+        "rightsRef": "formant",
+        "sha256": "eaf9e8faaf07dda4a414b91b4891305321dfd1c69016d3abe9463274d2958651",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "量",
+      "register": "物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "selection": "NGSL 1.2 見出し順位 2267。語義別の順位ではありません。",
+      "pattern": "How much would a larger quantity of pure iron cost?　もっと多くの純鉄を買うといくらですか。",
+      "exampleRef": "L05-U04.usage.iron.example"
+    },
+    {
+      "id": "L05-U04.scene.ally",
+      "lemma": "ally",
+      "pos": "名詞",
+      "forms": [
+        "ally",
+        "allies"
+      ],
+      "ipa": "/ˈælaɪ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-ally",
+        "rightsRef": "formant",
+        "sha256": "39edd2ea6aa61316fdc833789e29082a2f83f8b7ce4aca8f7ff85bcd9a1289bf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "協力者",
+      "register": "英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "selection": "NGSL 1.2 見出し順位 2266。語義別の順位ではありません。",
+      "pattern": "One ally said our efficiency figures were a bloody joke.　協力者の一人は、私たちが出した効率の数値をばかばかしいと評しました。",
+      "exampleRef": "L05-U04.usage.ally.example"
+    },
+    {
+      "id": "L05-U04.scene.bloody",
+      "lemma": "bloody",
+      "pos": "形容詞",
+      "forms": [
+        "bloody"
+      ],
+      "ipa": "/ˈblʌdi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U04-term-bloody",
+        "rightsRef": "formant",
+        "sha256": "aff8931b1a2381af72f77f04be701b4d483da544290868e2b912e9f10401f269",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "非常に（英国のくだけた強調）",
+      "register": "英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "selection": "NGSL 1.2 見出し順位 2265。語義別の順位ではありません。",
+      "pattern": "One ally said our efficiency figures were a bloody joke.　協力者の一人は、私たちが出した効率の数値をばかばかしいと評しました。",
+      "exampleRef": "L05-U04.usage.ally.example"
+    },
+    {
+      "id": "L05-U04.scene.efficiency",
+      "lemma": "efficiency",
+      "pos": "名詞",
+      "forms": [
+        "efficiency"
+      ],
+      "ipa": "/ɪˈfɪʃənsi/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L05-U04-term-efficiency",
+        "rightsRef": "formant",
+        "sha256": "0be00d44b84b8dd57ceeda3cf4293d9da4f69d3eda8c0d9dfaa1dfaadd0a88f3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "効率",
+      "register": "英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "selection": "NGSL 1.2 見出し順位 2254。語義別の順位ではありません。",
+      "pattern": "One ally said our efficiency figures were a bloody joke.　協力者の一人は、私たちが出した効率の数値をばかばかしいと評しました。",
+      "exampleRef": "L05-U04.usage.ally.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U04.time",
+      "form": "人 ＋ reported that ＋ 当時の状況を示す文。続けて今の状況を別の文で述べる。",
+      "meaning": "reported が過去に置くのは報告という出来事です。that の中も過去形なら、まず報告した人が当時どう説明したのかを読みます。当時と今が同じかどうかを決めるには、続きが必要です。",
+      "conditions": "報告欄に「誰が・いつ・何と」を書きます。次に、今の確認欄に now に続く状態や、since で示す時点から今までに分かったことを書きます。have または has と過去分詞を使う現在完了で、今までに生じた変化を言えます。",
+      "contrast": "We checked it yesterday. は昨日の作業です。We have checked it twice since then. はその時から今までの二回を数えます。過去の一日を指定する yesterday をそのまま後者の since then と取り替えることはできません。",
+      "exampleRef": "L05-U04.worked"
+    },
+    {
+      "id": "L05-U04.usage.subsequent",
+      "lexicalRefs": [
+        "L05-U04.scene.subsequent",
+        "L05-U04.scene.infection",
+        "L05-U04.scene.dirty"
+      ],
+      "form": "The report mentions a dirty room and a subsequent infection.",
+      "meaning": "報告書には汚れた部屋と、その後の感染について記載があります。",
+      "conditions": "subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "contrast": "Did the nurse mention the dirty floor in her subsequent report on infections?　その後に書いた感染に関する報告で、看護師は汚れた床に触れましたか。",
+      "exampleRef": "L05-U04.usage.subsequent.example"
+    },
+    {
+      "id": "L05-U04.usage.broadcast",
+      "lexicalRefs": [
+        "L05-U04.scene.broadcast",
+        "L05-U04.scene.regularly",
+        "L05-U04.scene.statistic"
+      ],
+      "form": "The station regularly broadcasts local employment statistics.",
+      "meaning": "その局は地元の雇用統計を定期的に放送しています。",
+      "conditions": "一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "contrast": "Do they broadcast the latest trade statistics regularly?　最新の貿易統計を定期的に放送していますか。",
+      "exampleRef": "L05-U04.usage.broadcast.example"
+    },
+    {
+      "id": "L05-U04.usage.membership",
+      "lexicalRefs": [
+        "L05-U04.scene.membership",
+        "L05-U04.scene.resort",
+        "L05-U04.scene.blind"
+      ],
+      "form": "Blind visitors can use the resort pool without a club membership.",
+      "meaning": "目の見えない来訪者はクラブの会員でなくてもリゾートのプールを利用できます。",
+      "conditions": "without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "contrast": "Does the resort offer free membership to blind guests?　そのリゾートには目の見えない宿泊客向けの無料会員制度がありますか。",
+      "exampleRef": "L05-U04.usage.membership.example"
+    },
+    {
+      "id": "L05-U04.usage.iron",
+      "lexicalRefs": [
+        "L05-U04.scene.iron",
+        "L05-U04.scene.pure",
+        "L05-U04.scene.quantity"
+      ],
+      "form": "We ordered a small quantity of pure iron.",
+      "meaning": "少量の純鉄を注文しました。",
+      "conditions": "物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "contrast": "How much would a larger quantity of pure iron cost?　もっと多くの純鉄を買うといくらですか。",
+      "exampleRef": "L05-U04.usage.iron.example"
+    },
+    {
+      "id": "L05-U04.usage.ally",
+      "lexicalRefs": [
+        "L05-U04.scene.ally",
+        "L05-U04.scene.bloody",
+        "L05-U04.scene.efficiency"
+      ],
+      "form": "Our new ally called the plan to improve efficiency a bloody mess.",
+      "meaning": "新しい協力者は効率改善案をまったくのめちゃくちゃだと評しました。",
+      "conditions": "英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "contrast": "One ally said our efficiency figures were a bloody joke.　協力者の一人は、私たちが出した効率の数値をばかばかしいと評しました。",
+      "exampleRef": "L05-U04.usage.ally.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U04.sound.before",
+      "rule": "例えば Yesterday と Now を対比するとき、二語の強い音節を周りより少し長く、はっきり出して、基準時が切り替わるところを相手に伝えます。",
+      "contrast": "別の数字や人が訂正の中心なら、その語が際立つこともあります。強さだけで区切らず、何をいつ確かめたかまで聞き取ります。",
+      "exampleRef": "L05-U04.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U04.worked",
+      "en": "Yesterday the driver reported that one bag was missing. Now we have all the bags.",
+      "ja": "昨日、運転手がかばんが一つ見当たらないと報告しました。今は全部そろっています。",
+      "analysis": "Yesterday と Now を対にします。was missing は運転手が伝えた時点での不足です。後半の have の次は物なので、今そろっているという現在形です。見つかった時刻は分かりません。",
+      "audio": {
+        "id": "L05-U04-line-0",
+        "rightsRef": "formant",
+        "sha256": "300cb3966deb2b392b256792fcd4e341ae5447fd65b27f07f94e4988b6da22b8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.time"
+      ],
+      "tokens": [
+        {
+          "surface": "Yesterday",
+          "gloss": "昨日"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "reported",
+          "senseRef": "L05-U04.focus.report"
+        },
+        {
+          "surface": "that",
+          "gloss": "報告の内容を導く"
+        },
+        {
+          "surface": "one",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "bag",
+          "gloss": "かばん"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "missing",
+          "gloss": "見当たらない"
+        },
+        {
+          "surface": "Now",
+          "gloss": "今"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている、または過去分詞と使い現在完了を表す"
+        },
+        {
+          "surface": "all",
+          "gloss": "全部の"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bags",
+          "gloss": "かばん複数"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.listening.1",
+      "en": "Last night the guard reported that the gate was open. It is closed now.",
+      "ja": "昨夜、警備員は門が開いていると報告しました。今は閉まっています。",
+      "analysis": "最初の文の中は過去の状態です。now を目立たせて、今との違いを伝えます。",
+      "audio": {
+        "id": "L05-U04-line-1",
+        "rightsRef": "formant",
+        "sha256": "46c67dab2035b53e979be9e24c28094ddcbbc49309276497f2b38e753ad3f80a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.time"
+      ],
+      "tokens": [
+        {
+          "surface": "Last",
+          "gloss": "一つ前の"
+        },
+        {
+          "surface": "night",
+          "gloss": "夜"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guard",
+          "gloss": "警備員"
+        },
+        {
+          "surface": "reported",
+          "gloss": "報告する"
+        },
+        {
+          "surface": "that",
+          "gloss": "報告の内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いている"
+        },
+        {
+          "surface": "It",
+          "gloss": "それを指す。天気の文では訳さない"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉じている"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.listening.2",
+      "en": "At eight the shop reported that the order was ready. We have called twice since then, but nobody has picked up the order.",
+      "ja": "8時に店は注文の品の準備ができたと報告しました。それから二度電話しましたが、誰も受け取りに来ていません。",
+      "analysis": "twice は called に付きます。nobody が受け取った人はいないと示します。",
+      "audio": {
+        "id": "L05-U04-line-2",
+        "rightsRef": "formant",
+        "sha256": "aaa1b10d237a63ac48429fda2124ef6454feebebc7f7c0f89ae5583a52ae7ed0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.time"
+      ],
+      "tokens": [
+        {
+          "surface": "At",
+          "gloss": "〜の時点で"
+        },
+        {
+          "surface": "eight",
+          "gloss": "8時"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "shop",
+          "gloss": "店"
+        },
+        {
+          "surface": "reported",
+          "gloss": "報告する"
+        },
+        {
+          "surface": "that",
+          "gloss": "報告の内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "order",
+          "gloss": "注文の品"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "ready",
+          "gloss": "準備のできた"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている、または過去分詞と使い現在完了を表す"
+        },
+        {
+          "surface": "called",
+          "gloss": "電話した"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        },
+        {
+          "surface": "since",
+          "gloss": "〜以来"
+        },
+        {
+          "surface": "then",
+          "gloss": "その時"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "nobody",
+          "gloss": "誰も〜ない"
+        },
+        {
+          "surface": "has",
+          "gloss": "過去分詞と使い現在完了を表す"
+        },
+        {
+          "surface": "picked",
+          "gloss": "up と合わせて「受け取った」"
+        },
+        {
+          "surface": "up",
+          "gloss": "picked と組んで受け取りを表す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "order",
+          "gloss": "注文の品"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.listening.3",
+      "en": "The team reported a leak on Sunday. We fixed it on Tuesday. The floor is still wet.",
+      "ja": "チームは日曜日に水漏れを報告しました。火曜日に直しました。床はまだぬれています。",
+      "analysis": "reported の目的語は問題を表す名詞です。still が付く wet は修理後の床の状態です。",
+      "audio": {
+        "id": "L05-U04-line-3",
+        "rightsRef": "formant",
+        "sha256": "d8be4956ffbc3d5edd5139e9c4b3ed47c921f8445f9c1c0e5bd7e830ae701ca6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.time"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "team",
+          "gloss": "チーム"
+        },
+        {
+          "surface": "reported",
+          "gloss": "報告する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "leak",
+          "gloss": "水漏れ"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Sunday",
+          "gloss": "日曜日"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "fixed",
+          "gloss": "直した"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを指す。天気の文では訳さない"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日を示す"
+        },
+        {
+          "surface": "Tuesday",
+          "gloss": "火曜日"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "floor",
+          "gloss": "床"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "wet",
+          "gloss": "ぬれている"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.listening.4",
+      "en": "The farm reported that the road was clear at dawn. It has snowed since then. Please call before you leave.",
+      "ja": "農場から夜明けには道に雪がなかったとの報告がありました。その後雪が降りました。出発前に電話してください。",
+      "analysis": "夜明けの報告とその後の降雪をつなぎます。今通れないとまでは言っていません。",
+      "audio": {
+        "id": "L05-U04-line-4",
+        "rightsRef": "formant",
+        "sha256": "59259a033d2483e0c07fdbf4f241caed18ff9198c7b6cd66dc4007e795115f18",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.time"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "farm",
+          "gloss": "農場"
+        },
+        {
+          "surface": "reported",
+          "gloss": "報告する"
+        },
+        {
+          "surface": "that",
+          "gloss": "報告の内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "road",
+          "gloss": "道"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "clear",
+          "gloss": "雪などのない"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜の時点で"
+        },
+        {
+          "surface": "dawn",
+          "gloss": "夜明け"
+        },
+        {
+          "surface": "It",
+          "gloss": "それを指す。天気の文では訳さない"
+        },
+        {
+          "surface": "has",
+          "gloss": "過去分詞と使い現在完了を表す"
+        },
+        {
+          "surface": "snowed",
+          "gloss": "雪が降った"
+        },
+        {
+          "surface": "since",
+          "gloss": "〜以来"
+        },
+        {
+          "surface": "then",
+          "gloss": "その時"
+        },
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "leave",
+          "gloss": "出発する"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.usage.subsequent.example",
+      "en": "The report mentions a dirty room and a subsequent infection.",
+      "ja": "報告書には汚れた部屋と、その後の感染について記載があります。",
+      "analysis": "subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "audio": {
+        "id": "L05-U04-line-5",
+        "rightsRef": "formant",
+        "sha256": "9429f05a555a4e7661a2f0a85bebe22dc0a03e7bc2aac318d6aca9a20426e00d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.usage.subsequent"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "report",
+          "gloss": "報告書"
+        },
+        {
+          "surface": "mentions",
+          "gloss": "言及する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "dirty",
+          "senseRef": "L05-U04.scene.dirty"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "subsequent",
+          "senseRef": "L05-U04.scene.subsequent"
+        },
+        {
+          "surface": "infection",
+          "senseRef": "L05-U04.scene.infection"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.usage.broadcast.example",
+      "en": "The station regularly broadcasts local employment statistics.",
+      "ja": "その局は地元の雇用統計を定期的に放送しています。",
+      "analysis": "一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "audio": {
+        "id": "L05-U04-line-6",
+        "rightsRef": "formant",
+        "sha256": "db0dbc450b144bbd257002750ca3184f07710c242924709420ba09f797358448",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.usage.broadcast"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "station",
+          "gloss": "放送局"
+        },
+        {
+          "surface": "regularly",
+          "senseRef": "L05-U04.scene.regularly"
+        },
+        {
+          "surface": "broadcasts",
+          "senseRef": "L05-U04.scene.broadcast"
+        },
+        {
+          "surface": "local",
+          "gloss": "地元の"
+        },
+        {
+          "surface": "employment",
+          "gloss": "雇用"
+        },
+        {
+          "surface": "statistics",
+          "senseRef": "L05-U04.scene.statistic"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.usage.membership.example",
+      "en": "Blind visitors can use the resort pool without a club membership.",
+      "ja": "目の見えない来訪者はクラブの会員でなくてもリゾートのプールを利用できます。",
+      "analysis": "without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "audio": {
+        "id": "L05-U04-line-7",
+        "rightsRef": "formant",
+        "sha256": "0e074f395bd200c991773ea11cbda6bb7ab22e088eab740406d49582382b927f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.usage.membership"
+      ],
+      "tokens": [
+        {
+          "surface": "Blind",
+          "senseRef": "L05-U04.scene.blind"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる。"
+        },
+        {
+          "surface": "use",
+          "gloss": "利用する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "resort",
+          "senseRef": "L05-U04.scene.resort"
+        },
+        {
+          "surface": "pool",
+          "gloss": "プール"
+        },
+        {
+          "surface": "without",
+          "gloss": "〜なしで"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "club",
+          "gloss": "クラブ"
+        },
+        {
+          "surface": "membership",
+          "senseRef": "L05-U04.scene.membership"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.usage.iron.example",
+      "en": "We ordered a small quantity of pure iron.",
+      "ja": "少量の純鉄を注文しました。",
+      "analysis": "物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "audio": {
+        "id": "L05-U04-line-8",
+        "rightsRef": "formant",
+        "sha256": "c201b182ae1eec0e48dddac8a96b2269c2ca3d7a8cdd0790481d09624ce114e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.usage.iron"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "ordered",
+          "gloss": "注文した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さい"
+        },
+        {
+          "surface": "quantity",
+          "senseRef": "L05-U04.scene.quantity"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "pure",
+          "senseRef": "L05-U04.scene.pure"
+        },
+        {
+          "surface": "iron",
+          "senseRef": "L05-U04.scene.iron"
+        }
+      ]
+    },
+    {
+      "id": "L05-U04.usage.ally.example",
+      "en": "Our new ally called the plan to improve efficiency a bloody mess.",
+      "ja": "新しい協力者は効率改善案をまったくのめちゃくちゃだと評しました。",
+      "analysis": "英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "audio": {
+        "id": "L05-U04-line-9",
+        "rightsRef": "formant",
+        "sha256": "b2ca319a1f411bd0620df16690f8b4e09b5dbea2a03ae3450557abdf5ba96e20",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U04.usage.ally"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい。"
+        },
+        {
+          "surface": "ally",
+          "senseRef": "L05-U04.scene.ally"
+        },
+        {
+          "surface": "called",
+          "gloss": "〜と評した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画。動詞なら計画を立てる。"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するための"
+        },
+        {
+          "surface": "improve",
+          "gloss": "向上させる"
+        },
+        {
+          "surface": "efficiency",
+          "senseRef": "L05-U04.scene.efficiency"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "bloody",
+          "senseRef": "L05-U04.scene.bloody"
+        },
+        {
+          "surface": "mess",
+          "gloss": "めちゃくちゃなもの"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "At six the cook reported that the soup was cold. 7時のスープの温度は分かりますか。",
+      "answer": "分かりません。",
+      "reason": "6時の報告から、温め直したとも、まだ冷たいとも言えません。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「時制・相の談話的な使い分け」の手掛かりを探します。",
+      "answer": "人 ＋ reported that ＋ 当時の状況を示す文。続けて今の状況を別の文で述べる。",
+      "reason": "仕事の引き継ぎや調査で、確かめた内容を伝えるときに使います。report の後ろに問題を表す名詞を直接置く形と、that に続けて一つの文を入れる形があります。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading",
+        "L05-U04-goal-listening",
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.scene.subsequent",
+        "L05-U04.scene.infection",
+        "L05-U04.scene.dirty",
+        "L05-U04.scene.broadcast",
+        "L05-U04.scene.regularly",
+        "L05-U04.scene.statistic",
+        "L05-U04.scene.membership",
+        "L05-U04.scene.resort",
+        "L05-U04.scene.blind",
+        "L05-U04.scene.iron",
+        "L05-U04.scene.pure",
+        "L05-U04.scene.quantity",
+        "L05-U04.scene.ally",
+        "L05-U04.scene.bloody",
+        "L05-U04.scene.efficiency",
+        "L05-U04.time",
+        "L05-U04.usage.subsequent",
+        "L05-U04.usage.broadcast",
+        "L05-U04.usage.membership",
+        "L05-U04.usage.iron",
+        "L05-U04.usage.ally",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。昨日、運転手がかばんが一つ見当たらないと報告しました。今は全部そろっています。",
+      "answer": "Yesterday the driver reported that one bag was missing. Now we have all the bags.",
+      "reason": "Yesterday と Now を対にします。was missing は運転手が伝えた時点での不足です。後半の have の次は物なので、今そろっているという現在形です。見つかった時刻は分かりません。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading",
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04-completion",
+      "stage": "completion",
+      "prompt": "担当者が昨日、箱が空だと報告しました。今は満杯です。Yesterday the clerk ___ that the box was empty. It is full now. の空所に report を適切な形で入れます。",
+      "answer": "reported",
+      "reason": "報告自体が昨日なので過去形にします。後ろの is は今を示しています。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading",
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "報告した人と、報告した時の状態を英語で復唱します。今の状態も付けます。",
+      "answer": "The guard reported that the gate was open. It is closed now.",
+      "reason": "最初の文の中は過去の状態です。now を目立たせて、今との違いを伝えます。　音声を確認　Last night the guard reported that the gate was open. It is closed now.　昨夜、警備員は門が開いていると報告しました。今は閉まっています。",
+      "objectiveRefs": [
+        "L05-U04-goal-listening",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ],
+      "sentenceRef": "L05-U04.listening.1"
+    },
+    {
+      "id": "L05-U04.usage.subsequent.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。報告書には汚れた部屋と、その後の感染について記載があります。",
+      "answer": "The report mentions a dirty room and a subsequent infection.",
+      "reason": "subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.subsequent",
+        "L05-U04.scene.subsequent",
+        "L05-U04.scene.infection",
+        "L05-U04.scene.dirty"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.broadcast.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その局は地元の雇用統計を定期的に放送しています。",
+      "answer": "The station regularly broadcasts local employment statistics.",
+      "reason": "一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.broadcast",
+        "L05-U04.scene.broadcast",
+        "L05-U04.scene.regularly",
+        "L05-U04.scene.statistic"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.membership.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。目の見えない来訪者はクラブの会員でなくてもリゾートのプールを利用できます。",
+      "answer": "Blind visitors can use the resort pool without a club membership.",
+      "reason": "without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.membership",
+        "L05-U04.scene.membership",
+        "L05-U04.scene.resort",
+        "L05-U04.scene.blind"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.iron.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。少量の純鉄を注文しました。",
+      "answer": "We ordered a small quantity of pure iron.",
+      "reason": "物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.iron",
+        "L05-U04.scene.iron",
+        "L05-U04.scene.pure",
+        "L05-U04.scene.quantity"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.ally.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。新しい協力者は効率改善案をまったくのめちゃくちゃだと評しました。",
+      "answer": "Our new ally called the plan to improve efficiency a bloody mess.",
+      "reason": "英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.ally",
+        "L05-U04.scene.ally",
+        "L05-U04.scene.bloody",
+        "L05-U04.scene.efficiency"
+      ]
+    },
+    {
+      "id": "L05-U04-processing",
+      "stage": "processing",
+      "prompt": "On Friday the club reported that the race was full. Two runners have left the team since then. The club has not opened the race to new runners yet. この知らせを見て、今から二人分の参加申し込みができると案内してよいですか。",
+      "answer": "まだ案内できません。金曜は定員に達しており、その後二人がチームを離れましたが、新しい参加の受付は始まっていません。",
+      "reason": "since then は金曜から今までの変化、has not と yet は今まで実現していないことを示します。チームの人数と大会の募集状況は別です。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04-audio-task-1",
+      "stage": "listening",
+      "prompt": "済んだ連絡と、まだ済んでいない行動を区別します。何回という数はどちらに掛かりますか。",
+      "answer": "店からの報告の後、二度電話しました。品物の受け取りはまだです。",
+      "reason": "twice は called に付きます。nobody が受け取った人はいないと示します。　音声を確認　At eight the shop reported that the order was ready. We have called twice since then, but nobody has picked up the order.　8時に店は注文の品の準備ができたと報告しました。それから二度電話しましたが、誰も受け取りに来ていません。",
+      "objectiveRefs": [
+        "L05-U04-goal-listening"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ],
+      "sentenceRef": "L05-U04.listening.2"
+    },
+    {
+      "id": "L05-U04-writing",
+      "stage": "writing",
+      "prompt": "月初に庭師が花はまだ咲いていないと報告し、今は赤い花が見えると、見学を待つ友人に二文で伝えます。",
+      "answer": "At the start of the month the gardener reported that there were no flowers yet. Now I can see red flowers.",
+      "reason": "報告時の不在と今見える事実を分け、咲いた日は推測しません。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time"
+      ]
+    },
+    {
+      "id": "L05-U04-speaking",
+      "stage": "speaking",
+      "prompt": "練習場の係として、昨日はコートがぬれていたが今は乾いていると伝えます。「すぐ使えるの」と問われたら、予約を確かめると答えます。",
+      "answer": "The court was wet yesterday. It is dry now. Let me check the bookings first.",
+      "reason": "yesterday と now を対にし、乾いたことから利用の可否まで決めません。",
+      "objectiveRefs": [
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。昨日、運転手がかばんが一つ見当たらないと報告しました。今は全部そろっています。",
+      "answer": "Yesterday the driver reported that one bag was missing. Now we have all the bags.",
+      "reason": "例えば Yesterday と Now を対比するとき、二語の強い音節を周りより少し長く、はっきり出して、基準時が切り替わるところを相手に伝えます。",
+      "objectiveRefs": [
+        "L05-U04-goal-listening",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ],
+      "sentenceRef": "L05-U04.worked"
+    },
+    {
+      "id": "L05-U04-audio-task-2",
+      "stage": "revisit",
+      "prompt": "二つの曜日を順に復唱します。今も修理中だと伝えてよいですか。",
+      "answer": "Sunday, Tuesday. 修理は終わっています。まだぬれているのは床です。",
+      "reason": "reported の目的語は問題を表す名詞です。still が付く wet は修理後の床の状態です。　音声を確認　The team reported a leak on Sunday. We fixed it on Tuesday. The floor is still wet.　チームは日曜日に水漏れを報告しました。火曜日に直しました。床はまだぬれています。",
+      "objectiveRefs": [
+        "L05-U04-goal-listening",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ],
+      "sentenceRef": "L05-U04.listening.3"
+    },
+    {
+      "id": "L05-U04.usage.subsequent.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その後に書いた感染に関する報告で、看護師は汚れた床に触れましたか。",
+      "answer": "Did the nurse mention the dirty floor in her subsequent report on infections?",
+      "reason": "最初の用例と比べましょう。The report mentions a dirty room and a subsequent infection.　subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.usage.subsequent",
+        "L05-U04.scene.subsequent",
+        "L05-U04.scene.infection",
+        "L05-U04.scene.dirty"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.broadcast.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。最新の貿易統計を定期的に放送していますか。",
+      "answer": "Do they broadcast the latest trade statistics regularly?",
+      "reason": "最初の用例と比べましょう。The station regularly broadcasts local employment statistics.　一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.usage.broadcast",
+        "L05-U04.scene.broadcast",
+        "L05-U04.scene.regularly",
+        "L05-U04.scene.statistic"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.membership.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。そのリゾートには目の見えない宿泊客向けの無料会員制度がありますか。",
+      "answer": "Does the resort offer free membership to blind guests?",
+      "reason": "最初の用例と比べましょう。Blind visitors can use the resort pool without a club membership.　without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.usage.membership",
+        "L05-U04.scene.membership",
+        "L05-U04.scene.resort",
+        "L05-U04.scene.blind"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.iron.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。もっと多くの純鉄を買うといくらですか。",
+      "answer": "How much would a larger quantity of pure iron cost?",
+      "reason": "最初の用例と比べましょう。We ordered a small quantity of pure iron.　物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.usage.iron",
+        "L05-U04.scene.iron",
+        "L05-U04.scene.pure",
+        "L05-U04.scene.quantity"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.ally.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。協力者の一人は、私たちが出した効率の数値をばかばかしいと評しました。",
+      "answer": "One ally said our efficiency figures were a bloody joke.",
+      "reason": "最初の用例と比べましょう。Our new ally called the plan to improve efficiency a bloody mess.　英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "objectiveRefs": [
+        "L05-U04-goal-writing"
+      ],
+      "targets": [
+        "L05-U04.usage.ally",
+        "L05-U04.scene.ally",
+        "L05-U04.scene.bloody",
+        "L05-U04.scene.efficiency"
+      ]
+    },
+    {
+      "id": "L05-U04-audio-task-3",
+      "stage": "transfer",
+      "prompt": "運転手に、以前の道路状況をそのまま使えない理由を英文でメモし、農場への確認を口頭で頼んでください。",
+      "answer": "It has snowed since dawn. Please call the farm before you leave.",
+      "reason": "夜明けの報告とその後の降雪をつなぎます。今通れないとまでは言っていません。　音声を確認　The farm reported that the road was clear at dawn. It has snowed since then. Please call before you leave.　農場から夜明けには道に雪がなかったとの報告がありました。その後雪が降りました。出発前に電話してください。",
+      "objectiveRefs": [
+        "L05-U04-goal-listening",
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ],
+      "sentenceRef": "L05-U04.listening.4"
+    },
+    {
+      "id": "L05-U04-transfer",
+      "stage": "transfer",
+      "prompt": "案内係です。At noon the manager reported that the stage was ready. We are still testing the sound. と届きました。準備ができたとの報告と今進行中のことを英語で掲示し、入場時刻も分かるかを聞かれたら口頭で答えます。",
+      "answer": "At noon the manager reported that the stage was ready. We are still testing the sound. I don't know when you can come in yet.",
+      "reason": "舞台の準備に関する報告には時点を添え、今の音の検査と分けます。時刻を表す at noon は報告の時刻で、入場の時刻ではありません。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading",
+        "L05-U04-goal-writing",
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.focus.report",
+        "L05-U04.time",
+        "L05-U04.sound.before"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.subsequent.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。汚れたタオルが見つかりました。その後の調査で感染の記載はありましたか。",
+      "answer": "We found dirty towels. Did the subsequent review mention any infections?",
+      "reason": "最初の用例と比べましょう。The report mentions a dirty room and a subsequent infection.　subsequent は時間的に後だということだけを示します。先に述べた汚れが原因だったかは順番だけから決められません。",
+      "objectiveRefs": [
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.subsequent",
+        "L05-U04.scene.subsequent",
+        "L05-U04.scene.infection",
+        "L05-U04.scene.dirty"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.broadcast.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。市に関する統計値を一つ定期的に放送しています。あなたならどの数値を選びますか。",
+      "answer": "We regularly broadcast one statistic about the city. Which figure would you choose?",
+      "reason": "最初の用例と比べましょう。The station regularly broadcasts local employment statistics.　一つの統計値なら a statistic。複数の数値をまとめて示すときは statistics を使います。regularly だけから放送回数は決まりません。",
+      "objectiveRefs": [
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.broadcast",
+        "L05-U04.scene.broadcast",
+        "L05-U04.scene.regularly",
+        "L05-U04.scene.statistic"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.membership.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。目の見えない宿泊客が読める形式の入会用紙を求めています。リゾートの誰に相談できますか。",
+      "answer": "A blind guest needs the membership form in a format she can read. Who at the resort can help?",
+      "reason": "最初の用例と比べましょう。Blind visitors can use the resort pool without a club membership.　without の後に名詞を置き、なくてよい条件を示せます。blind はここでは人を説明する形容詞。必要な支援は本人に確かめます。",
+      "objectiveRefs": [
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.membership",
+        "L05-U04.scene.membership",
+        "L05-U04.scene.resort",
+        "L05-U04.scene.blind"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.iron.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。注文書には純鉄とありますが、量が抜けています。確認してもらえますか。",
+      "answer": "Our order says pure iron, but the quantity is missing. Could you check it?",
+      "reason": "最初の用例と比べましょう。We ordered a small quantity of pure iron.　物質を示す iron に数量の s を直接付けず、a small quantity of で少量と表します。pure は材料の純度についての説明です。",
+      "objectiveRefs": [
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.iron",
+        "L05-U04.scene.iron",
+        "L05-U04.scene.pure",
+        "L05-U04.scene.quantity"
+      ]
+    },
+    {
+      "id": "L05-U04.usage.ally.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。協力者が効率化の取り組みをひどい悪夢だと評しました。失礼にならないようどう報告しますか。",
+      "answer": "An ally described our drive for efficiency as a bloody nightmare. How would you report that politely?",
+      "reason": "最初の用例と比べましょう。Our new ally called the plan to improve efficiency a bloody mess.　英国などのくだけた発話で bloody は強い感情を添えます。失礼に響くことがあるので、報告では was very critical of the plan のように評価の強さを保って言い換えます。",
+      "objectiveRefs": [
+        "L05-U04-goal-speaking"
+      ],
+      "targets": [
+        "L05-U04.usage.ally",
+        "L05-U04.scene.ally",
+        "L05-U04.scene.bloody",
+        "L05-U04.scene.efficiency"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U04.column.1",
+      "title": "過去の報告は今を否定するか",
+      "category": "時制の意味論と語用論",
+      "depth": "synthesis",
+      "summaryQuestion": "報告の中で was を使うと、もうその状態ではないと約束したことになるか。",
+      "requiredUnitRefs": [
+        "L05-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U04-goal-reading",
+        "L05-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "報告の中で was を使うと、もうその状態ではないと約束したことになるか。",
+          "answerRefs": [
+            "L05-U04.column.1.p2",
+            "L05-U04.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U04.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U04.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U04.column.1.p1",
+          "type": "connection",
+          "body": "展示室を閉める係が、案内所に鍵を届けました。あとで職員が The guide reported that the room was closed.（案内人が部屋は閉まっていると報告しました）と書きました。ここに It is still closed.（まだ閉まっています）と付け足したら、書き直しを求めますか。別の紙には It is open now.（今は開いています）と補ってみます。二枚のうち片方だけが矛盾するなら、was のおかげで今の様子も当てられそうです。"
+        },
+        {
+          "id": "L05-U04.column.1.p2",
+          "type": "mechanism",
+          "body": "「過去」を見る窓が二つあります。報告した時刻を昨日の三時、紙を読む時刻を今日の十時に固定します。一枚目の筋書きでは昨日からずっと閉まったままです。二枚目では今朝九時に開きました。どちらの筋書きでも、昨日三時に係が見た札には「閉室」と書いてあります。報告の動詞 reported に合わせて当時の言葉を過去形で伝えると、二つの筋書きが同じ一文で始まります。"
+        },
+        {
+          "id": "L05-U04.column.1.p3",
+          "type": "evidence",
+          "body": "British Council の間接話法の解説には、今も成り立つことを昔の話に織り込む例があります。お気に入りの俳優や訪ねるのが好きな街を伝える箇所に、現在形を選ぶ版と過去形を選ぶ版が並びます。まだ成り立つ場合にも過去形が使えるなら、過去形を見ただけで今は違うと結論する規則には反例があります。展示室は、その違いを時刻表で確認できるように作った例です。"
+        },
+        {
+          "id": "L05-U04.column.1.p4",
+          "type": "alternative",
+          "body": "それでも過去形から今は違う気がするなら、質問の違いを試せます。「昨日、案内人は何と言ったの」に対する一文なら、昨日の報告を再現すれば用が済みます。「今、入れますか」に同じ一文だけで答えると、知っているなら今の状態を言うはずだ、と感じるかもしれません。ここから生じる推測も二通りです。開いたのを知っているのに曖昧にしたのかもしれませんし、今日まだ見ていないのかもしれません。"
+        },
+        {
+          "id": "L05-U04.column.1.p5",
+          "type": "limitations",
+          "body": "過去形が今の状態を否定するという説は、今も閉まったままの紙で退けられます。質問によって受け手の予想が変わるという説は、質問だけを変えて読者の判断を集める余地があり、ここでは測っていません。さらに報告自体が誤っていた可能性も残ります。実際に入れるかという問いには、今の札と入室の許可を確かめて答えるのが確実です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U04.column.1.c1",
+          "statement": "過去の発言に含まれる情報が今も成り立つ場合、報告の中で現在形も過去形も選べることがある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicSay",
+              "locator": "Tenses in reported speech、今も成り立つ内容に対する二通りの時制の例",
+              "relation": "閉室が継続している場合を使って、過去形から現在の否定を導く予測を検査した。"
+            }
+          ],
+          "limitations": "どの質問でどの読みが好まれるかの実測でも、すべての報告で二つの時制を自由に交換できるという主張でもない。",
+          "blockRef": "L05-U04.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "basicSay"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U04.column.2",
+      "title": "帰ってきた人はどこにいるか",
+      "category": "時制と相・情報の更新",
+      "depth": "synthesis",
+      "summaryQuestion": "has been to が表す帰りと、今ここにいるという判断にはどれだけ隔たりがあるか。",
+      "requiredUnitRefs": [
+        "L05-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U04-goal-reading",
+        "L05-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "has been to が表す帰りと、今ここにいるという判断にはどれだけ隔たりがあるか。",
+          "answerRefs": [
+            "L05-U04.column.2.p2",
+            "L05-U04.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U04.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U04.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U04.column.2.p1",
+          "type": "connection",
+          "body": "港の案内所で係員の居場所を尋ねると、机に二枚の付箋がありました。片方には Jo has gone to the pier.（ジョーは桟橋へ行っています）、もう片方には Jo has been to the pier.（ジョーは桟橋に行ってきました）とあります。どちらも時刻がありません。ジョーが机に戻ったと書き込むならどちらの付箋でしょうか。それが分かれば、今すぐ机まで行って会えるでしょうか。"
+        },
+        {
+          "id": "L05-U04.column.2.p2",
+          "type": "mechanism",
+          "body": "一つの外出に、机を離れる、桟橋に着く、机に戻る、という三つの印を付けます。出発地点をこの机と決めた場面で、gone を使った近況の知らせは、往復がまだ閉じていない所に置けます。been を使った帰着の報告は、往復が閉じた後に置けます。片方の付箋にある has を過去形だと考えて区別したくなるかもしれませんが、has は両方に共通です。違うのはその次の一語です。"
+        },
+        {
+          "id": "L05-U04.column.2.p3",
+          "type": "evidence",
+          "body": "British Council の現在完了の説明は、行って帰ったことを述べる形と、出かけた人が戻っていないことを述べる形を対比します。前者には過去の訪問経験を尋ねる使い方も示されます。帰着を含めて語れる範囲は広く、直前の一往復に限りません。そこで「もう机にいる」という予想がどの条件で外れるのかを、外出の回数と書き置きの時刻を変えて確かめます。"
+        },
+        {
+          "id": "L05-U04.column.2.p4",
+          "type": "alternative",
+          "body": "まず一回だけ往復した直後に been の付箋を書き、机に座ったまま待ちます。次に同じ紙を残して、ジョーは食堂に出かけます。桟橋から戻ったという記録を消さなくても、机にはいない場面を作れます。逆に gone の紙が朝書かれたのなら、昼に戻った後も、紙を片付け忘れただけという説明ができます。戻った人かどうかと、紙が届くまでの遅れの二つを一度に変えると、どちらが誤解の原因か分かりません。"
+        },
+        {
+          "id": "L05-U04.column.2.p5",
+          "type": "limitations",
+          "body": "書かれた時点の一往復については、帰りも含めている付箋を been の方に絞れます。ただし、出発点が机という条件を外せば、どこに戻ったかさえ変わります。gone でも途中で足止めされれば、桟橋にいるとは限りません。今日の訪問か、出た場所はどこか、いつの連絡か、その後の移動はないかの順で確認すると、所在を尋ねるのに不足していた情報が見えてきます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U04.column.2.c1",
+          "statement": "訪問から戻ったことを含めていう have been と、出かけてまだ戻っていない場合の have gone を区別する用法がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicPerf",
+              "locator": "have been and have gone、訪問からの帰りと訪問経験の例",
+              "relation": "付箋に書かれた時点と今の時点を離し、往復を終えたという情報がどの時点まで有効かを調べた。"
+            }
+          ],
+          "limitations": "机を出発点とする状況は作例で、全用法やあらゆる話し手の位置を説明するものではない。",
+          "blockRef": "L05-U04.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "basicPerf"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

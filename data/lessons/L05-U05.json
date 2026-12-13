@@ -1,0 +1,1848 @@
+{
+  "schemaVersion": 1,
+  "id": "L05-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bAlthough",
+    "dailyLink",
+    "basicTime",
+    "bPragmatics",
+    "ngsl"
+  ],
+  "introduction": "古い端末で資料を読めるようにしてほしいという相談です。出来ないことを一つ聞いても、すぐに作業を断る必要はありません。案内を読み、今分かっている制約と、まだ満たせるか分からない条件を分けて、実行できそうな案を伝えてください。",
+  "summary": "提案の根拠を説明するとき、すでに起きたことまで「もし」と言い換えていませんか。判断に迷った一文は、確かめたことと今後確かめることの二行に分けてください。翌日は別の案内で同じ区別を試しましょう。",
+  "words": [
+    {
+      "id": "L05-U05.focus.although",
+      "lemma": "although",
+      "pos": "接続詞",
+      "forms": [
+        "although"
+      ],
+      "ipa": "/ɑlˈðoʊ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-although",
+        "rightsRef": "formant",
+        "sha256": "6632272585f433556bb10c29b487cf9d27237d14a3672640dbd3f59ce07fa5b9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜ではあるが",
+      "register": "説明や書き言葉によく使います。although の節では不利な事情を認めつつ、それでも成り立つことを別の節で述べられます。ここでは機器が古くても、条件が整えば案内を読めます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 278。語義別の順位ではありません。",
+      "pattern": "Although this computer is old, we can read the guide if we download the text version.　このコンピューターは古いですが、文字だけの版をダウンロードすれば案内を読めます。",
+      "exampleRef": "L05-U05.worked"
+    },
+    {
+      "id": "L05-U05.scene.bend",
+      "lemma": "bend",
+      "pos": "動詞",
+      "forms": [
+        "bend",
+        "bends"
+      ],
+      "ipa": "/bɛnd/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U05-term-bend",
+        "rightsRef": "formant",
+        "sha256": "1345eebd3dbf9f371d83c57aae75d8cccee2a00415c4a8cd7e27c658e315e36c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "曲がる",
+      "register": "bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "selection": "NGSL 1.2 見出し順位 2268。語義別の順位ではありません。",
+      "pattern": "These lines are parallel until one bends to the left.　片方が左に曲がるまでは二本の線は平行です。",
+      "exampleRef": "L05-U05.usage.bend.example"
+    },
+    {
+      "id": "L05-U05.scene.parallel",
+      "lemma": "parallel",
+      "pos": "形容詞",
+      "forms": [
+        "parallel"
+      ],
+      "ipa": "/ˈpærəlɛl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U05-term-parallel",
+        "rightsRef": "formant",
+        "sha256": "4cf4314291f766e09fb8f9576f862f7481900b226cc700825e8c36b756bf6103",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "平行な",
+      "register": "bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "selection": "NGSL 1.2 見出し順位 2279。語義別の順位ではありません。",
+      "pattern": "These lines are parallel until one bends to the left.　片方が左に曲がるまでは二本の線は平行です。",
+      "exampleRef": "L05-U05.usage.bend.example"
+    },
+    {
+      "id": "L05-U05.scene.briefly",
+      "lemma": "briefly",
+      "pos": "副詞",
+      "forms": [
+        "briefly"
+      ],
+      "ipa": "/ˈbrifli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-briefly",
+        "rightsRef": "formant",
+        "sha256": "a9a2c2ac70d4bc92f40a107d918e66e0f546a202efc7d83da832833b4dc364b9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "短時間だけ",
+      "register": "rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "selection": "NGSL 1.2 見出し順位 2270。語義別の順位ではありません。",
+      "pattern": "The alarm disturbed us only briefly.　警報音で私たちの作業が中断したのはわずかな間でした。",
+      "exampleRef": "L05-U05.usage.briefly.example"
+    },
+    {
+      "id": "L05-U05.scene.alarm",
+      "lemma": "alarm",
+      "pos": "名詞",
+      "forms": [
+        "alarm"
+      ],
+      "ipa": "/əˈlɑrm/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-alarm",
+        "rightsRef": "formant",
+        "sha256": "1f0e2d65c82b28a708f422573747b78b905e62a0b958ed142c477d43bcc2b5e6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "警報音",
+      "register": "rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "selection": "NGSL 1.2 見出し順位 2271。語義別の順位ではありません。",
+      "pattern": "The alarm disturbed us only briefly.　警報音で私たちの作業が中断したのはわずかな間でした。",
+      "exampleRef": "L05-U05.usage.briefly.example"
+    },
+    {
+      "id": "L05-U05.scene.disturb",
+      "lemma": "disturb",
+      "pos": "動詞",
+      "forms": [
+        "disturb",
+        "disturbed"
+      ],
+      "ipa": "/dɪˈstɝb/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-disturb",
+        "rightsRef": "formant",
+        "sha256": "2dd47aff8ae65791aa63303164136d1b767a216158ebf46e757a18bb5ece3e85",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "邪魔をする",
+      "register": "rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "selection": "NGSL 1.2 見出し順位 2272。語義別の順位ではありません。",
+      "pattern": "The alarm disturbed us only briefly.　警報音で私たちの作業が中断したのはわずかな間でした。",
+      "exampleRef": "L05-U05.usage.briefly.example"
+    },
+    {
+      "id": "L05-U05.scene.sustain",
+      "lemma": "sustain",
+      "pos": "動詞",
+      "forms": [
+        "sustain",
+        "sustains"
+      ],
+      "ipa": "/səˈsteɪn/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-sustain",
+        "rightsRef": "formant",
+        "sha256": "0fa87778b465eda3f9dac418af9c32eedb0e97eeb8482d2bcf1a147276858621",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "維持する",
+      "register": "help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "selection": "NGSL 1.2 見出し順位 2273。語義別の順位ではありません。",
+      "pattern": "Can one sponsor sustain the entire project on poverty?　一人の支援者で貧困問題の事業全体を維持できますか。",
+      "exampleRef": "L05-U05.usage.sustain.example"
+    },
+    {
+      "id": "L05-U05.scene.poverty",
+      "lemma": "poverty",
+      "pos": "名詞",
+      "forms": [
+        "poverty"
+      ],
+      "ipa": "/ˈpɑvɚti/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U05-term-poverty",
+        "rightsRef": "formant",
+        "sha256": "bf7f2a2919289067e37fbffaf62eea7a64b3a927e46a7058cca5db48259e9a05",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "貧困",
+      "register": "help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "selection": "NGSL 1.2 見出し順位 2275。語義別の順位ではありません。",
+      "pattern": "Can one sponsor sustain the entire project on poverty?　一人の支援者で貧困問題の事業全体を維持できますか。",
+      "exampleRef": "L05-U05.usage.sustain.example"
+    },
+    {
+      "id": "L05-U05.scene.sponsor",
+      "lemma": "sponsor",
+      "pos": "名詞",
+      "forms": [
+        "sponsor",
+        "sponsors"
+      ],
+      "ipa": "/ˈspɑnsɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-sponsor",
+        "rightsRef": "formant",
+        "sha256": "7d524d3a93db38ec8f7cce4588796c80af929b7a6f803f46456c493a54d00e2e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "資金援助者",
+      "register": "help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "selection": "NGSL 1.2 見出し順位 2281。語義別の順位ではありません。",
+      "pattern": "Can one sponsor sustain the entire project on poverty?　一人の支援者で貧困問題の事業全体を維持できますか。",
+      "exampleRef": "L05-U05.usage.sustain.example"
+    },
+    {
+      "id": "L05-U05.scene.mature",
+      "lemma": "mature",
+      "pos": "形容詞",
+      "forms": [
+        "mature"
+      ],
+      "ipa": "/məˈtʃʊr/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-mature",
+        "rightsRef": "formant",
+        "sha256": "03f2c9ae6dac849ac185f7268902ebe410c8bd932cc6c96b0857c7f7859ace70",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "成熟した",
+      "register": "mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "selection": "NGSL 1.2 見出し順位 2269。語義別の順位ではありません。",
+      "pattern": "Is it crazy for a new dealer to enter a mature market?　新しい販売業者が成熟市場に参入するのは無謀でしょうか。",
+      "exampleRef": "L05-U05.usage.mature.example"
+    },
+    {
+      "id": "L05-U05.scene.crazy",
+      "lemma": "crazy",
+      "pos": "形容詞",
+      "forms": [
+        "crazy"
+      ],
+      "ipa": "/ˈkreɪzi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-crazy",
+        "rightsRef": "formant",
+        "sha256": "0b03037dd43a50b5d6bdadc838667291f864df1d9d4342d7698c565ca67b7ca8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "とんでもない",
+      "register": "mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "selection": "NGSL 1.2 見出し順位 2276。語義別の順位ではありません。",
+      "pattern": "Is it crazy for a new dealer to enter a mature market?　新しい販売業者が成熟市場に参入するのは無謀でしょうか。",
+      "exampleRef": "L05-U05.usage.mature.example"
+    },
+    {
+      "id": "L05-U05.scene.dealer",
+      "lemma": "dealer",
+      "pos": "名詞",
+      "forms": [
+        "dealer",
+        "dealers"
+      ],
+      "ipa": "/ˈdilɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-dealer",
+        "rightsRef": "formant",
+        "sha256": "40cd17d1bba3c65fb682a9d3b2c3c4e8ae24269e980bad6bf2571645edcc7c92",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "販売業者",
+      "register": "mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "selection": "NGSL 1.2 見出し順位 2284。語義別の順位ではありません。",
+      "pattern": "Is it crazy for a new dealer to enter a mature market?　新しい販売業者が成熟市場に参入するのは無謀でしょうか。",
+      "exampleRef": "L05-U05.usage.mature.example"
+    },
+    {
+      "id": "L05-U05.scene.gender",
+      "lemma": "gender",
+      "pos": "名詞",
+      "forms": [
+        "gender"
+      ],
+      "ipa": "/ˈdʒɛndɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-gender",
+        "rightsRef": "formant",
+        "sha256": "5cc8dceb5d7a0f1ab87e2328de867b56d91ce4557c3a601de28fcc43b357419b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ジェンダー",
+      "register": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2280。語義別の順位ではありません。",
+      "pattern": "Are the figures cited in the newly released report on gender accurate?　新たに発表されたジェンダーに関する報告書が引用した数値は正確ですか。",
+      "exampleRef": "L05-U05.usage.gender.example"
+    },
+    {
+      "id": "L05-U05.scene.newly",
+      "lemma": "newly",
+      "pos": "副詞",
+      "forms": [
+        "newly"
+      ],
+      "ipa": "/ˈnuli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L05-U05-term-newly",
+        "rightsRef": "formant",
+        "sha256": "629cf07ca6b80da6bfece2a10bfabc43ccd187bb883a96360caa4105506c81c3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "新たに",
+      "register": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2278。語義別の順位ではありません。",
+      "pattern": "Are the figures cited in the newly released report on gender accurate?　新たに発表されたジェンダーに関する報告書が引用した数値は正確ですか。",
+      "exampleRef": "L05-U05.usage.gender.example"
+    },
+    {
+      "id": "L05-U05.scene.cite",
+      "lemma": "cite",
+      "pos": "動詞",
+      "forms": [
+        "cite",
+        "cited"
+      ],
+      "ipa": "/saɪt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L05-U05-term-cite",
+        "rightsRef": "formant",
+        "sha256": "3d3c110c5e3f9185551cd8adcb5177e609d8a8b77720e34308084404aefe0aeb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "引用する",
+      "register": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2277。語義別の順位ではありません。",
+      "pattern": "Are the figures cited in the newly released report on gender accurate?　新たに発表されたジェンダーに関する報告書が引用した数値は正確ですか。",
+      "exampleRef": "L05-U05.usage.gender.example"
+    },
+    {
+      "id": "L05-U05.scene.accurate",
+      "lemma": "accurate",
+      "pos": "形容詞",
+      "forms": [
+        "accurate"
+      ],
+      "ipa": "/ˈækjərət/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L05-U05-term-accurate",
+        "rightsRef": "formant",
+        "sha256": "8f4e24f5772b82825ce744dc809ea9c9e7f6d68fc4d97f895b3a2bf6eb2a9acb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "正確な",
+      "register": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "selection": "NGSL 1.2 見出し順位 2283。語義別の順位ではありません。",
+      "pattern": "Are the figures cited in the newly released report on gender accurate?　新たに発表されたジェンダーに関する報告書が引用した数値は正確ですか。",
+      "exampleRef": "L05-U05.usage.gender.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L05-U05.concession",
+      "form": "Although ＋ 主語と動詞, 提案を表す主節 ＋ if ＋ 主語と動詞",
+      "meaning": "although は、予想に反する話を続けるために事情をいったん認めます。これが譲歩です。if は提案が成り立つ場合を示します。if の内容がすでに実現したと決めることはできません。",
+      "conditions": "最初に「それでもどうできるか」を表す主節を探します。次に although の後を現状の欄に、if の後を条件の欄に書きます。例のように将来の行動を条件にするときは、ふつう if の中で現在形を使います。",
+      "contrast": "Although the bus is late, we can walk.（バスは遅れていますが歩いて行けます）は遅れを認めています。If the bus is late, we can walk.（バスが遅れたら歩いて行けます）では遅れたかどうかは分かりません。",
+      "exampleRef": "L05-U05.worked"
+    },
+    {
+      "id": "L05-U05.usage.bend",
+      "lexicalRefs": [
+        "L05-U05.scene.bend",
+        "L05-U05.scene.parallel"
+      ],
+      "form": "The two roads bend but stay parallel.",
+      "meaning": "二本の道は曲がりますが、平行なままです。",
+      "conditions": "bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "contrast": "These lines are parallel until one bends to the left.　片方が左に曲がるまでは二本の線は平行です。",
+      "exampleRef": "L05-U05.usage.bend.example"
+    },
+    {
+      "id": "L05-U05.usage.briefly",
+      "lexicalRefs": [
+        "L05-U05.scene.briefly",
+        "L05-U05.scene.alarm",
+        "L05-U05.scene.disturb"
+      ],
+      "form": "The alarm rang briefly but disturbed the whole class.",
+      "meaning": "警報音は短く鳴っただけでしたが、クラス全員の邪魔になりました。",
+      "conditions": "rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "contrast": "The alarm disturbed us only briefly.　警報音で私たちの作業が中断したのはわずかな間でした。",
+      "exampleRef": "L05-U05.usage.briefly.example"
+    },
+    {
+      "id": "L05-U05.usage.sustain",
+      "lexicalRefs": [
+        "L05-U05.scene.sustain",
+        "L05-U05.scene.poverty",
+        "L05-U05.scene.sponsor"
+      ],
+      "form": "Our sponsors help sustain a program to reduce poverty.",
+      "meaning": "資金援助者のおかげで貧困を減らす事業を続けられます。",
+      "conditions": "help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "contrast": "Can one sponsor sustain the entire project on poverty?　一人の支援者で貧困問題の事業全体を維持できますか。",
+      "exampleRef": "L05-U05.usage.sustain.example"
+    },
+    {
+      "id": "L05-U05.usage.mature",
+      "lexicalRefs": [
+        "L05-U05.scene.mature",
+        "L05-U05.scene.crazy",
+        "L05-U05.scene.dealer"
+      ],
+      "form": "The dealer thinks opening another store in a mature market is crazy.",
+      "meaning": "その販売業者は成熟市場でさらに出店するのは無茶だと考えています。",
+      "conditions": "mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "contrast": "Is it crazy for a new dealer to enter a mature market?　新しい販売業者が成熟市場に参入するのは無謀でしょうか。",
+      "exampleRef": "L05-U05.usage.mature.example"
+    },
+    {
+      "id": "L05-U05.usage.gender",
+      "lexicalRefs": [
+        "L05-U05.scene.gender",
+        "L05-U05.scene.newly",
+        "L05-U05.scene.cite",
+        "L05-U05.scene.accurate"
+      ],
+      "form": "Cite the newly published survey on gender if its figures are accurate.",
+      "meaning": "数値が正確なら、新たに公表されたジェンダーに関する調査を引用してください。",
+      "conditions": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "contrast": "Are the figures cited in the newly released report on gender accurate?　新たに発表されたジェンダーに関する報告書が引用した数値は正確ですか。",
+      "exampleRef": "L05-U05.usage.gender.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L05-U05.sound.concession",
+      "rule": "長い前置きを区切って読むときは、although の節の終わりで声を少し上げ、続きがあると知らせる練習をします。最後の母音を少し低い所から上へ動かし、主節に進みます。",
+      "contrast": "途中で声が上がっても、相手の返答を求める質問と即断しません。although を聞いたら、続く提案まで待ちます。声を上げずにそのまま続けることもあります。",
+      "exampleRef": "L05-U05.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L05-U05.worked",
+      "en": "Although this computer is old, we can read the guide if we download the text version.",
+      "ja": "このコンピューターは古いですが、文字だけの版をダウンロードすれば案内を読めます。",
+      "analysis": "古さは今の事実です。old の所で声を少し上げて続きに渡し、読めるという提案を押さえます。その条件は if の後にあります。すでにダウンロードしたという報告はありません。",
+      "audio": {
+        "id": "L05-U05-line-0",
+        "rightsRef": "formant",
+        "sha256": "7eb452c64d86489dcab686d4bb879bee4de5810778d5e42eb87abe91989a7e5a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.concession"
+      ],
+      "tokens": [
+        {
+          "surface": "Although",
+          "senseRef": "L05-U05.focus.although"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "computer",
+          "gloss": "コンピューター"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "old",
+          "gloss": "古い"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "read",
+          "gloss": "読む"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜すれば"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "download",
+          "gloss": "ダウンロードする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "text",
+          "gloss": "文字"
+        },
+        {
+          "surface": "version",
+          "gloss": "版"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.listening.1",
+      "en": "Although the cloth is thin, it keeps the wind out.",
+      "ja": "生地は薄いですが、風を通しません。",
+      "analysis": "thin の所で一度区切り、少し声を上げて次につなげられます。薄いことと風を通すかどうかが別の話だと分かります。",
+      "audio": {
+        "id": "L05-U05-line-1",
+        "rightsRef": "formant",
+        "sha256": "12c6aaaa9281a11e79229bc238a2917d58d150c55b54a03b162efbaa7f12be2d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.concession"
+      ],
+      "tokens": [
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "cloth",
+          "gloss": "布地"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "thin",
+          "gloss": "薄い"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは・それを"
+        },
+        {
+          "surface": "keeps",
+          "gloss": "out と合わせて通さない"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wind",
+          "gloss": "風"
+        },
+        {
+          "surface": "out",
+          "gloss": "外に"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.listening.2",
+      "en": "Although the shop has no red paint, we can finish the sign if we bring our own.",
+      "ja": "店には赤い絵の具がありませんが、自分たちで赤を持っていけば看板を完成できます。",
+      "analysis": "no red paint が制約で、if の後の bring が条件です。our own の後で繰り返さなかった red paint を補います。",
+      "audio": {
+        "id": "L05-U05-line-2",
+        "rightsRef": "formant",
+        "sha256": "140d32c09a01af4ae0abd2dd3105e721a01d20223af3550517231d6851ed2cde",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.concession"
+      ],
+      "tokens": [
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "shop",
+          "gloss": "店"
+        },
+        {
+          "surface": "has",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "no",
+          "gloss": "〜がない"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "paint",
+          "gloss": "絵の具"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "finish",
+          "gloss": "完成させる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sign",
+          "gloss": "看板"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜すれば"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "bring",
+          "gloss": "持ってくる"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "own",
+          "gloss": "自前の"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.listening.3",
+      "en": "We can still take the boat if the wind drops, although the water is cold.",
+      "ja": "水は冷たいですが、風が弱まればまだ船に乗れます。",
+      "analysis": "最後の although から前に戻り、どの情報が if についていたかを復元します。情報の順が変わっても二つの語の役割を見ます。",
+      "audio": {
+        "id": "L05-U05-line-3",
+        "rightsRef": "formant",
+        "sha256": "6bad4bbf020bb1f97dedfc9613e3b277eedb4ddac633324971677596ead20ba2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.concession"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "take",
+          "gloss": "船に乗る・荷物を引き受ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "boat",
+          "gloss": "船"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜すれば"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wind",
+          "gloss": "風"
+        },
+        {
+          "surface": "drops",
+          "gloss": "弱まる"
+        },
+        {
+          "surface": "although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "water",
+          "gloss": "水"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "cold",
+          "gloss": "冷たい"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.listening.4",
+      "en": "Although the camera is heavy, we can carry it if we share the load. I can take the stand.",
+      "ja": "カメラは重いですが、荷物を分担すれば運べます。私はスタンドを持てます。",
+      "analysis": "分担が条件です。話し手が stand を持つと言ったので、自分はカメラを持つと応じます。",
+      "audio": {
+        "id": "L05-U05-line-4",
+        "rightsRef": "formant",
+        "sha256": "a2f487698dde333771a11c10cb9b6ba36b0cdbc4edb39043f94fded1b6f51057",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.concession"
+      ],
+      "tokens": [
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "heavy",
+          "gloss": "重い"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "carry",
+          "gloss": "運ぶ"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは・それを"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜すれば"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "share",
+          "gloss": "分け合う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "load",
+          "gloss": "荷物"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "take",
+          "gloss": "船に乗る・荷物を引き受ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "stand",
+          "gloss": "スタンド、支持台"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.usage.bend.example",
+      "en": "The two roads bend but stay parallel.",
+      "ja": "二本の道は曲がりますが、平行なままです。",
+      "analysis": "bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "audio": {
+        "id": "L05-U05-line-5",
+        "rightsRef": "formant",
+        "sha256": "eeec79c8a0cb7055c016afae74268e62af62db3d04b9c0da8adc7d7532201ec8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.usage.bend"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "roads",
+          "gloss": "道路"
+        },
+        {
+          "surface": "bend",
+          "senseRef": "L05-U05.scene.bend"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "stay",
+          "gloss": "〜のままでいる"
+        },
+        {
+          "surface": "parallel",
+          "senseRef": "L05-U05.scene.parallel"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.usage.briefly.example",
+      "en": "The alarm rang briefly but disturbed the whole class.",
+      "ja": "警報音は短く鳴っただけでしたが、クラス全員の邪魔になりました。",
+      "analysis": "rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "audio": {
+        "id": "L05-U05-line-6",
+        "rightsRef": "formant",
+        "sha256": "c78891a42989021af5243cdeefb487dc10b0172b7fd26994a9a6eba82fd828e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.usage.briefly"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "alarm",
+          "senseRef": "L05-U05.scene.alarm"
+        },
+        {
+          "surface": "rang",
+          "gloss": "鳴った"
+        },
+        {
+          "surface": "briefly",
+          "senseRef": "L05-U05.scene.briefly"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "disturbed",
+          "senseRef": "L05-U05.scene.disturb"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "whole",
+          "gloss": "全体の"
+        },
+        {
+          "surface": "class",
+          "gloss": "クラスの人たち"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.usage.sustain.example",
+      "en": "Our sponsors help sustain a program to reduce poverty.",
+      "ja": "資金援助者のおかげで貧困を減らす事業を続けられます。",
+      "analysis": "help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "audio": {
+        "id": "L05-U05-line-7",
+        "rightsRef": "formant",
+        "sha256": "1acc2da1e3a37329608f247e982a0d3ea2edf4aa2fb7001f728f26fad6cbd512",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.usage.sustain"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "sponsors",
+          "senseRef": "L05-U05.scene.sponsor"
+        },
+        {
+          "surface": "help",
+          "gloss": "手助けする"
+        },
+        {
+          "surface": "sustain",
+          "senseRef": "L05-U05.scene.sustain"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "program",
+          "gloss": "事業"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するための"
+        },
+        {
+          "surface": "reduce",
+          "gloss": "減らす"
+        },
+        {
+          "surface": "poverty",
+          "senseRef": "L05-U05.scene.poverty"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.usage.mature.example",
+      "en": "The dealer thinks opening another store in a mature market is crazy.",
+      "ja": "その販売業者は成熟市場でさらに出店するのは無茶だと考えています。",
+      "analysis": "mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "audio": {
+        "id": "L05-U05-line-8",
+        "rightsRef": "formant",
+        "sha256": "377912073bb027062a10473c037aae669315af32250be6c69b89fdfff034ee9c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.usage.mature"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "dealer",
+          "senseRef": "L05-U05.scene.dealer"
+        },
+        {
+          "surface": "thinks",
+          "gloss": "考えている"
+        },
+        {
+          "surface": "opening",
+          "gloss": "開店すること"
+        },
+        {
+          "surface": "another",
+          "gloss": "もう一つの"
+        },
+        {
+          "surface": "store",
+          "gloss": "店"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "mature",
+          "senseRef": "L05-U05.scene.mature"
+        },
+        {
+          "surface": "market",
+          "gloss": "市場"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "crazy",
+          "senseRef": "L05-U05.scene.crazy"
+        }
+      ]
+    },
+    {
+      "id": "L05-U05.usage.gender.example",
+      "en": "Cite the newly published survey on gender if its figures are accurate.",
+      "ja": "数値が正確なら、新たに公表されたジェンダーに関する調査を引用してください。",
+      "analysis": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "audio": {
+        "id": "L05-U05-line-9",
+        "rightsRef": "formant",
+        "sha256": "2dc34b18a8c9802f4e0c1e902b17d50ba2eb22f80ce820abda6629a4da650fb8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L05-U05.usage.gender"
+      ],
+      "tokens": [
+        {
+          "surface": "Cite",
+          "senseRef": "L05-U05.scene.cite"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "newly",
+          "senseRef": "L05-U05.scene.newly"
+        },
+        {
+          "surface": "published",
+          "gloss": "公表された"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "gender",
+          "senseRef": "L05-U05.scene.gender"
+        },
+        {
+          "surface": "if",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "its",
+          "gloss": "その"
+        },
+        {
+          "surface": "figures",
+          "gloss": "数値"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "accurate",
+          "senseRef": "L05-U05.scene.accurate"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L05-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Although the lift is broken, we can use the stairs. エレベーターの故障は可能性として挙げただけでしょうか。何を提案していますか。",
+      "answer": "故障していると述べ、その上で階段を使う案を出しています。",
+      "reason": "文頭からコンマまでが認めた事情で、その後に可能な行動が続きます。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「条件・因果・譲歩の複文」の手掛かりを探します。",
+      "answer": "Although ＋ 主語と動詞, 提案を表す主節 ＋ if ＋ 主語と動詞",
+      "reason": "説明や書き言葉によく使います。although の節では不利な事情を認めつつ、それでも成り立つことを別の節で述べられます。ここでは機器が古くても、条件が整えば案内を読めます。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading",
+        "L05-U05-goal-listening",
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.scene.bend",
+        "L05-U05.scene.parallel",
+        "L05-U05.scene.briefly",
+        "L05-U05.scene.alarm",
+        "L05-U05.scene.disturb",
+        "L05-U05.scene.sustain",
+        "L05-U05.scene.poverty",
+        "L05-U05.scene.sponsor",
+        "L05-U05.scene.mature",
+        "L05-U05.scene.crazy",
+        "L05-U05.scene.dealer",
+        "L05-U05.scene.gender",
+        "L05-U05.scene.newly",
+        "L05-U05.scene.cite",
+        "L05-U05.scene.accurate",
+        "L05-U05.concession",
+        "L05-U05.usage.bend",
+        "L05-U05.usage.briefly",
+        "L05-U05.usage.sustain",
+        "L05-U05.usage.mature",
+        "L05-U05.usage.gender",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。このコンピューターは古いですが、文字だけの版をダウンロードすれば案内を読めます。",
+      "answer": "Although this computer is old, we can read the guide if we download the text version.",
+      "reason": "古さは今の事実です。old の所で声を少し上げて続きに渡し、読めるという提案を押さえます。その条件は if の後にあります。すでにダウンロードしたという報告はありません。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading",
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-completion",
+      "stage": "completion",
+      "prompt": "相談室の窓は開きません。ドアを開ければ風が通ります。___ the window won't open, we can get some fresh air ___ we open the door. に although と if を一度ずつ入れます。",
+      "answer": "Although, if",
+      "reason": "窓が開かないことは確認済みです。ドアを開ける動作を条件に置きます。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading",
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "話し手が認めた特徴を文頭から英語で言い、続きがあると伝える読み方を試します。",
+      "answer": "Although the cloth is thin,",
+      "reason": "thin の所で一度区切り、少し声を上げて次につなげられます。薄いことと風を通すかどうかが別の話だと分かります。　音声を確認　Although the cloth is thin, it keeps the wind out.　生地は薄いですが、風を通しません。",
+      "objectiveRefs": [
+        "L05-U05-goal-listening",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ],
+      "sentenceRef": "L05-U05.listening.1"
+    },
+    {
+      "id": "L05-U05.usage.bend.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。二本の道は曲がりますが、平行なままです。",
+      "answer": "The two roads bend but stay parallel.",
+      "reason": "bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.bend",
+        "L05-U05.scene.bend",
+        "L05-U05.scene.parallel"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.briefly.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。警報音は短く鳴っただけでしたが、クラス全員の邪魔になりました。",
+      "answer": "The alarm rang briefly but disturbed the whole class.",
+      "reason": "rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.briefly",
+        "L05-U05.scene.briefly",
+        "L05-U05.scene.alarm",
+        "L05-U05.scene.disturb"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.sustain.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。資金援助者のおかげで貧困を減らす事業を続けられます。",
+      "answer": "Our sponsors help sustain a program to reduce poverty.",
+      "reason": "help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.sustain",
+        "L05-U05.scene.sustain",
+        "L05-U05.scene.poverty",
+        "L05-U05.scene.sponsor"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.mature.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その販売業者は成熟市場でさらに出店するのは無茶だと考えています。",
+      "answer": "The dealer thinks opening another store in a mature market is crazy.",
+      "reason": "mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.mature",
+        "L05-U05.scene.mature",
+        "L05-U05.scene.crazy",
+        "L05-U05.scene.dealer"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.gender.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。数値が正確なら、新たに公表されたジェンダーに関する調査を引用してください。",
+      "answer": "Cite the newly published survey on gender if its figures are accurate.",
+      "reason": "newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.gender",
+        "L05-U05.scene.gender",
+        "L05-U05.scene.newly",
+        "L05-U05.scene.cite",
+        "L05-U05.scene.accurate"
+      ]
+    },
+    {
+      "id": "L05-U05-processing",
+      "stage": "processing",
+      "prompt": "Although the train stops outside town, we can reach the beach by noon if we rent bikes at the station. The bike shop is closed on Tuesdays. We want to go on Tuesday. この提案で正午の到着を見込んでよいですか。提案者が初めから認めた不便と、追加情報で分かった問題を分けます。",
+      "answer": "町の外で列車を降りる不便は織り込み済みです。火曜は自転車店が休みで、駅で借りられるかが問題です。この案だけでは正午の到着は見込めません。",
+      "reason": "although が示す不便よりも、if の条件を確かめます。別の店や交通手段まで使えないとは書いてありません。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-audio-task-1",
+      "stage": "listening",
+      "prompt": "店にないものと、代案に必要な行動を聞き分けてください。看板が完成したと聞きましたか。",
+      "answer": "赤い絵の具がないので赤を持参します。看板が完成済みとの報告はありません。",
+      "reason": "no red paint が制約で、if の後の bring が条件です。our own の後で繰り返さなかった red paint を補います。　音声を確認　Although the shop has no red paint, we can finish the sign if we bring our own.　店には赤い絵の具がありませんが、自分たちで赤を持っていけば看板を完成できます。",
+      "objectiveRefs": [
+        "L05-U05-goal-listening"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ],
+      "sentenceRef": "L05-U05.listening.2"
+    },
+    {
+      "id": "L05-U05-writing",
+      "stage": "writing",
+      "prompt": "地域の新聞に写真を載せる相談です。紙面が狭いと認め、写真を一枚に絞れば短い記事も載せられると英語で書きます。",
+      "answer": "Although space is limited, we can include a short article if we choose just one photo.",
+      "reason": "狭さを前提にし、一枚選ぶという未実施の判断を条件にします。実際に何枚に決まったかは断定しません。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-speaking",
+      "stage": "speaking",
+      "prompt": "小包の集荷は終わりました。駅に運べば今日中に発送できると提案してください。「もう駅に運んだのですか」と聞き返されたら、まだだと補います。",
+      "answer": "Although the last pickup is over, we can send the package today if we take it to the station. No, we haven't taken it there yet.",
+      "reason": "over で一度区切ってから可能な行動を伝えます。if の中の take は条件で、実行したかどうかは返答で補います。",
+      "objectiveRefs": [
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。このコンピューターは古いですが、文字だけの版をダウンロードすれば案内を読めます。",
+      "answer": "Although this computer is old, we can read the guide if we download the text version.",
+      "reason": "長い前置きを区切って読むときは、although の節の終わりで声を少し上げ、続きがあると知らせる練習をします。最後の母音を少し低い所から上へ動かし、主節に進みます。",
+      "objectiveRefs": [
+        "L05-U05-goal-listening",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ],
+      "sentenceRef": "L05-U05.worked"
+    },
+    {
+      "id": "L05-U05-audio-task-2",
+      "stage": "revisit",
+      "prompt": "今回は最後に聞こえた内容が条件ですか。冷たさと風の変化のどちらが未確認か答えます。",
+      "answer": "条件は途中にあります。風が弱まったかが未確認で、水の冷たさは認めています。",
+      "reason": "最後の although から前に戻り、どの情報が if についていたかを復元します。情報の順が変わっても二つの語の役割を見ます。　音声を確認　We can still take the boat if the wind drops, although the water is cold.　水は冷たいですが、風が弱まればまだ船に乗れます。",
+      "objectiveRefs": [
+        "L05-U05-goal-listening",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ],
+      "sentenceRef": "L05-U05.listening.3"
+    },
+    {
+      "id": "L05-U05.usage.bend.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。片方が左に曲がるまでは二本の線は平行です。",
+      "answer": "These lines are parallel until one bends to the left.",
+      "reason": "最初の用例と比べましょう。The two roads bend but stay parallel.　bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.usage.bend",
+        "L05-U05.scene.bend",
+        "L05-U05.scene.parallel"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.briefly.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。警報音で私たちの作業が中断したのはわずかな間でした。",
+      "answer": "The alarm disturbed us only briefly.",
+      "reason": "最初の用例と比べましょう。The alarm rang briefly but disturbed the whole class.　rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.usage.briefly",
+        "L05-U05.scene.briefly",
+        "L05-U05.scene.alarm",
+        "L05-U05.scene.disturb"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.sustain.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。一人の支援者で貧困問題の事業全体を維持できますか。",
+      "answer": "Can one sponsor sustain the entire project on poverty?",
+      "reason": "最初の用例と比べましょう。Our sponsors help sustain a program to reduce poverty.　help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.usage.sustain",
+        "L05-U05.scene.sustain",
+        "L05-U05.scene.poverty",
+        "L05-U05.scene.sponsor"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.mature.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。新しい販売業者が成熟市場に参入するのは無謀でしょうか。",
+      "answer": "Is it crazy for a new dealer to enter a mature market?",
+      "reason": "最初の用例と比べましょう。The dealer thinks opening another store in a mature market is crazy.　mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.usage.mature",
+        "L05-U05.scene.mature",
+        "L05-U05.scene.crazy",
+        "L05-U05.scene.dealer"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.gender.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。新たに発表されたジェンダーに関する報告書が引用した数値は正確ですか。",
+      "answer": "Are the figures cited in the newly released report on gender accurate?",
+      "reason": "最初の用例と比べましょう。Cite the newly published survey on gender if its figures are accurate.　newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "objectiveRefs": [
+        "L05-U05-goal-writing"
+      ],
+      "targets": [
+        "L05-U05.usage.gender",
+        "L05-U05.scene.gender",
+        "L05-U05.scene.newly",
+        "L05-U05.scene.cite",
+        "L05-U05.scene.accurate"
+      ]
+    },
+    {
+      "id": "L05-U05-audio-task-3",
+      "stage": "transfer",
+      "prompt": "撮影班のもう一人です。制約と条件を英語でメモし、相手が持つと申し出た物を避けて担当を口頭で申し出てください。",
+      "answer": "The camera is heavy. We need to share the load. I'll take the camera.",
+      "reason": "分担が条件です。話し手が stand を持つと言ったので、自分はカメラを持つと応じます。　音声を確認　Although the camera is heavy, we can carry it if we share the load. I can take the stand.　カメラは重いですが、荷物を分担すれば運べます。私はスタンドを持てます。",
+      "objectiveRefs": [
+        "L05-U05-goal-listening",
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ],
+      "sentenceRef": "L05-U05.listening.4"
+    },
+    {
+      "id": "L05-U05-transfer",
+      "stage": "transfer",
+      "prompt": "共同の資料を整えています。The report is ready. Two charts are missing. The editor will accept the first page alone today. She needs the charts tomorrow. 問題点を認めつつ、編集者が受け付ける範囲を守る提出案を同僚に英語で書いてください。翌日について聞かれたら、必要になる物を口頭で答えます。",
+      "answer": "Although two charts are missing, we can submit part of the report today if we send just the first page. The editor needs the charts tomorrow.",
+      "reason": "不足は確認済みです。if ではこちらが選べる送り方を述べます。翌日必要な物について、すでに用意できたとは言っていません。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading",
+        "L05-U05-goal-writing",
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.focus.although",
+        "L05-U05.concession",
+        "L05-U05.sound.concession"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.bend.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ここで小道が曲がります。まだ川と平行でしょうか。",
+      "answer": "The paths bend here. Are they still parallel to the river?",
+      "reason": "最初の用例と比べましょう。The two roads bend but stay parallel.　bend は向きが変わること、parallel は二つの位置関係です。比較対象を示すときは parallel to と続けます。",
+      "objectiveRefs": [
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.bend",
+        "L05-U05.scene.bend",
+        "L05-U05.scene.parallel"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.briefly.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。警報が鳴ったのは少しの間でしたが録音の邪魔になりました。もう一度できますか。",
+      "answer": "Although the alarm sounded only briefly, it disturbed the recording. Can we try again?",
+      "reason": "最初の用例と比べましょう。The alarm rang briefly but disturbed the whole class.　rang briefly なら短いのは音、disturbed us briefly なら短いのは妨げられた時間です。副詞をどちらの動詞に添えるかで情報が変わります。",
+      "objectiveRefs": [
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.briefly",
+        "L05-U05.scene.briefly",
+        "L05-U05.scene.alarm",
+        "L05-U05.scene.disturb"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.sustain.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。資金援助者が離れましたが、貧困対策の活動を続けたいと考えています。",
+      "answer": "Although our sponsor has left, we want to sustain our work against poverty.",
+      "reason": "最初の用例と比べましょう。Our sponsors help sustain a program to reduce poverty.　help の後に sustain を原形で続けられます。sustain の対象は活動であり、貧困をどうするかは reduce で述べています。",
+      "objectiveRefs": [
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.sustain",
+        "L05-U05.scene.sustain",
+        "L05-U05.scene.poverty",
+        "L05-U05.scene.sponsor"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.mature.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ある業者が私たちの案を無茶だと言いました。成熟市場でどうすれば成長できるでしょうか。",
+      "answer": "A dealer called our plan crazy. How can we grow in a mature market?",
+      "reason": "最初の用例と比べましょう。The dealer thinks opening another store in a mature market is crazy.　mature market は成長の初期を過ぎた市場です。crazy はここでは案に対するくだけた強い批判で、仕事では risky など理由が伝わる表現も検討します。",
+      "objectiveRefs": [
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.mature",
+        "L05-U05.scene.mature",
+        "L05-U05.scene.crazy",
+        "L05-U05.scene.dealer"
+      ]
+    },
+    {
+      "id": "L05-U05.usage.gender.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。以前の数値は正確ですが、新たに改訂されたジェンダー研究を引用してください。",
+      "answer": "Although the old figures are accurate, please cite the newly revised study on gender.",
+      "reason": "最初の用例と比べましょう。Cite the newly published survey on gender if its figures are accurate.　newly published は公表時期の新しさを、accurate は内容の正しさを表します。引用するときは二つを別々に確かめます。",
+      "objectiveRefs": [
+        "L05-U05-goal-speaking"
+      ],
+      "targets": [
+        "L05-U05.usage.gender",
+        "L05-U05.scene.gender",
+        "L05-U05.scene.newly",
+        "L05-U05.scene.cite",
+        "L05-U05.scene.accurate"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L05-U05.column.1",
+      "title": "欠席の知らせを掲示できるか",
+      "category": "意味論と推論",
+      "depth": "synthesis",
+      "summaryQuestion": "although と even if の後で同じ人が欠席していても、掲示してよい情報はどう変わるか。",
+      "requiredUnitRefs": [
+        "L05-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U05-goal-reading",
+        "L05-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "although と even if の後で同じ人が欠席していても、掲示してよい情報はどう変わるか。",
+          "answerRefs": [
+            "L05-U05.column.1.p2",
+            "L05-U05.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U05.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L05-U05.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U05.column.1.p1",
+          "type": "connection",
+          "body": "朗読会の案内に「主役欠席」の一行を加える係だとします。担当者から Although Jo is absent, the reading will go ahead.（ジョーは欠席ですが、朗読会は予定どおり行います）と聞きました。別の回には Even if Jo is absent, the reading will go ahead.（仮にジョーが欠席でも朗読会は予定どおり行います）と聞きました。開催の案内はどちらでも出せそうです。ではジョーの欠席まで告知してよいのはどちらでしょう。"
+        },
+        {
+          "id": "L05-U05.column.1.p2",
+          "type": "mechanism",
+          "body": "欠席か出席か、二列の表を考えます。本編の although では話し手が欠席を認めているので、出席の列はこの説明と食い違います。残った列で、欠席なら中止かもしれないという予想に反して開催を告げています。even if では、開催に不利そうな欠席の場合まで含めて、開催するという判断を維持しています。この予定なら出席の列も残せます。二つの発言が同じなのは、欠席の列を点検したときの開催の判断です。"
+        },
+        {
+          "id": "L05-U05.column.1.p3",
+          "type": "evidence",
+          "body": "Cambridge の辞書は although に、ある事実にもかかわらずという意味を挙げています。同じ出版社の文法解説は、対照を強く示す even though と、条件が成立してもしなくてもという読みの even if を区別しています。表を使った説明はこの読みを朗読会に適用したものです。even があると疑いが残るという予測なら Even though Jo is absent（ジョーが欠席しているにもかかわらず）でも欠席を前提にできなくなるはずです。文法解説の区別からはその予測は出ません。"
+        },
+        {
+          "id": "L05-U05.column.1.p4",
+          "type": "alternative",
+          "body": "ところが「even if を使った人は出欠を知らない」とまで推測すると困ります。すでに欠席の連絡を受けた主催者が「もしジョーが欠席なら中止ですね」と心配する客に、どちらにしても開催すると返す場面が考えられます。その人は知っていますが、この返事で伝えたのは開催方針です。逆に、主催者が欠席日を取り違えたまま although で説明する可能性もあります。欠席を事実として伝えたかどうかと、実際に欠席するかどうかにはそれぞれ別の証拠が要ります。"
+        },
+        {
+          "id": "L05-U05.column.1.p5",
+          "type": "limitations",
+          "body": "担当者の発言だけを記録するなら、欠席の報告も受けたと書けるのは初めの回です。次の回は開催の決定に絞り、出欠の欄を保留できます。一般に even if が出てくる文すべてを二列で処理できるという主張でもありません。ここでは主役の出欠以外の開催条件を固定しました。停電ならどうするかは、二つの列をどれほど調べても分かりません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U05.column.1.c1",
+          "statement": "although には事実を認めて譲歩する用法があり、別に but に近い用法もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bAlthough",
+              "locator": "although 接続詞の最初のB1定義と二つ目のB1定義",
+              "relation": "朗読会で報告として受け取れる情報を点検するため第一の用法を採った。"
+            }
+          ],
+          "limitations": "発言者が事実として提示した内容の真偽を辞書から保証することはできない。",
+          "blockRef": "L05-U05.column.1.p3"
+        },
+        {
+          "id": "L05-U05.column.1.c2",
+          "statement": "even though は although に近く対照を強める。even if には条件が成り立っても成り立たなくてもという読みがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyLink",
+              "locator": "Conjunctions: contrasting、Although/though と Even though, even if",
+              "relation": "出席と欠席を分ける表を作り、even の有無だけで欠席の確定を予測できるか検討した。"
+            }
+          ],
+          "limitations": "話し手が実際に何を知っているかや他の中止条件は接続表現だけでは定まらない。",
+          "blockRef": "L05-U05.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bAlthough",
+        "dailyLink"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L05-U05.column.2",
+      "title": "次に話すのは誰か",
+      "category": "会話分析と音調",
+      "depth": "synthesis",
+      "summaryQuestion": "譲歩の途中で声が上がったとき、話し手は相手の返事を待っているのか。",
+      "requiredUnitRefs": [
+        "L05-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L05-U05-goal-reading",
+        "L05-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "譲歩の途中で声が上がったとき、話し手は相手の返事を待っているのか。",
+          "answerRefs": [
+            "L05-U05.column.2.p2",
+            "L05-U05.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L05-U05.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L05-U05.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L05-U05.column.2.p1",
+          "type": "connection",
+          "body": "共同作業の相談を録音したところ、最初の発言の一部だけが残りました。Although the file is large（ファイルは大きいですが）までで声が少し高くなり、短い間があります。続きは相手の Yes.（はい）でしょうか。それとも同じ人の we can send a link.（リンクを送ることはできます）でしょうか。今度は同じ large（大きい）で声を上げながら、Is the file large?（ファイルは大きいですか）と尋ねた場合と比べてみます。"
+        },
+        {
+          "id": "L05-U05.column.2.p2",
+          "type": "mechanism",
+          "body": "本編の although を聞いた時点で、聞き手は不都合を引き受けた後の主節を待てます。large で一つの節がそろっても、提案がまだ残っています。一方、Is で始めた問いでは、判断を求める内容が large まででそろいます。どちらも声の上がり目の後に何かが続きそうですが、一方では提案を作った人に、もう一方では大きさを知っている相手に、続きの役目が生じます。高さの変化に文の形を重ねると、誰の発話を予想するかが変わります。"
+        },
+        {
+          "id": "L05-U05.column.2.p3",
+          "type": "evidence",
+          "body": "Hirschberg はアメリカ英語の音調の記述で、途中に低い所を置き末端を高くする「続きがある」という合図と、最後の部分も末端も高くする、はい・いいえで答える質問の代表的な型を紹介しています。低い所から末端だけ上がる動きは、長い読み上げの途中の区切りや列挙でも見られるといいます。文末付近で高い音が一つ見つかったという観察は、どちらの型にも合います。その少し前の高さを捨てると、もともと記述されていた違いまで見えなくなります。"
+        },
+        {
+          "id": "L05-U05.column.2.p4",
+          "type": "alternative",
+          "body": "それなら声の動き全体さえ測れれば次の話者が決まるでしょうか。相手が譲歩の節の直後に「ええ」と短く応じても、最初の人が続けて提案を言う場合があります。このとき次に音を出す人と、提案を最後まで組み立てる人は違います。二つの型を聞き比べる検査を考えるなら、短い相づちがあったか、誰が次のまとまった内容を引き受けたかを別々に記録する必要があります。"
+        },
+        {
+          "id": "L05-U05.column.2.p5",
+          "type": "limitations",
+          "body": "最初の断片なら、同じ人が続けて提案を述べると予想する理由があります。ただし音だけから返答の要求を確定することも、相手の相づちを予測することもできません。資料は話者交替に声の幅や時間も関わると述べています。ここで考えた譲歩と質問の自作例について、特定の割合で交替が起きると報告しているわけではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L05-U05.column.2.c1",
+          "statement": "米語の音調の記述では典型的な諾否疑問の終盤と継続の上昇に異なる型を挙げる。話者交替や相づちには高さの変化や幅、時間的特徴も関連する。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bPragmatics",
+              "locator": "§5 の話題境界と話者交替の議論、§5.4 Speech Acts の例28とその前後",
+              "relation": "終端の高さだけで二つの役割が区別できるかを検討し、応答の種類を分ける検査を考えた。"
+            }
+          ],
+          "limitations": "先行研究の概観であり、although を含む教材の自作発話について聞き手を調べた実験ではない。",
+          "blockRef": "L05-U05.column.2.p3"
+        },
+        {
+          "id": "L05-U05.column.2.c2",
+          "statement": "although の従属節を主節に先行させられる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "dailyLink",
+              "locator": "Although/though、節を先に置く場合の説明と例",
+              "relation": "不都合を述べたところで主節がまだ来ていないという語順の判断を、音調と組み合わせた。"
+            }
+          ],
+          "limitations": "どの時点で相手が話し始めるかを決める規則にはならない。",
+          "blockRef": "L05-U05.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bPragmatics",
+        "dailyLink"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

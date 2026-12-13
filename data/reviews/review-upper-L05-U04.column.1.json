@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L05-U04.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U04.column.1",
+  "contentHash": "aaebaf8d62a8041f1d0f16cbb9fd40d9f928d89d486565ffc8fe4e7e31480dc7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "British Council, Reported speech、Reporting and summarising および Tenses in reported speech の44〜69行",
+      "check": "報告動詞と that 節を照合。好みの俳優、好きな訪問先について今も成り立つ場合に現在・過去の二案が挙がる。過去なら今は終了と断定できないという反例を支持する。指紋の対象は冒頭7〜25行のみで、これも再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "電話を二度かけた直後の picked it up は電話に出るという解釈と品物を受け取るという解釈が競合する。",
+      "resolution": "注文の品を明示する改稿を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "降雪の It を指示語の「それ」としか説明していなかった。",
+      "resolution": "天候を述べる主語の用法を含む語注を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "閉室が続く場合と翌朝開く場合で昨日の報告を固定し、was から今の否定を導く説に反例を示す。現在も成り立つ好みを例にした原典と合う。質問の違いによる含みや報告自体の誤りは競合する可能性として扱い、被験者の測定結果とはしない。"
+}
