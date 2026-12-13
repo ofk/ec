@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U07",
+  "sourceRefs": [
+    "basicPresent",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "通勤方法を紹介します。相手は今どこにいるかを知りたいのでしょうか。それとも日頃の習慣でしょうか。",
+  "summary": "今も続く習慣を現在形で示します。goes と takes を交互に読み、語尾の振動の違いを確かめます。",
+  "words": [
+    {
+      "id": "L01-U07.go.travel",
+      "lemma": "go",
+      "pos": "動詞",
+      "ipa": "/ɡoʊ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "go",
+        "goes",
+        "went",
+        "gone",
+        "going"
+      ],
+      "meaning": "行く、通う。",
+      "pattern": "go by bus",
+      "exampleRef": "L01-U07.s1",
+      "register": "方向や手段を続けられます。",
+      "selection": "NGSL 1.2 見出し順位 31。語義別の順位は不明。「通勤手段と習慣を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U07-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2ba3f0261b951110a15fb6581134f645a1e082b0351cea477c3613aa79bb1df1"
+      }
+    },
+    {
+      "id": "L01-U07.take.ride",
+      "lemma": "take",
+      "pos": "動詞",
+      "ipa": "/teɪk/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "take",
+        "takes",
+        "took",
+        "taken",
+        "taking"
+      ],
+      "meaning": "乗り物を利用する。",
+      "pattern": "take the bus",
+      "exampleRef": "L01-U07.s2",
+      "register": "移動方法を説明するときの用法。",
+      "selection": "NGSL 1.2 見出し順位 59。語義別の順位は不明。「通勤手段と習慣を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U07-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1acce3069d6d1c856b1d147aca0c39af7478b485a0229f8916b76ff6f54094d6"
+      }
+    },
+    {
+      "id": "L01-U07.bus.transport",
+      "lemma": "bus",
+      "pos": "名詞",
+      "ipa": "/bʌs/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "bus",
+        "buses"
+      ],
+      "meaning": "バス。",
+      "pattern": "by bus",
+      "exampleRef": "L01-U07.s1",
+      "register": "交通手段として使います。",
+      "selection": "NGSL 1.2 見出し順位 810。語義別の順位は不明。「通勤手段と習慣を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U07-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b715b13837d1f0b770df748fd48efacdacb36c4571efe7d46bf07411c73ad738"
+      }
+    },
+    {
+      "id": "L01-U07.usually.frequency",
+      "lemma": "usually",
+      "pos": "副詞",
+      "ipa": "/ˈjuʒuəli/",
+      "syllables": 4,
+      "stress": "ここでは丁寧な四音節。冒頭が強く短くなる発音もあります。",
+      "forms": [
+        "usually"
+      ],
+      "meaning": "ふだんは、たいてい。",
+      "pattern": "usually take",
+      "exampleRef": "L01-U07.s2",
+      "register": "例外があり得ます。",
+      "selection": "NGSL 1.2 見出し順位 555。語義別の順位は不明。「通勤手段と習慣を説明する」課題に使う。",
+      "audio": {
+        "id": "L01-U07-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "74352e75f6cbc6b8f467c5bbf6680c5adb22607b697071d2de0fbf9b18045e92"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U07.habit",
+      "form": "主語 ＋ usually ＋ 動詞の現在形",
+      "meaning": "いつもとは限らない、ふだんの行動を伝えます。",
+      "conditions": "I や they なら go、take。一人の名前や she なら goes、takes。usually はここでは一般動詞の前です。",
+      "contrast": "go by bus と take the bus はどちらもバスを使う意味です。by bus に the は入りません。",
+      "exampleRef": "L01-U07.s2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U07.sound.third",
+      "rule": "goes の末尾 /z/ は声帯が振動し、takes の末尾 /s/ は息の摩擦が中心です。",
+      "contrast": "直前の母音と /k/ の差を意識します。どちらの語尾にも別の母音を入れません。",
+      "exampleRef": "L01-U07.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U07.s1",
+      "en": "They go by bus.",
+      "ja": "彼らはバスで通います。",
+      "analysis": "they が主語なので go のままです。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "They",
+          "gloss": "彼ら"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "bus",
+          "senseRef": "L01-U07.bus.transport"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6a4f8d7e0063195e4c5731619f093ec83d6bcd765f8eff7a26351e00f17cd4fe"
+      }
+    },
+    {
+      "id": "L01-U07.s2",
+      "en": "Jo usually takes the bus.",
+      "ja": "ジョーはたいていバスを使います。",
+      "analysis": "一人の習慣なので takes。usually が頻度を示します。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "takes",
+          "senseRef": "L01-U07.take.ride"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bus",
+          "senseRef": "L01-U07.bus.transport"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2454fa96ca082d982e4bf36bbb66fdb7beac1a6767721eb02a7d291301069357"
+      }
+    },
+    {
+      "id": "L01-U07.s3",
+      "en": "I usually go by train.",
+      "ja": "私はふだん電車で通います。",
+      "analysis": "go by の後に交通手段を置きます。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f86c9faf831dad6639bbf67a7d2b88ee7e8ded6c728fde8b882abc18ed0fbd61"
+      }
+    },
+    {
+      "id": "L01-U07.s4",
+      "en": "Lee usually goes by train. We take the bus.",
+      "ja": "リーはふだん電車で通い、私たちはバスを使います。",
+      "analysis": "最初の習慣にだけ usually が付きます。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "usually",
+          "senseRef": "L01-U07.usually.frequency"
+        },
+        {
+          "surface": "goes",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "take",
+          "senseRef": "L01-U07.take.ride"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bus",
+          "senseRef": "L01-U07.bus.transport"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c582c37b6085eaf73033187285fd5dea753a32d7511bcdcf94bf997758c49427"
+      }
+    },
+    {
+      "id": "L01-U07.s5",
+      "en": "Pat goes by bus. Jo takes the train.",
+      "ja": "パットはバス、ジョーは電車で通います。",
+      "analysis": "goes の /z/ と takes の /s/ を比べます。",
+      "constructionRefs": [
+        "L01-U07.habit"
+      ],
+      "tokens": [
+        {
+          "surface": "Pat",
+          "gloss": "人名"
+        },
+        {
+          "surface": "goes",
+          "senseRef": "L01-U07.go.travel"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "bus",
+          "senseRef": "L01-U07.bus.transport"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "takes",
+          "senseRef": "L01-U07.take.ride"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        }
+      ],
+      "audio": {
+        "id": "L01-U07-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4ae099cad75695ec1fa513eb3dbe9a576eb55e290c5242b234cc33162843c4be"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U07.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Lee usually takes the bus. と聞いたら、今日も必ずバスだと言えますか。",
+      "answer": "言えません。",
+      "reason": "ふだんの傾向を示しています。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading"
+      ],
+      "targets": [
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit"
+      ]
+    },
+    {
+      "id": "L01-U07.explanation",
+      "stage": "explanation",
+      "prompt": "通勤手段と習慣を説明するときに、何を先に判断しますか。",
+      "answer": "I や they なら go、take。一人の名前や she なら goes、takes。usually はここでは一般動詞の前です。",
+      "reason": "go by bus と take the bus はどちらもバスを使う意味です。by bus に the は入りません。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading",
+        "L01-U07.goal.listening",
+        "L01-U07.goal.writing",
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.worked",
+      "stage": "worked",
+      "prompt": "Jo usually takes the bus.　文を区切り、意味を追います。",
+      "answer": "ジョーはたいていバスを使います。",
+      "reason": "一人の習慣なので takes。usually が頻度を示します。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading"
+      ],
+      "targets": [
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit"
+      ]
+    },
+    {
+      "id": "L01-U07.completion",
+      "stage": "completion",
+      "prompt": "I usually go by bus. の I を Jo に替え、go を直します。",
+      "answer": "Jo usually goes by bus.",
+      "reason": "Jo は一人の第三者、go の三単現は goes です。",
+      "objectiveRefs": [
+        "L01-U07.goal.writing"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit"
+      ]
+    },
+    {
+      "id": "L01-U07.retrieval",
+      "stage": "retrieval",
+      "prompt": "「ケンはたいていバスで通う」を go と take で言い換え、語末を確かめます。",
+      "answer": "Ken usually goes by bus. Ken usually takes the bus.",
+      "reason": "goes は /z/、takes は /s/。手段の前の語も変わります。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading",
+        "L01-U07.goal.writing",
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.processing",
+      "stage": "processing",
+      "prompt": "We usually take the train. He goes by bus. で頻度を明示したのはどの人たち？",
+      "answer": "We の人たち。",
+      "reason": "usually は一文目だけに付いています。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit"
+      ]
+    },
+    {
+      "id": "L01-U07.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「通勤手段と習慣を説明する」場面の内容を日本語で復元してください。",
+      "answer": "Lee usually goes by train. We take the bus.　リーはふだん電車で通い、私たちはバスを使います。",
+      "reason": "最初の習慣にだけ usually が付きます。 直前の母音と /k/ の差を意識します。どちらの語尾にも別の母音を入れません。",
+      "sentenceRef": "L01-U07.s4",
+      "objectiveRefs": [
+        "L01-U07.goal.listening"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.writing",
+      "stage": "writing",
+      "prompt": "私たちはたいていバスを使い、リーは電車で通うと、現在形で二文を書きます。",
+      "answer": "We usually take the bus. Lee goes by train.",
+      "reason": "we は take、一人の Lee は goes です。",
+      "objectiveRefs": [
+        "L01-U07.goal.writing"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit"
+      ]
+    },
+    {
+      "id": "L01-U07.speaking",
+      "stage": "speaking",
+      "prompt": "面接で普段の通勤をバスと答え、同僚も同じか聞かれたら同じ手段だと答えます。",
+      "answer": "I usually take the bus. She usually goes by bus.",
+      "reason": "二人目は she を主語にし、goes で述べています。",
+      "objectiveRefs": [
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、動詞語尾の有声と無声に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Pat goes by bus. Jo takes the train.　パットはバス、ジョーは電車で通います。",
+      "reason": "goes の末尾 /z/ は声帯が振動し、takes の末尾 /s/ は息の摩擦が中心です。",
+      "sentenceRef": "L01-U07.s5",
+      "objectiveRefs": [
+        "L01-U07.goal.listening",
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.revisit",
+      "stage": "revisit",
+      "prompt": "「エミはたいていバスを使う。私は電車で通う」を言い、主語だけを交換します。",
+      "answer": "Emi usually takes the bus. I go by train. → I usually take the bus. Emi goes by train.",
+      "reason": "主語の数と人称で s が移ります。息だけの /s/ と声のある /z/ を確認します。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading",
+        "L01-U07.goal.writing",
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    },
+    {
+      "id": "L01-U07.transfer",
+      "stage": "transfer",
+      "prompt": "旅行の習慣調査です。二人組を代表してバスがふだんの手段だと報告し、単独の同行者は電車だと紹介します。",
+      "answer": "We usually go by bus. Pat takes the train.",
+      "reason": "we と Pat で動詞形が変わります。Pat usually goes by train. と頻度も明示できます。",
+      "objectiveRefs": [
+        "L01-U07.goal.reading",
+        "L01-U07.goal.writing",
+        "L01-U07.goal.speaking"
+      ],
+      "targets": [
+        "L01-U07.go.travel",
+        "L01-U07.take.ride",
+        "L01-U07.bus.transport",
+        "L01-U07.usually.frequency",
+        "L01-U07.habit",
+        "L01-U07.sound.third"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U07.column",
+      "title": "現在形が保証しないもの",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "目の前では歩いている人について「バスで通う」と現在形で言えるのはなぜでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U07.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "目の前では歩いている人について「バスで通う」と現在形で言えるのはなぜでしょうか。",
+          "answerRefs": [
+            "L01-U07.connection",
+            "L01-U07.mechanism",
+            "L01-U07.evidence",
+            "L01-U07.alternative",
+            "L01-U07.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U07.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U07.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U07.connection",
+          "type": "connection",
+          "body": "月曜日の朝、駅まで歩くケンを見ながら Ken usually takes the bus.（ケンはふだんバスに乗る）と言うとします。現在形は今この瞬間の実況だという仮説なら、目の前の光景がすぐに反例になります。ところが、いつもバスに乗る区間を今日だけ歩いているとしても、この発言は成り立ちます。発言がどの範囲の出来事を相手に思い描かせるかが鍵です。"
+        },
+        {
+          "id": "L01-U07.mechanism",
+          "type": "mechanism",
+          "body": "たった今の一回と、仕事に行く機会をいくつも集めた集合を区別します。後者については、乗るという一回ごとの動作を材料にして、手段を選ぶ傾向をその人の現在の性質として述べられます。usually は、比較すべき機会の中でバスを使う場合がふつうだという読みを支えます。比較するのが通勤日か休日かは、単語の中には書き込まれていません。"
+        },
+        {
+          "id": "L01-U07.evidence",
+          "type": "evidence",
+          "body": "British Council の Present simple は、今も定期的に起きる出来事と一般に成り立つことを分け、頻度を示す副詞も紹介しています。語形の表を見ると、He takes ...（彼は乗る）に対して They take ...（彼らは乗る）です。週一度でも毎日でも、一人なら takes のままです。語尾の s は習慣の強さを符号化してはいません。"
+        },
+        {
+          "id": "L01-U07.alternative",
+          "type": "alternative",
+          "body": "では「過去の全移動の過半数がバス」と言い換えれば足りるでしょうか。転居直後を考えます。以前は毎日電車、転居後は家の前のバス以外では通えません。何年分もの記録を合計すれば電車が多数でも、今の通勤手段を尋ねた相手に過去の電車を答えるのは不適切です。対象期間と状況が変わると、どの機会を数えるかも変わります。"
+        },
+        {
+          "id": "L01-U07.limitations",
+          "type": "limitations",
+          "body": "これは文法資料の用法を検討するための思考実験です。何割なら通常と認めるかを測った調査ではありません。さらに、同じ現在形でも操作説明の実況などでは一回の出来事を追えます。試運転で一台の扇風機が止まる場面を述べた文を思い出してください。現在形を見ただけで反復と決めず、頻度語と会話の目的を合わせて判断します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U07.claim",
+          "statement": "英語の現在形は反復する行動や一般的な事実に使われ、頻度副詞と共に使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPresent",
+              "locator": "Present simple questions / Present simple and present time",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "習慣と認めるための統計的な閾値を資料は示していない。",
+          "blockRef": "L01-U07.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPresent"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U06",
+  "sourceRefs": [
+    "basicDef",
+    "basicPron",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "交流会で二組の参加者を紹介します。話す人が替わるたびに we の範囲が変わることに注意しましょう。",
+  "summary": "話し手を含む組を we、別の組を they で追います。聞き手が一つに決められる名詞には the を使えます。",
+  "words": [
+    {
+      "id": "L01-U06.we.group",
+      "lemma": "we",
+      "pos": "代名詞",
+      "ipa": "/wi/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "we",
+        "us"
+      ],
+      "meaning": "私たち。話し手を含む。",
+      "pattern": "We are a team.",
+      "exampleRef": "L01-U06.s1",
+      "register": "相手を含むかは場面によります。",
+      "selection": "NGSL 1.2 見出し順位 16。語義別の順位は不明。「二組の参加者を紹介する」課題に使う。",
+      "audio": {
+        "id": "L01-U06-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9e732d30adf99395defea4a5895fa6606db0e39fb728379a3be31e82975e3275"
+      }
+    },
+    {
+      "id": "L01-U06.they.other",
+      "lemma": "they",
+      "pos": "代名詞",
+      "ipa": "/ðeɪ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "they",
+        "them"
+      ],
+      "meaning": "ここでは別の人たち。",
+      "pattern": "They help us.",
+      "exampleRef": "L01-U06.s2",
+      "register": "性別を限定しません。",
+      "selection": "NGSL 1.2 見出し順位 13。語義別の順位は不明。「二組の参加者を紹介する」課題に使う。",
+      "audio": {
+        "id": "L01-U06-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4176d62f9d45074dee72e86ec7b1dc99c193300f23d03ce118cf69d5c533b3f4"
+      }
+    },
+    {
+      "id": "L01-U06.team.group",
+      "lemma": "team",
+      "pos": "名詞",
+      "ipa": "/tim/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "team",
+        "teams"
+      ],
+      "meaning": "共に活動するチーム。",
+      "pattern": "a team",
+      "exampleRef": "L01-U06.s1",
+      "register": "複数人でも一組を数えます。",
+      "selection": "NGSL 1.2 見出し順位 407。語義別の順位は不明。「二組の参加者を紹介する」課題に使う。",
+      "audio": {
+        "id": "L01-U06-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "37aa02e4923f93fea191c69b87923e75b4b5b567f0729f363e6c5a7c8822f2f7"
+      }
+    },
+    {
+      "id": "L01-U06.the.identified",
+      "lemma": "the",
+      "pos": "冠詞",
+      "ipa": "/ðə/",
+      "syllables": 1,
+      "stress": "通常は弱い一音節。",
+      "forms": [
+        "the"
+      ],
+      "meaning": "聞き手にも特定できる物・人を示す。",
+      "pattern": "the team",
+      "exampleRef": "L01-U06.s2",
+      "register": "訳に「その」が現れない場合もあります。",
+      "selection": "NGSL 1.2 見出し順位 1。語義別の順位は不明。「二組の参加者を紹介する」課題に使う。",
+      "audio": {
+        "id": "L01-U06-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ecf9f8ae28696fb05b237e481dfc2132c8071a73d4f69a0dae0bae4d8823d870"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U06.reference",
+      "form": "人称代名詞 ＋ 動詞 ＋ 冠詞を伴う名詞句",
+      "meaning": "代名詞で組を、冠詞で話題にする物の特定の仕方を示します。",
+      "conditions": "話し手を含むときは we、他方の人たちには they。数える物を一つ新しく導入するときは a、どれかが分かる場合は the を使います。",
+      "contrast": "We are a team. は自分たちが一つのチームだという紹介。We are the team. は相手が探していたチームなどを特定します。",
+      "exampleRef": "L01-U06.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U06.sound.pronoun",
+      "rule": "対照する WE と THEY は母音をはっきり長めに発音します。",
+      "contrast": "強調しないときは前後を短くつなげます。対照は強弱の差です。必ず異なる母音になるわけではありません。",
+      "exampleRef": "L01-U06.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U06.s1",
+      "en": "We are a team.",
+      "ja": "私たちで一つのチームです。",
+      "analysis": "話し手を含む複数の人が一組を作ります。",
+      "constructionRefs": [
+        "L01-U06.reference"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "L01-U06.we.group"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "team",
+          "senseRef": "L01-U06.team.group"
+        }
+      ],
+      "audio": {
+        "id": "L01-U06-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "26473ab4575e221fdec076b98534248a2c032bc2b6667177fc24e47b46c2191d"
+      }
+    },
+    {
+      "id": "L01-U06.s2",
+      "en": "They help the team.",
+      "ja": "彼らはそのチームを助けます。",
+      "analysis": "the team が既出の組なら、別の人たちが支援することになります。",
+      "constructionRefs": [
+        "L01-U06.reference"
+      ],
+      "tokens": [
+        {
+          "surface": "They",
+          "senseRef": "L01-U06.they.other"
+        },
+        {
+          "surface": "help",
+          "gloss": "助ける"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L01-U06.the.identified"
+        },
+        {
+          "surface": "team",
+          "senseRef": "L01-U06.team.group"
+        }
+      ],
+      "audio": {
+        "id": "L01-U06-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8b2c9491fd2500d3018cbf4c17c37cb7c77c645146d286ce1ed8a8cbaf354485"
+      }
+    },
+    {
+      "id": "L01-U06.s3",
+      "en": "We have a card. They need the card.",
+      "ja": "私たちが一枚カードを持ち、彼らはそのカードを必要としています。",
+      "analysis": "冠詞が a から the に替わって同一のカードを追います。",
+      "constructionRefs": [
+        "L01-U06.reference"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "L01-U06.we.group"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "They",
+          "senseRef": "L01-U06.they.other"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L01-U06.the.identified"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        }
+      ],
+      "audio": {
+        "id": "L01-U06-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bec3ac6f8ad2057c3f85cc763f7395fb23397f7b686790e93ae062c3064036c3"
+      }
+    },
+    {
+      "id": "L01-U06.s4",
+      "en": "They have the key. We need it.",
+      "ja": "彼らがその鍵を持っています。私たちにはそれが必要です。",
+      "analysis": "二文目では物を it で指し、主語を替えています。",
+      "constructionRefs": [
+        "L01-U06.reference"
+      ],
+      "tokens": [
+        {
+          "surface": "They",
+          "senseRef": "L01-U06.they.other"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L01-U06.the.identified"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "We",
+          "senseRef": "L01-U06.we.group"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        }
+      ],
+      "audio": {
+        "id": "L01-U06-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bb68e15bd980afdbeff61ab0d143765e5877398854ff38d98a6149f64d22b538"
+      }
+    },
+    {
+      "id": "L01-U06.s5",
+      "en": "We help them. They help us.",
+      "ja": "私たちは彼らを助け、彼らは私たちを助けます。",
+      "analysis": "we と they が主語。目的語になるとそれぞれ us と them です。",
+      "constructionRefs": [
+        "L01-U06.reference"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "senseRef": "L01-U06.we.group"
+        },
+        {
+          "surface": "help",
+          "gloss": "助ける"
+        },
+        {
+          "surface": "them",
+          "senseRef": "L01-U06.they.other"
+        },
+        {
+          "surface": "They",
+          "senseRef": "L01-U06.they.other"
+        },
+        {
+          "surface": "help",
+          "gloss": "助ける"
+        },
+        {
+          "surface": "us",
+          "senseRef": "L01-U06.we.group"
+        }
+      ],
+      "audio": {
+        "id": "L01-U06-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "458a6f59df439e3266fb92d64f4e065a40f15a4e0d648f788b8466162628976c"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U06.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "They help us. と We help them. のうち、私たちが支援を受けるのは？",
+      "answer": "前者です。",
+      "reason": "us は目的語の形で、助けを受ける人を示します。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.reference"
+      ]
+    },
+    {
+      "id": "L01-U06.explanation",
+      "stage": "explanation",
+      "prompt": "二組の参加者を紹介するときに、何を先に判断しますか。",
+      "answer": "話し手を含むときは we、他方の人たちには they。数える物を一つ新しく導入するときは a、どれかが分かる場合は the を使います。",
+      "reason": "We are a team. は自分たちが一つのチームだという紹介。We are the team. は相手が探していたチームなどを特定します。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading",
+        "L01-U06.goal.listening",
+        "L01-U06.goal.writing",
+        "L01-U06.goal.speaking"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.team.group",
+        "L01-U06.the.identified",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    },
+    {
+      "id": "L01-U06.worked",
+      "stage": "worked",
+      "prompt": "We have a card. They need the card.　文を区切り、意味を追います。",
+      "answer": "私たちが一枚カードを持ち、彼らはそのカードを必要としています。",
+      "reason": "冠詞が a から the に替わって同一のカードを追います。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.the.identified",
+        "L01-U06.reference"
+      ]
+    },
+    {
+      "id": "L01-U06.completion",
+      "stage": "completion",
+      "prompt": "We have a pen. They use ___ pen. 同じペンを指す冠詞は？",
+      "answer": "the",
+      "reason": "最初の文で聞き手が特定できます。",
+      "objectiveRefs": [
+        "L01-U06.goal.writing"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.the.identified",
+        "L01-U06.reference"
+      ]
+    },
+    {
+      "id": "L01-U06.retrieval",
+      "stage": "retrieval",
+      "prompt": "「私たちは一つのチーム。彼らはそのチームを助ける」を書き、主語を際立たせます。",
+      "answer": "We are a team. They help the team.",
+      "reason": "初めは a、次は the。we と they は異なる人々です。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading",
+        "L01-U06.goal.writing",
+        "L01-U06.goal.speaking"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.team.group",
+        "L01-U06.the.identified",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    },
+    {
+      "id": "L01-U06.processing",
+      "stage": "processing",
+      "prompt": "別の組が They have a card. We use the card. とあなた方を指して言いました。誰がカードを持ち、誰が使いますか。",
+      "answer": "私たちが持ち、発言した組が使います。",
+      "reason": "発言者にとって私たちが they。二度目の the card は同じカードです。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.the.identified",
+        "L01-U06.reference"
+      ]
+    },
+    {
+      "id": "L01-U06.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「二組の参加者を紹介する」場面の内容を日本語で復元してください。",
+      "answer": "They have the key. We need it.　彼らがその鍵を持っています。私たちにはそれが必要です。",
+      "reason": "二文目では物を it で指し、主語を替えています。 強調しないときは前後を短くつなげます。対照は強弱の差です。必ず異なる母音になるわけではありません。",
+      "sentenceRef": "L01-U06.s4",
+      "objectiveRefs": [
+        "L01-U06.goal.listening"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.the.identified",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    },
+    {
+      "id": "L01-U06.writing",
+      "stage": "writing",
+      "prompt": "私たちが一つのチームで、向こうの人たちが私たちを助けると二文で書きます。",
+      "answer": "We are a team. They help us.",
+      "reason": "we が目的語になると us になります。",
+      "objectiveRefs": [
+        "L01-U06.goal.writing"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.team.group",
+        "L01-U06.reference"
+      ]
+    },
+    {
+      "id": "L01-U06.speaking",
+      "stage": "speaking",
+      "prompt": "私たちと別の組を指し、チームなのは自分たちで、そのチームが必要なのは別の組だと伝えます。",
+      "answer": "We are a team. They need the team.",
+      "reason": "対照する二つの主語を強めます。",
+      "objectiveRefs": [
+        "L01-U06.goal.speaking"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.team.group",
+        "L01-U06.the.identified",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    },
+    {
+      "id": "L01-U06.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、強形と弱形の人称代名詞に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "We help them. They help us.　私たちは彼らを助け、彼らは私たちを助けます。",
+      "reason": "対照する WE と THEY は母音をはっきり長めに発音します。",
+      "sentenceRef": "L01-U06.s5",
+      "objectiveRefs": [
+        "L01-U06.goal.listening",
+        "L01-U06.goal.speaking"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    },
+    {
+      "id": "L01-U06.revisit",
+      "stage": "revisit",
+      "prompt": "支援する側が交代します。自分たちが一組であることを述べ、彼らがその組を手伝い、今度はこちらが彼らを手伝うと言ってみます。",
+      "answer": "We are a team. They help the team. We help them.",
+      "reason": "the team の指す人は変わりません。主語を替え、最後は目的語 them にします。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading",
+        "L01-U06.goal.writing",
+        "L01-U06.goal.speaking"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.team.group",
+        "L01-U06.the.identified",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    },
+    {
+      "id": "L01-U06.transfer",
+      "stage": "transfer",
+      "prompt": "防災訓練で、自分の班が一つのチームを支援し、別の班はそのチームにカードを渡すと説明します。",
+      "answer": "We help a team. They give the team a card.",
+      "reason": "三つの組を混同しないよう we と they を強めます。the team は二文目でも支援先です。",
+      "objectiveRefs": [
+        "L01-U06.goal.reading",
+        "L01-U06.goal.writing",
+        "L01-U06.goal.speaking"
+      ],
+      "targets": [
+        "L01-U06.we.group",
+        "L01-U06.they.other",
+        "L01-U06.team.group",
+        "L01-U06.the.identified",
+        "L01-U06.reference",
+        "L01-U06.sound.pronoun"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U06.column",
+      "title": "一度も言っていない the",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "一度目は a、二度目は the と覚えると、どんな会話で予測が外れるでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U06.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "一度目は a、二度目は the と覚えると、どんな会話で予測が外れるでしょうか。",
+          "answerRefs": [
+            "L01-U06.connection",
+            "L01-U06.mechanism",
+            "L01-U06.evidence",
+            "L01-U06.alternative",
+            "L01-U06.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U06.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U06.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U06.connection",
+          "type": "connection",
+          "body": "一つしかない受付机を挟み、鍵を一本置いてください。初めて会った人に Put the key on the desk.（鍵を机に置いて）と言われても、どれをどこへ移すか迷いません。ところが二つの班がそれぞれ別の鍵を一本ずつ持ち、二つとも話題に出た後なら、同じ指示が曖昧になり得ます。既に言った回数と分かりやすさが逆転しています。"
+        },
+        {
+          "id": "L01-U06.mechanism",
+          "type": "mechanism",
+          "body": "物の候補を絞る過程を考えます。話し手が鍵と言うだけで、机の上のペンやカードは候補から外れます。残りが一本なら、どの鍵かを相手も分かると見込めます。the にはその見込みを相手に伝える働きがあります。候補を減らす材料は以前の発言に限りません。二人が一緒に見ている物、いま進めている作業、指さす方向も材料になります。"
+        },
+        {
+          "id": "L01-U06.evidence",
+          "type": "evidence",
+          "body": "British Council の The definite article: 'the' では、先に紹介された人を再度指す場合に加え、家族が使う車や指さす相手のように、場面を共有することで定まる例も示しています。Personal pronouns の表に沿って We help the team.（私たちがその組を助ける）の we を they に入れ替えると、動くのは支援者です。冠詞が誰を支援するかを絞る働きと、代名詞で誰の視点かを示す働きは別々に追えます。"
+        },
+        {
+          "id": "L01-U06.alternative",
+          "type": "alternative",
+          "body": "そこで「二度目なら十分」という説明を検査します。二組をどちらも a team と紹介してから the team と言うと、両方とも二度目の候補です。直前の一組が目立って選ばれる場合もありますが、会議の議題がもう一方なら読みが変わります。二度目という手掛かりだけでは曖昧さを解消できません。"
+        },
+        {
+          "id": "L01-U06.limitations",
+          "type": "limitations",
+          "body": "逆に、単純な「実在する物が世界で一つだけ」という条件も強すぎます。世界中には無数の机があっても、いま共同で使う机が一つならよいからです。この説明は具体的な対象を選ぶ会話のためのものです。動物の種全体を一まとまりにして語る総称の the まで、目の前の一個を探す方法で扱うと失敗します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U06.claim",
+          "statement": "聞き手が対象を特定できると話し手が考える場合に the が使われ、代名詞の形は文中の役割にも左右される。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicDef",
+              "locator": "聞き手の同定、初出と再言及、総称用法",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicPron",
+              "locator": "人称代名詞の主格・目的格の表と it の節",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "ここでは具体物や個別の集団を指す用法に絞る。総称などにそのまま当てはめない。",
+          "blockRef": "L01-U06.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicDef",
+        "basicPron"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

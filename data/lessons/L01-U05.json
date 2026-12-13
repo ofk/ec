@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U05",
+  "sourceRefs": [
+    "basicPlace",
+    "basicClause",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "書類棚を整理しています。「置く」という指示で受け手が迷わないよう、動かす物と最終位置を別々に指定します。",
+  "summary": "put の後で物を選び、次にその物が最後にどこにあるかを言います。面なら on、内側なら in が手掛かりです。",
+  "words": [
+    {
+      "id": "L01-U05.put.place",
+      "lemma": "put",
+      "pos": "動詞",
+      "ipa": "/pʊt/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "put",
+        "puts",
+        "putting"
+      ],
+      "meaning": "物をある場所に置く。",
+      "pattern": "put it here",
+      "exampleRef": "L01-U05.s1",
+      "register": "物を移す指示に使います。",
+      "selection": "NGSL 1.2 見出し順位 139。語義別の順位は不明。「棚の配置を指示する」課題に使う。",
+      "audio": {
+        "id": "L01-U05-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8427820aca0f5cde54a724036a724ab9441ab59c944e74bc2e366e967a6428cb"
+      }
+    },
+    {
+      "id": "L01-U05.on.surface",
+      "lemma": "on",
+      "pos": "前置詞",
+      "ipa": "/ɑn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "on"
+      ],
+      "meaning": "ここでは面に載せて。",
+      "pattern": "on the shelf",
+      "exampleRef": "L01-U05.s1",
+      "register": "位置関係を示す用法。",
+      "selection": "NGSL 1.2 見出し順位 17。語義別の順位は不明。「棚の配置を指示する」課題に使う。",
+      "audio": {
+        "id": "L01-U05-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "32ff5fb5d84772ab37566eb449ade773b698ec16f30ff2515233046197475b34"
+      }
+    },
+    {
+      "id": "L01-U05.in.interior",
+      "lemma": "in",
+      "pos": "前置詞",
+      "ipa": "/ɪn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "in"
+      ],
+      "meaning": "範囲の中に。",
+      "pattern": "in the box",
+      "exampleRef": "L01-U05.s2",
+      "register": "箱の内側を指定します。",
+      "selection": "NGSL 1.2 見出し順位 7。語義別の順位は不明。「棚の配置を指示する」課題に使う。",
+      "audio": {
+        "id": "L01-U05-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d9b7a31af772c8a6870911f0b06cb0cef4ef8bc3bb60e90bf893dedb7d32c768"
+      }
+    },
+    {
+      "id": "L01-U05.shelf.storage",
+      "lemma": "shelf",
+      "pos": "名詞",
+      "ipa": "/ʃɛlf/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "shelf",
+        "shelves"
+      ],
+      "meaning": "棚、棚板。",
+      "pattern": "on the shelf",
+      "exampleRef": "L01-U05.s1",
+      "register": "一段の板を指せます。",
+      "selection": "NGSL 1.2 見出し順位 2538。語義別の順位は不明。「棚の配置を指示する」課題に使う。",
+      "audio": {
+        "id": "L01-U05-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ddf143431c6588b512473f6ef09237d5747e1fa797d0f35f80c0f13a0c210494"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U05.placement",
+      "form": "Put ＋ 物 ＋ 場所",
+      "meaning": "この用法では場所が「置く」動作の結果を埋める補部です。",
+      "conditions": "Put the key on the shelf. なら鍵が棚板に載ります。箱の内側なら in the box。相手への指示では主語を言わず動詞から始めます。",
+      "contrast": "Put the key. だけでは普通は置き先が足りません。Put it here. の here（ここに）も場所を埋められます。",
+      "exampleRef": "L01-U05.s2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U05.sound.boundary",
+      "rule": "put it では /t/ の直後に it の母音が続きます。米語では舌先を軽く一度当てたように聞こえる場合があります。",
+      "contrast": "語ごとに母音を足さず、put it on と続けます。語境界が聞こえにくくても物と場所の二枠を探します。",
+      "exampleRef": "L01-U05.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U05.s1",
+      "en": "Put the card on the shelf.",
+      "ja": "カードを棚に置いてください。",
+      "analysis": "the card が物、on the shelf が置き先です。",
+      "constructionRefs": [
+        "L01-U05.placement"
+      ],
+      "tokens": [
+        {
+          "surface": "Put",
+          "senseRef": "L01-U05.put.place"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "on",
+          "senseRef": "L01-U05.on.surface"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "shelf",
+          "senseRef": "L01-U05.shelf.storage"
+        }
+      ],
+      "audio": {
+        "id": "L01-U05-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c515eb46b44499fdca8c6b4ba59150c1aebc3d5582ad5375e6cd11b9c6f4a9a0"
+      }
+    },
+    {
+      "id": "L01-U05.s2",
+      "en": "Put the key in the box.",
+      "ja": "鍵を箱に入れてください。",
+      "analysis": "in から後ろが内側の指定です。",
+      "constructionRefs": [
+        "L01-U05.placement"
+      ],
+      "tokens": [
+        {
+          "surface": "Put",
+          "senseRef": "L01-U05.put.place"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        },
+        {
+          "surface": "in",
+          "senseRef": "L01-U05.in.interior"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        }
+      ],
+      "audio": {
+        "id": "L01-U05-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "03b9629eb46ced63ff64a04f05678618080a1101dc7ea6406fdc1f154cb6d811"
+      }
+    },
+    {
+      "id": "L01-U05.s3",
+      "en": "Put it on the box.",
+      "ja": "それを箱の上に置いてください。",
+      "analysis": "it が示す物は会話の相手と共有しておきます。",
+      "constructionRefs": [
+        "L01-U05.placement"
+      ],
+      "tokens": [
+        {
+          "surface": "Put",
+          "senseRef": "L01-U05.put.place"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "on",
+          "senseRef": "L01-U05.on.surface"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        }
+      ],
+      "audio": {
+        "id": "L01-U05-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9c3ea9bfa97767d77bae98e9562e649b5e4ab4cfa4467d9ca288bf58de518b0f"
+      }
+    },
+    {
+      "id": "L01-U05.s4",
+      "en": "Put the pen on the box. Put the card in the box.",
+      "ja": "ペンを箱の上に置き、カードを箱の中に入れてください。",
+      "analysis": "同じ箱でも最終位置が違います。",
+      "constructionRefs": [
+        "L01-U05.placement"
+      ],
+      "tokens": [
+        {
+          "surface": "Put",
+          "senseRef": "L01-U05.put.place"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "on",
+          "senseRef": "L01-U05.on.surface"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "Put",
+          "senseRef": "L01-U05.put.place"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "in",
+          "senseRef": "L01-U05.in.interior"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        }
+      ],
+      "audio": {
+        "id": "L01-U05-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "65ed128c95d3351c03434591f868178f835af8f19a3abd2d45419e4b93f190fe"
+      }
+    },
+    {
+      "id": "L01-U05.s5",
+      "en": "Put it on the shelf.",
+      "ja": "それを棚に置いてください。",
+      "analysis": "it の前後を切りすぎず、最後の shelf まで一続きにします。",
+      "constructionRefs": [
+        "L01-U05.placement"
+      ],
+      "tokens": [
+        {
+          "surface": "Put",
+          "senseRef": "L01-U05.put.place"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "on",
+          "senseRef": "L01-U05.on.surface"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "shelf",
+          "senseRef": "L01-U05.shelf.storage"
+        }
+      ],
+      "audio": {
+        "id": "L01-U05-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4b9a1d83bff973591b77701952378f1b7fb2af94e8571acf69dc6bf8ab7eb483"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U05.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Put the card. を聞いただけで、片付ける先は特定できますか。",
+      "answer": "場所がまだ分かりません。",
+      "reason": "普通は置き先を続けて示します。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.placement"
+      ]
+    },
+    {
+      "id": "L01-U05.explanation",
+      "stage": "explanation",
+      "prompt": "棚の配置を指示するときに、何を先に判断しますか。",
+      "answer": "Put the key on the shelf. なら鍵が棚板に載ります。箱の内側なら in the box。相手への指示では主語を言わず動詞から始めます。",
+      "reason": "Put the key. だけでは普通は置き先が足りません。Put it here. の here（ここに）も場所を埋められます。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading",
+        "L01-U05.goal.listening",
+        "L01-U05.goal.writing",
+        "L01-U05.goal.speaking"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    },
+    {
+      "id": "L01-U05.worked",
+      "stage": "worked",
+      "prompt": "Put the key in the box.　文を区切り、意味を追います。",
+      "answer": "鍵を箱に入れてください。",
+      "reason": "in から後ろが内側の指定です。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.in.interior",
+        "L01-U05.placement"
+      ]
+    },
+    {
+      "id": "L01-U05.completion",
+      "stage": "completion",
+      "prompt": "棚の上に置く指示 Put it ___ the shelf. を完成します。",
+      "answer": "on",
+      "reason": "物を支える棚板の面を指定します。",
+      "objectiveRefs": [
+        "L01-U05.goal.writing"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement"
+      ]
+    },
+    {
+      "id": "L01-U05.retrieval",
+      "stage": "retrieval",
+      "prompt": "「それを棚へ」「それを箱の中へ」を英語にして、最初の二語を続けて読みます。",
+      "answer": "Put it on the shelf. Put it in the box.",
+      "reason": "物は it で同じ。面なら on、内部なら in に替えます。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading",
+        "L01-U05.goal.writing",
+        "L01-U05.goal.speaking"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    },
+    {
+      "id": "L01-U05.processing",
+      "stage": "processing",
+      "prompt": "Put the key on the box. で鍵を探すとき箱を開ける必要がありますか。",
+      "answer": "普通はありません。",
+      "reason": "in ではなく on が箱の上を指定します。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.placement"
+      ]
+    },
+    {
+      "id": "L01-U05.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「棚の配置を指示する」場面の内容を日本語で復元してください。",
+      "answer": "Put the pen on the box. Put the card in the box.　ペンを箱の上に置き、カードを箱の中に入れてください。",
+      "reason": "同じ箱でも最終位置が違います。 語ごとに母音を足さず、put it on と続けます。語境界が聞こえにくくても物と場所の二枠を探します。",
+      "sentenceRef": "L01-U05.s4",
+      "objectiveRefs": [
+        "L01-U05.goal.listening"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    },
+    {
+      "id": "L01-U05.writing",
+      "stage": "writing",
+      "prompt": "ペンを棚板に置き、鍵を箱の中にしまう指示を書いてください。",
+      "answer": "Put the pen on the shelf. Put the key in the box.",
+      "reason": "置く物と最終位置を一組ずつ示します。",
+      "objectiveRefs": [
+        "L01-U05.goal.writing"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement"
+      ]
+    },
+    {
+      "id": "L01-U05.speaking",
+      "stage": "speaking",
+      "prompt": "カードを指して棚へ、続いて箱の内部へ移すよう、同僚に it を使って頼みます。",
+      "answer": "Put it on the shelf. Put it in the box.",
+      "reason": "on the shelf を一まとまりにします。it を落としません。",
+      "objectiveRefs": [
+        "L01-U05.goal.speaking"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    },
+    {
+      "id": "L01-U05.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、put と母音の境界に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "Put it on the shelf.　それを棚に置いてください。",
+      "reason": "put it では /t/ の直後に it の母音が続きます。米語では舌先を軽く一度当てたように聞こえる場合があります。",
+      "sentenceRef": "L01-U05.s5",
+      "objectiveRefs": [
+        "L01-U05.goal.listening",
+        "L01-U05.goal.speaking"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    },
+    {
+      "id": "L01-U05.revisit",
+      "stage": "revisit",
+      "prompt": "棚上のペンを箱に入れ、同じペンを棚に戻す手順を代名詞も使って思い出します。",
+      "answer": "Put the pen in the box. Put it on the shelf.",
+      "reason": "物を再び言う代わりに it。続く on と一緒に読めます。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading",
+        "L01-U05.goal.writing",
+        "L01-U05.goal.speaking"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    },
+    {
+      "id": "L01-U05.transfer",
+      "stage": "transfer",
+      "prompt": "売り場でカードを棚の上に展示し、閉店後は箱にしまう二つの指示を掲示と口頭で伝えます。",
+      "answer": "Put the card on the shelf. Put it in the box.",
+      "reason": "展示と収納の違いを位置で示します。put it の音を滑らかにつなげます。",
+      "objectiveRefs": [
+        "L01-U05.goal.reading",
+        "L01-U05.goal.writing",
+        "L01-U05.goal.speaking"
+      ],
+      "targets": [
+        "L01-U05.put.place",
+        "L01-U05.on.surface",
+        "L01-U05.in.interior",
+        "L01-U05.shelf.storage",
+        "L01-U05.placement",
+        "L01-U05.sound.boundary"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U05.column",
+      "title": "場所を外すと文が止まる",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ on the shelf でも、なぜ put の後では省きにくいのでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U05.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "同じ on the shelf でも、なぜ put の後では省きにくいのでしょうか。",
+          "answerRefs": [
+            "L01-U05.connection",
+            "L01-U05.mechanism",
+            "L01-U05.evidence",
+            "L01-U05.alternative",
+            "L01-U05.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U05.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U05.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U05.connection",
+          "type": "connection",
+          "body": "Put the key on the shelf.（鍵を棚に置いて）から on the shelf を消すと、行き先を尋ねたくなります。ところが The key stops on the shelf.（鍵は棚の上で止まる）から同じかたまりを消せば、鍵が滑って止まるという出来事は残ります。両方とも場所をいうのに、削った後の収まりが違います。"
+        },
+        {
+          "id": "L01-U05.mechanism",
+          "type": "mechanism",
+          "body": "違いを説明するため、動詞が指定する関係と、出来事の周囲の状況を分けます。「置く」は誰かが何かをある位置に至らせるという関係です。最後の位置を埋めるとその操作の成功条件が決まります。「止まる」は動いていた物が静止するという変化だけで結果が決まります。棚という情報は出来事を特定するのに便利でも、その変化自体を成立させる条件には入りません。"
+        },
+        {
+          "id": "L01-U05.evidence",
+          "type": "evidence",
+          "body": "British Council の Clause structure and verb patterns の節構造表でも、置く物に場所が続く put の実例を確認できます。Adverbials of place では、場所を示す表現に前置詞で始まるまとまりと、here（ここ）のような一語の両方があります。そこで Put the key here.（鍵をここへ置いて）を試すと、on がなくても置き先は埋まります。必要なのが特定の前置詞だという仮説よりも、位置の指定が必要だという仮説の方がこの置き換えを説明できます。"
+        },
+        {
+          "id": "L01-U05.alternative",
+          "type": "alternative",
+          "body": "ただし「聞き手が場所を知りたがるなら補部」とすると失敗します。紛失した鍵がどこで止まったかこそ重要な場面では、場所を抜いた報告は役に立たないでしょう。それでも止まった事実だけなら表せます。会話で不足している情報と、動詞の関係を作るのに必要な情報は一致するとは限りません。"
+        },
+        {
+          "id": "L01-U05.limitations",
+          "type": "limitations",
+          "body": "削除したときに別の意味へ変わっていないかにも注意が要ります。目の前で棚を指さして文を途中で切ると、相手が指示を補える場合もあります。削除だけで決着をつけず、一語との置き換えと、結果の違いを区別できるかという二つの検査を重ねると、場所の働きをより精密に記述できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U05.claim",
+          "statement": "場所の表現には前置詞句と一語の副詞があり、put は物と場所を伴う文で例示される。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPlace",
+              "locator": "Location / Direction / Distance",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            },
+            {
+              "sourceRef": "basicClause",
+              "locator": "Clause structure と Verb patterns、Other patterns",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "削除による判断は物理的な配置を述べる用法に限る。構文理論上の分類は資料の例から一意に決まらない。",
+          "blockRef": "L01-U05.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicPlace",
+        "basicClause"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "linguistics2"
+  ],
+  "introduction": "駅の掲示と売り場の札に同じ音の語がありました。音声で聞ける情報と、文字の選択に必要な情報の境界を確かめます。",
+  "words": [
+    {
+      "id": "meet.encounter",
+      "lemma": "meet",
+      "pos": "動詞",
+      "ipa": "/miːt/",
+      "forms": [
+        "meet"
+      ],
+      "syllables": 1,
+      "stress": "一音節。途中で母音を切らない。",
+      "meaning": "人と会う、出迎える。",
+      "register": "ここでは決めて会う場面。",
+      "pattern": "meet ＋ 人名",
+      "exampleRef": "L00-U04.s1",
+      "selection": "NGSL 1.2 見出し順位 135。語義別の順位は不明。待ち合わせと売り場の掲示を判別するために選んだ語。",
+      "audio": {
+        "id": "L00-U04-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b953b4336ffb0c7358344acde854fdff3444a3b7a8e5544ff7a44f0136f2a552"
+      }
+    },
+    {
+      "id": "meat.food",
+      "lemma": "meat",
+      "pos": "名詞",
+      "ipa": "/miːt/",
+      "forms": [
+        "meat"
+      ],
+      "syllables": 1,
+      "stress": "一音節。meet と同音。",
+      "meaning": "食用の肉。",
+      "register": "食材一般を表すときは量で捉える。",
+      "pattern": "meat（売り場表示）",
+      "exampleRef": "L00-U04.s2",
+      "selection": "NGSL 1.2 見出し順位 1869。語義別の順位は不明。待ち合わせと売り場の掲示を判別するために選んだ語。",
+      "audio": {
+        "id": "L00-U04-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b953b4336ffb0c7358344acde854fdff3444a3b7a8e5544ff7a44f0136f2a552"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U04.sign",
+      "form": "動作を表す語 ＋ 人名",
+      "meaning": "相手にしてほしい動作を先に、会う対象を後に言います。",
+      "conditions": "短い指示では動作をする人を言わないことがあります。",
+      "contrast": "肉の札 Meat は物の分類です。meet の直後に人名が来れば、会う相手を示せます。",
+      "exampleRef": "L00-U04.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U04.sound.vowelTeams",
+      "rule": "ee と ea はどちらも /iː/ を表せます。長さだけでなく、口の開きを小さく保った舌の位置も手掛かりです。",
+      "contrast": "head（頭）は /hɛd/。ea でも pen の母音です。二字を一つの候補として読み、語ごとに確かめます。",
+      "exampleRef": "L00-U04.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U04.s1",
+      "en": "Meet Ken.",
+      "ja": "ケンを出迎えて。",
+      "analysis": "動作の後ろの Ken は出迎える対象です。",
+      "constructionRefs": [
+        "L00-U04.sign"
+      ],
+      "tokens": [
+        {
+          "surface": "Meet",
+          "senseRef": "meet.encounter"
+        },
+        {
+          "surface": "Ken",
+          "gloss": "ケン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U04-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e3746385a2ab52695c7461d43c2e37b73443e3049f80bad10d24e6f55f836a61"
+      }
+    },
+    {
+      "id": "L00-U04.s2",
+      "en": "Meat.",
+      "ja": "肉類。",
+      "analysis": "商品分類なので単独で置けます。",
+      "constructionRefs": [
+        "L00-U04.sign"
+      ],
+      "tokens": [
+        {
+          "surface": "Meat",
+          "senseRef": "meat.food"
+        }
+      ],
+      "audio": {
+        "id": "L00-U04-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6eff0a2396425537d1a40d50f2f7e3db1f9bf0176f868c867e7b774fdcf7e1ea"
+      }
+    },
+    {
+      "id": "L00-U04.s3",
+      "en": "Meet Sue.",
+      "ja": "スーと会って。",
+      "analysis": "Sue が相手の名前です。",
+      "constructionRefs": [
+        "L00-U04.sign"
+      ],
+      "tokens": [
+        {
+          "surface": "Meet",
+          "senseRef": "meet.encounter"
+        },
+        {
+          "surface": "Sue",
+          "gloss": "スー"
+        }
+      ],
+      "audio": {
+        "id": "L00-U04-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6222fe548cf3b35ca2cced9180f87c7d9ab55a98ce745145adfb95adcca66c56"
+      }
+    },
+    {
+      "id": "L00-U04.s4",
+      "en": "Meat. A pen.",
+      "ja": "肉、ペン一本。",
+      "analysis": "購入メモで違う売り場の品を並べています。",
+      "constructionRefs": [
+        "L00-U04.sign"
+      ],
+      "tokens": [
+        {
+          "surface": "Meat",
+          "senseRef": "meat.food"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U04-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2d0d88d96d85a4912c096140bbe2235fa5a8c5f746429fb887a35afdcbcaf525"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U04.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "/miːt/ だけで ee と ea を書き分けられますか。",
+      "answer": "この二語では決まりません。",
+      "reason": "同じ音列に複数の綴りが対応します。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.explanation",
+      "stage": "explanation",
+      "prompt": "メモの先頭が /miːt/ なら、次に何を確認しますか。",
+      "answer": "後ろが人名なら meet、食材の分類なら meat が有力。",
+      "reason": "文字の並び、品物か動作か、使う場面を一つずつ重ねます。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading",
+        "L00-U04.goal.listening",
+        "L00-U04.goal.writing",
+        "L00-U04.goal.speaking"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.worked",
+      "stage": "worked",
+      "prompt": "肉売り場の横に Meet Ken. と貼られていたら、どう解釈しますか。",
+      "answer": "ケンに会う指示。",
+      "reason": "場所だけに頼ると誤ります。綴りと人名が決め手です。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.completion",
+      "stage": "completion",
+      "prompt": "食材の分類 M__t の二字を補います。",
+      "answer": "ea。Meat.",
+      "reason": "発音は同じでも単語を取り違えないようにします。",
+      "objectiveRefs": [
+        "L00-U04.goal.writing"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.retrieval",
+      "stage": "retrieval",
+      "prompt": "二枚の札に「会う」と「肉」を書き、読み上げて違いを確認します。",
+      "answer": "meet、meat。音は同じです。",
+      "reason": "二語の母音の長さをわざと変えないこと。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading",
+        "L00-U04.goal.listening",
+        "L00-U04.goal.writing",
+        "L00-U04.goal.speaking"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.processing",
+      "stage": "processing",
+      "prompt": "Meet Kim. と Meat のうち、行動を求めている方と会う人を示してください。",
+      "answer": "最初の文。相手はキム。",
+      "reason": "動作と対象の順に読めます。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.listening",
+      "stage": "listening",
+      "prompt": "連絡係が一文を伝えます。品物を買う指示でしょうか。誰が関わりますか。",
+      "answer": "買い物ではなくスーと会う指示です。",
+      "reason": "後半が人名で、動詞を置く場面です。",
+      "objectiveRefs": [
+        "L00-U04.goal.listening"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ],
+      "sentenceRef": "L00-U04.s3"
+    },
+    {
+      "id": "L00-U04.writing",
+      "stage": "writing",
+      "prompt": "会う相手をサム（Sam）に替え、短い指示を書きます。",
+      "answer": "Meet Sam.",
+      "reason": "ee を使い、人名の先頭を大文字にします。",
+      "objectiveRefs": [
+        "L00-U04.goal.writing"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.speaking",
+      "stage": "speaking",
+      "prompt": "肉売り場で商品名を言い、綴りの確認には前章までの字名で答えてください。",
+      "answer": "Meat. M, E, A, T.",
+      "reason": "同音なら問題になる箇所を字名で区別できます。",
+      "objectiveRefs": [
+        "L00-U04.goal.speaking"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.repetition",
+      "stage": "repetition",
+      "prompt": "出迎える相手の名前を聞いて復唱し、名前だけを入れ替えられたら止めます。",
+      "answer": "Meet Ken. → Meet Sue.",
+      "reason": "先頭の一音節を崩さず、相手だけを変えます。",
+      "objectiveRefs": [
+        "L00-U04.goal.speaking"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ],
+      "sentenceRef": "L00-U04.s1"
+    },
+    {
+      "id": "L00-U04.revisit",
+      "stage": "revisit",
+      "prompt": "語中の /iː/ を表す二通りを書き、食材と動作を割り当てます。head も同じ母音ですか。",
+      "answer": "ea は meat、ee は meet。head は違います。",
+      "reason": "字から音への変換にも例外があります。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading",
+        "L00-U04.goal.listening",
+        "L00-U04.goal.writing",
+        "L00-U04.goal.speaking"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ]
+    },
+    {
+      "id": "L00-U04.transfer",
+      "stage": "transfer",
+      "prompt": "二品を聞いて英語でメモします。その後、同音の動作に替えて「パットと会って」と別の連絡を作ります。",
+      "answer": "Meat. A pen. ／ Meet Pat.",
+      "reason": "買い物メモでは名詞、連絡では指示を作る動詞が必要です。",
+      "objectiveRefs": [
+        "L00-U04.goal.reading",
+        "L00-U04.goal.listening",
+        "L00-U04.goal.writing",
+        "L00-U04.goal.speaking"
+      ],
+      "targets": [
+        "meet.encounter",
+        "meat.food",
+        "L00-U04.sign",
+        "L00-U04.sound.vowelTeams"
+      ],
+      "sentenceRef": "L00-U04.s4"
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U04.column",
+      "title": "読めるのに書けない理由",
+      "category": "音声と言語分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "meet を読めるようになれば、聞いた /miːt/ をいつでも書けるのか。",
+      "requiredUnitRefs": [
+        "L00-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U04.goal.reading",
+        "L00-U04.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "meet を読めるようになれば、聞いた /miːt/ をいつでも書けるのか。",
+          "answerRefs": [
+            "L00-U04.b1",
+            "L00-U04.b2",
+            "L00-U04.b3",
+            "L00-U04.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U04.b1"
+      ],
+      "connectionRefs": [
+        "L00-U04.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U04.b0",
+          "type": "connection",
+          "body": "二つの入力欄に meet と meat を入れ、読み上げだけを別室に送る。別室の人が発話を完璧に記憶していても、どちらの欄を選んだかは分からない。もし二つから毎回同じ確率で一つ選び、ほかに手掛かりがなければ、毎回 meet と答えても、無作為に選んでも正解の期待値は二分の一だ。この値は仮定から導いたもので、学習者を測った成績ではない。"
+        },
+        {
+          "id": "L00-U04.b1",
+          "type": "mechanism",
+          "body": "ここで起きたのは、異なる入力を同じ出力に写すと、出力から入力を一意に戻せなくなるという情報の消失だ。仮に語全体をつづりから発音へ完全に変換できる基準を持っていても、同音の項目が二つあれば、逆方向にはもう一つ条件が要る。語の意味が分かれば、食料品と人に会う動作のどちらかを選べる。この意味の情報は母音をいくら精密に記録しても追加されない。"
+        },
+        {
+          "id": "L00-U04.b2",
+          "type": "evidence",
+          "body": "Anderson らの §3.6 は、同じ高い前舌母音を表す文字列として meet の ee と meat の ea を含む複数の綴りを挙げる。さらに本章の head を合わせると、ea から母音を決める向きにも選択が残る。後者は文字の一部分を見たときの問題で、語全体が同音になる最初の問題とは発生する段階が違う。"
+        },
+        {
+          "id": "L00-U04.b3",
+          "type": "alternative",
+          "body": "「頻度が高い方を選べばよい」という対案を試そう。値札ばかり届く職場なら肉と答え続けて高得点になるかもしれない。だが出迎えの指示が混じった日にこそ誤る。場面に偏りがあれば推測の平均成績は上がるが、個々の伝言を復元できる保証にはならない。逆に同じ売り場でも後ろに人名が加われば、文の組み立てが新しい証拠を与える。"
+        },
+        {
+          "id": "L00-U04.b4",
+          "type": "limitations",
+          "body": "この説明はここで選んだ発音と語彙に限った議論だ。綴りが歴史的になぜ分かれたか、脳が読み書きで同じ処理を共有するかまでは決まらない。音だけから二択を強いる問題を避け、品名か動作かが決まる文脈を添えるのはそのためだ。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U04.evidence0",
+          "statement": "同じ母音を ee と ea を含む複数の綴りで表せる。",
+          "limitations": "すべての ea の読みを予測する規則ではない。",
+          "status": "established",
+          "blockRef": "L00-U04.b2",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§3.6 英語の母音と綴りの例",
+              "relation": "本文の照合対象は「同じ母音を ee と ea を含む複数の綴りで表せる。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "linguistics2"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "聞いた音を単独で書けないときは、伝言の目的や次に来た人名も使います。翌日は食材の札と出迎えメモを一枚ずつ再現してください。"
+}

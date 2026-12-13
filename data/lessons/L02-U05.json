@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyCount"
+  ],
+  "introduction": "三人で水を分けます。水そのもの、用意する器、注文する杯数を言葉で分けられるでしょうか。",
+  "summary": "人数と注文数は別です。器だけ必要な数を加えると、使う容器の総数が出せます。",
+  "words": [
+    {
+      "id": "L02-U05.water.drink",
+      "lemma": "water",
+      "forms": [
+        "water"
+      ],
+      "ipa": "/ˈwɔtɚ/",
+      "syllables": 2,
+      "stress": "最初に強勢。",
+      "meaning": "飲み水",
+      "pos": "名詞",
+      "register": "物質を述べるときは通常、数えません。",
+      "pattern": "a cup of water",
+      "selection": "NGSL 1.2 見出し順位 322。語義別の順位は不明。飲み物を人数に合わせて注文するために選んだ語。",
+      "exampleRef": "L02-U05.line0",
+      "audio": {
+        "id": "L02-U05-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "91cbba1be2f855ac2ecb4489cdb922d5721e8c3afa33eb823775bc992a758b4a"
+      }
+    },
+    {
+      "id": "L02-U05.cup.vessel",
+      "lemma": "cup",
+      "forms": [
+        "cup",
+        "cups"
+      ],
+      "ipa": "/kʌp/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "カップ、一杯",
+      "pos": "名詞",
+      "register": "器と、その器で量った量の両方に使います。",
+      "pattern": "three cups",
+      "selection": "NGSL 1.2 見出し順位 1491。語義別の順位は不明。飲み物を人数に合わせて注文するために選んだ語。",
+      "exampleRef": "L02-U05.line0",
+      "audio": {
+        "id": "L02-U05-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e4fdb5a6f4d2ea0be5f03c7dd652a8a398ea418f64bb333b7e70777c44225e68"
+      }
+    },
+    {
+      "id": "L02-U05.two.number",
+      "lemma": "two",
+      "forms": [
+        "two"
+      ],
+      "ipa": "/tuː/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "二つの",
+      "pos": "数詞",
+      "register": "数える物の前に置きます。",
+      "pattern": "two cups",
+      "selection": "NGSL 1.2 の順位外。飲み物を人数に合わせて注文するために選んだ語。",
+      "exampleRef": "L02-U05.line0",
+      "audio": {
+        "id": "L02-U05-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "31d9b558553ff5bac88ff8511f1b637e3637b80a80fffed60b966821ed95330e"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U05.count",
+      "form": "数＋cup(s)＋of＋water",
+      "meaning": "水の量を一杯、二杯と数えるなら、数を受け取るのは単位の cup です。",
+      "conditions": "a cup of water は水一杯。二杯以上なら cups にします。容器だけ欲しければ of water を付けずに頼めます。",
+      "contrast": "水を物質として扱うときは water のままです。提供単位が決まった店では two waters で水二つを指すこともあります。",
+      "exampleRef": "L02-U05.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U05.sound.measure",
+      "rule": "cups of は /kʌps əv/ とつながります。of の母音は軽く、直前の /s/ を残します。",
+      "contrast": "a cup of と two cups of の違いを捉えます。of を強く読み過ぎず、数と water を際立たせます。",
+      "exampleRef": "L02-U05.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U05.line0",
+      "en": "Two cups of water, please.",
+      "ja": "水を二杯お願いします。",
+      "analysis": "two が数えるのは cups。of water で中身を伝えます。",
+      "tokens": [
+        {
+          "surface": "Two",
+          "senseRef": "L02-U05.two.number"
+        },
+        {
+          "surface": "cups",
+          "senseRef": "L02-U05.cup.vessel"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "water",
+          "senseRef": "L02-U05.water.drink"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U05.count"
+      ],
+      "audio": {
+        "id": "L02-U05-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "915d4a6e5fab292d48935888006825360e070fa94428da7ce171cfd162b9ea3b"
+      }
+    },
+    {
+      "id": "L02-U05.line1",
+      "en": "A cup of water for Jo.",
+      "ja": "ジョーに水を一杯。",
+      "analysis": "a はここで一つの容器を指定します。for は渡す相手を示します。",
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "cup",
+          "senseRef": "L02-U05.cup.vessel"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "water",
+          "senseRef": "L02-U05.water.drink"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U05.count"
+      ],
+      "audio": {
+        "id": "L02-U05-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e9687f71ed52ccf7826a578967e9f29536f829bedab16e7594275d6e972951e2"
+      }
+    },
+    {
+      "id": "L02-U05.line2",
+      "en": "Three cups of water and two cups, please.",
+      "ja": "水三杯とカップ二つをお願いします。",
+      "analysis": "後半では飲み物を指定せず器を追加しています。",
+      "tokens": [
+        {
+          "surface": "Three",
+          "gloss": "三つ"
+        },
+        {
+          "surface": "cups",
+          "senseRef": "L02-U05.cup.vessel"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "water",
+          "senseRef": "L02-U05.water.drink"
+        },
+        {
+          "surface": "and",
+          "gloss": "と"
+        },
+        {
+          "surface": "two",
+          "senseRef": "L02-U05.two.number"
+        },
+        {
+          "surface": "cups",
+          "senseRef": "L02-U05.cup.vessel"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U05.count"
+      ],
+      "audio": {
+        "id": "L02-U05-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "dbeb0a4847066c55b97a92d5b44c7c72cb4cf99787b630b4cd1d14090f5cfb77"
+      }
+    },
+    {
+      "id": "L02-U05.line3",
+      "en": "Water for two, please.",
+      "ja": "二人分の水をお願いします。",
+      "analysis": "二人という情報だけでは、一人に何杯配るかは分かりません。",
+      "tokens": [
+        {
+          "surface": "Water",
+          "senseRef": "L02-U05.water.drink"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "two",
+          "senseRef": "L02-U05.two.number"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U05.count"
+      ],
+      "audio": {
+        "id": "L02-U05-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b5c10a2bf14f7d2ac3a1a09f17b4c14e5570a3d1cbcb00120f9076f89247b60f"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U05.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Water for three. という伝票から分かるのは三人分と三杯分のどちら？",
+      "answer": "三人分です。",
+      "reason": "for はここで提供する相手の人数を導きます。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading"
+      ],
+      "targets": [
+        "L02-U05.count"
+      ]
+    },
+    {
+      "id": "L02-U05.explanation",
+      "stage": "explanation",
+      "prompt": "飲み物を人数に合わせて注文するとき、何に注目するか。",
+      "answer": "水の量を一杯、二杯と数えるなら、数を受け取るのは単位の cup です。 cups of は /kʌps əv/ とつながります。of の母音は軽く、直前の /s/ を残します。",
+      "reason": "a cup of water は水一杯。二杯以上なら cups にします。容器だけ欲しければ of water を付けずに頼めます。 a cup of と two cups of の違いを捉えます。of を強く読み過ぎず、数と water を際立たせます。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading",
+        "L02-U05.goal.listening",
+        "L02-U05.goal.writing",
+        "L02-U05.goal.speaking"
+      ],
+      "targets": [
+        "L02-U05.water.drink",
+        "L02-U05.cup.vessel",
+        "L02-U05.two.number",
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ]
+    },
+    {
+      "id": "L02-U05.worked",
+      "stage": "worked",
+      "prompt": "Two cups of water, please. を区切って意味を取る。",
+      "answer": "水を二杯お願いします。",
+      "reason": "two が数えるのは cups。of water で中身を伝えます。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading"
+      ],
+      "targets": [
+        "L02-U05.count"
+      ]
+    },
+    {
+      "id": "L02-U05.completion",
+      "stage": "completion",
+      "prompt": "Two ___ of water. に「杯」を補うと？",
+      "answer": "cups",
+      "reason": "two に合わせて複数にするのは単位の部分です。",
+      "objectiveRefs": [
+        "L02-U05.goal.writing"
+      ],
+      "targets": [
+        "L02-U05.count"
+      ]
+    },
+    {
+      "id": "L02-U05.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、飲み水／カップ、一杯／二つの に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "water、cup、two。数＋cup(s)＋of＋water。cups of は /kʌps əv/ とつながります。of の母音は軽く、直前の /s/ を残します。",
+      "reason": "水を物質として扱うときは water のままです。提供単位が決まった店では two waters で水二つを指すこともあります。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading",
+        "L02-U05.goal.listening",
+        "L02-U05.goal.writing",
+        "L02-U05.goal.speaking"
+      ],
+      "targets": [
+        "L02-U05.water.drink",
+        "L02-U05.cup.vessel",
+        "L02-U05.two.number",
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ]
+    },
+    {
+      "id": "L02-U05.processing",
+      "stage": "processing",
+      "prompt": "A cup of water for Sam and two cups of water for Jo. 誰に何杯ですか。",
+      "answer": "サムに一杯、ジョーに二杯。",
+      "reason": "for ごとに受け手をたどります。合計三杯です。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading"
+      ],
+      "targets": [
+        "L02-U05.count"
+      ]
+    },
+    {
+      "id": "L02-U05.listening",
+      "stage": "listening",
+      "prompt": "水を入れた分は何杯で、ほかに器はいくつ頼みましたか。",
+      "answer": "水三杯、別に器を二つ。",
+      "reason": "of water が付くのは最初の三杯。全部で五つの器を使います。",
+      "objectiveRefs": [
+        "L02-U05.goal.listening"
+      ],
+      "targets": [
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ],
+      "sentenceRef": "L02-U05.line2"
+    },
+    {
+      "id": "L02-U05.writing",
+      "stage": "writing",
+      "prompt": "ケンに水二杯、キムに一杯という配膳メモを書く。",
+      "answer": "Two cups of water for Ken. A cup of water for Kim.",
+      "reason": "一杯のときだけ cup を単数に戻します。",
+      "objectiveRefs": [
+        "L02-U05.goal.writing"
+      ],
+      "targets": [
+        "L02-U05.count"
+      ]
+    },
+    {
+      "id": "L02-U05.speaking",
+      "stage": "speaking",
+      "prompt": "一人一杯ずつ二人分を頼み、一人追加になったら言い直す。",
+      "answer": "Two cups of water, please. Sorry, three cups of water, please.",
+      "reason": "訂正する箇所の three を強く言います。",
+      "objectiveRefs": [
+        "L02-U05.goal.speaking"
+      ],
+      "targets": [
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ]
+    },
+    {
+      "id": "L02-U05.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「水三杯とカップ二つをお願いします。」を文字を見ずに復唱する。",
+      "answer": "Three cups of water and two cups, please.",
+      "reason": "後半では飲み物を指定せず器を追加しています。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U05.goal.speaking"
+      ],
+      "targets": [
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ],
+      "sentenceRef": "L02-U05.line2"
+    },
+    {
+      "id": "L02-U05.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、water、cup、two の意味と使い方を思い出し、「ジョーに水を一杯。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "a cup of water（飲み水）、three cups（カップ、一杯）、two cups（二つの）。A cup of water for Jo.",
+      "reason": "a はここで一つの容器を指定します。for は渡す相手を示します。 a cup of と two cups of の違いを捉えます。of を強く読み過ぎず、数と water を際立たせます。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading",
+        "L02-U05.goal.listening",
+        "L02-U05.goal.writing",
+        "L02-U05.goal.speaking"
+      ],
+      "targets": [
+        "L02-U05.water.drink",
+        "L02-U05.cup.vessel",
+        "L02-U05.two.number",
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ]
+    },
+    {
+      "id": "L02-U05.transfer",
+      "stage": "transfer",
+      "prompt": "小さな会議で水を一杯ずつ二人へ。さらに空のカップを二つ頼みます。注文を一息ずつ区切り、器の合計も説明する。",
+      "answer": "Two cups of water and two cups, please. 合計四つです。",
+      "reason": "どちらの two も cups と組み、最初にだけ軽く of をつないで内容を示します。",
+      "objectiveRefs": [
+        "L02-U05.goal.reading",
+        "L02-U05.goal.listening",
+        "L02-U05.goal.writing",
+        "L02-U05.goal.speaking"
+      ],
+      "targets": [
+        "L02-U05.water.drink",
+        "L02-U05.cup.vessel",
+        "L02-U05.two.number",
+        "L02-U05.count",
+        "L02-U05.sound.measure"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U05.column",
+      "title": "水が二つになるとき",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "水に切れ目がないのに、店ではどうして数が通じるのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U05.goal.reading",
+        "L02-U05.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "水に切れ目がないのに、店ではどうして数が通じるのでしょうか。",
+          "answerRefs": [
+            "L02-U05.block0",
+            "L02-U05.block1",
+            "L02-U05.block2",
+            "L02-U05.block3",
+            "L02-U05.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U05.block1"
+      ],
+      "connectionRefs": [
+        "L02-U05.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U05.block0",
+          "type": "connection",
+          "body": "二つのカップの水を大きな容器に移して混ぜたとします。容器は一つになっても、こぼれなければ水の量は保たれます。では、移した後を「二つの水」と呼べるでしょうか。何を一つと数えるかが、目の前に見える物の数だけでは決まりません。ここで two cups of water と、店で聞くことのある two waters（水を二つ）を比べます。"
+        },
+        {
+          "id": "L02-U05.block1",
+          "type": "mechanism",
+          "body": "前者では、cup によって「一杯に相当する量」という区切りを指定できます。調理で同じ計量カップを二度使えば、一個の道具でも二杯分を量れます。数は単位の反復を数えています。一方、店の注文で提供の仕方が決まっているときは、聞き手も「通常の提供一回分」という境界を補えます。その場合、内容を指す語に複数形を載せるだけで注文が成立します。"
+        },
+        {
+          "id": "L02-U05.block2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、通常数えない名詞が、ある量を一単位としても、種類を一単位としても使えると述べます。例には飲料の注文、砂糖を何単位入れるかの質問、複数の食品の種類を指す用法があります。固体か液体かという物質の性質だけでは、この二通りの解釈を予測できません。"
+        },
+        {
+          "id": "L02-U05.block3",
+          "type": "alternative",
+          "body": "では単に cup の音を省略したのでしょうか。その説明なら、どこでもカップ二杯と復元できるはずです。しかし瓶入りしかない売店なら二本のことかもしれません。産地の違う水を取り寄せる場面では、二種類を頼んでいて本数が二本とは限りません。どの解釈が自然かを確かめるには、注文する場所や選択肢を変えて、相手が実際に何を用意するかを比べる必要があります。"
+        },
+        {
+          "id": "L02-U05.block4",
+          "type": "limitations",
+          "body": "ここでは資料にある用法をもとに場面を組み替えました。どんな不可算名詞でも自由に数えられるとは言えません。店で短く言えることから、実験記録やレシピでも同じ表現で正確な量が伝わるとも言えません。単位が重要なら、どの器で何杯かを明示しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U05.claim",
+          "statement": "通常数えない名詞にも、一定量や種類を単位にして数える用法がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyCount",
+              "locator": "Uncountable nouns used countably の Measures and examples",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "具体的な提供量や容器の種類は語形だけでは決まらない。",
+          "blockRef": "L02-U05.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyCount"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

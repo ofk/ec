@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyModal"
+  ],
+  "introduction": "作業の引き継ぎで「できる」「しなくてはいけない」「したほうがいい」を混同すると、担当者が決まりません。誰が何を求めているか読んでみましょう。",
+  "summary": "同僚への指示を一つ作り、助言に弱めたり、疑問文で依頼に変えたりしましょう。",
+  "words": [
+    {
+      "id": "L02-U04.can.able",
+      "lemma": "can",
+      "forms": [
+        "can"
+      ],
+      "ipa": "/kæn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜できる",
+      "pos": "助動詞",
+      "register": "依頼には Can you ...? もよく使います。",
+      "pattern": "can help",
+      "selection": "NGSL 1.2 見出し順位 38。語義別の順位は不明。規則を説明し代わりの作業を頼むために選んだ語。",
+      "exampleRef": "L02-U04.line0",
+      "audio": {
+        "id": "L02-U04-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "41b908aa7826e488ba603680a3ae038832bcdec2dbcef1b71451016187956c30"
+      }
+    },
+    {
+      "id": "L02-U04.must.duty",
+      "lemma": "must",
+      "forms": [
+        "must"
+      ],
+      "ipa": "/mʌst/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜しなければならない",
+      "pos": "助動詞",
+      "register": "守るべき規則も示せます。",
+      "pattern": "must wait",
+      "selection": "NGSL 1.2 見出し順位 160。語義別の順位は不明。規則を説明し代わりの作業を頼むために選んだ語。",
+      "exampleRef": "L02-U04.line1",
+      "audio": {
+        "id": "L02-U04-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cbe979d6a943ae969af9321fd6e23ed5dafb903ee6d36dde70a6090ec3536b9e"
+      }
+    },
+    {
+      "id": "L02-U04.should.advice",
+      "lemma": "should",
+      "forms": [
+        "should"
+      ],
+      "ipa": "/ʃʊd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜したほうがよい",
+      "pos": "助動詞",
+      "register": "助言や勧めに使います。",
+      "pattern": "should call",
+      "selection": "NGSL 1.2 見出し順位 89。語義別の順位は不明。規則を説明し代わりの作業を頼むために選んだ語。",
+      "exampleRef": "L02-U04.line1",
+      "audio": {
+        "id": "L02-U04-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "8c4e7e8e18ecfbe62965842720430766bae13ee4a878e45a40457f78e02fe1c6"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U04.modal",
+      "form": "主語＋can／must／should＋動詞の原形",
+      "meaning": "can は可能なこと、must は義務、should は助言を示します。Can you ...? で相手に頼めます。",
+      "conditions": "Can you wait? には Yes, I can. や Sorry, I can’t. と答えます。指示 Wait here. は「ここで待って」。引き受ければ OK. と返せます。",
+      "contrast": "She can wait. のように主語が一人でも wait を保ちます。must not は「してはいけない」、should not は「しないほうがいい」です。",
+      "exampleRef": "L02-U04.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U04.sound.canWeak",
+      "rule": "文中で目立たない can は /kən/ まで弱まり、対比や返事の can は /kæn/ となります。",
+      "contrast": "米語の can’t /kænt/ は末尾の /t/ が聞こえにくいことがあります。母音だけで肯否を決めず、必要なら聞き直します。",
+      "exampleRef": "L02-U04.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U04.line0",
+      "en": "I can help you.",
+      "ja": "私はあなたを手伝えます。",
+      "analysis": "can が表すのは助力の可能性。実際に手伝ったという報告とは異なります。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can",
+          "senseRef": "L02-U04.can.able"
+        },
+        {
+          "surface": "help",
+          "gloss": "手伝う"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U04.modal"
+      ],
+      "audio": {
+        "id": "L02-U04-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "30c104c995beab4dbf540b6a21f84c3c472706827593c64480577cb505d1abf5"
+      }
+    },
+    {
+      "id": "L02-U04.line1",
+      "en": "You must wait here. You should call Ben.",
+      "ja": "ここで待つ必要があります。ベンに電話したほうがいいですよ。",
+      "analysis": "待機の義務と電話の勧めに強さの差があります。",
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "must",
+          "senseRef": "L02-U04.must.duty"
+        },
+        {
+          "surface": "wait",
+          "gloss": "待つ"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここで"
+        },
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "should",
+          "senseRef": "L02-U04.should.advice"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U04.modal"
+      ],
+      "audio": {
+        "id": "L02-U04-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d3dac080a5820690f338baecceb31f18d569bbaf325a399cca69bbc00aff64af"
+      }
+    },
+    {
+      "id": "L02-U04.line2",
+      "en": "Can you call Sam? Sorry, I can't.",
+      "ja": "サムに電話できますか。すみません、できません。",
+      "analysis": "依頼の can は弱くもなり、断る返事では否定が目立ちます。",
+      "tokens": [
+        {
+          "surface": "Can",
+          "senseRef": "L02-U04.can.able"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "すみません"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "can't",
+          "gloss": "できない"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U04.modal"
+      ],
+      "audio": {
+        "id": "L02-U04-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "65e1efe82c71b0ce12ebee75fe539fc085d92fe08faea6b2cb981362b570fb1e"
+      }
+    },
+    {
+      "id": "L02-U04.line3",
+      "en": "You should help Mia.",
+      "ja": "ミアを手伝ったほうがいいですよ。",
+      "analysis": "判断を相手に残す勧めです。",
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "should",
+          "senseRef": "L02-U04.should.advice"
+        },
+        {
+          "surface": "help",
+          "gloss": "手伝う"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U04.modal"
+      ],
+      "audio": {
+        "id": "L02-U04-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2faca68c4479627e4ccf238ba45dca06bb553fd32fb7fd511e0e87a4cc87d7f5"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U04.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "You should wait. と言われたら、待つことは規則上の義務だと分かりますか。",
+      "answer": "分かりません。待つように勧めています。",
+      "reason": "should だけでは規則だと決められません。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading"
+      ],
+      "targets": [
+        "L02-U04.modal"
+      ]
+    },
+    {
+      "id": "L02-U04.explanation",
+      "stage": "explanation",
+      "prompt": "規則を説明し代わりの作業を頼むとき、何に注目するか。",
+      "answer": "can は可能なこと、must は義務、should は助言を示します。Can you ...? で相手に頼めます。 文中で目立たない can は /kən/ まで弱まり、対比や返事の can は /kæn/ となります。",
+      "reason": "Can you wait? には Yes, I can. や Sorry, I can’t. と答えます。指示 Wait here. は「ここで待って」。引き受ければ OK. と返せます。 米語の can’t /kænt/ は末尾の /t/ が聞こえにくいことがあります。母音だけで肯否を決めず、必要なら聞き直します。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading",
+        "L02-U04.goal.listening",
+        "L02-U04.goal.writing",
+        "L02-U04.goal.speaking"
+      ],
+      "targets": [
+        "L02-U04.can.able",
+        "L02-U04.must.duty",
+        "L02-U04.should.advice",
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ]
+    },
+    {
+      "id": "L02-U04.worked",
+      "stage": "worked",
+      "prompt": "I can help you. を区切って意味を取る。",
+      "answer": "私はあなたを手伝えます。",
+      "reason": "can が表すのは助力の可能性。実際に手伝ったという報告とは異なります。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading"
+      ],
+      "targets": [
+        "L02-U04.modal"
+      ]
+    },
+    {
+      "id": "L02-U04.completion",
+      "stage": "completion",
+      "prompt": "Can Ken ___ here? に「待つ」を入れると？",
+      "answer": "wait",
+      "reason": "can の後では Ken が主語でも原形です。",
+      "objectiveRefs": [
+        "L02-U04.goal.writing"
+      ],
+      "targets": [
+        "L02-U04.modal"
+      ]
+    },
+    {
+      "id": "L02-U04.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、〜できる／〜しなければならない／〜したほうがよい に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "can、must、should。主語＋can／must／should＋動詞の原形。文中で目立たない can は /kən/ まで弱まり、対比や返事の can は /kæn/ となります。",
+      "reason": "She can wait. のように主語が一人でも wait を保ちます。must not は「してはいけない」、should not は「しないほうがいい」です。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading",
+        "L02-U04.goal.listening",
+        "L02-U04.goal.writing",
+        "L02-U04.goal.speaking"
+      ],
+      "targets": [
+        "L02-U04.can.able",
+        "L02-U04.must.duty",
+        "L02-U04.should.advice",
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ]
+    },
+    {
+      "id": "L02-U04.processing",
+      "stage": "processing",
+      "prompt": "You can call. You must wait. You should help. 電話・待機・手伝いのどれが必須ですか。",
+      "answer": "待機です。",
+      "reason": "can は可能・許可、should は勧め、must は必須を表します。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading"
+      ],
+      "targets": [
+        "L02-U04.modal"
+      ]
+    },
+    {
+      "id": "L02-U04.listening",
+      "stage": "listening",
+      "prompt": "何を頼んで、相手は引き受けましたか。",
+      "answer": "サムへの電話。相手は断りました。",
+      "reason": "返事の Sorry は「すみません」。can’t が引き受けられないことを伝えます。",
+      "objectiveRefs": [
+        "L02-U04.goal.listening"
+      ],
+      "targets": [
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ],
+      "sentenceRef": "L02-U04.line2"
+    },
+    {
+      "id": "L02-U04.writing",
+      "stage": "writing",
+      "prompt": "自分はここで待つ決まりなので、相手にジョーへの電話を頼むメモを書く。",
+      "answer": "I must wait here. Can you call Jo?",
+      "reason": "must で理由となる制約を述べ、Can you で依頼します。",
+      "objectiveRefs": [
+        "L02-U04.goal.writing"
+      ],
+      "targets": [
+        "L02-U04.modal"
+      ]
+    },
+    {
+      "id": "L02-U04.speaking",
+      "stage": "speaking",
+      "prompt": "Wait here. と言われて了解し、Can you call Kim? は断って相手に頼み返す。",
+      "answer": "OK. Sorry, I can’t. Can you call Kim?",
+      "reason": "指示に応じてから、依頼への可否と代案を分けて伝えます。",
+      "objectiveRefs": [
+        "L02-U04.goal.speaking"
+      ],
+      "targets": [
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ]
+    },
+    {
+      "id": "L02-U04.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「サムに電話できますか。すみません、できません。」を文字を見ずに復唱する。",
+      "answer": "Can you call Sam? Sorry, I can't.",
+      "reason": "依頼の can は弱くもなり、断る返事では否定が目立ちます。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U04.goal.speaking"
+      ],
+      "targets": [
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ],
+      "sentenceRef": "L02-U04.line2"
+    },
+    {
+      "id": "L02-U04.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、can、must、should の意味と使い方を思い出し、「ここで待つ必要があります。ベンに電話したほうがいいですよ。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "can help（〜できる）、must wait（〜しなければならない）、should call（〜したほうがよい）。You must wait here. You should call Ben.",
+      "reason": "待機の義務と電話の勧めに強さの差があります。 米語の can’t /kænt/ は末尾の /t/ が聞こえにくいことがあります。母音だけで肯否を決めず、必要なら聞き直します。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading",
+        "L02-U04.goal.listening",
+        "L02-U04.goal.writing",
+        "L02-U04.goal.speaking"
+      ],
+      "targets": [
+        "L02-U04.can.able",
+        "L02-U04.must.duty",
+        "L02-U04.should.advice",
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ]
+    },
+    {
+      "id": "L02-U04.transfer",
+      "stage": "transfer",
+      "prompt": "明日の受付で、あなたは手伝えるが会場で待つ義務もある。友人にはトムに電話するよう勧める。三つの強さを声で区別する。",
+      "answer": "I can help tomorrow. I must wait here. You should call Tom.",
+      "reason": "できること、守る規則、相手に勧めたい行動が別々に伝わります。肯定の can は弱めてもかまいません。",
+      "objectiveRefs": [
+        "L02-U04.goal.reading",
+        "L02-U04.goal.listening",
+        "L02-U04.goal.writing",
+        "L02-U04.goal.speaking"
+      ],
+      "targets": [
+        "L02-U04.can.able",
+        "L02-U04.must.duty",
+        "L02-U04.should.advice",
+        "L02-U04.modal",
+        "L02-U04.sound.canWeak"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U04.column",
+      "title": "否定をどこに掛けるか",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "なぜ must not は「する必要がない」ではなく禁止になるのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U04.goal.reading",
+        "L02-U04.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "なぜ must not は「する必要がない」ではなく禁止になるのでしょうか。",
+          "answerRefs": [
+            "L02-U04.block0",
+            "L02-U04.block1",
+            "L02-U04.block2",
+            "L02-U04.block3",
+            "L02-U04.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U04.block1"
+      ],
+      "connectionRefs": [
+        "L02-U04.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U04.block0",
+          "type": "connection",
+          "body": "You must wait. は「待つ必要があります」。反対に見える You must not wait. を聞いて「待っても待たなくてもよい」と判断すれば、待たずに進む決まりに反するかもしれません。必要を表す語と否定を表す語が一つずつあるのに、話し手の指示はなぜ違って聞こえるのでしょうか。"
+        },
+        {
+          "id": "L02-U04.block1",
+          "type": "mechanism",
+          "body": "待つ行動を一つのまとまりとして、規則に合う行動の候補を並べます。義務とはそのどの候補にも待つ行動が含まれることです。この全体を否定すると、待たなくても規則に合う候補が少なくとも一つあります。一方で、まず「待つ」を「待たない」に替え、その行動を義務にすると、すべての候補で待たないことになります。二つの操作をどの順に当てたかで残る選択肢が変わります。この違いを、否定の作用域と呼びます。"
+        },
+        {
+          "id": "L02-U04.block2",
+          "type": "evidence",
+          "body": "British Council の助動詞解説では、公的な掲示などで must not が禁止を示す用法を扱っています。一方 don’t have to は必要がない場合を示し、希望すれば実行してもよい場面を例示します。独自例 You don’t have to wait. は「待つ必要はありません」。ここでの have to は、肯定では must と同様に義務を表せます。"
+        },
+        {
+          "id": "L02-U04.block3",
+          "type": "alternative",
+          "body": "語順どおりに外側から意味を付ければ済むようにも見えます。ところが、そもそも must の前に don’t を勝手に置いて否定することはできません。二つの表現は否定文の作り方自体が違います。must と have to を肯定文で似た意味だからと丸ごと置き換え、残った語だけから命令の強さを予測する方法には限界があります。"
+        },
+        {
+          "id": "L02-U04.block4",
+          "type": "limitations",
+          "body": "もう一つ、義務がないことと許可があることは論理的には同じではありません。待つことが禁止されている場合にも、待つ義務はありません。日常会話で「必要ない」から「選んでもよい」と読み取れるのは、禁止なら禁止だと相手が明示するだろうという期待にも支えられます。禁止の有無を確かめたいなら Can I wait here?（ここで待ってもいいですか）と別に確認しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U04.claim",
+          "statement": "義務の用法では must not で禁止、don’t have to で義務の不在を示し分ける。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyModal",
+              "locator": "Prohibition と No obligation",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "推量に使う must はここでの規則のモデルの対象外。",
+          "blockRef": "L02-U04.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyModal"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

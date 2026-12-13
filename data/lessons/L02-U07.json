@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U07",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "dailyCompare"
+  ],
+  "introduction": "倉庫から二つの荷物を同時に発送します。箱の寸法と、届くまでの速さは別々に比較しましょう。",
+  "summary": "小さいのはどちらで先に届くのはどちらか。二つの軸を別の矢印で書いてから声に出しましょう。",
+  "words": [
+    {
+      "id": "L02-U07.fast.speed",
+      "lemma": "fast",
+      "forms": [
+        "fast",
+        "faster",
+        "fastest"
+      ],
+      "ipa": "/fæst/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "速い",
+      "pos": "形容詞",
+      "register": "動作を修飾する副詞「速く」としても使います。",
+      "pattern": "a fast train",
+      "selection": "NGSL 1.2 見出し順位 631。語義別の順位は不明。配送方法を比較するために選んだ語。",
+      "exampleRef": "L02-U07.line0",
+      "audio": {
+        "id": "L02-U07-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1cf98cc8a0e3fd0d3f576bdce67bef3f2bb9a2e5eccd49e07cbb2edd3ce73692"
+      }
+    },
+    {
+      "id": "L02-U07.small.size",
+      "lemma": "small",
+      "forms": [
+        "small",
+        "smaller",
+        "smallest"
+      ],
+      "ipa": "/smɔl/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "小さい",
+      "pos": "形容詞",
+      "register": "寸法を比べるときにも使います。",
+      "pattern": "a small box",
+      "selection": "NGSL 1.2 見出し順位 186。語義別の順位は不明。配送方法を比較するために選んだ語。",
+      "exampleRef": "L02-U07.line1",
+      "audio": {
+        "id": "L02-U07-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "286fbea5ed470ce2a27868f56ebd3a496e9fb81eef4dc770afdeb7fdf45d8636"
+      }
+    },
+    {
+      "id": "L02-U07.than.compare",
+      "lemma": "than",
+      "forms": [
+        "than"
+      ],
+      "ipa": "/ðæn/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜よりも",
+      "pos": "接続詞",
+      "register": "比較する相手を導きます。",
+      "pattern": "smaller than this",
+      "selection": "NGSL 1.2 見出し順位 69。語義別の順位は不明。配送方法を比較するために選んだ語。",
+      "exampleRef": "L02-U07.line0",
+      "audio": {
+        "id": "L02-U07-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b3445f97b69f5de8566fb18c29dba817fe9661fcc554bd9409819cbf01d16dc7"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L02-U07.compare",
+      "form": "A＋be＋比較級＋than B／A＋動詞＋副詞の比較級＋than B",
+      "meaning": "small は物の小ささを、fast は物の速さや動きの速さを表します。二者で差を示すときはここでは -er を付けます。",
+      "conditions": "a fast train は「速い電車」。The train goes fast. は「電車が速く走る」。fast は形容詞にも副詞にもなります。",
+      "contrast": "smaller は「より小さい」、faster は「より速い」。than の後に、比較の基準を置きます。",
+      "exampleRef": "L02-U07.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L02-U07.sound.thanWeak",
+      "rule": "対比の中心にない than は /ðən/ と弱められます。舌先を軽く上下の歯の間に置き、声を出します。",
+      "contrast": "比較級の末尾と than をつなぎ、比べる二者の色や名前をはっきり言います。",
+      "exampleRef": "L02-U07.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L02-U07.line0",
+      "en": "The train is faster than the bus.",
+      "ja": "電車はバスより速い。",
+      "analysis": "電車を主語にして、バスを比較の基準にしています。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "faster",
+          "senseRef": "L02-U07.fast.speed"
+        },
+        {
+          "surface": "than",
+          "senseRef": "L02-U07.than.compare"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U07.compare"
+      ],
+      "audio": {
+        "id": "L02-U07-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5ec74bdfe6f52d6c9a5fadfb81d78e0a2830ed1b54bf9bb581305c5b7f65aad0"
+      }
+    },
+    {
+      "id": "L02-U07.line1",
+      "en": "This box is smaller than that box.",
+      "ja": "この箱はあの箱より小さい。",
+      "analysis": "small に -er が付きます。this が近く、that が離れた方です。",
+      "tokens": [
+        {
+          "surface": "This",
+          "gloss": "これ"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "smaller",
+          "senseRef": "L02-U07.small.size"
+        },
+        {
+          "surface": "than",
+          "senseRef": "L02-U07.than.compare"
+        },
+        {
+          "surface": "that",
+          "gloss": "あれ"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U07.compare"
+      ],
+      "audio": {
+        "id": "L02-U07-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d5b51902445c87e495583660b808c07bb9aeee5b1ec2912830189152aaadaf31"
+      }
+    },
+    {
+      "id": "L02-U07.line2",
+      "en": "The red box is smaller. The blue box arrives faster.",
+      "ja": "赤い箱の方が小さく、青い箱の方が速く届きます。",
+      "analysis": "寸法は smaller、届く速さは arrives を説明する faster で比べています。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "smaller",
+          "senseRef": "L02-U07.small.size"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "arrives",
+          "gloss": "届く"
+        },
+        {
+          "surface": "faster",
+          "senseRef": "L02-U07.fast.speed"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U07.compare"
+      ],
+      "audio": {
+        "id": "L02-U07-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4485445bd93021b136c6ea26060267f31426afe54d269c540b44270a1c0868f2"
+      }
+    },
+    {
+      "id": "L02-U07.line3",
+      "en": "The train goes faster than the bus.",
+      "ja": "電車はバスより速く走る。",
+      "analysis": "faster が動詞 goes の様子を伝えます。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "train",
+          "gloss": "電車"
+        },
+        {
+          "surface": "goes",
+          "gloss": "行く"
+        },
+        {
+          "surface": "faster",
+          "senseRef": "L02-U07.fast.speed"
+        },
+        {
+          "surface": "than",
+          "senseRef": "L02-U07.than.compare"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        }
+      ],
+      "constructionRefs": [
+        "L02-U07.compare"
+      ],
+      "audio": {
+        "id": "L02-U07-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d2e46b8b84fc7a56bf8e4251420e59b26d9e92f3af21dd77a8c47fdbf9f50736"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L02-U07.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "A is smaller than B. とあれば、どちらに大きな本が入りやすいでしょうか。",
+      "answer": "同じ形なら B です。",
+      "reason": "小さいという比較の主語が A です。どちらに入るかまでは分かりません。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading"
+      ],
+      "targets": [
+        "L02-U07.compare"
+      ]
+    },
+    {
+      "id": "L02-U07.explanation",
+      "stage": "explanation",
+      "prompt": "配送方法を比較するとき、何に注目するか。",
+      "answer": "small は物の小ささを、fast は物の速さや動きの速さを表します。二者で差を示すときはここでは -er を付けます。 対比の中心にない than は /ðən/ と弱められます。舌先を軽く上下の歯の間に置き、声を出します。",
+      "reason": "a fast train は「速い電車」。The train goes fast. は「電車が速く走る」。fast は形容詞にも副詞にもなります。 比較級の末尾と than をつなぎ、比べる二者の色や名前をはっきり言います。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading",
+        "L02-U07.goal.listening",
+        "L02-U07.goal.writing",
+        "L02-U07.goal.speaking"
+      ],
+      "targets": [
+        "L02-U07.fast.speed",
+        "L02-U07.small.size",
+        "L02-U07.than.compare",
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ]
+    },
+    {
+      "id": "L02-U07.worked",
+      "stage": "worked",
+      "prompt": "The train is faster than the bus. を区切って意味を取る。",
+      "answer": "電車はバスより速い。",
+      "reason": "電車を主語にして、バスを比較の基準にしています。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading"
+      ],
+      "targets": [
+        "L02-U07.compare"
+      ]
+    },
+    {
+      "id": "L02-U07.completion",
+      "stage": "completion",
+      "prompt": "The bus is ___ than the train. に「より速い」を補う。",
+      "answer": "faster",
+      "reason": "fast の後ろに -er を足します。",
+      "objectiveRefs": [
+        "L02-U07.goal.writing"
+      ],
+      "targets": [
+        "L02-U07.compare"
+      ]
+    },
+    {
+      "id": "L02-U07.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、速い／小さい／〜よりも に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "fast、small、than。A＋be＋比較級＋than B／A＋動詞＋副詞の比較級＋than B。対比の中心にない than は /ðən/ と弱められます。舌先を軽く上下の歯の間に置き、声を出します。",
+      "reason": "smaller は「より小さい」、faster は「より速い」。than の後に、比較の基準を置きます。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading",
+        "L02-U07.goal.listening",
+        "L02-U07.goal.writing",
+        "L02-U07.goal.speaking"
+      ],
+      "targets": [
+        "L02-U07.fast.speed",
+        "L02-U07.small.size",
+        "L02-U07.than.compare",
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ]
+    },
+    {
+      "id": "L02-U07.processing",
+      "stage": "processing",
+      "prompt": "The blue box is smaller than the red box. The red box arrives faster. かさばらない箱と、先に届く箱は？",
+      "answer": "小さいのは青、先着は赤。",
+      "reason": "smaller の主語と faster が説明する動作の主語が違います。同じ時に発送するとします。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading"
+      ],
+      "targets": [
+        "L02-U07.compare"
+      ]
+    },
+    {
+      "id": "L02-U07.listening",
+      "stage": "listening",
+      "prompt": "どちらの箱が小さく、どちらの到着が速いですか。",
+      "answer": "小さいのは赤、速いのは青です。",
+      "reason": "最初の色と寸法、次の色と到着を対応させます。",
+      "objectiveRefs": [
+        "L02-U07.goal.listening"
+      ],
+      "targets": [
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ],
+      "sentenceRef": "L02-U07.line2"
+    },
+    {
+      "id": "L02-U07.writing",
+      "stage": "writing",
+      "prompt": "手元の箱は向こうの箱より小さいが、向こうの箱の方が先に届くと二文で書く。",
+      "answer": "This box is smaller than that box. That box arrives faster.",
+      "reason": "比較する二者が分かる二文目では、than 以下を省けます。",
+      "objectiveRefs": [
+        "L02-U07.goal.writing"
+      ],
+      "targets": [
+        "L02-U07.compare"
+      ]
+    },
+    {
+      "id": "L02-U07.speaking",
+      "stage": "speaking",
+      "prompt": "速い移動手段は電車かバスかと尋ねられたら、バスの方が速いと答える。走り方に変えてもう一度言う。",
+      "answer": "The bus is faster than the train. The bus goes faster than the train.",
+      "reason": "前半の faster は形容詞。後半では goes を修飾します。",
+      "objectiveRefs": [
+        "L02-U07.goal.speaking"
+      ],
+      "targets": [
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ]
+    },
+    {
+      "id": "L02-U07.repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「赤い箱の方が小さく、青い箱の方が速く届きます。」を文字を見ずに復唱する。",
+      "answer": "The red box is smaller. The blue box arrives faster.",
+      "reason": "寸法は smaller、届く速さは arrives を説明する faster で比べています。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L02-U07.goal.speaking"
+      ],
+      "targets": [
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ],
+      "sentenceRef": "L02-U07.line2"
+    },
+    {
+      "id": "L02-U07.revisit",
+      "stage": "revisit",
+      "prompt": "数分後、fast、small、than の意味と使い方を思い出し、「この箱はあの箱より小さい。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "a fast train（速い）、a small box（小さい）、smaller than this（〜よりも）。This box is smaller than that box.",
+      "reason": "small に -er が付きます。this が近く、that が離れた方です。 比較級の末尾と than をつなぎ、比べる二者の色や名前をはっきり言います。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading",
+        "L02-U07.goal.listening",
+        "L02-U07.goal.writing",
+        "L02-U07.goal.speaking"
+      ],
+      "targets": [
+        "L02-U07.fast.speed",
+        "L02-U07.small.size",
+        "L02-U07.than.compare",
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ]
+    },
+    {
+      "id": "L02-U07.transfer",
+      "stage": "transfer",
+      "prompt": "旅行で、赤いかばんは青より小さく、電車はバスより速いと説明する。than を弱め、比較の向きを保つ。",
+      "answer": "The red bag is smaller than the blue bag. The train is faster than the bus.",
+      "reason": "主語に置く対象を先に決めます。荷物の寸法と乗り物の速さに直接の因果はありません。",
+      "objectiveRefs": [
+        "L02-U07.goal.reading",
+        "L02-U07.goal.listening",
+        "L02-U07.goal.writing",
+        "L02-U07.goal.speaking"
+      ],
+      "targets": [
+        "L02-U07.fast.speed",
+        "L02-U07.small.size",
+        "L02-U07.than.compare",
+        "L02-U07.compare",
+        "L02-U07.sound.thanWeak"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L02-U07.column",
+      "title": "二通りある比較級",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "なぜ faster と同じ作り方を、どの形容詞にも広げられないのでしょうか。",
+      "requiredUnitRefs": [
+        "L02-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L02-U07.goal.reading",
+        "L02-U07.goal.speaking"
+      ],
+      "questions": [
+        {
+          "question": "なぜ faster と同じ作り方を、どの形容詞にも広げられないのでしょうか。",
+          "answerRefs": [
+            "L02-U07.block0",
+            "L02-U07.block1",
+            "L02-U07.block2",
+            "L02-U07.block3",
+            "L02-U07.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L02-U07.block1"
+      ],
+      "connectionRefs": [
+        "L02-U07.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L02-U07.block0",
+          "type": "connection",
+          "body": "速さを表す fast、小ささを表す small には -er を足しました。どちらも一音節です。では「もっと危険な」を表すとき、なぜ一般に more dangerous を使うのでしょうか。同じ「より多くの程度」を伝える仕事を、語の末尾と、前に置く独立した語の二通りで行えます。ここで比べたいのは意味の差より、どの条件でどの形が選べるかです。"
+        },
+        {
+          "id": "L02-U07.block1",
+          "type": "mechanism",
+          "body": "語尾を付ける方法では、元の語と語尾を一語として発音し、綴りにも調整が起こります。big（大きい）が bigger になると g を重ねます。一方、more を置けば後続の形容詞は元の形のままです。短い語では一語にまとめ、長い語では語を分けるという予測を立てると、fast と dangerous の違いを一つの目安で捉えられます。"
+        },
+        {
+          "id": "L02-U07.block2",
+          "type": "evidence",
+          "body": "British Council の比較級の説明は、一音節では通常 -er を付け、三音節以上では more を使うと案内します。しかし二音節には複数の型があります。happy（幸せな）は happier、crowded（混雑した）は more crowded。さらに simple（単純な）は simpler と more simple の両方が可能な語として挙げられています。"
+        },
+        {
+          "id": "L02-U07.block3",
+          "type": "alternative",
+          "body": "二音節の境界で何が起きたのでしょう。音節数だけで選択が一意に決まると仮定すると、happy と crowded の違いを説明できません。語末の形も考慮すると、子音字と y で終わる happy の仲間をまとめられます。それでも simple のように二つを許す語があるので、「条件を細かくすれば必ず片方だけが残る」とは限りません。話者が二つの作り方をどちらも知っている可能性があります。"
+        },
+        {
+          "id": "L02-U07.block4",
+          "type": "limitations",
+          "body": "この資料は選択肢を案内する文法解説で、実際の会話での比率は示していません。二つとも可能という記述から、同じ頻度や全く同じ響きだとは結論できません。確かめるには同じ形容詞を同じ種類の文章で比較し、片方が多い話題だけを拾わないようにする必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L02-U07.claim",
+          "statement": "二音節の形容詞には、語尾を加える比較級と more の両方を許す例がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "dailyCompare",
+              "locator": "Grammar explanation、Adjectives with two or more syllables",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "語の長さは選択の手掛かりだが、頻度や歴史的な原因を示す証拠ではない。",
+          "blockRef": "L02-U07.block2"
+        }
+      ],
+      "sourceRefs": [
+        "dailyCompare"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

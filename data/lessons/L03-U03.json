@@ -1,0 +1,592 @@
+{
+  "id": "L03-U03",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv3"
+  ],
+  "introduction": "原稿確認で「読み返すだけ」のつもりが「書き直す」まで要求されていたら困ります。短い語の部品から担当者と作業を分けます。",
+  "summary": "re- を見たら繰り返す動作、-er を見たら人の候補を立て、文の中の位置で確かめます。",
+  "words": [
+    {
+      "id": "L03-U03.read.text",
+      "lemma": "read",
+      "forms": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "ipa": "/riːd/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "現在の原形は /iː/。同じ綴りの過去形は /rɛd/。",
+      "meaning": "読む",
+      "register": "文字を読んで内容を取る。",
+      "selection": "NGSL 1.2 見出し順位 207。語義別頻度は不明。頻出接頭辞・接尾辞の対象。",
+      "pattern": "read a message",
+      "exampleRef": "L03-U03-line1",
+      "audio": {
+        "id": "L03-U03-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0991e3d9beabffce270c177d4ebc94f3a9296b11cc4ebaa7e7eb4569b0e07098"
+      }
+    },
+    {
+      "id": "L03-U03.write.compose",
+      "lemma": "write",
+      "forms": [
+        "write",
+        "writes",
+        "wrote",
+        "written",
+        "writing"
+      ],
+      "ipa": "/raɪt/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "冒頭の w は発音しない。",
+      "meaning": "書く",
+      "register": "文字で内容を作る。",
+      "selection": "NGSL 1.2 見出し順位 121。語義別頻度は不明。頻出接頭辞・接尾辞の対象。",
+      "pattern": "write a reply",
+      "exampleRef": "L03-U03-line1",
+      "audio": {
+        "id": "L03-U03-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f31ed3e60a7e9084c76e0a0d0bdef7d2975642244e43952382c1490a4a664a48"
+      }
+    },
+    {
+      "id": "L03-U03.writer.author",
+      "lemma": "writer",
+      "forms": [
+        "writer",
+        "writers"
+      ],
+      "ipa": "/ˈraɪtɚ/",
+      "pos": "名詞",
+      "syllables": 2,
+      "stress": "初めの音節に強勢。",
+      "meaning": "書き手",
+      "register": "ここでは文を書いた人。職業作家に限らない。",
+      "selection": "NGSL 1.2 見出し順位 1024。語義別頻度は不明。頻出接頭辞・接尾辞の対象。",
+      "pattern": "the writer of the note",
+      "exampleRef": "L03-U03-line2",
+      "audio": {
+        "id": "L03-U03-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "be65bcdbf52f09e4f00d73271bf006109ffa5140f34e852a4bab6a5deb0bdb86"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U03-line1",
+      "en": "Read the message and write a reply.",
+      "ja": "メッセージを読んで返事を書いてください。",
+      "analysis": "二つの指示。先に読む対象と次に書く対象が違います。",
+      "tokens": [
+        {
+          "surface": "Read",
+          "senseRef": "L03-U03.read.text"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "message",
+          "gloss": "伝言"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして・〜と"
+        },
+        {
+          "surface": "write",
+          "senseRef": "L03-U03.write.compose"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "reply",
+          "gloss": "返事"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U03.affix"
+      ],
+      "audio": {
+        "id": "L03-U03-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b589d4cc237ede22c293fa200d241a909c0e65c73ecd9fab8ca445724b187938"
+      }
+    },
+    {
+      "id": "L03-U03-line2",
+      "en": "The writer will reread the note.",
+      "ja": "書き手がメモを読み直します。",
+      "analysis": "writer は人。reread はもう一度読む動作。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "writer",
+          "senseRef": "L03-U03.writer.author"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定だ"
+        },
+        {
+          "surface": "reread",
+          "gloss": "読み直す"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "note",
+          "gloss": "メモ"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U03.affix"
+      ],
+      "audio": {
+        "id": "L03-U03-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4944d3fc6007013507091955102162e27860d9e1dd5adcef200af63fd7112397"
+      }
+    },
+    {
+      "id": "L03-U03-line3",
+      "en": "The reader will write a note. The writer will rewrite the last line.",
+      "ja": "読み手がメモを書きます。書き手が最終行を書き直します。",
+      "analysis": "役割のラベルと実際の行動を別々に取ります。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "reader",
+          "gloss": "読み手"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定だ"
+        },
+        {
+          "surface": "write",
+          "senseRef": "L03-U03.write.compose"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "note",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "writer",
+          "senseRef": "L03-U03.writer.author"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定だ"
+        },
+        {
+          "surface": "rewrite",
+          "gloss": "書き直す"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "line",
+          "gloss": "行"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U03.affix"
+      ],
+      "audio": {
+        "id": "L03-U03-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "11199605f469ade321168ca32700a41cb70d4f6721aa272f44de358a8a8f89a1"
+      }
+    },
+    {
+      "id": "L03-U03-line4",
+      "en": "Please rewrite the first line.",
+      "ja": "最初の一行を書き直してください。",
+      "analysis": "re- は同じ行を作業対象に戻します。元の綴りをそのまま写す指示とは限りません。",
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "rewrite",
+          "gloss": "書き直す"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "line",
+          "gloss": "行"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U03.affix"
+      ],
+      "audio": {
+        "id": "L03-U03-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c5822dae75f3125c05c747e35925a1e7294a9057e60d06548da96b5c72c8f2b6"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U03.affix",
+      "form": "re-＋動詞 ／ 動詞＋-er",
+      "meaning": "read に re- を前から加えた reread は読み直す。後ろに -er を加えた reader は読む人。write からは rewrite と writer ができます。",
+      "conditions": "命令なら初めに動作が来ます。the の後で人を特定するときは名詞です。writer では write の末尾の e を重ねません。",
+      "contrast": "reread は同じ文字をもう一度読むこと。rewrite では文字そのものを変更できます。",
+      "exampleRef": "L03-U03-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U03.sound.prefix",
+      "rule": "動詞 rewrite /ˌriːˈraɪt/ は語幹の write に主な山を置き、冒頭の re- も母音を保ちます。",
+      "contrast": "writer は初めに山があります。最後の弱い音を落とすと write と区別しにくくなります。",
+      "exampleRef": "L03-U03-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U03-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The reader will write. 読む人は、このあと読むのですか。",
+      "answer": "書く予定です。",
+      "reason": "役割を表す名詞と will に続く行為を切り分けます。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading"
+      ],
+      "targets": [
+        "L03-U03.affix"
+      ]
+    },
+    {
+      "id": "L03-U03-explanation",
+      "stage": "explanation",
+      "prompt": "「re-＋動詞 ／ 動詞＋-er」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "read に re- を前から加えた reread は読み直す。後ろに -er を加えた reader は読む人。write からは rewrite と writer ができます。　read a message ／ write a reply ／ the writer of the note",
+      "reason": "reread は同じ文字をもう一度読むこと。rewrite では文字そのものを変更できます。 writer は初めに山があります。最後の弱い音を落とすと write と区別しにくくなります。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-listening",
+        "L03-U03-goal-writing",
+        "L03-U03-goal-speaking"
+      ],
+      "targets": [
+        "L03-U03.read.text",
+        "L03-U03.write.compose",
+        "L03-U03.writer.author",
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ]
+    },
+    {
+      "id": "L03-U03-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。The writer will reread the note.",
+      "answer": "The writer will reread the note.　書き手がメモを読み直します。",
+      "reason": "writer は人。reread はもう一度読む動作。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-writing"
+      ],
+      "targets": [
+        "L03-U03.writer.author",
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ],
+      "sentenceRef": "L03-U03-line2"
+    },
+    {
+      "id": "L03-U03-completion",
+      "stage": "completion",
+      "prompt": "write に人を示す部分を付けてください。The ___ is here.",
+      "answer": "writer",
+      "reason": "語末の e が重ならない綴りです。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-writing"
+      ],
+      "targets": [
+        "L03-U03.affix"
+      ]
+    },
+    {
+      "id": "L03-U03-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「読む、書く、書き手」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「動詞 rewrite /ˌriːˈraɪt/ は語幹の write に主な山を置き、冒頭の re- も母音を保ちます。」を意識します。",
+      "answer": "read /riːd/ ／ write /raɪt/ ／ writer /ˈraɪtɚ/。例　read a message ／ write a reply ／ the writer of the note",
+      "reason": "命令なら初めに動作が来ます。the の後で人を特定するときは名詞です。writer では write の末尾の e を重ねません。 writer は初めに山があります。最後の弱い音を落とすと write と区別しにくくなります。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-listening",
+        "L03-U03-goal-writing",
+        "L03-U03-goal-speaking"
+      ],
+      "targets": [
+        "L03-U03.read.text",
+        "L03-U03.write.compose",
+        "L03-U03.writer.author",
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ]
+    },
+    {
+      "id": "L03-U03-processing",
+      "stage": "processing",
+      "prompt": "The writer will reread the title. The reader will rewrite it. 文字を変えるのはどちら？",
+      "answer": "読み手。",
+      "reason": "rewrite の主語は reader。reread だけでは変更しません。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading"
+      ],
+      "targets": [
+        "L03-U03.affix"
+      ]
+    },
+    {
+      "id": "L03-U03-listening",
+      "stage": "listening",
+      "prompt": "読み手がすることと書き手が直す部分を聞き分けてください。",
+      "answer": "読み手がメモを書く。書き手は最終行を直す。　The reader will write a note. The writer will rewrite the last line.　読み手がメモを書きます。書き手が最終行を書き直します。",
+      "reason": "動詞の前に re- が付くか聞き分け、末尾も確認します。",
+      "objectiveRefs": [
+        "L03-U03-goal-listening"
+      ],
+      "targets": [
+        "L03-U03.write.compose",
+        "L03-U03.writer.author",
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ],
+      "sentenceRef": "L03-U03-line3"
+    },
+    {
+      "id": "L03-U03-writing",
+      "stage": "writing",
+      "prompt": "書き手に「メモを読んで、一行目を書き直してください」と頼みます。",
+      "answer": "Please read the note and rewrite the first line.",
+      "reason": "最初の行為は単に読むので read です。",
+      "objectiveRefs": [
+        "L03-U03-goal-writing"
+      ],
+      "targets": [
+        "L03-U03.affix"
+      ]
+    },
+    {
+      "id": "L03-U03-speaking",
+      "stage": "speaking",
+      "prompt": "読み直すだけかと確認されたら、書き直しも頼む返事をします。",
+      "answer": "Please reread it and rewrite it, too.",
+      "reason": "二つの動詞で同じ内容への異なる作業を指定します。",
+      "objectiveRefs": [
+        "L03-U03-goal-speaking"
+      ],
+      "targets": [
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ]
+    },
+    {
+      "id": "L03-U03-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。writer は初めに山があります。最後の弱い音を落とすと write と区別しにくくなります。",
+      "answer": "Please rewrite the first line.　最初の一行を書き直してください。",
+      "reason": "re- は同じ行を作業対象に戻します。元の綴りをそのまま写す指示とは限りません。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U03-goal-listening",
+        "L03-U03-goal-speaking"
+      ],
+      "targets": [
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ],
+      "sentenceRef": "L03-U03-line4"
+    },
+    {
+      "id": "L03-U03-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「re-＋動詞 ／ 動詞＋-er」を口頭で再現します。さらに read・write・writer を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "read a message ／ write a reply ／ the writer of the note。音の確認　read /riːd/ ／ write /raɪt/ ／ writer /ˈraɪtɚ/",
+      "reason": "読む、書く、書き手。動詞 rewrite /ˌriːˈraɪt/ は語幹の write に主な山を置き、冒頭の re- も母音を保ちます。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-listening",
+        "L03-U03-goal-writing",
+        "L03-U03-goal-speaking"
+      ],
+      "targets": [
+        "L03-U03.read.text",
+        "L03-U03.write.compose",
+        "L03-U03.writer.author",
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ]
+    },
+    {
+      "id": "L03-U03-transfer",
+      "stage": "transfer",
+      "prompt": "回覧板の編集係として、書き手に通知を読んで返事を書き、その返事を読み直してほしいと段取りを共有します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "The writer will read the notice, write a reply and reread the reply.",
+      "reason": "人を一度指定してから動詞を並べます。notice は掲示・通知です。 動詞 rewrite /ˌriːˈraɪt/ は語幹の write に主な山を置き、冒頭の re- も母音を保ちます。",
+      "objectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-listening",
+        "L03-U03-goal-writing",
+        "L03-U03-goal-speaking"
+      ],
+      "targets": [
+        "L03-U03.read.text",
+        "L03-U03.write.compose",
+        "L03-U03.writer.author",
+        "L03-U03.affix",
+        "L03-U03.sound.prefix"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U03-column",
+      "title": "切れ目が見えると意味はどこまで決まるか",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "writer から人を表す -er を取り出せるなら、同じ末尾を持つ語はすべて人だろうか。",
+      "requiredUnitRefs": [
+        "L03-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "writer から人を表す -er を取り出せるなら、同じ末尾を持つ語はすべて人だろうか。",
+          "answerRefs": [
+            "L03-U03-column-b1",
+            "L03-U03-column-b2",
+            "L03-U03-column-b3",
+            "L03-U03-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U03-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U03-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U03-column-b0",
+          "type": "connection",
+          "body": "書き手を writer、読み手を reader として使いました。紙に二語を縦に並べて最後の二文字を囲むと、形も意味も似ているように見えます。ただし writer の最後の二文字を機械的に消しても、手元には writ が残り、章で使った原形 write の綴りにはなりません。このずれを出発点に、単語の部品とは何なのかを考えます。"
+        },
+        {
+          "id": "L03-U03-column-b1",
+          "type": "mechanism",
+          "body": "形態素という単位は、文字を何文字切るかだけでは決められません。まず write と writer で共有する「書く」という意味を見つけ、その上に、行為を指す動詞から担当者を指す名詞へ変わる対応を置きます。音でも /raɪt/ に弱い音節が加わります。最後に、母音字で始まる接尾辞を付けるときに末尾の e を残さないというこの語の綴り方を扱います。構成と綴りを二段に分ければ、文字列が完全には残らなくても共通の語幹を立てられます。"
+        },
+        {
+          "id": "L03-U03-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today の語形成の項では、語の前に付く部品と後ろに付く部品を分け、行為者を表す名詞を作る型に -er と -or の両方を挙げています。さらに、形に部品が増えなくても別の品詞として使える転換を扱います。形と働きが一対一、という見通しは両方向で修正が必要です。同じ働きに複数の形があり、逆に働きが変わっても見た目が変わらない場合があります。"
+        },
+        {
+          "id": "L03-U03-column-b3",
+          "type": "alternative",
+          "body": "ここで water（水）の最後も -er と区切ってみます。残りの wat に、書き手に対する「書く」のような現代の身近な動作を対応させる根拠はありません。さらに printer（印刷機）は print（印刷する）との関係が見えても、事務室で指しているものが人とは限りません。文字列の一致、構成の一致、対象が人であることは、別の判断です。"
+        },
+        {
+          "id": "L03-U03-column-b4",
+          "type": "limitations",
+          "body": "この点検は現代の語を読むためのものです。歴史上どんな語から生まれたかや、初めてその語を聞いた人が実際に部品を分けて理解するかは決まりません。読み手に作業を頼むなら、末尾の予想を文中の位置と担当内容で確かめて初めて判断できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U03-column-claim",
+          "statement": "語形成では行為者名詞を作る接尾辞が複数あり、形の追加を伴わない品詞転換もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv3",
+              "locator": "Word formation の Suffixes と Conversion",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "個別の語の成立史や、心内の処理順を示すものではない。",
+          "blockRef": "L03-U03-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv3"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

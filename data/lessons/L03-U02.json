@@ -1,0 +1,587 @@
+{
+  "id": "L03-U02",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv2"
+  ],
+  "introduction": "「走る」「作る」と記憶した動詞だけで役割表を読むと、運営担当を見落とします。動詞から名詞までを一組で取り出しましょう。",
+  "summary": "次の会議では準備物と担当者、当日の進行役を二行に分け、会議前にどちらの仕事が終わるかも確認します。",
+  "words": [
+    {
+      "id": "L03-U02.make.prepare",
+      "lemma": "make",
+      "forms": [
+        "make",
+        "makes",
+        "made",
+        "making"
+      ],
+      "ipa": "/meɪk/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "一音節。二重母音は滑らかに。",
+      "meaning": "用意する・作る",
+      "register": "計画・一覧などを作るとき。",
+      "selection": "NGSL 1.2 見出し順位 48。語義別頻度は不明。多義動詞・基本動詞パターンの対象。",
+      "pattern": "make a plan",
+      "exampleRef": "L03-U02-line1",
+      "audio": {
+        "id": "L03-U02-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "42db6dde36264e389d4a071985849f88061df0b63c9f0e6786299f7287a9a486"
+      }
+    },
+    {
+      "id": "L03-U02.run.manage",
+      "lemma": "run",
+      "forms": [
+        "run",
+        "runs",
+        "ran",
+        "running"
+      ],
+      "ipa": "/rʌn/",
+      "pos": "動詞",
+      "syllables": 1,
+      "stress": "一音節。最後は舌先で息を止め鼻に通す。",
+      "meaning": "運営する・進行する",
+      "register": "会議などを取り仕切る。人が走る意味とも区別。",
+      "selection": "NGSL 1.2 見出し順位 192。語義別頻度は不明。多義動詞・基本動詞パターンの対象。",
+      "pattern": "run a meeting",
+      "exampleRef": "L03-U02-line2",
+      "audio": {
+        "id": "L03-U02-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d64c8b1b5fd41a0299b137bcbcef0d0247f95de5bb425d30f2c71f9909ce3088"
+      }
+    },
+    {
+      "id": "L03-U02.meeting.session",
+      "lemma": "meeting",
+      "forms": [
+        "meeting",
+        "meetings"
+      ],
+      "ipa": "/ˈmiːtɪŋ/",
+      "pos": "名詞",
+      "syllables": 2,
+      "stress": "最初の音節を強く。",
+      "meaning": "打ち合わせ",
+      "register": "目的のある集まり。",
+      "selection": "NGSL 1.2 外の場面補助語。多義動詞・基本動詞パターンの対象。",
+      "pattern": "a team meeting",
+      "exampleRef": "L03-U02-line2",
+      "audio": {
+        "id": "L03-U02-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1c02d578a520da427a72fa040c0e5d63ff5420e31dcc364fefbfc9493d663283"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U02-line1",
+      "en": "I make a list for each meeting.",
+      "ja": "毎回の会議用に一覧を作ります。",
+      "analysis": "作るのは list。for 以下が使い道。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "make",
+          "senseRef": "L03-U02.make.prepare"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "each",
+          "gloss": "各"
+        },
+        {
+          "surface": "meeting",
+          "senseRef": "L03-U02.meeting.session"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U02.polysemy"
+      ],
+      "audio": {
+        "id": "L03-U02-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2e73a5ace126c65591fa6ddc6e9d88d81f9a53146f158bd2de1c43708f0b9583"
+      }
+    },
+    {
+      "id": "L03-U02-line2",
+      "en": "We run the meeting together.",
+      "ja": "私たちは共同で会議を進行します。",
+      "analysis": "会議の運営をするのが we。参加者全員とは限らない。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "run",
+          "senseRef": "L03-U02.run.manage"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "meeting",
+          "senseRef": "L03-U02.meeting.session"
+        },
+        {
+          "surface": "together",
+          "gloss": "一緒に"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U02.polysemy"
+      ],
+      "audio": {
+        "id": "L03-U02-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ee1ce8ef99d2bbcfdb9f90ae085a9f6e44f926d9041d1b986df8363e5d7f5448"
+      }
+    },
+    {
+      "id": "L03-U02-line3",
+      "en": "Jo will run the test. Kim will make a plan.",
+      "ja": "ジョーがテストを実施し、キムが計画を作ります。",
+      "analysis": "run は test と結ぶと実施。どちらも目的語に注意。",
+      "tokens": [
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定だ"
+        },
+        {
+          "surface": "run",
+          "senseRef": "L03-U02.run.manage"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "test",
+          "gloss": "検査"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する予定だ"
+        },
+        {
+          "surface": "make",
+          "senseRef": "L03-U02.make.prepare"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U02.polysemy"
+      ],
+      "audio": {
+        "id": "L03-U02-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "73ea9b58f4fa4fc9ca2f424f6b9b2d2a043990c5fefffd7633bd918cd0f279d9"
+      }
+    },
+    {
+      "id": "L03-U02-line4",
+      "en": "Sam made a list for the meeting.",
+      "ja": "サムは会議のために一覧を作りました。",
+      "analysis": "made は make の過去。会議を進行したかは不明。",
+      "tokens": [
+        {
+          "surface": "Sam",
+          "gloss": "人名サム"
+        },
+        {
+          "surface": "made",
+          "senseRef": "L03-U02.make.prepare"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの/一人の"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "meeting",
+          "senseRef": "L03-U02.meeting.session"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U02.polysemy"
+      ],
+      "audio": {
+        "id": "L03-U02-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bd9e4c76a006aa032fc0f2228a3f93c8591de7bfd5aa97ba80ab84485df6e073"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U02.polysemy",
+      "form": "動詞＋目的語の名詞句",
+      "meaning": "make a list は一覧を作る、run a meeting は会議を進める。よく一緒に現れる組を連語と呼びます。",
+      "conditions": "行為の結果としてできる物か、進める活動かをまず考え、実際に使われる組を確かめます。",
+      "contrast": "run a test は検査する。run a meeting の run と共に活動を進める意味がありますが、一覧を作るなら make a list です。",
+      "exampleRef": "L03-U02-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U02.sound.collocation",
+      "rule": "make a LIST を一息で。真ん中の a は短く /ə/ とし、後ろの名詞に山を置いてみます。",
+      "contrast": "名詞が既に話題なら、誰がするかを示す SAM に山を移せます。いつでも最後が最も強いとは限りません。",
+      "exampleRef": "L03-U02-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U02-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I run a meeting every Monday. 月曜に私がしているのは運動でしょうか。",
+      "answer": "会議の進行です。",
+      "reason": "run の直後に会議という対象が来ます。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading"
+      ],
+      "targets": [
+        "L03-U02.polysemy"
+      ]
+    },
+    {
+      "id": "L03-U02-explanation",
+      "stage": "explanation",
+      "prompt": "「動詞＋目的語の名詞句」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "make a list は一覧を作る、run a meeting は会議を進める。よく一緒に現れる組を連語と呼びます。　make a plan ／ run a meeting ／ a team meeting",
+      "reason": "run a test は検査する。run a meeting の run と共に活動を進める意味がありますが、一覧を作るなら make a list です。 名詞が既に話題なら、誰がするかを示す SAM に山を移せます。いつでも最後が最も強いとは限りません。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-listening",
+        "L03-U02-goal-writing",
+        "L03-U02-goal-speaking"
+      ],
+      "targets": [
+        "L03-U02.make.prepare",
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ]
+    },
+    {
+      "id": "L03-U02-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。We run the meeting together.",
+      "answer": "We run the meeting together.　私たちは共同で会議を進行します。",
+      "reason": "会議の運営をするのが we。参加者全員とは限らない。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-writing"
+      ],
+      "targets": [
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ],
+      "sentenceRef": "L03-U02-line2"
+    },
+    {
+      "id": "L03-U02-completion",
+      "stage": "completion",
+      "prompt": "「一覧を作った」We ___ a list. 過去形を入れます。",
+      "answer": "made",
+      "reason": "make の過去形は made。規則的な -ed は使いません。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-writing"
+      ],
+      "targets": [
+        "L03-U02.polysemy"
+      ]
+    },
+    {
+      "id": "L03-U02-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「用意する・作る、運営する・進行する、打ち合わせ」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「make a LIST を一息で。真ん中の a は短く /ə/ とし、後ろの名詞に山を置いてみます。」を意識します。",
+      "answer": "make /meɪk/ ／ run /rʌn/ ／ meeting /ˈmiːtɪŋ/。例　make a plan ／ run a meeting ／ a team meeting",
+      "reason": "行為の結果としてできる物か、進める活動かをまず考え、実際に使われる組を確かめます。 名詞が既に話題なら、誰がするかを示す SAM に山を移せます。いつでも最後が最も強いとは限りません。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-listening",
+        "L03-U02-goal-writing",
+        "L03-U02-goal-speaking"
+      ],
+      "targets": [
+        "L03-U02.make.prepare",
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ]
+    },
+    {
+      "id": "L03-U02-processing",
+      "stage": "processing",
+      "prompt": "I made a list for Jo. Jo ran the meeting. 一覧を受け取る側と進行役をそれぞれ答えてください。",
+      "answer": "どちらもジョー。",
+      "reason": "for Jo は受益者、次の Jo は ran の主語です。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading"
+      ],
+      "targets": [
+        "L03-U02.polysemy"
+      ]
+    },
+    {
+      "id": "L03-U02-listening",
+      "stage": "listening",
+      "prompt": "先に検査を実施する人、次に計画を作る人の名前を答えます。",
+      "answer": "ジョー、キム。　Jo will run the test. Kim will make a plan.　ジョーがテストを実施し、キムが計画を作ります。",
+      "reason": "test と plan の直前にある動詞を名前と結びます。",
+      "objectiveRefs": [
+        "L03-U02-goal-listening"
+      ],
+      "targets": [
+        "L03-U02.run.manage",
+        "L03-U02.make.prepare",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ],
+      "sentenceRef": "L03-U02-line3"
+    },
+    {
+      "id": "L03-U02-writing",
+      "stage": "writing",
+      "prompt": "来週はトムが計画を作り、私が会議を進めると一行で伝えます。",
+      "answer": "Tom will make a plan, and I will run the meeting next week.",
+      "reason": "will の直後は動詞の原形。準備と進行を分けます。",
+      "objectiveRefs": [
+        "L03-U02-goal-writing"
+      ],
+      "targets": [
+        "L03-U02.polysemy"
+      ]
+    },
+    {
+      "id": "L03-U02-speaking",
+      "stage": "speaking",
+      "prompt": "一覧作成と進行を二人で分担します。相手が進行を引き受けたら自分の仕事も確認してください。",
+      "answer": "Can you run the meeting? OK, I'll make the list.",
+      "reason": "依頼に続けて自分の分担も明示します。",
+      "objectiveRefs": [
+        "L03-U02-goal-speaking"
+      ],
+      "targets": [
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ]
+    },
+    {
+      "id": "L03-U02-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。名詞が既に話題なら、誰がするかを示す SAM に山を移せます。いつでも最後が最も強いとは限りません。",
+      "answer": "Sam made a list for the meeting.　サムは会議のために一覧を作りました。",
+      "reason": "made は make の過去。会議を進行したかは不明。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U02-goal-listening",
+        "L03-U02-goal-speaking"
+      ],
+      "targets": [
+        "L03-U02.make.prepare",
+        "L03-U02.meeting.session",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ],
+      "sentenceRef": "L03-U02-line4"
+    },
+    {
+      "id": "L03-U02-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「動詞＋目的語の名詞句」を口頭で再現します。さらに make・run・meeting を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "make a plan ／ run a meeting ／ a team meeting。音の確認　make /meɪk/ ／ run /rʌn/ ／ meeting /ˈmiːtɪŋ/",
+      "reason": "用意する・作る、運営する・進行する、打ち合わせ。make a LIST を一息で。真ん中の a は短く /ə/ とし、後ろの名詞に山を置いてみます。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-listening",
+        "L03-U02-goal-writing",
+        "L03-U02-goal-speaking"
+      ],
+      "targets": [
+        "L03-U02.make.prepare",
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ]
+    },
+    {
+      "id": "L03-U02-transfer",
+      "stage": "transfer",
+      "prompt": "町内会の新任者です。自分が進行し、相手には計画を用意してほしいと頼みます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "I'll run the meeting. Can you make a plan?",
+      "reason": "活動の進行と成果物の作成を目的語で分けます。 make a LIST を一息で。真ん中の a は短く /ə/ とし、後ろの名詞に山を置いてみます。",
+      "objectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-listening",
+        "L03-U02-goal-writing",
+        "L03-U02-goal-speaking"
+      ],
+      "targets": [
+        "L03-U02.make.prepare",
+        "L03-U02.run.manage",
+        "L03-U02.meeting.session",
+        "L03-U02.polysemy",
+        "L03-U02.sound.collocation"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U02-column",
+      "title": "辞書の訳を組み合わせても連語が決まらない理由",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "make と run の目的語を交換すると、文法は保てても同じ役割分担を伝えられなくなるのはなぜか。",
+      "requiredUnitRefs": [
+        "L03-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "make と run の目的語を交換すると、文法は保てても同じ役割分担を伝えられなくなるのはなぜか。",
+          "answerRefs": [
+            "L03-U02-column-b1",
+            "L03-U02-column-b2",
+            "L03-U02-column-b3",
+            "L03-U02-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U02-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U02-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U02-column-b0",
+          "type": "connection",
+          "body": "一覧作成は make a list、司会は run a meeting でした。この二組から「動詞＋名詞句」という枠だけを取り出すと、目的語の交換を禁じる規則は見当たりません。それなら英語の文として筋が通りそうな組を順番に試せば、必ず元の意図に戻れるでしょうか。まず作りたい物、進めたい活動を分けて考えます。"
+        },
+        {
+          "id": "L03-U02-column-b1",
+          "type": "mechanism",
+          "body": "一覧には一項目ずつ加えて最後に完成させるという読みがあります。make の目的語はこのとき行為の結果です。一方で、会議には開始から終了までの流れがあります。run と合わせたとき、人はその流れを管理します。つまり名詞が持つ複数の側面のうち、組み合わせた動詞が一つを選び出している、と分析できます。run a test（検査を実施する）も、test を用紙でなく時間の中で進む作業として見れば、物理的な走行を想定せずに理解できます。"
+        },
+        {
+          "id": "L03-U02-column-b2",
+          "type": "evidence",
+          "body": "ところが「意味が合えばどの動詞でも同じ」という予想は広すぎます。English Grammar Today の連語の項は、願望を表す英語の名詞と組める動詞がかなり限られる例と、大きさを述べる形容詞が多くの名詞に付く例を並べています。結び付きの強さには差があります。どちらも品詞の枠を守っているため、枠だけを覚えても、その枠に入る候補の広さまでは分かりません。"
+        },
+        {
+          "id": "L03-U02-column-b3",
+          "type": "alternative",
+          "body": "では各組を分解不能な一語として記憶すれば足りるでしょうか。これでは make a list と made a long list（長い一覧を作った）の関係を別々に覚えることになります。語の相性を保ったまま時制と詳しさは変えられます。決まり文句を丸ごと凍結する方法と、毎回日本語の訳から組み立てる方法の間に、相性の良い語どうしを結び、間にどんな情報を足せるかも覚える方法があります。"
+        },
+        {
+          "id": "L03-U02-column-b4",
+          "type": "limitations",
+          "body": "この説明は組を思い出すための分析です。文脈次第では list を順に処理する対象として話すこともでき、別の組が出たら常に誤りとは判定できません。辞書が例示した組の制限と、特定の職場で何回使われたかは異なる情報です。出現回数や、二語が結び付くようになった歴史はこの対照だけでは確定できません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U02-column-claim",
+          "statement": "語の組み合わせには相手が限定されるものと幅広いものがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv2",
+              "locator": "Collocation の強弱の説明と Compare 表",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "個別の会議表現の頻度順位を測定した資料ではない。",
+          "blockRef": "L03-U02-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv2"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "id": "L01-U04",
+  "sourceRefs": [
+    "basicDouble",
+    "ngsl",
+    "primaryGuide",
+    "juniorGuide"
+  ],
+  "introduction": "入館手続きで新人に何を渡し、何を見せるだけにするか。人と物の順序を読み違えると、預けてはいけない物を渡しかねません。",
+  "summary": "動詞を選んでから「誰に」「何を」の二枠を埋めます。最後に送信、引渡し、提示を区別します。",
+  "words": [
+    {
+      "id": "L01-U04.give.hand",
+      "lemma": "give",
+      "pos": "動詞",
+      "ipa": "/ɡɪv/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "give",
+        "gives",
+        "gave",
+        "given",
+        "giving"
+      ],
+      "meaning": "手渡す、与える。",
+      "pattern": "give Jo a card",
+      "exampleRef": "L01-U04.s1",
+      "register": "手渡す目的で使います。",
+      "selection": "NGSL 1.2 見出し順位 77。語義別の順位は不明。「新人に渡す物と見せる物を区別する」課題に使う。",
+      "audio": {
+        "id": "L01-U04-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "89544663981b63eee497646c268625fd6953ee1bd66438616f4c782259dfcbed"
+      }
+    },
+    {
+      "id": "L01-U04.show.display",
+      "lemma": "show",
+      "pos": "動詞",
+      "ipa": "/ʃoʊ/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "show",
+        "shows",
+        "showed",
+        "shown",
+        "showing"
+      ],
+      "meaning": "人に物を見せる。",
+      "pattern": "show Lee a key",
+      "exampleRef": "L01-U04.s2",
+      "register": "提示や実演に使います。",
+      "selection": "NGSL 1.2 見出し順位 110。語義別の順位は不明。「新人に渡す物と見せる物を区別する」課題に使う。",
+      "audio": {
+        "id": "L01-U04-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3cbf6bafe9ee4a5c46ac8fb1242e58e30ef31b8d471ffda49a9e635e96d12c2f"
+      }
+    },
+    {
+      "id": "L01-U04.send.dispatch",
+      "lemma": "send",
+      "pos": "動詞",
+      "ipa": "/sɛnd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "send",
+        "sends",
+        "sent",
+        "sending"
+      ],
+      "meaning": "相手に物を送る。",
+      "pattern": "send Jo a card",
+      "exampleRef": "L01-U04.s3",
+      "register": "発送や送信で使います。",
+      "selection": "NGSL 1.2 見出し順位 323。語義別の順位は不明。「新人に渡す物と見せる物を区別する」課題に使う。",
+      "audio": {
+        "id": "L01-U04-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6173651c58c9c626ebd37a13eec09ac5d40ceaea52ebbe70842475bebf924140"
+      }
+    },
+    {
+      "id": "L01-U04.card.pass",
+      "lemma": "card",
+      "pos": "名詞",
+      "ipa": "/kɑrd/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "forms": [
+        "card",
+        "cards"
+      ],
+      "meaning": "ここでは入館用のカード。",
+      "pattern": "a card",
+      "exampleRef": "L01-U04.s1",
+      "register": "用途は場面から判断します。",
+      "selection": "NGSL 1.2 見出し順位 781。語義別の順位は不明。「新人に渡す物と見せる物を区別する」課題に使う。",
+      "audio": {
+        "id": "L01-U04-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "634e965d0b9f6e2c6732533d6e56d1e481a6112289a131aefa1320c3c212c04e"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L01-U04.recipient",
+      "form": "主語 ＋ give / show / send ＋ 受け手 ＋ 物",
+      "meaning": "人と物を動詞の後ろに二つ並べる型です。",
+      "conditions": "I give Jo a card. では Jo が受け手、a card が渡す物。show に替えると見せる、send なら送り出す段階を表せます。",
+      "contrast": "I show Jo a key. で鍵が Jo の手に渡ったとは限りません。物を先に置くときは I show a key to Jo. のように to を補います。",
+      "exampleRef": "L01-U04.s3"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L01-U04.sound.giveStress",
+      "rule": "相手が既知で新情報が card なら、card の母音をはっきり響かせます。",
+      "contrast": "受け手を訂正するなら名前に山を移せます。合成音声ではこの意図までは再現されないため、自分でも二通り読みます。",
+      "exampleRef": "L01-U04.s5"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L01-U04.s1",
+      "en": "I give Jo a card.",
+      "ja": "私はジョーにカードを渡します。",
+      "analysis": "give の直後が相手、その次が渡す物です。",
+      "constructionRefs": [
+        "L01-U04.recipient"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "give",
+          "senseRef": "L01-U04.give.hand"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "senseRef": "L01-U04.card.pass"
+        }
+      ],
+      "audio": {
+        "id": "L01-U04-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9e51b4113b7d537410cec80c033491d9a8ad42d35ea3340c863836c0febbbd1e"
+      }
+    },
+    {
+      "id": "L01-U04.s2",
+      "en": "I show Lee a key.",
+      "ja": "私はリーに鍵を見せます。",
+      "analysis": "見る人と見せる物を分けます。",
+      "constructionRefs": [
+        "L01-U04.recipient"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "show",
+          "senseRef": "L01-U04.show.display"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U04-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0a99ba36f5f129e1881227bb429e8793693a364af5a49806eca6efa8c19e5689"
+      }
+    },
+    {
+      "id": "L01-U04.s3",
+      "en": "We send Jo a card.",
+      "ja": "私たちはジョーにカードを送ります。",
+      "analysis": "send は送る行為を表します。受領確認は別です。",
+      "constructionRefs": [
+        "L01-U04.recipient"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "send",
+          "senseRef": "L01-U04.send.dispatch"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "senseRef": "L01-U04.card.pass"
+        }
+      ],
+      "audio": {
+        "id": "L01-U04-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "116e0885a71d5b2d872712bd7ae9c4eb57bfb268688161a930faa7b402213dc1"
+      }
+    },
+    {
+      "id": "L01-U04.s4",
+      "en": "I show Pat a card. I give Pat a key.",
+      "ja": "私はパットにカードを見せ、鍵を渡します。",
+      "analysis": "相手が同じでも物と扱いが変わります。",
+      "constructionRefs": [
+        "L01-U04.recipient"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "show",
+          "senseRef": "L01-U04.show.display"
+        },
+        {
+          "surface": "Pat",
+          "gloss": "人名"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "card",
+          "senseRef": "L01-U04.card.pass"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "give",
+          "senseRef": "L01-U04.give.hand"
+        },
+        {
+          "surface": "Pat",
+          "gloss": "人名"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U04-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0b5e82d9a0f9bd324feaa0a8f0822609896b13df39d75e1c91b5dbc66ad002e9"
+      }
+    },
+    {
+      "id": "L01-U04.s5",
+      "en": "I send Lee a key.",
+      "ja": "私はリーに鍵を送ります。",
+      "analysis": "訂正したいのが相手なら Lee、送る物なら key を強めます。",
+      "constructionRefs": [
+        "L01-U04.recipient"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "send",
+          "senseRef": "L01-U04.send.dispatch"
+        },
+        {
+          "surface": "Lee",
+          "gloss": "人名"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ],
+      "audio": {
+        "id": "L01-U04-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "69444952255d46d0767466dc03de13ca571a97e6b8a7f1aab1ac05084fb9755d"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L01-U04.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I show Jo a card. から、ジョーがカードを持ち帰ったと判断できますか。",
+      "answer": "判断できません。",
+      "reason": "見せただけでも成立します。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading"
+      ],
+      "targets": [
+        "L01-U04.show.display",
+        "L01-U04.card.pass",
+        "L01-U04.recipient"
+      ]
+    },
+    {
+      "id": "L01-U04.explanation",
+      "stage": "explanation",
+      "prompt": "新人に渡す物と見せる物を区別するときに、何を先に判断しますか。",
+      "answer": "I give Jo a card. では Jo が受け手、a card が渡す物。show に替えると見せる、send なら送り出す段階を表せます。",
+      "reason": "I show Jo a key. で鍵が Jo の手に渡ったとは限りません。物を先に置くときは I show a key to Jo. のように to を補います。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading",
+        "L01-U04.goal.listening",
+        "L01-U04.goal.writing",
+        "L01-U04.goal.speaking"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.show.display",
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    },
+    {
+      "id": "L01-U04.worked",
+      "stage": "worked",
+      "prompt": "We send Jo a card.　文を区切り、意味を追います。",
+      "answer": "私たちはジョーにカードを送ります。",
+      "reason": "send は送る行為を表します。受領確認は別です。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading"
+      ],
+      "targets": [
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient"
+      ]
+    },
+    {
+      "id": "L01-U04.completion",
+      "stage": "completion",
+      "prompt": "I give ___ ___ . リーにカードを渡すなら a card と Lee の順は？",
+      "answer": "I give Lee a card.",
+      "reason": "受け手の Lee が先です。",
+      "objectiveRefs": [
+        "L01-U04.goal.writing"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.card.pass",
+        "L01-U04.recipient"
+      ]
+    },
+    {
+      "id": "L01-U04.retrieval",
+      "stage": "retrieval",
+      "prompt": "「パットにカードを渡す、見せる、送る」を I から三通り作り、物を強めて言います。",
+      "answer": "I give Pat a card. I show Pat a card. I send Pat a card.",
+      "reason": "どれも Pat と a card の順。物を新しく知らせるなら card を強く読みます。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading",
+        "L01-U04.goal.writing",
+        "L01-U04.goal.speaking"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.show.display",
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    },
+    {
+      "id": "L01-U04.processing",
+      "stage": "processing",
+      "prompt": "We send Mia a card. We show Ben a key. の二つの動詞の後で受け手を抜き出します。",
+      "answer": "Mia と Ben。",
+      "reason": "カードを送る相手と鍵を見せる相手です。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading"
+      ],
+      "targets": [
+        "L01-U04.show.display",
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient"
+      ]
+    },
+    {
+      "id": "L01-U04.listening",
+      "stage": "listening",
+      "prompt": "英字を見ずに聞き、「新人に渡す物と見せる物を区別する」場面の内容を日本語で復元してください。",
+      "answer": "I show Pat a card. I give Pat a key.　私はパットにカードを見せ、鍵を渡します。",
+      "reason": "相手が同じでも物と扱いが変わります。 受け手を訂正するなら名前に山を移せます。合成音声ではこの意図までは再現されないため、自分でも二通り読みます。",
+      "sentenceRef": "L01-U04.s4",
+      "objectiveRefs": [
+        "L01-U04.goal.listening"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.show.display",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    },
+    {
+      "id": "L01-U04.writing",
+      "stage": "writing",
+      "prompt": "新人のエミに鍵を渡し、カイにカードを見せる手順を I で書きます。",
+      "answer": "I give Emi a key. I show Kai a card.",
+      "reason": "物を表す名詞句は受け手の後ろです。",
+      "objectiveRefs": [
+        "L01-U04.goal.writing"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.show.display",
+        "L01-U04.card.pass",
+        "L01-U04.recipient"
+      ]
+    },
+    {
+      "id": "L01-U04.speaking",
+      "stage": "speaking",
+      "prompt": "リーにカードを送ると言ってから、相手だけをジョーに訂正します。",
+      "answer": "I send Lee a card. I send Jo a card.",
+      "reason": "訂正時は Jo を強めます。",
+      "objectiveRefs": [
+        "L01-U04.goal.speaking"
+      ],
+      "targets": [
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    },
+    {
+      "id": "L01-U04.repetition",
+      "stage": "repetition",
+      "prompt": "音だけで要点を取ってから、新情報の強勢に注意して後を追います。見本なしでも意味を保って言えたところで終えます。",
+      "answer": "I send Lee a key.　私はリーに鍵を送ります。",
+      "reason": "相手が既知で新情報が card なら、card の母音をはっきり響かせます。",
+      "sentenceRef": "L01-U04.s5",
+      "objectiveRefs": [
+        "L01-U04.goal.listening",
+        "L01-U04.goal.speaking"
+      ],
+      "targets": [
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    },
+    {
+      "id": "L01-U04.revisit",
+      "stage": "revisit",
+      "prompt": "カードを見せる、鍵を渡す、カードを送るを別々の相手に I から言い直します。",
+      "answer": "I show Lee a card. I give Jo a key. I send Pat a card.",
+      "reason": "各動詞で「人、物」の順を確かめます。相手が新しいなら人名に強勢を置きます。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading",
+        "L01-U04.goal.writing",
+        "L01-U04.goal.speaking"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.show.display",
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    },
+    {
+      "id": "L01-U04.transfer",
+      "stage": "transfer",
+      "prompt": "展示会ではカードをケンに送り、当日はケンに鍵を見せ、メイにその鍵を渡します。口頭とメモの両方で引き継ぎます。",
+      "answer": "We send Ken a card. We show Ken a key. We give May the key.",
+      "reason": "同じ鍵なので最後は the key。人と物のどちらが変わったかを強勢にも反映します。",
+      "objectiveRefs": [
+        "L01-U04.goal.reading",
+        "L01-U04.goal.writing",
+        "L01-U04.goal.speaking"
+      ],
+      "targets": [
+        "L01-U04.give.hand",
+        "L01-U04.show.display",
+        "L01-U04.send.dispatch",
+        "L01-U04.card.pass",
+        "L01-U04.recipient",
+        "L01-U04.sound.giveStress"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L01-U04.column",
+      "title": "二つの目的語と受領の保証",
+      "category": "英語の文構造と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "give、show、send の後が同じ並びなら、物の移動も同じでしょうか。",
+      "requiredUnitRefs": [
+        "L01-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L01-U04.goal.reading"
+      ],
+      "questions": [
+        {
+          "question": "give、show、send の後が同じ並びなら、物の移動も同じでしょうか。",
+          "answerRefs": [
+            "L01-U04.connection",
+            "L01-U04.mechanism",
+            "L01-U04.evidence",
+            "L01-U04.alternative",
+            "L01-U04.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L01-U04.mechanism"
+      ],
+      "connectionRefs": [
+        "L01-U04.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L01-U04.connection",
+          "type": "connection",
+          "body": "I give Jo a card.（ジョーにカードを渡す）の give を show（見せる）と send（送る）に順に替えてください。Jo の位置も a card の位置も変わりません。ところが展示ケースのガラス越しにカードを指すだけの場面に自然に当てはまるのは、三つのうち show です。"
+        },
+        {
+          "id": "L01-U04.mechanism",
+          "type": "mechanism",
+          "body": "一つの出来事を「人がある物と新しい関係を結ぶように働きかける」と捉えると、動詞の後ろに二つの名詞句が並ぶ理由が見えます。Jo はその関係の相手、a card は関係する物です。どんな関係が成立するかは動詞ごとに絞ります。物理的な引渡し、視覚への提示、相手に向けた発送です。共通の並びが参加者の割り当てを示し、動詞が関係の中身を絞るという分担です。"
+        },
+        {
+          "id": "L01-U04.evidence",
+          "type": "evidence",
+          "body": "British Council の Double object verbs は、この三つを受け手を to で導ける動詞に挙げます。I send a card to Jo.（ジョーにカードを送る）という別の型では、物が動詞の直後に来ます。Jo の位置は後ろへ移っても、送り先を to が印付けするので、カードが受け手に変わるわけではありません。受け手の特定には語順以外の仕組みも使えるのです。"
+        },
+        {
+          "id": "L01-U04.alternative",
+          "type": "alternative",
+          "body": "別の仮説として、目的語が二つ並ぶだけで相手の所有になったことまで表すと考えます。これなら配送途中で紛失したという報告と、送り出したという記録は必ず矛盾するはずです。ところが発送記録が正しくても未着はあり得ます。逆に手渡しを完了したという報告で、一度も相手の手に届かなかったと続ければ説明が必要になります。受領の判断には動詞と完了の確認が効きます。"
+        },
+        {
+          "id": "L01-U04.limitations",
+          "type": "limitations",
+          "body": "この思考実験から「誰かに向かう動作は全部同じ型になる」とは言えません。資料には受け手を for（人のために）で示す別の組もあり、前置詞の選択も一定ではありません。未知の動詞では物の移動を想像するだけで済ませず、人を先に置ける用例があるか、物を先に置いた用例で何が続くかを対にして確かめるのが安全です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L01-U04.claim",
+          "statement": "give、show、send は受け手と物を並べる型と to を使う型に現れる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicDouble",
+              "locator": "冒頭の二重目的語表と to/for の対照表",
+              "relation": "文法資料の例と分類の照合。独自の予測とその限界は本文に区別して示した。"
+            }
+          ],
+          "limitations": "教材資料は各動詞の使用頻度や配送の成功率を測ったものではない。",
+          "blockRef": "L01-U04.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicDouble"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

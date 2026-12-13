@@ -1,0 +1,552 @@
+{
+  "id": "L03-U04",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv4"
+  ],
+  "introduction": "「全部使える」と「両方使える」。集計が同じ二件でも、聞き手がどこまでを候補として考えていたかで伝え方が変わります。",
+  "summary": "対象を先に指定し、全体の数と使える物の数を言い分けます。別の日に both、both of them、them both の位置を比べてください。",
+  "words": [
+    {
+      "id": "L03-U04.all.whole",
+      "lemma": "all",
+      "forms": [
+        "all"
+      ],
+      "ipa": "/ɔːl/",
+      "pos": "限定詞・代名詞",
+      "syllables": 1,
+      "stress": "一音節。最後に舌先を上の歯茎へ。",
+      "meaning": "全部",
+      "register": "ここでは特定の集合の全体。",
+      "selection": "NGSL 1.2 見出し順位 33。語義別頻度は不明。名詞句の拡張・数量詞の対象。",
+      "pattern": "all of them",
+      "exampleRef": "L03-U04-line1",
+      "audio": {
+        "id": "L03-U04-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a8d2fc891ce55e50dc3b4faf88f3b11c3a4f3d515aacb2d768199a2df1240231"
+      }
+    },
+    {
+      "id": "L03-U04.both.pair",
+      "lemma": "both",
+      "forms": [
+        "both"
+      ],
+      "ipa": "/boʊθ/",
+      "pos": "限定詞・代名詞",
+      "syllables": 1,
+      "stress": "一音節。最後は舌と歯の隙間から息を出す。",
+      "meaning": "両方",
+      "register": "二人または二つを一組で扱う。",
+      "selection": "NGSL 1.2 見出し順位 128。語義別頻度は不明。名詞句の拡張・数量詞の対象。",
+      "pattern": "both of us",
+      "exampleRef": "L03-U04-line2",
+      "audio": {
+        "id": "L03-U04-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d0057fd243146c885ac5f2ad054352793d64ad8e4135dcedebee68dd5e657e30"
+      }
+    },
+    {
+      "id": "L03-U04.of.partitive",
+      "lemma": "of",
+      "forms": [
+        "of"
+      ],
+      "ipa": "/əv/",
+      "pos": "前置詞",
+      "syllables": 1,
+      "stress": "一音節。弱く読む形。",
+      "meaning": "〜のうち",
+      "register": "範囲を指定するとき。",
+      "selection": "NGSL 1.2 見出し順位 4。語義別頻度は不明。名詞句の拡張・数量詞の対象。",
+      "pattern": "one of them",
+      "exampleRef": "L03-U04-line2",
+      "audio": {
+        "id": "L03-U04-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d8f7bf07c35d9c48e0168ad2eb92ade3a2f0558a88f31ecf847b9b53a9a17519"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U04-line1",
+      "en": "All five keys are here.",
+      "ja": "鍵は五つ全部ここにあります。",
+      "analysis": "全体を五つと指定して all を付けています。",
+      "tokens": [
+        {
+          "surface": "All",
+          "senseRef": "L03-U04.all.whole"
+        },
+        {
+          "surface": "five",
+          "gloss": "五つ"
+        },
+        {
+          "surface": "keys",
+          "gloss": "鍵の複数"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜だ・いる（複数など）"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここに"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U04.quantifier"
+      ],
+      "audio": {
+        "id": "L03-U04-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "11615f97c6313d9f7c4988d7270a617c61f781f15d9740164ec96297cbe4f997"
+      }
+    },
+    {
+      "id": "L03-U04-line2",
+      "en": "Both of them are red.",
+      "ja": "それらは両方とも赤です。",
+      "analysis": "them が指す組を二つと見ています。",
+      "tokens": [
+        {
+          "surface": "Both",
+          "senseRef": "L03-U04.both.pair"
+        },
+        {
+          "surface": "of",
+          "senseRef": "L03-U04.of.partitive"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜だ・いる（複数など）"
+        },
+        {
+          "surface": "red",
+          "gloss": "赤い"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U04.quantifier"
+      ],
+      "audio": {
+        "id": "L03-U04-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "30a285bb1bbc1f592c4bf88d63a2098cf7d52034666b237a4e1643507299b7de"
+      }
+    },
+    {
+      "id": "L03-U04-line3",
+      "en": "We have four bags. All of them are blue.",
+      "ja": "袋は四つあります。全部青です。",
+      "analysis": "them の指示範囲は直前の四つです。",
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持つ・完了の助動詞"
+        },
+        {
+          "surface": "four",
+          "gloss": "四つ"
+        },
+        {
+          "surface": "bags",
+          "gloss": "袋の複数"
+        },
+        {
+          "surface": "All",
+          "senseRef": "L03-U04.all.whole"
+        },
+        {
+          "surface": "of",
+          "senseRef": "L03-U04.of.partitive"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜だ・いる（複数など）"
+        },
+        {
+          "surface": "blue",
+          "gloss": "青い"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U04.quantifier"
+      ],
+      "audio": {
+        "id": "L03-U04-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "dfd646c53220fe753bbfc8aa78d199344f4996f466b9e875dd45fe6df4179560"
+      }
+    },
+    {
+      "id": "L03-U04-line4",
+      "en": "Both are ready.",
+      "ja": "両方とも準備ができています。",
+      "analysis": "二つの候補が分かっていれば both だけで主語になります。",
+      "tokens": [
+        {
+          "surface": "Both",
+          "senseRef": "L03-U04.both.pair"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜だ・いる（複数など）"
+        },
+        {
+          "surface": "ready",
+          "gloss": "準備の整った"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U04.quantifier"
+      ],
+      "audio": {
+        "id": "L03-U04-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3034bc12bf96904d92fb146a8da6d02f7927e83b02313fa1e2312fa7f8c1bcce"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U04.quantifier",
+      "form": "both・all＋of＋目的格の代名詞",
+      "meaning": "both of them はその二つとも、all of them はそれら全部。範囲が明らかなら both、all だけで主語にできます。",
+      "conditions": "both keys と both of the keys は可能ですが、代名詞を後ろに置くときは both of them。二つの対を強調するなら both が明瞭です。",
+      "contrast": "one of them は一つを選びます。both of them なら一つも除きません。",
+      "exampleRef": "L03-U04-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U04.sound.ofWeak",
+      "rule": "both of them では of が弱い /əv/ になりやすく、both の語末から母音へ続けます。",
+      "contrast": "of を強く独立させなくても意味は保てます。聞き取りで短い音があれば both と them の関係を確認します。",
+      "exampleRef": "L03-U04-line2"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Both are missing. なくなった物はいくつでしょう。",
+      "answer": "二つ。",
+      "reason": "both には一組の二つという情報があります。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading"
+      ],
+      "targets": [
+        "L03-U04.quantifier"
+      ]
+    },
+    {
+      "id": "L03-U04-explanation",
+      "stage": "explanation",
+      "prompt": "「both・all＋of＋目的格の代名詞」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "both of them はその二つとも、all of them はそれら全部。範囲が明らかなら both、all だけで主語にできます。　all of them ／ both of us ／ one of them",
+      "reason": "one of them は一つを選びます。both of them なら一つも除きません。 of を強く独立させなくても意味は保てます。聞き取りで短い音があれば both と them の関係を確認します。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-listening",
+        "L03-U04-goal-writing",
+        "L03-U04-goal-speaking"
+      ],
+      "targets": [
+        "L03-U04.all.whole",
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ]
+    },
+    {
+      "id": "L03-U04-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。Both of them are red.",
+      "answer": "Both of them are red.　それらは両方とも赤です。",
+      "reason": "them が指す組を二つと見ています。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-writing"
+      ],
+      "targets": [
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ],
+      "sentenceRef": "L03-U04-line2"
+    },
+    {
+      "id": "L03-U04-completion",
+      "stage": "completion",
+      "prompt": "「それらは五つとも」___ of them。",
+      "answer": "All",
+      "reason": "五つをまとめて両方とは言えません。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-writing"
+      ],
+      "targets": [
+        "L03-U04.quantifier"
+      ]
+    },
+    {
+      "id": "L03-U04-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「全部、両方、〜のうち」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「both of them では of が弱い /əv/ になりやすく、both の語末から母音へ続けます。」を意識します。",
+      "answer": "all /ɔːl/ ／ both /boʊθ/ ／ of /əv/。例　all of them ／ both of us ／ one of them",
+      "reason": "both keys と both of the keys は可能ですが、代名詞を後ろに置くときは both of them。二つの対を強調するなら both が明瞭です。 of を強く独立させなくても意味は保てます。聞き取りで短い音があれば both と them の関係を確認します。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-listening",
+        "L03-U04-goal-writing",
+        "L03-U04-goal-speaking"
+      ],
+      "targets": [
+        "L03-U04.all.whole",
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ]
+    },
+    {
+      "id": "L03-U04-processing",
+      "stage": "processing",
+      "prompt": "青い箱が三つ、白い箱が二つ。Both are empty. だけで白い箱と断定できますか。",
+      "answer": "各色を一組とするなら白です。別に二つを指さしている可能性は残ります。",
+      "reason": "代名詞だけでは範囲を完全には回復できない場合があります。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading"
+      ],
+      "targets": [
+        "L03-U04.quantifier"
+      ]
+    },
+    {
+      "id": "L03-U04-listening",
+      "stage": "listening",
+      "prompt": "聞こえた袋の総数と青い数を答えてください。",
+      "answer": "四つ、青も四つ。　We have four bags. All of them are blue.　袋は四つあります。全部青です。",
+      "reason": "all は直前に述べた袋の全体です。",
+      "objectiveRefs": [
+        "L03-U04-goal-listening"
+      ],
+      "targets": [
+        "L03-U04.all.whole",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ],
+      "sentenceRef": "L03-U04-line3"
+    },
+    {
+      "id": "L03-U04-writing",
+      "stage": "writing",
+      "prompt": "赤い椅子二脚と白い椅子三脚。赤は両方とも汚れ、白は全部きれいだと書きます。",
+      "answer": "Both red chairs are dirty. All three white chairs are clean.",
+      "reason": "組の大きさを明示すると在庫が伝わります。",
+      "objectiveRefs": [
+        "L03-U04-goal-writing"
+      ],
+      "targets": [
+        "L03-U04.quantifier"
+      ]
+    },
+    {
+      "id": "L03-U04-speaking",
+      "stage": "speaking",
+      "prompt": "小さい袋二つからどちらかを選ぶよう言われ、両方くださいと答えます。次に大きい袋四つも全部頼みます。",
+      "answer": "Both of them, please. And the four big bags? All of them, please.",
+      "reason": "二つの集合の境界を先に示します。",
+      "objectiveRefs": [
+        "L03-U04-goal-speaking"
+      ],
+      "targets": [
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ]
+    },
+    {
+      "id": "L03-U04-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。of を強く独立させなくても意味は保てます。聞き取りで短い音があれば both と them の関係を確認します。",
+      "answer": "Both of them are red.　それらは両方とも赤です。",
+      "reason": "them が指す組を二つと見ています。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U04-goal-listening",
+        "L03-U04-goal-speaking"
+      ],
+      "targets": [
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ],
+      "sentenceRef": "L03-U04-line2"
+    },
+    {
+      "id": "L03-U04-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「both・all＋of＋目的格の代名詞」を口頭で再現します。さらに all・both・of を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "all of them ／ both of us ／ one of them。音の確認　all /ɔːl/ ／ both /boʊθ/ ／ of /əv/",
+      "reason": "全部、両方、〜のうち。both of them では of が弱い /əv/ になりやすく、both の語末から母音へ続けます。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-listening",
+        "L03-U04-goal-writing",
+        "L03-U04-goal-speaking"
+      ],
+      "targets": [
+        "L03-U04.all.whole",
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ]
+    },
+    {
+      "id": "L03-U04-transfer",
+      "stage": "transfer",
+      "prompt": "会場で机二台と椅子六脚を手配しました。それぞれ全部到着済みと伝えます。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "Two tables. Both of them are here. Six chairs. All of them are here.",
+      "reason": "先に数と種類を紹介して them の行き先を固定します。 both of them では of が弱い /əv/ になりやすく、both の語末から母音へ続けます。",
+      "objectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-listening",
+        "L03-U04-goal-writing",
+        "L03-U04-goal-speaking"
+      ],
+      "targets": [
+        "L03-U04.all.whole",
+        "L03-U04.both.pair",
+        "L03-U04.of.partitive",
+        "L03-U04.quantifier",
+        "L03-U04.sound.ofWeak"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U04-column",
+      "title": "二つとも、の範囲はどこで決まるか",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "Both are ready. の both だけで主語になるなら、なぜ both them と並べないのか。",
+      "requiredUnitRefs": [
+        "L03-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "Both are ready. の both だけで主語になるなら、なぜ both them と並べないのか。",
+          "answerRefs": [
+            "L03-U04-column-b1",
+            "L03-U04-column-b2",
+            "L03-U04-column-b3",
+            "L03-U04-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U04-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U04-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U04-column-b0",
+          "type": "connection",
+          "body": "倉庫にある二つの袋を選び、Both bags are ready.（袋は二つとも用意できた）と言いました。次に bags を「それら」に置き換えようとすると、Both of them are ready. になります。どうして名詞を代名詞に短くした途端、間に of が要るのでしょう。"
+        },
+        {
+          "id": "L03-U04-column-b1",
+          "type": "mechanism",
+          "body": "文を作るとき、二つの操作を分けてみます。一つは、数えたい物の種類を示す名詞に直接数量を添え、袋二つをひとまとまりにする操作です。もう一つは、既に何を指すか分かっている名詞句を範囲として示し、その中からいくつ取り出すかを決める操作です。them は既に対象が指定されたひとまとまりとして働きます。そこで範囲を of them の形で後ろに置けば、one of them（そのうち一つ）とも同じ骨組みで比べられます。both の場合は全員を取るので、結果として何も残りません。"
+        },
+        {
+          "id": "L03-U04-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today は、名詞を伴う型と代名詞を伴う型、単独で使う型を分けます。ここで注意したいのは、対象が決まっているだけで必ず of が要る、という説明も強すぎることです。both my bags と both of my bags（私の袋二つとも）のように、所有者の付いた名詞には二通りの形が許されます。範囲を言い表す仕組みと、どの形がその位置に置けるかという英語固有の制限を区別する必要があります。"
+        },
+        {
+          "id": "L03-U04-column-b3",
+          "type": "alternative",
+          "body": "さらに I need them both.（私はそれらを両方とも必要とする）なら of がありません。これを単に省略した形と見ると、なぜ them が先に出るのかが説明できません。them をまず動詞の目的語にして、both があとから対象を二つともと限定する型です。主語側にも They are both ready.（どちらも用意できた）があります。数量に関わる語と、その数を指定される語は離れていても対応します。"
+        },
+        {
+          "id": "L03-U04-column-b4",
+          "type": "limitations",
+          "body": "これらの対照から語順の予測は立ちますが、頭の中で語が実際にどこから移動したかは観察できません。また Both are ready. の二つを聞き手が特定できるかは、文法に加えて会話の直前に何を見ていたかにも依存します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U04-column-claim",
+          "statement": "both は名詞の前、of＋目的格の前、代名詞の後、単独で用いる型がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv4",
+              "locator": "Both with nouns、Both with pronouns、Both as a pronoun、Both: position",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "語順の記述が特定の統語理論を証明するわけではない。",
+          "blockRef": "L03-U04-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv4"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

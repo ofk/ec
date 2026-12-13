@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "linguistics2"
+  ],
+  "introduction": "紙と鉛筆を一緒に持ってきてもらいます。発音を一字ずつ数える代わりに、母音を中心にしたまとまりである音節に分け、そのどこが目立つかを調べます。",
+  "words": [
+    {
+      "id": "paper.material",
+      "lemma": "paper",
+      "pos": "名詞",
+      "ipa": "/ˈpeɪpɚ/",
+      "forms": [
+        "paper"
+      ],
+      "syllables": 2,
+      "stress": "前の pay に近い部分に強勢。",
+      "meaning": "材料としての紙。",
+      "register": "枚数を指定しない注文。",
+      "pattern": "paper and ...",
+      "exampleRef": "L00-U05.s1",
+      "selection": "NGSL 1.2 見出し順位 425。語義別の順位は不明。持参する文具を二つ伝えるために選んだ語。",
+      "audio": {
+        "id": "L00-U05-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6f5e7666860e16c69e1d3775e18e4593e6fa7162c80168e23a52566e4ea05ffe"
+      }
+    },
+    {
+      "id": "pencil.graphite",
+      "lemma": "pencil",
+      "pos": "名詞",
+      "ipa": "/ˈpɛnsəl/",
+      "forms": [
+        "pencil"
+      ],
+      "syllables": 2,
+      "stress": "前の pen に強勢。",
+      "meaning": "鉛筆。",
+      "register": "一本を指定するときは a pencil。",
+      "pattern": "a pencil",
+      "exampleRef": "L00-U05.s1",
+      "selection": "NGSL 1.2 の独立見出し外。持参する文具を二つ伝えるために選んだ語。",
+      "audio": {
+        "id": "L00-U05-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1ef19b47d431234a260a9e0ae6f453550f4be85d5e8036028e00fd5a5c5162bc"
+      }
+    },
+    {
+      "id": "and.join",
+      "lemma": "and",
+      "pos": "接続詞",
+      "ipa": "/ænd/",
+      "forms": [
+        "and"
+      ],
+      "syllables": 1,
+      "stress": "通常の列挙では弱い /ənd/ や /ən/ も使う。",
+      "meaning": "二つを並べる「と」。",
+      "register": "項目を同じ資格で加える。",
+      "pattern": "品物 and 品物",
+      "exampleRef": "L00-U05.s1",
+      "selection": "NGSL 1.2 見出し順位 3。語義別の順位は不明。持参する文具を二つ伝えるために選んだ語。",
+      "audio": {
+        "id": "L00-U05-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d0f1bf40af621a8332bd31681594350817210a5cf88d01d3596eb1d6e1cd6cce"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U05.paired-items",
+      "form": "名詞のまとまり and 名詞のまとまり",
+      "meaning": "二つとも必要だと伝えます。",
+      "conditions": "材料としての paper に個数は付けず、一本の pencil には a を付けます。",
+      "contrast": "a paper には論文や新聞一部など別の意味があります。紙一枚なら a sheet of paper です。",
+      "exampleRef": "L00-U05.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U05.sound.stress",
+      "rule": "/ˈ/ は次の音節に強勢がある印です。paper の /eɪ/ は音が移っても一つの核。pencil の /ə/ は力を抜いた短い母音です。",
+      "contrast": "日本語の「ペンシル」はペ・ン・シ・ルと拍を刻めます。英語では最初の pen を一つの音節とし、後半の弱い部分まで四つの同じ強さに分けません。",
+      "exampleRef": "L00-U05.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U05.s1",
+      "en": "Paper and a pencil.",
+      "ja": "紙と鉛筆一本。",
+      "analysis": "二品を結ぶ and と次の a は弱く続けられます。",
+      "constructionRefs": [
+        "L00-U05.paired-items"
+      ],
+      "tokens": [
+        {
+          "surface": "Paper",
+          "senseRef": "paper.material"
+        },
+        {
+          "surface": "and",
+          "senseRef": "and.join"
+        },
+        {
+          "surface": "a",
+          "gloss": "一本を表す冠詞"
+        },
+        {
+          "surface": "pencil",
+          "senseRef": "pencil.graphite"
+        }
+      ],
+      "audio": {
+        "id": "L00-U05-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0bd3d749c37deb966bd61c6cfe9b05da3c0eeffffe3973ff5fbcd315ffe719ef"
+      }
+    },
+    {
+      "id": "L00-U05.s2",
+      "en": "A pencil and paper.",
+      "ja": "鉛筆一本と紙。",
+      "analysis": "順番が替わっても冠詞は鉛筆に付きます。",
+      "constructionRefs": [
+        "L00-U05.paired-items"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一本を表す冠詞"
+        },
+        {
+          "surface": "pencil",
+          "senseRef": "pencil.graphite"
+        },
+        {
+          "surface": "and",
+          "senseRef": "and.join"
+        },
+        {
+          "surface": "paper",
+          "senseRef": "paper.material"
+        }
+      ],
+      "audio": {
+        "id": "L00-U05-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "60852dd78d96f7865cc2a36666c44ccef1a7b0b15c44b5fccd213acd61563cee"
+      }
+    },
+    {
+      "id": "L00-U05.s3",
+      "en": "A pen and a pencil.",
+      "ja": "ペン一本と鉛筆一本。",
+      "analysis": "二つ目だけに弱い後半があります。",
+      "constructionRefs": [
+        "L00-U05.paired-items"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一本の"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "and",
+          "senseRef": "and.join"
+        },
+        {
+          "surface": "a",
+          "gloss": "一本の"
+        },
+        {
+          "surface": "pencil",
+          "senseRef": "pencil.graphite"
+        }
+      ],
+      "audio": {
+        "id": "L00-U05-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bf8a919d3ba80953198ff72f3f7cdad97f52b1c0a297cfb148ffc98893540f53"
+      }
+    },
+    {
+      "id": "L00-U05.s4",
+      "en": "Paper and a pin.",
+      "ja": "紙と留め針一本。",
+      "analysis": "二つ目は一音節です。",
+      "constructionRefs": [
+        "L00-U05.paired-items"
+      ],
+      "tokens": [
+        {
+          "surface": "Paper",
+          "senseRef": "paper.material"
+        },
+        {
+          "surface": "and",
+          "senseRef": "and.join"
+        },
+        {
+          "surface": "a",
+          "gloss": "一本の"
+        },
+        {
+          "surface": "pin",
+          "gloss": "留め針"
+        }
+      ],
+      "audio": {
+        "id": "L00-U05-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7208a9c265a5b3382d01a6332b1dbc77cc57e6105906627b382ffde5f0711296"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U05.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "paper の字を二組に分け、強く読む方を決めてみましょう。",
+      "answer": "PA・per の前半。",
+      "reason": "文字数の多さは決め手になりません。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.explanation",
+      "stage": "explanation",
+      "prompt": "紙と鉛筆を続けて頼むとき、どこで手を大きく二回たたきますか。",
+      "answer": "PAper and a PENcil の大文字部分です。",
+      "reason": "強い位置に重ねてたたきます。二打の間隔を固定する必要はありません。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading",
+        "L00-U05.goal.listening",
+        "L00-U05.goal.writing",
+        "L00-U05.goal.speaking"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.worked",
+      "stage": "worked",
+      "prompt": "pencil を pen と似た初めと、それに続く弱い部分に分けて聞きます。",
+      "answer": "/ˈpɛn.səl/。",
+      "reason": "発音記号の点は音節の境界です。語尾を落とすと別の道具になります。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.completion",
+      "stage": "completion",
+      "prompt": "Paper ___ a pencil. に両方を求める語を入れます。",
+      "answer": "and。",
+      "reason": "二つの品を同じリストに加えます。",
+      "objectiveRefs": [
+        "L00-U05.goal.writing"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.retrieval",
+      "stage": "retrieval",
+      "prompt": "紙と鉛筆の組を見ずに再現し、強い部分に下線を引き、接続語を弱めて読んでください。",
+      "answer": "PAper and a PENcil.",
+      "reason": "弱い部分があっても品名は二つとも保ちます。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading",
+        "L00-U05.goal.listening",
+        "L00-U05.goal.writing",
+        "L00-U05.goal.speaking"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.processing",
+      "stage": "processing",
+      "prompt": "A pencil and paper. は紙一枚という指定を含みますか。音節の多い方だけを選べますか。",
+      "answer": "枚数指定はありません。品名は両方二音節です。",
+      "reason": "a は pencil とまとまり、paper の枚数には関係しません。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.listening",
+      "stage": "listening",
+      "prompt": "同じ冒頭を持つ二品を聞き、二音節の品が先か後か答えます。",
+      "answer": "後の pencil。最初は pen。",
+      "reason": "pen でいったん判断を保留し、弱い音節が続くか聞きます。",
+      "objectiveRefs": [
+        "L00-U05.goal.listening"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ],
+      "sentenceRef": "L00-U05.s3"
+    },
+    {
+      "id": "L00-U05.writing",
+      "stage": "writing",
+      "prompt": "鉛筆を先に、紙を次にして持参品を一行で知らせます。",
+      "answer": "A pencil and paper.",
+      "reason": "順を替えても a は pencil の直前です。",
+      "objectiveRefs": [
+        "L00-U05.goal.writing"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.speaking",
+      "stage": "speaking",
+      "prompt": "日本語の「ペンシル」と英語の pencil を言い比べ、英語で紙も頼んでください。",
+      "answer": "A pencil and paper. 日本語の四拍に対して英語は最初が強い二音節。",
+      "reason": "日本語の拍と英語の音節は異なる数え方です。",
+      "objectiveRefs": [
+        "L00-U05.goal.speaking"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.repetition",
+      "stage": "repetition",
+      "prompt": "二品に二回だけ大きな動きを添えて復唱します。品名も順番も保てたら止めます。",
+      "answer": "Paper and a pencil.",
+      "reason": "and a を消しきらず、二つの目立つ部分の間に収めます。",
+      "objectiveRefs": [
+        "L00-U05.goal.speaking"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ],
+      "sentenceRef": "L00-U05.s1"
+    },
+    {
+      "id": "L00-U05.revisit",
+      "stage": "revisit",
+      "prompt": "三つの新出語を、強い音節が先の二語と普段弱くなる一語に分け、もう一度つなぎます。",
+      "answer": "paper、pencil と and。A pencil and paper.",
+      "reason": "二音節語の強勢位置は並び替えても保ちます。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading",
+        "L00-U05.goal.listening",
+        "L00-U05.goal.writing",
+        "L00-U05.goal.speaking"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ]
+    },
+    {
+      "id": "L00-U05.transfer",
+      "stage": "transfer",
+      "prompt": "梱包係に頼んだ二品を聞き、留め針を鉛筆に変更。変更した物を先にして、声と文字で伝えます。",
+      "answer": "A pencil and paper.",
+      "reason": "紙を残して pin を pencil に替えます。語頭だけで済ませず二音節で伝えます。",
+      "objectiveRefs": [
+        "L00-U05.goal.reading",
+        "L00-U05.goal.listening",
+        "L00-U05.goal.writing",
+        "L00-U05.goal.speaking"
+      ],
+      "targets": [
+        "paper.material",
+        "pencil.graphite",
+        "and.join",
+        "L00-U05.paired-items",
+        "L00-U05.sound.stress"
+      ],
+      "sentenceRef": "L00-U05.s4"
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U05.column",
+      "title": "英語はメトロノームに合わせられるか",
+      "category": "音声と言語分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "紙と鉛筆で二度手をたたけるなら、強勢の間隔は一定なのか。",
+      "requiredUnitRefs": [
+        "L00-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U05.goal.reading",
+        "L00-U05.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "紙と鉛筆で二度手をたたけるなら、強勢の間隔は一定なのか。",
+          "answerRefs": [
+            "L00-U05.b1",
+            "L00-U05.b2",
+            "L00-U05.b3",
+            "L00-U05.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U05.b1"
+      ],
+      "connectionRefs": [
+        "L00-U05.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U05.b0",
+          "type": "connection",
+          "body": "PAper and a PENcil と A PENcil and PAper を並べよう。二つの強い音節に印を付けると、前者では最初の印から二つ目の印までに paper の後半、and、a が入る。後者では pencil の後半と and だけだ。同じ速さで二度たたくよう求められれば、前者の弱い部分を縮めて拍に合わせられるかもしれない。そこから、自然な発話でも同じ時間になると言えるだろうか。"
+        },
+        {
+          "id": "L00-U05.b1",
+          "type": "mechanism",
+          "body": "まず、目立つ音節が何によって目立つかを考える。音が大きい、長い、声の高さが変わるといった情報が重なれば、周囲より際立つ。弱い母音が短くなり、and が /ən/ になれば時間の差は小さくなる。だが差が縮むことと、差が完全に消えることの間にはもう一段の仮説がある。常に一定にするには、増えた分を正確に相殺する仕組みが必要になる。"
+        },
+        {
+          "id": "L00-U05.b2",
+          "type": "evidence",
+          "body": "Anderson らの §3.11 は強勢を作る複数の音声的な手段を説明し、強勢間隔や音節間隔がほぼ一定という言語の二分法に注意を促している。§3.10 の音節の定義も重要だ。音節には一つの中心があるが、前後にいくつ子音が付くかは一定しない。音節数から持続時間を読み取れるとは限らない。"
+        },
+        {
+          "id": "L00-U05.b3",
+          "type": "alternative",
+          "body": "反証の方法を考えよう。手拍子を聞かせず、異なる長さの品目リストを複数の話者に自然に伝えてもらう。強い母音の始まりから次の強い母音の始まりまでを測る。弱い音節の数を増やすと間隔が少し伸び、各弱音節は短くなるなら、一定間隔という説より部分的な圧縮に合う。語末の子音の種類や話速がそろっていなければ、その差も混じる。冒頭の二例だけでは順序も変わってしまう。"
+        },
+        {
+          "id": "L00-U05.b4",
+          "type": "limitations",
+          "body": "これは測定計画であって実験結果ではない。手拍子は対比を見つける練習に使えるが、拍から外れる話者の英語を採点する物差しにはできない。日本語の拍も長さを測る秒数ではない。品名を保ったまま弱い箇所を聞き落とさないことを優先しよう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U05.evidence0",
+          "statement": "強勢には音の大きさ、持続時間、声の高さなどの組合せが関わる。",
+          "limitations": "各言語が厳密に一定の間隔を持つとは言えない。",
+          "status": "established",
+          "blockRef": "L00-U05.b2",
+          "evidence": [
+            {
+              "sourceRef": "linguistics2",
+              "locator": "§§3.10–3.11、Stress 冒頭と時間的分類への注意",
+              "relation": "本文の照合対象は「強勢には音の大きさ、持続時間、声の高さなどの組合せが関わる。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "linguistics2"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "音節の数、強勢の場所、実際にかかる時間を分けます。次回は pen と pencil を続けて読み、語の後半を保って区別します。"
+}
