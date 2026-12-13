@@ -1,0 +1,41 @@
+{
+  "id": "contexts-L04-U07",
+  "schemaVersion": 1,
+  "entityId": "L04-U07",
+  "contentHash": "80f9aa8b1264ac2ebe718607a01b08dd474d19cdad5ac49692847feaef351172",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicVerb",
+      "locator": "冒頭の二構文と verb + noun + to + infinitive",
+      "check": "変更のない箇所は旧審査 hear-L04-U07 から継承。旧版の記録「前版 codex-daily の照合を継承。導入部の wanted と told の例、let と make の原形、want の直後に to 不定詞が来る例をそれぞれ確認。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVで injury 1801、effectively 1842、crash 1867、adviser 2201、revise 2688、hint 2689 等、全69語の見出し順位が一致。 変更のない箇所は旧審査 hear-L04-U07 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を照合。let 174、want 76、tell 103。語義別の順位としては扱わない。」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "変更のない箇所は旧審査 hear-L04-U07 から継承。旧版の記録「前版 codex-daily の照合を継承。対照表の目的語＋原形不定詞と tell、want 等の目的語＋to 不定詞に対応。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "effectively が一か所「効率よく」と訳され、効率を表す efficiently との区別が不明瞭だった。",
+      "resolution": "別の場所でも効果的に作業できるかを尋ねる訳に変更された再訪課題を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "21場面63例で lets regional producers show、asked a regional producer to bring、want us to show と、下書きの修正を許す場合と指示する場合の違いを確認。",
+  "translation": "依頼された人と実際に行動する人、temporary が給与削減か雇用にかかるか、gray one が指す円盤を訳と語注で確認。effectively は成果の観点を表す修正版に統一。",
+  "scope": "展示会の生産者、指導役と下書きの執筆者、委員会と報告書の公表者を区別できる。命じられたことから実行済みと判断しない点が章の目標と合う。",
+  "audio": "米語の見出しと導入文の原稿、強勢・音節を照合。knock の k は読まず、immediate は4音節第2、negotiation は5音節第4。実聴なし。",
+  "assessment": "69語を想起・再訪・転移、各試験候補に照合。let と tell の切替に加え、どの種を出品してほしいかを尋ねる転移があり、試験の人と原形・to 不定詞、実行有無の要件を保持。"
+}

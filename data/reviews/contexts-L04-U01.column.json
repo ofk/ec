@@ -1,0 +1,29 @@
+{
+  "id": "contexts-L04-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U01.column",
+  "contentHash": "fd605544ed2891adc6fdc4a80ea7d771d064e972d77cf313f4f77367cc6024e0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleClause",
+      "locator": "Main (independent) clauses and subordinate (dependent) clauses と Clauses: coordinated、検索時の本文抜粋から空行を除く",
+      "check": "変更のない箇所は旧審査 hear-L04-U01.column から継承。旧版の記録「検索で従属節にも定形があり得るという説明と if 節が冒頭に立つ例を確認。主節と従属節の節から等位節の節まで、空行を除いた英文の SHA-256 を再現した。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "配達の見込みでも if の節を前に置けるので、先頭を主節とする予測が外れる。定形を含むことと独立した報告であることの違いを主節と従属節の資料で支え、実行と判断のどちらに条件がかかるかは文脈に依存するとしている。本文・必要目標は旧 hear 版と同一で、同版の資料照合と採点根拠を継承した。"
+}

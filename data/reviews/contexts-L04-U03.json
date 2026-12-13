@@ -1,0 +1,46 @@
+{
+  "id": "contexts-L04-U03",
+  "schemaVersion": 1,
+  "entityId": "L04-U03",
+  "contentHash": "aa2955d88b0fb803f0b502b5b6e3146d4c4a1931ea09e89be14b0111bd1a4dd6",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVで六十九語の Lemma と SFI Rank に一致。rank 1535、graduate 1548、permit 1589、coin 2609、stamp 2654、envelope 2656 など。品詞に分けた順位とはしていない。 変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「ローカル原表の見出し順位を確認。that 15、find 81、who 44。語義別順位は推定しない。」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「中学の制限関係節。主格 that、which、who が読解の三例に現れ、目的格 that と which は赤と青の本を区別する英作文で直接使用する。」"
+    },
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun",
+      "check": "変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「人と物を受ける関係代名詞の説明および省略可能な目的格と省略できない主格の対照を確認。本文表示23〜69行の SHA-256 一致。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "楽器の種類が未指定なのに弾く楽器に限定する訳だった。",
+      "resolution": "導入の和訳を「楽器の演奏を確かにものにしました」とし、幅を保った。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "who improved their grades で卒業生が動作主となり、the graduate I met では同じ名詞が会った相手になる。融資を保証した人と承認した側、申請した投資家と申請対象の許可証も区別されている。",
+  "translation": "私が贈った楽器という関係を保ったまま演奏方法を限定しない訳に修正された。largely と entirely を大部分と全体、previously を以前の支払いとして読み分けている。",
+  "scope": "旧 hear 版と指紋を照合し、二十四場面の導入注と七十二解答を確認。関係代名詞を残す主語と省略できる目的語を、農家と輸出する品物、封筒と切手など複数の話題で取り出せる。",
+  "audio": "六十九語・二十四例の米語TTS原稿を確認。名詞 graduate は語末 /uət/、permit は第一強勢、動詞 export は第二強勢。名詞 abuse は末尾が /s/。実聴しておらず、同じ綴りの別品詞の読みは未確認。",
+  "assessment": "主語と目的語が入れ替わる説明を読む・聞く課題、which を残す作文、尋ね直しを含む発話を維持。省略可能な形を練習していても、指定のある課題では which を使う条件が明確。"
+}

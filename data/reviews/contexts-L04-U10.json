@@ -1,0 +1,51 @@
+{
+  "id": "contexts-L04-U10",
+  "schemaVersion": 1,
+  "entityId": "L04-U10",
+  "contentHash": "95d5d884df44ec908cefac887084d6a2c11fef0a192e65e0770dca4ec2a107dc",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising の直接話法と要約",
+      "check": "変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。会話の報告で引用と要約を並べた例を確認した。」"
+    },
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Using Quotation Marks、Direct Quotations、米国式",
+      "check": "変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。直接引用の正確性と記号の対、米国式のコンマ等の位置を照合。」"
+    },
+    {
+      "sourceRef": "basicOne",
+      "locator": "one と ones の単数・複数、修飾語と組み合わせる例",
+      "check": "変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。色の異なる車を選ぶ例など、修飾語と one の組で種類を指定する用法がある。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVで70見出しを照合。achievement 2001、respectively 2018、weekly 2661、monthly 2738、registration 2783 など。 変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を照合。say 30、reply 1108、quote 1433。語義別の順位としては扱わない。」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.36 符号",
+      "check": "変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。符号の引用符を記録に補う筆記と、記号が区切る話者の理解が両方ある。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "紹介記事の再訪例で He が誰か確定しにくく、始球式の引用の訳も投げる動作と投球の区別が曖昧だった。",
+      "resolution": "主語を The actor と指定し、知事が始球式で投げるのを見たと訳した版で再照合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "受賞の発言中で二つの my がジョーを指し、制服の one は同種の一着、them は複数の制服を受ける。改訂後の紹介記事では The actor liked it. と主体を明示。",
+  "translation": "respectively による頻度と団体の対応、受け手と支援者を分ける owe A to B、始球式を見たキムの発言を照合。二インチを約五センチとした丸め方も適切。",
+  "scope": "既習の発話者表示に加え、記事、印刷物、表彰、制服という異なる話題で代名詞の指示先を確認する。引用符の内外にある人称が示す人物を追える。",
+  "audio": "追加70語と引用原稿を確認。米語IPAで electricity は第3、undertake は第3音節に主強勢。honest の初めの母音と an の組合せも適切。TTS実聴なし。",
+  "assessment": "25場面75問では発言者を前にも後ろにも示す。試験の読解では引用符の欠落を明示し、作文は発言者と引用符を正しく記録し、会話は誰の持ち物かを確かめる。"
+}

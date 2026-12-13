@@ -1,0 +1,51 @@
+{
+  "id": "contexts-L04-U04",
+  "schemaVersion": 1,
+  "entityId": "L04-U04",
+  "contentHash": "48b2e56f20f154c9a14c959e56fd9becd16f641403beb2848049370652210392",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVの Lemma と SFI Rank が七十件とも一致。soft 1601、row 1602、debt 1624、yard 1667、loud 2249、guitar 2589、piano 2591 を含む。 変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「ローカル原表の見出し順位を確認。ask 134、sure 279、tell 103。語義別順位は推定しない。」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「中学の目的語の that 節と疑問詞節を読む・話す活動で扱う。作文では told Tom that、asked me when、am sure that の三型を区別。」"
+    },
+    {
+      "sourceRef": "finaleReport",
+      "locator": "Indirect speech: reporting questions と typical errors",
+      "check": "変更のない箇所は旧審査 hear-L04-U04 から継承。旧版の記録「検索で Cambridge の間接疑問の節と typical errors を確認。wh 語が主語の例、when と where に続く平叙文語順の例がある。確認したのは誌面の該当内容で、抜粋ハッシュの独立再現まではできていない。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "win を優勝としたが、一試合の勝利という読みもあった。",
+      "resolution": "再訪は「彼らの勝利」とした。",
+      "blocking": false
+    },
+    {
+      "problem": "故郷の町への到着を述べる It を具体物を指す語として注釈していた。",
+      "resolution": "後ろの to 以下を受ける仮の主語という導入注に修正された。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Do you know why the cast ... sat ...? と Which row did you sit in ...? を比較できる。where I should mail でも内側は主語と助動詞の順。arise、arose、arisen をそれぞれ使い分けている。",
+  "translation": "音量の大小を loud と soft、庭から出る方向と庭の中へ入る方向を from と into に合わせて訳す。勝利の範囲と、故郷に着いて安心したことを表す形式主語の語注は修正版と一致。",
+  "scope": "旧 hear 版に対して七十語、二十四場面、七十二解答と導入語注を照合。舞台、応募作品の送り先、父の引退などで、質問した内容と伝え聞いた出来事を区別する練習になっている。",
+  "audio": "七十語と二十四例の米語TTS原稿を確認。列の row は /roʊ/、piano は三音節の第二、動詞 import は第二、名詞 discount は第一に主強勢。debt は b を発音しない。実聴なし。",
+  "assessment": "確定した内容と未知の質問、聞いた人と聞かれた人を問う四技能のアンカーを維持。質問、返答、第三者への伝達を発話で追う。指定された情報の正確さを基準に、単語の登場だけで習得を判断しない。"
+}

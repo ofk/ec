@@ -1,0 +1,46 @@
+{
+  "id": "contexts-L04-U06",
+  "schemaVersion": 1,
+  "entityId": "L04-U06",
+  "contentHash": "f55c3c7ceb4dd75e86f918ccc0e8d7898bc2a5be2f580f422d4c58e10886cd17",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVで legislation 1735、construct 1759、communicate 1800、web 2223、click 2514、website 2764 など全69見出しの順位が一致。 変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「ローカル原表の見出し順位を確認。enjoy 504、avoid 851、reading 独立見出し外。語義別順位は推定しない。」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「身近な活動を伝える基礎的な動名詞の使用と照合した。」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「中学の動名詞とその目的語用法。英作文で Making a list を主語にし、planning と rushing を楽しむ活動と避ける対象として書き分けている。」"
+    },
+    {
+      "sourceRef": "finaleGerund",
+      "locator": "-ing forms as nouns、主語と目的語の例",
+      "check": "変更のない箇所は旧審査 hear-L04-U06 から継承。旧版の記録「原資料の -ing 形の名詞的使用で、同じ活動を主語・目的語にする例および enjoy と avoid の一覧を確認。本文表示8〜38行で SHA-256 一致。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "二文目の alive も keep の後に置いたかのように読める用法説明だった。",
+      "resolution": "kept the window shut と They are still alive. を分け、それぞれ説明される対象を明示した版で確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "21場面63例で Implementing ... takes、Acknowledging ... and rewarding ... are、suggested attaching、avoid clicking を比較。行動のまとまりと動詞の一致、前置詞の後の動名詞に矛盾なし。",
+  "translation": "a dozen と two dozen の数量、advise の相手、prior notice の時機を訳に反映。窓が閉じた状態と植物が生きている状態を説明する実際の節を修正版で確認。",
+  "scope": "図表の添付、橋の建設、語句を覚えてやり取りする例を通じて、活動全体が主語か、提案や回避の対象かを読める。hell のくだけた強い調子も明示。",
+  "audio": "米語の合成原稿、IPA、音節数・強勢を確認。動詞 advise の語末は /z/、construct は第2強勢、legislation は4音節第3。実聴なしで合成した同綴語の発音は別途確認が必要。",
+  "assessment": "69語すべてを3種の活動・試験候補に照合。clicking の目的語用法と主語用法の両方を産出し、試験の enjoy と avoid、動名詞と進行形の区別も維持。"
+}

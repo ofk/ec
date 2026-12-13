@@ -158,3 +158,45 @@ test("weekdays and counts have full practice independent of the ranked CSV", () 
     checkEssentials(units, plans, lessons, false).issues.some((e) => e.code === "VOC-02"),
   ).toBe(true);
 });
+test("all assigned headwords through L04 are taught by their chapter deadlines", () => {
+  const lessons = expectedUnits
+    .slice(0, 60)
+    .map((id) => lesson.parse(load("data/lessons/" + id + ".json")));
+  const report = vocabulary(
+    readFileSync("reference-data/raw/NGSL_1.2_stats.csv"),
+    lexicon.parse(load("reference-data/lexicon.json")),
+    lessons,
+  );
+  expect(report.byLevel[4]).toMatchObject({
+    due: 2201,
+    onTime: 2201,
+    delayed: 0,
+    notIntroduced: 0,
+  });
+  const plans = expectedUnits
+    .slice(0, 60)
+    .map((id) => plan.parse(load("data/curriculum/units/" + id + ".json")));
+  const baseline = school.parse(load("reference-data/school.json"));
+  const reportAll = coverage(plans, lessons, baseline);
+  expect(reportAll.wordCounts).toMatchObject({ primary: 696, juniorNew: 1604, total: 2300 });
+  expect(reportAll.school.junior.filter((i) => i.taught && i.assessed && i.practiced)).toHaveLength(
+    79,
+  );
+  const proposal = lessons.at(-1)!.activities.find((a) => a.id === "L04-U12.serviceProposal");
+  expect(proposal?.targets).toContain("L04-U12.scene.evaluate");
+  const short = lessons.map((l) => ({
+    ...l,
+    words: l.id.startsWith("L04-") ? l.words.filter((w) => !w.id.includes(".scene.")) : l.words,
+  }));
+  expect(
+    coverage(plans, short, baseline).school.junior.find((i) => i.id === "junior-023")?.taught,
+  ).toBe(false);
+  const checks = checkContexts(
+    schoolVocabulary.parse(load("reference-data/school-vocabulary.json")).units,
+    plans,
+    lessons,
+    true,
+  );
+  expect(checks.issues).toEqual([]);
+  expect(checks.progress.reduce((n, r) => n + r.linked, 0)).toBe(2138);
+});

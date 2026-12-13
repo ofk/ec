@@ -154,7 +154,7 @@ for (const [path, hash] of Object.entries(pins))
 // The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
 for (const [start, end, hash] of [
   [0, 36, "eac2eac2356c0f1108b66360d8b61bb952a20f45142ec564f9094237162e6181"],
-  [36, 60, "9b96848fdd67e74f6c81f60a330ec2bdb1be3de7bd240f7610ac575dd0913e9c"],
+  [36, 60, "e4375a5e687ea8f17579e1ca895335aed34125aa660e7eb54af22373913d51e4"],
 ] as const) {
   const ids = expectedUnits.slice(start, end);
   const rows = ids.map((id) => id + " " + inputs["data/curriculum/units/" + id + ".json"]);
