@@ -45,6 +45,7 @@ export type Progress = {
   curriculumVersion: string;
   scheduler: 1;
   attempts: Attempt[];
+  skips: { unit: string; at: string }[];
   cards: Card[];
   visits: { unit: string; first: string; last: string; block: string; read: boolean }[];
   external: { id: string; day: string; name: string; skill: string; score: string }[];
@@ -55,6 +56,7 @@ export function empty(catalog: Catalog): Progress {
     curriculumVersion: catalog.version,
     scheduler: 1,
     attempts: [],
+    skips: [],
     cards: [],
     visits: [],
     external: [],
@@ -92,10 +94,26 @@ export function summarize(a: Attempt, rule: Rule) {
     a.method === "audio-ai";
   return { total, totals, passed, weak: rule.objectives.filter((_, i) => (totals[i] ?? 0) < 20) };
 }
+export function chapterPass(state: Progress, rule: Rule) {
+  if (
+    state.attempts.some(
+      (a) =>
+        a.mode === "qualification" && a.assessmentId === rule.exam && summarize(a, rule).passed,
+    )
+  )
+    return "qualification";
+  if (state.skips.some((s) => s.unit === rule.unit)) return "skip";
+  return undefined;
+}
 export function mastered(state: Progress, rule: Rule) {
-  return state.attempts.some(
-    (a) => a.mode === "qualification" && a.assessmentId === rule.exam && summarize(a, rule).passed,
-  );
+  return chapterPass(state, rule) !== undefined;
+}
+export function setSkipped(state: Progress, rule: Rule, skip: boolean) {
+  if (!skip) {
+    state.skips = state.skips.filter((s) => s.unit !== rule.unit);
+    return;
+  }
+  if (!mastered(state, rule)) state.skips.push({ unit: rule.unit, at: new Date().toISOString() });
 }
 export function parseResult(input: string, catalog: Catalog, session: Session): Attempt {
   const raw = readJson(input, 32000);
@@ -155,11 +173,15 @@ function uuid(v: unknown) {
 }
 export function restore(input: string, catalog: Catalog): Progress {
   const obj = readJson(input);
-  shape(obj, "schemaVersion curriculumVersion scheduler attempts visits cards external");
-  const { attempts, visits, cards, external, ...header } = obj;
+  // Older v1 backups predate chapter skips.
+  if (obj && typeof obj === "object" && !Array.isArray(obj) && !Object.hasOwn(obj, "skips"))
+    Object.assign(obj, { skips: [] });
+  shape(obj, "schemaVersion curriculumVersion scheduler attempts visits cards external skips");
+  const { attempts, visits, cards, external, skips, ...header } = obj;
   same(header, { schemaVersion: 1, curriculumVersion: catalog.version, scheduler: 1 });
   check(
     Array.isArray(attempts) &&
+      Array.isArray(skips) &&
       Array.isArray(visits) &&
       Array.isArray(cards) &&
       Array.isArray(external),
@@ -168,6 +190,11 @@ export function restore(input: string, catalog: Catalog): Progress {
   function unique(id: unknown) {
     check(!seen.has(id));
     seen.add(id);
+  }
+  for (const s of skips) {
+    shape(s, "unit at");
+    check(iso(s.at) && catalog.rules.some((r) => r.unit === s.unit));
+    unique("skip:" + s.unit);
   }
   for (const a of attempts) {
     shape(a, "assessmentId attemptId mode method at scores");

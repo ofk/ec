@@ -1,0 +1,19 @@
+---
+interface Props {
+  unit: string;
+}
+const { unit } = Astro.props;
+---
+
+<div data-skip-unit={unit} hidden>
+  <button type="button" id="skip">
+    章試験をスキップして合格にする
+  </button>
+  <div id="skipped" hidden>
+    <p role="status">スキップを記録しました。得点は付きません。</p>
+    <a href={"/units/" + unit + "/#columns"}>発展コラムへ</a>{" "}
+    <a id="after-skip" href={"/levels/" + unit.slice(0, 3) + "/"}>
+      目次へ
+    </a>
+  </div>
+</div>

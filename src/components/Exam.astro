@@ -1,4 +1,5 @@
 ---
+import Skip from "./Skip.astro";
 import type { Plan } from "../../schemas/model.ts";
 interface Props {
   plan: Plan;
@@ -10,7 +11,10 @@ const { plan, prompt } = Astro.props;
 <section data-exam={plan.exam.id}>
   <a href={"/units/" + plan.id + "/"}>← {plan.id} に戻る</a>
   <h1>章試験</h1>
-  <p>{plan.title}</p>
+  <p>
+    {plan.title} · <span data-status={plan.id}>未合格</span>
+  </p>
+  <Skip unit={plan.id} />
   <p class="callout">
     4技能 × 5問 · {plan.exam.minutes}分<br />
     総合80点以上、各技能15 /
@@ -28,7 +32,7 @@ const { plan, prompt } = Astro.props;
     </select>
   </label>
   <p>
-    進級でのみコラムが解放されます。再受験は新しい受験IDで行います。定着確認は初回合格の7日後と30日後が目安です。日時は学習記録で確認できます。
+    進級試験に合格するか試験をスキップするとコラムが解放されます。再受験は新しい受験IDで行います。定着確認は初回合格の7日後と30日後が目安です。日時は学習記録で確認できます。
   </p>
   <textarea
     aria-label="試験プロンプト"

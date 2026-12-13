@@ -2,6 +2,8 @@ import { test, expect } from "vitest";
 import { readFileSync } from "node:fs";
 import { plan } from "../../schemas/model.ts";
 import {
+  chapterPass,
+  setSkipped,
   ruleOf,
   slots,
   restore,
@@ -86,6 +88,43 @@ test("backup replay cannot promote a practice or an old version", () => {
     { attempts: [{ ...attempt, method: "text-ai" }] },
   ])
     expect(() => restore(JSON.stringify({ ...s, ...patch }), catalog)).toThrow();
+});
+test("skips are reversible per chapter, without scores or retention", () => {
+  const s = empty(catalog);
+  setSkipped(s, rule, true);
+  setSkipped(s, rule, true);
+  expect(s.skips).toHaveLength(1);
+  expect(s.attempts).toEqual([]);
+  expect(s.visits).toEqual([]);
+  expect(retention(s, rule)).toEqual([]);
+  expect(chapterPass(s, rule)).toBe("skip");
+  expect(mastered(s, { ...rule, unit: "L00-U02", exam: "other" })).toBe(false);
+  const loaded = restore(JSON.stringify(s), catalog);
+  expect(mastered(loaded, rule)).toBe(true);
+  setSkipped(loaded, rule, false);
+  expect(mastered(loaded, rule)).toBe(false);
+  addAttempt(s, attempt);
+  expect(chapterPass(s, rule)).toBe("qualification");
+  setSkipped(s, rule, false);
+  setSkipped(s, rule, true);
+  expect(s.skips).toEqual([]);
+  expect(s.attempts).toEqual([attempt]);
+  expect(mastered(s, rule)).toBe(true);
+});
+test("restore migrates previous v1 and validates each skip", () => {
+  const s = empty(catalog);
+  addAttempt(s, attempt);
+  expect(restore(JSON.stringify({ ...s, skips: undefined }), catalog)).toEqual(s);
+  const entry = { unit: rule.unit, at: attempt.at };
+  for (const skips of [
+    null,
+    {},
+    [entry, entry],
+    [{ ...entry, unit: "L99-U99" }],
+    [{ ...entry, at: "never" }],
+    [{ ...entry, passed: true }],
+  ])
+    expect(() => restore(JSON.stringify({ ...s, skips }), catalog)).toThrow();
 });
 test("local calendar, leap day, repeated answers and lapse", () => {
   const c = review("x", undefined, true, "2024-02-28");

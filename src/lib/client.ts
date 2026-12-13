@@ -1,5 +1,8 @@
 import {
   addAttempt,
+  chapterPass,
+  setSkipped,
+  type Rule,
   empty,
   key,
   localDay,
@@ -71,11 +74,43 @@ function gates() {
     if (ok) section.append(section.querySelector("template")!.content.cloneNode(true));
   }
 }
+function statusLabel(rule: Rule) {
+  const pass = chapterPass(state, rule);
+  if (pass === "skip") return "章合格（スキップ）";
+  return pass ? "章合格" : "未合格";
+}
+const skipPanel = document.querySelector<HTMLElement>("[data-skip-unit]");
+const skipRule = catalog.rules.find((r) => r.unit === skipPanel?.dataset.skipUnit);
+if (skipRule) {
+  const next = catalog.rules[catalog.rules.indexOf(skipRule) + 1];
+  if (next) {
+    find<HTMLAnchorElement>("after-skip").href = "/units/" + next.unit + "/";
+    find("after-skip").textContent = "次章へ";
+  }
+  find("skip").onclick = () => {
+    const undo = state.skips.some((s) => s.unit === skipRule.unit);
+    if (
+      !undo &&
+      !confirm(
+        skipRule.unit +
+          " の章試験をスキップして合格扱いにしますか？ 発展コラムが解放され、得点は付きません。",
+      )
+    )
+      return;
+    if (write((d) => setSkipped(d, skipRule, !undo))) draw();
+  };
+}
 function draw() {
+  if (skipPanel && skipRule) {
+    const skipped = state.skips.some((s) => s.unit === skipRule.unit);
+    skipPanel.hidden = !writable || (!skipped && mastered(state, skipRule));
+    find("skip").textContent = skipped ? "スキップを取り消す" : "章試験をスキップして合格にする";
+    find("skipped").hidden = !skipped;
+  }
   gates();
   for (const label of all("[data-status]")) {
     const r = catalog.rules.find((r) => r.unit === label.dataset.status)!;
-    label.textContent = mastered(state, r) ? "章合格" : "未合格";
+    label.textContent = statusLabel(r);
   }
   if (current)
     find("read").textContent = state.visits.find((v) => v.unit === current)?.read
@@ -106,11 +141,18 @@ function draw() {
         "　" +
           (v?.read ? "既読" : v ? "閲覧中" : "未読") +
           " · " +
-          (mastered(state, r) ? "章合格" : "未合格") +
+          statusLabel(r) +
           " · 定着" +
           (delayed.length ? "確認" : "未確認"),
       );
       find("history").append(p);
+      const skip = state.skips.find((s) => s.unit === r.unit);
+      if (skip) {
+        const entry = document.createElement("p");
+        entry.textContent =
+          new Date(skip.at).toLocaleDateString("ja-JP") + "　章試験をスキップ（採点なし）";
+        find("history").append(entry);
+      }
       for (const item of delayed) {
         const line = document.createElement("p");
         line.textContent =
@@ -257,6 +299,7 @@ if (exam) {
   };
   find("save").onclick = () => {
     if (pending && write((d) => addAttempt(d, pending!))) {
+      draw();
       find("score").textContent = describe(pending) + "　保存しました。";
       const rule = catalog.rules.find((r) => r.exam === exam)!;
       const back = document.createElement("a");
@@ -328,6 +371,8 @@ if (find("backup-text")) {
       message.textContent =
         "試験 " +
         s.attempts.length +
+        " 件、スキップ " +
+        s.skips.length +
         " 件、復習 " +
         s.cards.length +
         " 件、外部試験 " +

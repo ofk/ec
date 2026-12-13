@@ -1,4 +1,5 @@
 ---
+import Skip from "./Skip.astro";
 import type { Lesson, Plan } from "../../schemas/model.ts";
 interface Props {
   lesson: Lesson;
@@ -37,6 +38,7 @@ const labels = {
     {l.id} <span data-status={l.id}>未合格</span>
   </p>
   <h1>{p.title}</h1>
+  <Skip unit={p.id} />
   <p>{l.introduction}</p>
   <ul>
     {p.objectives.map((o) => (
@@ -141,7 +143,7 @@ const labels = {
   <a class="primary" href={"/exam/" + p.id + "/"}>
     章試験へ
   </a>
-  <h2>発展コラム</h2>
+  <h2 id="columns">発展コラム</h2>
   <p>任意の読み物です。開閉も読了も記録しません。</p>
   {l.columns.map((c) => (
     <section
@@ -152,7 +154,7 @@ const labels = {
       <h3>{c.title}</h3>
       <p>{c.summaryQuestion}</p>
       <p data-lock>
-        {c.requiredUnitRefs.join("・")} の進級試験に合格すると読めます。
+        {c.requiredUnitRefs.join("・")} の章合格で読めます。スキップも対象です。
       </p>
       <template>
         <details>

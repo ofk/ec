@@ -118,6 +118,35 @@ test("qualification, no column state, reload, history and restore", async ({ pag
   await page.goto("/");
   await expect(page.locator("main")).toContainText("内部修了済みの段階はありません");
 });
+test("confirm or cancel a skip and undo it on the exam screen", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto(unit);
+  page.once("dialog", (d) => d.dismiss());
+  await page.click("#skip");
+  await expect(page.locator("[data-status]")).toHaveText("未合格");
+  page.once("dialog", (d) => d.accept());
+  await page.click("#skip");
+  await expect(page.locator("[data-status]")).toHaveText("章合格（スキップ）");
+  await expect(page.locator("#read")).toHaveText("既読にする");
+  await page.getByText("発展コラムへ", { exact: true }).click();
+  await expect(page.locator("[data-required] details")).toHaveCount(2);
+  await page.reload();
+  await expect(page.locator("[data-required] details")).toHaveCount(2);
+  await expect(page.locator("[data-required] details[open]")).toHaveCount(0);
+  await page.goto("/");
+  await expect(page.locator("#count")).toHaveText("1 章合格");
+  await page.goto("/progress/");
+  await expect(page.locator("#history")).toContainText("章試験をスキップ（採点なし）");
+  await page.click("#export");
+  const saved = JSON.parse(await page.inputValue("#backup-text"));
+  expect(saved.attempts).toHaveLength(0);
+  expect(saved.skips).toHaveLength(1);
+  await page.goto(exam);
+  await page.getByText("スキップを取り消す", { exact: true }).click();
+  await expect(page.locator("[data-status]")).toHaveText("未合格");
+  await page.goto(unit);
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+});
 test("audio, recall and next local day", async ({ page }) => {
   await page.clock.setFixedTime(new Date(2026, 11, 13, 12));
   await page.goto(unit);
