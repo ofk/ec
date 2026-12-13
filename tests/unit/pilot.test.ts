@@ -25,8 +25,8 @@ const l = structuredClone(pilot);
 for (const column of l.columns) column.reviewStatus = "pending";
 const licenses = readdirSync("data/rights").map((f) => rights.parse(json("data/rights/" + f)));
 const sources = readdirSync("data/sources").map((f) => source.parse(json("data/sources/" + f)));
-function codes(row: typeof l, full = false) {
-  return validate([p], [row], licenses, sources, "personal", full, (id) =>
+function codes(row: typeof l, full = false, references = sources) {
+  return validate([p], [row], licenses, references, "personal", full, (id) =>
     readFileSync("assets/" + id + ".wav"),
   )
     .filter((i) => i.severity === "error")
@@ -35,7 +35,10 @@ function codes(row: typeof l, full = false) {
 test("unsigned pilot is preview only", () => {
   expect(codes(l)).toEqual([]);
   expect(codes(l, true)).toContain("COL-02");
-  expect(codes(l, true)).toContain("QA-01");
+  const unsigned = sources.map((s) =>
+    s.id === "cefr" ? { ...s, reviewStatus: "pending" as const } : s,
+  );
+  expect(codes(l, true, unsigned)).toContain("QA-01");
 });
 test("plan references may not reuse goal IDs for exercise IDs", () => {
   const copy = structuredClone(p);
@@ -86,6 +89,9 @@ test("deliberate mutations block the pilot", () => {
 import { reviewTargets, accepted } from "../../tools/reviews.ts";
 import { reviewRecord } from "../../schemas/review.ts";
 test("verifying a shared source renews the entire chapter review, including columns", () => {
+  expect(
+    pilot.sourceRefs.filter((id) => sources.find((s) => s.id === id)?.reviewStatus !== "checked"),
+  ).toEqual([]);
   const current = reviewTargets(pilot, p, sources);
   const previous = reviewTargets(
     pilot,
@@ -93,7 +99,9 @@ test("verifying a shared source renews the entire chapter review, including colu
     sources.map((s) => (s.id === "ngsl" ? { ...s, reviewStatus: "pending" as const } : s)),
   );
   for (const [i, target] of current.entries()) {
-    const record = reviewRecord.parse(json("data/reviews/scope-" + target.entityId + ".json"));
+    const record = reviewRecord.parse(json("data/reviews/verified-" + target.entityId + ".json"));
+    const old = reviewRecord.parse(json("data/reviews/scope-" + target.entityId + ".json"));
+    expect(accepted([old], target)).toBe(false);
     expect(accepted([record], target)).toBe(true);
     expect(accepted([record], previous[i])).toBe(false);
   }

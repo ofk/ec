@@ -132,6 +132,11 @@ const contexts = scenePlan && checkContexts(scenePlan.units, plans, lessons, !pr
 if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "data/sources/cefr.json": "611037886c27212debedd7cbb9cbba44144c8a8a1e06114d8bc419541051c08e",
+  "data/sources/helloRef.json": "dce6366af6c8d66ec0a3f481b319e4931e4636af982f15164b2ede5619e9213e",
+  "data/sources/hiRef.json": "c8434baa48582a98152a84c62b3d7677e572916fca30be9edd447db5c61f3cf4",
+  "data/sources/retrieval.json": "1e96f3beb61c40aefb4583781fec284ed50308da908adbc56694acb9b5c756b1",
+  "data/sources/vocatives.json": "038b2420d55394f5cae249d83a459594d9ddfbb20ebda1312d3939fe475bcf0b",
   "data/sources/primary.json": "33f12c8068b83213ea67e510b7a04908075faa70e4c8466514dc4d2f297cac35",
   "data/sources/primaryGuide.json":
     "06a1f03b95c0d52e7b4b64ac7862f670ec65d9faeb3f9be405f829a52a568a93",

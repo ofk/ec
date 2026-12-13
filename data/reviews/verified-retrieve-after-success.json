@@ -1,0 +1,29 @@
+{
+  "id": "verified-retrieve-after-success",
+  "schemaVersion": 1,
+  "entityId": "retrieve-after-success",
+  "contentHash": "b61acf7546fa88c8dd584542b961fcf95a282d869a8f905c51355886249b6999",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "retrieval",
+      "locator": "著者の研究室公開版、実験方法、Table 1、Fig. 2、1週間後の再生結果",
+      "check": "著者のPurdue大学研究室版の方法・Table 1、Fig. 1–2の説明と結果段落を照合。大学生がスワヒリ語と英語の40対を学び、初回正答後に再提示と再生を独立に残す4条件。累積正答はほぼ上限でも、1週間後に再生を続けた2条件は約80％、再生から外した2条件は36％と33％。発音や会話での宛先の交替は測定していない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "参照先の更新後も、再提示と再生の二つの操作を分け、学習中の累積成功と遅延再生を比較する根拠は同じ。想起経路の強化と手掛かりの増加は仮説として区別し、会話への転移や最適間隔は別の検証が必要と明示しているため、元の6項目の採点を維持する。 本文・配点等の継承元は scope-retrieve-after-success。 書誌の確認状態のみを変更（ngsl、primaryGuide）。今回の差分審査。旧審査が根拠とした40語対の条件比較と1週間後の想起成績は同じ。挨拶の発音に効果が移るか、どの間隔がよいかは別に扱っており、書誌更新は得点に影響しない。 旧審査 hear-retrieve-after-success の判断と指摘を継承。前版 advanced-retrieve-after-success（codex-advanced）の出典照合・審査を継承。正しく返せた挨拶から語対の学習手続に接続し、再提示と再生を分離して初回正答と一週後成績の違いを説明している。選択の練習と手掛かりの増加は機序の候補とし、実験だけで両者を判別できない点を残した。 今回の聴解追加を照合。別の名前と場面で思い出す課題が加わるが、再生練習の効果の大きさや間隔を実証した扱いにはしていない。"
+}
