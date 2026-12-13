@@ -1,0 +1,1785 @@
+{
+  "schemaVersion": 1,
+  "id": "course",
+  "rightsRef": "author",
+  "version": "0.1.0",
+  "levels": [
+    {
+      "id": "L00",
+      "objectives": [
+        {
+          "id": "L00-goal-1",
+          "domain": "reading",
+          "canDo": "名札と宛名を照合する"
+        },
+        {
+          "id": "L00-goal-2",
+          "domain": "listening",
+          "canDo": "ゆっくり聞いた名前と挨拶を区別する"
+        },
+        {
+          "id": "L00-goal-3",
+          "domain": "writing",
+          "canDo": "宛名を変えて挨拶を書く"
+        },
+        {
+          "id": "L00-goal-4",
+          "domain": "speaking",
+          "canDo": "一言で挨拶を交わし名乗る"
+        },
+        {
+          "id": "L00-goal-5",
+          "domain": "pragmatics",
+          "canDo": "出会いと別れの表現を選び分ける"
+        }
+      ],
+      "units": [
+        {
+          "id": "L00-U01",
+          "title": "診断・英語の全体像・短い挨拶",
+          "prerequisites": []
+        },
+        {
+          "id": "L00-U02",
+          "title": "音素と文字・短母音",
+          "prerequisites": [
+            "L00-U01"
+          ]
+        },
+        {
+          "id": "L00-U03",
+          "title": "子音・連結文字・基本フォニックス",
+          "prerequisites": [
+            "L00-U02"
+          ]
+        },
+        {
+          "id": "L00-U04",
+          "title": "長母音・母音字列・例外",
+          "prerequisites": [
+            "L00-U03"
+          ]
+        },
+        {
+          "id": "L00-U05",
+          "title": "音節・強勢・発音表記",
+          "prerequisites": [
+            "L00-U04"
+          ]
+        },
+        {
+          "id": "L00-U06",
+          "title": "単語の種類と文中の機能",
+          "prerequisites": [
+            "L00-U05"
+          ]
+        },
+        {
+          "id": "L00-U07",
+          "title": "語順・主語・動詞・目的語",
+          "prerequisites": [
+            "L00-U06"
+          ]
+        },
+        {
+          "id": "L00-U08",
+          "title": "基本語形変化・複数の入口",
+          "prerequisites": [
+            "L00-U07"
+          ]
+        },
+        {
+          "id": "L00-U09",
+          "title": "名詞句・動詞句の入口",
+          "prerequisites": [
+            "L00-U08"
+          ]
+        },
+        {
+          "id": "L00-U10",
+          "title": "基本動詞・意味役割の入口",
+          "prerequisites": [
+            "L00-U09"
+          ]
+        },
+        {
+          "id": "L00-U11",
+          "title": "音→意味・綴り→音・短文生成",
+          "prerequisites": [
+            "L00-U10"
+          ]
+        },
+        {
+          "id": "L00-U12",
+          "title": "基礎統合・次段階への準備",
+          "prerequisites": [
+            "L00-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L00",
+      "milestones": [
+        {
+          "id": "L00-cefr_target",
+          "type": "cefr_target",
+          "label": "Pre-A1〜A1入口",
+          "levelRef": "L00",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L00-goal-1",
+            "L00-goal-2",
+            "L00-goal-3",
+            "L00-goal-4",
+            "L00-goal-5"
+          ],
+          "assessmentRef": "final-L00",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L00-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "5級準備",
+          "levelRef": "L00",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L00-goal-1",
+            "L00-goal-2",
+            "L00-goal-3",
+            "L00-goal-4",
+            "L00-goal-5"
+          ],
+          "assessmentRef": "final-L00",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L00-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "小学校英語の基礎",
+          "levelRef": "L00",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L00-goal-1",
+            "L00-goal-2",
+            "L00-goal-3",
+            "L00-goal-4",
+            "L00-goal-5"
+          ],
+          "assessmentRef": "final-L00",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "objectives": [
+        {
+          "id": "L01-goal-1",
+          "domain": "reading",
+          "canDo": "掲示から行為者と行為を特定する"
+        },
+        {
+          "id": "L01-goal-2",
+          "domain": "listening",
+          "canDo": "短い指示の対象を選ぶ"
+        },
+        {
+          "id": "L01-goal-3",
+          "domain": "writing",
+          "canDo": "主語と動詞を含む近況を書く"
+        },
+        {
+          "id": "L01-goal-4",
+          "domain": "speaking",
+          "canDo": "日課について一問一答する"
+        },
+        {
+          "id": "L01-goal-5",
+          "domain": "pragmatics",
+          "canDo": "依頼に応じるか断るかを示す"
+        }
+      ],
+      "units": [
+        {
+          "id": "L01-U01",
+          "title": "主語・定形動詞・基本SV",
+          "prerequisites": [
+            "L00-U12"
+          ]
+        },
+        {
+          "id": "L01-U02",
+          "title": "beと状態・SVC",
+          "prerequisites": [
+            "L01-U01"
+          ]
+        },
+        {
+          "id": "L01-U03",
+          "title": "一般動詞とSVO",
+          "prerequisites": [
+            "L01-U02"
+          ]
+        },
+        {
+          "id": "L01-U04",
+          "title": "動詞の項・give/send等",
+          "prerequisites": [
+            "L01-U03"
+          ]
+        },
+        {
+          "id": "L01-U05",
+          "title": "場所の補部・put等・基本前置詞",
+          "prerequisites": [
+            "L01-U04"
+          ]
+        },
+        {
+          "id": "L01-U06",
+          "title": "名詞句・代名詞・冠詞の入口",
+          "prerequisites": [
+            "L01-U05"
+          ]
+        },
+        {
+          "id": "L01-U07",
+          "title": "三単現・現在の習慣",
+          "prerequisites": [
+            "L01-U06"
+          ]
+        },
+        {
+          "id": "L01-U08",
+          "title": "beと一般動詞の否定",
+          "prerequisites": [
+            "L01-U07"
+          ]
+        },
+        {
+          "id": "L01-U09",
+          "title": "yes/no疑問・do",
+          "prerequisites": [
+            "L01-U08"
+          ]
+        },
+        {
+          "id": "L01-U10",
+          "title": "wh疑問・命令",
+          "prerequisites": [
+            "L01-U09"
+          ]
+        },
+        {
+          "id": "L01-U11",
+          "title": "存在・there is、数量の入口",
+          "prerequisites": [
+            "L01-U10"
+          ]
+        },
+        {
+          "id": "L01-U12",
+          "title": "短い会話・総合課題",
+          "prerequisites": [
+            "L01-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L01",
+      "milestones": [
+        {
+          "id": "L01-cefr_target",
+          "type": "cefr_target",
+          "label": "A1前半",
+          "levelRef": "L01",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L01-goal-1",
+            "L01-goal-2",
+            "L01-goal-3",
+            "L01-goal-4",
+            "L01-goal-5"
+          ],
+          "assessmentRef": "final-L01",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L01-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "5級〜4級",
+          "levelRef": "L01",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L01-goal-1",
+            "L01-goal-2",
+            "L01-goal-3",
+            "L01-goal-4",
+            "L01-goal-5"
+          ],
+          "assessmentRef": "final-L01",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L01-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "中学初級の目安",
+          "levelRef": "L01",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L01-goal-1",
+            "L01-goal-2",
+            "L01-goal-3",
+            "L01-goal-4",
+            "L01-goal-5"
+          ],
+          "assessmentRef": "final-L01",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "objectives": [
+        {
+          "id": "L02-goal-1",
+          "domain": "reading",
+          "canDo": "予定表から変更を読む"
+        },
+        {
+          "id": "L02-goal-2",
+          "domain": "listening",
+          "canDo": "依頼の日時と場所を聞く"
+        },
+        {
+          "id": "L02-goal-3",
+          "domain": "writing",
+          "canDo": "自己紹介と予定を短文で送る"
+        },
+        {
+          "id": "L02-goal-4",
+          "domain": "speaking",
+          "canDo": "都合を尋ねて約束する"
+        },
+        {
+          "id": "L02-goal-5",
+          "domain": "pragmatics",
+          "canDo": "相手の都合を確かめて頼む"
+        }
+      ],
+      "units": [
+        {
+          "id": "L02-U01",
+          "title": "現在と過去の対比・規則/不規則形",
+          "prerequisites": [
+            "L01-U12"
+          ]
+        },
+        {
+          "id": "L02-U02",
+          "title": "未来の予定・will / be going to",
+          "prerequisites": [
+            "L02-U01"
+          ]
+        },
+        {
+          "id": "L02-U03",
+          "title": "進行形・状態動詞の基本",
+          "prerequisites": [
+            "L02-U02"
+          ]
+        },
+        {
+          "id": "L02-U04",
+          "title": "助動詞can/must/should・依頼",
+          "prerequisites": [
+            "L02-U03"
+          ]
+        },
+        {
+          "id": "L02-U05",
+          "title": "可算・不可算、数量、複数形",
+          "prerequisites": [
+            "L02-U04"
+          ]
+        },
+        {
+          "id": "L02-U06",
+          "title": "冠詞・指示・所有の再訪",
+          "prerequisites": [
+            "L02-U05"
+          ]
+        },
+        {
+          "id": "L02-U07",
+          "title": "形容詞・副詞・比較の基本",
+          "prerequisites": [
+            "L02-U06"
+          ]
+        },
+        {
+          "id": "L02-U08",
+          "title": "場所・時・頻度の付加部",
+          "prerequisites": [
+            "L02-U07"
+          ]
+        },
+        {
+          "id": "L02-U09",
+          "title": "接続詞and/but/because・短い理由",
+          "prerequisites": [
+            "L02-U08"
+          ]
+        },
+        {
+          "id": "L02-U10",
+          "title": "依頼・応答・自己紹介",
+          "prerequisites": [
+            "L02-U09"
+          ]
+        },
+        {
+          "id": "L02-U11",
+          "title": "日常・仕事の短いやり取り",
+          "prerequisites": [
+            "L02-U10"
+          ]
+        },
+        {
+          "id": "L02-U12",
+          "title": "A1総合・初見短文と口頭課題",
+          "prerequisites": [
+            "L02-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L02",
+      "milestones": [
+        {
+          "id": "L02-cefr_target",
+          "type": "cefr_target",
+          "label": "A1後半",
+          "levelRef": "L02",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L02-goal-1",
+            "L02-goal-2",
+            "L02-goal-3",
+            "L02-goal-4",
+            "L02-goal-5"
+          ],
+          "assessmentRef": "final-L02",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L02-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "3級",
+          "levelRef": "L02",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L02-goal-1",
+            "L02-goal-2",
+            "L02-goal-3",
+            "L02-goal-4",
+            "L02-goal-5"
+          ],
+          "assessmentRef": "final-L02",
+          "interpretation": "internal"
+        },
+        {
+          "id": "school-junior-high-ability",
+          "type": "school_ability_hint",
+          "label": "中学卒業時の運用目標の目安",
+          "levelRef": "L02",
+          "sourceRefs": [
+            "policy"
+          ],
+          "objectiveRefs": [
+            "L02-goal-1",
+            "L02-goal-2",
+            "L02-goal-3",
+            "L02-goal-4",
+            "L02-goal-5"
+          ],
+          "assessmentRef": "final-L02",
+          "interpretation": "policy"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "objectives": [
+        {
+          "id": "L03-goal-1",
+          "domain": "reading",
+          "canDo": "短い連絡から対象と条件を拾う"
+        },
+        {
+          "id": "L03-goal-2",
+          "domain": "listening",
+          "canDo": "道案内の順序と場所を聞く"
+        },
+        {
+          "id": "L03-goal-3",
+          "domain": "writing",
+          "canDo": "出来事を時間順に書く"
+        },
+        {
+          "id": "L03-goal-4",
+          "domain": "speaking",
+          "canDo": "買い物で代案を求める"
+        },
+        {
+          "id": "L03-goal-5",
+          "domain": "pragmatics",
+          "canDo": "不明点を聞き返す"
+        }
+      ],
+      "units": [
+        {
+          "id": "L03-U01",
+          "title": "句の境界・主要部・修飾",
+          "prerequisites": [
+            "L02-U12"
+          ]
+        },
+        {
+          "id": "L03-U02",
+          "title": "多義動詞・基本動詞パターン",
+          "prerequisites": [
+            "L03-U01"
+          ]
+        },
+        {
+          "id": "L03-U03",
+          "title": "頻出接頭辞・接尾辞",
+          "prerequisites": [
+            "L03-U02"
+          ]
+        },
+        {
+          "id": "L03-U04",
+          "title": "名詞句の拡張・数量詞",
+          "prerequisites": [
+            "L03-U03"
+          ]
+        },
+        {
+          "id": "L03-U05",
+          "title": "形容詞/副詞・比較と程度",
+          "prerequisites": [
+            "L03-U04"
+          ]
+        },
+        {
+          "id": "L03-U06",
+          "title": "V+名詞/前置詞/形容詞",
+          "prerequisites": [
+            "L03-U05"
+          ]
+        },
+        {
+          "id": "L03-U07",
+          "title": "二重目的語とto/for",
+          "prerequisites": [
+            "L03-U06"
+          ]
+        },
+        {
+          "id": "L03-U08",
+          "title": "現在完了の入口",
+          "prerequisites": [
+            "L03-U07"
+          ]
+        },
+        {
+          "id": "L03-U09",
+          "title": "過去進行・時間関係",
+          "prerequisites": [
+            "L03-U08"
+          ]
+        },
+        {
+          "id": "L03-U10",
+          "title": "可能・義務・助言・否定",
+          "prerequisites": [
+            "L03-U09"
+          ]
+        },
+        {
+          "id": "L03-U11",
+          "title": "音の弱形・語境界・短い精聴",
+          "prerequisites": [
+            "L03-U10"
+          ]
+        },
+        {
+          "id": "L03-U12",
+          "title": "A2前半の統合課題",
+          "prerequisites": [
+            "L03-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L03",
+      "milestones": [
+        {
+          "id": "L03-cefr_target",
+          "type": "cefr_target",
+          "label": "A2前半",
+          "levelRef": "L03",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L03-goal-1",
+            "L03-goal-2",
+            "L03-goal-3",
+            "L03-goal-4",
+            "L03-goal-5"
+          ],
+          "assessmentRef": "final-L03",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L03-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "3級〜準2級準備",
+          "levelRef": "L03",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L03-goal-1",
+            "L03-goal-2",
+            "L03-goal-3",
+            "L03-goal-4",
+            "L03-goal-5"
+          ],
+          "assessmentRef": "final-L03",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L03-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "中学範囲を拡張",
+          "levelRef": "L03",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L03-goal-1",
+            "L03-goal-2",
+            "L03-goal-3",
+            "L03-goal-4",
+            "L03-goal-5"
+          ],
+          "assessmentRef": "final-L03",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "objectives": [
+        {
+          "id": "L04-goal-1",
+          "domain": "reading",
+          "canDo": "身近な説明の要点と理由をまとめる"
+        },
+        {
+          "id": "L04-goal-2",
+          "domain": "listening",
+          "canDo": "短い話の因果と手順を復元する"
+        },
+        {
+          "id": "L04-goal-3",
+          "domain": "writing",
+          "canDo": "体験と感想を理由付きで書く"
+        },
+        {
+          "id": "L04-goal-4",
+          "domain": "speaking",
+          "canDo": "手順を説明して質問に応じる"
+        },
+        {
+          "id": "L04-goal-5",
+          "domain": "pragmatics",
+          "canDo": "意向を確認し提案する"
+        }
+      ],
+      "units": [
+        {
+          "id": "L04-U01",
+          "title": "節の入れ子と主節の見極め",
+          "prerequisites": [
+            "L03-U12"
+          ]
+        },
+        {
+          "id": "L04-U02",
+          "title": "過去分詞・受動態・分詞の形容詞的用法",
+          "prerequisites": [
+            "L04-U01"
+          ]
+        },
+        {
+          "id": "L04-U03",
+          "title": "主格・目的格の関係節の入口",
+          "prerequisites": [
+            "L04-U02"
+          ]
+        },
+        {
+          "id": "L04-U04",
+          "title": "that節・間接疑問の入口",
+          "prerequisites": [
+            "L04-U03"
+          ]
+        },
+        {
+          "id": "L04-U05",
+          "title": "不定詞の補部・目的用法",
+          "prerequisites": [
+            "L04-U04"
+          ]
+        },
+        {
+          "id": "L04-U06",
+          "title": "-ing節の補部・主語",
+          "prerequisites": [
+            "L04-U05"
+          ]
+        },
+        {
+          "id": "L04-U07",
+          "title": "V+O+to不定詞、基本的な原形不定詞",
+          "prerequisites": [
+            "L04-U06"
+          ]
+        },
+        {
+          "id": "L04-U08",
+          "title": "時・理由・条件の副詞節、基本的な仮定法",
+          "prerequisites": [
+            "L04-U07"
+          ]
+        },
+        {
+          "id": "L04-U09",
+          "title": "比較・範囲・程度の拡張、現在完了進行形",
+          "prerequisites": [
+            "L04-U08"
+          ]
+        },
+        {
+          "id": "L04-U10",
+          "title": "代名詞の照応・文章のつながり",
+          "prerequisites": [
+            "L04-U09"
+          ]
+        },
+        {
+          "id": "L04-U11",
+          "title": "短い物語と手順の聴解・産出",
+          "prerequisites": [
+            "L04-U10"
+          ]
+        },
+        {
+          "id": "L04-U12",
+          "title": "A2総合・初見の説明",
+          "prerequisites": [
+            "L04-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L04",
+      "milestones": [
+        {
+          "id": "L04-cefr_target",
+          "type": "cefr_target",
+          "label": "A2後半",
+          "levelRef": "L04",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L04-goal-1",
+            "L04-goal-2",
+            "L04-goal-3",
+            "L04-goal-4",
+            "L04-goal-5"
+          ],
+          "assessmentRef": "final-L04",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L04-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "準2級〜準2級プラス",
+          "levelRef": "L04",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L04-goal-1",
+            "L04-goal-2",
+            "L04-goal-3",
+            "L04-goal-4",
+            "L04-goal-5"
+          ],
+          "assessmentRef": "final-L04",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L04-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "高校卒業時の運用目標の目安",
+          "levelRef": "L04",
+          "sourceRefs": [
+            "policy"
+          ],
+          "objectiveRefs": [
+            "L04-goal-1",
+            "L04-goal-2",
+            "L04-goal-3",
+            "L04-goal-4",
+            "L04-goal-5"
+          ],
+          "assessmentRef": "final-L04",
+          "interpretation": "policy"
+        },
+        {
+          "id": "school-compulsory-content",
+          "type": "school_content",
+          "label": "現行小中学校の履修範囲",
+          "levelRef": "L04",
+          "sourceRefs": [
+            "primary",
+            "junior",
+            "primaryGuide",
+            "juniorGuide"
+          ],
+          "objectiveRefs": [
+            "L04-goal-1",
+            "L04-goal-2",
+            "L04-goal-3",
+            "L04-goal-4",
+            "L04-goal-5"
+          ],
+          "assessmentRef": "final-L04",
+          "interpretation": "coverage"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "objectives": [
+        {
+          "id": "L05-goal-1",
+          "domain": "reading",
+          "canDo": "導入手順から前提を拾う"
+        },
+        {
+          "id": "L05-goal-2",
+          "domain": "listening",
+          "canDo": "短い作業説明から注意点を聞き出す"
+        },
+        {
+          "id": "L05-goal-3",
+          "domain": "writing",
+          "canDo": "動作条件を含む手順書を書く"
+        },
+        {
+          "id": "L05-goal-4",
+          "domain": "speaking",
+          "canDo": "実演を交えて操作を説明する"
+        },
+        {
+          "id": "L05-goal-5",
+          "domain": "pragmatics",
+          "canDo": "推測と確認事項を区別する"
+        }
+      ],
+      "units": [
+        {
+          "id": "L05-U01",
+          "title": "複文の精読・処理方略",
+          "prerequisites": [
+            "L04-U12"
+          ]
+        },
+        {
+          "id": "L05-U02",
+          "title": "語義・コロケーション・句動詞",
+          "prerequisites": [
+            "L05-U01"
+          ]
+        },
+        {
+          "id": "L05-U03",
+          "title": "前置詞・比喩的拡張",
+          "prerequisites": [
+            "L05-U02"
+          ]
+        },
+        {
+          "id": "L05-U04",
+          "title": "時制・相の談話的な使い分け",
+          "prerequisites": [
+            "L05-U03"
+          ]
+        },
+        {
+          "id": "L05-U05",
+          "title": "条件・因果・譲歩の複文",
+          "prerequisites": [
+            "L05-U04"
+          ]
+        },
+        {
+          "id": "L05-U06",
+          "title": "関係節・非定形節の拡張",
+          "prerequisites": [
+            "L05-U05"
+          ]
+        },
+        {
+          "id": "L05-U07",
+          "title": "接辞・語族・未知語推測",
+          "prerequisites": [
+            "L05-U06"
+          ]
+        },
+        {
+          "id": "L05-U08",
+          "title": "説明・手順文・README",
+          "prerequisites": [
+            "L05-U07"
+          ]
+        },
+        {
+          "id": "L05-U09",
+          "title": "問題報告・変更説明",
+          "prerequisites": [
+            "L05-U08"
+          ]
+        },
+        {
+          "id": "L05-U10",
+          "title": "意味中心の多読・多聴",
+          "prerequisites": [
+            "L05-U09"
+          ]
+        },
+        {
+          "id": "L05-U11",
+          "title": "要約・質疑応答",
+          "prerequisites": [
+            "L05-U10"
+          ]
+        },
+        {
+          "id": "L05-U12",
+          "title": "B1前半総合・技術文書入門",
+          "prerequisites": [
+            "L05-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L05",
+      "milestones": [
+        {
+          "id": "L05-cefr_target",
+          "type": "cefr_target",
+          "label": "B1前半",
+          "levelRef": "L05",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L05-goal-1",
+            "L05-goal-2",
+            "L05-goal-3",
+            "L05-goal-4",
+            "L05-goal-5"
+          ],
+          "assessmentRef": "final-L05",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L05-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "準2級プラス〜2級準備",
+          "levelRef": "L05",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L05-goal-1",
+            "L05-goal-2",
+            "L05-goal-3",
+            "L05-goal-4",
+            "L05-goal-5"
+          ],
+          "assessmentRef": "final-L05",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L05-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "義務教育範囲以降",
+          "levelRef": "L05",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L05-goal-1",
+            "L05-goal-2",
+            "L05-goal-3",
+            "L05-goal-4",
+            "L05-goal-5"
+          ],
+          "assessmentRef": "final-L05",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "objectives": [
+        {
+          "id": "L06-goal-1",
+          "domain": "reading",
+          "canDo": "不具合報告から再現条件を抽出する"
+        },
+        {
+          "id": "L06-goal-2",
+          "domain": "listening",
+          "canDo": "進捗報告から未解決点を特定する"
+        },
+        {
+          "id": "L06-goal-3",
+          "domain": "writing",
+          "canDo": "期待動作と観測を区別して報告する"
+        },
+        {
+          "id": "L06-goal-4",
+          "domain": "speaking",
+          "canDo": "問題点を説明し追質問に応じる"
+        },
+        {
+          "id": "L06-goal-5",
+          "domain": "pragmatics",
+          "canDo": "誤解を言い換えで修復する"
+        }
+      ],
+      "units": [
+        {
+          "id": "L06-U01",
+          "title": "読解速度と理解の両立",
+          "prerequisites": [
+            "L05-U12"
+          ]
+        },
+        {
+          "id": "L06-U02",
+          "title": "聴解のボトルネック診断",
+          "prerequisites": [
+            "L06-U01"
+          ]
+        },
+        {
+          "id": "L06-U03",
+          "title": "連続音声・精聴・多聴",
+          "prerequisites": [
+            "L06-U02"
+          ]
+        },
+        {
+          "id": "L06-U04",
+          "title": "文脈からの語義推測・辞書活用",
+          "prerequisites": [
+            "L06-U03"
+          ]
+        },
+        {
+          "id": "L06-U05",
+          "title": "段落・話題・指示語",
+          "prerequisites": [
+            "L06-U04"
+          ]
+        },
+        {
+          "id": "L06-U06",
+          "title": "Issue・再現手順・依頼",
+          "prerequisites": [
+            "L06-U05"
+          ]
+        },
+        {
+          "id": "L06-U07",
+          "title": "進捗報告・理由・比較",
+          "prerequisites": [
+            "L06-U06"
+          ]
+        },
+        {
+          "id": "L06-U08",
+          "title": "コードレビュー・丁寧な質問",
+          "prerequisites": [
+            "L06-U07"
+          ]
+        },
+        {
+          "id": "L06-U09",
+          "title": "会話の修復・言い換え",
+          "prerequisites": [
+            "L06-U08"
+          ]
+        },
+        {
+          "id": "L06-U10",
+          "title": "短い意見と根拠・作文",
+          "prerequisites": [
+            "L06-U09"
+          ]
+        },
+        {
+          "id": "L06-U11",
+          "title": "自立学習の診断と反復ループ",
+          "prerequisites": [
+            "L06-U10"
+          ]
+        },
+        {
+          "id": "L06-U12",
+          "title": "B1総合・初見Issue/口頭報告",
+          "prerequisites": [
+            "L06-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L06",
+      "milestones": [
+        {
+          "id": "L06-cefr_target",
+          "type": "cefr_target",
+          "label": "B1後半",
+          "levelRef": "L06",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L06-goal-1",
+            "L06-goal-2",
+            "L06-goal-3",
+            "L06-goal-4",
+            "L06-goal-5"
+          ],
+          "assessmentRef": "final-L06",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L06-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "2級",
+          "levelRef": "L06",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L06-goal-1",
+            "L06-goal-2",
+            "L06-goal-3",
+            "L06-goal-4",
+            "L06-goal-5"
+          ],
+          "assessmentRef": "final-L06",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L06-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "義務教育範囲以降",
+          "levelRef": "L06",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L06-goal-1",
+            "L06-goal-2",
+            "L06-goal-3",
+            "L06-goal-4",
+            "L06-goal-5"
+          ],
+          "assessmentRef": "final-L06",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "objectives": [
+        {
+          "id": "L07-goal-1",
+          "domain": "reading",
+          "canDo": "技術記事の主張と根拠を分ける"
+        },
+        {
+          "id": "L07-goal-2",
+          "domain": "listening",
+          "canDo": "討議から複数の立場を整理する"
+        },
+        {
+          "id": "L07-goal-3",
+          "domain": "writing",
+          "canDo": "代案の得失を論拠とともに書く"
+        },
+        {
+          "id": "L07-goal-4",
+          "domain": "speaking",
+          "canDo": "比較を述べ反対意見に応じる"
+        },
+        {
+          "id": "L07-goal-5",
+          "domain": "pragmatics",
+          "canDo": "確信度に応じて表現を調整する"
+        }
+      ],
+      "units": [
+        {
+          "id": "L07-U01",
+          "title": "複雑な名詞句・名詞化",
+          "prerequisites": [
+            "L06-U12"
+          ]
+        },
+        {
+          "id": "L07-U02",
+          "title": "多義性・補部と修飾の曖昧性",
+          "prerequisites": [
+            "L07-U01"
+          ]
+        },
+        {
+          "id": "L07-U03",
+          "title": "分詞構文・非定形節の拡張",
+          "prerequisites": [
+            "L07-U02"
+          ]
+        },
+        {
+          "id": "L07-U04",
+          "title": "助動詞・推量・確信度",
+          "prerequisites": [
+            "L07-U03"
+          ]
+        },
+        {
+          "id": "L07-U05",
+          "title": "条件文・仮定・反実仮想",
+          "prerequisites": [
+            "L07-U04"
+          ]
+        },
+        {
+          "id": "L07-U06",
+          "title": "強調・情報構造・受動の選択",
+          "prerequisites": [
+            "L07-U05"
+          ]
+        },
+        {
+          "id": "L07-U07",
+          "title": "論理関係と論証の読解",
+          "prerequisites": [
+            "L07-U06"
+          ]
+        },
+        {
+          "id": "L07-U08",
+          "title": "抽象語彙・学術語彙",
+          "prerequisites": [
+            "L07-U07"
+          ]
+        },
+        {
+          "id": "L07-U09",
+          "title": "長めの技術記事・批判的読解",
+          "prerequisites": [
+            "L07-U08"
+          ]
+        },
+        {
+          "id": "L07-U10",
+          "title": "複数話者の聴解・要約",
+          "prerequisites": [
+            "L07-U09"
+          ]
+        },
+        {
+          "id": "L07-U11",
+          "title": "比較・説明・議論の産出",
+          "prerequisites": [
+            "L07-U10"
+          ]
+        },
+        {
+          "id": "L07-U12",
+          "title": "B2前半総合・初見技術記事",
+          "prerequisites": [
+            "L07-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L07",
+      "milestones": [
+        {
+          "id": "L07-cefr_target",
+          "type": "cefr_target",
+          "label": "B2前半",
+          "levelRef": "L07",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L07-goal-1",
+            "L07-goal-2",
+            "L07-goal-3",
+            "L07-goal-4",
+            "L07-goal-5"
+          ],
+          "assessmentRef": "final-L07",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L07-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "準1級準備〜準1級",
+          "levelRef": "L07",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L07-goal-1",
+            "L07-goal-2",
+            "L07-goal-3",
+            "L07-goal-4",
+            "L07-goal-5"
+          ],
+          "assessmentRef": "final-L07",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L07-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "義務教育範囲以降",
+          "levelRef": "L07",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L07-goal-1",
+            "L07-goal-2",
+            "L07-goal-3",
+            "L07-goal-4",
+            "L07-goal-5"
+          ],
+          "assessmentRef": "final-L07",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "objectives": [
+        {
+          "id": "L08-goal-1",
+          "domain": "reading",
+          "canDo": "設計案と要件の不整合を指摘する"
+        },
+        {
+          "id": "L08-goal-2",
+          "domain": "listening",
+          "canDo": "面接官の追質問の狙いを把握する"
+        },
+        {
+          "id": "L08-goal-3",
+          "domain": "writing",
+          "canDo": "制約と選択理由を設計書にまとめる"
+        },
+        {
+          "id": "L08-goal-4",
+          "domain": "speaking",
+          "canDo": "設計判断を弁護し合意点を確認する"
+        },
+        {
+          "id": "L08-goal-5",
+          "domain": "pragmatics",
+          "canDo": "反対意見と代案を配慮して示す"
+        }
+      ],
+      "units": [
+        {
+          "id": "L08-U01",
+          "title": "職務経歴・専門領域の説明",
+          "prerequisites": [
+            "L07-U12"
+          ]
+        },
+        {
+          "id": "L08-U02",
+          "title": "技術面接・経験に関する追質問",
+          "prerequisites": [
+            "L08-U01"
+          ]
+        },
+        {
+          "id": "L08-U03",
+          "title": "要件の確認・曖昧さの解消",
+          "prerequisites": [
+            "L08-U02"
+          ]
+        },
+        {
+          "id": "L08-U04",
+          "title": "アーキテクチャ・構成の説明",
+          "prerequisites": [
+            "L08-U03"
+          ]
+        },
+        {
+          "id": "L08-U05",
+          "title": "トレードオフ・設計判断",
+          "prerequisites": [
+            "L08-U04"
+          ]
+        },
+        {
+          "id": "L08-U06",
+          "title": "レビュー・提案・反対意見",
+          "prerequisites": [
+            "L08-U05"
+          ]
+        },
+        {
+          "id": "L08-U07",
+          "title": "障害報告・インシデント説明",
+          "prerequisites": [
+            "L08-U06"
+          ]
+        },
+        {
+          "id": "L08-U08",
+          "title": "会議・質疑・確認・合意形成",
+          "prerequisites": [
+            "L08-U07"
+          ]
+        },
+        {
+          "id": "L08-U09",
+          "title": "仕様書・設計文書・論理構成",
+          "prerequisites": [
+            "L08-U08"
+          ]
+        },
+        {
+          "id": "L08-U10",
+          "title": "複数資料の要約・根拠の提示",
+          "prerequisites": [
+            "L08-U09"
+          ]
+        },
+        {
+          "id": "L08-U11",
+          "title": "模擬業務・技術プレゼン",
+          "prerequisites": [
+            "L08-U10"
+          ]
+        },
+        {
+          "id": "L08-U12",
+          "title": "B2総合・面接/文書/会議",
+          "prerequisites": [
+            "L08-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L08",
+      "milestones": [
+        {
+          "id": "L08-cefr_target",
+          "type": "cefr_target",
+          "label": "B2後半",
+          "levelRef": "L08",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L08-goal-1",
+            "L08-goal-2",
+            "L08-goal-3",
+            "L08-goal-4",
+            "L08-goal-5"
+          ],
+          "assessmentRef": "final-L08",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L08-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "準1級",
+          "levelRef": "L08",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L08-goal-1",
+            "L08-goal-2",
+            "L08-goal-3",
+            "L08-goal-4",
+            "L08-goal-5"
+          ],
+          "assessmentRef": "final-L08",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L08-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "義務教育範囲以降",
+          "levelRef": "L08",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L08-goal-1",
+            "L08-goal-2",
+            "L08-goal-3",
+            "L08-goal-4",
+            "L08-goal-5"
+          ],
+          "assessmentRef": "final-L08",
+          "interpretation": "internal"
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "objectives": [
+        {
+          "id": "L09-goal-1",
+          "domain": "reading",
+          "canDo": "論文と規格の暗黙の前提を比較する"
+        },
+        {
+          "id": "L09-goal-2",
+          "domain": "listening",
+          "canDo": "速い交渉で留保と含意を把握する"
+        },
+        {
+          "id": "L09-goal-3",
+          "domain": "writing",
+          "canDo": "複数の証拠から限定付きの提言を書く"
+        },
+        {
+          "id": "L09-goal-4",
+          "domain": "speaking",
+          "canDo": "利害を調整し突発的な反論に対応する"
+        },
+        {
+          "id": "L09-goal-5",
+          "domain": "pragmatics",
+          "canDo": "距離と場に応じた表現を選び直す"
+        }
+      ],
+      "units": [
+        {
+          "id": "L09-U01",
+          "title": "レジスター・語用・丁寧さの精密化",
+          "prerequisites": [
+            "L08-U12"
+          ]
+        },
+        {
+          "id": "L09-U02",
+          "title": "暗示・含意・前提・話者の立場",
+          "prerequisites": [
+            "L09-U01"
+          ]
+        },
+        {
+          "id": "L09-U03",
+          "title": "長い談話の構造・複数の論点",
+          "prerequisites": [
+            "L09-U02"
+          ]
+        },
+        {
+          "id": "L09-U04",
+          "title": "高度な学術・技術語彙とコロケーション",
+          "prerequisites": [
+            "L09-U03"
+          ]
+        },
+        {
+          "id": "L09-U05",
+          "title": "論文・技術規格の批判的読解",
+          "prerequisites": [
+            "L09-U04"
+          ]
+        },
+        {
+          "id": "L09-U06",
+          "title": "論証・反論・根拠の限定",
+          "prerequisites": [
+            "L09-U05"
+          ]
+        },
+        {
+          "id": "L09-U07",
+          "title": "簡潔かつ正確な技術文書と編集",
+          "prerequisites": [
+            "L09-U06"
+          ]
+        },
+        {
+          "id": "L09-U08",
+          "title": "交渉・利害調整・複雑な会議",
+          "prerequisites": [
+            "L09-U07"
+          ]
+        },
+        {
+          "id": "L09-U09",
+          "title": "多様な英語変種・自然な速度の聴解",
+          "prerequisites": [
+            "L09-U08"
+          ]
+        },
+        {
+          "id": "L09-U10",
+          "title": "自発的な説明・プレゼン・追質問",
+          "prerequisites": [
+            "L09-U09"
+          ]
+        },
+        {
+          "id": "L09-U11",
+          "title": "複数資料を統合した専門課題",
+          "prerequisites": [
+            "L09-U10"
+          ]
+        },
+        {
+          "id": "L09-U12",
+          "title": "C1志向の総合課題・継続学習設計",
+          "prerequisites": [
+            "L09-U11"
+          ]
+        }
+      ],
+      "assessmentId": "final-L09",
+      "milestones": [
+        {
+          "id": "L09-cefr_target",
+          "type": "cefr_target",
+          "label": "C1志向",
+          "levelRef": "L09",
+          "sourceRefs": [
+            "cefr"
+          ],
+          "objectiveRefs": [
+            "L09-goal-1",
+            "L09-goal-2",
+            "L09-goal-3",
+            "L09-goal-4",
+            "L09-goal-5"
+          ],
+          "assessmentRef": "final-L09",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L09-eiken_readiness_hint",
+          "type": "eiken_readiness_hint",
+          "label": "1級",
+          "levelRef": "L09",
+          "sourceRefs": [
+            "eiken",
+            "grades",
+            "criteria"
+          ],
+          "objectiveRefs": [
+            "L09-goal-1",
+            "L09-goal-2",
+            "L09-goal-3",
+            "L09-goal-4",
+            "L09-goal-5"
+          ],
+          "assessmentRef": "final-L09",
+          "interpretation": "internal"
+        },
+        {
+          "id": "L09-school_ability_hint",
+          "type": "school_ability_hint",
+          "label": "義務教育範囲以降",
+          "levelRef": "L09",
+          "sourceRefs": [
+            "primary",
+            "junior"
+          ],
+          "objectiveRefs": [
+            "L09-goal-1",
+            "L09-goal-2",
+            "L09-goal-3",
+            "L09-goal-4",
+            "L09-goal-5"
+          ],
+          "assessmentRef": "final-L09",
+          "interpretation": "internal"
+        }
+      ]
+    }
+  ]
+}

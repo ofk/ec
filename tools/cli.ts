@@ -6,6 +6,9 @@ import {
   writeFileSync,
   lstatSync,
 } from "node:fs";
+import { outline, lexicon, school } from "../schemas/catalog.ts";
+import { coverage, checkOutline, vocabulary } from "./coverage.ts";
+import { permitted } from "./validate.ts";
 import { buildSettings } from "./build-settings.ts";
 import { z } from "zod";
 import { lesson, plan, rights, source, type Source } from "../schemas/model.ts";
@@ -65,6 +68,61 @@ const asset = (id: string) => {
   return existsSync(path) && lstatSync(path).isFile() ? readFileSync(path) : undefined;
 };
 issues.push(...validate(plans, lessons, licenses, sources, profile, !preview, asset));
+const [course] = load("data/curriculum/outline.json", outline);
+const [baseline] = load("reference-data/school.json", school);
+const [ngsl] = load("reference-data/lexicon.json", lexicon);
+for (const row of [course, baseline, ngsl])
+  if (row && !permitted(licenses, profile, row.rightsRef))
+    issues.push(issue("RGT-01", row.id, "rightsRef", "基準の権利を確認"));
+if (course) issues.push(...checkOutline(course, sources, plans));
+let lexemes;
+if (ngsl)
+  try {
+    const path = "reference-data/raw/NGSL_1.2_stats.csv";
+    const raw = readFileSync(path);
+    inputs[path] = sha(raw);
+    if (
+      !sources.some(
+        (s) => s.id === ngsl.sourceRef && s.hash === ngsl.sha256 && s.license === "CC-BY-SA-4.0",
+      )
+    )
+      throw Error("NGSL 出典");
+    lexemes = vocabulary(raw, ngsl, lessons);
+    if (!preview && (lexemes.missing.length || lexemes.late.length))
+      issues.push(issue("VOC-01", ngsl.id, "missing", "未指導または導入遅延"));
+  } catch (e) {
+    issues.push(issue("CUR-02", "ngsl", "manifest", String(e)));
+  }
+if (
+  baseline &&
+  (inputs["reference-data/school.json"] !==
+    "e1f520cbb3a1f7de69065d0ee68e6e260f65201eb9b88548c033d49194cc3ae4" ||
+    baseline.items.some((i) => i.unitRef > "L04-U12") ||
+    baseline.sourceRefs.some((s) => !sources.some((r) => r.id === s)))
+)
+  issues.push(issue("CUR-03", "school", "manifest", "学校基準の変更・不足"));
+const detail = baseline ? coverage(plans, lessons, baseline) : undefined;
+if (detail) {
+  for (const p of plans)
+    for (const m of p.schoolMappings) {
+      const row = [...detail.school.primary, ...detail.school.junior].find(
+        (i) => i.id === m.itemRef && i.unitRef === p.id,
+      );
+      if (
+        !row?.assessed ||
+        p.schoolMappings.filter((a) => a.itemRef === m.itemRef).length !== 1 ||
+        (lessons.some((l) => l.id === p.id) && (!row.taught || !row.practiced))
+      )
+        issues.push(issue("CUR-03", p.id, m.itemRef, "対応先・根拠が不正"));
+    }
+}
+if (!preview && detail) {
+  for (const item of [...detail.school.primary, ...detail.school.junior])
+    if (!item.assessed || !item.taught || !item.practiced)
+      issues.push(issue("CUR-03", item.id, "mapping", "指導・練習・評価の根拠不足"));
+  for (const ref of detail.missingFinals)
+    issues.push(issue("ASM-01", ref, "assessment", "レベル試験未定義"));
+}
 if (action === "compile" && !lessons.length)
   issues.push(issue("CUR-01", "curriculum", "lesson", "教材なし"));
 const counts = {
@@ -94,7 +152,15 @@ function output(path: string, value: unknown) {
   writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
 }
 output(reportDir + "validation.json", { ...manifest, issues });
-output(reportDir + "coverage.json", { profile, edition, counts, expectedUnits, missing });
+output(reportDir + "coverage.json", {
+  profile,
+  edition,
+  counts,
+  expectedUnits,
+  missing,
+  lexemes,
+  ...detail,
+});
 console.log(
   profile,
   edition,
@@ -113,10 +179,15 @@ if (errors.length) {
 } else if (action === "compile") {
   const used = plans.filter((p) => lessons.some((l) => l.id === p.id));
   output("generated/course.json", {
+    outline: course,
     plans: used,
     lessons,
     sources: sources
-      .filter((s) => lessons.some((l) => l.sourceRefs.includes(s.id)))
+      .filter(
+        (s) =>
+          lessons.some((l) => l.sourceRefs.includes(s.id)) ||
+          course.levels.some((level) => level.milestones.some((m) => m.sourceRefs.includes(s.id))),
+      )
       .map(citationOf),
     profile,
     edition,

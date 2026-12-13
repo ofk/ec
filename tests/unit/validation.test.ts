@@ -58,6 +58,7 @@ const p: Plan = {
   rightsRef: "A",
   prerequisites: [],
   objectives,
+  schoolMappings: [],
   senseRefs: ["s"],
   constructionRefs: ["g"],
   phonologyRefs: ["p"],

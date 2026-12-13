@@ -59,6 +59,7 @@ export const source = z.strictObject({
   license: text,
   licenseEvidenceUrl: url,
   hash: digest,
+  hashScope: z.enum(["file", "web-section"]),
   reviewStatus: z.enum(["pending", "checked"]),
 });
 export const skill = z.enum(["reading", "listening", "writing", "speaking"]);
@@ -91,6 +92,15 @@ export const plan = z.strictObject({
   title: text,
   prerequisites: distinct(unitId, 0),
   objectives: z.array(objective).min(4),
+  schoolMappings: z.array(
+    z.strictObject({
+      itemRef: id,
+      objectiveRef: id,
+      teachingRef: id,
+      practiceRef: id,
+      rationale: text,
+    }),
+  ),
   senseRefs: refs,
   constructionRefs: refs,
   phonologyRefs: refs,
