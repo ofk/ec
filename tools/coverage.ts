@@ -171,7 +171,12 @@ export function schoolWords(lessons: Pick<Lesson, "id" | "words">[]) {
     total: all.size,
   };
 }
-export function coverage(plans: Plan[], lessons: Lesson[], baseline: School) {
+export function coverage(
+  plans: Plan[],
+  lessons: Lesson[],
+  baseline: School,
+  validatedFinals: string[] = [],
+) {
   function summarize(kind: "senseRefs" | "constructionRefs" | "phonologyRefs" | "skills") {
     const listed = plans.flatMap((p) =>
       kind === "skills" ? p.objectives.map((o) => o.id) : p[kind],
@@ -256,6 +261,7 @@ export function coverage(plans: Plan[], lessons: Lesson[], baseline: School) {
     missingPlans: expectedUnits.filter((id) => !plans.some((p) => p.id === id)),
     missingFinals: expectedUnits
       .filter((id) => id.endsWith("U12"))
-      .map((id) => "final-" + id.slice(0, 3)),
+      .map((id) => "final-" + id.slice(0, 3))
+      .filter((id) => !validatedFinals.includes(id)),
   };
 }

@@ -1,0 +1,46 @@
+{
+  "id": "daily-L00-U10",
+  "schemaVersion": 1,
+  "entityId": "L00-U10",
+  "contentHash": "560199f33c4d08535ff76df39a9744d1582b2b75447936f62a1d2aa60ca82021",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "身近な物について相手と短い指示を確かめる活動を照合。発音の語頭と語末を自分で対比する練習もある。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。send 323、get 43、you 10。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "sendEntry",
+      "locator": "mail / email の語義",
+      "check": "Cambridge の send のメール等に関する定義で、送り出して別の場所に向かわせる語義を確認した。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "RECEIVE の語義",
+      "check": "Cambridge の get で物を受け取る語義が明示される。実際のファイルの到着保証とは別問題。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "旧アンカーに練習と同一の受け渡しや同じ表現を再利用できる箇所があった。",
+      "resolution": "変更後は読解で受け手を先にして本の移動を逆転し、書く課題と話す課題も対象が変わったことを再照合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "send と get の語形と、ファイルを目的語にした現在形の手順を照合した。受け手も主語位置に置ける。",
+  "translation": "We と You のどちらが受け手かは動詞から読む。受領から報告する語順でも移動の向きが逆転していない。",
+  "scope": "二者の間で受け渡しが成立している手順に限定し、相手が送る、こちらが受け取るという関係を視覚化できる。",
+  "audio": "s3 は You の後に send の /s/ が来る。s4 で受領側の get の閉鎖に着目する練習ができる。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 7件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "読解では You から We に本が動き、逆方向の転移課題とは区別できる。書く試験は袋二つ、発話は新しい本と、点検する物や数も変わる。"
+}

@@ -1,0 +1,10 @@
+import { readFileSync } from "node:fs";
+import { readJson } from "./json.ts";
+import { finalExam, marks } from "../schemas/final.ts";
+import { scoreFinal } from "./finals.ts";
+const path = process.argv[2];
+if (!path) throw Error("採点票ファイルを指定してください");
+const load = (f: string) => readJson(readFileSync(f, "utf8"));
+const result = marks.parse(load(path));
+const exam = finalExam.parse(load("data/curriculum/finals/" + result.id + ".json"));
+console.log(JSON.stringify(scoreFinal(exam, result), null, 2));

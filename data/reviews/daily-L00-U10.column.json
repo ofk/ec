@@ -1,0 +1,34 @@
+{
+  "id": "daily-L00-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U10.column",
+  "contentHash": "bc67457fad78f3e85362a670b861af4183b583d609bb8da6a7d6077247ca11a8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "sendEntry",
+      "locator": "mail / email の語義",
+      "check": "Cambridge の send のメール等に関する定義で、送り出して別の場所に向かわせる語義を確認した。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "RECEIVE の語義",
+      "check": "Cambridge の get で物を受け取る語義が明示される。実際のファイルの到着保証とは別問題。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "伝送中に途切れた場合と別人から届いた場合を対称に使い、送付と受領の報告が互いを保証しない理由に答える。語義を根拠にしつつ、通信の事例と時制の問題を資料の主張から分離した。"
+}

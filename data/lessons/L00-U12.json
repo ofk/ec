@@ -244,6 +244,69 @@
         "variant": "米語",
         "sha256": "4f77cc965405e9eb722e22990bf3ce8ba6c1a0282594cdf59344a460c83e6df2"
       }
+    },
+    {
+      "id": "L00-U12.s5",
+      "en": "Hi, Jo. I'm Ken. Open the bag. Check the list. Bye!",
+      "ja": "やあ、ジョー。ケンです。袋を開いて一覧を確かめてください。それでは。",
+      "analysis": "話し掛ける相手は Jo、話し手は Ken。二つの操作を頼み、別れの挨拶で終えます。",
+      "constructionRefs": [
+        "L00-U12.sequence"
+      ],
+      "tokens": [
+        {
+          "surface": "Hi",
+          "gloss": "やあ"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "私は〜です"
+        },
+        {
+          "surface": "Ken",
+          "gloss": "人名"
+        },
+        {
+          "surface": "Open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bag",
+          "gloss": "袋"
+        },
+        {
+          "surface": "Check",
+          "senseRef": "check.verify"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "list",
+          "senseRef": "list.record"
+        },
+        {
+          "surface": "Bye",
+          "gloss": "さようなら"
+        }
+      ],
+      "audio": {
+        "id": "L00-U12-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "33f2409fd7ebec132cdc36852e4d5992b11f79bddb87e55ef20ac8ea557beb59"
+      }
     }
   ],
   "activities": [
@@ -281,6 +344,26 @@
         "L00-U12.sequence",
         "L00-U12.sound.chunk"
       ]
+    },
+    {
+      "id": "L00-U12.greeting",
+      "stage": "worked",
+      "prompt": "初対面の相手に引き継ぎます。音声を聞き、最初の名前と次の名前は誰か、最後の一語をどんなときに使うかを考えます。",
+      "answer": "Hi, Jo. はジョーへの呼び掛けです。I'm Ken. で話し手がケンと名乗ります。袋を開き、一覧を確認するよう頼み、Bye! で別れを告げます。",
+      "reason": "Hi や Hello は出会ったとき、Bye /baɪ/ は別れるときの表現です。I'm /aɪm/ は I am（私は〜です）の短縮形で、自分の名前を続けられます。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening",
+        "L00-U12.goal.writing",
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ],
+      "sentenceRef": "L00-U12.s5"
     },
     {
       "id": "L00-U12.worked",
@@ -421,6 +504,25 @@
       "prompt": "翌朝、一覧の確認をまず自分たちの分担として述べ、次に相手への依頼に変えます。強める対象はどれですか。",
       "answer": "We check the list. → Check the list. ／ LIST",
       "reason": "担当者を述べる文から依頼に変えても、対象は一覧のままです。",
+      "objectiveRefs": [
+        "L00-U12.goal.reading",
+        "L00-U12.goal.listening",
+        "L00-U12.goal.writing",
+        "L00-U12.goal.speaking"
+      ],
+      "targets": [
+        "check.verify",
+        "list.record",
+        "L00-U12.sequence",
+        "L00-U12.sound.chunk"
+      ]
+    },
+    {
+      "id": "L00-U12.handover",
+      "stage": "transfer",
+      "prompt": "新しい担当者の Mia に話し掛けます。あなたは Sam です。名乗った後、新しい一覧を開いてから確認するよう頼み、別れを告げます。次は二人の役を交代します。",
+      "answer": "Hello, Mia. I'm Sam. Open the new list. Check it. Bye! ／ 役を替えたら Hi, Sam. I'm Mia. で開始。",
+      "reason": "呼ぶ人と名乗る人を区別します。新しい一覧を一度指定した後は it で受けます。終わりには Bye を使います。",
       "objectiveRefs": [
         "L00-U12.goal.reading",
         "L00-U12.goal.listening",

@@ -55,9 +55,22 @@ test("隔離テスト用の禁止素材を全成果物から排除し、依存�
         expect(file.name).not.toContain("private.");
       }
     }
+    const secrets = readdirSync(path("data/curriculum/finals")).flatMap((name) => {
+      const exam = JSON.parse(readFileSync(path("data/curriculum/finals/" + name), "utf8"));
+      const both = path("generated/finals-preview/" + exam.id);
+      expect(readFileSync(both + "/examiner.txt", "utf8")).toContain(exam.listening.passage);
+      expect(
+        readFileSync(both + "/listen.wav").equals(
+          readFileSync(path("assets/" + exam.listening.audio.id + ".wav")),
+        ),
+      ).toBe(true);
+      return [exam.listening.passage, exam.speaking.model, exam.writing.model];
+    });
+    const site = readFileSync(path("generated/course.json"), "utf8");
+    for (const secret of secrets) expect(site).not.toContain(JSON.stringify(secret));
+    expect(readdirSync(path("dist/preview/audio")).some((n) => n.startsWith("final-"))).toBe(false);
     const index = path("dist/preview/index.html");
     expect(existsSync(index)).toBe(true);
-    const site = readFileSync(path("generated/course.json"), "utf8");
     const bibliography = readFileSync(path("dist/preview/sources/index.html"), "utf8");
     const { sources } = JSON.parse(site);
     expect(sources.length).toBeGreaterThan(0);

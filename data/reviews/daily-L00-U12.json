@@ -1,0 +1,46 @@
+{
+  "id": "daily-L00-U12",
+  "schemaVersion": 1,
+  "entityId": "L00-U12",
+  "contentHash": "e2395069077942e6e4edf6d49a0dada5a56fada5212eb6190089664390f54db1",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "付録の挨拶と簡単な指示、応答のやり取りに照らし、新しい説明と役割交代の練習が章から段階の目標への不足を補うことを確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。check 580、list 523。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "British Council の当該節で、一般の主語のある節に対して命令文を例外とし、命令、招待、依頼の用途を並べていることを再確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "段階試験で名乗りと別れを使い分ける一方、その準備が章内になかった。",
+      "resolution": "s5 と追加の説明、役割を交換して名乗り別れる転移課題を照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "試験の筆記で転移課題の一覧を開き確認する文を転用できた。",
+      "resolution": "指示対象を本に変更し、既習の it での受け方を確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Check から始まる依頼と We check での担当の報告を対比。追加例では Hi の後が相手、I'm の後が話者で、最後に別れを告げる。",
+  "translation": "一覧とファイルを区別し、対象を保つときだけ it を使う。追加の s5 もジョーへの呼び掛けとケン自身の名乗りが正しい。",
+  "scope": "check と list を含む二作業に加え、greeting の解説付き例題と別の名前を使う役割交代で出会いと別れを選ぶ練習がある。",
+  "audio": "新規の s5 で /aɪm/ と /baɪ/ に対応する形を確認。既存 s3 と s4 は対象と順序の聴解と復唱を受け持つ。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 7件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "章内では確認と送信を、段階試験では相手の返事を待った上で本の数量を示して頼み、別れを告げる力を扱う。追加活動と段階試験の人名・点検対象は異なる。"
+}

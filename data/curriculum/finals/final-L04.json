@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L04",
+  "levelRef": "L04",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L04-goal-1",
+    "L04-goal-2",
+    "L04-goal-3",
+    "L04-goal-4",
+    "L04-goal-5"
+  ],
+  "minutes": 45,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "共同で使う場所の案内を読み、利用者を手助けする",
+  "guide": "共同施設での別々の場面を扱います。読み取りと聞き取りの答えは日本語で書いてください。本文にある事実と、自分が考えた方法や感想を分けてください。語注は garden（庭）、share（共同で使う）、tap（水道の蛇口）、path（小道）、bucket（バケツ）、gate（門）、tree（木）、office（事務所）、turn off（水などを止める）、toy（おもちゃ）、label（表示用の札）、back room（奥の部屋）、both（両方）、book club（読書会）、cover（表紙）、screen（画面）、join（参加する）、locker（荷物用のロッカー）、leave（預ける、置いていく）、bag（かばん）、front desk（受付）、keep（手元に持っておく）、free（空いている）、in use（使用中）です。damaged（傷んでいる）、still（今も）、leader（責任者）、online（オンラインの）、share a screen（画面を共有する）、didn't（did not の短縮形、過去の否定）。",
+  "reading": {
+    "units": [
+      "L04-U01",
+      "L04-U02",
+      "L04-U03",
+      "L04-U08",
+      "L04-U12"
+    ],
+    "passage": "A note for everyone who uses our garden\nWe share two taps. The tap near the gate was turned off yesterday because the path was damaged. You must not use that tap. You can still use the tap near the trees. If you need a bucket, please ask at the office. We want to open the path on Friday, but we must check it first. We will call everyone when the path is ready.",
+    "items": [
+      [
+        "誰に向けた、何の利用に関する案内ですか。一文でまとめます。",
+        "共同の庭の利用者へ、今使える水道と利用制限を案内している。表題と冒頭の二つの蛇口の説明から分かる。"
+      ],
+      [
+        "昨日どこが使えなくなりましたか。文中の理由と一緒に答えます。",
+        "門の近くの蛇口。小道が傷んでいたため。was turned off と because の節を結ぶ。蛇口そのものが壊れたとは述べていない。"
+      ],
+      [
+        "今どこで水をくめますか。道具が必要ならどうしますか。",
+        "木の近くの蛇口を使い、バケツが必要なら事務所で尋ねる。still と If 以下に根拠がある。"
+      ],
+      [
+        "金曜に関する希望と、その前に必要なことを区別します。",
+        "金曜には小道を開けたいが、まず小道の確認が必要。want と must の違いから、開放日はまだ確定していない。"
+      ],
+      [
+        "利用者への連絡方法とタイミングはどうなっていますか。",
+        "小道が使える状態になったら全員に電話する。will call everyone に when で時が加えられている。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L04-U03",
+      "L04-U05",
+      "L04-U07",
+      "L04-U11"
+    ],
+    "passage": "Yesterday I helped at a toy shop. First, I put the toys in two boxes. Then I asked the woman who works there where to put the boxes. She told me to wait because one label was wrong. She gave me a new label. I put it on the blue box. Finally, I took both boxes to the back room.",
+    "items": [
+      [
+        "話し手はどこで何を手伝いましたか。最初の作業を含めて答えます。",
+        "おもちゃ屋で、おもちゃを二つの箱に入れる作業をした。冒頭の場所と最初の行動が根拠。"
+      ],
+      [
+        "その後、誰に何を尋ねましたか。",
+        "その店で働く女性に、箱をどこに置けばよいか尋ねた。相手を説明する節と、場所についての質問を切り分ける。"
+      ],
+      [
+        "相手はすぐに何をするよう言いましたか。理由も答えます。",
+        "待つよう言った。札の一つが間違っていたため。女性からの指示とそれに続く理由が根拠。"
+      ],
+      [
+        "相手が渡した物を、話し手はどうしましたか。",
+        "受け取った新しい札を青い箱に付けた。渡した人と付けた人を区別し、直前の物を代名詞で追う。"
+      ],
+      [
+        "作業の最後に運んだ物と行き先を答えます。",
+        "二つの箱を両方とも奥の部屋へ運んだ。最後の動作に付いた数量と場所から分かる。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L04-audio-1",
+      "rightsRef": "formant",
+      "sha256": "bd7669b5dde8e7575b53f9fd670396f0f8e8f584f8106396c6705b333a30be5f",
+      "voice": "meSpeak 2.0.2 en-us",
+      "variant": "米語",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L04-U04",
+      "L04-U05",
+      "L04-U06",
+      "L04-U11"
+    ],
+    "task": "昨日初めて参加したオンライン読書会の体験を、参加を迷っている友人へ英語で送ります。最初は自分の本の表紙を画面に出す方法が分からず、係の人に尋ね、教わってから皆に表紙を見せました。この経緯と、会について自分で考えた感想、その理由を一続きの短い文章で書いてください。",
+    "model": "Yesterday I joined an online book club for the first time. At first, I didn't know how to show my book cover on the screen. I asked the club leader what I should do. She taught me how to share my screen. Then I showed everyone the cover. I enjoyed sharing my book because two people wanted to read it.",
+    "checks": [
+      "昨日の初参加であることと、オンラインでの読書会という場面を伝えた。",
+      "画面で自分の本の表紙を見せる方法が初めは分からなかったと具体的に書いた。",
+      "助けを求めた人、教えた人、その後に表紙を見せた人を区別できる。",
+      "会について感想を述べ、体験に即してその理由を添えた。肯定的な感想でも否定的な感想でもよい。",
+      "過去の体験を表す動詞、出来事の順を示す語、指示する語を適切に使い、読み手が一続きの文章として追える。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L04-U01",
+      "L04-U05",
+      "L04-U08",
+      "L04-U11",
+      "L04-U12"
+    ],
+    "task": "会館の案内係です。初めて来た人に、かばんを預けたいかどうかを英語で確認し、いったん返答を待ちます。希望や質問を聞いたうえで使える方法を提案し、手順と、鍵を手元に持つ理由を説明してください。通常は空いているロッカーを選び、かばんを入れ、鍵を手元に持ちます。空きがなければ受付に頼んで預けられます。",
+    "model": "Do you want to leave your bag here? — You could use a locker. First, find a free one. Then put your bag in it. Keep the key with you because you need it to open the locker. If all the lockers are in use, please ask at the front desk. We can keep your bag there.",
+    "checks": [
+      "かばんを預けたいかを先に尋ね、相手が答える前に手順を押し付けない。",
+      "返答を受けてロッカーの利用を提案し、相手が選べる言い方で案内した。",
+      "空いたロッカーを探し、かばんを入れ、鍵を保管する順に説明した。",
+      "鍵を手元に置く理由を述べ、空きがない場合の質問には受付に頼めると答えた。",
+      "順番の目印と条件の切れ目が聞き取れ、鍵・かばん・ロッカーのどれを指すか分かる発話になっている。"
+    ],
+    "followUp": "Yes, please. How do I use a locker? And what can I do if I can't find a free one?"
+  }
+}

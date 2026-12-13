@@ -226,7 +226,16 @@ export function validate(
         error("PED-01", a.id, "stage", "順序違いまたは設問重複");
       prompts.add(a.prompt);
       index = stages.indexOf(a.stage);
-      if (anchors.has(a.prompt) || anchors.has(a.answer))
+      // Check the English text even when an anchor adds instructions in Japanese.
+      const example = a.answer.match(/^[A-Za-z, ?.!'’]+/)?.[0].trim();
+      if (
+        anchors.has(a.prompt) ||
+        anchors.has(a.answer) ||
+        (example &&
+          example.split(/\s+/).length >= 4 &&
+          /[.?!]$/.test(example) &&
+          p.exam.sections.some((section) => section.anchor.includes(example)))
+      )
         error("ASM-02", a.id, "prompt", "評価と教材の重複");
     }
     checkRefs(

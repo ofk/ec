@@ -98,3 +98,6 @@ run = "COURSE_PROFILE=personal COURSE_EDITION=course pnpm exec playwright test -
 
 [tasks."test:e2e:preview"]
 run = "COURSE_PROFILE=personal COURSE_EDITION=preview pnpm exec playwright test -c config/playwright.ts"
+
+[tasks."score:final"]
+run = "node tools/score-final.ts"

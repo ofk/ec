@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L03",
+  "levelRef": "L03",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L03-goal-1",
+    "L03-goal-2",
+    "L03-goal-3",
+    "L03-goal-4",
+    "L03-goal-5"
+  ],
+  "minutes": 40,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "市民会館の交換会を手伝う",
+  "guide": "市民会館で本や雑貨の交換会を開きます。各課題は別の場面です。読解と聴解は日本語で答えてください。人名は架空です。時刻は午前です。語注は exchange（交換会）、ticket（引換券）、free（無料の）、those（それらの）、main（主な）、entrance（入口）、go past（通り過ぎる）、turn（曲がる）、left（左）、right（右）、clock（時計）、flower shop（花屋）、cafe（喫茶店）、ten（十）、poster（ポスター）、title（表題）、friend（友人）、want（欲しい）、big（大きい）、too（程度が過ぎる）、smaller（より小さい）、dollar（ドル）、fifteen（十五）、say（言う）、could you…?（〜していただけますか）、would you like…?（〜はいかがですか）です。desk（受付）、office（事務所）、blue（青い）、red（赤い）、price（値段）。",
+  "reading": {
+    "units": [
+      "L03-U01",
+      "L03-U04",
+      "L03-U06",
+      "L03-U08",
+      "L03-U10"
+    ],
+    "passage": "Book exchange\nWe have already opened the room next to the cafe. The room with the blue door isn't open yet. You may take two books for free. Show your ticket at the desk first. Please keep both doors to the cafe open. You must not put bags by those doors.",
+    "items": [
+      [
+        "今使える部屋を位置で特定し、そう判断した根拠を挙げてください。",
+        "喫茶店の隣の部屋。next to the cafe で特定し、have already opened が開室済みの根拠。"
+      ],
+      [
+        "青いドアのある部屋はどんな状態ですか。どの表現から分かりますか。",
+        "まだ開いていない。with the blue door の部屋に対して isn't open yet と書いてある。"
+      ],
+      [
+        "参加者は何をどれだけ無料でもらえますか。",
+        "本を二冊。may take が許可、two books が品と数、for free が無料を示す。"
+      ],
+      [
+        "本を受け取る前に何をどこでしますか。",
+        "受付で引換券を見せる。Show your ticket が行為、at the desk が場所、first が順序。"
+      ],
+      [
+        "どのドアを何枚、どうしておくよう求められていますか。荷物に関する禁止事項も説明してください。",
+        "喫茶店に通じる二枚のドアを両方とも開けておき、そのそばに袋を置かない。both doors to the cafe を those doors で受け、must not が禁止を示す。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L03-U01",
+      "L03-U10",
+      "L03-U11"
+    ],
+    "passage": "Start at the main entrance. Go past the flower shop. Turn left at the clock. There are two doors on your right. You must not use the red door. Use the door next to the office. Meet us there at about ten.",
+    "items": [
+      [
+        "どこから案内が始まりますか。",
+        "正面入口。最初に出発地点が指定される。玄関、メインの入口なども可。"
+      ],
+      [
+        "曲がる前に何を通り過ぎますか。",
+        "花屋。出発地点の後、曲がる目印の前に通過する店が述べられる。"
+      ],
+      [
+        "何を目印に、どちらへ曲がりますか。",
+        "時計のところで左に曲がる。二つのドアがある方向とは区別する。"
+      ],
+      [
+        "曲がった後にドアがあるのはどちら側ですか。使うドアと使わないドアも区別してください。",
+        "右側に二枚。事務所の隣のドアを使い、赤いドアは使わない。禁止と次の指示を対応させる。"
+      ],
+      [
+        "案内の最後で指定された集合時刻を、どの程度正確な指定かも含めて答えてください。",
+        "十時ごろ。時刻は概算で、分単位の締め切りとは述べていない。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L03-audio-1",
+      "rightsRef": "formant",
+      "sha256": "9dd2d98347e997da4953421f5b4f18b90ffb82c71a6b1814c06055b74ec234d5",
+      "voice": "meSpeak 2.0.2 en-us",
+      "variant": "米語",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L03-U02",
+      "L03-U03",
+      "L03-U08",
+      "L03-U09"
+    ],
+    "task": "交換会の準備を次の担当者に引き継ぎます。昨日、あなたが本の一覧を作っていた途中でサム（Sam）が到着し、その後サムがポスターの表題を書き直しました。今は一覧は完成していますが、ポスター全体はまだ完成していません。到着時の作業、その後の出来事、現時点の進み具合が順に伝わるように、英語で短い報告を書いてください。現時点の進み具合には現在完了を使います。",
+    "model": "Yesterday I was making a list of books when Sam arrived. Then Sam rewrote the title of the poster. I've already finished the book list. We haven't finished the poster yet.",
+    "checks": [
+      "昨日サムが到着したときに自分が本の一覧を作っていたことを、進行中の作業と到着を重ねて示した。",
+      "その後の出来事として、サムがポスターの表題を書き直したと伝えた。単に読み直したという記述とは区別する。",
+      "今は一覧がすでに完成したことを、過去の作業と区別して現在完了で述べた。",
+      "表題の変更とポスター全体の完成を混同せず、後者は未完だと現在完了の否定などで明示した。",
+      "主語と時制、動詞の形、語順や句読法を整え、到着時から現在までを時間順に読み取れる報告にした。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L03-U05",
+      "L03-U07",
+      "L03-U12"
+    ],
+    "task": "会館の売店で、友人用のかばんを買おうとしています。目の前の品は大きすぎます。まず英語で誰のための買い物かと、目の前の品が大きすぎることを伝え、代わりに小さい品がないか尋ねてください。店員の返答を聞いたら、値段の部分だけが聞き取れなかった設定です。何を聞き直したいかを伝え、もう少しゆっくり言ってほしいと頼んでください。値段を推測して答える必要はありません。",
+    "model": "I want to buy a bag for my friend. This one is too big. Do you have a smaller one instead? — How much is the smaller one? Could you say the price a little more slowly, please?",
+    "checks": [
+      "自分のためではなく友人用のかばんを買うことを伝えた。",
+      "今の品が大きすぎることを伝え、代わりにもっと小さい品を求める質問をした。",
+      "相手の返事を待ち、どの品の値段を聞き直したいかを言葉または直前のやり取りから明確にした。",
+      "相手にもう少しゆっくり言うよう丁寧に求めた。比較の程度が分かる別の自然な表現も可。",
+      "品物を替えてほしい依頼と、聞き取れずに尋ね直す依頼を分け、相手が聞き分けられる強弱と速さで話した。特定の地域の発音は要求しない。"
+    ],
+    "followUp": "Yes, we have a smaller one. It's fifteen dollars. Would you like that one?"
+  }
+}

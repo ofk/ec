@@ -46,6 +46,17 @@ test("plan references may not reuse goal IDs for exercise IDs", () => {
     ),
   ).toBe(true);
 });
+test("Japanese instructions must not conceal reused English answers in an anchor", () => {
+  const row = structuredClone(l);
+  const changed = structuredClone(p);
+  row.activities[0].answer = "I send the file. ファイルを送ります。";
+  changed.exam.sections[0].anchor = "I send the file. の動作主を指す。";
+  expect(
+    validate([changed], [row], licenses, sources, "personal", false, () => undefined).some(
+      (i) => i.code === "ASM-02",
+    ),
+  ).toBe(true);
+});
 test("deliberate mutations block the pilot", () => {
   const cases: [string, (v: typeof l) => void][] = [
     ["VOC-01", (v) => v.words.pop()],

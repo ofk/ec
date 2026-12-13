@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L02",
+  "levelRef": "L02",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L02-goal-1",
+    "L02-goal-2",
+    "L02-goal-3",
+    "L02-goal-4",
+    "L02-goal-5"
+  ],
+  "minutes": 35,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "地域の催しの予定を調整する",
+  "guide": "地域の仲間と予定を調整します。技能ごとに別の用件です。読んだり聞いたりした内容への答えは日本語で書いてください。人名は架空のものです。語注は photo club（写真クラブ）、plan（予定）、park（公園）、library（図書館）、closed（閉まっている）、hall（会館）、bring（持ってくる）、bread（パン）、carry（運ぶ）、table（テーブル）、with（〜と一緒に）、busy（忙しい）、fine（都合がよい）です。時刻はすべて午前です。old（以前の）、new（新しい）、morning（朝）、let's（〜しましょう）。Friday、Saturday、Sunday、Monday は順に金、土、日、月曜、eight、nine、ten、eleven は順に8、9、10、11です。",
+  "reading": {
+    "units": [
+      "L02-U02",
+      "L02-U07",
+      "L02-U08",
+      "L02-U09",
+      "L02-U12"
+    ],
+    "passage": "Photo club — Saturday\nOld plan\nNine — Meet in the park.\nTen — Visit the library.\nNew plan\nEight — Meet at the bus station.\nTen — Visit the library.\nThe park is closed on Saturday. We will take the bus because it is faster than the train.",
+    "items": [
+      [
+        "初めの集合予定は何曜日の何時でしたか。",
+        "土曜の九時。表題の Saturday と Old plan の Nine を合わせる。"
+      ],
+      [
+        "変更後、仲間といつどこで合流しますか。",
+        "八時にバスの発着所で。New plan の Eight と bus station が対応する。バスターミナルも可。"
+      ],
+      [
+        "前の集合場所で計画を実行できない事情は何ですか。",
+        "その土曜は公園が閉まっている。以前の in the park と closed on Saturday を関連付ける。"
+      ],
+      [
+        "変更のない訪問予定を、時間と行き先を含めて答えます。",
+        "十時に図書館を訪れる。両方の予定に Ten と Visit the library が残っている。"
+      ],
+      [
+        "どの交通手段で行く予定ですか。別の手段と比べた理由も答えます。",
+        "バスで行く。電車より速いため。will take the bus と faster than the train が根拠。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L02-U02",
+      "L02-U04",
+      "L02-U05",
+      "L02-U08",
+      "L02-U09",
+      "L02-U10"
+    ],
+    "passage": "Hi, this is Anna. Can you help us on Sunday? Please bring two cups of coffee to the hall at eleven. We have tea, but we don't have coffee. Ben will bring the bread. Thank you.",
+    "items": [
+      [
+        "頼み事をしている人は誰ですか。",
+        "アンナ。冒頭で自分の名前を告げている。アンナと聞き取れる表記ならよい。"
+      ],
+      [
+        "手伝いが必要な曜日と指定時刻を答えます。",
+        "日曜の十一時。手伝いを求める文と次の依頼を合わせる。"
+      ],
+      [
+        "指定された届け先はどこですか。",
+        "会館。持ってきてほしい物に続けて場所を指定している。ホールでも可。"
+      ],
+      [
+        "あなたが用意する物は何ですか。量と、その品が必要な理由も答えます。",
+        "コーヒー二杯。相手にはお茶はあるがコーヒーがない。依頼の数量と後の否定が根拠。"
+      ],
+      [
+        "ほかの人が引き受けているのは何ですか。担当者も答えます。",
+        "ベンがパンを持ってくる。最後の予定で主語がベンに変わる。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L02-audio-1",
+      "rightsRef": "formant",
+      "sha256": "a61875288707e75a7b15b9463b8c8f55f22c28ff686fb95d4656efe072e6228f",
+      "voice": "meSpeak 2.0.2 en-us",
+      "variant": "米語",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L02-U01",
+      "L02-U02",
+      "L02-U09",
+      "L02-U10",
+      "L02-U12"
+    ],
+    "task": "初めて連絡するリナ（Lina）へ、運転手として短いメッセージを送ります。挨拶と架空の名前、仕事を伝え、昨日会館を訪ねたこと、明日は図書館へ行く予定であること、明日の朝は仕事のため電話できないことを英語で書いてください。",
+    "model": "Hi, Lina. I'm Max. I'm a driver. I visited the hall yesterday. I'm going to visit the library tomorrow. I can't call tomorrow morning because I work in the morning.",
+    "checks": [
+      "リナに挨拶し、架空の名前と運転手という仕事を自分の紹介として伝えた。",
+      "昨日の訪問先が会館だと、過去を表す動詞と時の語で伝えた。",
+      "明日の予定として図書館への訪問を表し、昨日の出来事と区別した。",
+      "電話できないのが明日の朝だと分かり、仕事を理由に結び付けた。二文で明確につないでもよい。",
+      "人称と動詞の形、語順、語の区切りや文末の符号が整い、短い連絡として読み取れる。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L02-U02",
+      "L02-U04",
+      "L02-U08",
+      "L02-U10",
+      "L02-U11"
+    ],
+    "task": "日曜日、会館でテーブルを運ぶために一人手伝いが必要です。八時と十時なら自分はどちらでも構いません。まず知人に挨拶し、日曜の二つの候補を伝えて都合を英語で尋ねます。返答を待ち、相手が来られる時間を選び、手伝ってほしい内容と集合場所を伝え、約束を確認してください。",
+    "model": "Hi! Are you free at eight or ten on Sunday? — Great, let's meet at ten on Sunday. Can you carry a table with me, please? Let's meet at the hall. Thank you.",
+    "checks": [
+      "挨拶をして、日曜日の八時と十時の二候補を分かるように尋ねた。",
+      "先に都合を確かめて相手の返答を待ち、一方的に予定を決めず手伝いを頼んだ。",
+      "相手が来られる十時を選び、日曜の約束として確認した。",
+      "会館で会うことと、テーブル運びの手伝いが必要なことを相手の質問に応じて伝えた。",
+      "時刻と場所、依頼と確認を聞き分けられる速さと区切りで話した。発音の違いだけでは減点しない。"
+    ],
+    "followUp": "I'm busy at eight, but ten is fine. What can I do? Where can we meet?"
+  }
+}

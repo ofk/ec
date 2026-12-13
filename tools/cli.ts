@@ -6,6 +6,8 @@ import {
   writeFileSync,
   lstatSync,
 } from "node:fs";
+import { finalExam, finalReview } from "../schemas/final.ts";
+import { checkFinals, outputFinals, reviewFinals } from "./finals.ts";
 import { outline, lexicon, school, sequence } from "../schemas/catalog.ts";
 import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
 import { reviewRecord } from "../schemas/review.ts";
@@ -75,7 +77,7 @@ for (const dir of ["data", "reference-data", "assets"]) {
     if (entry.isSymbolicLink()) throw Error("入力リンク禁止 " + path);
     if (
       !recognized.has(path) &&
-      !/^data\/(curriculum\/units|rights|lessons|reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
+      !/^data\/(curriculum\/(?:units|finals)|rights|lessons|reviews|final-reviews|sources)\/[A-Za-z][A-Za-z0-9._-]*\.json$/.test(
         path,
       ) &&
       !/^assets\/[A-Za-z][A-Za-z0-9._-]*\.wav$/.test(path)
@@ -87,6 +89,9 @@ const plans = files("data/curriculum/units", plan);
 const lessons = files("data/lessons", lesson);
 const licenses = files("data/rights", rights);
 const sources = files("data/sources", source);
+const finals = files("data/curriculum/finals", finalExam);
+const examReviews = files("data/final-reviews", finalReview);
+issues.push(...reviewFinals(finals, examReviews, !preview));
 const reviews = files("data/reviews", reviewRecord);
 const asset = (id: string) => {
   const path = "assets/" + id + ".wav";
@@ -96,11 +101,15 @@ const asset = (id: string) => {
   return audio;
 };
 issues.push(...validate(plans, lessons, licenses, sources, profile, !preview, asset, reviews));
+const [course] = load("data/curriculum/outline.json", outline);
+const finalIssues = course
+  ? checkFinals(finals, course, plans, lessons, licenses, profile, asset)
+  : [];
+issues.push(...finalIssues);
 for (const file of existsSync("assets") ? readdirSync("assets") : []) {
   if (!inputs["assets/" + file])
     issues.push(issue("RGT-01", file, "audio", "参照・権利記録がない音声"));
 }
-const [course] = load("data/curriculum/outline.json", outline);
 const [baseline] = load("reference-data/school.json", school);
 const [ngsl] = load("reference-data/lexicon.json", lexicon);
 const [matrix] = load("reference-data/sequence.json", sequence);
@@ -119,7 +128,7 @@ for (const [path, hash] of Object.entries(pins))
     issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
 // The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
 for (const [start, end, hash] of [
-  [0, 36, "92cc275cf45224468c02268321a035a19f1f6cd51c5efbf37c4f5ee485da44c8"],
+  [0, 36, "02b22a5333c24432053916091381a2ce390efc031d9faee3740cb8d4a00f16df"],
   [36, 60, "106ccaec54fdbd50ecf0346e6ee44418ffe3c7a5f3117539a0dfdb06aee2b9c8"],
 ] as const) {
   const ids = expectedUnits.slice(start, end);
@@ -159,7 +168,16 @@ if (
     baseline.sourceRefs.some((s) => !sources.some((r) => r.id === s)))
 )
   issues.push(issue("CUR-03", "school", "manifest", "学校基準の変更・不足"));
-const detail = baseline ? coverage(plans, lessons, baseline) : undefined;
+const detail = baseline
+  ? coverage(
+      plans,
+      lessons,
+      baseline,
+      finals
+        .filter((f) => course && !finalIssues.some((i) => i.entityId === f.id))
+        .map((f) => f.id),
+    )
+  : undefined;
 if (detail) {
   for (const p of plans)
     for (const m of p.schoolMappings) {
@@ -178,8 +196,15 @@ if (!preview && detail) {
   for (const item of [...detail.school.primary, ...detail.school.junior])
     if (!item.assessed || !item.taught || !item.practiced)
       issues.push(issue("CUR-03", item.id, "mapping", "指導・練習・評価の根拠不足"));
-  for (const ref of detail.missingFinals)
-    issues.push(issue("ASM-01", ref, "assessment", "レベル試験未定義"));
+  for (const ref of detail.missingFinals) {
+    const cause = finalIssues.find((i) => i.entityId === ref);
+    const reason = cause
+      ? "段階試験を収録できません（" + cause.code + " " + cause.message + "）"
+      : finals.some((f) => f.id === ref)
+        ? "課程の定義を確認できず段階試験を検証できません"
+        : "段階試験が未定義です";
+    issues.push(issue("ASM-01", ref, "assessment", reason));
+  }
 }
 if (action === "compile" && !lessons.length)
   issues.push(issue("CUR-01", "curriculum", "lesson", "教材なし"));
@@ -191,6 +216,9 @@ const counts = {
   columns: lessons.flatMap((l) => l.columns).length,
   audio: lessons.flatMap((l) => [...l.words, ...l.sentences]).length,
   exams: plans.length,
+  levelExams: finals.length,
+  levelExamReviews: examReviews.length,
+  levelAudio: finals.length,
   sentences: lessons.flatMap((l) => l.sentences).length,
   activities: lessons.flatMap((l) => l.activities).length,
   phonology: lessons.flatMap((l) => l.phonology).length,
@@ -227,6 +255,17 @@ const reviewIndex = lessons.flatMap((l) => {
     : [];
 });
 output(reportDir + "reviews/index.json", reviewIndex);
+output(
+  reportDir + "reviews/history.json",
+  reviews.map((r) => ({
+    id: r.id,
+    entityId: r.entityId,
+    method: r.method,
+    reviewedAt: r.reviewedAt,
+    current: reviewIndex.some((t) => t.entityId === r.entityId && t.contentHash === r.contentHash),
+    status: r.status,
+  })),
+);
 output(reportDir + "validation.json", { ...manifest, issues });
 output(reportDir + "coverage.json", {
   profile,
@@ -275,5 +314,6 @@ if (errors.length) {
     profile,
     edition,
   });
+  outputFinals(finals, build, asset);
   output("generated/manifest.json", manifest);
 }

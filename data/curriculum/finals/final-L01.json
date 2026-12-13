@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "final-L01",
+  "levelRef": "L01",
+  "version": 1,
+  "rightsRef": "author",
+  "objectiveRefs": [
+    "L01-goal-1",
+    "L01-goal-2",
+    "L01-goal-3",
+    "L01-goal-4",
+    "L01-goal-5"
+  ],
+  "minutes": 30,
+  "minimum": 80,
+  "skillMinimum": 60,
+  "title": "地域の教室で当番を引き継ぐ",
+  "guide": "地域の教室を手伝います。四つの課題はそれぞれ別の日の用件です。読解と聴解は日本語で答えてください。人名は架空です。語注は morning（朝）、opens（開ける）、checks（確認する）、he（彼は）、she（彼女は）、list（一覧表）、by（場所を示すときは〜のそば）、blue（青い）、red（赤い）、please（お願いします）、desk（机）、every day（毎日）、here（ここで）、get here（ここに来る）、now（今）、sorry（すみません）です。sure は「もちろん」です。",
+  "reading": {
+    "units": [
+      "L01-U03",
+      "L01-U04",
+      "L01-U05",
+      "L01-U07",
+      "L01-U08"
+    ],
+    "passage": "Morning team\nSara opens the room. Dan checks the chairs. He puts two chairs by the door. Sara gives Dan a list. Mia uses it. She doesn't use the cards.",
+    "items": [
+      [
+        "掲示によると、部屋を開ける当番は誰ですか。",
+        "サラ。opens the room の主語は Sara。"
+      ],
+      [
+        "ダンは何を点検しますか。",
+        "椅子。Dan checks の後が the chairs。"
+      ],
+      [
+        "配置を担当するのは誰ですか。何をいくつ、どこに置きますか。",
+        "ダンが椅子二脚をドアのそばに置く。He は Dan、two chairs が置く物、by the door が場所。"
+      ],
+      [
+        "一覧表を手渡す人と受け取る人を、それぞれ答えてください。",
+        "渡すのはサラ、受け取るのはダン。Sara gives Dan a list. の主語と gives の直後の人を区別する。"
+      ],
+      [
+        "ミアが使う物と使わない物をそれぞれ答えてください。",
+        "使うのは一覧表、使わないのはカード。it は a list を、She は Mia を受け、カードの方に否定がある。"
+      ]
+    ]
+  },
+  "listening": {
+    "units": [
+      "L01-U04",
+      "L01-U05",
+      "L01-U10",
+      "L01-U11"
+    ],
+    "passage": "There are two bags on the shelf. Give Sam the blue bag. Don't open the red bag. Put it on the chair. Show me the list, please.",
+    "items": [
+      [
+        "最初に説明された荷物は、いくつ、どこにありますか。",
+        "袋が二つ、棚の上にある。最初の存在を表す文で数と場所が示される。"
+      ],
+      [
+        "誰に、どの荷物を渡しますか。",
+        "サムに青い袋を渡す。最初の受け渡しの指示に人名と色が続く。"
+      ],
+      [
+        "してはいけないことは何ですか。対象も答えてください。",
+        "赤い袋を開けること。否定の指示は赤い方に付く。"
+      ],
+      [
+        "置き場所の指示はどの荷物についてですか。どこに置きますか。",
+        "赤い袋を椅子の上に置く。置く物を指す語が直前の赤い袋を受ける。"
+      ],
+      [
+        "最後に頼まれたことは何ですか。相手も含めて答えてください。",
+        "話し手に一覧表を見せる。最後の依頼は渡す動作ではなく見せる動作で、相手は話し手。"
+      ]
+    ],
+    "audio": {
+      "id": "final-L01-audio-1",
+      "rightsRef": "formant",
+      "sha256": "a928c783d20e8e8269af25c120419835c506d228749a92ecdbf3d2048e961084",
+      "voice": "meSpeak 2.0.2 en-us",
+      "variant": "米語",
+      "method": "TTS"
+    }
+  },
+  "writing": {
+    "units": [
+      "L01-U02",
+      "L01-U03",
+      "L01-U08",
+      "L01-U11"
+    ],
+    "task": "新しい担当になったあなたから、別の班に近況を知らせます。毎日ここで働いていること、部屋に机が二つあること、自分はカードを使わないこと、今は自分の班の準備ができていることを、英語の短い文で書いてください。",
+    "model": "I work here every day. There are two desks in the room. I don't use a card. We are ready now.",
+    "checks": [
+      "自分がここで毎日働いていることを主語と動詞のある文で述べた。",
+      "部屋にある机について、二つという数と場所を落とさず、複数形で示した。",
+      "自分がカードを使わないことを、使うという動作の否定で表した。",
+      "自分の班について、今すでに準備ができていると分かる表現を使った。",
+      "主語に応じた動詞の形と語順、文頭の大文字、文末の符号を使い分け、各文の内容を読み分けられる。"
+    ]
+  },
+  "speaking": {
+    "units": [
+      "L01-U07",
+      "L01-U09",
+      "L01-U10",
+      "L01-U12"
+    ],
+    "task": "同じ当番の人と通い方を話します。まず相手に、普段どうやってここに来るかを英語で尋ねます。相手の返答と質問を聞いてから、自分は普段バスで来ると答え、続く頼み事に応じるか、都合が悪ければ断ってください。どちらを選んでも、返事に合う短い一言を添えます。",
+    "model": "How do you usually get here? — I usually take the bus. Yes, I'm free. Sure. What do you need?",
+    "checks": [
+      "相手の普段の通い方を、方法や利用する交通手段を尋ねる疑問文で聞いた。",
+      "返答を聞いてから、自分は普段バスで来ることを現在の習慣として伝えた。",
+      "手伝いの依頼に応じるか断るかを、相手が判断できる形で明示した。",
+      "必要な物を尋ねる、今は手が空いていないと伝えるなど、返事の内容と矛盾しない一言を添えた。Sorry, no. I'm not free now. などの断りも認める。",
+      "自分の通い方と依頼への返事を区切り、特に肯定か否定かを聞き取れるように話した。発音の地域差だけでは減点しない。"
+    ],
+    "followUp": "I usually take the train. How do you get here? Are you free now? Please help me."
+  }
+}

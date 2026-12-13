@@ -106,7 +106,7 @@ export const plan = z.strictObject({
   phonologyRefs: refs,
   exam,
 });
-const audio = z.strictObject({
+export const audio = z.strictObject({
   id,
   rightsRef: id,
   sha256: digest,
