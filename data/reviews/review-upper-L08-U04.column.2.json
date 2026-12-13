@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L08-U04.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U04.column.2",
+  "contentHash": "91aec418fb0d20cd61b6bd8db87f62108f1a28c42f4752e38ea37cab0748e4a4",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aCompoundStudy",
+      "locator": "Plag ほか、音響特徴を用いた評定値の推定、図1と表4直後",
+      "check": "高さ・長さなどからの推定、材料を表す関係で後方寄り、作り手の関係で同じ予測が成立しない記述を確認。平均の差に対する解釈も妥当。"
+    },
+    {
+      "sourceRef": "aCompound",
+      "locator": "Compounds の複合名詞の作り方と通常の強勢",
+      "check": "名詞二つからの形成と、第一要素が目立つ通常の型を確認。全件に当てる要件ではない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "時計が二経路に送る話とベル停止時のカメラの問いが試験の読解例に近かった。",
+      "resolution": "直列接続からベルを外すための必要条件に変更。which の受け先、直接接続の語注・問い・応答と、十分条件にはならない理由を再点検した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "材料と用途の比較を入口に、原論文の材料と作り手の集計および平均差の読み方に進む。仮の件数と実際の報告を区別し、強勢で任意の意味を作れるという推論を抑えている。"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L08-U06.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U06.column.1",
+  "contentHash": "76783fd998117124463b081215f4171a77c5a1377551d0518538777f99cea9e0",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucDelay",
+      "locator": "Kendrick・Torreira の Data、Point 3 と Offset 2、図5・6前後の結果",
+      "check": "電話の応答195件、語または小辞の開始までの時間、留保付き受諾36件、緩和なしの拒否18件、通常の両群の多くが同じ0〜700ミリ秒にあることを確認。発話の組み立て方と行為を区別した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "one desk に地図の助数詞が当たり、補助例の We に不要な句点があった。",
+      "resolution": "机の一台も語注に含め、We を私たちはとした。",
+      "blocking": false
+    },
+    {
+      "problem": "補助例の理由が別場面の地図の依頼を指し、再訪の these maps の複数も判断しにくかった。",
+      "resolution": "理由が案内書を書いたことに対応し、再訪はこれらの地図になった。",
+      "blocking": false
+    },
+    {
+      "problem": "予約票の二行と紙二枚の対応を説明しないと、受取人が別でも一行ずつにする理由が曖昧だった。",
+      "resolution": "各行が別々の紙に印刷される条件を冒頭で確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "遅れて出る条件付きの受諾と即座の拒否を分け、応答開始までの時間をそのまま反対の指標にしない。電話の観察を会議や合成音声へ直接転用できないという限界もある。"
+}

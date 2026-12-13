@@ -1,0 +1,60 @@
+{
+  "id": "review-upper-L08-U05",
+  "schemaVersion": 1,
+  "entityId": "L08-U05",
+  "contentHash": "608a245617e369be2509aac0d606c1414d4d0fc00b0746fd96b5ebd61dfa6eec",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bCost",
+      "locator": "MONEY SPENT、A2 の名詞",
+      "check": "必要な金額の意味、cover the cost の共起、米語の発音を確認。材料費と券の代金でまかなえる費用の双方に自然。"
+    },
+    {
+      "sourceRef": "bComparative",
+      "locator": "Comparative adjectives、変化が続く表現と二量が対応する表現",
+      "check": "比較級を and で並べる場合と the を比較級の前に繰り返す場合の違いに照合。一定の倍率が決まるとは扱っていない。"
+    },
+    {
+      "sourceRef": "bAlthough",
+      "locator": "although、接続詞の定義",
+      "check": "利点を認めても別の判断になる内容を導く。扱いやすくても予算外という例に適合。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "Sentence stress の定義と Example、In the classroom",
+      "check": "重要な情報への強勢と、話し手の意図に応じた位置の違いを確認。比較する語を目立たせる練習と整合。"
+    },
+    {
+      "sourceRef": "bMitTone",
+      "locator": "Intonation、Closed choice alternative question と Series",
+      "check": "先を予告する上昇と終わりの下降の読み方を確認。本文はこの型を比較の二項への練習に限定し、比較構文の義務的な音調とは述べていない。"
+    },
+    {
+      "sourceRef": "bComparativeBe",
+      "locator": "§2 例8と省略の種類、§4.4 表11の主動詞の行",
+      "check": "前半で主動詞 be を省く603件のうち、後半も省く275件と残す157件、独立とした前者の期待値117.59を照合。残りは別形式もある。"
+    },
+    {
+      "sourceRef": "bSwitch",
+      "locator": "The Green Book、Sensitivity analysis and switching values",
+      "check": "前提の値を変え、当初の選好と別案の優劣が変わる境目を探す問いを確認。機械の架空の価格では十八回で等しく、追加費用があれば二十三回から購入有利。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "cost 252位と comprise 2739位から slice 2746位までの追加8語を確認。実験的な調査や映画は各場面の語義設定として用いている。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "the lighter と the higher、the larger と the easier が異なる二量を対応させている。Although の節から採用を見送る主節に移る文と、座席を空ける理由を確かめる返答が自然。",
+  "translation": "机の広さと価格、試験時間と室温、定額料金と消費量の違いを維持。追加例文では comprise の全体と中身の順を保ち、ため息だけで評価を断定しない。",
+  "scope": "比較の向きと大きさを分けた上で、別の提案なら制約を満たすか確かめる。紙面と読みやすさ、価格と耐用期間など、評価に必要な量を選べる。",
+  "audio": "cost の一音節と institutional、experimental の主強勢、比較する二項と二人の対話の割当を点検。実音声は試聴していない。",
+  "assessment": "見積もりの全案に新規の枠が含まれるため、再見積もりなしでは発注を決められない。試験は保存容量、配送、通信費、小画面で各量と条件を言い直す別場面。"
+}

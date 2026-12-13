@@ -1,0 +1,51 @@
+{
+  "id": "review-upper-L08-U04",
+  "schemaVersion": 1,
+  "entityId": "L08-U04",
+  "contentHash": "e96e21df49cc1e7ca37f1f40d7852f0db701120378a38c1514b1226226dd3139",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aComponent",
+      "locator": "Cambridge Dictionary、最初の名詞の米発音・可算性・定義",
+      "check": "組み合わさって全体を成す一部分を表す。マイクや計数器を例に「部品」とした用法、米発音と合う。"
+    },
+    {
+      "sourceRef": "aRel",
+      "locator": "British Council、Two kinds of relative clause の1と2",
+      "check": "that が特定する働き、主語や目的語を関係節に重複させない注意、which が状況を受ける例を確認した。"
+    },
+    {
+      "sourceRef": "aCompound",
+      "locator": "Compounds の複合名詞の作り方と通常の強勢",
+      "check": "名詞二つからの形成と、第一要素が目立つ通常の型を確認。全件に当てる要件ではない。"
+    },
+    {
+      "sourceRef": "aCompoundStudy",
+      "locator": "Plag ほか、音響特徴を用いた評定値の推定、図1と表4直後",
+      "check": "高さ・長さなどからの推定、材料を表す関係で後方寄り、作り手の関係で同じ予測が成立しない記述を確認。平均の差に対する解釈も妥当。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "component 1487位、summarize 2729位〜refugee 2736位の計9語を登録配当と照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "時計が二経路に送る話とベル停止時のカメラの問いが試験の読解例に近かった。",
+      "resolution": "直列接続からベルを外すための必要条件に変更。which の受け先、直接接続の語注・問い・応答と、十分条件にはならない理由を再点検した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "カメラが制御する機器と制御される機器を関係節で分ける。得点の経路は対話で、温室の変更は直接参照と間接参照で扱う。",
+  "translation": "板とウェブサイトは別経路、保存済み見本と新規の見本の区別も保持。接続変更の直接と必要条件を訳と用法で再確認した。",
+  "scope": "試験装置の図と交換案を照らして、計測履歴があるだけで警告灯に原因を限定できないと判断させる。利用者への簡潔な説明にも転移する。",
+  "audio": "card reader のまとまり、scoreboard と website、改訂した二話者間の応答を台本・IPA・話者境界で確認した。実音声は扱わない。",
+  "assessment": "直列の経路を変える場合の必要条件、二経路に分かれる場合の別々の停止、試験用の依存関係と根拠の違いを確認した。"
+}

@@ -1,0 +1,1641 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bCost",
+    "bComparative",
+    "bAlthough",
+    "aSentenceStress",
+    "bMitTone",
+    "bComparativeBe",
+    "bSwitch",
+    "ngsl"
+  ],
+  "introduction": "軽い展示台を作ると持ち運びは楽になるのに、予算が足りなくなります。設計会議で増減の組を読み取り、認められる利点と、採用を止める条件の両方を伝えます。",
+  "summary": "二つの比較級を実際に変えられる量に戻せましたか。次の見積書では、どの制約を外せば選択が変わるか確かめ、反対する相手の挙げた利点を一つ残して結論を述べ直します。",
+  "words": [
+    {
+      "id": "L08-U05.focus.cost",
+      "lemma": "cost",
+      "pos": "名詞",
+      "forms": [
+        "cost",
+        "costs"
+      ],
+      "ipa": "/kɑst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U05-term-cost",
+        "rightsRef": "formant",
+        "sha256": "2b0ae991c322e711b3d959353ff96baa856d88e5dc909b8ef179651c34d62b34",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "費用",
+      "register": "製作や購入などに要する金額を表します。the cost of materials は材料費です。ひとまとめの金額と、いくつもの費目をまとめた costs のどちらを指すか確かめます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 252。語義別の順位ではありません。",
+      "pattern": "The lighter we make the stand, the higher the cost of materials. Although the lightest model is easy to carry, it is over budget.　展示台を軽くすればするほど材料費が上がります。最軽量の型は持ち運びやすいのですが、予算を超えます。",
+      "exampleRef": "L08-U05.worked"
+    },
+    {
+      "id": "L08-U05.scene.comprise",
+      "lemma": "comprise",
+      "pos": "動詞",
+      "forms": [
+        "comprise",
+        "comprises"
+      ],
+      "ipa": "/kəmˈpraɪz/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U05-term-comprise",
+        "rightsRef": "formant",
+        "sha256": "0393931859cf3f07ff23d8bf12996b49ceed029a7dd13b83bb3220d4f397354c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜から成る",
+      "register": "comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "selection": "NGSL 1.2 見出し順位 2739。語義別の順位ではありません。",
+      "pattern": "Does one serving comprise three slices of cheese or four?　一人分のチーズは三枚ですか、四枚ですか。",
+      "exampleRef": "L08-U05.usage.comprise.example"
+    },
+    {
+      "id": "L08-U05.scene.slice",
+      "lemma": "slice",
+      "pos": "名詞",
+      "forms": [
+        "slice",
+        "slices"
+      ],
+      "ipa": "/slaɪs/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U05-term-slice",
+        "rightsRef": "formant",
+        "sha256": "455208dc6c2f5e43579452050cc9b63a31d7586adf2a9d57eeb0209d2b9ab0d8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "薄切り一枚",
+      "register": "comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "selection": "NGSL 1.2 見出し順位 2746。語義別の順位ではありません。",
+      "pattern": "Does one serving comprise three slices of cheese or four?　一人分のチーズは三枚ですか、四枚ですか。",
+      "exampleRef": "L08-U05.usage.comprise.example"
+    },
+    {
+      "id": "L08-U05.scene.stir",
+      "lemma": "stir",
+      "pos": "動詞",
+      "forms": [
+        "stir",
+        "stirred"
+      ],
+      "ipa": "/stɝ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U05-term-stir",
+        "rightsRef": "formant",
+        "sha256": "ffcc18f2da7dc3eb3f4586ec2455f34e801e568b31b2d3d9c433dec4c95e6370",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "かき立てる",
+      "register": "stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "selection": "NGSL 1.2 見出し順位 2740。語義別の順位ではありません。",
+      "pattern": "Did the proposal stir excitement or just draw sighs?　提案は期待をかき立てましたか、それともため息が出ただけですか。",
+      "exampleRef": "L08-U05.usage.stir.example"
+    },
+    {
+      "id": "L08-U05.scene.excitement",
+      "lemma": "excitement",
+      "pos": "名詞",
+      "forms": [
+        "excitement"
+      ],
+      "ipa": "/ɪkˈsaɪtmənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U05-term-excitement",
+        "rightsRef": "formant",
+        "sha256": "6119955b0734a4e0870d67be7cde2a5aac8beaa39f1fabde523099e59b597303",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "興奮",
+      "register": "stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "selection": "NGSL 1.2 見出し順位 2741。語義別の順位ではありません。",
+      "pattern": "Did the proposal stir excitement or just draw sighs?　提案は期待をかき立てましたか、それともため息が出ただけですか。",
+      "exampleRef": "L08-U05.usage.stir.example"
+    },
+    {
+      "id": "L08-U05.scene.sigh",
+      "lemma": "sigh",
+      "pos": "名詞",
+      "forms": [
+        "sigh",
+        "sighs"
+      ],
+      "ipa": "/saɪ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U05-term-sigh",
+        "rightsRef": "formant",
+        "sha256": "1fd74dd7b2e2c09f922526b3898cd945fae92c282faa26cd150df810719e38df",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ため息",
+      "register": "stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "selection": "NGSL 1.2 見出し順位 2742。語義別の順位ではありません。",
+      "pattern": "Did the proposal stir excitement or just draw sighs?　提案は期待をかき立てましたか、それともため息が出ただけですか。",
+      "exampleRef": "L08-U05.usage.stir.example"
+    },
+    {
+      "id": "L08-U05.scene.pregnancy",
+      "lemma": "pregnancy",
+      "pos": "名詞",
+      "forms": [
+        "pregnancy"
+      ],
+      "ipa": "/ˈprɛɡnənsi/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U05-term-pregnancy",
+        "rightsRef": "formant",
+        "sha256": "8fdf2c5be760a357cf8bddab9aeb98f4051d2f14c014220c439a467410041fb1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "妊娠",
+      "register": "experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "selection": "NGSL 1.2 見出し順位 2743。語義別の順位ではありません。",
+      "pattern": "Has the experimental survey on pregnancy received institutional support?　妊娠に関する試験的な調査は組織の支援を得ていますか。",
+      "exampleRef": "L08-U05.usage.pregnancy.example"
+    },
+    {
+      "id": "L08-U05.scene.experimental",
+      "lemma": "experimental",
+      "pos": "形容詞",
+      "forms": [
+        "experimental"
+      ],
+      "ipa": "/ɪkˌspɛrəˈmɛntəl/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L08-U05-term-experimental",
+        "rightsRef": "formant",
+        "sha256": "0be06b348907ec12b3dca142fd1e6066b160b2b18390044b327bd2607f5e7a89",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "実験的な",
+      "register": "experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "selection": "NGSL 1.2 見出し順位 2744。語義別の順位ではありません。",
+      "pattern": "Has the experimental survey on pregnancy received institutional support?　妊娠に関する試験的な調査は組織の支援を得ていますか。",
+      "exampleRef": "L08-U05.usage.pregnancy.example"
+    },
+    {
+      "id": "L08-U05.scene.institutional",
+      "lemma": "institutional",
+      "pos": "形容詞",
+      "forms": [
+        "institutional"
+      ],
+      "ipa": "/ˌɪnstəˈtuʃənəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L08-U05-term-institutional",
+        "rightsRef": "formant",
+        "sha256": "de595853766848b92af1f8a83fb5152478e7f49fbcd08c26b9845aa8bba4788a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "組織の",
+      "register": "experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "selection": "NGSL 1.2 見出し順位 2745。語義別の順位ではありません。",
+      "pattern": "Has the experimental survey on pregnancy received institutional support?　妊娠に関する試験的な調査は組織の支援を得ていますか。",
+      "exampleRef": "L08-U05.usage.pregnancy.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U05.tradeoff",
+      "form": "The ＋ 比較級 …, the ＋ 比較級 …. Although ＋ 主語 ＋ 動詞 …, 主語 ＋ 動詞 ….",
+      "meaning": "一方が変わるのに伴ってもう一方がどう変わるかを、二つの the で結びます。although は「〜ではあるけれど」と認めておく点を導きます。譲歩とは、相手も重視しそうな点を認め、その上で別の結論が残ると示すことです。",
+      "conditions": "試した案を前半の量の順に並べ、後半の量が増えるか減るかを確認します。次に、利点を although の後に置き、予算などの制約を主節で伝えます。どの幅で変化するかは、数値がなければ決まりません。",
+      "contrast": "The bag is getting lighter and lighter. は一つの重さが次第に軽くなる話です。The lighter the bag is, the easier it is to carry. なら軽さに運びやすさを対応させています。",
+      "exampleRef": "L08-U05.worked"
+    },
+    {
+      "id": "L08-U05.usage.comprise",
+      "lexicalRefs": [
+        "L08-U05.scene.comprise",
+        "L08-U05.scene.slice"
+      ],
+      "form": "One portion comprises two slices of bread and a bowl of soup.",
+      "meaning": "一人分はパン二枚とスープ一杯から成ります。",
+      "conditions": "comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "contrast": "Does one serving comprise three slices of cheese or four?　一人分のチーズは三枚ですか、四枚ですか。",
+      "exampleRef": "L08-U05.usage.comprise.example"
+    },
+    {
+      "id": "L08-U05.usage.stir",
+      "lexicalRefs": [
+        "L08-U05.scene.stir",
+        "L08-U05.scene.excitement",
+        "L08-U05.scene.sigh"
+      ],
+      "form": "The news stirred excitement in the hall but drew a sigh from the coach.",
+      "meaning": "知らせに会場は沸きましたが、コーチはため息をつきました。",
+      "conditions": "stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "contrast": "Did the proposal stir excitement or just draw sighs?　提案は期待をかき立てましたか、それともため息が出ただけですか。",
+      "exampleRef": "L08-U05.usage.stir.example"
+    },
+    {
+      "id": "L08-U05.usage.pregnancy",
+      "lexicalRefs": [
+        "L08-U05.scene.pregnancy",
+        "L08-U05.scene.experimental",
+        "L08-U05.scene.institutional"
+      ],
+      "form": "The experimental survey on pregnancy needs institutional approval.",
+      "meaning": "妊娠に関する試験的な調査には組織の承認が必要です。",
+      "conditions": "experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "contrast": "Has the experimental survey on pregnancy received institutional support?　妊娠に関する試験的な調査は組織の支援を得ていますか。",
+      "exampleRef": "L08-U05.usage.pregnancy.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U05.sound.tradeoff",
+      "rule": "二つの the を軽く読み、前半と後半の比較級を一つずつ強め、二つの山を作ります。前半の終わりでは次のまとまりが来るよう少し上げ、後半で下げる練習をします。",
+      "contrast": "二つの山は変化を対にする練習です。聞くときは、比べる製品や金額が目立つことも考え、強い語が聞こえただけで組を切らず、the と比較級の次に何が続くかを追います。",
+      "exampleRef": "L08-U05.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U05.worked",
+      "en": "The lighter we make the stand, the higher the cost of materials. Although the lightest model is easy to carry, it is over budget.",
+      "ja": "展示台を軽くすればするほど材料費が上がります。最軽量の型は持ち運びやすいのですが、予算を超えます。",
+      "analysis": "lighter と higher を目立たせます。小さくなるのは重量、大きくなるのは材料費です。二番目の文では利点を先に認め、予算を守る限りその案を採れないことを伝えます。",
+      "audio": {
+        "id": "L08-U05-line-0",
+        "rightsRef": "formant",
+        "sha256": "4b310a3f90f034350899cf974acf7a988599ada07eecedb90e8750eb47ac8173",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.tradeoff"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "lighter",
+          "gloss": "より軽く"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "make",
+          "gloss": "〜の状態にする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "stand",
+          "gloss": "展示台"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "higher",
+          "gloss": "より高い"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "cost",
+          "senseRef": "L08-U05.focus.cost"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "materials",
+          "gloss": "複数の材料"
+        },
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "lightest",
+          "gloss": "最も軽い"
+        },
+        {
+          "surface": "model",
+          "gloss": "型"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "easy",
+          "gloss": "容易な"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く、〜に向かって"
+        },
+        {
+          "surface": "carry",
+          "gloss": "運ぶ"
+        },
+        {
+          "surface": "it",
+          "gloss": "その型、それは"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "over",
+          "gloss": "〜を超えて"
+        },
+        {
+          "surface": "budget",
+          "gloss": "予算"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.listening.1",
+      "en": "The wider the desk, the higher the cost. Although we have enough space, we can't afford the widest one.",
+      "ja": "机が広いほど費用が上がります。置き場所は十分ありますが、最も広い机を買う余裕はありません。",
+      "analysis": "although の後ろで認めた条件は場所の広さで、can't afford が実際の制約を表します。",
+      "audio": {
+        "id": "L08-U05-line-1",
+        "rightsRef": "formant",
+        "sha256": "edd1f42d7139cf8e27c5a35724a968303b4ca1393a59f79ceddf39666f0542d7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.tradeoff"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "wider",
+          "gloss": "より幅が広い"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "desk",
+          "gloss": "机"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "higher",
+          "gloss": "より高い"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている、過去分詞とともに完了を表す"
+        },
+        {
+          "surface": "enough",
+          "gloss": "十分な"
+        },
+        {
+          "surface": "space",
+          "gloss": "場所"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can't",
+          "gloss": "〜できない"
+        },
+        {
+          "surface": "afford",
+          "gloss": "金銭的な余裕がある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "widest",
+          "gloss": "最も幅が広い"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは机"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.listening.2",
+      "en": "The closer the seats are to the stage, the better the view. // Then why leave the front row empty? // Although the view is good, we need that space for the cameras.",
+      "ja": "一人目は「舞台に近い席ほど見やすくなります」。二人目は「ではなぜ最前列を空けておくのですか」。一人目は「眺めは良いのですが、その場所がカメラに必要なのです」。",
+      "analysis": "closer と better は良い席を選ぶ条件です。実際の使用目的は最後の for 以下で分かります。",
+      "audio": {
+        "id": "L08-U05-line-2",
+        "rightsRef": "formant",
+        "sha256": "f7b2313902f9724cf4f65635ea7d25c75b75721aef43cc001a9e09c38bf5737f",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "話者交替を模した合成音声。自然発話との違いがあります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.tradeoff"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "closer",
+          "gloss": "より近い"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "seats",
+          "gloss": "座席、複数"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜にある"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く、〜に向かって"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "stage",
+          "gloss": "舞台"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "better",
+          "gloss": "よりよい"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "view",
+          "gloss": "眺め、見やすさ"
+        },
+        {
+          "surface": "Then",
+          "gloss": "それでは"
+        },
+        {
+          "surface": "why",
+          "gloss": "なぜ"
+        },
+        {
+          "surface": "leave",
+          "gloss": "〜の状態にしておく"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "front",
+          "gloss": "一番前の"
+        },
+        {
+          "surface": "row",
+          "gloss": "列"
+        },
+        {
+          "surface": "empty",
+          "gloss": "空いた"
+        },
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "view",
+          "gloss": "眺め、見やすさ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "good",
+          "gloss": "よい"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "space",
+          "gloss": "場所"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "cameras",
+          "gloss": "複数のカメラ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.listening.3",
+      "en": "The longer the test ran, the warmer the room became. The cost of cooling the room stayed the same because we paid a fixed fee.",
+      "ja": "試験が長引くほど部屋は暖かくなりました。定額を払ったので、部屋を冷やす費用は変わりませんでした。",
+      "analysis": "the cost の後ろには比較級がありません。料金が同じ理由は契約で、消費量を測った話ではありません。",
+      "audio": {
+        "id": "L08-U05-line-3",
+        "rightsRef": "formant",
+        "sha256": "543f1de4ee8f6f74d10b2a4b2f1cfbf928807ea7c37f3dd8d93faaab34f6d554",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.tradeoff"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "longer",
+          "gloss": "より長く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "test",
+          "gloss": "試験"
+        },
+        {
+          "surface": "ran",
+          "gloss": "続いた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "warmer",
+          "gloss": "より暖かく"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "became",
+          "gloss": "〜になった"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "cost",
+          "gloss": "費用"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "cooling",
+          "gloss": "冷やすこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "stayed",
+          "gloss": "〜のままだった"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "because",
+          "gloss": "〜なので"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "paid",
+          "gloss": "支払った"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "fixed",
+          "gloss": "一定の"
+        },
+        {
+          "surface": "fee",
+          "gloss": "料金"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.listening.4",
+      "en": "The larger the print, the easier the guide is to read. Although the largest version passed our reading test, it needs six pages. We can afford four. We haven't tested the middle size yet.",
+      "ja": "文字が大きいほど案内書は読みやすくなります。一番大きい版は読字の試験に通りましたが、六ページ必要です。予算でまかなえるのは四ページです。中間の大きさは未試験です。",
+      "analysis": "中間の文字ならページ数も読みやすさも必ず条件を満たすとは言えません。二つを検査項目として残します。",
+      "audio": {
+        "id": "L08-U05-line-4",
+        "rightsRef": "formant",
+        "sha256": "6e473c1ffc4cbd93fbca58b887142d493bf16d7765d690577674b5b1652a2ca5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.tradeoff"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "larger",
+          "gloss": "より大きい"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷された文字"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "easier",
+          "gloss": "より容易な"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内書"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "to",
+          "gloss": "動作を導く、〜に向かって"
+        },
+        {
+          "surface": "read",
+          "gloss": "読む"
+        },
+        {
+          "surface": "Although",
+          "gloss": "〜ではあるが"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "largest",
+          "gloss": "最も大きい"
+        },
+        {
+          "surface": "version",
+          "gloss": "版"
+        },
+        {
+          "surface": "passed",
+          "gloss": "合格した"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "reading",
+          "gloss": "読むこと"
+        },
+        {
+          "surface": "test",
+          "gloss": "試験"
+        },
+        {
+          "surface": "it",
+          "gloss": "その型、それは"
+        },
+        {
+          "surface": "needs",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "six",
+          "gloss": "六つの"
+        },
+        {
+          "surface": "pages",
+          "gloss": "ページ、複数"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "afford",
+          "gloss": "金銭的な余裕がある"
+        },
+        {
+          "surface": "four",
+          "gloss": "四つ"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものや連動する変化を示す"
+        },
+        {
+          "surface": "middle",
+          "gloss": "中間の"
+        },
+        {
+          "surface": "size",
+          "gloss": "大きさ"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.usage.comprise.example",
+      "en": "One portion comprises two slices of bread and a bowl of soup.",
+      "ja": "一人分はパン二枚とスープ一杯から成ります。",
+      "analysis": "comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "audio": {
+        "id": "L08-U05-line-5",
+        "rightsRef": "formant",
+        "sha256": "c0195dadf47464d67100fcd626ed64d68544837df1da0e2b10e14a6bf3df60ba",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.usage.comprise"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "portion",
+          "gloss": "一人分"
+        },
+        {
+          "surface": "comprises",
+          "senseRef": "L08-U05.scene.comprise"
+        },
+        {
+          "surface": "two",
+          "gloss": "二、二つの。"
+        },
+        {
+          "surface": "slices",
+          "senseRef": "L08-U05.scene.slice"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "bread",
+          "gloss": "パン"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "bowl",
+          "gloss": "器一杯"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "soup",
+          "gloss": "スープ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.usage.stir.example",
+      "en": "The news stirred excitement in the hall but drew a sigh from the coach.",
+      "ja": "知らせに会場は沸きましたが、コーチはため息をつきました。",
+      "analysis": "stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "audio": {
+        "id": "L08-U05-line-6",
+        "rightsRef": "formant",
+        "sha256": "98a6d9b431f2afa9fd438d2748720a3c9ba1eeed6f2d18b970a0c03380e0a3e0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.usage.stir"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "news",
+          "gloss": "知らせ"
+        },
+        {
+          "surface": "stirred",
+          "senseRef": "L08-U05.scene.stir"
+        },
+        {
+          "surface": "excitement",
+          "senseRef": "L08-U05.scene.excitement"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "hall",
+          "gloss": "会場"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "drew",
+          "gloss": "引き出した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "sigh",
+          "senseRef": "L08-U05.scene.sigh"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "coach",
+          "gloss": "コーチ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U05.usage.pregnancy.example",
+      "en": "The experimental survey on pregnancy needs institutional approval.",
+      "ja": "妊娠に関する試験的な調査には組織の承認が必要です。",
+      "analysis": "experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "audio": {
+        "id": "L08-U05-line-7",
+        "rightsRef": "formant",
+        "sha256": "567b7ac8e57ff2874d9b98a0de2166cce89af32e95d7ceb0b378b781d942eac4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U05.usage.pregnancy"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "experimental",
+          "senseRef": "L08-U05.scene.experimental"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に関する"
+        },
+        {
+          "surface": "pregnancy",
+          "senseRef": "L08-U05.scene.pregnancy"
+        },
+        {
+          "surface": "needs",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "institutional",
+          "senseRef": "L08-U05.scene.institutional"
+        },
+        {
+          "surface": "approval",
+          "gloss": "承認"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The longer the path, the lower the cost. という報告から、距離を二倍にすれば費用は半分になると言えますか。",
+      "answer": "言えません。道が長いほど費用が下がるという方向までです。",
+      "reason": "低下の割合や、調べた範囲が倍の長さを含むかは不明です。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「トレードオフ・設計判断」の手掛かりを探します。",
+      "answer": "The ＋ 比較級 …, the ＋ 比較級 …. Although ＋ 主語 ＋ 動詞 …, 主語 ＋ 動詞 ….",
+      "reason": "製作や購入などに要する金額を表します。the cost of materials は材料費です。ひとまとめの金額と、いくつもの費目をまとめた costs のどちらを指すか確かめます。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading",
+        "L08-U05-goal-listening",
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.scene.comprise",
+        "L08-U05.scene.slice",
+        "L08-U05.scene.stir",
+        "L08-U05.scene.excitement",
+        "L08-U05.scene.sigh",
+        "L08-U05.scene.pregnancy",
+        "L08-U05.scene.experimental",
+        "L08-U05.scene.institutional",
+        "L08-U05.tradeoff",
+        "L08-U05.usage.comprise",
+        "L08-U05.usage.stir",
+        "L08-U05.usage.pregnancy",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。展示台を軽くすればするほど材料費が上がります。最軽量の型は持ち運びやすいのですが、予算を超えます。",
+      "answer": "The lighter we make the stand, the higher the cost of materials. Although the lightest model is easy to carry, it is over budget.",
+      "reason": "lighter と higher を目立たせます。小さくなるのは重量、大きくなるのは材料費です。二番目の文では利点を先に認め、予算を守る限りその案を採れないことを伝えます。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading",
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-completion",
+      "stage": "completion",
+      "prompt": "「広い方の入口は便利だが、壁を移動できない」。___ the wider entrance is convenient, we cannot move the wall. に Although と Because のどちらを入れますか。",
+      "answer": "Although",
+      "reason": "便利なことは動かせない理由には挙げられていません。利点を認めた上で制約を置きます。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading",
+        "L08-U05-goal-writing"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "前半の二つの山になる語を挙げて最初の文を復唱し、置き場所が理由か答えます。",
+      "answer": "wider と higher。The wider the desk, the higher the cost. 場所は足りています。費用の問題です。",
+      "reason": "although の後ろで認めた条件は場所の広さで、can't afford が実際の制約を表します。　音声を確認　The wider the desk, the higher the cost. Although we have enough space, we can't afford the widest one.　机が広いほど費用が上がります。置き場所は十分ありますが、最も広い机を買う余裕はありません。",
+      "objectiveRefs": [
+        "L08-U05-goal-listening",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ],
+      "sentenceRef": "L08-U05.listening.1"
+    },
+    {
+      "id": "L08-U05.usage.comprise.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。一人分はパン二枚とスープ一杯から成ります。",
+      "answer": "One portion comprises two slices of bread and a bowl of soup.",
+      "reason": "comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.usage.comprise",
+        "L08-U05.scene.comprise",
+        "L08-U05.scene.slice"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.stir.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。知らせに会場は沸きましたが、コーチはため息をつきました。",
+      "answer": "The news stirred excitement in the hall but drew a sigh from the coach.",
+      "reason": "stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.usage.stir",
+        "L08-U05.scene.stir",
+        "L08-U05.scene.excitement",
+        "L08-U05.scene.sigh"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.pregnancy.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。妊娠に関する試験的な調査には組織の承認が必要です。",
+      "answer": "The experimental survey on pregnancy needs institutional approval.",
+      "reason": "experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.usage.pregnancy",
+        "L08-U05.scene.pregnancy",
+        "L08-U05.scene.experimental",
+        "L08-U05.scene.institutional"
+      ]
+    },
+    {
+      "id": "L08-U05-processing",
+      "stage": "processing",
+      "prompt": "The design team tested three roof panels of equal size. The thicker the panel, the less noise reached the room below. The thin panel failed the sound test. Both the medium and thick panels met the studio's sound requirements.\n\nAlthough the thick panel gave the best result, it was too heavy for the existing frame. The medium panel would fit the frame, but the quote includes the cost of a new frame for every option. The thin panel alone fits our budget as quoted. 音の条件は変更できません。どの案にどんな見積もりを求めますか。厚さと音の関係、残る二案の扱い、今すぐ発注できるかを示します。",
+      "answer": "厚いほど階下に届く騒音が減ります。中間の板に枠を再利用する見積もりを求めます。薄い板は予算内でも音の条件を満たさず、厚い板は今の枠では重すぎ、新しい枠を含めると予算外です。中間案も再見積もりまでは発注を決められません。",
+      "reason": "音の基準と今の枠に合うかを別々に見ます。as quoted は提示された金額での判定で、枠の費用を引いた後の判定ではありません。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-audio-task-1",
+      "stage": "listening",
+      "prompt": "二人目が疑問に思った判断と、一人目が認めた利点、優先した条件を答えます。",
+      "answer": "舞台に近く見やすい最前列を空けたことです。見やすさを認めつつ撮影用の場所を優先しました。",
+      "reason": "closer と better は良い席を選ぶ条件です。実際の使用目的は最後の for 以下で分かります。　音声を確認　The closer the seats are to the stage, the better the view. // Then why leave the front row empty? // Although the view is good, we need that space for the cameras.　一人目は「舞台に近い席ほど見やすくなります」。二人目は「ではなぜ最前列を空けておくのですか」。一人目は「眺めは良いのですが、その場所がカメラに必要なのです」。",
+      "objectiveRefs": [
+        "L08-U05-goal-listening"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ],
+      "sentenceRef": "L08-U05.listening.2"
+    },
+    {
+      "id": "L08-U05-writing",
+      "stage": "writing",
+      "prompt": "座席を増やすほど通路が狭くなる設計です。大人数を迎えられる利点を認めつつ、道具を運ぶのに必要な通路幅を確保する提案を英語で書きます。",
+      "answer": "The more seats we add, the narrower the aisle becomes. Although extra seats would let us welcome more guests, we need room to move our equipment. Let's measure the aisle before adding another row.",
+      "reason": "座席数と通路幅の逆方向の動きを示し、客数の利点と道具のための制約を分けます。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-speaking",
+      "stage": "speaking",
+      "prompt": "録音時間を延ばすほど電池残量が減ります。長い曲を最後まで録れる利点と、次の演奏でも使う必要を英語で述べます。「予備の電池がある」と聞いたら、判断を変えるために何を確かめるか答えます。",
+      "answer": "The longer we record, the less power we have left. Although I'd like to capture the entire piece, we need power for the next performance. If there's a spare battery, is it fully charged? Can we change it between performances?",
+      "reason": "longer と less を対にして、予備の存在と交換できる状態かを分けます。",
+      "objectiveRefs": [
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。展示台を軽くすればするほど材料費が上がります。最軽量の型は持ち運びやすいのですが、予算を超えます。",
+      "answer": "The lighter we make the stand, the higher the cost of materials. Although the lightest model is easy to carry, it is over budget.",
+      "reason": "二つの the を軽く読み、前半と後半の比較級を一つずつ強め、二つの山を作ります。前半の終わりでは次のまとまりが来るよう少し上げ、後半で下げる練習をします。",
+      "objectiveRefs": [
+        "L08-U05-goal-listening",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ],
+      "sentenceRef": "L08-U05.worked"
+    },
+    {
+      "id": "L08-U05-audio-task-2",
+      "stage": "revisit",
+      "prompt": "時間とともに変わった量と、変わらなかった量を分けます。電力の消費量は分かりますか。",
+      "answer": "室温は上がり、冷房費は一定です。電力の消費量は分かりません。",
+      "reason": "the cost の後ろには比較級がありません。料金が同じ理由は契約で、消費量を測った話ではありません。　音声を確認　The longer the test ran, the warmer the room became. The cost of cooling the room stayed the same because we paid a fixed fee.　試験が長引くほど部屋は暖かくなりました。定額を払ったので、部屋を冷やす費用は変わりませんでした。",
+      "objectiveRefs": [
+        "L08-U05-goal-listening",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ],
+      "sentenceRef": "L08-U05.listening.3"
+    },
+    {
+      "id": "L08-U05.usage.comprise.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。一人分のチーズは三枚ですか、四枚ですか。",
+      "answer": "Does one serving comprise three slices of cheese or four?",
+      "reason": "最初の用例と比べましょう。One portion comprises two slices of bread and a bowl of soup.　comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing"
+      ],
+      "targets": [
+        "L08-U05.usage.comprise",
+        "L08-U05.scene.comprise",
+        "L08-U05.scene.slice"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.stir.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。提案は期待をかき立てましたか、それともため息が出ただけですか。",
+      "answer": "Did the proposal stir excitement or just draw sighs?",
+      "reason": "最初の用例と比べましょう。The news stirred excitement in the hall but drew a sigh from the coach.　stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing"
+      ],
+      "targets": [
+        "L08-U05.usage.stir",
+        "L08-U05.scene.stir",
+        "L08-U05.scene.excitement",
+        "L08-U05.scene.sigh"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.pregnancy.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。妊娠に関する試験的な調査は組織の支援を得ていますか。",
+      "answer": "Has the experimental survey on pregnancy received institutional support?",
+      "reason": "最初の用例と比べましょう。The experimental survey on pregnancy needs institutional approval.　experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "objectiveRefs": [
+        "L08-U05-goal-writing"
+      ],
+      "targets": [
+        "L08-U05.usage.pregnancy",
+        "L08-U05.scene.pregnancy",
+        "L08-U05.scene.experimental",
+        "L08-U05.scene.institutional"
+      ]
+    },
+    {
+      "id": "L08-U05-audio-task-3",
+      "stage": "transfer",
+      "prompt": "読みやすさと紙面の制約を英語でメモし、次に試す案と、その案でもまだ確かめるべき条件を口頭で提案します。",
+      "answer": "Larger print makes the guide easier to read. Although the largest version passed, six pages would exceed our budget. Let's try the middle size. Does it pass the test, and can we fit it on four pages?",
+      "reason": "中間の文字ならページ数も読みやすさも必ず条件を満たすとは言えません。二つを検査項目として残します。　音声を確認　The larger the print, the easier the guide is to read. Although the largest version passed our reading test, it needs six pages. We can afford four. We haven't tested the middle size yet.　文字が大きいほど案内書は読みやすくなります。一番大きい版は読字の試験に通りましたが、六ページ必要です。予算でまかなえるのは四ページです。中間の大きさは未試験です。",
+      "objectiveRefs": [
+        "L08-U05-goal-listening",
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ],
+      "sentenceRef": "L08-U05.listening.4"
+    },
+    {
+      "id": "L08-U05-transfer",
+      "stage": "transfer",
+      "prompt": "製品の設計メモです。The softer the wheel, the quieter the cart. The softest wheel wears out in a month. The other two last a year. All three have the same purchase price. 静かな廊下で一年使う前提で、初期費用以外に何を比べるか英語で書き、静かさだけで選んでよいかを口頭で説明します。",
+      "answer": "Although the softest wheel makes the least noise, we would have to replace it more often. I'd compare the cost over a year. If the middle option is quiet enough, it could be a better choice.",
+      "reason": "一回の購入価格から一年の費用は決まりません。必要な静かさを満たすか確認してから、交換の頻度を比べます。",
+      "objectiveRefs": [
+        "L08-U05-goal-reading",
+        "L08-U05-goal-writing",
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.focus.cost",
+        "L08-U05.tradeoff",
+        "L08-U05.sound.tradeoff"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.comprise.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。一袋は六枚入りです。小分けにすれば廃棄を減らせますか。",
+      "answer": "Each pack comprises six slices. Would smaller packs reduce waste?",
+      "reason": "最初の用例と比べましょう。One portion comprises two slices of bread and a bowl of soup.　comprise では先に全体を、後ろに中身を示せます。bread はそのまま数えず、切った枚数を slices で表します。",
+      "objectiveRefs": [
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.usage.comprise",
+        "L08-U05.scene.comprise",
+        "L08-U05.scene.slice"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.stir.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。変更に皆が沸く中、ため息も聞こえました。ほかにどんな反応を確かめましょうか。",
+      "answer": "The change stirred excitement, yet I heard a sigh. What other reactions should we check?",
+      "reason": "最初の用例と比べましょう。The news stirred excitement in the hall but drew a sigh from the coach.　stir excitement と draw a sigh は知らせを主語にして人の反応を示す二つの言い方です。ため息だけでは賛否は決められません。",
+      "objectiveRefs": [
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.usage.stir",
+        "L08-U05.scene.stir",
+        "L08-U05.scene.excitement",
+        "L08-U05.scene.sigh"
+      ]
+    },
+    {
+      "id": "L08-U05.usage.pregnancy.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。妊娠に関する試験的な調査に組織が資金を出しています。それで承認の有無も分かりますか。",
+      "answer": "The experimental survey on pregnancy has institutional funding. Does that settle the question of approval?",
+      "reason": "最初の用例と比べましょう。The experimental survey on pregnancy needs institutional approval.　experimental が説明するのは調査です。institutional に続く名詞で組織が承認したのか、支援したのかが変わります。",
+      "objectiveRefs": [
+        "L08-U05-goal-speaking"
+      ],
+      "targets": [
+        "L08-U05.usage.pregnancy",
+        "L08-U05.scene.pregnancy",
+        "L08-U05.scene.experimental",
+        "L08-U05.scene.institutional"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U05.column.1",
+      "title": "二つ目の is も消えるか",
+      "category": "コーパス言語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "前半の be 動詞が聞こえなかったら、後半でも省略すると予測してよいか。",
+      "requiredUnitRefs": [
+        "L08-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U05-goal-reading",
+        "L08-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "前半の be 動詞が聞こえなかったら、後半でも省略すると予測してよいか。",
+          "answerRefs": [
+            "L08-U05.column.1.p2",
+            "L08-U05.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U05.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U05.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U05.column.1.p1",
+          "type": "connection",
+          "body": "展示用の画面について The wider the screen, the heavier the case.（画面が横に広いほどケースが重い）と聞きました。よく見ると、主語になりそうな名詞が二つあるのに動詞がありません。書き取りの担当者は、前半が短いので、後半も case のところで終わるはずだと判断しました。本当に続きを聞かずに次の行に移ってよいでしょうか。"
+        },
+        {
+          "id": "L08-U05.column.1.p2",
+          "type": "mechanism",
+          "body": "元に戻せそうな語を試しに置いてみます。The wider the screen is, the heavier the case is. です。二つの the と比較級が前後の対応を示し、それぞれの部分で、広いのは画面、重いのはケースと結び付けられます。では、最初の is だけを取った The wider the screen, the heavier the case is. はどうでしょう。片方だけを省けないとすれば、こうした並びは英語の実例にはほぼ出てこないはずです。"
+        },
+        {
+          "id": "L08-U05.column.1.p3",
+          "type": "evidence",
+          "body": "ホフマンらは英国の英語を集めた資料を調べ、二つの部分でどんな省略の組合せがあるかを表にしました。主動詞の be が前半で省かれた六百三例のうち、後半でも主動詞の be が省かれたものが二百七十五例です。両者に関係がないと仮定し、それぞれの出現数から計算した表の期待値は約百十八例。前半と後半で同じ省き方が重なる例は、この見込みより目立って多いのです。"
+        },
+        {
+          "id": "L08-U05.column.1.p4",
+          "type": "alternative",
+          "body": "ところが、六百三例の中には、後半で主動詞の be を残したものも百五十七例あります。残りにはさらに別の形も含まれます。二百七十五は六百三の半分に届きません。「互いに無関係としたときよりよく重なる」と「前半を聞けば過半数で後半もその形になる」は同じでしょうか。どの見込みと比べて多いと言ったのかで答えが変わります。"
+        },
+        {
+          "id": "L08-U05.column.1.p5",
+          "type": "limitations",
+          "body": "画面の例で片方だけ is が残っても、書き間違いと決めずに音を確かめます。研究で数えたのは資料中の形で、聞き手の予測が当たった回数ではありません。しかも主動詞の be に話を絞りました。The harder we work, the more we learn.（熱心に取り組むほど多くを学ぶ）の work や learn まで同じ手順で取り去れるという規則は、この表からは作れません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U05.column.1.c1",
+          "statement": "英国資料で主動詞 be が前半で省かれた603例のうち、後半でも同じ省略が275例、後半では主動詞を残すものも157例あった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bComparativeBe",
+              "locator": "Hoffmann ら §2 の例8、§4.4 表11の BE_DELETED_MV と BE_RETAINED_MV",
+              "relation": "前後の型が重なる期待値117.59と観測値、前半で省略があった全件数を別々の比較対象にした。"
+            }
+          ],
+          "limitations": "特定の資料から得た出現数で、理解中の予測の精度や全ての文における省略の可否は測っていない。",
+          "blockRef": "L08-U05.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bComparativeBe"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U05.column.2",
+      "title": "費用が下がる案が、まだ割高な理由",
+      "category": "意思決定と数量表現",
+      "depth": "phenomenon",
+      "summaryQuestion": "The more we use it, the lower the cost per use. と言えれば、借りるより買う方が得か。",
+      "requiredUnitRefs": [
+        "L08-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U05-goal-reading",
+        "L08-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "The more we use it, the lower the cost per use. と言えれば、借りるより買う方が得か。",
+          "answerRefs": [
+            "L08-U05.column.2.p2",
+            "L08-U05.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U05.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U05.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U05.column.2.p1",
+          "type": "connection",
+          "body": "舞台に模様を映す機械を買いたい担当者が、The more we use it, the lower the cost per use.（使うほど一回当たりの費用が下がります）と説得に来ました。相手は月二回使う計画です。こちらは月一回かもしれないと考えています。どちらの計画でもこの英文が成り立つのに、片方でだけ購入に賛成する理由を作れるでしょうか。"
+        },
+        {
+          "id": "L08-U05.column.2.p2",
+          "type": "mechanism",
+          "body": "架空の一年契約を比べます。借りると一回千円。買うと最初に一万八千円かかり、年度末には手放して代金は戻りません。まず、ほかの費用は同じとします。購入費を十二回で分ければ一回千五百円、二十四回なら七百五十円です。一回当たりの金額は使うほど下がります。でも十二回のときはまだ借りる方が安いのです。"
+        },
+        {
+          "id": "L08-U05.column.2.p3",
+          "type": "evidence",
+          "body": "英国財務省の事業評価の手引きは、大切な前提の数値を変えたときに結論がどう変わるかを見る方法を説明しています。別の候補の方が魅力的になる境目を探すのも一つの問いです。機械の場合には、千円を何回払ったら一万八千円に並ぶかを考えます。十八回で同額、十九回以上なら購入の方が安くなります。利用回数を予測する人に、十八回を超えそうかと聞き直せます。"
+        },
+        {
+          "id": "L08-U05.column.2.p4",
+          "type": "alternative",
+          "body": "ところが購入した機械だけは、使用するたびに交換部品が二百円分要ると分かりました。それでも初期費用を多くの回数で分けられるので、冒頭の英文は成り立ちます。新しい見積もりでは、購入すると一回につき借り賃から二百円を引いた八百円分しか取り戻せません。二十二回では一万七千六百円、二十三回でようやく一万八千円を超えます。二十回という同じ見通しでさえ、追加費用の有無で選択が分かれます。"
+        },
+        {
+          "id": "L08-U05.column.2.p5",
+          "type": "limitations",
+          "body": "会議で答えるなら Although the cost per use falls, renting may still be cheaper.（一回当たりの費用は下がりますが、それでも借りる方が安いかもしれません）。下がる方向と、もう一案より安くなる時点は別の情報です。ここでは金額だけを比べました。使いたい日に借りられるか、置き場所はあるかが問題なら、それぞれの案が実行できるかを先に確かめます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U05.column.2.c1",
+          "statement": "評価で置いた前提を変えたときにどの値で他案の方が有利になるかを調べられる。",
+          "status": "pedagogical_analogy",
+          "evidence": [
+            {
+              "sourceRef": "bSwitch",
+              "locator": "HM Treasury、Sensitivity analysis and switching values の説明と選択肢間の比較",
+              "relation": "利用回数と部品代を動かし、単価が下がり続けても購入の方が安くなる回数が変わる条件を計算した。"
+            }
+          ],
+          "limitations": "自作の金額で一年間の費用だけを比較し、公共事業の評価手順や実際の利用頻度を再現したものではない。",
+          "blockRef": "L08-U05.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bSwitch"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

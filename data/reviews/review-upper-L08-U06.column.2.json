@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L08-U06.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U06.column.2",
+  "contentHash": "07615730537c43daebaebee6072cc89b69fdb2a9b170dfffd8219586d161fbcc",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucReview",
+      "locator": "Google Engineering Practices の Courtesy、Explain Why、Accepting Explanations",
+      "check": "読みにくさが判明したら通常はコードを直すという勧めと、不慣れな読み手に既知の内容を説明する例外を確認。設計書への適用は教材での提案。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "one desk に地図の助数詞が当たり、補助例の We に不要な句点があった。",
+      "resolution": "机の一台も語注に含め、We を私たちはとした。",
+      "blocking": false
+    },
+    {
+      "problem": "補助例の理由が別場面の地図の依頼を指し、再訪の these maps の複数も判断しにくかった。",
+      "resolution": "理由が案内書を書いたことに対応し、再訪はこれらの地図になった。",
+      "blocking": false
+    },
+    {
+      "problem": "予約票の二行と紙二枚の対応を説明しないと、受取人が別でも一行ずつにする理由が曖昧だった。",
+      "resolution": "各行が別々の紙に印刷される条件を冒頭で確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "画面の行が別々の紙になる仕様を明らかにした。受取人が文書から分からない場合と、不慣れな担当者が冒頭を見落とした場合で、書き直す必要を比較できる。履歴を隠す検査は提案だと示した。"
+}

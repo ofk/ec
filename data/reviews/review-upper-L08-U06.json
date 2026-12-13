@@ -1,0 +1,66 @@
+{
+  "id": "review-upper-L08-U06",
+  "schemaVersion": 1,
+  "entityId": "L08-U06",
+  "contentHash": "0ce2bf60861bda4568b7a74257a3d7d717c3ecfdcf5ef06d6150cece638eb7ee",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucConcern",
+      "locator": "Collins COBUILD concern 第1・3義、about と主語の後の that 節",
+      "check": "懸念そのものと個別の心配な状況の両方を確認。My concern is that に続けた子どもの視線の高さと、時刻表の再訪で複数の concerns を用いる点も適切。"
+    },
+    {
+      "sourceRef": "ucChallenge",
+      "locator": "British Council Challenging someone’s ideas の対話と復唱項目",
+      "check": "相手の意見を理解した上での異議、確信を弱める表現、試行して結果を見る提案を確認した。目標を保ちながら手段を変える練習に合う。"
+    },
+    {
+      "sourceRef": "ucFall",
+      "locator": "Cambridge English Grammar Today、Fall-rise intonation",
+      "check": "発言末で高さが下がった後に上がる型と、まだ続けることがある場合や不確かさに照合。必ず反対を表すとも、生成音声が再現済みともしていない。"
+    },
+    {
+      "sourceRef": "ucDelay",
+      "locator": "Kendrick・Torreira の Data、Point 3 と Offset 2、図5・6前後の結果",
+      "check": "電話の応答195件、語または小辞の開始までの時間、留保付き受諾36件、緩和なしの拒否18件、通常の両群の多くが同じ0〜700ミリ秒にあることを確認。発話の組み立て方と行為を区別した。"
+    },
+    {
+      "sourceRef": "ucReview",
+      "locator": "Google Engineering Practices の Courtesy、Explain Why、Accepting Explanations",
+      "check": "読みにくさが判明したら通常はコードを直すという勧めと、不慣れな読み手に既知の内容を説明する例外を確認。設計書への適用は教材での提案。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 の見出し・頻度順位と指紋",
+      "check": "concern 303、wander 2747、functional 2755 など九項目を照合。出席規則と所有資格を別の慣用的な組合せで導入している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "one desk に地図の助数詞が当たり、補助例の We に不要な句点があった。",
+      "resolution": "机の一台も語注に含め、We を私たちはとした。",
+      "blocking": false
+    },
+    {
+      "problem": "補助例の理由が別場面の地図の依頼を指し、再訪の these maps の複数も判断しにくかった。",
+      "resolution": "理由が案内書を書いたことに対応し、再訪はこれらの地図になった。",
+      "blocking": false
+    },
+    {
+      "problem": "予約票の二行と紙二枚の対応を説明しないと、受取人が別でも一行ずつにする理由が曖昧だった。",
+      "resolution": "各行が別々の紙に印刷される条件を冒頭で確認できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "ベルと旗では合図という目的への支持と音量への不安を分け、as well で補足案にした。撤回とは読んでいない。注文ラベルの印刷で条件付きの受諾を示すのも自然。",
+  "translation": "複数の地図と机の単位が修正された。楽団がベルをかき消す可能性、二人組を三人と二人に変更するやり取りも訳と対応する。",
+  "scope": "不確実さを示す発言と相手への反対を、続く理由と代案に照らして判断する。返事の長さを扱う音声研究と、文書に残す説明の判断を分けた。",
+  "audio": "九語のIPA・強勢、八台本と発話切替・音声指定を照合。下降上昇調を控えめな異論の読み方の一つとした。実音声は試聴していない。",
+  "assessment": "映像と印刷物の配置、二つの扉、楽器の数え方、注文表示という独立した提案を点検。章試験の更新頻度、入力項目、写真枚数、会議録の氏名の解答や状況を流用していない。"
+}

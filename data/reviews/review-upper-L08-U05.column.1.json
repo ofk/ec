@@ -1,0 +1,29 @@
+{
+  "id": "review-upper-L08-U05.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U05.column.1",
+  "contentHash": "f9a5d0d678bb529706fc61815427d2adc7350e0cdfc5895e0a42741308a77692",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bComparativeBe",
+      "locator": "§2 例8と省略の種類、§4.4 表11の主動詞の行",
+      "check": "前半で主動詞 be を省く603件のうち、後半も省く275件と残す157件、独立とした前者の期待値117.59を照合。残りは別形式もある。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二つ目の be も消えるかに絞り、現れやすさを期待値との比較と過半数で区別する。後半の主動詞を残す現実の件数を示し、一般動詞への適用も制限した。"
+}

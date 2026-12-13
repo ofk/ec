@@ -1,0 +1,1602 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aComponent",
+    "aRel",
+    "aCompound",
+    "aCompoundStudy",
+    "ngsl"
+  ],
+  "introduction": "展示会の装置が止まりました。写真は撮れますが、説明の音は出ません。装置を分解せずに、どの機能がどこから情報を受けるか、図の矢印をたどって説明します。二つの機能が同じ部品に頼る場合と、途中から別々の道を通る場合を区別しましょう。",
+  "summary": "説明を聞いた人が矢印を同じ向きに描けましたか。図で一本の線を隠し、そこで情報が止まると影響を受ける箇所に印を付けてください。今動くもの、動き続けるには情報の更新が必要なもの、図からは決められないものに分けて報告します。",
+  "words": [
+    {
+      "id": "L08-U04.focus.component",
+      "lemma": "component",
+      "pos": "名詞",
+      "forms": [
+        "component",
+        "components"
+      ],
+      "ipa": "/kəmˈpoʊnənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U04-term-component",
+        "rightsRef": "formant",
+        "sha256": "1c491ae6c770dab447932a06bccb59c0ac66cca92e7a6b0d13de252fc9f75724",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "構成要素、部品",
+      "register": "機械や仕組みの一部を指す可算名詞です。a component of の後ろに全体を、a component that の後ろにその役割を置けます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1487。語義別の順位ではありません。",
+      "pattern": "The component that reads the card sends a number to the music player. The card reader also sends the number to a small screen.　カードを読む部品は音楽再生装置に番号を送ります。カード読み取り機は小さな画面にもその番号を送ります。",
+      "exampleRef": "L08-U04.worked"
+    },
+    {
+      "id": "L08-U04.scene.summarize",
+      "lemma": "summarize",
+      "pos": "動詞",
+      "forms": [
+        "summarize",
+        "summarized"
+      ],
+      "ipa": "/ˈsʌməraɪz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U04-term-summarize",
+        "rightsRef": "formant",
+        "sha256": "3f656a43e2a74e9ccdb8046f0357e9823a816e0f0f04a930563df78c139e97c4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "要約する",
+      "register": "probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "selection": "NGSL 1.2 見出し順位 2729。語義別の順位ではありません。",
+      "pattern": "How did you summarize the uncertainty around that probability?　その確率をめぐる不確かさをどうまとめましたか。",
+      "exampleRef": "L08-U04.usage.summarize.example"
+    },
+    {
+      "id": "L08-U04.scene.uncertainty",
+      "lemma": "uncertainty",
+      "pos": "名詞",
+      "forms": [
+        "uncertainty"
+      ],
+      "ipa": "/ʌnˈsɝtənti/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U04-term-uncertainty",
+        "rightsRef": "formant",
+        "sha256": "41922d781cf9a82212a102d2337f3b8c9c453c4eb17b12f03f674c008b5939bf",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不確かさ",
+      "register": "probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "selection": "NGSL 1.2 見出し順位 2734。語義別の順位ではありません。",
+      "pattern": "How did you summarize the uncertainty around that probability?　その確率をめぐる不確かさをどうまとめましたか。",
+      "exampleRef": "L08-U04.usage.summarize.example"
+    },
+    {
+      "id": "L08-U04.scene.probability",
+      "lemma": "probability",
+      "pos": "名詞",
+      "forms": [
+        "probability"
+      ],
+      "ipa": "/ˌprɑbəˈbɪləti/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L08-U04-term-probability",
+        "rightsRef": "formant",
+        "sha256": "596f7c06e6bd7637769ff45412e6a40ad9ffc79f759d5961d481822d4094c359",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "確率",
+      "register": "probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "selection": "NGSL 1.2 見出し順位 2732。語義別の順位ではありません。",
+      "pattern": "How did you summarize the uncertainty around that probability?　その確率をめぐる不確かさをどうまとめましたか。",
+      "exampleRef": "L08-U04.usage.summarize.example"
+    },
+    {
+      "id": "L08-U04.scene.leap",
+      "lemma": "leap",
+      "pos": "動詞",
+      "forms": [
+        "leap",
+        "leapt"
+      ],
+      "ipa": "/lip/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U04-term-leap",
+        "rightsRef": "formant",
+        "sha256": "d095a0e341d15336c9c621f743722f706187fa89d4a0767d16a18a7f6aa0dc83",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "跳ぶ",
+      "register": "as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "selection": "NGSL 1.2 見出し順位 2730。語義別の順位ではありません。",
+      "pattern": "Did the leather strap snap before the horse could leap?　馬が跳ぶ前に革のひもが切れましたか。",
+      "exampleRef": "L08-U04.usage.leap.example"
+    },
+    {
+      "id": "L08-U04.scene.snap",
+      "lemma": "snap",
+      "pos": "動詞",
+      "forms": [
+        "snap",
+        "snapped"
+      ],
+      "ipa": "/snæp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U04-term-snap",
+        "rightsRef": "formant",
+        "sha256": "2cba89e4320fcc710b074c4fb52cbebe141ccb0462eb3818e95fea2efaeb9b48",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ぷつんと切れる",
+      "register": "as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "selection": "NGSL 1.2 見出し順位 2731。語義別の順位ではありません。",
+      "pattern": "Did the leather strap snap before the horse could leap?　馬が跳ぶ前に革のひもが切れましたか。",
+      "exampleRef": "L08-U04.usage.leap.example"
+    },
+    {
+      "id": "L08-U04.scene.leather",
+      "lemma": "leather",
+      "pos": "名詞",
+      "forms": [
+        "leather"
+      ],
+      "ipa": "/ˈlɛðɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U04-term-leather",
+        "rightsRef": "formant",
+        "sha256": "3209b134802895bc46fb6bba6cfbf24ed04f7e77b305041780d6fa15d9cb8dde",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "革",
+      "register": "as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "selection": "NGSL 1.2 見出し順位 2733。語義別の順位ではありません。",
+      "pattern": "Did the leather strap snap before the horse could leap?　馬が跳ぶ前に革のひもが切れましたか。",
+      "exampleRef": "L08-U04.usage.leap.example"
+    },
+    {
+      "id": "L08-U04.scene.refugee",
+      "lemma": "refugee",
+      "pos": "名詞",
+      "forms": [
+        "refugee",
+        "refugees"
+      ],
+      "ipa": "/ˌrɛfjʊˈdʒi/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U04-term-refugee",
+        "rightsRef": "formant",
+        "sha256": "39d91742bae15d78031c9f1815cbdc4b45dc3b1b1c2ec9bcfae29e7646cd4c4b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "難民",
+      "register": "swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "selection": "NGSL 1.2 見出し順位 2736。語義別の順位ではありません。",
+      "pattern": "Did the team swear to keep the refugee records private?　チームは難民の記録を非公開にすると誓ったのですか。",
+      "exampleRef": "L08-U04.usage.refugee.example"
+    },
+    {
+      "id": "L08-U04.scene.swear",
+      "lemma": "swear",
+      "pos": "動詞",
+      "forms": [
+        "swear",
+        "swore"
+      ],
+      "ipa": "/swɛr/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L08-U04-term-swear",
+        "rightsRef": "formant",
+        "sha256": "3ba843a5ba4bbdf739d5d18bfd0947f3b9274fa267dee4d8358aa70a47d42158",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "誓う",
+      "register": "swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "selection": "NGSL 1.2 見出し順位 2735。語義別の順位ではありません。",
+      "pattern": "Did the team swear to keep the refugee records private?　チームは難民の記録を非公開にすると誓ったのですか。",
+      "exampleRef": "L08-U04.usage.refugee.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U04.architecture",
+      "form": "The component that ＋ 動詞 … ＋ 主文の動詞 … ／ a component that ＋ 主語 ＋ 動詞 …",
+      "meaning": "直前の構成要素を特定する関係節です。that の直後が動詞ならその部品が行う動作を、別の主語が出たらその部品に対する動作かどうかを調べます。",
+      "conditions": "節の中に component を戻して動作の向きを一度確かめます。次に節全体を指で隠し、主文で部品とほかの機能の関係を確かめます。情報を渡す側から受け取る側へ矢印を引きます。",
+      "contrast": "the component that checks the reader は読み取り機を点検する側、the component that the reader checks は点検される側です。後者の checks に目的語 it をもう一つ加えません。",
+      "exampleRef": "L08-U04.worked"
+    },
+    {
+      "id": "L08-U04.usage.summarize",
+      "lexicalRefs": [
+        "L08-U04.scene.summarize",
+        "L08-U04.scene.uncertainty",
+        "L08-U04.scene.probability"
+      ],
+      "form": "Summarize the uncertainty in our estimate of the probability of failure.",
+      "meaning": "故障確率の推定値にどの程度の不確かさがあるか要約してください。",
+      "conditions": "probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "contrast": "How did you summarize the uncertainty around that probability?　その確率をめぐる不確かさをどうまとめましたか。",
+      "exampleRef": "L08-U04.usage.summarize.example"
+    },
+    {
+      "id": "L08-U04.usage.leap",
+      "lexicalRefs": [
+        "L08-U04.scene.leap",
+        "L08-U04.scene.snap",
+        "L08-U04.scene.leather"
+      ],
+      "form": "The leather strap snapped as the horse leapt over the gate.",
+      "meaning": "馬が門を跳び越えたとき革のひもが切れました。",
+      "conditions": "as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "contrast": "Did the leather strap snap before the horse could leap?　馬が跳ぶ前に革のひもが切れましたか。",
+      "exampleRef": "L08-U04.usage.leap.example"
+    },
+    {
+      "id": "L08-U04.usage.refugee",
+      "lexicalRefs": [
+        "L08-U04.scene.refugee",
+        "L08-U04.scene.swear"
+      ],
+      "form": "Volunteers swore to protect the privacy of refugees.",
+      "meaning": "ボランティアは難民のプライバシーを守ると誓いました。",
+      "conditions": "swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "contrast": "Did the team swear to keep the refugee records private?　チームは難民の記録を非公開にすると誓ったのですか。",
+      "exampleRef": "L08-U04.usage.refugee.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U04.sound.compound",
+      "rule": "名詞と名詞を組み合わせて一つの名前を作ると、前の要素に強勢が来ることがよくあります。card reader なら card を目立たせて一続きに読み、次に機能を表す動詞まで続けます。",
+      "contrast": "全ての組み合わせが同じ強さの配置になるわけではありません。二つ目の名詞まで聞き、何を指す名前かを確かめます。二つの部品の名を列挙していると早合点しないようにします。",
+      "exampleRef": "L08-U04.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U04.worked",
+      "en": "The component that reads the card sends a number to the music player. The card reader also sends the number to a small screen.",
+      "ja": "カードを読む部品は音楽再生装置に番号を送ります。カード読み取り機は小さな画面にもその番号を送ります。",
+      "analysis": "reads と sends はどちらも同じ部品の動作です。次の文の card reader は、その部品を二語で呼ぶ名前です。番号を受け取る二つの機能の間に矢印を足さないようにします。",
+      "audio": {
+        "id": "L08-U04-line-0",
+        "rightsRef": "formant",
+        "sha256": "c0ebcd138af745e0a28466524b56186221c86e27ceed210437252c24e94cccc5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.architecture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "component",
+          "senseRef": "L08-U04.focus.component"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の名詞を説明する節を導く"
+        },
+        {
+          "surface": "reads",
+          "gloss": "読み取る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "sends",
+          "gloss": "送る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "number",
+          "gloss": "番号"
+        },
+        {
+          "surface": "to",
+          "gloss": "信号を送る先、接続先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽の"
+        },
+        {
+          "surface": "player",
+          "gloss": "再生装置"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "reader",
+          "gloss": "読み取り機"
+        },
+        {
+          "surface": "also",
+          "gloss": "〜にも"
+        },
+        {
+          "surface": "sends",
+          "gloss": "送る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "number",
+          "gloss": "番号"
+        },
+        {
+          "surface": "to",
+          "gloss": "信号を送る先、接続先を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さな"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.listening.1",
+      "en": "The component that opens the gate gets a signal from the card reader.",
+      "ja": "門を開ける部品はカード読み取り機から信号を受け取ります。",
+      "analysis": "opens が部品の働きを説明し、gets が主文の動作です。from の後ろは二語で一つの機器です。",
+      "audio": {
+        "id": "L08-U04-line-1",
+        "rightsRef": "formant",
+        "sha256": "25d802dc438121b8a69dbe0a42ecf840de2dc458b527ced1fddb53b5eb4aead8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.architecture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "component",
+          "gloss": "構成要素、部品"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の名詞を説明する節を導く"
+        },
+        {
+          "surface": "opens",
+          "gloss": "開ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        },
+        {
+          "surface": "gets",
+          "gloss": "受け取る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "signal",
+          "gloss": "信号"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "card",
+          "gloss": "カード"
+        },
+        {
+          "surface": "reader",
+          "gloss": "読み取り機"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.listening.2",
+      "en": "The component that records the score sends it to the scoreboard. // Does the website get it from the board? // No. It gets a separate message from the same component.",
+      "ja": "一人目「得点を記録する部品が得点表示板に得点を送ります」。二人目「ウェブサイトは表示板から受け取るのですか」。一人目「いいえ。同じ部品から別のメッセージを受け取ります」。",
+      "analysis": "問いに出る部品をそのまま図に採用せず、No の後に示された別の経路を確かめます。",
+      "audio": {
+        "id": "L08-U04-line-2",
+        "rightsRef": "formant",
+        "sha256": "e9d9b8ad05a40bdb7316d1bfa7a7b5510b74445253af5f7a9b424e7bf796fd46",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.architecture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "component",
+          "gloss": "構成要素、部品"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の名詞を説明する節を導く"
+        },
+        {
+          "surface": "records",
+          "gloss": "記録する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "score",
+          "gloss": "得点"
+        },
+        {
+          "surface": "sends",
+          "gloss": "送る"
+        },
+        {
+          "surface": "it",
+          "gloss": "その得点、またはウェブサイト"
+        },
+        {
+          "surface": "to",
+          "gloss": "信号を送る先、接続先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "scoreboard",
+          "gloss": "得点表示板"
+        },
+        {
+          "surface": "Does",
+          "gloss": "疑問文や否定文を作る、または肯定を強調する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "website",
+          "gloss": "ウェブサイト"
+        },
+        {
+          "surface": "get",
+          "gloss": "受け取る"
+        },
+        {
+          "surface": "it",
+          "gloss": "その得点、またはウェブサイト"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "board",
+          "gloss": "表示板"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "It",
+          "gloss": "その得点、またはウェブサイト"
+        },
+        {
+          "surface": "gets",
+          "gloss": "受け取る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "separate",
+          "gloss": "別の"
+        },
+        {
+          "surface": "message",
+          "gloss": "メッセージ"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "component",
+          "gloss": "構成要素、部品"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.listening.3",
+      "en": "The sound system uses a file that the camera saves. The lights respond to a button on the wall. The button does not control the camera.",
+      "ja": "音響設備はカメラが保存するファイルを使います。照明は壁のボタンに反応します。ボタンはカメラを制御しません。",
+      "analysis": "that の後ろの the camera が saves の主語です。最後の文は照明用の経路とカメラが別であることを確認します。",
+      "audio": {
+        "id": "L08-U04-line-3",
+        "rightsRef": "formant",
+        "sha256": "553c09dbce771746fa487d63a475d0985a47047e8a02df6ccbfc649a128f3916",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.architecture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sound",
+          "gloss": "音響の"
+        },
+        {
+          "surface": "system",
+          "gloss": "設備"
+        },
+        {
+          "surface": "uses",
+          "gloss": "使う"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "file",
+          "gloss": "ファイル"
+        },
+        {
+          "surface": "that",
+          "gloss": "直前の名詞を説明する節を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "saves",
+          "gloss": "保存する"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "lights",
+          "gloss": "照明"
+        },
+        {
+          "surface": "respond",
+          "gloss": "反応する"
+        },
+        {
+          "surface": "to",
+          "gloss": "信号を送る先、接続先を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "button",
+          "gloss": "ボタン"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜にある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "wall",
+          "gloss": "壁"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "button",
+          "gloss": "ボタン"
+        },
+        {
+          "surface": "does",
+          "gloss": "疑問文や否定文を作る、または肯定を強調する"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定する"
+        },
+        {
+          "surface": "control",
+          "gloss": "制御する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.listening.4",
+      "en": "The clock sends a signal to the bell, which starts the camera. // If we remove the bell, can we still take pictures? // Only if we connect the camera directly to the clock.",
+      "ja": "一人目「時計がベルに信号を送り、そのベルがカメラを起動します」。二人目「ベルを外しても写真を撮れますか」。一人目「カメラを時計に直接つなぐ場合に限ります」。",
+      "analysis": "元はベルを経由し、ベルなしで撮るにはカメラを時計に直接つなぐ必要があります。only if は必要な条件を示すだけで、時計やカメラが故障していても撮れるという保証ではありません。",
+      "audio": {
+        "id": "L08-U04-line-4",
+        "rightsRef": "formant",
+        "sha256": "036de8bbb1b947f655429422de6c5041b149649d75f0afad4a2d4975b2883633",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.architecture"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "clock",
+          "gloss": "時計"
+        },
+        {
+          "surface": "sends",
+          "gloss": "送る"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "signal",
+          "gloss": "信号"
+        },
+        {
+          "surface": "to",
+          "gloss": "信号を送る先、接続先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bell",
+          "gloss": "ベル"
+        },
+        {
+          "surface": "which",
+          "gloss": "ここではベルについて説明を続ける"
+        },
+        {
+          "surface": "starts",
+          "gloss": "起動する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "remove",
+          "gloss": "取り外す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bell",
+          "gloss": "ベル"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "それでも"
+        },
+        {
+          "surface": "take",
+          "gloss": "写真を撮る"
+        },
+        {
+          "surface": "pictures",
+          "gloss": "写真"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜の場合だけ"
+        },
+        {
+          "surface": "if",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "connect",
+          "gloss": "つなぐ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "camera",
+          "gloss": "カメラ"
+        },
+        {
+          "surface": "directly",
+          "gloss": "直接"
+        },
+        {
+          "surface": "to",
+          "gloss": "信号を送る先、接続先を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "clock",
+          "gloss": "時計"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.usage.summarize.example",
+      "en": "Summarize the uncertainty in our estimate of the probability of failure.",
+      "ja": "故障確率の推定値にどの程度の不確かさがあるか要約してください。",
+      "analysis": "probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "audio": {
+        "id": "L08-U04-line-5",
+        "rightsRef": "formant",
+        "sha256": "69d4b2156faadec6a4b3aa71212c0ea8a47fb9270d27176ba618b009da06d311",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.usage.summarize"
+      ],
+      "tokens": [
+        {
+          "surface": "Summarize",
+          "senseRef": "L08-U04.scene.summarize"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "uncertainty",
+          "senseRef": "L08-U04.scene.uncertainty"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に含まれる"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "estimate",
+          "gloss": "推定値"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "probability",
+          "senseRef": "L08-U04.scene.probability"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "failure",
+          "gloss": "故障"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.usage.leap.example",
+      "en": "The leather strap snapped as the horse leapt over the gate.",
+      "ja": "馬が門を跳び越えたとき革のひもが切れました。",
+      "analysis": "as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "audio": {
+        "id": "L08-U04-line-6",
+        "rightsRef": "formant",
+        "sha256": "ea453905437179f0aea11a6a4a32aea09a9ad5b0b870adcabb8a8c3ae3c141c6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.usage.leap"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "leather",
+          "senseRef": "L08-U04.scene.leather"
+        },
+        {
+          "surface": "strap",
+          "gloss": "ひも"
+        },
+        {
+          "surface": "snapped",
+          "senseRef": "L08-U04.scene.snap"
+        },
+        {
+          "surface": "as",
+          "gloss": "〜したとき"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "horse",
+          "gloss": "馬"
+        },
+        {
+          "surface": "leapt",
+          "senseRef": "L08-U04.scene.leap"
+        },
+        {
+          "surface": "over",
+          "gloss": "〜を越えて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        }
+      ]
+    },
+    {
+      "id": "L08-U04.usage.refugee.example",
+      "en": "Volunteers swore to protect the privacy of refugees.",
+      "ja": "ボランティアは難民のプライバシーを守ると誓いました。",
+      "analysis": "swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "audio": {
+        "id": "L08-U04-line-7",
+        "rightsRef": "formant",
+        "sha256": "0520f016b5f46181780bc5192b7fa43fe59661fb572de1b2a3144239884f37fe",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U04.usage.refugee"
+      ],
+      "tokens": [
+        {
+          "surface": "Volunteers",
+          "gloss": "ボランティア"
+        },
+        {
+          "surface": "swore",
+          "senseRef": "L08-U04.scene.swear"
+        },
+        {
+          "surface": "to",
+          "gloss": "約束や依頼の内容を導く"
+        },
+        {
+          "surface": "protect",
+          "gloss": "守る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "privacy",
+          "gloss": "プライバシー"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "refugees",
+          "senseRef": "L08-U04.scene.refugee"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The component that the camera controls starts the clock. 時計を動かすのはカメラそのものですか。",
+      "answer": "時計を動かすのはカメラが制御する部品です。",
+      "reason": "the camera controls the component に戻すと制御の向きが分かり、主文に戻ると starts の主語が分かります。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「アーキテクチャ・構成の説明」の手掛かりを探します。",
+      "answer": "The component that ＋ 動詞 … ＋ 主文の動詞 … ／ a component that ＋ 主語 ＋ 動詞 …",
+      "reason": "機械や仕組みの一部を指す可算名詞です。a component of の後ろに全体を、a component that の後ろにその役割を置けます。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading",
+        "L08-U04-goal-listening",
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.scene.summarize",
+        "L08-U04.scene.uncertainty",
+        "L08-U04.scene.probability",
+        "L08-U04.scene.leap",
+        "L08-U04.scene.snap",
+        "L08-U04.scene.leather",
+        "L08-U04.scene.refugee",
+        "L08-U04.scene.swear",
+        "L08-U04.architecture",
+        "L08-U04.usage.summarize",
+        "L08-U04.usage.leap",
+        "L08-U04.usage.refugee",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。カードを読む部品は音楽再生装置に番号を送ります。カード読み取り機は小さな画面にもその番号を送ります。",
+      "answer": "The component that reads the card sends a number to the music player. The card reader also sends the number to a small screen.",
+      "reason": "reads と sends はどちらも同じ部品の動作です。次の文の card reader は、その部品を二語で呼ぶ名前です。番号を受け取る二つの機能の間に矢印を足さないようにします。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading",
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04-completion",
+      "stage": "completion",
+      "prompt": "「温度を保存する部品」となるよう the component that ___ the temperature に stores、the sensor stores のどちらを入れますか。",
+      "answer": "stores",
+      "reason": "保存するのは部品です。the temperature が既に目的語として続きます。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading",
+        "L08-U04-goal-writing"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "門を開ける部品を表すまとまりを主語の最初から復唱し、信号の出所を答えます。",
+      "answer": "The component that opens the gate。出所はカード読み取り機です。",
+      "reason": "opens が部品の働きを説明し、gets が主文の動作です。from の後ろは二語で一つの機器です。　音声を確認　The component that opens the gate gets a signal from the card reader.　門を開ける部品はカード読み取り機から信号を受け取ります。",
+      "objectiveRefs": [
+        "L08-U04-goal-listening",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ],
+      "sentenceRef": "L08-U04.listening.1"
+    },
+    {
+      "id": "L08-U04.usage.summarize.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。故障確率の推定値にどの程度の不確かさがあるか要約してください。",
+      "answer": "Summarize the uncertainty in our estimate of the probability of failure.",
+      "reason": "probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.usage.summarize",
+        "L08-U04.scene.summarize",
+        "L08-U04.scene.uncertainty",
+        "L08-U04.scene.probability"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.leap.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。馬が門を跳び越えたとき革のひもが切れました。",
+      "answer": "The leather strap snapped as the horse leapt over the gate.",
+      "reason": "as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.usage.leap",
+        "L08-U04.scene.leap",
+        "L08-U04.scene.snap",
+        "L08-U04.scene.leather"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.refugee.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ボランティアは難民のプライバシーを守ると誓いました。",
+      "answer": "Volunteers swore to protect the privacy of refugees.",
+      "reason": "swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.usage.refugee",
+        "L08-U04.scene.refugee",
+        "L08-U04.scene.swear"
+      ]
+    },
+    {
+      "id": "L08-U04-processing",
+      "stage": "processing",
+      "prompt": "Test rig: sensor → control unit → warning lamp. Sensor → data recorder. The arrows show the route of each new reading. The control unit turns the lamp on when a value is high. The recorder keeps a separate history and has no direct connection to the lamp.\n\nDuring a trial, the lamp stayed dark. A technician found high readings in the recorder for exactly that period. A colleague said this proved that the lamp had failed and suggested replacing it. Draw the two paths and evaluate the suggestion. 確認したい点を一つ英語で付け加えます。",
+      "answer": "センサーから制御装置を経てランプへ、もう一つはセンサーから直接記録装置へ進みます。記録の存在だけでは制御装置が値を受け取り点灯を指示したかが分かりません。Did the control unit receive the high readings and send a signal to the lamp?",
+      "reason": "記録装置とランプの間に直接の経路はありません。記録の時期が合っていても別の枝の途中は未確認で、ランプ単体の故障に絞れません。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04-audio-task-1",
+      "stage": "listening",
+      "prompt": "ウェブサイトの直前に置く部品と、二人目が想定していた部品を区別してください。",
+      "answer": "実際は得点を記録する部品です。二人目は得点表示板を経由すると思っていました。",
+      "reason": "問いに出る部品をそのまま図に採用せず、No の後に示された別の経路を確かめます。　音声を確認　The component that records the score sends it to the scoreboard. // Does the website get it from the board? // No. It gets a separate message from the same component.　一人目「得点を記録する部品が得点表示板に得点を送ります」。二人目「ウェブサイトは表示板から受け取るのですか」。一人目「いいえ。同じ部品から別のメッセージを受け取ります」。",
+      "objectiveRefs": [
+        "L08-U04-goal-listening"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ],
+      "sentenceRef": "L08-U04.listening.2"
+    },
+    {
+      "id": "L08-U04-writing",
+      "stage": "writing",
+      "prompt": "来客数の図です。入口の計数器 → 変換器 → 混雑ランプ。計数器 → 記録用パソコン。機能を示す関係節を使い、変換器を通る経路と、通らない経路を英語で説明してください。",
+      "answer": "The component that counts visitors sends the count to a converter. The converter controls the crowd indicator. The computer that records the count gets it directly from the counter.",
+      "reason": "二つの名称で同じ計数器を指し、directly で受け手の直前の装置を示します。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture"
+      ]
+    },
+    {
+      "id": "L08-U04-speaking",
+      "stage": "speaking",
+      "prompt": "絵を一覧にする画面は小さな見本画像を読みます。見本を作る機能が止まっても、保存済みの見本は読めます。英語で利用者に説明し、「追加したばかりの絵も見えますか」と聞かれたら何を確認するか示します。",
+      "answer": "The screen uses small previews. The component that creates them is down, but the screen can still show saved previews. Has a preview of the new picture been saved yet?",
+      "reason": "作る側と読む側を分け、個々の絵が見える条件を保存済みかどうかで伝えます。",
+      "objectiveRefs": [
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。カードを読む部品は音楽再生装置に番号を送ります。カード読み取り機は小さな画面にもその番号を送ります。",
+      "answer": "The component that reads the card sends a number to the music player. The card reader also sends the number to a small screen.",
+      "reason": "名詞と名詞を組み合わせて一つの名前を作ると、前の要素に強勢が来ることがよくあります。card reader なら card を目立たせて一続きに読み、次に機能を表す動詞まで続けます。",
+      "objectiveRefs": [
+        "L08-U04-goal-listening",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ],
+      "sentenceRef": "L08-U04.worked"
+    },
+    {
+      "id": "L08-U04-audio-task-2",
+      "stage": "revisit",
+      "prompt": "ファイルを保存する側と使う側を区別し、ボタンからカメラへ線を引くか答えます。",
+      "answer": "保存はカメラ、利用は音響設備です。ボタンからカメラへ制御の線は引きません。",
+      "reason": "that の後ろの the camera が saves の主語です。最後の文は照明用の経路とカメラが別であることを確認します。　音声を確認　The sound system uses a file that the camera saves. The lights respond to a button on the wall. The button does not control the camera.　音響設備はカメラが保存するファイルを使います。照明は壁のボタンに反応します。ボタンはカメラを制御しません。",
+      "objectiveRefs": [
+        "L08-U04-goal-listening",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ],
+      "sentenceRef": "L08-U04.listening.3"
+    },
+    {
+      "id": "L08-U04.usage.summarize.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その確率をめぐる不確かさをどうまとめましたか。",
+      "answer": "How did you summarize the uncertainty around that probability?",
+      "reason": "最初の用例と比べましょう。Summarize the uncertainty in our estimate of the probability of failure.　probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing"
+      ],
+      "targets": [
+        "L08-U04.usage.summarize",
+        "L08-U04.scene.summarize",
+        "L08-U04.scene.uncertainty",
+        "L08-U04.scene.probability"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.leap.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。馬が跳ぶ前に革のひもが切れましたか。",
+      "answer": "Did the leather strap snap before the horse could leap?",
+      "reason": "最初の用例と比べましょう。The leather strap snapped as the horse leapt over the gate.　as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing"
+      ],
+      "targets": [
+        "L08-U04.usage.leap",
+        "L08-U04.scene.leap",
+        "L08-U04.scene.snap",
+        "L08-U04.scene.leather"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.refugee.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。チームは難民の記録を非公開にすると誓ったのですか。",
+      "answer": "Did the team swear to keep the refugee records private?",
+      "reason": "最初の用例と比べましょう。Volunteers swore to protect the privacy of refugees.　swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "objectiveRefs": [
+        "L08-U04-goal-writing"
+      ],
+      "targets": [
+        "L08-U04.usage.refugee",
+        "L08-U04.scene.refugee",
+        "L08-U04.scene.swear"
+      ]
+    },
+    {
+      "id": "L08-U04-audio-task-3",
+      "stage": "transfer",
+      "prompt": "元の信号経路と、ベルを外す場合の必要条件を英語でメモします。「写真が撮れないなら、ベルだけが壊れたと分かりますか」にも口頭で応じます。",
+      "answer": "The signal goes from the clock to the bell, which starts the camera. Without the bell, we need a direct connection between the clock and the camera. We can't tell which part failed just from a missing picture. We should check the clock and the camera too.",
+      "reason": "元はベルを経由し、ベルなしで撮るにはカメラを時計に直接つなぐ必要があります。only if は必要な条件を示すだけで、時計やカメラが故障していても撮れるという保証ではありません。　音声を確認　The clock sends a signal to the bell, which starts the camera. // If we remove the bell, can we still take pictures? // Only if we connect the camera directly to the clock.　一人目「時計がベルに信号を送り、そのベルがカメラを起動します」。二人目「ベルを外しても写真を撮れますか」。一人目「カメラを時計に直接つなぐ場合に限ります」。",
+      "objectiveRefs": [
+        "L08-U04-goal-listening",
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ],
+      "sentenceRef": "L08-U04.listening.4"
+    },
+    {
+      "id": "L08-U04-transfer",
+      "stage": "transfer",
+      "prompt": "温室の設計変更です。Before: The wall display and the fan both read the sensor directly. After: The fan reads a value that the wall display sends every minute. The display still reads the sensor directly. 変更後の風量調整に必要な経路を英文で図に添えます。「表示装置が止まっても以前と同じですよね」と聞かれたら、止まるものと、仕様からは読めないことを区別して答えます。",
+      "answer": "The fan needs a value that comes from the sensor through the wall display. If the display stops sending updates, the fan will get no new values. The design doesn't say whether the fan keeps running at its last speed.",
+      "reason": "経路の変更からは更新停止が見込めます。制御用の値が来ない場合に機器がどう振る舞うかは別の仕様です。",
+      "objectiveRefs": [
+        "L08-U04-goal-reading",
+        "L08-U04-goal-writing",
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.focus.component",
+        "L08-U04.architecture",
+        "L08-U04.sound.compound"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.summarize.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。遅延の確率を要約し、不確かさの原因を一つ述べてください。",
+      "answer": "Summarize the probability of a delay and explain one source of uncertainty.",
+      "reason": "最初の用例と比べましょう。Summarize the uncertainty in our estimate of the probability of failure.　probability of の後に起こり得る出来事を置きます。確率の推定値と、その推定値をどれくらい正確に絞れたかは別々に示します。",
+      "objectiveRefs": [
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.usage.summarize",
+        "L08-U04.scene.summarize",
+        "L08-U04.scene.uncertainty",
+        "L08-U04.scene.probability"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.leap.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。犬が前に跳び、革のひもが切れました。その二つの出来事はどう関わっていますか。",
+      "answer": "The dog leapt forward and the leather strap snapped. What connects those two events?",
+      "reason": "最初の用例と比べましょう。The leather strap snapped as the horse leapt over the gate.　as はここでは二つの動きの重なりを示します。leapt は leap の過去形の一つで、leaped も使われます。",
+      "objectiveRefs": [
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.usage.leap",
+        "L08-U04.scene.leap",
+        "L08-U04.scene.snap",
+        "L08-U04.scene.leather"
+      ]
+    },
+    {
+      "id": "L08-U04.usage.refugee.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。難民のプライバシーを守ると誓いました。設計のどの部分がその約束を支えるか説明します。",
+      "answer": "We swore to protect the privacy of refugees. Explain which parts of the design support that promise.",
+      "reason": "最初の用例と比べましょう。Volunteers swore to protect the privacy of refugees.　swear to の後ろは誓う行為です。強い言葉で約束することと、どんな仕組みで守るかは区別します。",
+      "objectiveRefs": [
+        "L08-U04-goal-speaking"
+      ],
+      "targets": [
+        "L08-U04.usage.refugee",
+        "L08-U04.scene.refugee",
+        "L08-U04.scene.swear"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U04.column.1",
+      "title": "どれが警報を鳴らしたのか",
+      "category": "統語論・指示対象",
+      "depth": "phenomenon",
+      "summaryQuestion": "コンマの後の which は、必ずその直前にある部品の名前を指しているか。",
+      "requiredUnitRefs": [
+        "L08-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U04-goal-reading",
+        "L08-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "コンマの後の which は、必ずその直前にある部品の名前を指しているか。",
+          "answerRefs": [
+            "L08-U04.column.1.p2",
+            "L08-U04.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U04.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U04.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U04.column.1.p1",
+          "type": "connection",
+          "body": "設備の図を渡され、次の一文を読みます。We replaced the sensor, which triggered the alarm.（センサーを交換しました。それが警報を作動させました）。警報の直前に何を置きますか。センサーそのものでしょうか。それとも、交換したという出来事でしょうか。どちらを選ぶかによって、次に設計担当に尋ねたい質問が変わります。"
+        },
+        {
+          "id": "L08-U04.column.1.p2",
+          "type": "mechanism",
+          "body": "本編の関係節で使った手順を試します。which を the sensor に戻せば The sensor triggered the alarm. で、センサーが警報を作動させたことになります。別の戻し方は The replacement triggered the alarm. です。こちらは、もとの文にある交換という出来事全体を、名詞で言い直しています。部品の名前が警報の前に出てきたという事実だけでは、どの大きさのまとまりを受けるか決まりません。"
+        },
+        {
+          "id": "L08-U04.column.1.p3",
+          "type": "evidence",
+          "body": "ブリティッシュ・カウンシルの文法解説は、関係節で補足できるものとして、人や物と並べて状況を挙げています。そこで設計を二通り想像します。一つは、温度が高くなるとセンサーが直接警報を作動させる設計で、交換前に古いセンサーが何度も警報を鳴らしたという報告です。もう一つは、どの部品を交換しても点検が必要なことを知らせる仕組みで、交換したこと自体がきっかけになりました。"
+        },
+        {
+          "id": "L08-U04.column.1.p4",
+          "type": "alternative",
+          "body": "「交換してから鳴ったと書けば後者に絞れる」という案も試します。新しいセンサーが、取り付けた直後に高い温度を測ったケースでも、警報は交換後に鳴ります。時刻だけを補っても足りません。逆に、取り外した部品が原因だったことをはっきりさせたければ、We replaced the sensor that had triggered the alarm.（警報を作動させたセンサーを交換しました）と言い換えられます。"
+        },
+        {
+          "id": "L08-U04.column.1.p5",
+          "type": "limitations",
+          "body": "最初の英文には二つの候補を検討する余地があります。もし日本語で「交換しました。すると警報が鳴りました」と訳せば、時間の順序を一つ足していることにも注意してください。Was it the sensor itself or the act of replacing it?（センサーそのものですか、それとも交換したことですか）と尋ね、機器の間を結ぶ線なのか、保守の手順を説明する注記なのかを分けてから図に戻りましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U04.column.1.c1",
+          "statement": "関係節は人や物に加えて、ある状況について情報を補うためにも使える。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aRel",
+              "locator": "Two kinds of relative clause、2 の人・物・状況への補足と which の例",
+              "relation": "交換した物と交換という出来事を別々の文の主語に置いて、解釈による記録の差を検討した。"
+            }
+          ],
+          "limitations": "自作例でどちらが先に解釈されるかの頻度や、本物の装置の作動条件を示す資料ではない。",
+          "blockRef": "L08-U04.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aRel"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U04.column.2",
+      "title": "二つ目の名詞が目立つ部品名",
+      "category": "音韻論・複合語",
+      "depth": "phenomenon",
+      "summaryQuestion": "複合名詞で前の要素が目立つことが多いなら、後ろの要素が目立つ部品名は聞き誤りか。",
+      "requiredUnitRefs": [
+        "L08-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U04-goal-reading",
+        "L08-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "複合名詞で前の要素が目立つことが多いなら、後ろの要素が目立つ部品名は聞き誤りか。",
+          "answerRefs": [
+            "L08-U04.column.2.p2",
+            "L08-U04.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U04.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U04.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U04.column.2.p1",
+          "type": "connection",
+          "body": "部品の一覧を読み上げます。紙を入れる paper bag と、紙でできた paper bag を別の品として区別したい人が、前の語を強くするか後ろを強くするかで、入れる物と材料を伝え分けようとしています。本編では初めの要素を目立たせる読み方を練習しました。二つの名詞の関係は、どこが強く聞こえるかをどこまで予測するのでしょうか。"
+        },
+        {
+          "id": "L08-U04.column.2.p2",
+          "type": "mechanism",
+          "body": "まず部品の図に戻ります。名詞を二つ並べたとき、前の語が後ろの物の材料を表す場合も、使う相手や目的を表す場合もあります。glass tube がガラス製の管、test tube が試験に使う管なら、同じ tube で終わっていても前の語の役割が違います。発音を比べるときには、どちらを訂正したくて強く読んだかといった場面の違いにも注意が要ります。"
+        },
+        {
+          "id": "L08-U04.column.2.p3",
+          "type": "evidence",
+          "body": "Plag らは、ラジオのニュースで使われた複合名詞について、高さや長さなどの音響的な特徴から、どちらが目立って聞こえるかを推定して比べました。前の名詞が後ろの物の材料を表す組では、平均すると後ろの要素が目立つ側への偏りが観察されました。ところが、前の要素が後ろの物を作る側を表す関係では、予想された同じ向きの偏りが出ませんでした。意味の関係を一括りにはできません。"
+        },
+        {
+          "id": "L08-U04.column.2.p4",
+          "type": "alternative",
+          "body": "では、後ろが強い組では、一語ずつの強さの差が大きいのでしょうか。原典は平均の読み方に注意を促しています。十例のうち後ろが目立つものが三例から六例に増えれば、一例の中での強さの差を変えなくても、平均を後ろの側へ動かせます。これは考え方を見るための仮の数字です。研究者はこの平均の違いを主に、どちらが目立つ型が多いかの違いとして読んでいます。"
+        },
+        {
+          "id": "L08-U04.column.2.p5",
+          "type": "limitations",
+          "body": "二番目が目立って聞こえたというだけで聞き誤りとは言えません。一方で、特定の語を好きなように強めれば材料と目的を自由に区別できるという結果でもありません。とくに paper bag は紙袋というなじみのある名前です。別の使い道を指定するなら a bag for waste paper（古紙を入れる袋）のように役割を言葉にして、強勢だけに仕事を任せず伝えましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U04.column.2.c1",
+          "statement": "材料を表す関係では平均評定値が後ろの要素が目立つ側へ偏る一方、作る側を表す関係では予想された同方向の偏りが認められなかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aCompoundStudy",
+              "locator": "図1後の平均評定値の解釈、表4と直後の N2 IS MADE OF N1 と N1 MAKES N2",
+              "relation": "作例で材料と用途を区別し、平均の差が一例内の強弱差の増大を意味しないことを検査した。"
+            }
+          ],
+          "limitations": "ラジオニュースでの集計から、任意の部品名の発音を決定したり、意味を強勢のみで判別したりはできない。",
+          "blockRef": "L08-U04.column.2.p3"
+        },
+        {
+          "id": "L08-U04.column.2.c2",
+          "statement": "複合名詞の一般的な強勢の型として、最初の要素を強く読む形が示されている。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "aCompound",
+              "locator": "複合名詞の形と The usual spoken stress pattern から始まる文",
+              "relation": "本編で試した一般的な傾向を、材料の関係にある場合にも一律に当てはめられるか検討した。"
+            }
+          ],
+          "limitations": "各語や語の組み合わせの音調を一律に指定するものではない。",
+          "blockRef": "L08-U04.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aCompoundStudy",
+        "aCompound"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

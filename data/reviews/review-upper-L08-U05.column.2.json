@@ -1,0 +1,29 @@
+{
+  "id": "review-upper-L08-U05.column.2",
+  "schemaVersion": 1,
+  "entityId": "L08-U05.column.2",
+  "contentHash": "78819f7c3210a260f24bf5f863f3ed37664d27e4e0aa94476fe8e6e4eaa0d6c0",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSwitch",
+      "locator": "The Green Book、Sensitivity analysis and switching values",
+      "check": "前提の値を変え、当初の選好と別案の優劣が変わる境目を探す問いを確認。機械の架空の価格では十八回で等しく、追加費用があれば二十三回から購入有利。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一回当たりの費用が下がっても購入に切り替える境界は別と説明。十二・二十四回に加えて部品代が二十回の判断を反転させる検算も成立。金額以外の可否は別途要る。"
+}

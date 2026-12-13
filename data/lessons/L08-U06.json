@@ -1,0 +1,1709 @@
+{
+  "schemaVersion": 1,
+  "id": "L08-U06",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucConcern",
+    "ucChallenge",
+    "ucFall",
+    "ucDelay",
+    "ucReview",
+    "ngsl"
+  ],
+  "introduction": "提案が解こうとする問題には納得しても、そのやり方には心配が残ることがあります。設計を見直す席で、通したい部分と、そのままでは通せない部分を相手に伝えます。相手が別の事情を持ち出したら、どこを改められるでしょうか。",
+  "summary": "相手は心配を解消するために何を試せばよいでしょう。提案した人を主語にした非難になっていたら、問題が起きる条件を主語にして書き直します。口頭では控えめな言い方に加えて具体的な変更点まで聞こえたか、相手に確かめます。",
+  "words": [
+    {
+      "id": "L08-U06.focus.concern",
+      "lemma": "concern",
+      "pos": "名詞",
+      "forms": [
+        "concern",
+        "concerns"
+      ],
+      "ipa": "/kənˈsɝn/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U06-term-concern",
+        "rightsRef": "formant",
+        "sha256": "577ffba23a4eabda18dd6cf28db4fa21da22ec91e9477692a4abf4f71ad1ef6c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "懸念、気がかりな点",
+      "register": "設計に対する心配を一つ挙げるなら a concern、いくつかあれば concerns と言えます。concern about の後ろに対象、My concern is that の後ろに心配の内容を文で示せます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 303。語義別の順位ではありません。",
+      "pattern": "One map should be enough. // I'm not so sure. My concern is that children can't see over the counter. What about a second map lower down?　一人目「地図は一枚で足りるでしょう」。二人目「そうでしょうか。子どもたちはカウンター越しに見られないのが気がかりです。もう一枚、低い位置に置いたらどうですか」。",
+      "exampleRef": "L08-U06.worked"
+    },
+    {
+      "id": "L08-U06.scene.wander",
+      "lemma": "wander",
+      "pos": "動詞",
+      "forms": [
+        "wander",
+        "wandered"
+      ],
+      "ipa": "/ˈwɑndɚ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U06-term-wander",
+        "rightsRef": "formant",
+        "sha256": "b7534105f4c40eb84970c49514cc2f68a6b27924358c8bcc4101e447f2eb75ba",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "歩き回る",
+      "register": "subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "selection": "NGSL 1.2 見出し順位 2747。語義別の順位ではありません。",
+      "pattern": "Who wandered through the old empire and subsequently drew these maps?　かつての帝国を歩き回り、その後これらの地図を描いたのは誰ですか。",
+      "exampleRef": "L08-U06.usage.wander.example"
+    },
+    {
+      "id": "L08-U06.scene.empire",
+      "lemma": "empire",
+      "pos": "名詞",
+      "forms": [
+        "empire"
+      ],
+      "ipa": "/ˈɛmpaɪr/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U06-term-empire",
+        "rightsRef": "formant",
+        "sha256": "628276d45ad00d3484a9d66e19a22d07573537a1532b29e6c10a789b7da8cd46",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "帝国",
+      "register": "subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "selection": "NGSL 1.2 見出し順位 2748。語義別の順位ではありません。",
+      "pattern": "Who wandered through the old empire and subsequently drew these maps?　かつての帝国を歩き回り、その後これらの地図を描いたのは誰ですか。",
+      "exampleRef": "L08-U06.usage.wander.example"
+    },
+    {
+      "id": "L08-U06.scene.subsequently",
+      "lemma": "subsequently",
+      "pos": "副詞",
+      "forms": [
+        "subsequently"
+      ],
+      "ipa": "/ˈsʌbsəkwəntli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L08-U06-term-subsequently",
+        "rightsRef": "formant",
+        "sha256": "19138b13e58adeef5f7fe51e94e36185b368d594bcee4e2a9ec5d1dd844239a3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "その後",
+      "register": "subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "selection": "NGSL 1.2 見出し順位 2749。語義別の順位ではありません。",
+      "pattern": "Who wandered through the old empire and subsequently drew these maps?　かつての帝国を歩き回り、その後これらの地図を描いたのは誰ですか。",
+      "exampleRef": "L08-U06.usage.wander.example"
+    },
+    {
+      "id": "L08-U06.scene.attendance",
+      "lemma": "attendance",
+      "pos": "名詞",
+      "forms": [
+        "attendance"
+      ],
+      "ipa": "/əˈtɛndəns/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U06-term-attendance",
+        "rightsRef": "formant",
+        "sha256": "210f11bd1d8ea7594b3fb7d211dc43d8b8f603fd2bebce31c650c6a9ac812a12",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "出席",
+      "register": "suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "selection": "NGSL 1.2 見出し順位 2751。語義別の順位ではありません。",
+      "pattern": "Would you suspend the attendance requirement during repairs?　修理中は出席義務を一時的に外しますか。",
+      "exampleRef": "L08-U06.usage.attendance.example"
+    },
+    {
+      "id": "L08-U06.scene.suspend",
+      "lemma": "suspend",
+      "pos": "動詞",
+      "forms": [
+        "suspend",
+        "suspended"
+      ],
+      "ipa": "/səˈspɛnd/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L08-U06-term-suspend",
+        "rightsRef": "formant",
+        "sha256": "1f58c2d2267ac1f6e9621a324fabf863549f001f8c9c20df333847eba7a32b85",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一時停止する",
+      "register": "suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "selection": "NGSL 1.2 見出し順位 2754。語義別の順位ではありません。",
+      "pattern": "Would you suspend the attendance requirement during repairs?　修理中は出席義務を一時的に外しますか。",
+      "exampleRef": "L08-U06.usage.attendance.example"
+    },
+    {
+      "id": "L08-U06.scene.ownership",
+      "lemma": "ownership",
+      "pos": "名詞",
+      "forms": [
+        "ownership"
+      ],
+      "ipa": "/ˈoʊnɚʃɪp/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U06-term-ownership",
+        "rightsRef": "formant",
+        "sha256": "0bb1faa350741a9c1aa55f5ce7d30c915c01c0c91d9f1529cf7d310da774a83a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "所有権",
+      "register": "ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2752。語義別の順位ではありません。",
+      "pattern": "Is ownership of a functional camera really a necessary qualification?　使えるカメラの所有が本当に必要な資格でしょうか。",
+      "exampleRef": "L08-U06.usage.ownership.example"
+    },
+    {
+      "id": "L08-U06.scene.qualification",
+      "lemma": "qualification",
+      "pos": "名詞",
+      "forms": [
+        "qualification"
+      ],
+      "ipa": "/ˌkwɑləfəˈkeɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L08-U06-term-qualification",
+        "rightsRef": "formant",
+        "sha256": "6d70f7bc7c2c299960b45a3ec4ed299694c1dad7158fb41ce0c31c81f124b25f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "資格",
+      "register": "ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2753。語義別の順位ではありません。",
+      "pattern": "Is ownership of a functional camera really a necessary qualification?　使えるカメラの所有が本当に必要な資格でしょうか。",
+      "exampleRef": "L08-U06.usage.ownership.example"
+    },
+    {
+      "id": "L08-U06.scene.functional",
+      "lemma": "functional",
+      "pos": "形容詞",
+      "forms": [
+        "functional"
+      ],
+      "ipa": "/ˈfʌŋkʃənəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L08-U06-term-functional",
+        "rightsRef": "formant",
+        "sha256": "7b288cca99cfc960af03f917595977cb4faba58dfb4d5fbbfa8d2776767929ad",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "きちんと動く",
+      "register": "ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "selection": "NGSL 1.2 見出し順位 2755。語義別の順位ではありません。",
+      "pattern": "Is ownership of a functional camera really a necessary qualification?　使えるカメラの所有が本当に必要な資格でしょうか。",
+      "exampleRef": "L08-U06.usage.ownership.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L08-U06.objection",
+      "form": "I take your point, but … ／ I'm not so sure. ／ My concern is that ＋ 心配している内容",
+      "meaning": "初めの形では、相手の言い分を理解したと示した上で異議を続けられます。二つ目は「そうでしょうか」と判断を控える言い方です。何に反対しているのかは、次の具体例や提案で伝えます。",
+      "conditions": "利点を一つ自分の言葉で述べます。次に、どんな状況で誰が困るかを挙げてみます。懸念だけで止めず、同じ目的を別の方法で達成できないか、相手が検討できる形で問いかけます。",
+      "contrast": "I'm not sure when the train leaves. は発車時刻に自信がないという発言です。相手が提案をした直後の I'm not so sure. には、その案を疑問視する読みが生まれます。",
+      "exampleRef": "L08-U06.worked"
+    },
+    {
+      "id": "L08-U06.usage.wander",
+      "lexicalRefs": [
+        "L08-U06.scene.wander",
+        "L08-U06.scene.empire",
+        "L08-U06.scene.subsequently"
+      ],
+      "form": "We wandered through the ruins of the empire and subsequently wrote a guide.",
+      "meaning": "私たちは帝国の遺跡を歩き回り、その後案内書を書きました。",
+      "conditions": "subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "contrast": "Who wandered through the old empire and subsequently drew these maps?　かつての帝国を歩き回り、その後これらの地図を描いたのは誰ですか。",
+      "exampleRef": "L08-U06.usage.wander.example"
+    },
+    {
+      "id": "L08-U06.usage.attendance",
+      "lexicalRefs": [
+        "L08-U06.scene.attendance",
+        "L08-U06.scene.suspend"
+      ],
+      "form": "The school suspended the attendance rule for a week.",
+      "meaning": "学校は一週間、出席規則の適用を停止しました。",
+      "conditions": "suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "contrast": "Would you suspend the attendance requirement during repairs?　修理中は出席義務を一時的に外しますか。",
+      "exampleRef": "L08-U06.usage.attendance.example"
+    },
+    {
+      "id": "L08-U06.usage.ownership",
+      "lexicalRefs": [
+        "L08-U06.scene.ownership",
+        "L08-U06.scene.qualification",
+        "L08-U06.scene.functional"
+      ],
+      "form": "Ownership of a functional bicycle is the only qualification for membership.",
+      "meaning": "正常に動く自転車を所有していることが入会の唯一の資格です。",
+      "conditions": "ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "contrast": "Is ownership of a functional camera really a necessary qualification?　使えるカメラの所有が本当に必要な資格でしょうか。",
+      "exampleRef": "L08-U06.usage.ownership.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L08-U06.sound.stance",
+      "rule": "言い切りを避けて続きがあると伝えたいとき、sure の母音で声をいったん下げ、音節の終わりに向けて少し上げてみます。下降上昇調と呼ぶ動きです。その後にどんな疑問があるか言葉で続けます。",
+      "contrast": "同じ音の動きは、本当に判断がつかないときにも使えます。合成音声の高さが狙いどおりに動くとは限りません。聞き取れた懸念と変更案を照らし合わせ、強く反対しているかを音調だけで決めないようにします。",
+      "exampleRef": "L08-U06.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L08-U06.worked",
+      "en": "One map should be enough. // I'm not so sure. My concern is that children can't see over the counter. What about a second map lower down?",
+      "ja": "一人目「地図は一枚で足りるでしょう」。二人目「そうでしょうか。子どもたちはカウンター越しに見られないのが気がかりです。もう一枚、低い位置に置いたらどうですか」。",
+      "analysis": "二人目の sure の終わりで声を少し持ち上げ、懸念につなげます。地図を一枚にする案に疑問を示し、子どもが見られる高さに一枚加える案を出しました。",
+      "audio": {
+        "id": "L08-U06-line-0",
+        "rightsRef": "formant",
+        "sha256": "50510e602008fe7ee7fbb4fa05f9781a2a94232d687da6540bb5364e1922f969",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.objection"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "一枚の、一台の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜のはずだ"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "enough",
+          "gloss": "十分な"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "I am の短縮形"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "so",
+          "gloss": "それほど"
+        },
+        {
+          "surface": "sure",
+          "gloss": "確信している"
+        },
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "concern",
+          "senseRef": "L08-U06.focus.concern"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "children",
+          "gloss": "子どもたち"
+        },
+        {
+          "surface": "can't",
+          "gloss": "〜できない"
+        },
+        {
+          "surface": "see",
+          "gloss": "見る"
+        },
+        {
+          "surface": "over",
+          "gloss": "〜越しに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "counter",
+          "gloss": "カウンター"
+        },
+        {
+          "surface": "What",
+          "gloss": "何、提案を導く語"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "second",
+          "gloss": "二番目の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "lower",
+          "gloss": "もっと低い"
+        },
+        {
+          "surface": "down",
+          "gloss": "下に"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.listening.1",
+      "en": "We could share one desk. // I'm not so sure. We both teach online at noon.",
+      "ja": "一人目「机を一台、共用できるでしょう」。二人目「どうでしょうね。二人とも正午にオンラインで教えますよね」。",
+      "analysis": "sure で下げてから少し上げ、理由を言う余地を残します。授業時刻が重なると、机の交代利用は難しくなります。",
+      "audio": {
+        "id": "L08-U06-line-1",
+        "rightsRef": "formant",
+        "sha256": "fa54207ddfc32b89f6cf889ebabc46118c1380c51566fa8bb4e398c0e1ab0259",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.objection"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "could",
+          "gloss": "可能性や提案を示す"
+        },
+        {
+          "surface": "share",
+          "gloss": "共用する"
+        },
+        {
+          "surface": "one",
+          "gloss": "一枚の、一台の"
+        },
+        {
+          "surface": "desk",
+          "gloss": "机"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "I am の短縮形"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "so",
+          "gloss": "それほど"
+        },
+        {
+          "surface": "sure",
+          "gloss": "確信している"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "both",
+          "gloss": "二人とも"
+        },
+        {
+          "surface": "teach",
+          "gloss": "教える"
+        },
+        {
+          "surface": "online",
+          "gloss": "インターネットで"
+        },
+        {
+          "surface": "at",
+          "gloss": "時点を示す"
+        },
+        {
+          "surface": "noon",
+          "gloss": "正午"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.listening.2",
+      "en": "Let's use a bell to tell people when to move. // I like the idea of a signal. My concern is that the band might be too loud. // What if we raise a flag as well? // That could work.",
+      "ja": "一人目「移動する時をベルで知らせましょう」。二人目「合図をするのはいいですね。楽団の音が大きすぎるかもしれないのが心配です」。一人目「旗も掲げるのはどうですか」。二人目「それならうまくいくかもしれません」。",
+      "analysis": "signal は手段を限定しません。as well からベルも残し、could から可能性として受けていることが分かります。",
+      "audio": {
+        "id": "L08-U06-line-2",
+        "rightsRef": "formant",
+        "sha256": "7600df04be70db8972d7143ced2e8466b4368af7bf9d5825a5a3c0ebd74f55b8",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.objection"
+      ],
+      "tokens": [
+        {
+          "surface": "Let's",
+          "gloss": "〜しましょう"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "bell",
+          "gloss": "ベル"
+        },
+        {
+          "surface": "to",
+          "gloss": "目的や動作を示す"
+        },
+        {
+          "surface": "tell",
+          "gloss": "知らせる"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "when",
+          "gloss": "いつ"
+        },
+        {
+          "surface": "to",
+          "gloss": "目的や動作を示す"
+        },
+        {
+          "surface": "move",
+          "gloss": "移動する"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "like",
+          "gloss": "気に入る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "idea",
+          "gloss": "考え"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜という、〜の"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "signal",
+          "gloss": "合図"
+        },
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "concern",
+          "gloss": "懸念、気がかりな点"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "band",
+          "gloss": "楽団"
+        },
+        {
+          "surface": "might",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "be",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "loud",
+          "gloss": "音が大きい"
+        },
+        {
+          "surface": "What",
+          "gloss": "何、提案を導く語"
+        },
+        {
+          "surface": "if",
+          "gloss": "もし〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "raise",
+          "gloss": "掲げる"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "flag",
+          "gloss": "旗"
+        },
+        {
+          "surface": "as",
+          "gloss": "as well で〜も、as long as で〜なら"
+        },
+        {
+          "surface": "well",
+          "gloss": "as well で〜も"
+        },
+        {
+          "surface": "That",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "could",
+          "gloss": "可能性や提案を示す"
+        },
+        {
+          "surface": "work",
+          "gloss": "うまくいく"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.listening.3",
+      "en": "Let's send the team out in pairs. // I take your point about training new staff, but we have five people today. // Could I take two beginners with me? // Yes. That leaves two for the other route.",
+      "ja": "一人目「班を二人一組で送り出しましょう」。二人目「新人研修の件は分かりますが、今日は五人です」。一人目「私が初心者を二人連れていきましょうか」。二人目「はい。それならもう一つの経路に二人残ります」。",
+      "analysis": "but の先に残る五人という問題を、一組だけ三人にして解消しました。",
+      "audio": {
+        "id": "L08-U06-line-3",
+        "rightsRef": "formant",
+        "sha256": "9718315bcb1bd7ff0f0a0cf3326be6b8a5e648e1230b25993a695b95863d0942",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.objection"
+      ],
+      "tokens": [
+        {
+          "surface": "Let's",
+          "gloss": "〜しましょう"
+        },
+        {
+          "surface": "send",
+          "gloss": "送り出す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "out",
+          "gloss": "外に"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "pairs",
+          "gloss": "二人組"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "take",
+          "gloss": "理解する、連れていく"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "point",
+          "gloss": "言い分"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "training",
+          "gloss": "研修"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "staff",
+          "gloss": "職員"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "いる"
+        },
+        {
+          "surface": "five",
+          "gloss": "五人の"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "today",
+          "gloss": "今日"
+        },
+        {
+          "surface": "Could",
+          "gloss": "可能性や提案を示す"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "take",
+          "gloss": "理解する、連れていく"
+        },
+        {
+          "surface": "two",
+          "gloss": "二人の"
+        },
+        {
+          "surface": "beginners",
+          "gloss": "初心者たち"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜と一緒に"
+        },
+        {
+          "surface": "me",
+          "gloss": "私を、私に"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "That",
+          "gloss": "内容を導く、またはそれ"
+        },
+        {
+          "surface": "leaves",
+          "gloss": "残す"
+        },
+        {
+          "surface": "two",
+          "gloss": "二人の"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜に向けて"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "other",
+          "gloss": "もう一方の"
+        },
+        {
+          "surface": "route",
+          "gloss": "経路"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.listening.4",
+      "en": "We can save time by printing the labels in advance. // I'm not so sure. Half the orders changed yesterday. // Then let's print only the store addresses now. // Fine, as long as we can add the contents later.",
+      "ja": "一人目「ラベルを前もって印刷すれば時間を節約できます」。二人目「どうでしょう。昨日は注文の半分に変更がありました」。一人目「では今は店の住所だけ印刷しましょう」。二人目「後で中身を追記できるならいいですよ」。",
+      "analysis": "二人目の懸念で、事前に印刷する範囲が狭まりました。追記ができるか試すことと、できると確認済みであることを分けます。",
+      "audio": {
+        "id": "L08-U06-line-4",
+        "rightsRef": "formant",
+        "sha256": "9350d95daa8102b0b2ec6de7f64441fff16c027249280f4df1fc875a542cedba",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.objection"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "save",
+          "gloss": "節約する"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜によって"
+        },
+        {
+          "surface": "printing",
+          "gloss": "印刷すること"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "labels",
+          "gloss": "ラベル"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "advance",
+          "gloss": "in advance で事前に"
+        },
+        {
+          "surface": "I'm",
+          "gloss": "I am の短縮形"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "so",
+          "gloss": "それほど"
+        },
+        {
+          "surface": "sure",
+          "gloss": "確信している"
+        },
+        {
+          "surface": "Half",
+          "gloss": "半分"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "orders",
+          "gloss": "注文"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変更になった"
+        },
+        {
+          "surface": "yesterday",
+          "gloss": "昨日"
+        },
+        {
+          "surface": "Then",
+          "gloss": "それなら"
+        },
+        {
+          "surface": "let's",
+          "gloss": "〜しましょう"
+        },
+        {
+          "surface": "print",
+          "gloss": "印刷する"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "store",
+          "gloss": "店の"
+        },
+        {
+          "surface": "addresses",
+          "gloss": "住所"
+        },
+        {
+          "surface": "now",
+          "gloss": "今"
+        },
+        {
+          "surface": "Fine",
+          "gloss": "それでよい"
+        },
+        {
+          "surface": "as",
+          "gloss": "as well で〜も、as long as で〜なら"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜なら"
+        },
+        {
+          "surface": "as",
+          "gloss": "as well で〜も、as long as で〜なら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "add",
+          "gloss": "付け加える"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "contents",
+          "gloss": "中身"
+        },
+        {
+          "surface": "later",
+          "gloss": "後で"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.usage.wander.example",
+      "en": "We wandered through the ruins of the empire and subsequently wrote a guide.",
+      "ja": "私たちは帝国の遺跡を歩き回り、その後案内書を書きました。",
+      "analysis": "subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "audio": {
+        "id": "L08-U06-line-5",
+        "rightsRef": "formant",
+        "sha256": "1f68adedf42a3749accd3417559756ee592b04e44e28022a512cfdc78955a153",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.usage.wander"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "wandered",
+          "senseRef": "L08-U06.scene.wander"
+        },
+        {
+          "surface": "through",
+          "gloss": "〜の中を"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ruins",
+          "gloss": "遺跡"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "empire",
+          "senseRef": "L08-U06.scene.empire"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "subsequently",
+          "senseRef": "L08-U06.scene.subsequently"
+        },
+        {
+          "surface": "wrote",
+          "gloss": "書いた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内書"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.usage.attendance.example",
+      "en": "The school suspended the attendance rule for a week.",
+      "ja": "学校は一週間、出席規則の適用を停止しました。",
+      "analysis": "suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "audio": {
+        "id": "L08-U06-line-6",
+        "rightsRef": "formant",
+        "sha256": "4eb2288f6f6a0151468cae888fb07ffb6b9b195ed4411533738036a46301120e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.usage.attendance"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校"
+        },
+        {
+          "surface": "suspended",
+          "senseRef": "L08-U06.scene.suspend"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "attendance",
+          "senseRef": "L08-U06.scene.attendance"
+        },
+        {
+          "surface": "rule",
+          "gloss": "規則"
+        },
+        {
+          "surface": "for",
+          "gloss": "期間を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "week",
+          "gloss": "週"
+        }
+      ]
+    },
+    {
+      "id": "L08-U06.usage.ownership.example",
+      "en": "Ownership of a functional bicycle is the only qualification for membership.",
+      "ja": "正常に動く自転車を所有していることが入会の唯一の資格です。",
+      "analysis": "ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "audio": {
+        "id": "L08-U06-line-7",
+        "rightsRef": "formant",
+        "sha256": "3b97aad1c9fe7310178b3ea60da34c0473d864d94263cfcc70735f9211d8d882",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L08-U06.usage.ownership"
+      ],
+      "tokens": [
+        {
+          "surface": "Ownership",
+          "senseRef": "L08-U06.scene.ownership"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "functional",
+          "senseRef": "L08-U06.scene.functional"
+        },
+        {
+          "surface": "bicycle",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "only",
+          "gloss": "唯一の"
+        },
+        {
+          "surface": "qualification",
+          "senseRef": "L08-U06.scene.qualification"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のための"
+        },
+        {
+          "surface": "membership",
+          "gloss": "入会"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L08-U06-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I take your point about the cost. Could we compare the two plans before we choose? 安い案で決定したと記録できますか。",
+      "answer": "できません。費用の論点は認めて、選ぶ前に比較したいと求めています。",
+      "reason": "your point の後ろに費用の話があり、before we choose で選択をこれからのこととしています。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「レビュー・提案・反対意見」の手掛かりを探します。",
+      "answer": "I take your point, but … ／ I'm not so sure. ／ My concern is that ＋ 心配している内容",
+      "reason": "設計に対する心配を一つ挙げるなら a concern、いくつかあれば concerns と言えます。concern about の後ろに対象、My concern is that の後ろに心配の内容を文で示せます。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading",
+        "L08-U06-goal-listening",
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.scene.wander",
+        "L08-U06.scene.empire",
+        "L08-U06.scene.subsequently",
+        "L08-U06.scene.attendance",
+        "L08-U06.scene.suspend",
+        "L08-U06.scene.ownership",
+        "L08-U06.scene.qualification",
+        "L08-U06.scene.functional",
+        "L08-U06.objection",
+        "L08-U06.usage.wander",
+        "L08-U06.usage.attendance",
+        "L08-U06.usage.ownership",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「地図は一枚で足りるでしょう」。二人目「そうでしょうか。子どもたちはカウンター越しに見られないのが気がかりです。もう一枚、低い位置に置いたらどうですか」。",
+      "answer": "One map should be enough. // I'm not so sure. My concern is that children can't see over the counter. What about a second map lower down?",
+      "reason": "二人目の sure の終わりで声を少し持ち上げ、懸念につなげます。地図を一枚にする案に疑問を示し、子どもが見られる高さに一枚加える案を出しました。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading",
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06-completion",
+      "stage": "completion",
+      "prompt": "心配の中身を文で説明します。My concern is ___ the ink might fade. に that と about のどちらを入れますか。",
+      "answer": "that",
+      "reason": "the ink might fade は「インクが薄れるかもしれない」という文です。名詞を置くなら My concern is about the ink. と言えます。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading",
+        "L08-U06-goal-writing"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二人目が慎重になる理由を挙げ、異議の前置きを英語で復唱してください。",
+      "answer": "二人が同時に教えるためです。I'm not so sure.",
+      "reason": "sure で下げてから少し上げ、理由を言う余地を残します。授業時刻が重なると、机の交代利用は難しくなります。　音声を確認　We could share one desk. // I'm not so sure. We both teach online at noon.　一人目「机を一台、共用できるでしょう」。二人目「どうでしょうね。二人とも正午にオンラインで教えますよね」。",
+      "objectiveRefs": [
+        "L08-U06-goal-listening",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ],
+      "sentenceRef": "L08-U06.listening.1"
+    },
+    {
+      "id": "L08-U06.usage.wander.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。私たちは帝国の遺跡を歩き回り、その後案内書を書きました。",
+      "answer": "We wandered through the ruins of the empire and subsequently wrote a guide.",
+      "reason": "subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.usage.wander",
+        "L08-U06.scene.wander",
+        "L08-U06.scene.empire",
+        "L08-U06.scene.subsequently"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.attendance.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。学校は一週間、出席規則の適用を停止しました。",
+      "answer": "The school suspended the attendance rule for a week.",
+      "reason": "suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.usage.attendance",
+        "L08-U06.scene.attendance",
+        "L08-U06.scene.suspend"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.ownership.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。正常に動く自転車を所有していることが入会の唯一の資格です。",
+      "answer": "Ownership of a functional bicycle is the only qualification for membership.",
+      "reason": "ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.usage.ownership",
+        "L08-U06.scene.ownership",
+        "L08-U06.scene.qualification",
+        "L08-U06.scene.functional"
+      ]
+    },
+    {
+      "id": "L08-U06-processing",
+      "stage": "processing",
+      "prompt": "The museum plans to replace the written instructions beside each machine with a short film. Its designer writes, “Visitors will see exactly how the parts move. There will be no need to read a long page before they can start.”\n\nA guide replies, “Watching the parts move would certainly help. My concern is that visitors who miss a step will have to watch the entire film again. Could we still show each step in writing?”\n\nThe designer says, “There isn't room for both a screen and a printed page. But the screen can display words as well as pictures.” 両者の関心が一致する点、一方が残したいもの、却下された組み合わせを区別します。両者に受け入れられそうな修正を英語で提案してください。",
+      "answer": "動きを映像で見せる利点は共通です。案内係が残したいのは文字で手順を見られることです。画面と印刷した紙を両方置く場所はありません。Could we let visitors pause the film and choose a written step on the screen?",
+      "reason": "案内係は紙での印刷までは求めていません。画面で手順を選べれば、見逃した人のために最初から再生する必要もなくなります。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06-audio-task-1",
+      "stage": "listening",
+      "prompt": "誰がどの手段を加えましたか。案が変わった理由と、決定したかどうかを答えます。",
+      "answer": "一人目がベルに旗を加えました。楽団の音でベルが聞こえにくい可能性を二人目が指摘し、補う案に前向きな反応がありました。決定とは明示されていません。",
+      "reason": "signal は手段を限定しません。as well からベルも残し、could から可能性として受けていることが分かります。　音声を確認　Let's use a bell to tell people when to move. // I like the idea of a signal. My concern is that the band might be too loud. // What if we raise a flag as well? // That could work.　一人目「移動する時をベルで知らせましょう」。二人目「合図をするのはいいですね。楽団の音が大きすぎるかもしれないのが心配です」。一人目「旗も掲げるのはどうですか」。二人目「それならうまくいくかもしれません」。",
+      "objectiveRefs": [
+        "L08-U06-goal-listening"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ],
+      "sentenceRef": "L08-U06.listening.2"
+    },
+    {
+      "id": "L08-U06-writing",
+      "stage": "writing",
+      "prompt": "図書館の音楽会で入り口の行列を短くするため、二つの扉で受付をします。初案は一人の職員が両方を見る案ですが、扉の間には壁があります。反対する箇所を絞って設計者に書き、追加の職員を呼べないと言われたら新案を一文加えてください。",
+      "answer": "Two doors could reduce the wait. My concern is that one person can't see both doors because of the wall. Could we check tickets before the line splits?",
+      "reason": "相手の目的を待ち時間に置き、壁による死角を挙げます。分かれる前の受付は人員の追加が不要ですが、待ち時間も減るかは試す必要があります。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection"
+      ]
+    },
+    {
+      "id": "L08-U06-speaking",
+      "stage": "speaking",
+      "prompt": "楽器を荷台に一列に並べて数えやすくする案です。長い楽器が収まりません。相手の意図を認めた上で、声を下げて上げる前置きから懸念を説明します。「数え間違いを防げれば並べ方は任せます」と言われたら、別の方法を提案して合意を求めます。",
+      "answer": "An easy count would help. One row? I'm not so sure. The long instruments won't fit. Could we number the cases and check them against a list instead? Would that work for you?",
+      "reason": "長い楽器の問題と、数えやすくする目的を分けました。番号と一覧を照合できれば、並べ方を変えて数を確かめられます。",
+      "objectiveRefs": [
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「地図は一枚で足りるでしょう」。二人目「そうでしょうか。子どもたちはカウンター越しに見られないのが気がかりです。もう一枚、低い位置に置いたらどうですか」。",
+      "answer": "One map should be enough. // I'm not so sure. My concern is that children can't see over the counter. What about a second map lower down?",
+      "reason": "言い切りを避けて続きがあると伝えたいとき、sure の母音で声をいったん下げ、音節の終わりに向けて少し上げてみます。下降上昇調と呼ぶ動きです。その後にどんな疑問があるか言葉で続けます。",
+      "objectiveRefs": [
+        "L08-U06-goal-listening",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ],
+      "sentenceRef": "L08-U06.worked"
+    },
+    {
+      "id": "L08-U06-audio-task-2",
+      "stage": "revisit",
+      "prompt": "二人目が認めた目的は何ですか。返事を受けて決まった組み合わせを、人数で説明してください。",
+      "answer": "新人の研修です。一人目と初心者二人の計三人、別の経路に二人です。",
+      "reason": "but の先に残る五人という問題を、一組だけ三人にして解消しました。　音声を確認　Let's send the team out in pairs. // I take your point about training new staff, but we have five people today. // Could I take two beginners with me? // Yes. That leaves two for the other route.　一人目「班を二人一組で送り出しましょう」。二人目「新人研修の件は分かりますが、今日は五人です」。一人目「私が初心者を二人連れていきましょうか」。二人目「はい。それならもう一つの経路に二人残ります」。",
+      "objectiveRefs": [
+        "L08-U06-goal-listening",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ],
+      "sentenceRef": "L08-U06.listening.3"
+    },
+    {
+      "id": "L08-U06.usage.wander.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。かつての帝国を歩き回り、その後これらの地図を描いたのは誰ですか。",
+      "answer": "Who wandered through the old empire and subsequently drew these maps?",
+      "reason": "最初の用例と比べましょう。We wandered through the ruins of the empire and subsequently wrote a guide.　subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing"
+      ],
+      "targets": [
+        "L08-U06.usage.wander",
+        "L08-U06.scene.wander",
+        "L08-U06.scene.empire",
+        "L08-U06.scene.subsequently"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.attendance.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。修理中は出席義務を一時的に外しますか。",
+      "answer": "Would you suspend the attendance requirement during repairs?",
+      "reason": "最初の用例と比べましょう。The school suspended the attendance rule for a week.　suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing"
+      ],
+      "targets": [
+        "L08-U06.usage.attendance",
+        "L08-U06.scene.attendance",
+        "L08-U06.scene.suspend"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.ownership.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。使えるカメラの所有が本当に必要な資格でしょうか。",
+      "answer": "Is ownership of a functional camera really a necessary qualification?",
+      "reason": "最初の用例と比べましょう。Ownership of a functional bicycle is the only qualification for membership.　ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "objectiveRefs": [
+        "L08-U06-goal-writing"
+      ],
+      "targets": [
+        "L08-U06.usage.ownership",
+        "L08-U06.scene.ownership",
+        "L08-U06.scene.qualification",
+        "L08-U06.scene.functional"
+      ]
+    },
+    {
+      "id": "L08-U06-audio-task-3",
+      "stage": "transfer",
+      "prompt": "担当者に英語で、修正の理由と今できる作業を条件付きで伝えます。「何を試せばいいですか」と聞かれたら、英語で提案を返してください。",
+      "answer": "Half the orders changed yesterday. We can print the store addresses now if we can add the contents later. Could we test that with one label?",
+      "reason": "二人目の懸念で、事前に印刷する範囲が狭まりました。追記ができるか試すことと、できると確認済みであることを分けます。　音声を確認　We can save time by printing the labels in advance. // I'm not so sure. Half the orders changed yesterday. // Then let's print only the store addresses now. // Fine, as long as we can add the contents later.　一人目「ラベルを前もって印刷すれば時間を節約できます」。二人目「どうでしょう。昨日は注文の半分に変更がありました」。一人目「では今は店の住所だけ印刷しましょう」。二人目「後で中身を追記できるならいいですよ」。",
+      "objectiveRefs": [
+        "L08-U06-goal-listening",
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ],
+      "sentenceRef": "L08-U06.listening.4"
+    },
+    {
+      "id": "L08-U06-transfer",
+      "stage": "transfer",
+      "prompt": "開発側の案です。Let's play a sound when an order is ready. Customers can sit down while they wait. 店からは No sounds during the evening concerts. と返事が来ました。開発側に英語で、支持する目的と使えない時間帯を伝えてください。店側が「席から見える画面は一つあります」と答えたら、利用方法を英語で提案し、どの席で試すか尋ねます。",
+      "answer": "Letting customers sit while they wait makes sense. My concern is that we can't use sound during the evening concerts. Could we put the order numbers on the screen then? Which seats should we test it from?",
+      "reason": "演奏中に音を出せない条件だけが確定しています。画面がどの席からも読めることはまだ仮定です。",
+      "objectiveRefs": [
+        "L08-U06-goal-reading",
+        "L08-U06-goal-writing",
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.focus.concern",
+        "L08-U06.objection",
+        "L08-U06.sound.stance"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.wander.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。来館者は帝国の展示を見て回った後に地図を求めました。どう対応しますか。",
+      "answer": "The visitors wandered through the empire exhibit and subsequently requested a map. How would you respond?",
+      "reason": "最初の用例と比べましょう。We wandered through the ruins of the empire and subsequently wrote a guide.　subsequently は報告などで使う「その後」です。案内書を書いた理由まで読み取るには、その人の説明などが必要です。",
+      "objectiveRefs": [
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.usage.wander",
+        "L08-U06.scene.wander",
+        "L08-U06.scene.empire",
+        "L08-U06.scene.subsequently"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.attendance.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。委員会は出席規則の適用を停止しようとしています。もっと狭い範囲での例外を提案してください。",
+      "answer": "The board wants to suspend the attendance rule. Suggest a narrower exception.",
+      "reason": "最初の用例と比べましょう。The school suspended the attendance rule for a week.　suspend の対象はここでは規則の適用です。人を主語にして出席をやめることとは区別します。",
+      "objectiveRefs": [
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.usage.attendance",
+        "L08-U06.scene.attendance",
+        "L08-U06.scene.suspend"
+      ]
+    },
+    {
+      "id": "L08-U06.usage.ownership.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。クラブは使える船の所有を入会資格に挙げています。借りている人も含める方法を提案しましょう。",
+      "answer": "The club lists ownership of a functional boat as a qualification. Suggest a way to include renters.",
+      "reason": "最初の用例と比べましょう。Ownership of a functional bicycle is the only qualification for membership.　ownership of が求めるのは所有です。使えることを示す functional だけでは、借りた物か自分の物かは決まりません。",
+      "objectiveRefs": [
+        "L08-U06-goal-speaking"
+      ],
+      "targets": [
+        "L08-U06.usage.ownership",
+        "L08-U06.scene.ownership",
+        "L08-U06.scene.qualification",
+        "L08-U06.scene.functional"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L08-U06.column.1",
+      "title": "返事が遅れたから、反対なのか",
+      "category": "会話分析と応答の時間",
+      "depth": "phenomenon",
+      "summaryQuestion": "提案をしてから少し間が空いたとき、次に来るのが断りだと予測してよいのか。",
+      "requiredUnitRefs": [
+        "L08-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U06-goal-reading",
+        "L08-U06-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "提案をしてから少し間が空いたとき、次に来るのが断りだと予測してよいのか。",
+          "answerRefs": [
+            "L08-U06.column.1.p2",
+            "L08-U06.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U06.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L08-U06.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U06.column.1.p1",
+          "type": "connection",
+          "body": "会議で Can we try the new layout on Monday?（月曜に新しい配置を試せますか）と聞きました。いつもより長い間があります。断られると思ってすぐ火曜に変えてよいでしょうか。相手の返事を三通り想像します。すぐ No. と来る場合、間を置いて Well, yes, if the room is free.（そうですね、部屋が空いていれば）と来る場合、同じ間の後で I'm not so sure. We need more time. と来る場合です。"
+        },
+        {
+          "id": "L08-U06.column.1.p2",
+          "type": "mechanism",
+          "body": "二つ目と三つ目には、返事を遅らせる以外にも共通点があります。二つ目の相手は自分が引き受ける範囲を絞り、三つ目の相手は難色を示す前に言い切るのを避けています。どちらも簡単な一語の返事ではありませんが、一方は条件つきで応じ、もう一方は予定の変更を求めそうです。応じるか断るかという行動と、その返事に留保をつけるかという作り方の区別が必要です。"
+        },
+        {
+          "id": "L08-U06.column.1.p3",
+          "type": "evidence",
+          "body": "ケンドリックとトレイラは、電話での依頼や誘い、提案などに対する応答百九十五件を分析しました。留保を伴う受諾が三十六件、緩和を伴わない拒否が十八件ありました。この二群を別にした後でさえ、残る受諾と拒否の多くは、応答の最初の語や小辞までがおおむね零秒から〇・七秒という同じ時間帯にありました。著者らは、応答の間が行動そのものより返事の作り方と強く関連すると考えています。"
+        },
+        {
+          "id": "L08-U06.column.1.p4",
+          "type": "alternative",
+          "body": "では、もっと長い間ならどうでしょう。約〇・七秒を過ぎて始まる例は、単純な受諾では少なかった一方、留保を伴う受諾にも見つかりました。長く黙ると断ることが多い、という傾向があるとしても、条件を確認しながら引き受けようとしている人がいるかもしれません。逆に即座に断る例があれば、素早い返事は必ず賛成だという読みも崩れます。"
+        },
+        {
+          "id": "L08-U06.column.1.p5",
+          "type": "limitations",
+          "body": "この研究は、特定の会議での反対を一件ずつ判定する道具を作ったものではありません。通信による遅れもあり得る会議や、間を人為的に入れた合成音声ではなおさらです。月曜が無理と決めてしまう前に、返事の最後に来る条件まで待ちましょう。部屋さえ取れれば進められるという返事なら、別の日を探す前に空き状況を調べられます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U06.column.1.c1",
+          "statement": "分析対象百九十五件には留保つきの受諾三十六件と緩和なしの拒否十八件があり、別にした残りの受諾と拒否でも応答開始時間の分布は大きく重なる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucDelay",
+              "locator": "Data と Timing of Preferred and Dispreferred Formats、四種の応答を比較する図5・6前後",
+              "relation": "待ち時間から拒否だけを予測する案と、返事に留保があるかに注目する案を対照させた。"
+            }
+          ],
+          "limitations": "電話での行動と形式についての観察であり、設計会議の一つの間から話者の賛否を決められない。",
+          "blockRef": "L08-U06.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucDelay"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L08-U06.column.2",
+      "title": "レビューに答えたのに、同じ質問が戻った",
+      "category": "技術文書の読者と情報の所在",
+      "depth": "phenomenon",
+      "summaryQuestion": "設計の理由を聞かれ、レビュー欄では説明した。それでも本文を直す価値があるのはどんな場合か。",
+      "requiredUnitRefs": [
+        "L08-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L08-U06-goal-reading",
+        "L08-U06-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "設計の理由を聞かれ、レビュー欄では説明した。それでも本文を直す価値があるのはどんな場合か。",
+          "answerRefs": [
+            "L08-U06.column.2.p2",
+            "L08-U06.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L08-U06.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L08-U06.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L08-U06.column.2.p1",
+          "type": "connection",
+          "body": "画面上の一行ごとに予約票が一枚ずつ印刷されます。この画面を設計した人に、同僚が My concern is that two rows look identical. Could we remove one?（二行が同じに見えるのが気になります。一行を削れませんか）と書きました。返事は One is for the guest. The other is for the driver.（一方は来客用、もう一方は運転手用です）。同僚は納得しました。二枚を別々の人に渡すので、印刷直前に同じ内容が二行並ぶ仕組みだったのです。"
+        },
+        {
+          "id": "L08-U06.column.2.p2",
+          "type": "mechanism",
+          "body": "ここで設計文書の Two rows are printed for each booking.（予約一件につき二行印刷する）だけを残す案と、Print one copy for the guest and one for the driver.（来客用と運転手用を一部ずつ印刷する）に直す案を比べます。今の二人はどちらを読んでも理由を補えます。三か月後に仕様を引き継ぐ人は、どちらなら二行を誤って一行に減らさずに済むでしょうか。"
+        },
+        {
+          "id": "L08-U06.column.2.p3",
+          "type": "evidence",
+          "body": "グーグルのコードレビュー手引きでは、読み手に分からなかったコードについて説明を求めた場合、通常はコードを明確に書き直すことを勧めています。レビュー用の仕組みの中だけにある説明は、後からコードを読む人の助けになりにくいからです。この考え方を設計文書に借りると、どの時点の誰がどの情報を見られるかを比べられます。"
+        },
+        {
+          "id": "L08-U06.column.2.p4",
+          "type": "alternative",
+          "body": "同僚の専門知識が不足していただけという説明も考えられます。例えば、同じページの冒頭に配布先が明記され、各行にも配布先の見出しがあったとします。読み飛ばした人が一人いただけで毎行に理由を付け足せば、かえって変更時に直す場所を増やします。手引きにも、普通の読み手なら知っていることを、分野に不慣れな確認者に説明した場合などの例外があります。"
+        },
+        {
+          "id": "L08-U06.column.2.p5",
+          "type": "limitations",
+          "body": "そこで、レビューの履歴を隠して別の担当者に「一行にするとどこで困りますか」と尋ねます。二つの案で答えが変われば、理由を見える場所に置く価値を調べる手がかりになります。これは自作の確認方法で、改善が測定済みという意味ではありません。前提が共有されず、履歴なしでは配布先を復元できない場合にこそ、懸念を解いた説明を本文に戻す意味があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L08-U06.column.2.c1",
+          "statement": "手引きはコードの理解を妨げる箇所を通常はより明確に書き直すよう勧め、一般の読者には既知の事情を不慣れな確認者に説明した場合などを区別する。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucReview",
+              "locator": "How to write code review comments の Courtesy、Explain Why および Accepting Explanations",
+              "relation": "現在の二人と将来の担当者の差を、予約票の印刷仕様に置き換えて調べた。"
+            }
+          ],
+          "limitations": "特定の組織のコードレビューに関する助言。設計書への応用や効果の測定は原典の事実に含めない。",
+          "blockRef": "L08-U06.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucReview"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

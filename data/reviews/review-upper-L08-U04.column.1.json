@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L08-U04.column.1",
+  "schemaVersion": 1,
+  "entityId": "L08-U04.column.1",
+  "contentHash": "94d12eb40562580e1791a2ebfaa762829fb02e6589983e92ff2d205c7b21eb45",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRel",
+      "locator": "British Council、Two kinds of relative clause の1と2",
+      "check": "that が特定する働き、主語や目的語を関係節に重複させない注意、which が状況を受ける例を確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "時計が二経路に送る話とベル停止時のカメラの問いが試験の読解例に近かった。",
+      "resolution": "直列接続からベルを外すための必要条件に変更。which の受け先、直接接続の語注・問い・応答と、十分条件にはならない理由を再点検した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "関係節の受け先を機器と出来事に置き換え、交換後という時系列を足すだけでは解けない反例を示す。指示先と装置の事実を分けられる。"
+}
