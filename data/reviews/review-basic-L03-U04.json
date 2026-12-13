@@ -1,0 +1,41 @@
+{
+  "id": "review-basic-L03-U04",
+  "schemaVersion": 1,
+  "entityId": "L03-U04",
+  "contentHash": "9b8d1b664d70e76a9ea7f32cc4dc4bc6eea3e4af6f1cb15802b30ba21e9f3eca",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。all 33、both 128、of 4。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の数量代名詞。二つと四つの袋を話し分け、both と all の双方を代名詞として使用している。"
+    },
+    {
+      "sourceRef": "cgAdv4",
+      "locator": "Both with nouns、Both with pronouns、Both as a pronoun",
+      "check": "名詞の直前、所有限定詞と組む場合、of と代名詞、代名詞の後置型および代名詞単独の型を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "構文の「二つの対」は二組とも読める。",
+      "resolution": "「二つのうち両方だと強調するなら」に修正され、条件と再生課題で一致。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "both keys、both of them、them both を分け、両方と全体を選ぶ表現の成立条件を確認。",
+  "translation": "四袋全部が青いという範囲、椅子二脚と三脚の色別状態が原文と対応。指示範囲の曖昧さを処理課題で扱っている。",
+  "scope": "中学の数量代名詞。二つと四つの袋を話し分け、both と all の双方を代名詞として使用している。",
+  "audio": "both 語末の摩擦から弱い of への接続を、二つの語を分離し過ぎない練習として確認。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "カップ、鍵、カード、予備機への変更で対象の個数と全称の範囲を確認できる。提示された組の大きさを受けて答える必要がある。"
+}

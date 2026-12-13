@@ -1,0 +1,35 @@
+{
+  "id": "review-basic-L03-U11",
+  "schemaVersion": 1,
+  "entityId": "L03-U11",
+  "contentHash": "7b1fa7c9f31b356d0e467190bb52784cbc9bd75eb2762027f072fcb5003becb5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。at 23、about 37、eight 独立見出し外。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の日常の聞き取りと音声各項目を、集合連絡からの情報抽出、弱形と連結、訂正時の焦点、確認疑問の抑揚と No の区切りに対応付けられる。"
+    },
+    {
+      "sourceRef": "cgAdv11",
+      "locator": "About as a preposition、About as an adverb",
+      "check": "前置詞の話題用法と副詞の概算用法を照合。後者は時刻だけでなく数量にも及ぶが許容差の基準は指定されていない。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "at と about の共起が自然で、指定時刻と概算を対比し、by の期限と位置の用法も文脈ごとに示す。",
+  "translation": "取り消された時刻の否定、更新後の概算、ドアのそばという場所を全文訳と聴解の両方で照合した。",
+  "scope": "中学の日常の聞き取りと音声各項目を、集合連絡からの情報抽出、弱形と連結、訂正時の焦点、確認疑問の抑揚と No の区切りに対応付けられる。",
+  "audio": "at の強弱と about の先頭母音への接続を明示。抑揚は変種を許容し、合成音声を唯一の基準とはしていない。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "数値を変える課題と概算だけを変える対話が両方ある。読解では出発と到着、口頭では訂正前後を分けて聞き手に伝える構成。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "review-basic-L03-U02",
+  "schemaVersion": 1,
+  "entityId": "L03-U02",
+  "contentHash": "58851c779ab5516d46d8d02ee06d8dd8bf822d4800ab7831395d3a2634c197d8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。make 48、run 192、meeting 独立見出し外。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の高頻度の連語の使用。英作文で計画の作成と会議の進行を別の人に割り振る。個別の連語頻度は未測定。"
+    },
+    {
+      "sourceRef": "cgAdv2",
+      "locator": "Collocation の強弱の説明、Compare 表",
+      "check": "連語の強弱と比較表で wish の相手の制限、大きさを示す形容詞の広い範囲を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "processing の「受け取る側」は実際の受領まで確定したようにも読める。",
+      "resolution": "「一覧を誰のために作ったか」に修正後、受益者だけを問う表現になったと確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "run the meeting と run the test の目的語による違い、make と made の語形を確認。活動と成果を対比できる。",
+  "translation": "検査と計画の担当者の対応、各会議のための一覧という訳を照合した。",
+  "scope": "中学の高頻度の連語の使用。英作文で計画の作成と会議の進行を別の人に割り振る。個別の連語頻度は未測定。",
+  "audio": "弱い a と訂正時の焦点の移動を別々の読み方として提示している。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "名簿と予定表への置換、役割交換の打診で、既習の組を別の場面へ移す。資料作成と進行役を入れ替えないことが鍵。"
+}

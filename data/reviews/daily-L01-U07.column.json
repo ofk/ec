@@ -1,0 +1,35 @@
+{
+  "id": "daily-L01-U07.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U07.column",
+  "contentHash": "b79cf4218a8ea6ffd70a0010ecf3b86c056f5d8fa92f9a8f690d1abdf4576ef6",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "現在に規則的に起こること、一般性のある事実、頻度副詞の使い方を原資料に確認。take の例は本章の応用。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "原資料に take の語形表があるかのように読めた。",
+      "resolution": "本章の用例への適用に書き直し、資料の範囲と区別済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 17,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一回の実況と現在の習慣を比較し、転居前の記録を含む過半数説を反例で検討。語尾が頻度を符号化しないことを本編の通勤で説明。時間範囲の選択は自作例の解釈にとどめる。"
+}

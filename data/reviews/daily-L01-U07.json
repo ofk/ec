@@ -1,0 +1,46 @@
+{
+  "id": "daily-L01-U07",
+  "schemaVersion": 1,
+  "entityId": "L01-U07",
+  "contentHash": "ce12af1abc56d78bc48f67dda413660ff3d73d019aeae778592cce37204b0bb9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "現在に規則的に起こること、一般性のある事実、頻度副詞の使い方を原資料に確認。take の例は本章の応用。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。go 31、take 59、bus 810、usually 555。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "身近な日課を取り上げ、短い情報を伝える活動に対応。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "時制の現在形を通勤習慣として書く活動。定期性を分ける副詞を伴う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聞く原稿の take は三単現でない。",
+      "resolution": "goes と take の語末に合わせた説明に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "go by bus と take the bus の冠詞の差、単数主語での goes と takes、通常の頻度副詞の位置を確認。",
+  "translation": "usually のある文だけに「たいてい」等を対応させ、例外なしの断言を避けている。",
+  "scope": "面接の回答と通勤方法の記録で一人の人物と複数の習慣を対比する。",
+  "audio": "s5 で語尾の有声 /z/ と無声 /s/ が比較できる原稿。語尾に余分な母音を足さない点も適切。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "読解と聴解で立場と手段を替え、筆記と発話では本人や第三者の手段を表現する。"
+}

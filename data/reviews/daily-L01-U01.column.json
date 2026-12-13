@@ -1,0 +1,34 @@
+{
+  "id": "daily-L01-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U01.column",
+  "contentHash": "0892a0c57e9a993fb20c917e17e2fd12d7547085345becf208d0b628a37c4adc",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "冒頭と Common ergative verbs（start, stop）",
+      "check": "自動詞の主語と他動詞の目的語が対応するという冒頭記述、start・stop の列挙、閉める・沸かす例を確認。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "動詞ごとの型を比較し、歌唱の例で主語を保つ用法と交替を区別できることを確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "機器と動作者を入れ替えた際の一致の変化が、単なる主語の言い忘れという仮説を退ける。歌唱の例で省略とも比較。原因の不在や処理過程まで推定しない制限が妥当。"
+}

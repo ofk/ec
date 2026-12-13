@@ -1,0 +1,51 @@
+{
+  "id": "daily-L04-U10",
+  "schemaVersion": 1,
+  "entityId": "L04-U10",
+  "contentHash": "8c0b7945cfe2b0b9964fb6eeaf37ffc158366b62fd8893371439c37b68f6d9ce",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising の直接話法と要約",
+      "check": "会話の報告で引用と要約を並べた例を確認した。"
+    },
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Using Quotation Marks、Direct Quotations、米国式",
+      "check": "直接引用の正確性と記号の対、米国式のコンマ等の位置を照合。"
+    },
+    {
+      "sourceRef": "basicOne",
+      "locator": "one と ones の単数・複数、修飾語と組み合わせる例",
+      "check": "色の異なる車を選ぶ例など、修飾語と one の組で種類を指定する用法がある。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。say 30、reply 1108、quote 1433。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.36 符号",
+      "check": "符号の引用符を記録に補う筆記と、記号が区切る話者の理解が両方ある。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "窓口の desk の語釈だけ机だった。",
+      "resolution": "窓口に統一されたことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "引用の前後に発言者を置く型と質問で終わる引用を区別し、米国式として句読点を扱う。",
+  "translation": "発言者の my と mine、返事の I、話題を維持する it を別々に解釈し、持ち主と借り手を取り違えていない。",
+  "scope": "引用符を補う筆記と、引用中の話者の異なる三つの I を復元する読解を対応させている。",
+  "audio": "s4 で Kim と Lee が交替し、s5 では返答が質問となる。音高だけで人物を決めないという指示あり。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 8件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "引用符なしの出題は誤文を誤りとして明記。所有を示す発言と許可の問いを別々の話者の言葉として記録させる。"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "review-basic-L03-U07",
+  "schemaVersion": 1,
+  "entityId": "L03-U07",
+  "contentHash": "4cb992afc415f706fe3d2822314c2d9c5677e64a519797e63bb301dc4b4757a0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。buy 242、tell 103、for 12。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の二重目的語。me と one、me と the price を連続させて、直接目的語の代名詞・名詞の両型を作文で実演する。"
+    },
+    {
+      "sourceRef": "cgAdv7",
+      "locator": "Indirect objects 本文と動詞一覧",
+      "check": "Indirect objects の動詞一覧で give と tell が to 群、buy が for 群であることと、語順を変えた用例表を照合。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "buy と give の交替の違いを、購入と譲渡の物と人の順で説明。tell me the price は物の代わりに情報を扱う例になる。",
+  "translation": "切符の購入目的の人物と送り先を別々に保持。one は同種の一つ、it は対象の指定後という注釈も整合。",
+  "scope": "中学の二重目的語。me と one、me と the price を連続させて、直接目的語の代名詞・名詞の両型を作文で実演する。",
+  "audio": "for Ana と to Tom で前置詞を弱くする練習を確認。前置詞自体の訂正なら強く読めるとの補足がある。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "購入・送付に加え、教える情報を住所に置換している。書く側が誰のためか、誰に渡すかを区別する課題がある。"
+}

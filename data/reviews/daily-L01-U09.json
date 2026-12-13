@@ -1,0 +1,51 @@
+{
+  "id": "daily-L01-U09",
+  "schemaVersion": 1,
+  "entityId": "L01-U09",
+  "contentHash": "b6201b76bb4d1d335b62bad571eaa69fa865aebeb1b44ddd10b82e492b7c90ec",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "be の肯否疑問と do を使った一般動詞の質問を確認。所持 have の別形もある。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "三単現の does とその他の do を確認した。省略の分析は講義独自の適用である。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。do 21、you 10、yes 228、free 395。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "簡単な語句で質問と回答を交替する支援付きのやり取りに合う。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "小中の文構造対照で be・do による疑問文を確認。質問と返答の符号は筆記で扱う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聞き取りと口頭の役割や所持品、筆記の問いが練習と重なっていた。",
+      "resolution": "試験では運転手と鍵、空き時間と鍵の使用、空き時間とペンの所持に変更済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "一般動詞の問いに do、状態の問いに be を用い、返答では you から I へ視点が移る。肯定の文末で am を省かない。",
+  "translation": "free が空き時間についての問いであることを和訳し、準備・所持・必要を別々に判断できる。",
+  "scope": "役割メモ、上昇調、応答の句読点という三種の条件が実際の練習に入っている。",
+  "audio": "s4 では準備への否定とペンの必要性への肯定を照合。上昇調を唯一の正解としない。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "聞き取りで二つの返答を判別し、発話では役割メモで確認と応答を行う。"
+}

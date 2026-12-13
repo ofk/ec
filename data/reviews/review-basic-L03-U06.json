@@ -1,0 +1,41 @@
+{
+  "id": "review-basic-L03-U06",
+  "schemaVersion": 1,
+  "entityId": "L03-U06",
+  "contentHash": "20c98fa8b7a41247fb9eae1f353204141513634eee15a2a9bd5a3bc85404e2fe",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。become 141、keep 177、call 105。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の主語補語二形式と目的語補語二形式を、一つの英作文内で guide、Kay、dark、closed の四語により練習する。"
+    },
+    {
+      "sourceRef": "cgAdv6",
+      "locator": "Subject and object complements、Complements and adjuncts",
+      "check": "主語を説明する補語と目的語を説明する補語の原資料の区分と、形容詞を含む後者の例を確認した。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "They call her Kim. の二つの代名詞の語注が「それらは」「彼女の・彼女に」で文意と食い違う。",
+      "resolution": "They は「皆は」、her は「彼女を」への修正を確認。Kim と同じ人を指す目的語を保持。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "become の名詞・形容詞補語と、call や keep の目的語を述べる名詞・形容詞補語を自然な場面で使い分けている。",
+  "translation": "名付け、変化、維持の方向を全文訳で保持。kept the door open の状態維持を聞き取る解答も整合。",
+  "scope": "中学の主語補語二形式と目的語補語二形式を、一つの英作文内で guide、Kay、dark、closed の四語により練習する。",
+  "audio": "keep the room clean の末尾に新情報がある場合と、対象そのものを訂正する場合の読みを区別している。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "役職と呼び名、室内状態を与えて四形式を書かせる。前章までの give の目的語との比較をコラムで行うが試験には追加していない。"
+}

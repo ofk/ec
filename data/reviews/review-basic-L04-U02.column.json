@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L04-U02.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U02.column",
+  "contentHash": "c2cd908c6f7087e8cfac1339efa98c53060216ac1cdc3ed8e658b7213dc402e4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finalePassive",
+      "locator": "Grammar explanation、受身の焦点と作用者の省略",
+      "check": "British Council の焦点移動、行為者を省く事情、be と過去分詞、by 付きの例を確認。本文表示22〜45行の SHA-256 一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "行為者を残す受動文と、主語を特定できない能動文を並べて、情報量と構文選択の独立性を説明する。意図を推定する際に別の台帳や読み手の目的を調べるという検証方法も具体的。"
+}

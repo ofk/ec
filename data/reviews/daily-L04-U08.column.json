@@ -1,0 +1,34 @@
+{
+  "id": "daily-L04-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U08.column",
+  "contentHash": "3b1e130f1fae4dfb638998dd3b86de0187762cfc0ba03c32b41eea5d430f1129",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicTime",
+      "locator": "Talking about the future と Making hypotheses",
+      "check": "未来の時と条件で現在形を使い、仮定で過去形を使う区別を照合。意志の will の例外があるため「通常」とするのが妥当。"
+    },
+    {
+      "sourceRef": "basicWish",
+      "locator": "Wishes と Hypotheses の現在・未来の用法",
+      "check": "wish の現在の願いと過去形、現在・未来の仮定と would/could、were の用例を確認した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "昨日の所持と今の仮定を分け、今を表す副詞と過去形の共存を説明する。if があっても現在形を取り、なくても願いで過去形を取れることが機能の対比に効く。心理的な距離は整理の見方に限定。"
+}

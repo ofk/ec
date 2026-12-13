@@ -1,0 +1,34 @@
+{
+  "id": "daily-L01-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U10.column",
+  "contentHash": "686a73dcb2e070a9c5e1c99ff94acf00195f2503d3084305d462cdea5d79b8c8",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "who などを用いて対象を問うときと動作主を問うときの差が該当節で明示されている。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "who を主語にして do や does を用いない肯定の疑問文と通常の do の用法を照合。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "名前を普通の文に戻す検査で空いている役割を特定し、who という語の性質に帰する説明と区別する。be の疑問も反例に扱い、聞き返しまで一般化しない。"
+}

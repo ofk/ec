@@ -1,0 +1,29 @@
+{
+  "id": "daily-L04-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U11.column",
+  "contentHash": "a07a83214708cca17673c65b690fd736fb024767c557c168730de87289c29642",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSteps",
+      "locator": "Transitions within paragraphs の順序と因果の分類",
+      "check": "ユタ大学の段落内の接続表で first、then、finally を順序、so を因果に分類していることを確認。思考実験に登場する事例と区別した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "印刷・発見・誤り発生の三時点を切り分け、資料の順序と因果の分類を用いて語られていない時点を指摘。追加参加者による再印刷という競合説明が、順序だけから原因を断定できないことを示す。"
+}

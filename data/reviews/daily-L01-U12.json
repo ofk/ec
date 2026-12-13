@@ -1,0 +1,45 @@
+{
+  "id": "daily-L01-U12",
+  "schemaVersion": 1,
+  "entityId": "L01-U12",
+  "contentHash": "e2201a1fe888df2ae9fea699eb6614a735dbae669b449414b6baf4e9aeb66016",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThis",
+      "locator": "this and these、that and those、With nouns",
+      "check": "this の単独と名詞を伴う用法、紹介と電話を始める用例を確認した。"
+    },
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "相手に見えない時に it で名乗る例を確認。指さしの実験結果とは区別できる。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。this 19、tool 1227、cut 456、tape 1371。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "付録の実物を見せる発表活動に対応。実物の代用を許し、動作と短文を合わせている。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "指示代名詞と三人称単数の復習に相当。中学項目の追加達成とは数えていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "this 単独と名詞付きで使い分け、cuts の三単現と use の主語を入れ替える。材料の tape は不可算扱いで一貫している。",
+  "translation": "動作主と対象を取り違えず、提示された物を二文目で it によって受けている。禁止対象も明示。",
+  "scope": "物を示して短く発表し、習慣と依頼への返事を付加する。口頭練習の最後の No は別の依頼への応答と説明される。",
+  "audio": "s4 の指示の正負と s5 の this tool を照合。強調による選び直しは自分で発音する活動。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "試験の物を差し替え可能にしている。実演動作は自己確認とし、音声で採点可能な範囲を区別する。"
+}

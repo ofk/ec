@@ -1,0 +1,40 @@
+{
+  "id": "daily-L04-U08",
+  "schemaVersion": 1,
+  "entityId": "L04-U08",
+  "contentHash": "c0b7593d07c21af706e8785381e314a52884785007a511a9e7a8b3f2e7d40c95",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicTime",
+      "locator": "Talking about the future と Making hypotheses",
+      "check": "未来の時と条件で現在形を使い、仮定で過去形を使う区別を照合。意志の will の例外があるため「通常」とするのが妥当。"
+    },
+    {
+      "sourceRef": "basicWish",
+      "locator": "Wishes と Hypotheses の現在・未来の用法",
+      "check": "wish の現在の願いと過去形、現在・未来の仮定と would/could、were の用例を確認した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。would 36、could 66、if 34。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "言語材料の基本的な仮定法で現在の事実と異なる想定を扱う。未来条件の現在形と混同させない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "未来を述べる when と if の現在形、今の事実に反する過去形、wish の過去形を区別している。",
+  "translation": "連絡先が既知という想定と実際の不知を分け、could は可能性、would は仮定での行動に訳し分けている。",
+  "scope": "事実・願望・仮定を一つの住所の話で書く。昨日の事実と現状の対比もある。",
+  "audio": "s6 の wish と条件節後の発話、s5 の If I were you のまとまりを照合。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "自転車、会場の広さ、時間、車の有無に状況を動かし、仮定法過去完了を出題から除いている。"
+}

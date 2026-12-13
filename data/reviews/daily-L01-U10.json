@@ -1,0 +1,45 @@
+{
+  "id": "daily-L01-U10",
+  "schemaVersion": 1,
+  "entityId": "L01-U10",
+  "contentHash": "570e9fe5b600a016475f822694ff31c93c05f37ca5096c253bf78f1904dba47b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "who などを用いて対象を問うときと動作主を問うときの差が該当節で明示されている。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "who を主語にして do や does を用いない肯定の疑問文と通常の do の用法を照合。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。where 86、who 44、what 51、when 46、why 154、how 93。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "指示を出す側、受けた側の双方に発話機会がある。日本語の動作説明と英語での了承を区別。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "対照表の疑問詞六つと、肯定・否定の命令文に対応。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "六つの疑問詞について、主語になる who と一般動詞で do の後に主語を置く問いの区別が正確。",
+  "translation": "質問が求める情報をそれぞれ人・物・時・場所・理由・方法と訳し、指示の極性を保持する。",
+  "scope": "processing で六種類の問いを分類、speaking では禁止と実行を区別して役を交替する。",
+  "audio": "s4 冒頭の否定、s5 の場所と依頼の切れ目を照合。一般的な下降と聞き返しの上昇を分けた。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 11件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "アンカーは会場での時刻と方法の対照やカード提示に絞る。全五問で指示と疑問詞の使い分けを測る仕様。"
+}

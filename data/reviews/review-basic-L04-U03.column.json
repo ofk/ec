@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L04-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U03.column",
+  "contentHash": "c5a44f4c3f61e8310f88f8bc3650e44184ac42b7df0bef17f68a2f400b28c27a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun",
+      "check": "人と物を受ける関係代名詞の説明および省略可能な目的格と省略できない主格の対照を確認。本文表示23〜69行の SHA-256 一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ box と that に固定した比較で、関係詞の種類だけの説明を退け、埋め込まれた動詞の主語と対象を復元する。副詞が介入した場合と非制限用法への適用限界も示している。"
+}

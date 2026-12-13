@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L03-U10-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U10-column",
+  "contentHash": "81969d6e19748e10c906147ea09154de323352b898c35a471b8709a01ebf394c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv10",
+      "locator": "Must の Deductions and conclusions、Must and have (got) to? の Obligations",
+      "check": "原資料が証拠からの結論と義務を分け、不要を示す否定文との意味の差も示すことを確認した。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 17,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "あらゆる候補に共通する条件が、規則を守る場合と手持ちの証拠に合う場合で違う。現状による打ち消しの試験、be 説への反例、証拠が限られる場合を併用。理論的な説明を実験結果から区別している。"
+}

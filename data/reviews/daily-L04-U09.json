@@ -1,0 +1,41 @@
+{
+  "id": "daily-L04-U09",
+  "schemaVersion": 1,
+  "entityId": "L04-U09",
+  "contentHash": "f5a3a61d94a28274f9d461f7c9cd082de3146711d4d8ce16dc614eeb556c7609",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPerf",
+      "locator": "Present perfect continuous",
+      "check": "have または has と been および -ing の組、継続を強調する使い方、状態動詞での制限の三点を確認した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。since 191、long 115、wait 403。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.50 現在完了進行形",
+      "check": "解説の動作の継続を示す用法と、仕分けの経過・差を述べる筆記を照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "時刻を記す It と数詞に一般的な語釈が付き、試験の午前午後が明示されていなかった。",
+      "resolution": "時刻の語釈と同日の午後という条件を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "疑問文の have と主語の位置、三単現での has、比較対象での I have 以下の省略が正確。時点と長さを選び分けている。",
+  "translation": "an hour longer の一時間は待ち時間の差であると訳し、正午から同日午後の時間差を正しく復元している。",
+  "scope": "現在完了進行形で仕分けの開始時刻・長さ・差を一つの業務メモにする。転移では異なる動作を比較。",
+  "audio": "s4 では四時からの仕分けと五時からの待機、s5 で差に焦点を置く。been の母音差を許容。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 8件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "読解を同日の午後に固定し、六十分と二十分から四十分差を計算できる。試験の筆記と口頭は人物や起点を変更する。"
+}

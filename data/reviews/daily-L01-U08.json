@@ -1,0 +1,51 @@
+{
+  "id": "daily-L01-U08",
+  "schemaVersion": 1,
+  "entityId": "L01-U08",
+  "contentHash": "c7c5b3ba53868d604e9dc9bddce91564213296b4af0f31fd782194f306dd0a92",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "所持 have に do を使う質問・否定と別形式、be の表、work の三単現否定を確認。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "三人称単数に does が現れる説明と、does の後に原形が来る例文を照合。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。not 14、have 8、available 459、no 60。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "身の回りの物の貸借を想定し、依頼への応答と短い説明を組み合わせている。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "否定平叙文について be の後の not と do の補助を比べられる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "所持と可否の試験対象が練習と重複し、転移で they の指示対象が分かりにくかった。",
+      "resolution": "鍵と扇風機、ペンとカードに変更。別室の担当者を共通知識とする説明も追加済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "所持の一般動詞 have と状態をつなぐ be が異なる位置で not を取る。does の後ろに原形を置いている。",
+  "translation": "貸出不能と非所持を混同せず、No の応答と not の否定も分けている。",
+  "scope": "書く活動では三単現の一般動詞と be の両方で否定平叙文を実現する。",
+  "audio": "s4 で二文目だけの否定を聞き、s5 で doesn't を完全形に展開する。/t/ の強さだけに頼らせない。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "貸出条件を所持と可否の二軸で扱い、読み・聞きでは異なる肯定と否定の組にした。"
+}

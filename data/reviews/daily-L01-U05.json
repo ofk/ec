@@ -1,0 +1,51 @@
+{
+  "id": "daily-L01-U05",
+  "schemaVersion": 1,
+  "entityId": "L01-U05",
+  "contentHash": "6a5e116705f63525348047eb5827d7a90332b412dc12b3f00f7d7370c642f968",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance",
+      "check": "場所表現に前置詞句と一語の副詞があり、here が表と例に含まれる。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "花を容器に入れる文で put の後ろに物と場所が続く。削除診断は自作の比較と読める。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。put 139、on 17、in 7、shelf 2538。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "簡単な指示を伝えることを実際の棚と箱に置き換えられる設計。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "中学校の前置詞に対応し、物理的位置による使い分けが書く活動に現れる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聞く説明が原稿にない put it on を比較していた。",
+      "resolution": "二つの置き先を区別する on と in に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "put の後に物と最終位置がそろい、here と前置詞句が同じ場所の役割を担う。",
+  "translation": "棚板・箱の上・箱の内部が区別され、it は既知の物として扱われている。",
+  "scope": "定型的な連語と空間の前置詞を、配置変更を口頭で頼む活動と指示を書く活動で分けている。",
+  "audio": "s5 の put it で米語の弾音化の可能性を示し、常に同じ音とは教えていない。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "同じ箱に対し on と in を使い分ける。初見の組合せでの配置と相手の誤解の修正も評価する。"
+}

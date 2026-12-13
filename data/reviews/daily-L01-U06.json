@@ -1,0 +1,51 @@
+{
+  "id": "daily-L01-U06",
+  "schemaVersion": 1,
+  "entityId": "L01-U06",
+  "contentHash": "1d962266130464c31075b7b860df34c11409eedc66fd7d80915df657586029ac",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDef",
+      "locator": "聞き手の同定、初出と再言及、総称用法",
+      "check": "家族の車、指し示された少年、再登場する人、動物の総称の例が確認できる。"
+    },
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "we/us と they/them の表で役割に対応した形を確認。どの班を指すかは場面依存。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。we 16、they 13、team 407、the 1。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "簡単な役割交代で、自分や身近な人について説明する目標に結び付く。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "基礎代名詞の読みと人称代名詞の運用を対照表で照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "筆記で想起課題の二文と同じ回答になった。",
+      "resolution": "支援に続いて鍵を渡す手順に変更し、視点が移ることを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "we/us と they/them の形と役割が一致し、a team と the team の使い分けが状況に合う。",
+  "translation": "発言者が交代する設問では、引用された they が回答者の側を指すことを和文の理由で確認できる。",
+  "scope": "we と they を対比させる口頭説明と、視点を移す読みで人称を扱う。",
+  "audio": "s4 は鍵を持つ側と必要とする側の変更、s5 は WE と THEY を対比させる読みが可能。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "話者・聞き手と支援の方向を変えて対象の同定を評価する。書く課題の独立性も確認した。"
+}

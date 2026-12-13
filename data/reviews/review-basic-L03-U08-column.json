@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L03-U08-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U08-column",
+  "contentHash": "e6edee021a29ab5d5da008516d64630868565b033ecfda00e2e8b116cbe0dc81",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv8",
+      "locator": "Present perfect simple: uses、Past events, present results、Time + for and since",
+      "check": "過去の一回の出来事と今の関連、for と since による現在まで続く状態の説明を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "同じ完成を過去の区間と現在までの区間で捉え直し、完了の語義と文法形式を分ける。since yesterday の反例により単語単位の禁止を避け、完成と現在の利用可能性も切り離す。"
+}

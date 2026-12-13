@@ -1,0 +1,46 @@
+{
+  "id": "daily-L01-U04",
+  "schemaVersion": 1,
+  "entityId": "L01-U04",
+  "contentHash": "b1d184a12ee5b943a8be8ad5f21ae7f0a963b2af9436b150a0828b57a7aba1db",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDouble",
+      "locator": "冒頭の二重目的語表と to/for の対照表",
+      "check": "間接目的語を置く型、物を先にする型、to に対応する三動詞、for の別例を本文で確認した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。give 77、show 110、send 323、card 781。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "物を渡す相手、見せる相手に注目した説明を身近な事物の発話と比較した。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "対照表の間接目的語＋名詞に対応。代名詞の型はこの課題の範囲外。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "復唱の語は key だったが、強勢の説明は別例の card だった。",
+      "resolution": "原稿の key に合わせた修正を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "show・send・give の後に人名と物の名詞句が続き、to を使う別形と区別できている。",
+  "translation": "カードの提示と鍵の引渡しを区別。送信を受領済みと訳していない。",
+  "scope": "二重目的語のうち物が名詞句の場合を、相手を替える書く練習で確認する。",
+  "audio": "s4 のカードと鍵の対照は適切。s5 は新情報の key に強勢を置くという説明で原稿と一致。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "試験では給付・提示の順や相手を変え、視覚情報に依存しない聞き取り材料を求めている。"
+}

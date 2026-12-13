@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L04-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U01.column",
+  "contentHash": "46635d2123dae140aaa59bfbd0821c0ac9b5516a38cfb95dd1bed478c50d9526",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleClause",
+      "locator": "Main (independent) clauses and subordinate (dependent) clauses と Clauses: coordinated、検索時の本文抜粋から空行を除く",
+      "check": "検索で従属節にも定形があり得るという説明と if 節が冒頭に立つ例を確認。主節と従属節の節から等位節の節まで、空行を除いた英文の SHA-256 を再現した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 22,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "どの節が独立しているかを、三つの事実としての読み、前置した条件を主節とみなす読みと比べる。判断か実行かという掛かり先が文脈に左右される点も示している。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "review-basic-L04-U03",
+  "schemaVersion": 1,
+  "entityId": "L04-U03",
+  "contentHash": "3826faa0645134f50b1729bcaee9508c3e1b346907abd2ce890eb75ef660a988",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。that 15、find 81、who 44。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の制限関係節。主格 that、which、who が読解の三例に現れ、目的格 that と which は赤と青の本を区別する英作文で直接使用する。"
+    },
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun",
+      "check": "人と物を受ける関係代名詞の説明および省略可能な目的格と省略できない主格の対照を確認。本文表示23〜69行の SHA-256 一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解の「電話を受けた」は応答したことまで含み得る。会話の例では駅の情報が落ちていた。",
+      "resolution": "電話をかけた相手だけを問う修正、会話例に at the station を足した修正を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "主格では行為者や変化の主体、目的格では対象が先行詞に対応する。it を重複させない練習を確認。診断の目的格 who の比較は発展的で、試験では学校指定の五形式に絞る。",
+  "translation": "地図を見つけた側と見つかった対象を区別。女性が鍵を見つけ、キムは電話の相手であるという関係を照合。",
+  "scope": "中学の制限関係節。主格 that、which、who が読解の三例に現れ、目的格 that と which は赤と青の本を区別する英作文で直接使用する。",
+  "audio": "名詞と絞り込みの関係節をつなぎ、区切りだけに頼らずに判断する指示を確認。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "学習では人の特定と物の区別を別々に練習し、読解試験では二つの関係節をまとめて処理する。どちらが主語でどちらが対象かを明示できる。"
+}

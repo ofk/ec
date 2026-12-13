@@ -1,0 +1,41 @@
+{
+  "id": "review-basic-L03-U09",
+  "schemaVersion": 1,
+  "entityId": "L03-U09",
+  "contentHash": "734123a54ababc78c6e06ecd8ff72cd9df7668aaec9543698f0941450396faca",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。when 46、arrive 588、while 155。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の過去進行形。英作文で客の到着を基準に掃除の進行とその後のお茶の準備を分ける。"
+    },
+    {
+      "sourceRef": "cgAdv9",
+      "locator": "Choice of emphasis、Events in progress in the past、Emphasising main events with the past simple",
+      "check": "進行中の出来事を示す用法と物語の背景を提示する用法を確認。話し手の捉え方に依存する選択である。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "on the phone と got on に共通の空間的な on の訳を付けている。",
+      "resolution": "同じ発話内の最初の on が通話中、二度目が乗車の一部と分かる語注への修正を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "過去進行形と時点を表す過去形の組に加え、while の後を状態表現にする例も用意されている。was と were の一致を確認。",
+  "translation": "バスの到着と電話の重なりと、それに続く乗車を区別。主節と時の節の順序にかかわらず、全文訳で前後を保っている。",
+  "scope": "中学の過去進行形。英作文で客の到着を基準に掃除の進行とその後のお茶の準備を分ける。",
+  "audio": "when と while の二種で時の節の区切りを照合。後半を前置しても出来事の時間関係が保存される。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "読解の施錠、聴解の食事、作文の新聞と場面を変え、終了時点を過剰に推測させない設計。"
+}

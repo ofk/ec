@@ -1,0 +1,41 @@
+{
+  "id": "daily-L04-U11",
+  "schemaVersion": 1,
+  "entityId": "L04-U11",
+  "contentHash": "0b3ed7aeebdc6d0a0f9ff5b7b27508714765f250739900a5c44a8185cb423665",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSteps",
+      "locator": "Transitions within paragraphs の順序と因果の分類",
+      "check": "ユタ大学の段落内の接続表で first、then、finally を順序、so を因果に分類していることを確認。思考実験に登場する事例と区別した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。first 78、then 71、finally 499。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.140 日常的な話題での活動",
+      "check": "身近な話題の概要、整理したやり取りと発表、出来事を説明する筆記の四項目を照合。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "ask for help の help が動詞訳で、got off の got が乗車と注釈されていた。",
+      "resolution": "助けを表す名詞と乗車・降車を句ごとに読み分けられる修正を再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "first・then・finally で出来事の順を伝え、確認手順を次回の予定として will で付加する時制の切替が妥当。",
+  "translation": "列やバスを間違えた場面で、途中に取った行動と最後に正しい列・別のバスを選んだことが分かる。",
+  "scope": "銀行の日常談から概要を取り、印刷の経緯を書く。バスの失敗を発表し、理由への回答と質問を交替する。",
+  "audio": "s4 は四文で wrong と right を対比し、s5 は乗車と降車を聴き分ける。手順のまとまりを復唱できる。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "切符、送信、会計など本編と異なる場面の概要、手順変更、質疑応答を評価する。読解での改善策に複数案があり得る。"
+}

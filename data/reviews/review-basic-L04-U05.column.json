@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L04-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U05.column",
+  "contentHash": "ef7674be46da149ac7ea951ba9cf76a12ac7539aec7a144b77e7a09f097f023d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Verbs with to-infinitives から Adjectives with to-infinitives の for と of の対比まで",
+      "check": "British Council の動詞一覧の want、目的と why の対応、および hard 等での for の記述を確認。本文表示7〜153行で SHA-256 一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "位置を省く操作で出現順に割り振る仮説を崩し、目的の内側に学ぶ方法を組み込む機構を示す。teach Lee の例で動作主の固定を反証し、結果の成否も区別する。"
+}

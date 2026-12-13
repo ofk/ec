@@ -1,0 +1,46 @@
+{
+  "id": "review-basic-L04-U01",
+  "schemaVersion": 1,
+  "entityId": "L04-U01",
+  "contentHash": "7643c63cc3b0dc09d528b248b58e3849353f9d1da69fac93c4b2cd246f2d8714",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。think 47、if 34、possible 290。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の複文。雨がやめば出発できるという内容を if で条件付きにし、話者の見込みとして作文する。"
+    },
+    {
+      "sourceRef": "finaleClause",
+      "locator": "Main (independent) clauses and subordinate (dependent) clauses と Clauses: coordinated、検索時の本文抜粋から空行を除く",
+      "check": "検索で従属節にも定形があり得るという説明と if 節が冒頭に立つ例を確認。主節と従属節の節から等位節の節まで、空行を除いた英文の SHA-256 を再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "導入で明日の作業を今日終える理由が曖昧だった。",
+      "resolution": "明日の作業の準備を今日終えるという修正により、時点の関係が明確になった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "think の内容節に実行条件をつなげ、条件を先に置く場合も提示。everyone に対応する comes と天候を表す it の用法を確認。",
+  "translation": "見込みを約束に変えず、使える部屋とその前提である班の早い到着を区別。転移の it は先に出た案を指す。",
+  "scope": "中学の複文。雨がやめば出発できるという内容を if で条件付きにし、話者の見込みとして作文する。",
+  "audio": "if 直後で切らずに時点や条件を一まとまりにする指示が、条件の後置と前置の両例で活きる。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "試験では場所、可能な行動、条件を入れ替え、条件付きの見通しを確定した出来事と取り違えていないかを確かめられる。"
+}

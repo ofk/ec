@@ -1,0 +1,41 @@
+{
+  "id": "review-basic-L03-U05",
+  "schemaVersion": 1,
+  "entityId": "L03-U05",
+  "contentHash": "eea4fb45936b70ffb7e559ba91cd57c0f9404276786e6c19dc1fd078f03e3ba5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。more 42、slowly 1512、much 91。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の副詞による比較表現。英作文では過去の自分との比較を行い、単に人物を二人並べる課題から進む。"
+    },
+    {
+      "sourceRef": "cgAdv5",
+      "locator": "Adverbs with more and most、Comparative adverbs: using than",
+      "check": "than の後の目的格と、より改まった主格と動詞の組を原資料で照合。教材の両形は使えるが資料の文体差を明示する余地がある。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "this time の time を「時間」、a little の a を「一つの/一人の」とするためまとまりの解釈を妨げる。",
+      "resolution": "a little で少し、this time で今度という修正を該当する二つの原稿の語注で確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "more slowly に a little と much を加え、差の大きさを対照する。than I did last year も現在の自分の走り方との比較になっている。",
+  "translation": "直す方向と差の大小は全文訳で分けている。ミア、ジョー、アンの順で遅く、理解問題の正答も一致する。",
+  "scope": "中学の副詞による比較表現。英作文では過去の自分との比較を行い、単に人物を二人並べる課題から進む。",
+  "audio": "SLOW と MUCH の焦点を依頼の意図に応じて変える手順。this time を伴う音声原稿を照合。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "読解で三人の関係をたどり、話者として実演者に差の程度を伝え直す。程度と方向を別に採点できる。"
+}

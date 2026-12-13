@@ -1,0 +1,51 @@
+{
+  "id": "daily-L01-U03",
+  "schemaVersion": 1,
+  "entityId": "L01-U03",
+  "contentHash": "1c3ebfe7de546d41fafafd17a3cdda44a54c69e14fb57416e98598807acb46ba",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "主語と目的語の欄で you と it が同形、I と we は異形の組になることを確認。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "自動詞と他動詞について名詞句の位置や数が異なるという記述を確認。文脈による特定とは別の問題。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。need 90、use 68、key 659、it 9。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "身近な物についての必要や用途を述べる活動。二人以上で情報を補う余地がある。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "対照表の動詞に続く名詞・代名詞の二用法を対象とする。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験でドアに使う鍵の二文を求め、練習と同じ回答になっていた。",
+      "resolution": "用途と対象の異なるペンの課題に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "need と use が目的語を取る。use は名詞用法との対比に合わせて /juz/。it は章の対象である目的語の用法を扱う。",
+  "translation": "必要な人と使う人が異なる状況を自然に訳し、it の訳語を文脈で選んでいる。",
+  "scope": "名詞で導入した道具を代名詞で受ける二文を processing と writing で操作する。",
+  "audio": "s4 で必要者と使用者が交代し、s5 で /z/ から短い母音へのつなぎを復唱できる。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "書く試験では仕事用のペンを扱う。話す練習で扱うドア用の鍵から用法と道具を変えたことを確認。"
+}

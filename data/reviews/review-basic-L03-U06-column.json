@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L03-U06-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U06-column",
+  "contentHash": "988595269a086376203828250c8d46a7f8a903ab975013d1621ec76ce3b5e3b6",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv6",
+      "locator": "Subject and object complements、Complements and adjuncts",
+      "check": "主語を説明する補語と目的語を説明する補語の原資料の区分と、形容詞を含む後者の例を確認した。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "人数に注目する仮説を再帰代名詞で、名詞の同一指示だけの説明を clean で検討。be を挿入する検査が変化や維持を回復しない限界も明確。"
+}

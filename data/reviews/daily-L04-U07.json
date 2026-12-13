@@ -1,0 +1,35 @@
+{
+  "id": "daily-L04-U07",
+  "schemaVersion": 1,
+  "entityId": "L04-U07",
+  "contentHash": "99ddeac50db5f0b198e7f125eeb48a2aa0c90858def09a4ddff68e3ff0e6d460",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicVerb",
+      "locator": "冒頭の二構文と verb + noun + to + infinitive",
+      "check": "導入部の wanted と told の例、let と make の原形、want の直後に to 不定詞が来る例をそれぞれ確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。let 174、want 76、tell 103。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "対照表の目的語＋原形不定詞と tell、want 等の目的語＋to 不定詞に対応。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "let him try と tell him to try で代名詞の格を保ち、動詞に応じて不定詞の形を変えている。want に続く人の有無も説明する。",
+  "translation": "機材の使用許可と返却の依頼を分け、指示されたことと履行済みの行為を混同しない。",
+  "scope": "機材引き継ぎの筆記では let と ask を併用し、目的語が後の動詞の動作主となることを練習する。",
+  "audio": "s4 の told と let、s5 での me と不定詞の境界を照合。弱い to を聞き落とす可能性も考慮する。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 8件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "机、早退、電話、車へと対象を替え、誰が許し誰が行動するか、という目標を保つ。"
+}

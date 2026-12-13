@@ -1,0 +1,41 @@
+{
+  "id": "review-basic-L03-U10",
+  "schemaVersion": 1,
+  "entityId": "L03-U10",
+  "contentHash": "3344f133aa8263c70b4040f23f1f8c7d99201d078333c77b806019dd699843cc",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。may 97、should 89、must 160。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の助動詞で始まる疑問文を、着席の許可を求めて条件を復唱する対話で練習。"
+    },
+    {
+      "sourceRef": "cgAdv10",
+      "locator": "Must の Deductions and conclusions、Must and have (got) to? の Obligations",
+      "check": "原資料が証拠からの結論と義務を分け、不要を示す否定文との意味の差も示すことを確認した。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "ask first の first が「最初の」で形容詞として注釈されている。",
+      "resolution": "first の語注が「先に」に修正され、助言の全文訳と一致することを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "許可を尋ねる May I、助言の should、禁止する must not と不要を表す否定文が同じ規則文の中で区別されている。",
+  "translation": "食事は禁止だが座ってよいという条件を行動ごとに訳出。退出の義務がないことを別に説明している。",
+  "scope": "中学の助動詞で始まる疑問文を、着席の許可を求めて条件を復唱する対話で練習。",
+  "audio": "must not の not を落とさず聞く練習。should の弱形と音の強さだけで意味を判定しない注意を確認した。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "許可・助言を尋ね、禁止を復唱し、未確定の許可を誤認しない練習が四技能の出題に結び付く。"
+}

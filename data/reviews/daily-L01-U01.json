@@ -1,0 +1,56 @@
+{
+  "id": "daily-L01-U01",
+  "schemaVersion": 1,
+  "entityId": "L01-U01",
+  "contentHash": "2b19ea1d8f02a6d5c97df57ff6454f4902884f0bfb13cd9ad422922108cf7bcd",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "冒頭と Common ergative verbs（start, stop）",
+      "check": "自動詞の主語と他動詞の目的語が対応するという冒頭記述、start・stop の列挙、閉める・沸かす例を確認。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "動詞ごとの型を比較し、歌唱の例で主語を保つ用法と交替を区別できることを確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "SFI Rank を照合。start 136、stop 347、fan 1306、motor 2410。語義別の順位としては扱わない。"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "装置を指して短く説明する課題を、身の回りの事物の発話目標と比較。実物を見せることの評価にはならない。"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "対照表の単文、肯定の平叙文、主語＋動詞に対応。日本語から語順を変える練習あり。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "転移課題の解答と試験の読解英文が同一だった。",
+      "resolution": "転移の台数と動詞が変更され解消。",
+      "blocking": false
+    },
+    {
+      "problem": "点検票の台数指定が第一解答に表れなかった。",
+      "resolution": "Two motors stop. に修正済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "fan と motor の単複に応じて、数を標示する s が主語名詞か動詞か変わる。変化を描く自動詞文として成立する。",
+  "translation": "停止を命令に読み替えず、複数のモーターと一台の送風機を聞き分ける訳になっている。",
+  "scope": "processing で二つの SV を分解、writing で肯定単文を産出する。各文が命題一つに収まる。",
+  "audio": "s4 の stop と stops、s5 の fans と start の接続を原稿で確認。 TTS/米語/meSpeak 2.0.2 en-us/formant/64, 9件。音声原稿とメタデータを確認。権利条件により WAV の実聴・音質判定なし。",
+  "assessment": "起動と停止、機器の種類、単複を交差させる設計。読解アンカーと転移の解答が異なることを再確認。"
+}

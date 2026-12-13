@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L03-U05-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U05-column",
+  "contentHash": "90e2d4a14043a630ae46a718cbddfcf8b9e09b0005b3c92fc2e3e9d4fd7d6948",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv5",
+      "locator": "Adverbs with more and most、Comparative adverbs: using than",
+      "check": "than の後の目的格と、より改まった主格と動詞の組を原資料で照合。教材の両形は使えるが資料の文体差を明示する余地がある。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 17,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "基準・比較軸・計量値を分け、Ben だけで省略か名詞句かを決められない理由を格の見える語に置換して説明する。実際の速度の不定性にも触れる。"
+}

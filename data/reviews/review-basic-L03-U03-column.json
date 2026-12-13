@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L03-U03-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U03-column",
+  "contentHash": "b530aac1113c124400c0ed5630bbfe643e9add5b1fa30ba4f1e27e982bd5fb9d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv3",
+      "locator": "Prefixes・Suffixes・Conversion、接尾辞の分類表",
+      "check": "Suffixes の人を表す二種類の接尾辞と Conversion における形を加えない品詞変更を確認。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "writer の綴りを語幹との対応から復元。water と printer で切れ目の有無と人か物かを別々に試す。現代語の構造を歴史や心内処理から区別している。"
+}

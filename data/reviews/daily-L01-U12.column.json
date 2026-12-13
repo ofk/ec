@@ -1,0 +1,34 @@
+{
+  "id": "daily-L01-U12.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U12.column",
+  "contentHash": "d74cee20796e2368c4e32a20cb3d5e843025e544f638949b8457a0d4aa27fdf4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThis",
+      "locator": "this and these、that and those、With nouns",
+      "check": "this の単独と名詞を伴う用法、紹介と電話を始める用例を確認した。"
+    },
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "相手に見えない時に it で名乗る例を確認。指さしの実験結果とは区別できる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二つの道具を使い共同注意と既出の指示先の関係を説明。電話での名乗りと再対比が、距離だけの説明と順番だけの説明の反例を与える。速度や心的実験の主張は控えている。"
+}

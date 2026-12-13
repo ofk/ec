@@ -1,0 +1,40 @@
+{
+  "id": "review-basic-L04-U04",
+  "schemaVersion": 1,
+  "entityId": "L04-U04",
+  "contentHash": "8e81642765bad71272bd42d27a85e892dc8271f7c9e4e25717d17a65e6972049",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。ask 134、sure 279、tell 103。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の目的語の that 節と疑問詞節を読む・話す活動で扱う。作文では told Tom that、asked me when、am sure that の三型を区別。"
+    },
+    {
+      "sourceRef": "finaleReport",
+      "locator": "Indirect speech: reporting questions と typical errors",
+      "check": "検索で Cambridge の間接疑問の節と typical errors を確認。wh 語が主語の例、when と where に続く平叙文語順の例がある。確認したのは誌面の該当内容で、抜粋ハッシュの独立再現まではできていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "know、tell、ask の後の内容と相手を区別。when や where に続く語順と be sure that の用法が整合する。would arrive には過去から見た後の出来事との注記がある。",
+  "translation": "聞き手、質問者、知りたい場所を分けて訳出。答え自体は尋ねたという記録からは分からないことを明示。",
+  "scope": "中学の目的語の that 節と疑問詞節を読む・話す活動で扱う。作文では told Tom that、asked me when、am sure that の三型を区別。",
+  "audio": "報告の終わりを下げる例と直接質問の読みを比較し、音調だけで語順を決めないようにしている。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "試験の五形式と授業・受付・バスを扱う練習が対応し、試験では人物や伝達内容を入れ替えている。"
+}

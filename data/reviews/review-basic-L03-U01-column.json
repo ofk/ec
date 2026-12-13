@@ -1,0 +1,29 @@
+{
+  "id": "review-basic-L03-U01-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U01-column",
+  "contentHash": "3c3049a92f911d8cfec407a743f98baf871580750f330b9ba12dd4aa7983822a",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv1",
+      "locator": "Noun phrases 冒頭の定義と head / dependent word(s) の表",
+      "check": "名詞句の主要部と前後の従属部分の定義および場所を後置した表を確認。数の操作例は教材の独自分析。 検索で再取得した指定行の SHA-256 が書誌と一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 17,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "最寄りの名詞説を単数・複数の交差で、最初の名詞説を meeting rooms で試す。句の構造と読者の処理を切り分ける。資料は構造に限定され、一致の全体像は扱っていない。"
+}

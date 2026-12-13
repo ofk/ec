@@ -1,0 +1,39 @@
+{
+  "id": "daily-L01-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U11.column",
+  "contentHash": "c29b9290dd9e1250daa504fdeea28fb2fa6694daa8dba8327ce2b4d3e66fa840",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicThere",
+      "locator": "Grammar explanation, Affirmative",
+      "check": "存在文の単複と口語で列挙するときの例外を確認した。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "通常の主語位置を埋める there の説明がある。"
+    },
+    {
+      "sourceRef": "basicPlace",
+      "locator": "Location / Direction / Distance",
+      "check": "場所の副詞の一覧に here と there がある。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "文頭と末尾の there を here での代替と削除で検査。位置の共有による省略も区別する。複数の品物を口頭で列挙する場合に触れ、数の対応を一律の規則にしていない。"
+}

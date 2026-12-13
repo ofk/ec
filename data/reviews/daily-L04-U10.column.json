@@ -1,0 +1,39 @@
+{
+  "id": "daily-L04-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U10.column",
+  "contentHash": "d3223458c91f5f6b36467add6c3329d17ac565a1882655d259fe00c0e8b7ac51",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising の直接話法と要約",
+      "check": "会話の報告で引用と要約を並べた例を確認した。"
+    },
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Using Quotation Marks、Direct Quotations、米国式",
+      "check": "直接引用の正確性と記号の対、米国式のコンマ等の位置を照合。"
+    },
+    {
+      "sourceRef": "basicOne",
+      "locator": "one と ones の単数・複数、修飾語と組み合わせる例",
+      "check": "色の異なる車を選ぶ例など、修飾語と one の組で種類を指定する用法がある。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "引用内の発話者を更新しながら共有対象を保つ必要性を、バッグ再発見の場面で説明。one の代入が別個体を保証しないことや、候補が二つあれば it でも解けない場合を検討している。"
+}

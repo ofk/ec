@@ -1,0 +1,40 @@
+{
+  "id": "review-basic-L04-U02",
+  "schemaVersion": 1,
+  "entityId": "L04-U02",
+  "contentHash": "b9144ce58c8cd031e74afbdc4934cbb6245fade35f08443e520ff8648650a6be",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-basic",
+  "author": "codex-daily",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "ローカル原表の見出し順位を確認。build 221、break 368、repair 1878。語義別順位は推定しない。"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "中学の現在分詞と過去分詞の形容詞的用法、受け身。読解で造る人、壊れた物、火曜に行われた修理を分ける。"
+    },
+    {
+      "sourceRef": "finalePassive",
+      "locator": "Grammar explanation、受身の焦点と作用者の省略",
+      "check": "British Council の焦点移動、行為者を省く事情、be と過去分詞、by 付きの例を確認。本文表示22〜45行の SHA-256 一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "building の後ろの目的語まで含む修飾、broken の状態、was repaired の過去の受け身を明確に区別する。built と broken の語形も整合。",
+  "translation": "橋に焦点を置く英文の日本語訳で、造る側が班であることを保つ。金曜日の修理者を推測で補っていない。",
+  "scope": "中学の現在分詞と過去分詞の形容詞的用法、受け身。読解で造る人、壊れた物、火曜に行われた修理を分ける。",
+  "audio": "built の子音連続と repaired の末尾を比較する。手本の音節を増やさないという練習の狙いがある。 語・文の原稿と米語 meSpeak の音声メタデータ計7件を照合。実聴による音質・韻律の判定は行っていない。",
+  "assessment": "工事と修理の対象を別の名詞で再設定し、作業者が文中に示されたかどうかを問える。時制情報の読み落としも検査できる。"
+}

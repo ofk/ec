@@ -1,0 +1,34 @@
+{
+  "id": "daily-L01-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U08.column",
+  "contentHash": "39f8c1c0929a5bf0a353708890f7656a3309c7f7ac2149ec71d40b2e6891b3e2",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives、Wh-questions",
+      "check": "所持 have に do を使う質問・否定と別形式、be の表、work の三単現否定を確認。"
+    },
+    {
+      "sourceRef": "basicPresent",
+      "locator": "Present simple questions / Present simple and present time",
+      "check": "三人称単数に does が現れる説明と、does の後に原形が来る例文を照合。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "時制と一致を担う位置を一つとみることで have と take の二種類を説明し、必ず do が要るという仮説を be の例で却下。歴史的な由来や所持表現の多様性は断定していない。"
+}
