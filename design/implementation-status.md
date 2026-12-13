@@ -1,5 +1,9 @@
 # 実装状態（2026-12-14）
 
+## L05-U02〜03（2026-12-14）
+
+句動詞の目的語と音の強調、規則の適用範囲と手順を追加。本文63章、2,473語義・858構文/用法・126コラム・復習958問。U02・03の独立AI審査はコラム順に97・97・96・94点。語注の多義性と手順の曖昧さを修正。復習の my・our が未登録語形だったため注記を追加し、更新後の指紋を再照合した。`mise run gate` 71件、`mise run build:preview` 2,682ページ・36,798リンク・4,607音声、`mise run test:e2e:preview -- --grep 'upper course'` 2件に成功（`generated/u503b.log`、`generated/buildu503b.log`、`generated/mobile503.log`）。U03で前2章の混合復習から当章に戻れる。L05-U04から残57章、別紙試験残5件。
+
 ## L05-U01 の試作を検証（2026-12-14）
 
 [ADR-0030](decisions/0030-preview-recaps.md)。unless の指示を解釈し、例外時にも残る判断を確認する。本文61章。10語義・5構文/用法・音声規則1・活動25・復習5問・音声24件を追加。コラム2本は独立AI審査95・94点。原典の照合範囲は書誌と審査記録に記載。既習語の語注と復習例の事前露出を修正して再照合済み。人の査読・試聴は未実施。`mise run build:preview` で2,646ページ・36,286リンク・4,545音声、`mise run gate` 71件、`mise run test:e2e:preview -- --grep 'upper course'` 1件に成功（`generated/buildu501b.log`、`generated/u501b.log`、`generated/mobile501.log`）。後続のU02・U03を取り込み、復習の移動先を再確認する。

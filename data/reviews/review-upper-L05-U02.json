@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L05-U02",
+  "schemaVersion": 1,
+  "entityId": "L05-U02",
+  "contentHash": "aa7429cb4757e124af852938af843091a67625ba38eb4b442ef8d9c10511aceb",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bParticleOrder",
+      "locator": "Grammar explanation の Separable と Non-separable、turn down の例",
+      "check": "名詞なら分離できる型で普通の人称代名詞を挟む点、断る意味の turn down に分離例がある点を確認。前置詞との対比と、語順だけでは暖房か部屋の申し出かを決められない分析に合う。"
+    },
+    {
+      "sourceRef": "bParticleStress",
+      "locator": "§2.3.1 Definitions of PVs、Fraser と Quirk らに言及する段落",
+      "check": "電源操作と訪問の例の強勢差と階段の経路句の分離制約を確認。博士論文が紹介した先行記述と、劇場の up を使って試す新しい比較手順が明示的に別扱い。"
+    },
+    {
+      "sourceRef": "bTurnUp",
+      "locator": "turn something up の機器調節の項",
+      "check": "機器のつまみなどで出力を増す語義が、画面の明るさ・鍋の火力・暖房を上げる依頼の根拠になる。"
+    },
+    {
+      "sourceRef": "bTurnDown",
+      "locator": "turn something/someone down と turn something down の定義",
+      "check": "申し出を断る語義と機器の出力を弱める語義を別々に確認。前者の断り方の程度と後者の目盛りの大小を一緒に扱わない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics の Lemma・SFI Rank",
+      "check": "turn の194位、confident の2218位から independence の2233位までの配当13語を個別に照合。順位は見出し全体の値で機器を調節する語義の順位に使っていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "総合転移の brighter screen は機器自体を替える読みも可能だった。",
+      "resolution": "higher brightness setting とし、設定値と文字サイズのどちらを変えるかが一意になることを解答まで再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "照明を受ける them の人称限定、目的の so、依頼の Can、画面上の on、映画のための for、fear of ほかの of に旧語義の流用があった。",
+      "resolution": "照明の複数、目的、依頼・可能、表示場所、用途、不安の内容・所属・範囲を示す語注を各該当箇所で確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "turn up the heat と turn the volume down の両順、it と them の使い分けを確認。interpret A as B や at a depth of の補助例も自然で、機器調節と拒否を区別できる。",
+  "translation": "音量の to six は減らす幅でなく到達値。宿の8号室と9号室、操作前後と照明の複数、膝を傷めることへの不安の訳と語注が対応する。",
+  "scope": "L05-U02 の設定対象と復帰の区別を、代名詞で受ける工程、操作の方向や入切の違いに展開。補助5組13語は配当通りで、専門知識の正誤を判断させていない。",
+  "audio": "単語・英文・復習の割当と文字を照合。turn の米語母音、overcome と independence の主強勢、it の前後を聞く指示を確認。強勢を唯一の手掛かりにせず、合成音声の実聴は行っていない。",
+  "assessment": "屋外の表示と宿の転移は、据え置く設定を選別させる。試験は舞台照明の点灯時期、ラジオを下げた後の行為、通話後の扇風機、音楽教室での誤解訂正を問い、講演や試写の設問の単純な再出題ではない。"
+}

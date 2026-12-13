@@ -605,3 +605,25 @@ if (edition !== "school") {
     );
   });
 }
+if (edition !== "school") {
+  test("upper course mixes prior vocabulary and links each review back to its receiving unit", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    await page.goto("/units/L05-U03/#review");
+    await page.getByRole("link", { name: /前の章の語彙を使う/ }).click();
+    await expect(page).toHaveURL("/recap/L05-U03/");
+    for (const id of ["L05-U01", "L05-U02"]) {
+      const review = page.locator('[data-recap^="' + id + '."]').first();
+      await expect(review).toBeVisible();
+      await expect(review.locator("audio")).toHaveAttribute("controls", "");
+      await review.getByText("英文と語義を確認する").click();
+      await expect(review.getByRole("link", { name: id + " の例に戻る" })).toHaveAttribute(
+        "href",
+        "/units/" + id + "/",
+      );
+    }
+    await page.getByRole("link", { name: /← L05-U03/ }).click();
+    await expect(page.locator("#review")).toBeInViewport();
+  });
+}
