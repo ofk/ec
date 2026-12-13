@@ -34,3 +34,7 @@ aed8a24 の後に ADR-0003。原 CSV の SHA-256 は 2098bab8955a120a9766c6282a5
 ## Phase 3 初章の入力仕様
 
 739628b に続いて ADR-0004。L00-U01 のみ2語義・1構文・1音声目標と4技能の設問仕様を固定。mise run validate:preview はエラー0。Karpicke・Roediger (2008) の実験条件と Fig. 2 の記述、Wiktionary の英語発音・第一語義を照合し参照のみで記録。音声は生成後に検証する。
+
+## 初章の教材検証
+
+0ace892 の仕様に対する L00-U01 の開発用データ。2語義・1構文・1音声目標、6発話例、12活動、コラム1、合成音声8。mise exec -- node tools/synthesize.mjs data/lessons/L00-U01.json で再生成し全8本を cmp で照合。mise exec -- node tools/cli.ts compile preview は0エラー、要レビュー2件。mise run test は14件成功。独立レビュー・人による検聴・学習効果検証は未実施。全量未確定につき第2章以降の教材生成を開始しない。

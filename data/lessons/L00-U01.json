@@ -1,0 +1,544 @@
+{
+  "id": "L00-U01",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "cefr",
+    "ngsl",
+    "helloRef",
+    "hiRef",
+    "retrieval",
+    "primaryGuide"
+  ],
+  "introduction": "短い挨拶にも、音を語にまとめ、語順から相手を知り、場面に合う言葉を返すという仕事があります。ここでは会議に入ってきた二人のやり取りを使い、読み・聞き・書き・発話のどこまで自然にできるかを確かめます。",
+  "summary": "挨拶を選び、相手を決める。名前を添えるときは相手の名を使います。翌日は名前を変えて、音から意味、意味から声の順に試してください。",
+  "words": [
+    {
+      "id": "hello.arrival",
+      "lemma": "hello",
+      "pos": "間投詞",
+      "forms": [
+        "hello"
+      ],
+      "ipa": "/həˈloʊ/",
+      "stress": "二音節。後ろの lo に強勢。初めが /hɛ/ になる発音もある。",
+      "syllables": 2,
+      "audio": {
+        "id": "greet-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "431778d2626a8cf53e6c38ea7fcc7640b8785d48ee734d5699c0438a681e1abd"
+      },
+      "meaning": "こんにちは。会った相手に声をかける。",
+      "register": "幅広い場面で使える挨拶。",
+      "selection": "NGSL 1.2 見出し順位 2803。この語義単独の頻度は不明。初対面の応答に必要なため先に扱う。",
+      "pattern": "Hello, ＋ 相手の名前",
+      "exampleRef": "line-1"
+    },
+    {
+      "id": "hi.arrival",
+      "lemma": "hi",
+      "pos": "間投詞",
+      "forms": [
+        "hi"
+      ],
+      "ipa": "/haɪ/",
+      "stress": "一音節。母音は途中で響きが移る。",
+      "syllables": 1,
+      "audio": {
+        "id": "greet-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "48f546153165b2e42e4d2311561317c0583b195e19495fa41434fc269c43370b"
+      },
+      "meaning": "やあ。親しみを込めて会話を始める。",
+      "register": "くだけた挨拶。親しい同僚などに。",
+      "selection": "NGSL 1.2 見出し順位 1826。この語義単独の頻度は不明。初対面の応答に必要なため先に扱う。",
+      "pattern": "Hi, ＋ 相手の名前",
+      "exampleRef": "line-2"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "line-1",
+      "en": "Hello, Sam.",
+      "ja": "サム、こんにちは。",
+      "analysis": "Hello が会話を始める合図。Sam は声をかけられた人。",
+      "audio": {
+        "id": "greet-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "998e9104f83bd17ef3209012df65107a27d08042bfe1e13052bc75927d9e83e6"
+      },
+      "constructionRefs": [
+        "address.after"
+      ],
+      "tokens": [
+        {
+          "surface": "Hello",
+          "senseRef": "hello.arrival"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名・サム"
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "en": "Hi, Mia!",
+      "ja": "ミア、やあ！",
+      "analysis": "Hi が会話を始める合図。Mia は声をかけられた人。",
+      "audio": {
+        "id": "greet-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0a12d321cbbb5af60284b55843ec4bf97a37856c5dc8b311c17b2c160802dfe0"
+      },
+      "constructionRefs": [
+        "address.after"
+      ],
+      "tokens": [
+        {
+          "surface": "Hi",
+          "senseRef": "hi.arrival"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名・ミア"
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "en": "Hi, Sam.",
+      "ja": "サム、やあ！",
+      "analysis": "Hi が会話を始める合図。Sam は声をかけられた人。",
+      "audio": {
+        "id": "greet-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "49756e74c2dd8016cc386fd32879dd2f57ff0f7a442a4e2e7ec28272ed721b7f"
+      },
+      "constructionRefs": [
+        "address.after"
+      ],
+      "tokens": [
+        {
+          "surface": "Hi",
+          "senseRef": "hi.arrival"
+        },
+        {
+          "surface": "Sam",
+          "gloss": "人名・サム"
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "en": "Hello, Mia!",
+      "ja": "ミア、こんにちは。",
+      "analysis": "Hello が会話を始める合図。Mia は声をかけられた人。",
+      "audio": {
+        "id": "greet-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "22203a21d324ffac7fa506865032c554801329ea9780560c2c74d7087315714d"
+      },
+      "constructionRefs": [
+        "address.after"
+      ],
+      "tokens": [
+        {
+          "surface": "Hello",
+          "senseRef": "hello.arrival"
+        },
+        {
+          "surface": "Mia",
+          "gloss": "人名・ミア"
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "en": "Hello, Ben.",
+      "ja": "ベン、こんにちは。",
+      "analysis": "Hello が会話を始める合図。Ben は声をかけられた人。",
+      "audio": {
+        "id": "greet-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ffe1acd90043089de3d41dc01ffde353611e413092405988fd710a461b8ec637"
+      },
+      "constructionRefs": [
+        "address.after"
+      ],
+      "tokens": [
+        {
+          "surface": "Hello",
+          "senseRef": "hello.arrival"
+        },
+        {
+          "surface": "Ben",
+          "gloss": "人名・ベン"
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "en": "Hi, Kim!",
+      "ja": "キム、やあ！",
+      "analysis": "Hi が会話を始める合図。Kim は声をかけられた人。",
+      "audio": {
+        "id": "greet-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f7f78c5abdbc8445d2a43788fcff088e1e57c1245c99364f76c0b31c26de38b5"
+      },
+      "constructionRefs": [
+        "address.after"
+      ],
+      "tokens": [
+        {
+          "surface": "Hi",
+          "senseRef": "hi.arrival"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名・キム"
+        }
+      ]
+    }
+  ],
+  "constructions": [
+    {
+      "id": "address.after",
+      "form": "挨拶語 ＋ コンマ ＋ 呼び名",
+      "meaning": "これからやり取りを始める相手を指定します。",
+      "conditions": "相手に直接声をかける場面。ここではコンマで区切る書き方に統一します。",
+      "contrast": "Hello. だけでも挨拶は成立します。Hello, Sam. から話し手の名前は決まりません。",
+      "exampleRef": "line-1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "greeting.beats",
+      "rule": "母音の響きのまとまりを音節と呼びます。Hi の /aɪ/ は音色が変わっても一まとまり。Hello は二つで、ˈ は直後を強める印です。",
+      "contrast": "カタカナの「ハイ」を二拍に分けて数えても英語の音節数にはなりません。Hi の母音を切らずに滑らせます。",
+      "exampleRef": "line-2"
+    }
+  ],
+  "activities": [
+    {
+      "id": "greet-start",
+      "stage": "diagnosis",
+      "prompt": "着信の相手はサム。画面には Hi, Mia! とあります。ミアは書いた人、呼ばれた人のどちらでしょう。声に出すならどこで区切りますか。",
+      "answer": "呼ばれた人です。Hi と Mia の境界が手がかりです。",
+      "reason": "ここでは採点しません。綴りが読めたか、役割を選べたか、口まで出てきたかを別々に確かめます。",
+      "objectiveRefs": [
+        "greet-reading"
+      ],
+      "targets": [
+        "hi.arrival",
+        "address.after"
+      ]
+    },
+    {
+      "id": "greet-explain",
+      "stage": "explanation",
+      "prompt": "同じ名前を挨拶の後ろに置いて返すと何が起きますか。Hello と Hi を声で比べ、相手がサムからミアに変わるとき、何を変えるか考えてください。",
+      "answer": "語はどちらでも挨拶です。Hello は二つの音節、Hi は一つ。自分がミアなら、サムへの返答は Hi, Sam. のように相手の名前に替えます。",
+      "reason": "名前の部分を呼びかけ（呼格）と呼びます。役割は「この声を誰に向けるか」。動作をする人を示す主語とは別です。二人だけなら名前を省いても通じます。",
+      "objectiveRefs": [
+        "greet-reading",
+        "greet-listening",
+        "greet-writing",
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after",
+        "greeting.beats"
+      ]
+    },
+    {
+      "id": "greet-model",
+      "stage": "worked",
+      "prompt": "あなたはサム。ミアが会議に入ってきました。落ち着いた調子で迎えるなら？",
+      "answer": "Hello, Mia!　ミア、こんにちは。",
+      "reason": "まず相手をミアと決め、挨拶に Hello を選びます。書くときは呼びかけの前にコンマを置きます。",
+      "objectiveRefs": [
+        "greet-reading",
+        "greet-writing"
+      ],
+      "targets": [
+        "hello.arrival",
+        "address.after"
+      ]
+    },
+    {
+      "id": "greet-fill",
+      "stage": "completion",
+      "prompt": "ミアがサムに、親しみを込めて短く返します。Hi, ___. の空所は？",
+      "answer": "Sam",
+      "reason": "ミアは発話者です。呼びかける位置に入れるのは相手の名です。",
+      "objectiveRefs": [
+        "greet-reading",
+        "greet-writing"
+      ],
+      "targets": [
+        "hi.arrival",
+        "address.after"
+      ]
+    },
+    {
+      "id": "greet-recall",
+      "stage": "retrieval",
+      "prompt": "上の例を隠します。サム宛てに、一音節の挨拶と二音節の挨拶を一つずつ言い、両方を書いてください。",
+      "answer": "Hi, Sam. ／ Hello, Sam.",
+      "reason": "Hi は一つの音節、Hello は後半を強める二音節です。語を選んでも相手は変わりません。",
+      "objectiveRefs": [
+        "greet-reading",
+        "greet-listening",
+        "greet-writing",
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after",
+        "greeting.beats"
+      ]
+    },
+    {
+      "id": "greet-roles",
+      "stage": "processing",
+      "prompt": "会議にはミア、サム、ベンがいます。ベンのチャットに Hello, Sam. とあるとき、三人のうち誰の応答がまず期待されますか。",
+      "answer": "サムです。",
+      "reason": "送信者はベン、宛先はサムです。ミアも読めることと、ミアへの呼びかけであることは別です。",
+      "objectiveRefs": [
+        "greet-reading"
+      ],
+      "targets": [
+        "hello.arrival",
+        "address.after"
+      ]
+    },
+    {
+      "id": "greet-hear",
+      "stage": "listening",
+      "prompt": "画面を見ずに再生します。候補はミアとベン。呼ばれた人と、最初の挨拶が一音節か二音節かを答えます。",
+      "answer": "Hello, Ben.　ベン、こんにちは。二音節。",
+      "reason": "最初の弱い音の後、強い音が続きます。後半の名前を切り離してから比べます。",
+      "objectiveRefs": [
+        "greet-listening"
+      ],
+      "targets": [
+        "hello.arrival",
+        "address.after",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-5"
+    },
+    {
+      "id": "greet-write",
+      "stage": "writing",
+      "prompt": "サムからあなたに挨拶が届きました。宛先を明示し、短い方の挨拶で返信してください。",
+      "answer": "Hi, Sam!",
+      "reason": "コンマの前は挨拶、後ろは相手です。末尾はピリオドでも構いません。",
+      "objectiveRefs": [
+        "greet-writing"
+      ],
+      "targets": [
+        "hi.arrival",
+        "address.after"
+      ]
+    },
+    {
+      "id": "greet-reply",
+      "stage": "speaking",
+      "prompt": "あなたはサムです。ミアが音声のように声をかけました。ミアに名前を添えて返し、次に二音節の挨拶でも返してください。",
+      "answer": "Hi, Mia! ／ Hello, Mia!",
+      "reason": "音声に出てきた Sam をそのまま繰り返すと、自分を呼ぶことになります。",
+      "objectiveRefs": [
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-3"
+    },
+    {
+      "id": "greet-repeat",
+      "stage": "repetition",
+      "prompt": "聞いてすぐ相手を指さし、少し遅れて同じ調子で言います。次に挨拶だけを短い語に換えましょう。",
+      "answer": "Hello, Mia! → Hi, Mia!",
+      "reason": "宛先を保ったまま、最初の語を二音節から一音節に替えられれば次へ。崩れたら名前と挨拶を別々に聞き直します。",
+      "objectiveRefs": [
+        "greet-listening",
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-4"
+    },
+    {
+      "id": "greet-again",
+      "stage": "revisit",
+      "prompt": "一度画面を伏せてください。短い挨拶を聞いて誰への言葉か決め、同じ人への二音節の挨拶を書いてから発音してください。",
+      "answer": "Hi, Kim! → Hello, Kim!　キムに声をかけています。",
+      "reason": "キムは人名です。呼びかけと、親しさを表す語を別々に取り出す練習です。",
+      "objectiveRefs": [
+        "greet-reading",
+        "greet-listening",
+        "greet-writing",
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-6"
+    },
+    {
+      "id": "greet-apply",
+      "stage": "transfer",
+      "prompt": "あなたは受付係です。案内係が呼んだ人を名札 Ben（ベン）と Kim（キム）から選び、その人には聞こえた語と音節数の違う挨拶で声をかけ、もう一人には元の語でチャットを送ってください。",
+      "answer": "名札はキム。キムへの一例は Hello, Kim!　ベンへの一例は Hi, Ben!",
+      "reason": "声をかけた人と呼ばれた人の位置を整理し、場面が変わっても宛先を保てたかを確かめます。間違えたら例を見ずに役割から再構成します。",
+      "objectiveRefs": [
+        "greet-reading",
+        "greet-listening",
+        "greet-writing",
+        "greet-speaking"
+      ],
+      "targets": [
+        "hello.arrival",
+        "hi.arrival",
+        "address.after",
+        "greeting.beats"
+      ],
+      "sentenceRef": "line-6"
+    }
+  ],
+  "columns": [
+    {
+      "id": "retrieve-after-success",
+      "category": "認知心理学",
+      "depth": "phenomenon",
+      "title": "正解した後の記憶",
+      "summaryQuestion": "一度正しく返せた挨拶を、なぜもう一度思い出すのか。",
+      "requiredUnitRefs": [
+        "L00-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "greet-speaking",
+        "greet-reading"
+      ],
+      "questions": [
+        {
+          "question": "一度正しく返せた挨拶を、なぜもう一度思い出すのか。",
+          "answerRefs": [
+            "memory-mechanism",
+            "memory-evidence",
+            "memory-alternative",
+            "memory-limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "memory-mechanism"
+      ],
+      "connectionRefs": [
+        "memory-connection"
+      ],
+      "blocks": [
+        {
+          "id": "memory-connection",
+          "type": "connection",
+          "body": "サムに声をかける場面を思い浮かべてください。Hi, Sam.（サム、やあ）を読んで「そうだ」と思うとき、紙面は挨拶語の最初の音も相手の名前も提供しています。画面を伏せると、手がかりは会った相手と、気軽に声をかけたいという意図だけです。さらに相手から Hi, Mia!（ミア、やあ）と言われた直後なら、耳に残った名前と、次に言うべき名前が競合します。正解の文字列が同じでも、どの情報を自分で補ったかが違います。"
+        },
+        {
+          "id": "memory-mechanism",
+          "type": "mechanism",
+          "body": "ここで区別したいのは「少なくとも一度は取り出せたか」と「時間がたってから、限られた手がかりでまた取り出せるか」です。最初の成功には、直前に読んだ痕跡も使えます。別の課題を挟むとその助けは小さくなり、場面から語を選び直す必要が生じます。その選択を繰り返すことで、後にも同じ手がかりから答えに到達しやすくなる、と仮定してみましょう。この説明なら、正答後も答えを見せ続ける場合と、答えを隠して取り出させる場合で、後日の成績が分かれるはずです。"
+        },
+        {
+          "id": "memory-evidence",
+          "type": "evidence",
+          "body": "Karpicke と Roediger は大学生にスワヒリ語と英語の対を40組学んでもらいました。鍵は、初めて正解した後の扱いです。答えを含む対を再度見せるか、手がかりだけから答えを再生させるか。この二つを独立に残すか外すかして、両方・提示だけ・再生だけ・どちらもなしの四条件を設けました。学習中に一度でも正解した対の累積割合は最後にはどの条件でもほぼ上限に達しました。ところが一週間後、再生練習を続けた二条件では約8割を再生できたのに対し、再生を外した二条件では約3分の1でした。累積正解の数をそろえても後の再生率はそろわなかったのです。"
+        },
+        {
+          "id": "memory-alternative",
+          "type": "alternative",
+          "body": "「正答を目にした回数だけで後の成績が決まる」という説明には、再提示を続けても再生を外した条件が伸びなかったことが難点です。ただし、この結果だけでは、答えへの経路が強くなったのか、取り出すたびに別の連想が加わって手がかりが増えたのかは区別できません。両方とも同じ手がかりでの再試験に有利だからです。区別する一案は、練習と同じ文字の合図で試す群と、意味の等しい別場面を音声で示す群を設け、練習時間と課題難度をそろえて効果の残り方を比べることです。これは追加実験の案です。"
+        },
+        {
+          "id": "memory-limitations",
+          "type": "limitations",
+          "body": "この実験で要求されたのは語対の片方の再生です。日本語話者が会話で相手の役割を更新できるか、発音が通じるかは測っていません。Hi, Sam. を流暢に暗唱できても、そこへキムが現れた瞬間に Sam と言ってしまえば、挨拶語の想起と宛先の選択が分離していたと分かります。そこでこの章では相手を入れ替えています。相手の変更が会話への転移を促すかは、初見の相手への応答で別に確かめる必要があります。なお一週間は研究で用いた測定時点です。復習の最適間隔を示す値ではありません。語形の歴史は、この実験条件の差を説明する変数に含まれないため扱いません。"
+        }
+      ],
+      "sourceRefs": [
+        "retrieval"
+      ],
+      "reviewStatus": "pending",
+      "claims": [
+        {
+          "id": "recall-observation",
+          "statement": "正答後の再生練習の有無で一週間後の語対再生率が異なった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "retrieval",
+              "locator": "Table 1, Fig. 1–2 と各結果段落",
+              "relation": "正答後の提示とテストを分けた四条件の比較"
+            }
+          ],
+          "limitations": "大学生の語対学習。対話能力は未測定。",
+          "blockRef": "memory-evidence"
+        },
+        {
+          "id": "recall-process",
+          "statement": "手がかりからの選択を反復すると後のアクセスが容易になる可能性がある。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "retrieval",
+              "locator": "Fig. 2",
+              "relation": "遅延再生の差と整合。経路は直接測定していない。"
+            }
+          ],
+          "limitations": "手がかりの増加などの説明も可能。",
+          "blockRef": "memory-mechanism"
+        }
+      ]
+    }
+  ]
+}
