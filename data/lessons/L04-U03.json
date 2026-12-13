@@ -395,8 +395,8 @@
     {
       "id": "L04-U03-listening",
       "stage": "listening",
-      "prompt": "電話を受けた人と発見者、発見した物を答える。",
-      "answer": "キムが電話を受け、電話した女性が複数の鍵を見つけた。",
+      "prompt": "電話をかけた相手と発見者、発見した物を答える。",
+      "answer": "キムに電話した女性が複数の鍵を見つけた。",
       "reason": "Kim で女性の限定が終わり、found の主語は女性です。",
       "objectiveRefs": [
         "L04-U03-goal-listening"
@@ -424,7 +424,7 @@
       "id": "L04-U03-speaking",
       "stage": "speaking",
       "prompt": "駅で赤い帽子の人に会った。誰か聞かれたら「私を助けてくれた人」と答え、さらに名前も答える。名前は任意。",
-      "answer": "I met the man in the red hat. — Who was he? — The man who helped me. — What was his name? — Ben.",
+      "answer": "I met the man in the red hat at the station. — Who was he? — The man who helped me. — What was his name? — Ben.",
       "reason": "man と who helped me を一息で言い、助けた側を示します。",
       "objectiveRefs": [
         "L04-U03-goal-speaking"
