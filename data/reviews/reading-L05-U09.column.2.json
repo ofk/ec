@@ -1,0 +1,55 @@
+{
+  "id": "reading-L05-U09.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U09.column.2",
+  "contentHash": "e73b504d5cdcecb7a55eb4439309642516bc6970ce9a1eb66cff980906b7cec7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch College Contrasting and Clarifying の曜日・場所の対照説明",
+      "check": "一文内の比較と他の人の前提を訂正する場合を照合し、出典指紋を再現。仕分けの例は後者を異なる誤解に展開している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "試験の動画と見本の写真の対照文の形が近く、扉の失敗回数にも曖昧さが残った。",
+      "resolution": "写真はコピー後に理由を問う構成にし、裏の扉は Both times を先に明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "箱を戻す指示とその場に置く記述が食い違い、仕分け以外の工程の成否が未明示だった。",
+      "resolution": "その場に残す規則で統一し、読み取りは済んだと設定に追加した。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の it、for、at の関係が読み取りにくかった。",
+      "resolution": "時間の形式主語、理由、程度の注釈がそれぞれ付いたことを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "一作目は so が判断を導く一現象で、条件文の概説は原因と根拠を区別する補助資料。二作目の中心は訂正語を変えたときの対照強勢一つに絞られている。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "通信網が止まったという明示された原因と一覧表示の成功を取り出し、更新後の印刷失敗からは原因を決めない。because と after を区別し、注文・発券の試験を再現せず、コラムの因果推論とも整合する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "語順を固定して相手の誤解だけを変える比較が明瞭。既出の色の対比が新情報だけを強調する説明に反し、強勢から二台目の結果までは特定できない点も示す。"
+}

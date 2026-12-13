@@ -1,0 +1,55 @@
+{
+  "id": "reading-L05-U08.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U08.column.2",
+  "contentHash": "652f5f1795f0df07b57fabad29f8e491cfc4e002c75485900fcea92035e266bc",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bImperative",
+      "locator": "冒頭と Imperatives with subject pronouns、Imperatives with do、Negative imperatives",
+      "check": "主語の通常の省略、動詞原形、否定での do not と don't、強調の do および don't に続く you の位置を照合。禁止を明確にする手順と二つのコラムを支える。"
+    },
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Negatives、Present simple and past simple questions and negatives",
+      "check": "動詞の先頭要素を主語の前に置くこと、一般動詞の現在形で do を使うこと、not の短縮を照合。否定疑問と禁止が同じ並びを持てる例に整合する。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "本文に現れない二つのボタンが導入にあった。",
+      "resolution": "音声パックの導入と旧パックの削除という見本の二つの項目に対応させたことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "遅れの長さの time、時を導く when、dig into に旧語義のみが残っていた。",
+      "resolution": "時間の長さ、〜するとき、into と組んでめり込む意味を語注・語義で再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "命令形と結果の文の接続は一論文の一評定実験、否定命令と疑問の重なりは一つの語順を扱う。複数資料は同じ対立を確かめるための文法記述。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "フォントと編集ソフトの操作順を before で、ケーブルを外さずにおく終点を until と Done で読む。命令形で行うことを読む課題から禁止の解除までを確かめ、地図の別紙試験やコラムの削除の考察と混同しない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "you を戻す位置を変えて説明、禁止、疑問を比較し、同じ並びのまま前後を替えて語順だけで判定する予測を検査。呼びかけで実用的な言い換えを示し、受け止め方の差を文法資料で決定しない。"
+}

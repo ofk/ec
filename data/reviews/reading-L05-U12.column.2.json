@@ -1,0 +1,55 @@
+{
+  "id": "reading-L05-U12.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U12.column.2",
+  "contentHash": "cc98bb36d95c42ee1e5baa5fac6f2b9a5e272bb6c3507127cfa80d65acd0a3f7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucRequire",
+      "locator": "Collins COBUILD require 1・2、英米発音、USAGE。表示19・23・25・34・36・58・81・103行",
+      "check": "改まった表現としての必要性と、人に行動を求める用法、後半に強勢がある英米発音、受け身の形を照合。コラム2の人と道具を分ける検討につながる。該当範囲の指紋を再現した。"
+    },
+    {
+      "sourceRef": "finalePassive",
+      "locator": "British Council Passives の Grammar explanation、How we make the passive",
+      "check": "受け身による焦点の変更と行為者を示さない使い方を確認。補った the rules を未知の規則制定者の特定に使っていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解練習の授業開始と任意のカメラが試験の講座登録、写真と使用時期に近かった。",
+      "resolution": "看板製作に場面を替え、道具の持参、役立つが任意の鉛筆、材料の在庫を別々に問う台本と語注に直した。",
+      "blocking": false
+    },
+    {
+      "problem": "色名の cream の補語用法と復習の one of の関係が不明瞭だった。",
+      "resolution": "white or cream の形容詞用法の説明と of「〜のうち」の追加を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "一作目は必要条件と十分条件の混同、二作目は is required の後に続く役割の読み分けを扱う。後者の辞書と文法解説は同じ一現象を照合する資料で、研究結果の統合ではない。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "パスワードと任意のヒントを能動形、受付確認とその後のタオル貸出を受け身で読み、必要条件と任意の行動を区別できる。地図入手や座席の試験と場面が異なり、コラムで扱う必要条件と十分条件の区別も崩さない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "必要な人員の確保と人への義務付けを、能動の主語候補を変えて検証。ランプの反例と読み手が両方に解釈できる場合で単純な to 判定を退け、資料の裏付けと作例の推論が分かれている。"
+}

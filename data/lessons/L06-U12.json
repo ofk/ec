@@ -1447,6 +1447,19 @@
       ]
     },
     {
+      "id": "L06-U12-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We saw the issue twice. If it happens again, please note the time. 次の担当者はいつ記録しますか。",
+      "answer": "問題が再発したときです。",
+      "reason": "二回は過去の観測。if の部分が記録する条件です。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading"
+      ],
+      "targets": [
+        "L06-U12.handover"
+      ]
+    },
+    {
       "id": "L06-U12-processing",
       "stage": "processing",
       "prompt": "Issue report. I booked one seat for Friday and got two tickets. I tried again for Saturday and got one ticket. A note on the desk says that everyone gets a second ticket on Fridays. That ticket is for a guest. Please check the date on each ticket. If both tickets are for the same person, please tell the box office. 受付の人は、金曜だけ二枚出たと聞いて、すぐに窓口に連絡しようとしました。その前に何を確かめますか。一枚のはずという予想をどう直しますか。",
@@ -1602,6 +1615,19 @@
         "L06-U12.scene.abortion",
         "L06-U12.scene.democratic",
         "L06-U12.scene.consequently"
+      ]
+    },
+    {
+      "id": "L06-U12-read-revisit",
+      "stage": "revisit",
+      "prompt": "The image returned after a restart. If it stays visible tomorrow, please close the issue. 今すぐ閉じられますか。",
+      "answer": "いいえ。明日も表示が続くか確認してからです。",
+      "reason": "再起動後の結果だけでは明日の条件を満たすか決まりません。",
+      "objectiveRefs": [
+        "L06-U12-goal-reading"
+      ],
+      "targets": [
+        "L06-U12.handover"
       ]
     },
     {

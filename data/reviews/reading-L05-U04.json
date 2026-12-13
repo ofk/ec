@@ -1,0 +1,61 @@
+{
+  "id": "reading-L05-U04",
+  "schemaVersion": 1,
+  "entityId": "L05-U04",
+  "contentHash": "88289db309f791eb072bbbe95a7592b7468471c05513a7c92b3432eb02a05f23",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "British Council, Reported speech、Reporting and summarising および Tenses in reported speech の44〜69行",
+      "check": "報告動詞と that 節を照合。好みの俳優、好きな訪問先について今も成り立つ場合に現在・過去の二案が挙がる。過去なら今は終了と断定できないという反例を支持する。指紋の対象は冒頭7〜25行のみで、これも再現した。"
+    },
+    {
+      "sourceRef": "basicPerf",
+      "locator": "British Council, Present perfect、冒頭の形、have been and have gone、Present perfect with time adverbials",
+      "check": "have と過去分詞、帰着の有無、訪問経験、since と yesterday の違いを実読した。既存指紋は別節である現在完了進行形の129〜141行のもので、リンクを表示語に戻して再現した。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "TeachingEnglish, Sentence stress の定義と Example、In the classroom",
+      "check": "四行から指紋を再現。話し手の意図で文中の重点が変わる説明を、時間の対比か別の情報の訂正かという練習に使っている。物理的な長さの基準を資料に帰してはいない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV の Lemma と SFI Rank",
+      "check": "report 166位から subsequent 2251位、efficiency 2254位、ally 2266位、quantity 2267位など16件の見出しと順位を照合。report は名詞と動詞を使い分けているため、語義単位の順位とは扱わない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "電話を二度かけた直後の picked it up は電話に出るという解釈と品物を受け取るという解釈が競合する。",
+      "resolution": "注文の品を明示する改稿を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "降雪の It を指示語の「それ」としか説明していなかった。",
+      "resolution": "天候を述べる主語の用法を含む語注を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "過去の報告から現在の状態を推測する例と、訪問の完了から所在を推測する例は、各一つの時制・相の含意を検討する。時制体系全体を説明する章ではない。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に929字、914字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "漏水について reported that を含む過去の報告から未完の修理を切り分ける改稿を確認。再訪は物音の報告からの点検回数を問う。報告時点と現在までの状況を分ける説明と整合し、試験の時間帯の判断を先渡ししない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "report that と report a leak の対照が自然で、修理と濡れた床のように報告と現状が単純な逆にならない例もある。補助語では subsequent の順序を原因と混同せず、bloody を失礼に響く場合のある表現として言い換えに結び付けている。",
+  "translation": "have の所有と現在完了、報告書という名詞と報告する動詞、電話と注文の受取を区別できる。It の天候用法と物を指す代名詞の混同が解消したことを改稿版で確認した。",
+  "scope": "割当16語と5組の補助課題を確認。過去の報告、完了後の状態と未確認事項を分ける目標と、L03-U08 で時を示す表現を見直す手順が対応する。",
+  "audio": "Yesterday と Now の対比に加え、二つの曜日や降雪前後も台本で区別できる。強勢の注、音声用の英文と対応先を点検した。合成結果の再生や知覚の評定はしていない。",
+  "assessment": "昇降機の停止、椅子の増減、編集進捗、貸出本の所在は練習例と別の場面。現在の状況を過去の状態から即断せず、分からない時間や確認が残る事項を説明する必要がある。"
+}

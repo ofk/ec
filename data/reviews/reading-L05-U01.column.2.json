@@ -1,0 +1,55 @@
+{
+  "id": "reading-L05-U01.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U01.column.2",
+  "contentHash": "f2f060cf712d9a690b1fdd5ea736c0239200c5014277fd79b36910cf920395e0",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "unlessEntry",
+      "locator": "Cambridge Dictionary 米国向け unless、冒頭の接続詞定義と米英発音欄",
+      "check": "原ページの直接表示ができなかったため、検索サービスが表示した同辞書項目本文の米英二欄と品詞・難度・定義の計五行から指紋を再現した。両方とも後半に強勢があり、例外条件の説明と一致する。録音は対象外。"
+    },
+    {
+      "sourceRef": "linguistics2",
+      "locator": "Essentials of Linguistics 第2版ウェブ本文、§3.3の歯茎、§3.6の英語子音表、§3.11 The phonetics of stressed syllables",
+      "check": "英語の [l] の調音位置と主強勢記号、音節の目立ちに音の大きさ・長さ・高さが関わるという記述を確認した。書籍のPDFは取得できず、既存のPDF指紋を再測定したものではない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "禁止命令の Do に疑問の訳、Keep に保管、meeting に落ち合うという不整合があり、原因・危険・出来事の後を示す前置詞などにも別用法の語注が残っていた。",
+      "resolution": "否定命令と状態維持、会議の名詞用法、stem from と risk to、出来事の後を表す after の注を更新した版を照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "章をまたぐ雨の日の復習例が語彙の用例と一致し、語域の説明にも復習内容が露出していた。",
+      "resolution": "本編の用例を再起動の場面に統一し、語域の説明を必要条件に変更した。雨の日の英文は復習のみに残る。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "例外を含む報告の判定と、語の強勢と最大振幅のずれを別々に扱う。実験は一論文の一条件群に絞り、後者の辞書と教科書は同一の強勢を照合する資料。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に1145字、1064字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "端末を貸せる条件と、所有者の連絡後に残る判断を unless の前後から再構成できる。再訪は試験と重なる書式への署名から荷物の保管へ改稿。同意・例外の判断が既存の説明に合い、既存二コラムの判定を維持する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "語内の強勢位置を録音全体の最大振幅から区別し、仮の振幅と長さを独立に操作する検査で対立説明を比較する。複数の手掛かりが残るため単一要因の寄与を断定できないという限界が明瞭。実験例は未測定であり、資料は音響上の一般的な可能性に限られる。"
+}

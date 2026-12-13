@@ -1474,6 +1474,19 @@
       ]
     },
     {
+      "id": "L05-U11-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I said the hall was free. I meant there was no charge. 予約できることまで分かりますか。",
+      "answer": "分かりません。無料という説明です。",
+      "reason": "meant の後ろで free の意味を一つに絞っています。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading"
+      ],
+      "targets": [
+        "L05-U11.paraphrase"
+      ]
+    },
+    {
       "id": "L05-U11-processing",
       "stage": "processing",
       "prompt": "At nine, the artist said she would send two pictures before lunch. At noon, the editor wrote, “I have one picture.” A note now says both pictures arrived. 二枚届いたというメモは、先の二人の発言で裏付けられますか。もう一枚の到着を確かめる質問を英語で書きます。",
@@ -1646,6 +1659,19 @@
         "L05-U11.scene.rescue",
         "L05-U11.scene.mess",
         "L05-U11.scene.comprehensive"
+      ]
+    },
+    {
+      "id": "L05-U11-read-revisit",
+      "stage": "revisit",
+      "prompt": "Kim said on Monday that the desk would move soon. Did she mean this week? 確定した日付は何の日ですか。",
+      "answer": "月曜は発言日です。移動日は文面から確定できません。",
+      "reason": "soon を具体的な週とみなせるかは疑問のままです。",
+      "objectiveRefs": [
+        "L05-U11-goal-reading"
+      ],
+      "targets": [
+        "L05-U11.paraphrase"
       ]
     },
     {

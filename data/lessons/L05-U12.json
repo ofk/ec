@@ -1418,6 +1418,19 @@
       ]
     },
     {
+      "id": "L05-U12-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The guide requires a password but offers an optional hint. 省けるのは何ですか。",
+      "answer": "ヒントです。",
+      "reason": "requires の対象と optional の付く名詞を対照します。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading"
+      ],
+      "targets": [
+        "L05-U12.requirement"
+      ]
+    },
+    {
       "id": "L05-U12-processing",
       "stage": "processing",
       "prompt": "Open the guide and choose a language. You can test it on this screen for free. A cable is required to show the guide on a second screen. Connect the cable before you choose the second screen. You can add music later. ケーブルが届くのは午後です。午前に何を試せますか。午後に画面を増やす手順と、後回しにできる設定を挙げてください。",
@@ -1589,6 +1602,19 @@
         "L05-U12.scene.absolute",
         "L05-U12.scene.capability",
         "L05-U12.scene.correspond"
+      ]
+    },
+    {
+      "id": "L05-U12-read-revisit",
+      "stage": "revisit",
+      "prompt": "A check at the desk is required before your first swim. You may borrow a towel after that. タオルを借りる前に何が必要ですか。",
+      "answer": "受付で確認を受けます。",
+      "reason": "is required は必須の確認を示し、after that でその後の選択肢が続きます。",
+      "objectiveRefs": [
+        "L05-U12-goal-reading"
+      ],
+      "targets": [
+        "L05-U12.requirement"
       ]
     },
     {

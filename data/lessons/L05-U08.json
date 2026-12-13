@@ -1404,6 +1404,19 @@
       ]
     },
     {
+      "id": "L05-U08-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Install the font before opening the editor. 先にする操作と、それまで待つ操作は何ですか。",
+      "answer": "先にするのはフォントの導入です。編集ソフトを先に開きません。",
+      "reason": "before の後ろの動作を後に回します。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading"
+      ],
+      "targets": [
+        "L05-U08.manual"
+      ]
+    },
+    {
       "id": "L05-U08-processing",
       "stage": "processing",
       "prompt": "Install the calendar and choose a color. Do not share it until the team leader checks the dates. The leader has checked the color but has not seen the dates. いま設定できる項目と、まだ先に進めない操作を示します。何の確認が足りませんか。",
@@ -1575,6 +1588,19 @@
         "L05-U08.scene.spin",
         "L05-U08.scene.dig",
         "L05-U08.scene.drag"
+      ]
+    },
+    {
+      "id": "L05-U08-read-revisit",
+      "stage": "revisit",
+      "prompt": "Keep the cable connected until the installer says Done. 作業中に外せますか。",
+      "answer": "完了の表示が出るまで外せません。",
+      "reason": "until で接続を保つ終点を示します。",
+      "objectiveRefs": [
+        "L05-U08-goal-reading"
+      ],
+      "targets": [
+        "L05-U08.manual"
       ]
     },
     {

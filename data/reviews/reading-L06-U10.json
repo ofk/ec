@@ -1,0 +1,66 @@
+{
+  "id": "reading-L06-U10",
+  "schemaVersion": 1,
+  "entityId": "L06-U10",
+  "contentHash": "c4f8b473cacb56ec5a0e54226f25df5755002a2b5fcac2f53e9ee350d4eb6acf",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aBecause",
+      "locator": "Because と Because of の冒頭",
+      "check": "因果の節を導く接続詞と二語から成る前置詞を区別している。机を主語とする節と騒音の名詞句での使い分けに適合する。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "Sentence stress の定義・Example・In the classroom",
+      "check": "発話で強く示す語は伝えることにより移り得る。雨と雪、出発時刻を聞き直す練習への適用を確認。特定の合成音声の強調位置は未判定。"
+    },
+    {
+      "sourceRef": "basicArg",
+      "locator": "Toulmin Argument の claim、grounds、warrant の定義",
+      "check": "記録した事実から提案が役立つという推論を補う三要素を確認。駅の出口で観察した状況だけで屋根の効果が証明されたとはしない。"
+    },
+    {
+      "sourceRef": "aNegReason",
+      "locator": "Bender・Kathol §1、例4直前",
+      "check": "主節だけを否定する場合と、原因や推論のつながりに否定が及ぶ場合を区別。投票者の発話で動機の否定と票の有無を切り分けた。音調の記述は識別率の根拠としていない。"
+    },
+    {
+      "sourceRef": "aNonresponse",
+      "locator": "3.5.3 Non-sampling error の Non-response error",
+      "check": "単位全体での回答欠損と部分的な欠損の区別を確認。未回答者の特徴次第で偏り得るという説明が、同じ八通に異なる十二人分の意見を補う考察の根拠となる。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 の Lemma・SFI Rank",
+      "check": "support 272、poet 2515、ceremony 2517、psychological 2523、stake 2525 等十二語の順位・配当を照合。持ち分を表す stake などの語義は文脈でも確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "twice a week の a に頻度を表す機能が欠けた。",
+      "resolution": "頻度の場合の〜につきを追加し、同じ文中の a phone service にも対応させた。",
+      "blocking": false
+    },
+    {
+      "problem": "shorter day だけでは労働時間の短縮に限定できなかった。",
+      "resolution": "shorter working day に改め、和文との対応を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "正午の試行と、午後の日光を理由に一つの窓に日よけを付ける案の範囲を識別できる。試験の標識から別の状況へ改稿したことで、because と限定の説明を使い、観察を全対象に広げられない理由を改めて考えられる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "support に対象を置き because で理由に移る。申出の範囲、既に観察したこと、新たに測るべき点が明確で、補助練習でも stake と fortune の異なる役割や not automatically を扱える。",
+  "translation": "読書クラブの活動日と音の問題、島の船の頻度、町の電話の有無を照合。a の頻度の意味と shorter working day の労働時間を反映した。",
+  "scope": "屋根の有無と出口周辺の滞留を別に記録して、屋根を試す理由を述べられる。夜間の未観測に留保を付け、本文とは別に否定の範囲と回答欠損を扱う。",
+  "audio": "時刻と曜日の訂正に応じて目立たせる語を移す。坂を避ける経路では時間の長さと歩きやすさを聞き分ける。台本と指定を確認し、実音声の核強勢は判定していない。",
+  "assessment": "給水所と観客の待ち時間で対象の違いを他の係に説明させる。試験の建物案内、練習日、返送先や入力欄の場面を先取りせず、支持できる範囲を別の根拠から選ぶ必要がある。"
+}

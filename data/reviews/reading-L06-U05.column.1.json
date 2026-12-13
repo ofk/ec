@@ -1,0 +1,50 @@
+{
+  "id": "reading-L06-U05.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U05.column.1",
+  "contentHash": "17a370616d2bb8444f4d71fbf1043a52bfc858d11acb11a5c6382497b33d8486",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bCohesion",
+      "locator": "Reference words、Shell nouns の定義と例、Coherence",
+      "check": "語句のまとまりの内容を抽象名詞が受け、先行部分にも後続部分にもその内容が現れ得ることを確認。this と one の対照は辞書の絶対規則にせず作例とした。"
+    },
+    {
+      "sourceRef": "bPoint",
+      "locator": "point | Business English、可算名詞の定義",
+      "check": "書面や口頭の考え・意見を受ける名詞として用いられることを確認。家具そのものと家具の問題点を区別する本編に合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "第二コラムの旧稿で、L05-U10 と同じ音域・休止の記述が中心だった。",
+      "resolution": "正解の区分を独立に決め、見逃しと余計な印を二つの異なる割合で測る問いへ変更。新資料の定義と計算、元の概説の別の根拠箇所を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "作文で改段落を求めながら、解答に指示記号が残っていた。",
+      "resolution": "二段落の間に実際の改行が入った解答を再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "this point が縮尺の欠落という命題を受けることと、As for で家賃から修理へ移ることを検査。別紙で地図を選んだ理由や費用を整理する課題とは焦点が異なり、発展の指示名詞の考察に接続する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "調理台の二つの問題点のどちらを受けるか、後続文が予想を変える例が有効。this と one の向きを反転した反例を双方に設け、読者の視線を実測したとの誤認も避ける。一つの名詞の指示方向に絞った分析。"
+}

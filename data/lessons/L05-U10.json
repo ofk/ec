@@ -1728,6 +1728,19 @@
       ]
     },
     {
+      "id": "L05-U10-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "In Ana's story, Lee thought the bus had left until he saw the driver waiting. 考えを変えたのは誰ですか。",
+      "answer": "リーです。",
+      "reason": "話の語り手はアナですが、thought の主語はリーです。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading"
+      ],
+      "targets": [
+        "L05-U10.narrative"
+      ]
+    },
+    {
       "id": "L05-U10-processing",
       "stage": "processing",
       "prompt": "My father told me a story about his first day at the market. He took twelve small pictures of the town to sell. People stopped, picked one up and put it back. He thought the price was too high. He was about to change it when a woman came back with a friend. She pointed to the back of a picture. “Where can I write the address?” she asked. My father finally understood. To him, the pictures were works of art. To the visitors, they looked like cards to send home. The next week he brought stamps and envelopes as well. 同じ絵をどう見ていたか、何が転機になったか、最後の工夫をまとめます。値下げしたと書けますか。",
@@ -1900,6 +1913,19 @@
         "L05-U10.scene.twin",
         "L05-U10.scene.stupid",
         "L05-U10.scene.keen"
+      ]
+    },
+    {
+      "id": "L05-U10-read-revisit",
+      "stage": "revisit",
+      "prompt": "Dan told his story first. Then Mia showed a receipt, and Dan changed his mind. 転機はどれですか。",
+      "answer": "ミアがレシートを見せたことです。",
+      "reason": "最初の語りとその後の判断の間に入った出来事です。",
+      "objectiveRefs": [
+        "L05-U10-goal-reading"
+      ],
+      "targets": [
+        "L05-U10.narrative"
       ]
     },
     {

@@ -1418,6 +1418,19 @@
       ]
     },
     {
+      "id": "L05-U04-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "On Tuesday we reported that the ceiling was leaking. Nobody has fixed the leak yet. 何が終わっていますか。",
+      "answer": "報告は終わり、修理はまだです。",
+      "reason": "reported that の後ろは報告の内容、yet を伴う次の文は今も未完の作業を示します。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading"
+      ],
+      "targets": [
+        "L05-U04.time"
+      ]
+    },
+    {
       "id": "L05-U04-processing",
       "stage": "processing",
       "prompt": "On Friday the club reported that the race was full. Two runners have left the team since then. The club has not opened the race to new runners yet. この知らせを見て、今から二人分の参加申し込みができると案内してよいですか。",
@@ -1589,6 +1602,19 @@
         "L05-U04.scene.ally",
         "L05-U04.scene.bloody",
         "L05-U04.scene.efficiency"
+      ]
+    },
+    {
+      "id": "L05-U04-read-revisit",
+      "stage": "revisit",
+      "prompt": "Jo has checked the door twice since I reported the noise. 報告と点検はそれぞれ何回と分かりますか。",
+      "answer": "点検は二回。報告の総回数は不明です。",
+      "reason": "twice は checked にかかり、since 以下は集計の起点です。",
+      "objectiveRefs": [
+        "L05-U04-goal-reading"
+      ],
+      "targets": [
+        "L05-U04.time"
       ]
     },
     {

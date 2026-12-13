@@ -1,0 +1,50 @@
+{
+  "id": "reading-L05-U06.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U06.column.1",
+  "contentHash": "6ffefba40a3c83087b469dfb87d701742f6b27c3393c36765896cf2918006220",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucReduction",
+      "locator": "UC Davis Relative Clauses の二分類と選択基準、Reducing Relative Clauses。表示148〜150・153・155・159・179〜182行",
+      "check": "必要な情報が文脈に左右されること、目的語の省略と能動・受動の分詞形、所有関係の制約を照合。帽子で候補を選ぶ検査と招待する人の役割の復元は互いに別の応用。限定用法に絞った短縮で異論もある補足節の短縮へ拡張しない。指紋も再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "who are を単数にも使えるように見え、歌手二人が楽団の六人に含まれるか不明瞭だった。",
+      "resolution": "複数の人という条件と in the band を加え、歌手が同じ二人になることを再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "器を保つ訳が硬く、復習の read の時制や of の結び付きが曖昧だった。",
+      "resolution": "唇のすぐそばで支える訳、learned の過去形と、of・from の語注を再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "既定の集合と限定の関係、短縮で表に出ない招待の役割を各一本で扱い、関係節の複数研究の比較はしていない。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "名札を着けた二人を wearing で限定する読みと、案内役三人全員に共通するスペイン語の補足を比較できる。指示の受け手と選ぶ人を分けた。授業の参加者や休憩の試験を先取りせず、コラムの全員が条件に合う場合も否定しない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "条件を通す過程と集合の人数を区別し、帽子を外す対照と、紹介済みの二人だけに範囲を変える再検査の両方で単純な人数説を退ける。辞書的な判別法の例外を文脈から説明し、実際の聞き手の処理は未測定とする。"
+}

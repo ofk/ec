@@ -1,0 +1,76 @@
+{
+  "id": "reading-L06-U12",
+  "schemaVersion": 1,
+  "entityId": "L06-U12",
+  "contentHash": "4846dc42f18b6fd2f2160bb09cfe0dd49cdca9cd957fb8abac29b6ff9288fb55",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucIssue",
+      "locator": "Cambridge Dictionary の issue noun [C] SUBJECT",
+      "check": "考えたり話し合ったりする問題という意味を確認。道具の一覧の不備や旅行の費用を対処すべき点として扱っている。"
+    },
+    {
+      "sourceRef": "basicTime",
+      "locator": "British Council の Talking about the future、Making hypotheses",
+      "check": "今後の事態を指す if 節で現在形が使える説明に合う。過去に起きたことの報告とは別に依頼の条件としている。"
+    },
+    {
+      "sourceRef": "bImperative",
+      "locator": "Imperative clauses の冒頭と主語の説明",
+      "check": "聞き手に行動を求めて原形を用い、通常主語は表さない形を確認。please に続く動作は交代相手に求めている。"
+    },
+    {
+      "sourceRef": "ucSteps",
+      "locator": "Mozilla Bug Writing Guidelines の再現頻度と期待・観測の整理",
+      "check": "試した操作と期待、観測、推測を分ける指針に合い、貸し出しの画面について故障とは断定していない。"
+    },
+    {
+      "sourceRef": "ucBreak",
+      "locator": "Thought Groups and Pausing の冒頭と区切り・句読点の対照",
+      "check": "意味のまとまりの短い休止、表記上の境界と必ずしも一致しない点を確認。息を吸った箇所で機械的に条件を切っていない。"
+    },
+    {
+      "sourceRef": "ucBreath",
+      "locator": "PubMed PMID 20588052、抄録の Methods、Results、Conclusion のみ",
+      "check": "十六人が二つの文章を音読し六問に応答。吸気位置は気流に基づく。自発発話側で文法上不適切な息継ぎが多く、一息のまとまりが長いという結果まで確認した。"
+    },
+    {
+      "sourceRef": "ucBiscuit",
+      "locator": "Goebel 2017 §1、377・378頁、例1〜4",
+      "check": "通常の条件の成立範囲に限る主張と、主節の内容を条件の成否にかかわらず伝える読みを対照。担当者が常駐か予約制かは自作例である。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の見出しと順位、ファイル指紋",
+      "check": "issue 218、boost 2539から pot 2550までの12語の順位・配当を照合。用途を保守や投票などの場面に置いた語義選択とは区別している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "抄録だけを参照した ucBreath の閲覧範囲が sections だった。",
+      "resolution": "abstract に改めた書誌で、抄録中の人数、課題、結果だけを事実の根拠としていることを再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "補助8の投票結果が明示されず、特定の話題が投票方法から導かれるように読めた。",
+      "resolution": "選んだ議題を明示し、その後の資料準備を結果としている。新しい in も投票の場を指す語注になった。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二度観測したことと次に時刻を残す条件、再起動後の表示回復と明日も表示されたら終了する依頼を分けており、経緯と if 節を読める。氏名検索や写真送信の試験との重複はなく、既存の音声・条件の解説にも変更を要しない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "if の現在形と please の依頼を、見つからない道具、時刻表示、冷えた場合の処置で使い分けている。補助の tale と tail は意味と綴りを分け、投票で選ばれた話題と資料の準備は順序が明確になった。",
+  "translation": "値段が抜けた場合だけ値札を保管し、停留所の表示は必ず確かめる。五台の赤い自転車の画面上の状態と現場の観測を分けた。民主的なのは投票方法で討論への賛否とは区別する。",
+  "scope": "試した範囲と追加確認の条件を伝える総合課題。故障箇所を推定したり、政治・医療上の判断を求めたりはしない。発展の実験と条件文の解釈を合格要件にしていない。",
+  "audio": "13語のIPA・強勢、9台本と識別子の割当を照合した。条件節を言い切った後で区切る練習に合い、長い間だけを正解の決め手にしない。試聴はしていない。",
+  "assessment": "座席と券の予想を曜日の規則で読み直し、自転車の口頭の補足と返却票を統合する。試験の検索、時計、写真送信、会員番号と異なる。自転車の場面は意図して読解と聴解をつないでいる。"
+}

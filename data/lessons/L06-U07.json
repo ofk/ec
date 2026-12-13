@@ -1304,6 +1304,19 @@
       ]
     },
     {
+      "id": "L06-U07-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "We have completed six of eight checks. They have finished eight of sixteen. 件数が少ない方が進んでいますか。",
+      "answer": "はい。六件の班は75％、八件の班は50％です。",
+      "reason": "完了数をそれぞれの総数で割ります。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading"
+      ],
+      "targets": [
+        "L06-U07.update"
+      ]
+    },
+    {
       "id": "L06-U07-processing",
       "stage": "processing",
       "prompt": "The morning goal was to fit one handle on each of ten doors and paint four signs. It is now noon. We have fitted eight handles and painted all four signs. Yesterday we fitted four handles, so we have doubled our daily count so far. The last two handles are still on the truck. We cannot finish the doors until the truck arrives. 「昨日の倍だから予定通り」と言ってよいですか。午前の目標ごとに説明し、次の確認先を挙げます。",
@@ -1458,6 +1471,19 @@
         "L06-U07.usage.flash",
         "L06-U07.scene.flash",
         "L06-U07.scene.literally"
+      ]
+    },
+    {
+      "id": "L06-U07-read-revisit",
+      "stage": "revisit",
+      "prompt": "We have made progress on the text. All nine pages are ready, but none of the maps are. 全体の完成率は出せますか。",
+      "answer": "出せません。地図の総数や作業の重みが不明です。",
+      "reason": "本文だけの完了と全体の完了を切り分けます。",
+      "objectiveRefs": [
+        "L06-U07-goal-reading"
+      ],
+      "targets": [
+        "L06-U07.update"
       ]
     },
     {

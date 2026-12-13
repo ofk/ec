@@ -1286,6 +1286,19 @@
       ]
     },
     {
+      "id": "L06-U08-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Why don't we move the link below the title? It's just an idea. 責任を問う表現ですか。",
+      "answer": "いいえ。リンクの移動を提案しています。",
+      "reason": "Why don't we の後に動作を置き、次の文で案だと明示しています。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading"
+      ],
+      "targets": [
+        "L06-U08.hedge"
+      ]
+    },
+    {
       "id": "L06-U08-processing",
       "stage": "processing",
       "prompt": "I tried your guide on a small phone. The last picture covers the address. Please fix that before the guide goes out on Monday. Why don't we use a smaller picture? Moving it would work too. One more question. Why did you remove the phone number? 月曜までに解決する問題、選べる方法、理由を伝える必要がある変更を分けてください。",
@@ -1441,6 +1454,19 @@
         "L06-U08.scene.injure",
         "L06-U08.scene.orange",
         "L06-U08.scene.twist"
+      ]
+    },
+    {
+      "id": "L06-U08-read-revisit",
+      "stage": "revisit",
+      "prompt": "How about shortening the note later? Please correct the price first. 先に対処するのは？",
+      "answer": "価格の訂正です。",
+      "reason": "How about 以下は後の提案で、依頼文の first が優先順位を示します。",
+      "objectiveRefs": [
+        "L06-U08-goal-reading"
+      ],
+      "targets": [
+        "L06-U08.hedge"
       ]
     },
     {

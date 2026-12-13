@@ -1,0 +1,61 @@
+{
+  "id": "reading-L05-U10",
+  "schemaVersion": 1,
+  "entityId": "L05-U10",
+  "contentHash": "a5327e83db9a5a7e102c8de98d984a424795c028b16c537ad87b72a1a77da7fe",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "British Council, Personal pronouns、主格と目的格の表、動詞と前置詞の後での目的格、he, she and they",
+      "check": "本文7〜129行から指紋再現。主語の he と目的語の him、I と me の対応が、犬の話と嵐の話で同じ人物をたどる操作に合う。"
+    },
+    {
+      "sourceRef": "basicSay",
+      "locator": "British Council, Reported speech、Reporting and summarising と Reporting verbs",
+      "check": "7〜25行の指紋を再現。発話や思考を逐語再現せずに内容を取り出し、伝達する側が主語を替えて要約するという活動を支えている。"
+    },
+    {
+      "sourceRef": "aFocal",
+      "locator": "Universität Tübingen, Focalization、導入と周囲の文脈からの推定、埋め込まれた焦点化の例",
+      "check": "二行から指紋を再現。語り手と知覚の主体の区別と、文学作品で一つの評価の帰属先を二通りに読める説明を照合した。リナの反応を加える検査は教材の作例。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "Hirschberg, Pragmatics and Intonation、著者公開PDF §5.3 Topic Structure の音域・休止・音量",
+      "check": "13行の指紋を再現。声の幅を話者ごとに比べる定義、Brown ほかの朗読の記述、Ayers の即興発話との比較、休止の関連を認めない Woodbury の報告を確認した。境界の単一指標とはせず、四条件の検査を提案にとどめる。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV の Lemma と SFI Rank",
+      "check": "story 306位、significance 2351位、historian 2360位、clinical 2367位など、全16語の見出しと順位を照合。順位は語義や題材の優先順位としていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "this story の this が単独の代名詞の訳、rule for の for が目的の訳になっていた。",
+      "resolution": "それぞれ「この」「〜についての」に変わったことを当該二文の語注で確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "評価の帰属先と、話題の切替を耳で捉えることを個別に問う。後者は一つの総説の該当節を基に一場面の四条件を提案し、複数論文の実験結果を収集し直して統合するものではない。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に976字、873字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "バスの話で語り手アナと考えが変わったリーを分け、会計の証拠を示したミアと判断したダンを区別できる。会場の広さや落とし物を扱う試験にない二場面で、照応と転機を読む既習目標を保つ。視点と話題のコラムの判定も維持。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "箱と猫をめぐる話、絵を売る父、両親と扉の記憶などで伝える人と出来事の主体を入れ替えており、思い込みをそのまま事実にしない。補助語の constitute、keen to では対応する名詞と行動の位置が分かる。",
+  "translation": "sister の姉妹の読みと教材での選択、バラとメモで替わる it、馬が取った一個のリンゴと以前の予想を区別する。this と rule for の語注の改稿を再読した。",
+  "scope": "重点語と五組の補助語を配当と照合。L04-U11 で三つの出来事を順に書く復習から、読んだ案内係の話を自分の視点と混同せずに放送する転移へ進める。",
+  "audio": "語の強勢、声の高さを戻す目印、聞き取り原稿の人物交替、音声IDの対応を確認。時間や人物を表す語も手掛かりとなり、休止だけを正答条件にしていない。合成音の聴取と音域の分析はしていない。",
+  "assessment": "会場選び、指輪の持ち主、店の開店時刻、風の日の読書会のアンカーは教材と異なる出来事。視点を合わせて行動の変化を言い直せるか判断できる。"
+}

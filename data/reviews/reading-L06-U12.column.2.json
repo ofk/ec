@@ -1,0 +1,45 @@
+{
+  "id": "reading-L06-U12.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U12.column.2",
+  "contentHash": "028275ee392a77aba97028c4b110e2d980dfec399f33d1d924f5a91e38a72c08",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucBiscuit",
+      "locator": "Goebel 2017 §1、377・378頁、例1〜4",
+      "check": "通常の条件の成立範囲に限る主張と、主節の内容を条件の成否にかかわらず伝える読みを対照。担当者が常駐か予約制かは自作例である。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "抄録だけを参照した ucBreath の閲覧範囲が sections だった。",
+      "resolution": "abstract に改めた書誌で、抄録中の人数、課題、結果だけを事実の根拠としていることを再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "補助8の投票結果が明示されず、特定の話題が投票方法から導かれるように読めた。",
+      "resolution": "選んだ議題を明示し、その後の資料準備を結果としている。新しい in も投票の場を指す語注になった。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "二度観測したことと次に時刻を残す条件、再起動後の表示回復と明日も表示されたら終了する依頼を分けており、経緯と if 節を読める。氏名検索や写真送信の試験との重複はなく、既存の音声・条件の解説にも変更を要しない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "案内の前置きと配置の条件を、後件を保った場面で検査する。予約制という反例で質問の有無と配置の結び付きを変え、条件付き依頼の場合には実行済みの事実が伝わらないという限界まで戻した。"
+}

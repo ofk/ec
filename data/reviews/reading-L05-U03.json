@@ -1,0 +1,66 @@
+{
+  "id": "reading-L05-U03",
+  "schemaVersion": 1,
+  "entityId": "L05-U03",
+  "contentHash": "7c6d43ae8d1ee2bf5a9590c0f31d3945c75a57f97a14a0e303b69c447a024938",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucUnder",
+      "locator": "Collins COBUILD under 前置詞1・5・6・7・11・12と副詞の例。抽出表示23・67・80・89・126・137・150行",
+      "check": "物理的位置と制度の根拠の対照を確認。7と11は制度と分類の違い、12の定義と数の後の副詞例は枚数の比較の出発点。架空の規約の有効性には踏み込まない。表示のリンクを除いた指紋を再現した。"
+    },
+    {
+      "sourceRef": "ucWeak",
+      "locator": "Baruch College, Reduced Speech の機能語の説明・Prepositions 表・Practice。表示94・100〜103・120行",
+      "check": "to と for の弱い母音、語を一律に速めず強弱を比べる練習を確認し指紋を再現。本文は弱化を任意とし、under 自体に同じ一音節化を求めていない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL_1.2_stats.csv の Lemma、SFI Rank と upper-vocabulary L05-U03 の5組",
+      "check": "原表の指紋と under 第193位、inner 第2235位から dimension 第2250位の範囲の配当15語を1件ずつ照合。見出しの順位を学習者向け語義や前置詞の用法そのものの順位にしていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "来場ごとの金額だけでは精算時点が決まらず、旧制度での選曲者だけでは候補の発案者も確定しなかった。",
+      "resolution": "入口で毎回支払う表現と、生徒が候補一覧を作る記述へ変更し、正答の根拠を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "写真五枚未満の応募を認めるだけでは五枚以上の扱いが確定しない。",
+      "resolution": "only を使った枚数条件と一人一件・一枚以上の比較対象を明記した。",
+      "blocking": false
+    },
+    {
+      "problem": "of の容器の語義、change の動詞義と was の時制が今回の例に合わなかった。",
+      "resolution": "部分や材質、変更の名詞義、過去を示す語注を正本候補と復習で照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "inner の条件が二重構造に限定され、consult と behave の導入例の説明が別構文にも当てはまるように読めた。",
+      "resolution": "走路などの内側まで対象を広げ、疑問文の目的語の位置と二つの振る舞いの表現を分け、再訪と転移に参照した導入文を明示した。",
+      "blocking": false
+    },
+    {
+      "problem": "生成で両コラムを一律に複数研究の統合と誤分類していた。",
+      "resolution": "規定と掲載場所を指す under の判別、数の境界における under という二つの単一現象を各一本で扱う。旧版と新版で分類だけが phenomenon に変わったことと本文の分量・新旧指紋を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "到着時の支払いをする人と時点を取り、夏の契約だけに認めた週末駐車を秋にも広げない。under を冒頭と文末近くで使い、試験での旅費や修理とは場面を分けた。規則の参照と数量のコラムの説明にも整合する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "制度を前置詞句で示し、請求書の送り先と確認の目的を to と for で区別する。相談相手が後続する指示と who で尋ねる文、目的語に感心した人を置く impress の例も確認した。",
+  "translation": "入会日と制度開始日のずれ、都度払いと月払いの対照が明瞭。箱と影に付く of、変更の名詞 change、過去の was の語注が訳と合う。",
+  "scope": "試験の旅費精算や照明点検、予算下の印刷に対し、本編は貸出・請求・用具の返却・曲の投票を扱う。コラムの枚数条件も印刷順の答えを明かさない。配当15語と重点語の各例・復習先を確認。",
+  "audio": "under の語頭強勢と /tə/、/fɚ/ が現れ得る環境、16語のIPAと例文・聴解・復習の音声参照を確認。to の後が母音の例も同じ弱形を必須としない。合成音声の実際の強弱は試聴していない。",
+  "assessment": "規則、受取人、目的、手順を別々に説明できる。旧制度と異なる選曲の候補作成者を本文から判断し、新制度での手順を口頭で補える。案内役の確認では未確定の支払先を作り足さない。"
+}

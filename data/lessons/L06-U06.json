@@ -1318,6 +1318,19 @@
       ]
     },
     {
+      "id": "L06-U06-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I expected the label to turn green, but it stayed white. 実際の色は？",
+      "answer": "白のままです。",
+      "reason": "to turn 以下は期待で、but 以降が観測です。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading"
+      ],
+      "targets": [
+        "L06-U06.reproduce"
+      ]
+    },
+    {
       "id": "L06-U06-processing",
       "stage": "processing",
       "prompt": "I started with an empty folder. I chose three photos and pressed Copy once. I expected three files, but there were six. I tried again without removing the six files. The number rose to twelve. A friend said the second test proved the problem always happened. I made another empty folder, followed the same steps and found only three files in it. 初めの試行と同じ開始条件を満たすのはどれですか。その二回を使って、友人の結論をどう修正しますか。",
@@ -1472,6 +1485,19 @@
         "L06-U06.usage.chest",
         "L06-U06.scene.chest",
         "L06-U06.scene.pump"
+      ]
+    },
+    {
+      "id": "L06-U06-read-revisit",
+      "stage": "revisit",
+      "prompt": "After two clicks, I expected one copy to appear, but I got three. 操作回数と期待数と実際の数を区別します。",
+      "answer": "二回押し、一つを期待し、三つ現れました。",
+      "reason": "clicks は操作の単位。but を境に予想と結果を分けます。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading"
+      ],
+      "targets": [
+        "L06-U06.reproduce"
       ]
     },
     {

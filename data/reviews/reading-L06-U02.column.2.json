@@ -1,0 +1,50 @@
+{
+  "id": "reading-L06-U02.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U02.column.2",
+  "contentHash": "60cb9caec50316962df409812cacfe1aa76ab0811af2043b3f6410b5dd2c480c",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bClarify",
+      "locator": "Requests for Clarification の時を問う会話と Practice 1",
+      "check": "聞き損ないと信じにくさの両方、同じ情報の再確認と新情報の要求への異なる返答を確認。印刷部数はこの対比を移した自作例と分かる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "float が自動詞の意味だけで、復習の小舟と転移の風船には他動詞を用いていた。",
+      "resolution": "「浮かべる」を補い、let の後での使い方と直接目的語を置く用法を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "風船の個数を告げる側と聞き返す側の境界が不明だった。",
+      "resolution": "一人目と二人目を英和の応答に明記したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "調査対象の「十台の数」という表現が範囲を明確にしていなかった。",
+      "resolution": "対象を十三から十九までの数とする記述に統一し、名詞修飾時の候補数とともに再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "聞き返した重量の確定値を六と十六から選び、袋の個数と中身の冊数は別の単位として記す。数量の再確認に合い、単価・発車時刻の別紙や数詞の強勢の発展とは別の読み取り。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ How many? の前の説明と袋の指示だけで、総数の再確認から内訳の要求まで候補が変わる。意外さも聞き返しを生む点で単純な音調分類を退け、数を補う前に範囲を確かめる本編に戻る。"
+}

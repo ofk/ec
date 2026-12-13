@@ -1372,6 +1372,19 @@
       ]
     },
     {
+      "id": "L05-U05-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Although the soup is cold, we can serve it if we heat it first. 提供の条件は何ですか。",
+      "answer": "先に温めることです。",
+      "reason": "冷めていることを認めた上で、if 以下に実施条件を置いています。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading"
+      ],
+      "targets": [
+        "L05-U05.concession"
+      ]
+    },
+    {
       "id": "L05-U05-processing",
       "stage": "processing",
       "prompt": "Although the train stops outside town, we can reach the beach by noon if we rent bikes at the station. The bike shop is closed on Tuesdays. We want to go on Tuesday. この提案で正午の到着を見込んでよいですか。提案者が初めから認めた不便と、追加情報で分かった問題を分けます。",
@@ -1543,6 +1556,19 @@
         "L05-U05.scene.newly",
         "L05-U05.scene.cite",
         "L05-U05.scene.accurate"
+      ]
+    },
+    {
+      "id": "L05-U05-read-revisit",
+      "stage": "revisit",
+      "prompt": "We will keep the desk if it fits, although the color is wrong. 色だけで返品が決まりますか。",
+      "answer": "いいえ。収まるなら手元に残します。",
+      "reason": "色は不満点で、判断条件は机が収まるかです。",
+      "objectiveRefs": [
+        "L05-U05-goal-reading"
+      ],
+      "targets": [
+        "L05-U05.concession"
       ]
     },
     {

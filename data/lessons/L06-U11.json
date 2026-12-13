@@ -1345,6 +1345,19 @@
       ]
     },
     {
+      "id": "L06-U11-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I read faster, only to miss the final warning. 速さの変化と今回の誤りを分けます。",
+      "answer": "速く読めましたが、最後の注意を見落としました。",
+      "reason": "only to は狙いどおりにいかなかった結果を導きます。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading"
+      ],
+      "targets": [
+        "L06-U11.monitor"
+      ]
+    },
+    {
       "id": "L06-U11-processing",
       "stage": "processing",
       "prompt": "I typed the same five addresses twice. The first time, I finished in ninety seconds with one mistake. The second time, I checked each house number before moving on. I expected a perfect copy, only to find a mistake in a street name. This time I finished in two minutes. 速さと誤りの個数はどう変わりましたか。次回どこを確認しますか。今回の方法で直ったと断言できない点も示してください。",
@@ -1500,6 +1513,19 @@
         "L06-U11.scene.poetry",
         "L06-U11.scene.chat",
         "L06-U11.scene.sake"
+      ]
+    },
+    {
+      "id": "L06-U11-read-revisit",
+      "stage": "revisit",
+      "prompt": "I checked every word, only to run out of time again. 時間不足は目的ですか。",
+      "answer": "いいえ。単語を全て確認した結果、再び時間切れになりました。",
+      "reason": "only to の後ろは望んでいなかった結果で、again は再発を示します。",
+      "objectiveRefs": [
+        "L06-U11-goal-reading"
+      ],
+      "targets": [
+        "L06-U11.monitor"
       ]
     },
     {

@@ -1,0 +1,50 @@
+{
+  "id": "reading-L05-U01.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U01.column.1",
+  "contentHash": "98b626355452aa7b8d8ac364d7d4324ccfb9065e85aa04db08aa63f2ec6953c5",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "unlessPaper",
+      "locator": "Nadathur & Lassiter、著者公開PDFの§3.1〜3.4、本文12頁の図3・表1、§6.2の式58",
+      "check": "実験1は160人から5人を除いた155人。表1の全54セルで指紋を再現し、no 条件の点の比率0と0.4での四組の人数と肯定率を照合した。例外なしの発言を避ける理由という説明は著者の理論案として明示されている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "禁止命令の Do に疑問の訳、Keep に保管、meeting に落ち合うという不整合があり、原因・危険・出来事の後を示す前置詞などにも別用法の語注が残っていた。",
+      "resolution": "否定命令と状態維持、会議の名詞用法、stem from と risk to、出来事の後を表す after の注を更新した版を照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "章をまたぐ雨の日の復習例が語彙の用例と一致し、語域の説明にも復習内容が露出していた。",
+      "resolution": "本編の用例を再起動の場面に統一し、語域の説明を必要条件に変更した。雨の日の英文は復習のみに残る。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "例外を含む報告の判定と、語の強勢と最大振幅のずれを別々に扱う。実験は一論文の一条件群に絞り、後者の辞書と教科書は同一の強勢を照合する資料。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に1145字、1064字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "端末を貸せる条件と、所有者の連絡後に残る判断を unless の前後から再構成できる。再訪は試験と重なる書式への署名から荷物の保管へ改稿。同意・例外の判断が既存の説明に合い、既存二コラムの判定を維持する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "本の帯と星を使い、例外の外の事実を保ったまま例外内の分布を変える予測ができる。no 条件の否定的な例に実験の人数と比率を付け、例外内は必ず逆という説と最低条件だけの説の両方が説明に困る箇所を示す。肯定文や命令への数値の外挿を避けている。肯定文側の比較は予測にとどまるため満点とはしない。"
+}

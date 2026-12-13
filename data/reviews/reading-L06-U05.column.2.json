@@ -1,0 +1,50 @@
+{
+  "id": "reading-L06-U05.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U05.column.2",
+  "contentHash": "1a5a36643918128af2a47696d0ec26038443e626198e8db191e1cad567952147",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bRetrieval",
+      "locator": "§8.3 p.155、式8.1・8.2直前の定義",
+      "check": "抽出された数を分母にする適合率、該当する数を分母にする再現率を確認。架空の議題では8/20と8/10、追加後は9/22と9/10で、両方が上がる計算が成立。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.3 Topic Structure、特に Grosz、Hirschberg、Nakatani に言及する箇所",
+      "check": "音声の特徴と、独立した指示に基づく談話区分の判断を対応させた研究の紹介を確認。教材での空白を除いた書き起こしの検査はこの発想を借りた例と明示。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "第二コラムの旧稿で、L05-U10 と同じ音域・休止の記述が中心だった。",
+      "resolution": "正解の区分を独立に決め、見逃しと余計な印を二つの異なる割合で測る問いへ変更。新資料の定義と計算、元の概説の別の根拠箇所を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "作文で改段落を求めながら、解答に指示記号が残っていた。",
+      "resolution": "二段落の間に実際の改行が入った解答を再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "this point が縮尺の欠落という命題を受けることと、As for で家賃から修理へ移ることを検査。別紙で地図を選んだ理由や費用を整理する課題とは焦点が異なり、発展の指示名詞の考察に接続する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "議題切り替えの検出という一現象を、独立判定と二つの分母で分析する。例の八割と四割の併存、印を足して両尺度が上がる反例が具体的。検索の尺度は定義を参照したもので、複数研究の実験値の統合はしていない。"
+}

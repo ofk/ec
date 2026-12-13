@@ -1,0 +1,55 @@
+{
+  "id": "reading-L05-U07.column.2",
+  "schemaVersion": 1,
+  "entityId": "L05-U07.column.2",
+  "contentHash": "77e6922e67e2a194ac25767ea4008fcd5de996bc739fc68739b42e2eeb228f34",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aPronPossibility",
+      "locator": "Cambridge Dictionary, How to pronounce possibility の米語表記",
+      "check": "検索結果に表示された辞書項目の米語表記から指紋を再現。五音節で最初の副強勢、第三音節の主強勢が説明と一致。録音は照合していない。"
+    },
+    {
+      "sourceRef": "aStressStudy",
+      "locator": "Moore-Cantwell, Phonology 37、出版社PDFで§2、§3.2〜3.4と図7",
+      "check": "§2の二行から指紋を再現。§3.2では単母音で終わる三つの軽音節を使い、母音の提示長は約400ミリ秒に調整。二リストの割当と分析に残った65名を確認。条件別の77％と58％は§3.4の本文で照合し、参加者の割合とは捉えない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "digital と conventional film cameras を等位に置くと film が両方のカメラに掛かるとも読める。",
+      "resolution": "両方に cameras を明記した例文と想起課題を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "実験の刺激を短く軽い音節と書くと、調整した音声の長さと音韻上の軽さが混ざる。",
+      "resolution": "単母音で終わる軽い音節を三つとした改稿を、§3.2 の刺激条件に照らして再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "変換時に二本とも複数研究を統合する synthesis に一律分類され、実際の射程と一致しなかった。",
+      "resolution": "接辞の順序で生ずる読みの違いと、三音節での語末母音と強勢の関係を個別に検査する。後者は一論文の実験一に絞り、辞書は導入の実在語の参照。旧版と新版を正規化して各 depth だけが phenomenon に変わったことを確認。本文は順に950字、901字。原典照合、評点、復習の指紋は維持し、章と両コラムの指紋を再計算した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "机の foldable で性質と動作、椅子の unusable で使用と修理の否定範囲を照合。既存の washable と試験の unreadable を避けた改稿後は未知語を推測する説明を別の語に適用できる。両コラムの根拠は変わらない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "既知語の辞書表記と三音節の新造語実験を分離し、強勢が語頭に偏るだけの説を母音の二条件で検査する。項目を入れ替えた割当、自己報告の二択と分析対象、77％と58％を正しく区別。既知語との類似の程度を教材では直接検査していない。"
+}

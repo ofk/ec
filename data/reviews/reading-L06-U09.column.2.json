@@ -1,0 +1,50 @@
+{
+  "id": "reading-L06-U09.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U09.column.2",
+  "contentHash": "68e1b0f047d526ba0768e0280a2afdaab67d4a69a8a5e0ca7aeeeb60bc05045f",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucRepair",
+      "locator": "PLOS ONE e0136100 の十二言語の資料抽出、修復開始三種と長さの分析",
+      "check": "自由な聞き返し、箇所の限定、候補の提示という比較、平均3.7、10.4、13.0文字を照合した。元の発話に対する修復の相対的な長さの縮小と全体の所要時間は区別されている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "in July の in が空間の意味に偏り、new photographer を新人と限定していた。",
+      "resolution": "月名の前での意味を補い、写真家は新しく加わった人と記すよう修正された。",
+      "blocking": false
+    },
+    {
+      "problem": "第2コラムの聞き取れなかった場所について、候補を提示できる根拠が弱かった。",
+      "resolution": "場所は不明瞭ながら喫茶店と推測した前提を加え、三つの聞き返しを同じ状況で比べられることを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "聞き返しの音調に既登録資料と重なる書誌があった。",
+      "resolution": "既存 bClarify に統一し、該当節と補助資料を再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "住所を復唱するよう頼まれたリナとその同格表現を結び、partner が共同執筆者を指すことを後の言い直しで確認できる。固有名を主語とし呼びかけとの混同を解消。試験の資料や集合場所の訂正とも区別でき、同格の指す人物を絞るコラムや聞き返しのコラムにも影響しない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "回答の相対長が変わる現象を、候補を提示すれば確認だけで済むという予測から検査する。十二言語の平均文字数と元発話比を分け、長いが非特定の依頼や誤候補の反例も示す。観察結果を長文化の因果効果にしない。"
+}

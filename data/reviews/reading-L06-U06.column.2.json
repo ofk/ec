@@ -1,0 +1,50 @@
+{
+  "id": "reading-L06-U06.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U06.column.2",
+  "contentHash": "3320694680b18ac2d18922e58cdf783b2d7dc4c82f648eaf934b23ed5f5390d7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucMetamorphic",
+      "locator": "Lin ほか、PMC 版の Abstract と図1の前後",
+      "check": "関係する複数の入力から得た出力間に予想する対応をテストする原理、事前に関係を指定する方法と探索的な提案の違いを確認した。整数価格での順序交換は独自の例と明記した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "L4 の on にフォーム画面の意味がなく、補助5 の learned to の to が場所を表す訳だった。",
+      "resolution": "フォーム画面と原形を導く語注に更新されたのを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "地図の発話の条件が重複し、曲の追試の返答は直ったかに直接答えていなかった。",
+      "resolution": "地図を一段拡大する英語と和文を再確認。曲の再試行では修正を判断できないと明示し、その理由を二つ返した。",
+      "blocking": false
+    },
+    {
+      "problem": "独立聴解例の at ten が時刻か経過時間か曖昧だった。",
+      "resolution": "after ten minutes、after seven に修正した配当表を照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "緑になる予想に対して実際の色は白、操作二回に対して表示の期待は一つで結果は三つと区別する。両問が expected と but の結び付きを問う。試験の切符・時計とは別の読解で、既存の話者の態度、検査方法の二コラムを先取りしない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "正しい値がなくても二出力を比べる原理を一円単位の順序反転で示す。定額を返す表、一定額を余分に足す表で、追加検査とその限界まで扱った。事前に関係を決める一手法に範囲を限定し、論文の新規手法とは区別した。"
+}

@@ -1293,6 +1293,19 @@
       ]
     },
     {
+      "id": "L06-U03-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The labels are by the door. Pick them up and count them. 数えるのは何ですか。",
+      "answer": "ラベルです。",
+      "reason": "二つの them は labels を受け、取ってから数えます。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading"
+      ],
+      "targets": [
+        "L06-U03.boundary"
+      ]
+    },
+    {
       "id": "L06-U03-processing",
       "stage": "processing",
       "prompt": "Two brushes are on the desk. The larger one is clean. The smaller one still has paint on it. Could you pick the clean one up and put it in the case? Leave the other one out until I wash it. どちらをしまいますか。依頼の中の clean one と other one、最後の it が何を指すかを根拠に、もう一方の扱いも説明しましょう。",
@@ -1449,6 +1462,19 @@
         "L06-U03.scene.depress",
         "L06-U03.scene.successfully",
         "L06-U03.scene.burst"
+      ]
+    },
+    {
+      "id": "L06-U03-read-revisit",
+      "stage": "revisit",
+      "prompt": "Put the cards beside the key. Pick it up and lock the box. 箱に鍵をかける前にどちらを取りますか。",
+      "answer": "鍵です。",
+      "reason": "単数の it と複数の cards は対応しません。",
+      "objectiveRefs": [
+        "L06-U03-goal-reading"
+      ],
+      "targets": [
+        "L06-U03.boundary"
       ]
     },
     {

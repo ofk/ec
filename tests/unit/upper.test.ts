@@ -83,3 +83,17 @@ test("a single block or a detached Japanese question cannot stand in for two Eng
   a.prompt += "\n\nどのように判断しますか。";
   expect(errors()).toHaveLength(1);
 });
+test("each B1 reading objective has two different short texts for recall and later practice", () => {
+  for (const p of plans.slice(60, 84)) {
+    const l = lesson.parse(json("data/lessons/" + p.id));
+    const goal = p.objectives.find((o) => o.skill === "reading")!.id;
+    const readings = ["retrieval", "revisit"].map((stage) =>
+      l.activities.find(
+        (a) => a.stage === stage && !a.sentenceRef && a.objectiveRefs.includes(goal),
+      ),
+    );
+    const passages = readings.map((a) => a!.prompt.split(/[ぁ-んァ-ヶ一-龯]/u)[0].trim());
+    for (const s of passages) expect(s, p.id).toMatch(/[A-Za-z]+\s+[A-Za-z]+/);
+    expect(passages[0]).not.toBe(passages[1]);
+  }
+});

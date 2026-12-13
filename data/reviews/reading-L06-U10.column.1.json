@@ -1,0 +1,45 @@
+{
+  "id": "reading-L06-U10.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U10.column.1",
+  "contentHash": "5a131d2bfac156fc1dd02d8dd280dac180c6060c141a4fb736cc4ef5ce30be9e",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aNegReason",
+      "locator": "Bender・Kathol §1、例4直前",
+      "check": "主節だけを否定する場合と、原因や推論のつながりに否定が及ぶ場合を区別。投票者の発話で動機の否定と票の有無を切り分けた。音調の記述は識別率の根拠としていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "twice a week の a に頻度を表す機能が欠けた。",
+      "resolution": "頻度の場合の〜につきを追加し、同じ文中の a phone service にも対応させた。",
+      "blocking": false
+    },
+    {
+      "problem": "shorter day だけでは労働時間の短縮に限定できなかった。",
+      "resolution": "shorter working day に改め、和文との対応を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "正午の試行と、午後の日光を理由に一つの窓に日よけを付ける案の範囲を識別できる。試験の標識から別の状況へ改稿したことで、because と限定の説明を使い、観察を全対象に広げられない理由を改めて考えられる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "価格の安さを固定して賛成票と動機の対応を場合分けできる。別の動機を明言すると排除される解釈や、棄権なら票の数が決まらないことが有効。論文の音調への言及は教材内の聞き分けを保証しない。"
+}

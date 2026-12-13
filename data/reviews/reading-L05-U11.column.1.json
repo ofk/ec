@@ -1,0 +1,60 @@
+{
+  "id": "reading-L05-U11.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U11.column.1",
+  "contentHash": "516f50414e9dcb26ad7cdb99c0d7f131f408ed3976a9b8acf210470a619a6065",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bMean",
+      "locator": "Understanding と Talking about intentions",
+      "check": "do を使う問い、指し先の説明・確認と、to 不定詞で意図を示す用法を照合。箱を特定することと、箱を頼む意思を述べることがそれぞれ独立の行為と分かる。"
+    },
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising、Reporting verbs と Tenses in reported speech",
+      "check": "要約で原文を逐語的に再現する義務はなく、報告の動詞が異なる補部をとる記述を確認。発言の内容を said の後に置き、質問としての解釈を後に分けた。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の第一コラムが、過去の報告と現在を扱ったL05-U04と重なる。",
+      "resolution": "同じ meant の後に違う形を置いて依頼が成立したかを問う新作に差し替え、bMean と basicSay の根拠まで再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "第二コラムの題が手紙で場面は口頭の伝言、具体的な持ち場が港に広がっていた。",
+      "resolution": "表題を伝言とし、英語でも港の案内所まで限定したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "are の語注が進行形だけで、adapt の説明がto の後に好みを表す名詞を置く場合だけだった。",
+      "resolution": "存在と進行の語注、to suit の目的と to に名詞を続ける型の区別を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "meant が依頼を示す範囲、伝言で指示対象を維持する条件の二つを個別に扱い、各コラムでは一場面の文脈や表現を変える。歴史変化や研究間比較は扱わない。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "会場に料金がかからないという説明を空きの有無と区別し、キムの発言日と確定しない移動日を分ける。発言の意図、時点、確認の必要を読む段階に合う。別紙の二時点の会合報告の解答やコラムの意図と伝達の区別を先取りしない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "過去形二語だけでは指し先の確認と行為の意図が区別できないことを、同じ箱で比較。元発言が依頼か説明かを替え、実行報告を足す対照も用意して、依頼の記録に必要な情報と受諾の有無を分離した。"
+}

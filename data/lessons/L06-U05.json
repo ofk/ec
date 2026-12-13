@@ -1206,6 +1206,19 @@
       ]
     },
     {
+      "id": "L06-U05-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The map lacks a scale. This point matters to walkers. 重要だとされるのは何ですか。",
+      "answer": "地図に縮尺がないことです。",
+      "reason": "this point は名詞 map だけでなく前文の指摘全体を受けます。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading"
+      ],
+      "targets": [
+        "L06-U05.topic"
+      ]
+    },
+    {
       "id": "L06-U05-processing",
       "stage": "processing",
       "prompt": "〔前段〕The team put a second desk by the door. Visitors can now get a ticket in half the time.〔次段〕This change helped visitors, but it left less space near the door. As for the ticket price, we need a separate meeting. 待ち時間と空き場所の両方に関係する変更を示し、別の会議で扱うことと区別してください。",
@@ -1359,6 +1372,19 @@
         "L06-U05.usage.glance",
         "L06-U05.scene.glance",
         "L06-U05.scene.opera"
+      ]
+    },
+    {
+      "id": "L06-U05-read-revisit",
+      "stage": "revisit",
+      "prompt": "We agreed on the rent. As for repairs, we need another meeting. 未決定の話題を示します。",
+      "answer": "修理の件です。",
+      "reason": "As for の直後から話題が家賃から修理へ移ります。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading"
+      ],
+      "targets": [
+        "L06-U05.topic"
       ]
     },
     {

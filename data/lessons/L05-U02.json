@@ -1379,6 +1379,19 @@
       ]
     },
     {
+      "id": "L05-U02-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Turn the heater down, then turn the radio off. 止めるのはどちらですか。",
+      "answer": "ラジオです。",
+      "reason": "down は暖房を弱め、off はラジオを止めます。",
+      "objectiveRefs": [
+        "L05-U02-goal-reading"
+      ],
+      "targets": [
+        "L05-U02.particle"
+      ]
+    },
+    {
       "id": "L05-U02-processing",
       "stage": "processing",
       "prompt": "The speaker at the front is fine. The two speakers at the back are too loud. Turn them down before the next talk. Leave the one at the front as it is. 音響係は三台とも調整しますか。対象、操作、期限を答え、数の手掛かりを挙げましょう。",
@@ -1548,6 +1561,19 @@
         "L05-U02.usage.extensive",
         "L05-U02.scene.extensive",
         "L05-U02.scene.independence"
+      ]
+    },
+    {
+      "id": "L05-U02-read-revisit",
+      "stage": "revisit",
+      "prompt": "The lamp is too bright for the film. Turn it down now and turn it back up afterwards. 何をいつ戻しますか。",
+      "answer": "上映の後にランプの明るさを戻します。",
+      "reason": "it はランプ、back up は下げた出力を再び上げる操作です。",
+      "objectiveRefs": [
+        "L05-U02-goal-reading"
+      ],
+      "targets": [
+        "L05-U02.particle"
       ]
     },
     {

@@ -1,0 +1,66 @@
+{
+  "id": "reading-L06-U01",
+  "schemaVersion": 1,
+  "entityId": "L06-U01",
+  "contentHash": "3fd2b18debbcdad078f649ed592ab2ed0abc2773b22f16ffcd4064712cfd60c2",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aScan",
+      "locator": "TeachingEnglish, Skimming の定義・対比・授業の説明",
+      "check": "該当三行で指紋を再現。概略の把握と特定情報の探索は異なる目的と明記してあり、時間制限を最適速度の主張に拡張していない。"
+    },
+    {
+      "sourceRef": "aParagraph",
+      "locator": "Purdue OWL, On Paragraphs の A topic sentence",
+      "check": "55、56行で指紋を再現。冒頭近くに主題を置く助言があっても、途中や末尾、明示しない場合を認める。冒頭だけで条件の例外を読み落とす作例と合う。"
+    },
+    {
+      "sourceRef": "aScanStudy",
+      "locator": "White ほか、大学公開原稿 Abstract、Method の Participants・Materials & Design・Procedure、Results の初読・総時間",
+      "check": "要旨15行の指紋を再現。母語話者24人、各課題の衣服関連10文とそれ以外54文、後者で頻度と綴りの親密性を操作した点を照合。目標語の総時間での頻度差は内容理解69ミリ秒、話題探索40ミリ秒。初読との対照を支持する。"
+    },
+    {
+      "sourceRef": "aSentenceStress",
+      "locator": "TeachingEnglish, Sentence stress の導入と In the classroom",
+      "check": "四行で指紋を再現。何を伝えるかで文の強勢が変わる説明と、回数の対比を明示してから速度を上げる練習は整合する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV の Lemma と SFI Rank",
+      "check": "scan 2611位、dare 2401位、possess 2413位など13件を確認した。課題での読み方の選択と英語全般での頻度を混同していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "眠れなかった原因を扇風機とだけ言うと騒音への苦情なのか不明だった。",
+      "resolution": "音が原因だと明記し、一人の客や発生源を示す語注も確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "不要なカードを処分するときに他のカードを見せる必然性が示されなかった。",
+      "resolution": "二つのランプをカウンター上の位置で区別し、取り除く表現の語注を修正した版を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "衣服を表す作例の語が実験の頻度操作の対象だったと読み取られかねなかった。",
+      "resolution": "衣服の文と実験文の数、どちらが操作の対象かを明記した改稿を方法欄と再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "入場制限の曜日と時刻、職場での二度目の編集という条件を Scan ... for の指定対象から拾える。営業日と自宅の結果が対照になり、試験での人数条件の判断とは違う箇所を読む。主題文と走査のコラムも維持。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "scan の目的語と for 以下の対象を切り分け、only の範囲を読む課題を違う場面へ移している。相談に乗る人と傾向を持つ人、妨げになる要因と存続の対象も文で区別できる。",
+  "translation": "二度の日付変更、枠の色、贈り物の価格を巡る要望と事実の違いが訳に残る。苦情の原因とランプを処分する例の改稿後の語注も照合した。",
+  "scope": "重点語と補助四組を配当と照合。条件を誤ったときと段落選びに迷ったときに復習を選び分けられ、L05-U10 での話題の切替とも対応する。",
+  "audio": "行き先と時刻、写真と枠線、音と苦情、表示と要望が台本で分かれる。音声参照と発音表記を確認したが、実際の強勢と合成音の聞こえ方は評定していない。",
+  "assessment": "画面と人数、運行、写真の一括操作、休日の出入口は練習と別の条件であり、目的の情報を探して周辺の数値を除く必要がある。読んだ時間の短さだけを正答としない。"
+}

@@ -1374,6 +1374,19 @@
       ]
     },
     {
+      "id": "L05-U07-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Is it possible to rent a foldable table? foldable は行為ですか、性質ですか。",
+      "answer": "折り畳めるという性質です。",
+      "reason": "fold に付く -able と、後ろの table が手掛かりです。",
+      "objectiveRefs": [
+        "L05-U07-goal-reading"
+      ],
+      "targets": [
+        "L05-U07.derivation"
+      ]
+    },
+    {
       "id": "L05-U07-processing",
       "stage": "processing",
       "prompt": "A sign on the machine says, “This part is replaceable. A repair is possible even if the motor stops.” The shop has to order a new part first. replace は「取り替える」です。どこまで直せる見込みがありますか。今日持ち帰れるでしょうか。",
@@ -1558,6 +1571,19 @@
         "L05-U07.usage.advocate",
         "L05-U07.scene.advocate",
         "L05-U07.scene.establishment"
+      ]
+    },
+    {
+      "id": "L05-U07-read-revisit",
+      "stage": "revisit",
+      "prompt": "The chair is unusable, but repair is possible. 使用と修理のどちらができないのですか。",
+      "answer": "今できないのは使用です。",
+      "reason": "un- が usable を否定します。修理には possible が使われています。",
+      "objectiveRefs": [
+        "L05-U07-goal-reading"
+      ],
+      "targets": [
+        "L05-U07.derivation"
       ]
     },
     {

@@ -1,0 +1,71 @@
+{
+  "id": "reading-L06-U07",
+  "schemaVersion": 1,
+  "entityId": "L06-U07",
+  "contentHash": "b3d651d7fc82ce18bc704661ec0a3d84fe858ec5c483f9dbe2b52ed4aa6952c1",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aProgress",
+      "locator": "Progress の冒頭の make を含む文と不可算の説明",
+      "check": "進展を表す名詞と make の組み合わせを確認。回数や長さに区切りを与える壁の思考実験は独自の説明であり、物理的な可触性から数え方を導いていない。"
+    },
+    {
+      "sourceRef": "aHave",
+      "locator": "Pronunciation の US strong / weak",
+      "check": "強形 /hæv/、弱形 /həv/ と /əv/ の併記を確認。常に弱く読むという指示を避けた。短縮形も聞く練習で実際の音源の形を断定していない。"
+    },
+    {
+      "sourceRef": "aAspects",
+      "locator": "Completed or continuing events の冒頭",
+      "check": "動作の完了と過去から続く活動の対比が、三台に手を付けた場合と三台の作業を終えた場合の検討を支える。進行形を未完了数の保証にしない。"
+    },
+    {
+      "sourceRef": "basicPerf",
+      "locator": "Present perfect continuous の形成と活動の継続",
+      "check": "have/has been に -ing 形を続ける規則と現在までの継続用法を確認。台数や整備条件の関係は教材が仮定を操作して検討する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 Lemma・SFI Rank",
+      "check": "progress 1101、publisher 2476、golf 2478、classical 2480、literally 2488 等十二語を照合。語の出現順位と個別の意味を混同しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初日以前の完了分が不明で昨日からの増分を確定できなかった。",
+      "resolution": "作業開始を昨日と明示し、累積数との差を取れる。",
+      "blocking": false
+    },
+    {
+      "problem": "扉の枚数と取っ手の個数の対応が明示されなかった。",
+      "resolution": "扉十枚に一個ずつという目標を明示し、残り二個と判断できる。",
+      "blocking": false
+    },
+    {
+      "problem": "three classical musicians の語注が物の個数を示していた。",
+      "resolution": "三人のとする修正を再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "発話練習と試験の比較方法と応答が近かった。",
+      "resolution": "会場の座席と音響確認を区別して開場の可否を判断する発話に変更した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "6/8 と8/16の比率を独立計算し、地図枚数が不明のため全体の完成率を出せない理由も確認。試験の目標時刻や完了予測の判定に答えを与えず、完了の構文と計数単位の議論を補う。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "made progress on と added six of the nine stops は全体と既済分を示す表現。weigh は予算の案や危険性を比較する文脈で用い、重量と紛れない。",
+  "translation": "in total と more、three の時刻・人数・件数を文脈に沿って訳し分けた。出版社が職業について尋ねる相手は三人の音楽家と確定できる。",
+  "scope": "看板の仕上がりと取っ手の個数、自分の班の過去の件数と目標の違いを切り分ける。作業の開始日を限定し増分の計算を支える。",
+  "audio": "We have と We've の双方を使い、過去分詞と件数に続く情報を拾い直す。返事の累積と追加、電池交換と実施数を区別できる台本。実音声は未試聴。",
+  "assessment": "座席を準備済みでも開場には音響の確認が必要という発話で、件数を比較させる試験とは異なる判断を求めた。上映準備でも作業の種類を分ける必要がある。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "reading-L06-U03.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U03.column.1",
+  "contentHash": "95ec56e0746213f1441069afa86f1d554afd18983ac6e66715cb61ab3fb39878",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucAssimilation",
+      "locator": "Baruch の Assimilation: When Two Sounds Combine、口蓋化の有声・無声の対比",
+      "check": "could、would 等の語末の /d/ と資料の /y/ が /dʒ/ に、/t/ との組は /tʃ/ になり得る。/y/ の表示を /j/ と読み替える旨を記しており、個々の音声への断定はない。"
+    },
+    {
+      "sourceRef": "ucLink",
+      "locator": "Baruch の Consonant to Vowel Linking、綴りと音の区別",
+      "check": "語末の子音から次語の語頭母音へつなぐ説明を確認した。pick up の /k/ の連結と子音二つの同化を別の現象として対比できる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "過去の問いにも you を依頼相手とし、on を上面に限るような語注があった。",
+      "resolution": "話し掛ける相手、表面の語注に更新された。硬貨とランプの台本で再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "同化前の /d/ が Could you 全体の語末であるように読めた。",
+      "resolution": "一語目の最後の /d/ と明確にした説明を確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "形容詞 random の見本が at random の句だった。",
+      "resolution": "a random sample of three measurements に変更。標本の語注、例文分析と想起の正解も再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "ラベルを複数の them で受けて数え、カードと鍵が同時に登場する文では it から鍵を選んで施錠する。対象と操作順の課題に合い、色別にカードを扱う試験や既存の音声研究の条件を繰り返さない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二子音のうち一つを消す説と融合を、/d/ と /t/ を替えた予測や could we の対照で判別する。連結を比較材料とする同化一現象で、資料の例を超える頻度や実測には踏み込まない。自作対照は語も変わるため音響実験と同等の証拠ではない。"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "reading-L06-U02",
+  "schemaVersion": 1,
+  "entityId": "L06-U02",
+  "contentHash": "77f5b1ea72e8fb097df1d56ec164a3141b14e6c59504ba5cb2c75c302d72bb20",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bMiss",
+      "locator": "miss の見聞きし損ねる語義",
+      "check": "聞き取れなかった対象を直接目的語にできる定義に沿い、番号、距離、発表者の名前を組み合わせている。"
+    },
+    {
+      "sourceRef": "bTeens",
+      "locator": "Stress in Numbers 冒頭、三つの強勢練習",
+      "check": "十三から十九の両音節、句末での後半、十の倍数の前半という対照を確認。単独の fourteen と forty を比べる練習に適合する。"
+    },
+    {
+      "sourceRef": "bStressShift",
+      "locator": "序論、§2 のコーパスと判定、§2.2 の名詞句の内訳",
+      "check": "1999〜2009年の英国放送から条件を満たす1263本、対象の名詞句96例中85例の強勢移動、対比の除外と二人の判定者の手続を確認。この割合から数字を逆に推定せず、複合語の集計にも広げない。"
+    },
+    {
+      "sourceRef": "bClarify",
+      "locator": "Requests for Clarification の時を問う会話と Practice 1",
+      "check": "聞き損ないと信じにくさの両方、同じ情報の再確認と新情報の要求への異なる返答を確認。印刷部数はこの対比を移した自作例と分かる。"
+    },
+    {
+      "sourceRef": "basicNeg",
+      "locator": "Yes/No questions、Wh-questions、一般動詞の現在と過去の疑問文",
+      "check": "動詞の先頭要素と主語の順、did を使った質問、how などを先に置く問いを照合。既に候補のある数の確認と数が不明なときの問いの区別に適合する。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics、Lemma・SFI Rank",
+      "check": "miss 645位と permission 2414位から slave 2425位までの補助12語を順位表で照合。見出しの順位と本章で練習する個別の語義を区別している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "float が自動詞の意味だけで、復習の小舟と転移の風船には他動詞を用いていた。",
+      "resolution": "「浮かべる」を補い、let の後での使い方と直接目的語を置く用法を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "風船の個数を告げる側と聞き返す側の境界が不明だった。",
+      "resolution": "一人目と二人目を英和の応答に明記したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "調査対象の「十台の数」という表現が範囲を明確にしていなかった。",
+      "resolution": "対象を十三から十九までの数とする記述に統一し、名詞修飾時の候補数とともに再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "聞き返した重量の確定値を六と十六から選び、袋の個数と中身の冊数は別の単位として記す。数量の再確認に合い、単価・発車時刻の別紙や数詞の強勢の発展とは別の読み取り。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "I missed で失った箇所を示し、二候補の問い合わせや how many の人数・個数の問いに展開する。let a balloon float と float a balloon の違いも確認した。",
+  "translation": "列番号と座席番号、届いた個数と注文した個数、幅の新旧を対応付ける。浮かぶ・浮かべる、怒りの mad、天候の violent、slave trade の歴史的な文脈を確認。",
+  "scope": "数値だけに集中して単位を落とした場合と、訂正を聞き逃した場合で復習方法を選べる。4組12語の配当・語義が一致。",
+  "audio": "fourteen と forty の強勢位置と末尾の /n/、名詞の前の変化、台本と割当を照合。幅の確認で一桁ずつ言う手法は自作の応答例。実音声は試聴していない。",
+  "assessment": "額の新旧と布の色から数値を照合し、試験では別の金額、人数と時刻、所要時間、冊数を確認。組分けの計算と聞き間違いを分ける採点方針に整合する。"
+}

@@ -1454,6 +1454,19 @@
       ]
     },
     {
+      "id": "L06-U01-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Scan these notes for a restriction. Open daily. On Fridays, entry after six is for members only. 一般客に関わる曜日と時刻は？",
+      "answer": "金曜日の六時を過ぎた時間帯です。",
+      "reason": "毎日営業でも entry を制限する only があり、曜日と時刻の両方を確認します。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading"
+      ],
+      "targets": [
+        "L06-U01.scan"
+      ]
+    },
+    {
       "id": "L06-U01-processing",
       "stage": "processing",
       "prompt": "制限時間を自分で決め、道具の返却に関する情報だけを探します。Workshop news. Our first class started late because the teacher was waiting for a train. The evening class ended on time. Both classes used the same tools. Tool returns. A red light comes on when a box is too heavy. We tested six boxes yesterday. With the lid open, even the heaviest box produced no light. We repeated the test with the lid closed. Only the two heaviest boxes produced a red light. 重い箱で赤い光を再現するには、何を確かめる必要がありますか。重さの境目は分かりますか。",
@@ -1609,6 +1622,19 @@
         "L06-U01.scene.rid",
         "L06-U01.scene.counter",
         "L06-U01.scene.possess"
+      ]
+    },
+    {
+      "id": "L06-U01-read-revisit",
+      "stage": "revisit",
+      "prompt": "Scan the test log for a missing file. At home the photo opened. At work it disappeared after a second edit. どの環境と操作に絞りますか。",
+      "answer": "職場で二度目の編集を行った後です。",
+      "reason": "場所だけでなく after の後ろも再現の条件です。",
+      "objectiveRefs": [
+        "L06-U01-goal-reading"
+      ],
+      "targets": [
+        "L06-U01.scan"
       ]
     },
     {

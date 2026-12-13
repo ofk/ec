@@ -1058,6 +1058,19 @@
       ]
     },
     {
+      "id": "L05-U01-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Do not lend the tablet unless the teacher agrees. 先生の返事を待っている間に貸せますか。",
+      "answer": "まだ貸せません。",
+      "reason": "unless 以下の同意が確認できない間は禁止が続きます。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading"
+      ],
+      "targets": [
+        "L05-U01.condition"
+      ]
+    },
+    {
       "id": "L05-U01-processing",
       "stage": "processing",
       "prompt": "Do not print the maps unless both teams agree on the route. The first team wants to use the old road. The second team will decide at noon. 正午に印刷を始める予定を立ててよいですか。根拠と、印刷の前に確かめる点を一つ書きます。",
@@ -1210,6 +1223,19 @@
         "L05-U01.scene.agricultural",
         "L05-U01.scene.competitor",
         "L05-U01.scene.nowadays"
+      ]
+    },
+    {
+      "id": "L05-U01-read-revisit",
+      "stage": "revisit",
+      "prompt": "Unless the owner calls, keep the suitcase here. 電話が来れば必ず荷物を運び出しますか。",
+      "answer": "運び出す義務までは読み取れません。",
+      "reason": "連絡がなければここに保管する指示で、連絡後の行動は未指定です。",
+      "objectiveRefs": [
+        "L05-U01-goal-reading"
+      ],
+      "targets": [
+        "L05-U01.condition"
       ]
     },
     {

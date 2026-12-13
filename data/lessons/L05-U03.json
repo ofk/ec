@@ -1324,6 +1324,19 @@
       ]
     },
     {
+      "id": "L05-U03-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Under the new rule, visitors pay on arrival. 支払う人と時点を読み取ります。",
+      "answer": "来訪者が到着時に支払います。",
+      "reason": "under は場所ではなく支払いの根拠となる規則を示します。",
+      "objectiveRefs": [
+        "L05-U03-goal-reading"
+      ],
+      "targets": [
+        "L05-U03.extension"
+      ]
+    },
+    {
       "id": "L05-U03-processing",
       "stage": "processing",
       "prompt": "Under the old plan, members paid at the door every time they came. Under the new plan, they pay once a month. Pat joined yesterday, but the new plan starts next week. パットが今週二回来たら、いつ、何回分を払いますか。来週との違いも説明してください。",
@@ -1495,6 +1508,19 @@
         "L05-U03.scene.vice",
         "L05-U03.scene.radical",
         "L05-U03.scene.similarly"
+      ]
+    },
+    {
+      "id": "L05-U03-read-revisit",
+      "stage": "revisit",
+      "prompt": "Weekend parking is available under the summer plan only. 秋のプランにも週末の駐車が含まれますか。",
+      "answer": "秋のプランには含まれません。",
+      "reason": "only が適用範囲を夏のプランに絞ります。",
+      "objectiveRefs": [
+        "L05-U03-goal-reading"
+      ],
+      "targets": [
+        "L05-U03.extension"
       ]
     },
     {

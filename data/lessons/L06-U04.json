@@ -1240,6 +1240,19 @@
       ]
     },
     {
+      "id": "L06-U04-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Match the lost keys with their owners. match は試合を指しますか。",
+      "answer": "いいえ。鍵と持ち主を対応付ける指示です。",
+      "reason": "冒頭の動詞の後に鍵が続き、with が組にする相手を導きます。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading"
+      ],
+      "targets": [
+        "L06-U04.sense"
+      ]
+    },
+    {
       "id": "L06-U04-processing",
       "stage": "processing",
       "prompt": "The club keeps two sets of numbers. The numbers on our old shirts match the numbers in last year's photo. This year the players have new shirts, and some have changed teams. Please match each player to a locker using the new list. Do not use the photo. A key is waiting inside each locker. 二度の match は同じ意味ですか。ロッカーを探す友人に、写真を頼れない理由も伝えます。",
@@ -1395,6 +1408,19 @@
         "L06-U04.scene.mortgage",
         "L06-U04.scene.promotion",
         "L06-U04.scene.fulfill"
+      ]
+    },
+    {
+      "id": "L06-U04-read-revisit",
+      "stage": "revisit",
+      "prompt": "The final match ended early. The scores match our notes. 二つ目の match は試合ですか。",
+      "answer": "いいえ、記録と一致するという動詞です。",
+      "reason": "一つ目は final が付く名詞、二つ目は複数の scores に続く述語です。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading"
+      ],
+      "targets": [
+        "L06-U04.sense"
       ]
     },
     {

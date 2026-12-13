@@ -1,0 +1,56 @@
+{
+  "id": "reading-L06-U08",
+  "schemaVersion": 1,
+  "entityId": "L06-U08",
+  "contentHash": "f64b51dd6adc808b48ab8625aa249d5df2e3d273b11711504273c064db7ab87d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSuggest",
+      "locator": "Suggest + noun phrase、Suggest + that-clause、Suggest + -ing form",
+      "check": "受け手を to で示し、行為は節で述べることもできる。実行者が文脈から分かる場合の -ing 形も確認。人選の決定は自作の職場での推論に限る。"
+    },
+    {
+      "sourceRef": "bSuggestion",
+      "locator": "冒頭、How about/what about + -ing?、Why not …? and why don’t …?",
+      "check": "行動の候補を提示する働き、-ing を伴う形と why don’t で具体案を述べる形を確認。義務や確定を意味すると教えていない。"
+    },
+    {
+      "sourceRef": "bMitTone",
+      "locator": "Common intonation patterns、Rise-fall B と Rising A・B",
+      "check": "疑問詞のある問いの上昇下降と、可否の問いや聞き返しの上昇の図を照合。本文は音調を練習案として扱い、丁寧さの一律の判定法にしていない。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.4 Speech Acts、例35bとその後の Sag・Liberman の知覚研究の概説",
+      "check": "情報を求めると取られた例で高低高、提案などの解釈に下降が多い予備的結果と、下降自体は疑問詞のある問いの典型とされる点を確認。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "suggest 329位、equation 2489位から twist 2500位までの12語と照合。orange はここでは色の形容詞で、順位は品詞に分ける前の見出しに対応。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初回の補助例で the first remote therapy session の first に副詞の訳が出ていた。",
+      "resolution": "名詞を修飾する「最初の」への修正を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "It's just an idea. の追記により why から始まる文を提案として読める。How about の提案と price first の依頼を比べて優先順位を確かめる。提案と理由を尋ねる別紙や発展の説明とも整合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "suggest adding と Why don't we put の補語の違い、How about adding の接続を確認。印刷の案と現在の手順を尋ねる理由の問いが同居しても、後続の明示で判別できる。",
+  "translation": "日付を今日直す依頼と曜日の追加、音楽に声が隠れる問題と二つの改善案を区別。historic も出来事の評価として扱い、治療の効果や由来は断定していない。",
+  "scope": "提案の採否をこちらで決めず、必須事項を先に確定し、代案を聞く課題まで進む。値を文字に割り当てる語順など、追加四組も例と別の文で取り戻せる。",
+  "audio": "suggest の後半の主強勢、equation と therapy の位置、五つの台本と復習・単語への音声割当を確認。上昇下降だけでは意図を断定しない。実音声の試聴はしていない。",
+  "assessment": "住所と画像の重なり、移した看板の代案、厨房の閉まる時刻で制約が異なる。試験は合計の表示順、ボタン名、件数、配色で転記のみでは解けない。"
+}

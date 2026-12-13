@@ -1,0 +1,45 @@
+{
+  "id": "reading-L06-U08.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U08.column.2",
+  "contentHash": "30b2e080b1693263ed416ad4361df9fdc8edd83f5385e28f9bbb4f99e2ee6810",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bSuggestion",
+      "locator": "冒頭、How about/what about + -ing?、Why not …? and why don’t …?",
+      "check": "行動の候補を提示する働き、-ing を伴う形と why don’t で具体案を述べる形を確認。義務や確定を意味すると教えていない。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.4 Speech Acts、例35bとその後の Sag・Liberman の知覚研究の概説",
+      "check": "情報を求めると取られた例で高低高、提案などの解釈に下降が多い予備的結果と、下降自体は疑問詞のある問いの典型とされる点を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初回の補助例で the first remote therapy session の first に副詞の訳が出ていた。",
+      "resolution": "名詞を修飾する「最初の」への修正を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "It's just an idea. の追記により why から始まる文を提案として読める。How about の提案と price first の依頼を比べて優先順位を確かめる。提案と理由を尋ねる別紙や発展の説明とも整合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "音調の下降に絞り、そのままでは意図を確定できない理由を予備的な結果と疑問文の典型の両面から説明する。会議の目的だけ変えた思考実験と、障害を答えること自体が提案への応答になる反例が具体的。"
+}

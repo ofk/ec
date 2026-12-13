@@ -1,0 +1,60 @@
+{
+  "id": "reading-L05-U05.column.1",
+  "schemaVersion": 1,
+  "entityId": "L05-U05.column.1",
+  "contentHash": "f7ad9bb20d654845800662fa6478be2da7a5a5f8c5f691728f93b097ddcc4921",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bAlthough",
+      "locator": "although 接続詞の二つのB1定義と米音欄",
+      "check": "事実を認めた上での譲歩と but に近い用法を確認。第2音節の主強勢が一致し、朗読会の出欠を判定するのは一つ目の読みと特定している。"
+    },
+    {
+      "sourceRef": "dailyLink",
+      "locator": "Conjunctions: contrasting の Although/though、Even though, even if",
+      "check": "従属節を先に置けること、even though で対比を強めること、even if には条件の成否を問わない読みがあることを確認。出欠を断定できるかと話者が何を知るかを区別している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "重点語の用法欄が別の復習文の道の長さを前提にしていた。",
+      "resolution": "端末の古さと案内を読む条件の記述に差し替え、導入例との整合を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "the whole class の訳が授業時間全体とも読め、差し替え時に旧語注も残った。",
+      "resolution": "クラス全員の邪魔になったという訳と、クラスの人たちという語注を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "数値の正確さと研究の引用には譲歩の対立が弱かった。",
+      "resolution": "旧数値が正確でも新版を引用するという課題・英語・和訳を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "欠席を事実とみなせるか、上昇を応答要求とみなせるかを一事例ずつ検査する。発話研究の概観は音調型の根拠で、複数の研究結果を統合する構成ではない。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "冷めたスープと色の異なる机で although の譲歩と if の成立条件を二通りの語順から識別する。狭い会場での開催案は別紙だけに残り、発展の欠席掲示や話者交替とも独立している。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "開催判断と欠席の告知を二列で切り分け、even though という反例で even だけの仮説を検査。欠席を知る話者の返事と欠席日を間違えた話者を並べ、事実としての提示と現実の真偽の違いに踏み込む。停電など別要因は明示的に固定する。"
+}

@@ -1348,6 +1348,19 @@
       ]
     },
     {
+      "id": "L06-U09-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Lina, our new volunteer, was asked to repeat the address. 住所を繰り返すよう頼まれたのは誰ですか。",
+      "answer": "新しいボランティアのリナです。",
+      "reason": "Lina と our new volunteer は同じ人です。頼まれたことまでが報告されています。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading"
+      ],
+      "targets": [
+        "L06-U09.clarify"
+      ]
+    },
+    {
       "id": "L06-U09-processing",
       "stage": "processing",
       "prompt": "I made a list during the call. “Please send the plan to Hana, the designer,” said Jo. I wrote Hana on the first line and Designer on the next. Then Jo added, “Please include Dan, the new photographer.” I read my notes back. Jo said, “Just two people. You wrote a job on one line.” 連絡先をどう書き直しますか。電話相手と送付先の区別も説明します。",
@@ -1516,6 +1529,19 @@
         "L06-U09.usage.reliable",
         "L06-U09.scene.reliable",
         "L06-U09.scene.gear"
+      ]
+    },
+    {
+      "id": "L06-U09-read-revisit",
+      "stage": "revisit",
+      "prompt": "My partner, Jo, will check the date. I mean my writing partner. 何を言い直していますか。",
+      "answer": "ジョーとの関係を共同執筆者と明確にしています。",
+      "reason": "Jo は partner の名前で、後の文が関係の意味を限定します。",
+      "objectiveRefs": [
+        "L06-U09-goal-reading"
+      ],
+      "targets": [
+        "L06-U09.clarify"
       ]
     },
     {

@@ -1230,6 +1230,19 @@
       ]
     },
     {
+      "id": "L06-U02-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I missed the weight. Did you say six or sixteen kilos? Sixteen. 聞き返した値を単位付きで答えます。",
+      "answer": "16キロです。",
+      "reason": "質問の候補ではなく、最後に選ばれた値に共通の単位を付けます。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading"
+      ],
+      "targets": [
+        "L06-U02.repair"
+      ]
+    },
+    {
       "id": "L06-U02-processing",
       "stage": "processing",
       "prompt": "A note says, “Meet at desk seventeen. Bring seventy labels.” Kai wrote “seventeen labels” on a bag. The clerk checked the note and said, “The bag needs the larger number.” 袋の表示を直し、係と待ち合わせる窓口番号とともに英語で書きます。どの手掛かりで直しましたか。",
@@ -1385,6 +1398,19 @@
         "L06-U02.scene.evolution",
         "L06-U02.scene.awareness",
         "L06-U02.scene.slave"
+      ]
+    },
+    {
+      "id": "L06-U02-read-revisit",
+      "stage": "revisit",
+      "prompt": "How many bags did you say? Four bags, fourteen books in each. 荷物が十四個というメモのどこを直しますか。",
+      "answer": "袋は四つです。十四は一袋の本の冊数です。",
+      "reason": "bags と books がそれぞれの数の単位です。",
+      "objectiveRefs": [
+        "L06-U02-goal-reading"
+      ],
+      "targets": [
+        "L06-U02.repair"
       ]
     },
     {

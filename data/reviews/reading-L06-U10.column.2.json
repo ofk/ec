@@ -1,0 +1,45 @@
+{
+  "id": "reading-L06-U10.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U10.column.2",
+  "contentHash": "397b0dfd0d8e309aea3ec1eb7434f84937a087939afcfba1244d486873762af8",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aNonresponse",
+      "locator": "3.5.3 Non-sampling error の Non-response error",
+      "check": "単位全体での回答欠損と部分的な欠損の区別を確認。未回答者の特徴次第で偏り得るという説明が、同じ八通に異なる十二人分の意見を補う考察の根拠となる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "twice a week の a に頻度を表す機能が欠けた。",
+      "resolution": "頻度の場合の〜につきを追加し、同じ文中の a phone service にも対応させた。",
+      "blocking": false
+    },
+    {
+      "problem": "shorter day だけでは労働時間の短縮に限定できなかった。",
+      "resolution": "shorter working day に改め、和文との対応を再確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "正午の試行と、午後の日光を理由に一つの窓に日よけを付ける案の範囲を識別できる。試験の標識から別の状況へ改稿したことで、because と限定の説明を使い、観察を全対象に広げられない理由を改めて考えられる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "八人の賛成から二十人の多数決を推定できるかを両極端の補完で確かめた。早く帰る人と偶然返信が遅れた人という競合する説明があり、追跡後の未回答も限界に残す。"
+}

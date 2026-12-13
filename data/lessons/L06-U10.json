@@ -1289,6 +1289,19 @@
       ]
     },
     {
+      "id": "L06-U10-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "I support a trial at noon because the desk is busiest then. 賛成の範囲と理由は？",
+      "answer": "正午の試行です。そのとき受付が最も混むためです。",
+      "reason": "because の前で案を絞り、後ろで理由を示します。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading"
+      ],
+      "targets": [
+        "L06-U10.stance"
+      ]
+    },
+    {
       "id": "L06-U10-processing",
       "stage": "processing",
       "prompt": "On two wet mornings we watched people leave the station. At the north exit, nine people stopped in the doorway to open their umbrellas. Others had to wait behind them. At the south exit, the roof extends over the path and people opened their umbrellas outside. I support a trial of a small roof at the north exit. Which exit should we study after dark? We have not watched either exit at night. 試行を支持する理由と、夜も同じ対策が有効か判断できるかを説明します。",
@@ -1443,6 +1456,19 @@
         "L06-U10.usage.automatically",
         "L06-U10.scene.automatically",
         "L06-U10.scene.psychological"
+      ]
+    },
+    {
+      "id": "L06-U10-read-revisit",
+      "stage": "revisit",
+      "prompt": "I support shading this window because the afternoon sun hits my screen. 全室の窓に日よけが必要という根拠ですか。",
+      "answer": "いいえ。発言者の画面に午後の日が当たるという観察に限られます。",
+      "reason": "this window と my screen が提案と観察の範囲を限定しています。",
+      "objectiveRefs": [
+        "L06-U10-goal-reading"
+      ],
+      "targets": [
+        "L06-U10.stance"
       ]
     },
     {

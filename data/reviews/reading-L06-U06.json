@@ -1,0 +1,71 @@
+{
+  "id": "reading-L06-U06",
+  "schemaVersion": 1,
+  "entityId": "L06-U06",
+  "contentHash": "6e01ed73276191221e011a1aa55c29e1eca5c89d7e873062fa40017237ad2987",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucExpect",
+      "locator": "Collins COBUILD の動詞1・3と目的語を取る不定詞の型、発音",
+      "check": "期待する対象を不定詞の意味上の主体にする形、出来事を予想する用法と相手の義務だと考える用法の二つを確認。後者の存在だけで個々の発話を非難と断定できない。"
+    },
+    {
+      "sourceRef": "ucSteps",
+      "locator": "Mozilla Bug Writing Guidelines の冒頭と Writing precise steps to reproduce",
+      "check": "操作と意図、再現頻度、予想と実際、観測と推測を分ける指針に合う。原稿が欠けたのか表示だけ違ったのかを区別できる。"
+    },
+    {
+      "sourceRef": "ucCause",
+      "locator": "British Council の and, or, but, so, because and although の用法と節の関係",
+      "check": "but が予想に反する情報や相違を導く説明が、想定と観測を対比する本編の型を支える。後ろの節が常に実測という一般化はない。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch の Contrasting and Clarifying、例の前後",
+      "check": "文中や発話間で対照する語に強勢を置く説明を確認した。階数と異なり二度とも同じ数を言うベルの台本では単位を目立たせるのが適切。"
+    },
+    {
+      "sourceRef": "ucMetamorphic",
+      "locator": "Lin ほか、PMC 版の Abstract と図1の前後",
+      "check": "関係する複数の入力から得た出力間に予想する対応をテストする原理、事前に関係を指定する方法と探索的な提案の違いを確認した。整数価格での順序交換は独自の例と明記した。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv と原本指紋",
+      "check": "expect 314、embarrass 2464、pump 2475 を含め計12語の順位と当該章の配当を照合した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "L4 の on にフォーム画面の意味がなく、補助5 の learned to の to が場所を表す訳だった。",
+      "resolution": "フォーム画面と原形を導く語注に更新されたのを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "地図の発話の条件が重複し、曲の追試の返答は直ったかに直接答えていなかった。",
+      "resolution": "地図を一段拡大する英語と和文を再確認。曲の再試行では修正を判断できないと明示し、その理由を二つ返した。",
+      "blocking": false
+    },
+    {
+      "problem": "独立聴解例の at ten が時刻か経過時間か曖昧だった。",
+      "resolution": "after ten minutes、after seven に修正した配当表を照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "緑になる予想に対して実際の色は白、操作二回に対して表示の期待は一つで結果は三つと区別する。両問が expected と but の結び付きを問う。試験の切符・時計とは別の読解で、既存の話者の態度、検査方法の二コラムを先取りしない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "expect に続く名詞、目的語と不定詞、主語自身の行動の不定詞を異なる手順の報告に活用。地図の拡大では修正後の zoomed in one level が明瞭。embrace は称賛を受け入れる用法、govern は問いの形で要因の関係を検討している。",
+  "translation": "六枚の入力と五枚という表示、扇風機の追加二試行と総数、空の記入用紙を替える場合の入力と表示の数が一致する。遺伝要因の例文は仮説を事実と混同させていない。",
+  "scope": "初期状態、手順、予想、得た値と再現頻度を切り分ける。個別の原因判断を求めない。第1コラムの義務の含みと第2コラムの関係による予測は本編の復唱を超える別々の課題。",
+  "audio": "見出し12語のIPA・強勢と識別子、9台本を確認。予想と結果が異なる階、数は同じで単位だけが違うベル、扇風機の設定と再試行回数で比較点が異なる。音声ファイルは試聴対象外。",
+  "assessment": "見本と読解の保存場所の初期条件、異なる曲による追試、地図の再質問を点検した。試験は切符、タイマー、商品価格、予定表で分離し、タイマーの停止は経過時間で特定できる。"
+}

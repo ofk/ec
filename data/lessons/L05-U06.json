@@ -1310,6 +1310,19 @@
       ]
     },
     {
+      "id": "L05-U06-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Include the guests wearing name tags. 五人中二人が名札を着けている場合の対象は？",
+      "answer": "名札を着けた二人です。",
+      "reason": "wearing から始まる部分が guests を限定します。",
+      "objectiveRefs": [
+        "L05-U06-goal-reading"
+      ],
+      "targets": [
+        "L05-U06.nonfinite"
+      ]
+    },
+    {
       "id": "L05-U06-processing",
       "stage": "processing",
       "prompt": "Six people play in the band. Two of them play the guitar. Include only the people playing the guitar in the close-up. The two singers in the band, who both play the guitar, each want a copy. 大写しの写真には誰を入れ、その写しを誰に渡せばよいですか。",
@@ -1481,6 +1494,19 @@
         "L05-U06.scene.attribute",
         "L05-U06.scene.resistance",
         "L05-U06.scene.frequency"
+      ]
+    },
+    {
+      "id": "L05-U06-read-revisit",
+      "stage": "revisit",
+      "prompt": "Include the three guides, who all speak Spanish. 三人からスペイン語を話す人だけ選びますか。",
+      "answer": "三人とも含めます。",
+      "reason": "コンマ後は三人全員に関する補足です。",
+      "objectiveRefs": [
+        "L05-U06-goal-reading"
+      ],
+      "targets": [
+        "L05-U06.nonfinite"
       ]
     },
     {

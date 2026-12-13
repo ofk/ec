@@ -1,0 +1,71 @@
+{
+  "id": "reading-L05-U11",
+  "schemaVersion": 1,
+  "entityId": "L05-U11",
+  "contentHash": "0caae4a33def8080925a9a62490f392d6d84364afa0ac5aaa7b3159a6d084e32",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bMean",
+      "locator": "Understanding と Talking about intentions",
+      "check": "do を使う問い、指し先の説明・確認と、to 不定詞で意図を示す用法を照合。箱を特定することと、箱を頼む意思を述べることがそれぞれ独立の行為と分かる。"
+    },
+    {
+      "sourceRef": "bSpeech",
+      "locator": "Grammar explanation、No backshift、Pronouns, demonstratives and adverbs of time and place",
+      "check": "現在形を過去形にずらせること、今も当てはまる内容ではずらさない場合もあること、話者が同じ場合の代名詞、here と today の場所・日による使い分けを確認した。"
+    },
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising、Reporting verbs と Tenses in reported speech",
+      "check": "要約で原文を逐語的に再現する義務はなく、報告の動詞が異なる補部をとる記述を確認。発言の内容を said の後に置き、質問としての解釈を後に分けた。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.4 Speech Acts、諾否疑問と疑問詞疑問の代表的な型",
+      "check": "米語の代表的な型で諾否の問いが上昇、疑問詞で始める問いが下降になる対比を確認。練習の手掛かりに限定し、声の動きだけから回答を強制しない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "mean 95位と東側の区間から混乱の悪化を扱う補助5組16語の見出し、2368〜2384位に分布する各順位を照合。語義単位の頻度は示していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の第一コラムが、過去の報告と現在を扱ったL05-U04と重なる。",
+      "resolution": "同じ meant の後に違う形を置いて依頼が成立したかを問う新作に差し替え、bMean と basicSay の根拠まで再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "第二コラムの題が手紙で場面は口頭の伝言、具体的な持ち場が港に広がっていた。",
+      "resolution": "表題を伝言とし、英語でも港の案内所まで限定したことを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "are の語注が進行形だけで、adapt の説明がto の後に好みを表す名詞を置く場合だけだった。",
+      "resolution": "存在と進行の語注、to suit の目的と to に名詞を続ける型の区別を再照合。",
+      "blocking": false
+    },
+    {
+      "problem": "両コラムの分類が複数研究の統合を示す synthesis に一律変換されていた。",
+      "resolution": "meant が依頼を示す範囲、伝言で指示対象を維持する条件の二つを個別に扱い、各コラムでは一場面の文脈や表現を変える。歴史変化や研究間比較は扱わない。 変更は両コラムの分類だけであり、単一現象の本文量、問い・根拠・競合説明・限界を再点検し、採点と復習は維持した。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "会場に料金がかからないという説明を空きの有無と区別し、キムの発言日と確定しない移動日を分ける。発言の意図、時点、確認の必要を読む段階に合う。別紙の二時点の会合報告の解答やコラムの意図と伝達の区別を先取りしない。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Does that mean と What do we need の違い、本人に問い返す did you mean、話者が変わる際の would を確認。補助例で adapt A to suit B と adapt A to B が区別されている。",
+  "translation": "メイが求めた table をテーブルとし、食事用かは未回答のままにする。出す許可、客の現在位置、名簿の空欄と人数も元の情報量と対応。",
+  "scope": "過去の発言と話者の推測、諾否と詳細の問いを分けて引き継げる。配当5組16語は語義・品詞・想起と転移で一致し、cap や compound の別義に広げていない。",
+  "audio": "IPAと台本・割当を確認。mean と meant の母音、動詞 compound の後半強勢、What と Did で問いの順番が替わる復習がある。実音声の試聴は行っていない。",
+  "assessment": "写真の送付予定は実際の到着の証拠にならず、名簿の空欄だけで未決定とも言えない。試験は会合、画面、切符、到着と別の課題で、時点と意図と未回答の項目を評価する。"
+}

@@ -1411,6 +1411,19 @@
       ]
     },
     {
+      "id": "L05-U09-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The search failed because the network was down, but the saved list opened. 失敗の理由と成功した操作は？",
+      "answer": "通信網が停止したため検索は失敗しました。保存済みの一覧は開けました。",
+      "reason": "because は理由、but の後ろは成功した操作を導きます。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading"
+      ],
+      "targets": [
+        "L05-U09.incident"
+      ]
+    },
+    {
       "id": "L05-U09-processing",
       "stage": "processing",
       "prompt": "I tried to send a large map twice. Both transfers failed. A small map went through. Then I changed the name of the large file and sent it again. This time it worked. 同僚は「大きい地図は送れない。名前が原因だ」と言いました。記録で反論できる点と、まだ確定できない点を示してください。",
@@ -1582,6 +1595,19 @@
         "L05-U09.scene.admire",
         "L05-U09.scene.moderate",
         "L05-U09.scene.musician"
+      ]
+    },
+    {
+      "id": "L05-U09-read-revisit",
+      "stage": "revisit",
+      "prompt": "The print job failed after the update. No cause is known. 更新が原因ですか。",
+      "answer": "時系列は分かりますが、原因は未確認です。",
+      "reason": "after は順序を示し、後続文は原因の断定を退けます。",
+      "objectiveRefs": [
+        "L05-U09-goal-reading"
+      ],
+      "targets": [
+        "L05-U09.incident"
       ]
     },
     {

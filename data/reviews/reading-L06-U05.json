@@ -1,0 +1,61 @@
+{
+  "id": "reading-L06-U05",
+  "schemaVersion": 1,
+  "entityId": "L06-U05",
+  "contentHash": "419f6c47f3d304fde5bf32ab039e457c1b9ade399d9e99e689abb3a4a10bc619",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bPoint",
+      "locator": "point | Business English、可算名詞の定義",
+      "check": "書面や口頭の考え・意見を受ける名詞として用いられることを確認。家具そのものと家具の問題点を区別する本編に合う。"
+    },
+    {
+      "sourceRef": "bCohesion",
+      "locator": "Reference words、Shell nouns の定義と例、Coherence",
+      "check": "語句のまとまりの内容を抽象名詞が受け、先行部分にも後続部分にもその内容が現れ得ることを確認。this と one の対照は辞書の絶対規則にせず作例とした。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5.3 Topic Structure、特に Grosz、Hirschberg、Nakatani に言及する箇所",
+      "check": "音声の特徴と、独立した指示に基づく談話区分の判断を対応させた研究の紹介を確認。教材での空白を除いた書き起こしの検査はこの発想を借りた例と明示。"
+    },
+    {
+      "sourceRef": "bRetrieval",
+      "locator": "§8.3 p.155、式8.1・8.2直前の定義",
+      "check": "抽出された数を分母にする適合率、該当する数を分母にする再現率を確認。架空の議題では8/20と8/10、追加後は9/22と9/10で、両方が上がる計算が成立。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "point 131位と province 2452位から contest 2462位までの配当10語を原表に照合。動詞と同形でも順位は見出しのもので、個別の意味に頻度を付けていない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "第二コラムの旧稿で、L05-U10 と同じ音域・休止の記述が中心だった。",
+      "resolution": "正解の区分を独立に決め、見逃しと余計な印を二つの異なる割合で測る問いへ変更。新資料の定義と計算、元の概説の別の根拠箇所を確認。",
+      "blocking": false
+    },
+    {
+      "problem": "作文で改段落を求めながら、解答に指示記号が残っていた。",
+      "resolution": "二段落の間に実際の改行が入った解答を再確認。",
+      "blocking": false
+    },
+    {
+      "problem": "技能ごとの読解の想起・再訪に独立した短問が不足。",
+      "resolution": "this point が縮尺の欠落という命題を受けることと、As for で家賃から修理へ移ることを検査。別紙で地図を選んだ理由や費用を整理する課題とは焦点が異なり、発展の指示名詞の考察に接続する。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "this point、this change、this decision を先行する指摘や決定に戻し、as for の後ろに次の話題を置いている。補助の reach a compromise on、a glance at も自然。",
+  "translation": "at lunch が意見の内容でなく時点を表すこと、領収書と支払い、既に減ったごみと保管の課題を区別。行進の march と月名の区別、glance の後ろの視線の先と時刻の別も確認。",
+  "scope": "前の発言への照応と次の論点を見失ったときに、目で前に戻るか耳で次を拾い直すか選べる。4組10語の品詞と語義を維持。",
+  "audio": "point の一音節と evaluation の主強勢、台本・音声割当を点検。短い休止だけに頼らず、次の名詞を聞く練習が境目の判断につながる。試聴は行っていない。",
+  "assessment": "二台目の机が時間と空間の両方に関係し、二部署のメモは共通認識と片方の希望を分ける必要がある。試験の地図、バス、受付、通知に練習の答えの転用はない。"
+}
