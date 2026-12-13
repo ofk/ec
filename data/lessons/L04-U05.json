@@ -5364,6 +5364,84 @@
         "finalePurpose"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U05.insight",
+      "title": "楽にできる親切を英語でほめる",
+      "category": "不定詞と形容詞の評価対象",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ人が同じことをしたのに、難しさを言うときの for が、親切をほめるときにはなぜ of になるのか。",
+      "requiredUnitRefs": [
+        "L04-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U05-goal-reading",
+        "L04-U05-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "同じ人が同じことをしたのに、難しさを言うときの for が、親切をほめるときにはなぜ of になるのか。",
+          "answerRefs": [
+            "L04-U05.insight.mechanism",
+            "L04-U05.insight.evidence",
+            "L04-U05.insight.alternative",
+            "L04-U05.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U05.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U05.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U05.insight.connection",
+          "type": "connection",
+          "body": "会場の入り口で、両手に荷物を持った客のためにアキがドアを押さえました。ドアはとても軽いものでした。It was easy for Aki to hold the door.（アキにとってドアを押さえるのは簡単でした）。ここまでは本編の hard（難しい）を反対の語に替えれば作れます。客が言いたいのは、押さえてくれて親切だったということ。形容詞だけを替えれば伝わるでしょうか。まず誰の何を評価しているのかを考えてみましょう。"
+        },
+        {
+          "id": "L04-U05.insight.mechanism",
+          "type": "mechanism",
+          "body": "二枚の記録用紙を想像します。一枚は設備の点検票で「その人がその動作をするのは簡単か」と尋ねます。もう一枚はお礼のカードで「その行動を選んだ人の心遣いはどうだったか」と考えます。後の方なら It was kind of Aki to hold the door.（ドアを押さえてくれるなんて、アキは親切でした）です。どちらの用紙でもドアを押さえたのはアキ。変わるのはアキの名前を置く理由です。難易度の基準となる人を示す役割と、親切だと評価する相手を示す役割があります。"
+        },
+        {
+          "id": "L04-U05.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の形容詞と不定詞の節では、easy や difficult に続けて for で人を表す型と、kind などと of を使う型が分けて示されています。さらに人についての判断を、その人を主語にして示す例もあります。Aki was kind to hold the door.（アキは親切にもドアを押さえてくれました）と書き直すと、ほめた相手が残ります。一方で easy に同じ書き換えを試すと、アキ自身を文の主語にしたまま、ドアを押さえるという作業の難易度を表すことはできません。"
+        },
+        {
+          "id": "L04-U05.insight.alternative",
+          "type": "alternative",
+          "body": "「手間がかかれば親切だと言える」という案も試せます。ドアを重い物に取り替えて、easy を hard に直します。アキが同じ客のために押さえていれば、お礼のカードには先ほどと同じ kind of Aki が書けます。逆に、客がいない時間に自分の荷物を通すために押さえたなら、同じ重さのドアでも誰にどんな親切をしたのか分かりません。二つの評価は別々に変えられます。"
+        },
+        {
+          "id": "L04-U05.insight.limitations",
+          "type": "limitations",
+          "body": "これは一回の行動へのお礼であり、アキがいつでも誰にでも親切だという証明にはなりません。また、形容詞によって使える型は変わります。日本語で「人にとって」と訳せそうな箇所を全部 for にする前に、使いたい形容詞と一緒に人を示す例を確認しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U05.insight.claim1",
+          "statement": "不定詞を伴う評価で easy、hard などは for で人を示す型を取り、kind などで人を評価する際には of を使う型がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "finalePurpose",
+              "locator": "Adjectives with to-infinitives の人を評価する形容詞、for と of の対比",
+              "relation": "人を主語に表す意見と、it を用いて easy などに for、kind などに of を続ける記述を照合。ドアの重さを変える検討は独自の例。"
+            }
+          ],
+          "limitations": "形容詞すべてを二分できるという主張ではない。一度の行動と長期的な人柄の評価は分ける。",
+          "blockRef": "L04-U05.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "finalePurpose"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "insight-L03-U04.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U04.insight",
+  "contentHash": "de5adadab38f07e101c0a2b3b7a8f4fdc5452ba7c2356bb1f52e8e4d81ae5c46",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv4",
+      "locator": "Both 冒頭および Both of or neither of in negative clauses",
+      "check": "Both の冒頭と Both of or neither of in negative clauses で二者の範囲と両方を否定する際の推奨形を照合。速報から推論する検査は独自例。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "四通りの表と速報の反例で両方でないことと両方とも違うことを分ける。弱い訂正から片方を期待する推測に必要な条件を示し、実際の選択割合を未調査とする境界も明瞭。"
+}

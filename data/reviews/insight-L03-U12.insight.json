@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U12.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U12.insight",
+  "contentHash": "ae64ff43bf3127963689ce43471dfafc507c24d7ab36de655603b71ab13e8535",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv12",
+      "locator": "Cambridge Dictionary, agree verb (HAVE THE SAME OPINION) と agree verb (GRAMMAR)",
+      "check": "Cambridge Dictionary の agree の HAVE THE SAME OPINION と GRAMMAR を確認。単数・複数など文法上の特徴の対応が明記されており、議事録による比較は教材例。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "一人なら動詞に常に s が付くと読む可能性。",
+      "resolution": "同じ人が I で話す場合と、過去の agreed が人数で変わらない場合の両方で制限を示した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "意見の変更と主語を二人にする変更を一つずつ行い、形態上の対応と意見の一致を分離する。一人称単数と過去形が人数だけに基づく予測を崩し、額と徴収方法の区別を末尾に戻す点も有効。"
+}

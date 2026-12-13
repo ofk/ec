@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U10.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U10.insight",
+  "contentHash": "5af58ccf6dd828f4df92850956e91b97b4121109d515a4b6cedf205093478f6b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv10",
+      "locator": "English Grammar Today, Must、Rules and laws と Invitations and encouragement",
+      "check": "English Grammar Today の Must、Rules and laws と Invitations and encouragement で公共の規則と丁寧な招待・勧めの用例を照合。朝食会の事例は教材の検討。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "明日の会の写真という時系列と、比較で固定する話し手の肩書が不明確だった。",
+      "resolution": "昨年の朝食会の写真を地元の主催者が示す設定になり、二つの発言を同一人物として比較できる。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "歓迎と守るべき決まりを分け、同じ主催者と同じ文でも先約が違えば読みが変わることを示す。許可だけの may との対照、断りにくさと責任が重なる例も適切。心理の強さや個々の契約の有効性は対象外とする。"
+}

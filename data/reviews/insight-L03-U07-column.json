@@ -1,0 +1,29 @@
+{
+  "id": "insight-L03-U07-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U07-column",
+  "contentHash": "d291f0d7be7cdc491cff1c8c6759ccfce6d524ab9b9377a5b2631933154b7844",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv7",
+      "locator": "Indirect objects 本文と動詞一覧。ウェブ検索で閲覧した本文の該当段落（We can often rephraseを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "比較表にある二目的語と前置詞句の組を再確認。指定行の指紋を再現し、動詞ごとの型と現実の受領時点を区別できる。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L03-U07-column の不変部分を継承）。買い物の受益と移転を扱う旧作とは異なり、両側が人の場合に show の語順から映像の向きを読む。受け手を見分ける従来の練習と承認を維持。 前回の所見　原典の buy と give の分類が、紙の切符を購入して渡すまでのどこに注目するかという検査を支える。send から到着を導けない反例は教材側の考察で、原典に受領の保証を求めていない。 本文・配点等の継承元は scope-L03-U07-column。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。紙の切符を机に残す検査、send から到着までは保証できないという反例は不変。文構造の範囲を今回確認し、give と buy の前置詞の分類は旧審査の Cambridge 照合による。購入と受領の区別および97点を維持。 旧審査 contexts-L03-U07-column の判断と指摘を継承。紙の切符が机に残る事態で buy と give を検査し、購入・譲渡・受領を分解。前置詞だけの判定を send の未着例で退け、電子券では前提が変わる限界も示す。追加の make ... for、send ... to、give customers ... と接続できる。Cambridge の動詞の分類の照合は旧審査を継承し、応用した思考実験との区別を維持している。"
+}

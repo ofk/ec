@@ -1,0 +1,29 @@
+{
+  "id": "insight-L03-U12-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U12-column",
+  "contentHash": "f03ab95c3ccfbcbda059e4b4ac8ae9afe7922a1b06ed24a5da16b39aac16591c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv12",
+      "locator": "agree verb の HAVE THE SAME OPINION・SAY YES・BE THE SAME。ウェブ検索で閲覧した本文の該当段落（to decide something togetherを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "HAVE THE SAME OPINION、SAY YES、BE THE SAME の三項を再照合。提案への同意以外に複数の記述や数値の一致も含む。会話でどの案に同意したかまで辞書の意味だけでは特定できない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L03-U12-column の不変部分を継承）。同意する対象と代案を記録する本編、作業の引受けを論じた旧列を確認。今回は人の意見と主語・動詞の一致を分け、議事録の修正に既習の三人称単数を使う。旧列の判断や試験で賛成とみなす範囲は変わらない。 前回の所見　短い同意でも、担当者を明示した質問の直後なら引き受けの返事になり得る。辞書の複数の語義を踏まえ、予約担当の決定と実際の予約という別の段階を切り分けているため、従来の配点を維持する。 本文・配点等の継承元は scope-L03-U12-column。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。日程のみに同意する場合と、担当を明示した提案を引き受ける場合の違いは旧審査の語義区分と一致。予約を実行済みとは言えないという限界も同一で、書誌更新による得点変更は不要。 旧審査 contexts-L03-U12-column の判断と指摘を継承。会場変更の対話で日程だけに賛成する点が、何に同意したかを問うコラムに直接結び付く。資料の三語義を保ち、担当の明示的な提案後なら短い返事も引き受けと解せる反例を提示。予約を引き受けても実行済みとは言えない点で推論範囲を限定。"
+}

@@ -5217,6 +5217,84 @@
         "cgAdv11"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U11.insight",
+      "title": "時刻の話をした時刻",
+      "category": "文法と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ about を二度使って、話題と時刻を同時に示せるのはなぜか。",
+      "requiredUnitRefs": [
+        "L03-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "同じ about を二度使って、話題と時刻を同時に示せるのはなぜか。",
+          "answerRefs": [
+            "L03-U11.insight.b1",
+            "L03-U11.insight.b2",
+            "L03-U11.insight.b3",
+            "L03-U11.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U11.insight.b1"
+      ],
+      "connectionRefs": [
+        "L03-U11.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U11.insight.b0",
+          "type": "connection",
+          "body": "劇場の引き継ぎに We talked about the show at about eight. とあります。「私たちは八時ごろにその公演について話した」という読み方をしてみます。about の一つ目は「について」、二つ目は「ごろ」です。では、八時ごろだったのは会話でしょうか、公演でしょうか。about の訳を二か所とも正しく選べても、時刻を記入する欄がまだ二つ残っています。"
+        },
+        {
+          "id": "L03-U11.insight.b1",
+          "type": "mechanism",
+          "body": "まず文を二枚の札に分けます。talked about the show は「その公演について話した」。この about は、何について話したのかという問いと the show をつなぐ前置詞です。もう一枚の at about eight は章で扱った「八時ごろに」。ここでは時刻の数字を大まかにする副詞が about で、時刻と出来事を結び付けるのは at です。働きが異なるので、前の about を残したまま後ろの about だけ外すと、話題は変えずに時刻を八時と指定できます。"
+        },
+        {
+          "id": "L03-U11.insight.b2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は about の前置詞としての用法に話題や関連を、数や量に関わる副詞としての用法に概算を挙げています。ならば数字の前では必ず概算でしょうか。We talked about eight. を、七と八のどちらが好きかを話した後で「私たちは八という数について話した」と言う場面も作れます。数字も話題にできるので、直後の語だけを判定材料にすると困ります。"
+        },
+        {
+          "id": "L03-U11.insight.b3",
+          "type": "alternative",
+          "body": "次に、時刻の札を動かしてみましょう。At about eight, we talked about the show.（八時ごろ、私たちは公演について話した）なら、先に会話の時間を設定できます。一方、何時の回のことかを区別したい場合は、We talked about the show that started at about eight.（八時ごろに始まった公演について話した）と開始を表す started を補えます。that 以下はどの公演かを説明する部分です。"
+        },
+        {
+          "id": "L03-U11.insight.b4",
+          "type": "limitations",
+          "body": "冒頭の形に戻すと、引き継ぎの直前に問われたのが「いつ話しましたか」か「どの回についてですか」かで、記入したくなる欄が変わります。文の最後の時刻を、いつでも一番近い名詞に付ける方法では両方を扱えません。about の働きの特定と、時刻が説明する出来事の特定は、別の手掛かりを要する二つの判断です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U11.insight.claim0",
+          "statement": "about は話題を示す前置詞として使えるほか、時刻・数・量をおおよその値にする副詞にもなる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv11",
+              "locator": "English Grammar Today, About as a preposition と About as an adverb",
+              "relation": "同じ語の二つの品詞と用法を照合。会話と公演で時刻の説明先を変えるのは教材独自の読み比べ。"
+            }
+          ],
+          "limitations": "個々の文について時刻の係り先や解釈の頻度を特定する記述ではない。",
+          "blockRef": "L03-U11.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv11"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

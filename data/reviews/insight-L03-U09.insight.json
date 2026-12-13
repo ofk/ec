@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U09.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U09.insight",
+  "contentHash": "e77d96524431f2ca3299c56336333aedb02ab6bbbe9956fa76c3e2f20b2c4675",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv9",
+      "locator": "English Grammar Today, Past continuous or past simple? の Choice of emphasis と Events in progress in the past",
+      "check": "English Grammar Today、Past continuous or past simple? の Choice of emphasis と Events in progress in the past を同記事の別表示URLで確認。一時的状況と時期を限定した習慣の扱いに合う。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "出勤日と毎朝の範囲を同じとみなすと日曜の設定と衝突し得る。",
+      "resolution": "末尾で毎朝の範囲を明示する形を示し、時制と反復日の指定を分けている。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "乗船の日だけ引く短い線と通勤期間全体の線に日曜を重ねる方法で、一回も乗らない日の記述を説明できる。乗り込む一動作への置換と every morning の範囲への注意が反例を補う。実際の文脈でどちらの読みが優勢かまでは扱わない。"
+}

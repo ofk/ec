@@ -5018,6 +5018,84 @@
         "cgAdv4"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U04.insight",
+      "title": "二本ともそろわない夜",
+      "category": "否定と数量表現",
+      "depth": "phenomenon",
+      "summaryQuestion": "「二本とも使えるわけではない」と聞いたとき、使える鍵は一本と決めてよいか。",
+      "requiredUnitRefs": [
+        "L03-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U04-goal-reading",
+        "L03-U04-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "「二本とも使えるわけではない」と聞いたとき、使える鍵は一本と決めてよいか。",
+          "answerRefs": [
+            "L03-U04.insight.mechanism",
+            "L03-U04.insight.evidence",
+            "L03-U04.insight.alternative",
+            "L03-U04.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U04.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U04.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U04.insight.connection",
+          "type": "connection",
+          "body": "閉館時、職員が出口の鍵を二本調べています。Both keys work.（二本とも使えます）と伝える予定でしたが、その一文には確かに誤りがあると判明しました。いま必要なのは、誰かが出口を開けられるかどうかです。報告が誤りだったと知れば、一本だけは使えると期待してよいのでしょうか。"
+        },
+        {
+          "id": "L03-U04.insight.mechanism",
+          "type": "mechanism",
+          "body": "赤い鍵と青い鍵で、可能性をすべて書き出せます。どちらも使える。赤だけ使える。青だけ使える。どちらも使えない。最初の英文が正しいのは一番目だけです。その文が正しくないと分かると、消せるのは一番目だけで、残った三通りの中に「どちらも使えない」が入っています。二本一緒に満たす条件を否定することと、一本ずつ調べて両方に不合格の印を付けることは違います。"
+        },
+        {
+          "id": "L03-U04.insight.evidence",
+          "type": "evidence",
+          "body": "Cambridge の both の解説には、二者のどちらにも当てはまらないと伝えるとき、both of を主語にして後で動詞を否定する形よりも、neither of を使うことが多いとあります。Neither of them works.（二本のうち、どちらも使えません）と報告すれば、先の四通りのうち最後だけが残ります。一方、Not both.（両方というわけではありません）という訂正だけなら、二本の点検が終わっていない段階でも言えます。赤が失敗しただけで初めの報告はもう成立しません。"
+        },
+        {
+          "id": "L03-U04.insight.alternative",
+          "type": "alternative",
+          "body": "では、聞き手が「一本は使えるのだろう」と補ったら、いつも単なる勘違いでしょうか。二本とも調べ終えた係が結果を熟知し、一本も使えない場合には必ずそう言うと約束していたなら、弱い訂正しか届かなかったこと自体が手掛かりです。点検の途中で送る速報だったと分かれば、その推測は弱まるでしょう。話し手の持つ情報についての仮定が動いたからです。"
+        },
+        {
+          "id": "L03-U04.insight.limitations",
+          "type": "limitations",
+          "body": "同じ訂正を点検の途中と終了後で聞かせ、使える一本があると判断する割合を比べれば、この推測の働きを調べられます。これは調査案で、辞書が示す結果ではありません。実際の引き継ぎで必要なのが出口を開ける鍵なら、使えた色、まだ試していない色まで伝えれば、聞き手に点検の進み具合を想像させずに済みます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U04.insight.claim1",
+          "statement": "二者をともに指す both と、両方について否定するときに好まれる neither of の構文がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv4",
+              "locator": "Both 冒頭および Both of or neither of in negative clauses",
+              "relation": "二本とも対象にする肯定と、一本も該当しないことを明示する言い方を比較する。"
+            }
+          ],
+          "limitations": "否定の位置による解釈の頻度や、実際の聞き手が一本は使えると推測する割合は測っていない。",
+          "blockRef": "L03-U04.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv4"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

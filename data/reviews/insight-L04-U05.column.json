@@ -1,0 +1,29 @@
+{
+  "id": "insight-L04-U05.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U05.column",
+  "contentHash": "d0b4f126d0b8bc224dc1d81a949bfb3cd8e14b4ca8697f98055fb7d56fc03507",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Verbs with to-infinitives から Adjectives with to-infinitives の for と of の対比まで。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Verbs with to-infinitives、Infinitive of purpose、Adjectives with to-infinitives の三節を読み、why と目的、for と of の対比を確認。7〜153行で指紋一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L04-U05.column の不変部分を継承）。前作で扱った to の三用法から、同じ動作を評価する相手と難易度の基準になる人を比べる問いへ進む。動作主を確認する本文との関係を保ち、旧作の根拠は変化しない。 前回の所見　目的の不定詞が理由への答えになる原典の説明が、行き先を省く検査を支える。目的と方法の入れ子や教える側と泳ぐ側の交代は教材の応用で、習得が済んだとは推論しない。 本文・配点等の継承元は scope-L04-U05.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。プールへの行き先を省いた文と教える側・習う側の交代による反例に変更なし。中学の不定詞の範囲に合い、学ぶ目的と習得結果も区別される。個々の不定詞の詳細は旧審査の British Council 照合によるため96点を維持。 旧審査 contexts-L04-U05.column の判断と指摘を継承。プールの位置を省いた文で語順だけの説明を崩し、目的の中に方法を組み込む仕組みを示す。教える人と習う人が違う例で主語の固定を退け、聞き手が省略された場合や習得の結果を確定できない限界も説明。追加の予約方法の例に応用できる。British Council の照合は前回審査を継承し、独自例との線引きも含め従来の根拠は適切。"
+}

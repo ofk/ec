@@ -5128,6 +5128,84 @@
         "cgAdv9"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U09.insight",
+      "title": "船に乗らない日も通勤方法は続いていた",
+      "category": "時間と出来事の捉え方",
+      "depth": "phenomenon",
+      "summaryQuestion": "川を渡っていたという過去進行形で、何度も繰り返す通勤を描けるのはなぜか。",
+      "requiredUnitRefs": [
+        "L03-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U09-goal-reading",
+        "L03-U09-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "川を渡っていたという過去進行形で、何度も繰り返す通勤を描けるのはなぜか。",
+          "answerRefs": [
+            "L03-U09.insight.b1",
+            "L03-U09.insight.b2",
+            "L03-U09.insight.b3",
+            "L03-U09.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U09.insight.b1"
+      ],
+      "connectionRefs": [
+        "L03-U09.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U09.insight.b0",
+          "type": "connection",
+          "body": "橋の補修で、ある町では一か月だけ朝の通勤に船を使いました。私は月曜から金曜の朝に船で渡り、日曜には家にいました。そこへ取材の人が着いたのは二週目の日曜です。When the reporter arrived, I was taking the boat to work every morning.（記者が来た頃、私は毎朝船で通勤していました）と振り返ったら、その日も船上にいたという報告になるでしょうか。"
+        },
+        {
+          "id": "L03-U09.insight.b1",
+          "type": "mechanism",
+          "body": "章で到着時の動作を調べたときのように、時間の線を引きます。まず、一回の乗船から下船までの短い線を、通勤した日の朝にだけ引きます。次に、橋が使えず船で通うことにした最初の日から、橋の利用に戻るまでの長い線を一本引きます。日曜を指す縦線は、個々の乗船の線を通らなくても、通勤方法を替えていた期間を通ります。進行中として取り出す対象を一回の乗船から一連の習慣に替えると、この二つの事実を同時に表せます。"
+        },
+        {
+          "id": "L03-U09.insight.b2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、過去進行形である時期の一時的な状況を扱えること、過去形でも時を指定して習慣を述べられることを説明しています。ここで I took the boat to work that month.（その月は船で通勤した）と月全体の記録にすることもできます。何回船に乗ったかを変えず、当時だけの通勤ぶりに注目する見せ方と、一か月の交通手段を報告する見せ方とを比べられます。"
+        },
+        {
+          "id": "L03-U09.insight.b3",
+          "type": "alternative",
+          "body": "とはいえ、進行形だけで繰り返しを表すと考えては困ります。取材の人が港に立っていた平日の記録として I was getting on the boat when the reporter arrived.（記者が到着したとき私は船に乗り込んでいるところでした）なら、一回の動作の途中を描けます。何度ものことだと読むには、毎朝という表現や橋の工事期間、通勤という目的が効いています。"
+        },
+        {
+          "id": "L03-U09.insight.b4",
+          "type": "limitations",
+          "body": "冒頭の every morning を文字どおり日曜まで含む毎朝と捉えた人なら、日曜に家にいたとの説明を聞いて疑問が残ります。勤務日だけという範囲を明示するなら every workday morning（出勤日の毎朝）と書けます。過去進行形を選ぶことと、繰り返す日の範囲を正しく伝えることは、別々に点検できる問題です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U09.insight.claim0",
+          "statement": "過去進行形は過去のある時期に一時的に続いていた状況を描け、過去形は特定の時期の習慣を述べるのにも使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv9",
+              "locator": "English Grammar Today, Past continuous or past simple? の Choice of emphasis と Events in progress in the past",
+              "relation": "原典の一時的な状況と習慣の説明を照合。乗船と通勤期間を別の線で表すのは教材上の分析。"
+            }
+          ],
+          "limitations": "一回の動作と反復を常にどちらかに決めたり、勤務日の範囲を指定したりする記述ではない。",
+          "blockRef": "L03-U09.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv9"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

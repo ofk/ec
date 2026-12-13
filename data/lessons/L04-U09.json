@@ -5691,6 +5691,84 @@
         "basicPerf"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U09.insight",
+      "title": "行き先は同じで、帰りを待つ人が変わる",
+      "category": "時制と空間表現",
+      "depth": "phenomenon",
+      "summaryQuestion": "has been to と has gone to の違いから、今ここにいる人まで特定できるか。",
+      "requiredUnitRefs": [
+        "L04-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U09-goal-reading",
+        "L04-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "has been to と has gone to の違いから、今ここにいる人まで特定できるか。",
+          "answerRefs": [
+            "L04-U09.insight.b1",
+            "L04-U09.insight.b2",
+            "L04-U09.insight.b3",
+            "L04-U09.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U09.insight.b1"
+      ],
+      "connectionRefs": [
+        "L04-U09.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U09.insight.b0",
+          "type": "connection",
+          "body": "祭りの会場で受付係を探しています。Mia has gone to the bank.（ミアは銀行へ行っていて、まだ戻っていません）と言われたので、戻るまで私が受付をすることにしました。では Mia has been to the bank.（ミアは銀行に行ってきました）と聞いたら、受付を任せてそのまま立ち去ってもよいでしょうか。章で使った been がもう一度出てきますが、ここには後ろに続く動詞の -ing 形がありません。"
+        },
+        {
+          "id": "L04-U09.insight.b1",
+          "type": "mechanism",
+          "body": "会場と銀行を線で結び、会場から銀行への矢印を一本書きます。もう一本、銀行から会場へ戻る矢印を破線で書きます。今朝の用事を一回だけ追うなら、has gone to は往路に出て、まだ帰着していない段階を表せます。移動中かもしれず、既に銀行に着いたとは限りません。has been to は帰路も含む一往復を済ませたという読みができます。現在までの経過のどこをひとまとまりとして数えるかが変わります。"
+        },
+        {
+          "id": "L04-U09.insight.b2",
+          "type": "evidence",
+          "body": "British Council の現在完了の解説は、人がある場所に行って戻った場合と、出かけてまだ戻っていない場合とで、場所を表す語を後ろに伴う二つの言い方を分けています。また訪れた経験を聞く場合にも been の例があります。これを踏まえ、朝からの滞在を知らせる Mia has been at the bank since nine.（ミアは九時から銀行にいます）と比べましょう。at は居場所を、since は起点を指定するので、ここでは往復を一回と数えていません。"
+        },
+        {
+          "id": "L04-U09.insight.b3",
+          "type": "alternative",
+          "body": "「been が聞こえたら帰っている」という近道は、この滞在の例で失敗します。逆に、往復を済ませたという読みでも、ミアが受付にいるとは限りません。十時に一度戻り、十時十分に郵便局へ出たとすれば、銀行の用事は済んでいても今の受付は無人です。帰着という出来事と、帰着後にその場にとどまることを分ければ、この違いを説明できます。"
+        },
+        {
+          "id": "L04-U09.insight.b4",
+          "type": "limitations",
+          "body": "朝の一往復と、生涯での訪問経験とでは、今に至るまでのどの範囲を見ているかも異なります。その範囲や戻る先は会話で共有されているかを確かめる必要があります。受付交代の可否を判断するには、銀行での用事と、これから受付に立てるかの二点を別々に確認する方が確実です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U09.insight.claim0",
+          "statement": "人がある場所へ行って戻った場合には have been、まだ戻っていない場合には have gone を使い分ける説明がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicPerf",
+              "locator": "British Council, Present perfect、have been and have gone、表示52〜65行",
+              "relation": "訪問経験、帰着の有無の対照を確認。会場を再度離れる例、滞在の at との比較は独自の検査。"
+            }
+          ],
+          "limitations": "帰着後も同じ場所にいることや、本人の現在位置を保証する資料ではない。",
+          "blockRef": "L04-U09.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "basicPerf"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

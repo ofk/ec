@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U12",
+  "schemaVersion": 1,
+  "entityId": "L03-U12",
+  "contentHash": "f60ffa4a2e33b3eea7bc8416ff2ac20efa0828d4406af9089c3e327fa24218d0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U12 の照合記録「NGSL 1.2 原CSVで64見出しの SFI Rank を照合。cash 1339、concert 1382、theater 1393、grandmother 2604、aunt 2781 を含む。 変更のない箇所は旧審査 hear-L03-U12 から継承。旧版の記録「ローカル原表の見出し順位を確認。idea 251、agree 420、instead 553。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U12 の照合記録「変更のない箇所は旧審査 hear-L03-U12 から継承。旧版の記録「中学の短い文章の概要、関心事項を書く活動、即興のやり取りと短い発表がある。提案の慣用表現 How about を実際の質問に用いている。」」"
+    },
+    {
+      "sourceRef": "cgAdv12",
+      "locator": "agree verb の HAVE THE SAME OPINION・SAY YES・BE THE SAME。ウェブ検索で閲覧した本文の該当段落（to decide something togetherを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Cambridge Dictionary の agree の意見が一致する用法で with、about、on の例を確認した。SAY YES には共同決定と提案の受入れがあり、共同決定の語義行で指定のSHA-256が一致。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。I agree with you about Sunday evening. で相手と賛同する点を区別。How about cycling と How about toast では、動作、物をいずれも提案に使用。whereas で異なる条件を対照する例も適切。",
+  "translation": "旧審査の記録。hardly ever は頻度、hardly any cash は金額に注目。賞の受け手と贈り手を accept と give で分け、五月の旅行の可否に答える I’m afraid so. も直前の否定的な内容を認める応答として訳した。",
+  "scope": "追加時の差分審査（前回 verified-L03-U12 の不変部分を継承）。同意する対象と代案を記録する本編、作業の引受けを論じた旧列を確認。今回は人の意見と主語・動詞の一致を分け、議事録の修正に既習の三人称単数を使う。旧列の判断や試験で賛成とみなす範囲は変わらない。 前回の所見　日程に賛成することと、雨のため会場を変える提案を区別できる。人を示す with、話題を示す about を踏まえ、何を変更し何を保つか聞き直す課題に合う。合意と予約完了を混同する変更はない。 本文・配点等の継承元は scope-L03-U12。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校の短文の概要把握、即興のやり取り、発表を再確認。原CSVの agree 420位、instead 553位も一致。会場の変更を提案し、日程への賛否を伝える累積課題と試験の判断を保つ。 旧審査 contexts-L03-U12 の判断と指摘を継承。夏祭りと公園の既習場面に雨の可能性、concert と theater を加える。時刻の確認に続いて相手の六時の提案に返事する課題が相談の目的に合う。",
+  "audio": "旧審査の記録。米語IPAと導入例の原稿を確認。museum は第2、manufacture は第3音節に強勢。comfortable は4音節の形で記載。TTS実聴なし。",
+  "assessment": "旧審査の記録。24場面72問と会場変更の累積対話を確認。日程を維持し、公園を劇場に変える代案と理由がある。発話試験は行事・交通・施設から二つを組み合わせ、日時と会場のどちらを変えるかも確認する。"
+}

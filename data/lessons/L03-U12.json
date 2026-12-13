@@ -5136,6 +5136,84 @@
         "cgAdv12"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U12.insight",
+      "title": "賛成していないのに、文法は一致する",
+      "category": "文法用語と統語論",
+      "depth": "phenomenon",
+      "summaryQuestion": "Jo disagrees. のように反対を表す文でも、主語と動詞が agree するとはどういうことか。",
+      "requiredUnitRefs": [
+        "L03-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "Jo disagrees. のように反対を表す文でも、主語と動詞が agree するとはどういうことか。",
+          "answerRefs": [
+            "L03-U12.insight.b1",
+            "L03-U12.insight.b2",
+            "L03-U12.insight.b3",
+            "L03-U12.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U12.insight.b1"
+      ],
+      "connectionRefs": [
+        "L03-U12.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U12.insight.b0",
+          "type": "connection",
+          "body": "部費を現金で集める案が出ました。Jo agrees.（ジョーは賛成です）と書いた後で、本人から反対だと訂正されます。そこで Jo disagrees.（ジョーは反対です）と書き換えました。英文を添削する人は、どちらの文でも「主語と動詞は一致している」と言えます。賛否が入れ替わったのに、何が一致したままなのでしょうか。"
+        },
+        {
+          "id": "L03-U12.insight.b1",
+          "type": "mechanism",
+          "body": "二種類の変更を一つずつ試します。まずジョー一人のまま意見を替えました。agree（賛成する）の前には dis- が付いて disagree（反対する）になりますが、文末の動詞にある s は残ります。次に、同じく反対のキムを加えて Jo and Kim disagree.（ジョーとキムは反対です）にします。今度は意見を変えずに s が消えました。現在形で、一人の名前を主語にした場合と二人の名前を並べた場合とで、選ばれる動詞の形が違います。"
+        },
+        {
+          "id": "L03-U12.insight.b2",
+          "type": "evidence",
+          "body": "Cambridge Dictionary の agree には、人が意見を同じくする意味とは別に、文法用語として二つの語の間で単数や複数などの特徴が対応するという説明があります。ここで文字が同じになる必要はありません。Jo の末尾には s が見えなくても、三人称単数の主語として扱われ、動詞の側にその条件に合う形が現れます。意見の一致は人と人を、文法の一致は文の中の語どうしを比べます。"
+        },
+        {
+          "id": "L03-U12.insight.b3",
+          "type": "alternative",
+          "body": "では、人が一人なら動詞に s が要ると言い換えてよいでしょうか。本人に発言を戻せば I disagree.（私は反対です）です。人は一人でも、今度は自分を指す一人称です。さらに Jo agreed.（ジョーは賛成した）と Jo and Kim agreed.（ジョーとキムは賛成した）を比べると、この動詞の過去形では人数が変わっても綴りは同じです。語尾だけから人数を逆算する方法には限界があります。"
+        },
+        {
+          "id": "L03-U12.insight.b4",
+          "type": "limitations",
+          "body": "議事録に Jo and Kim agree. とあっても、部費の額と集め方のどちらについて意見が合ったかまでは決まりません。文法上の対応を直す作業と、賛成した範囲を本人に確かめる作業を別々に行えるのは、それぞれで照合する相手が違うためです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U12.insight.claim0",
+          "statement": "agree は意見の一致に加え、文法上の単複などの特徴が語の間で対応することを表す専門用法を持つ。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv12",
+              "locator": "Cambridge Dictionary, agree verb (HAVE THE SAME OPINION) と agree verb (GRAMMAR)",
+              "relation": "一般用法と単複を挙げた文法用法の違いを照合。意見変更と人数変更を別に行う比較は教材で作成。"
+            }
+          ],
+          "limitations": "英文中のすべての一致規則や、会話でどの論点に同意したかを決める記述ではない。",
+          "blockRef": "L03-U12.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv12"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

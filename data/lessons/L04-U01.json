@@ -5465,6 +5465,84 @@
         "finaleClause"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U01.insight",
+      "title": "二つの条件と一度の電話",
+      "category": "節の接続と条件推論",
+      "depth": "phenomenon",
+      "summaryQuestion": "if を二度使って or で結ぶと、両方起きた日に約束は消えるのか。",
+      "requiredUnitRefs": [
+        "L04-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U01-goal-reading",
+        "L04-U01-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "if を二度使って or で結ぶと、両方起きた日に約束は消えるのか。",
+          "answerRefs": [
+            "L04-U01.insight.mechanism",
+            "L04-U01.insight.evidence",
+            "L04-U01.insight.alternative",
+            "L04-U01.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U01.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U01.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U01.insight.connection",
+          "type": "connection",
+          "body": "野外行事の係が I’ll call you if it rains or if the bus is late.（雨が降るか、バスが遅れたら電話します）と伝えました。当日は大雨で、しかも道路が混み、バスも遅れています。担当者が「どちらか一方の日に電話する決まりだから今日は不要」と解釈したら、待っている人は納得するでしょうか。"
+        },
+        {
+          "id": "L04-U01.insight.mechanism",
+          "type": "mechanism",
+          "body": "雨が降ったか、バスが遅れたかを二列に書き、右端に電話の要否を記録します。行事に支障があれば知らせるという目的なら、雨だけの日にも遅れだけの日にも電話が要ります。両方が重なっても支障は消えません。二つの判断のうち少なくとも一つが当たればよい読みです。雨も遅れもない日は、この約束からは義務が生じません。別の用事で電話してはいけない、という禁止までは出てきません。"
+        },
+        {
+          "id": "L04-U01.insight.evidence",
+          "type": "evidence",
+          "body": "Cambridge の節の解説には、同じ種類の節を対等に結び、二つの if 節を or でつないで連絡の条件を挙げる例があります。作った文を短くして I’ll call you if it rains.（雨が降れば電話します）とすると、電話を約束する部分は残ります。取り除いた二つ目の節が増やしていたのは、雨が降らなくても連絡する理由です。電話という行動を二回書き足したわけではありません。"
+        },
+        {
+          "id": "L04-U01.insight.alternative",
+          "type": "alternative",
+          "body": "一方、賞品を決める場面ならどうでしょう。雨か遅れの片方だけを予想した人に当選を知らせ、二つとも起きたら当選者なしとする遊びです。今度は両方の日に電話が不要でも筋が通ります。ただし、そこで働いているのは「片方だけ」という別に定めた条件です。参加者がその規約を読んでいなければ、冒頭の一文だけで同じ判定にたどり着く保証はありません。"
+        },
+        {
+          "id": "L04-U01.insight.limitations",
+          "type": "limitations",
+          "body": "さらに、最初に雨の連絡をした十分後に、遅れが判明する場合があります。両方の日に知らせるつもりでも、一度で十分か、情報が増えるたびに掛け直すかは未指定です。両方が同時に判明した日と、時間差で判明した日を分けて手順を尋ねると、条件の組み合わせと通知の回数のどちらがまだ決まっていないかを検査できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U01.insight.claim1",
+          "statement": "同種の従属節を等位に接続でき、二つの if 節を or でつなげる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleClause",
+              "locator": "Clauses の Clauses: coordinated、二つの if 節を or でつなぐ連絡の例",
+              "relation": "条件を二つ示し、一つの行動の約束を共有する文の構造に適用する。"
+            }
+          ],
+          "limitations": "原典の例は構造を示す。ともに成立する場合の扱いと連絡回数は独自に設定した手順で検討する。",
+          "blockRef": "L04-U01.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "finaleClause"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

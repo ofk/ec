@@ -5017,6 +5017,84 @@
         "cgAdv2"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U02.insight",
+      "title": "百回並んだ二語の相性",
+      "category": "コーパス言語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "make と list が百回一緒に現れる資料と十回の資料では、どちらが強い結び付きを示すのか。",
+      "requiredUnitRefs": [
+        "L03-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U02-goal-reading",
+        "L03-U02-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "make と list が百回一緒に現れる資料と十回の資料では、どちらが強い結び付きを示すのか。",
+          "answerRefs": [
+            "L03-U02.insight.mechanism",
+            "L03-U02.insight.evidence",
+            "L03-U02.insight.alternative",
+            "L03-U02.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U02.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U02.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U02.insight.connection",
+          "type": "connection",
+          "body": "会議の準備を引き継ぐため、英語の業務日誌を二組集めたとします。片方では make a list（一覧を作る）に当たる記録が百回、もう片方では十回でした。次の担当者が list を書き、前に置く動詞を思い出せずにいます。百回載った日誌を見せた方が、make を選ぶ根拠は強くなるでしょうか。"
+        },
+        {
+          "id": "L03-U02.insight.mechanism",
+          "type": "mechanism",
+          "body": "一覧に対して何をしたかを書いた行を、ほかの動詞も含めて集め直します。甲の日誌では千行のうち百行が作成で、残りは送付、確認、印刷など。乙では十行のうち十行すべてが作成です。過去の該当行を一つ無作為に隠し、動詞を毎回 make と答えるなら、甲で当たるのは一割、乙では全部です。組が何回出たかと、片方を知ったときにもう片方がどれだけ絞れるかで、二つの日誌の順が逆転しました。"
+        },
+        {
+          "id": "L03-U02.insight.evidence",
+          "type": "evidence",
+          "body": "Cambridge の連語の解説には、典型的な組と、誤りまたは典型的でない組を対比する表があります。ある仕事の日誌に見当たらないという理由だけでは、後者に分類できません。日誌で測る当てやすさには方向もあります。乙で list を目的語にする動詞がいつも make でも、make の目的語がいつも list とは限りません。ほかに本章の make a plan（計画を立てる）が九十行だけあれば、今度は make から list を当てる成績が十回に一回まで下がります。"
+        },
+        {
+          "id": "L03-U02.insight.alternative",
+          "type": "alternative",
+          "body": "それでも乙の記録から「一覧には作る以外の動詞は合わない」と言うわけにはいきません。乙の仕事が一覧を新しく作ることだけで、発送は別部署が記録していたらどうでしょう。同じ十行が、英語の強い制約からも、部署の分担だけからも生じ得ます。同一文の写しが十枚あるなら、独立した選択の機会が十回あったとすら言えません。"
+        },
+        {
+          "id": "L03-U02.insight.limitations",
+          "type": "limitations",
+          "body": "切り分けるには、同じ作業を担当する複数の書き手を集め、ひな型の写しを除き、同じ内容を伝える場面でどんな動詞を選んだかを比べます。ここでの数はすべて説明のための仮定です。実際の会議で何を言うかを決めるときも、まず作成なのか確認なのかを決めてから、似た場面に現れた組を探す必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U02.insight.claim1",
+          "statement": "Cambridge の連語の対照表では、典型的な組み合わせと、誤りまたは典型的でない組み合わせとが分けて示される。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv2",
+              "locator": "Collocation 冒頭の typical collocations と incorrect/untypical collocations の表、強弱を対比する Compare 表",
+              "relation": "辞書の典型性の区別と、限られた業務日誌での一方向の予測のしやすさを比較する。"
+            }
+          ],
+          "limitations": "作例の数値は実際のコーパスの集計でも、辞書が示す強さの計算法でもない。",
+          "blockRef": "L03-U02.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv2"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

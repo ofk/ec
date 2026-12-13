@@ -5697,6 +5697,84 @@
         "basicOne"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U10.insight",
+      "title": "引用符を二度開く、一続きの発言",
+      "category": "文章構成と句読法",
+      "depth": "phenomenon",
+      "summaryQuestion": "引用符の開きが二つあっても、話した英文が一文だけということはあるか。",
+      "requiredUnitRefs": [
+        "L04-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U10-goal-reading",
+        "L04-U10-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "引用符の開きが二つあっても、話した英文が一文だけということはあるか。",
+          "answerRefs": [
+            "L04-U10.insight.b1",
+            "L04-U10.insight.b2",
+            "L04-U10.insight.b3",
+            "L04-U10.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U10.insight.b1"
+      ],
+      "connectionRefs": [
+        "L04-U10.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U10.insight.b0",
+          "type": "connection",
+          "body": "競技会の記録で、コーチの発言 “We can win if we work together.”（力を合わせれば私たちは勝てます）を紹介します。前半を勢いよく読んでもらいたくて、途中に話者の情報を入れました。“We can win,” Jo said, “if we work together.” は「力を合わせれば私たちは勝てます」とジョーが言ったことを、発言の途中に話者情報を挟んで記した形です。二つ目の引用符を開けた後も、英語の if が小文字なのはなぜでしょう。"
+        },
+        {
+          "id": "L04-U10.insight.b1",
+          "type": "mechanism",
+          "body": "章で扱った引用符の対を一組ずつ囲みます。引用符は、どの語がジョーの発言に属し、どの語が記録者の補足かを区別しています。Jo said（ジョーは言った）を途中に置くなら、そこで一度引用を閉じ、補足の後に再開します。一方で、勝てるという見込みと、そのための条件という元の一文の関係は続いています。引用と記録者の言葉が切り替わる境目と、文が完結する境目が同じ場所にあるとは限りません。"
+        },
+        {
+          "id": "L04-U10.insight.b2",
+          "type": "evidence",
+          "body": "米国の書式を紹介する Purdue OWL は、独立した文を直接引用するときには先頭を大文字にし、一文の途中に記録者が言葉を挟んだ場合、引用の続きで新たに大文字を使わないと説明しています。そこで記録者の部分とそれに伴うコンマを外し、二つの引用部分をつないでみます。元の英文が一文として復元でき、条件を示す if が普通の文中の位置に戻ります。"
+        },
+        {
+          "id": "L04-U10.insight.b3",
+          "type": "alternative",
+          "body": "しかし「同じ話者なら二度目は小文字」と覚えるとどうでしょう。“We can win,” Jo said. “We need your help.”（「私たちは勝てます」とジョーは言った。「あなたの助けが必要です」）なら、同じ人が話し続けても新しい文が始まります。小文字と大文字の判断に必要なのは、話者の人数でも引用符の個数でもなく、どこで一文を終える構成だったかです。"
+        },
+        {
+          "id": "L04-U10.insight.b4",
+          "type": "limitations",
+          "body": "さらに文の途中でも、人名の Jo や自分を指す I は大文字のままです。文字の大きさから境界を逆算するには、この場合を除く必要があります。音声だけを資料にしたときは、どこを文の終わりと見るか記録者が迷うこともあります。米国式の書き方が教えてくれるのは、採用した区切りをどう紙面に示すかで、声からただ一つの句読法を復元する方法までは含みません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U10.insight.claim0",
+          "statement": "米国式の直接引用で、一文の途中に挿入があれば、後半は引用再開だけを理由に大文字にしない。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicQuote",
+              "locator": "Purdue OWL, Using Quotation Marks、Direct Quotations の規則2〜5、表示37〜47行",
+              "relation": "完全文と中断後の大文字の規則およびコンマの位置を確認。条件節と独立文の対照は独自例。"
+            }
+          ],
+          "limitations": "他地域の書式や音声だけから文境界を決める基準を一律に示すものではない。",
+          "blockRef": "L04-U10.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "basicQuote"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

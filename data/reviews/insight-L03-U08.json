@@ -1,0 +1,41 @@
+{
+  "id": "insight-L03-U08",
+  "schemaVersion": 1,
+  "entityId": "L03-U08",
+  "contentHash": "0208d2392829289c558254d2ea4fb7cdfa69718bc8ce093b3430f2536c3ad601",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L03-U08 の照合記録「NGSL 1.2 原CSVの tour 1089、percentage 1125、pain 1150 に加え bath 2294、shower 2352、brush 2463 等を含む全64見出しの順位に一致。 変更のない箇所は旧審査 hear-L03-U08 から継承。旧版の記録「ローカル原表の見出し順位を確認。finish 609、already 302、yet 311。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L03-U08 の照合記録「変更のない箇所は旧審査 hear-L03-U08 から継承。旧版の記録「中学の現在完了。英作文で肯定・否定を一覧と報告書に振り分けて現在の状況を示している。」」"
+    },
+    {
+      "sourceRef": "cgAdv8",
+      "locator": "Present perfect simple: uses、Past events, present results、Time + for and since。ウェブ検索で閲覧した本文の該当段落（the past but whichを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Present perfect simple: uses の過去の行為と現在の関係、Yet と Already の用例を照合。用法冒頭の行が書誌指紋と一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "solved here が、解決された場所でなく犯罪の発生した場所と訳されていた。",
+      "resolution": "「ここで解決された犯罪の割合」とした訳と転移課題を再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。22場面66例で has already chosen、Have ... found ... yet?、have printed ... but not displayed ... yet の主語との一致と否定範囲、in May を伴う過去形 launched を確認。",
+  "translation": "旧審査の記録。鳥との距離と鳥同士の間隔、助成金の申請と受け取り、価格の安い選択肢の違いが訳で分かる。犯罪の割合を扱う転移例は here が解決した場所にかかる修正版を確認。",
+  "scope": "追加時の差分審査（前回 verified-L03-U08 の不変部分を継承）。前作の yesterday と完了の基準時点から、連絡時刻・完了時刻が同じでも予定の見積りは違うという問いに移った。本編で用いる既済と未済の区別、旧判定は維持。 前回の所見　今の進捗は現在完了で報告し、終えた日を尋ねられたら過去形で詳細を述べる構成が原典と合う。already と yet の例も照合し、別の地域で過去形を用いる可能性を排除しない。 本文・配点等の継承元は scope-L03-U08。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。中学校本文で現在完了形を含む時制・相の範囲を確認。already と yet を使い今の進捗を分ける課題、解決された場所を表す here の訳は従前のまま。原CSVの finish 609、already 302、yet 311 等と新旧指紋を確認。 旧審査 contexts-L03-U08 の判断と指摘を継承。見学ツアーの準備、送金の返事、馬の世話のうち済んだことと済んでいないことを区別し、完了の形と過去の時点への報告を比較できる。",
+  "audio": "旧審査の記録。米語の見出しと導入例の原稿、IPA、音節数と主強勢を照合。名詞 progress と transfer、形容詞 perfect は第1強勢。実聴なしで合成音の同綴語の読みは未確認。",
+  "assessment": "旧審査の記録。64語の想起・再訪・転移で異なる事柄を表現。印刷と表示や餌とブラシの別々の進捗を扱い、各試験は have / has、already、yet と終了時点を分ける指示を保持。"
+}

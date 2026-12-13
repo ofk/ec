@@ -1,0 +1,29 @@
+{
+  "id": "insight-L03-U05.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U05.insight",
+  "contentHash": "1bc2b52aa841702d5ac33bf8fda781572a3ae94a6f6a31f5acf41c9985580836",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv5",
+      "locator": "Comparison: adverbs の比較変化表と Warning、Adverbs with more and most、Comparative adverbs: using than",
+      "check": "English Grammar Today の Comparison: adverbs で fast の比較形、more との重複への警告、than の例二つで much の直後に faster と more quickly の両形が現れることを確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "十秒と二秒を起点に比較と程度を二段に分ける。大差でも語尾と more は重ねず、小差なら much だけ外せるという反事実が有効。early や反復作業での限界も明瞭。"
+}

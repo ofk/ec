@@ -5297,6 +5297,84 @@
         "finaleRelative"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U03.insight",
+      "title": "持ち主を探す二つの手帳",
+      "category": "関係節と指示対象",
+      "depth": "phenomenon",
+      "summaryQuestion": "鍵を見つけた人と、その鍵の持ち主を、名詞の直後でどう区別するか。",
+      "requiredUnitRefs": [
+        "L04-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U03-goal-reading",
+        "L04-U03-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "鍵を見つけた人と、その鍵の持ち主を、名詞の直後でどう区別するか。",
+          "answerRefs": [
+            "L04-U03.insight.mechanism",
+            "L04-U03.insight.evidence",
+            "L04-U03.insight.alternative",
+            "L04-U03.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U03.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U03.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U03.insight.connection",
+          "type": "connection",
+          "body": "駅の落とし物係には二つの手帳があります。発見者の手帳には「赤い鍵を拾ったのはミア」。持ち主の手帳には「赤い鍵はジョーの物」。ここで the person who found the key（鍵を見つけた人）から the person whose key Mia found（ミアが見つけた鍵の持ち主）に言い換えたら、呼び出す人はどう変わるでしょうか。"
+        },
+        {
+          "id": "L04-U03.insight.mechanism",
+          "type": "mechanism",
+          "body": "どちらも先頭の the person が人を探す合図です。最初の表現をほどくと「ある人がその鍵を見つけた」。空欄に入るのは見つけた動作をした人です。二番目なら「ミアがある人の鍵を見つけた」。動作をした人の欄はミアで埋まっています。空いているのは鍵に付いた持ち主の欄なので、こちらの手帳ではジョーに連絡します。見つかった物が同じでも、そこから人をたどる道が違うのです。"
+        },
+        {
+          "id": "L04-U03.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の関係節の解説では、話題の人物を絞る who の使い方と、その人に属する物を示す whose の使い方が例示されています。二番目の順序を確かめるには、Mia found Jo’s key.（ミアがジョーの鍵を見つけた）から始めます。Jo’s と key の結び付きを保ち、whose key をひとまとまりにして先頭に出すと、どの物の持ち主を探すのかが見えます。"
+        },
+        {
+          "id": "L04-U03.insight.alternative",
+          "type": "alternative",
+          "body": "「二つの表現は違う人を指す」という予想にも例外を作れます。ミアが昨日なくした自分の鍵を、今日自分で見つけたとします。二つの手帳のどちらにもミアと書かれ、どちらの表現でも同じ人を呼べます。一つの出来事で同じ人が二役を担ったためです。この例しかなければ、聞き手が持ち主と発見者を区別しているかを、選んだ名前から判定できません。"
+        },
+        {
+          "id": "L04-U03.insight.limitations",
+          "type": "limitations",
+          "body": "さらに、whose の文はミアがジョーに頼まれて探したとも、感謝されたとも述べていません。日本語に訳すときに「見つけてあげた」と言うと親切に聞こえますが、偶然拾った場合にも英語の関係は成り立ちます。持ち主に知らせず別の窓口に預ける場合にも、同じ言い方で持ち主を指せます。誰の物かという情報と、その人のために行動したかという情報を分ける必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U03.insight.claim1",
+          "statement": "人を特定する関係節では who が使え、whose は物が誰に属するかを示す。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleRelative",
+              "locator": "Relative clauses – defining relative clauses の who/that と Other pronouns の whose",
+              "relation": "人と動作を直接結ぶ型と人に属する物を介して結ぶ型で候補を照合する。"
+            }
+          ],
+          "limitations": "持ち主の法的な証明や、行為者と所有者が必ず別人であることを示す構文ではない。",
+          "blockRef": "L04-U03.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "finaleRelative"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

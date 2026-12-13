@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U11.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U11.insight",
+  "contentHash": "1b4a9d23ff42a73a9f09399d600b6ff0bf76759827f79542fb699f9b1e724ceb",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv11",
+      "locator": "English Grammar Today, About as a preposition と About as an adverb",
+      "check": "English Grammar Today の About as a preposition と About as an adverb を照合。話題や関連を表す前置詞、およその数や時刻を示す副詞が確認できる。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "数字の前の about は必ず概算になるという予測。",
+      "resolution": "八という数字自体を会話の題材にして予測が外れることを示している。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "時刻を表す方だけ外す操作、数そのものを話題にする対照、一文の先頭へ移す場合と公演の開始を明示する場合を比べた。資料の品詞区別と文の分析を明確に分け、文脈がないと一意に定まらないことまで示す。"
+}

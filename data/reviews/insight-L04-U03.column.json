@@ -1,0 +1,29 @@
+{
+  "id": "insight-L04-U03.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U03.column",
+  "contentHash": "28e2acc7670e357ca957146c9da82b36f4f3ad24b00c7ebcd7a3639285b1d275",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Omitting the relative pronoun で別の主語が続く場合と動詞が続く場合を照合し、通常の省略可否という限定を確認。23〜69行の指紋を再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L04-U03.column の不変部分を継承）。関係代名詞を残すかが旧作の焦点。新作は所有者と発見者を復元し、章の落とし物場面で二つの人物欄を検査する。whose を扱うのは任意の発展部分で、作文の指定語や進級基準は不変。 前回の所見　同じ箱と that で主語の有無を変える比較は原典の省略の対照を再現している。suddenly を挟む反例もあり、直後の一語だけで判定しない。読み時間や方言への限界も妥当。 本文・配点等の継承元は scope-L04-U03.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。同じ box と that でも後続の節に別の主語があるかで省略の可否が変わる。suddenly を挟む反例も残る。学校資料で確認した制限用法の範囲に収まり、省略の根拠は finaleRelative の旧証跡を継承する。読解時間の予測を実測と区別した98点を維持する。 旧審査 contexts-L04-U03.column の判断と指摘を継承。卒業生を説明する二例から、関係節内に別の主語があるかを復元する検査に進める。同じ box と that を使った対照が名詞と関係詞の種類による説明を退ける。副詞 suddenly を挟む例、非制限用法への適用限界、読解時間の実験との区別も有効。本文と必要目標は旧 hear 版から不変で、出典照合と配点を継承した。"
+}

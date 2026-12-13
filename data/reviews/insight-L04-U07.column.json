@@ -1,0 +1,29 @@
+{
+  "id": "insight-L04-U07.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U07.column",
+  "contentHash": "db4a99fc510a58a5022ff6e6f8b5a98d1ef47cc20921dc36851c5d425d7ba871",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicVerb",
+      "locator": "冒頭の二構文と verb + noun + to + infinitive。取得した本文表示の行 7〜79 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "目的語を伴う tell・want と直接 to を取る want、原形を取る let の用例を照合。7〜79行の指紋を再現。意味役割と履行の区別は撮影の例への応用。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L04-U07.column の不変部分を継承）。him の格を扱う旧作とは別に、許可・強制と原形・to 不定詞の組を交差させる。本編と同じ人と動作の区切りを使い、従来の評価を維持。 前回の所見　want に直接 to 不定詞が続く例と人を挟む例をともに確認した。指示を受けた him と行く人の対応を読めても、目的語省略を tell にそのまま移せず、実行の有無も確定しない。 本文・配点等の継承元は scope-L04-U07.column。 書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。him が目的語であり指示された動作の担当にもなる説明と、省略の可否を比べる検査は不変。中学校解説で再確認した二つの型と合致し、実行の有無を分ける限界も保持。British Council の既存照合を継承し、94点が妥当。 旧審査 contexts-L04-U07.column の判断と指摘を継承。him が指示を受けた人と移動する人を兼ねる理由を、目的語の形と不定詞の意味の区別で説明。want と tell で人を省くと同じ読みにならない反例と、実行や通知までは判断できない限界が下書き・展示の追加例に対応。British Council の既存照合を継承し、従来の評価根拠は維持できる。"
+}

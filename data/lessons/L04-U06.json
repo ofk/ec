@@ -5137,6 +5137,84 @@
         "finaleGerund"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U06.insight",
+      "title": "I avoid moving cars. で避けているのは車か、作業か",
+      "category": "動名詞と形容詞の二つの読み",
+      "depth": "phenomenon",
+      "summaryQuestion": "moving cars を聞いたとき、動くのが車なのか、誰かが車を動かすのかをどう見分けるか。",
+      "requiredUnitRefs": [
+        "L04-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U06-goal-reading",
+        "L04-U06-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "moving cars を聞いたとき、動くのが車なのか、誰かが車を動かすのかをどう見分けるか。",
+          "answerRefs": [
+            "L04-U06.insight.mechanism",
+            "L04-U06.insight.evidence",
+            "L04-U06.insight.alternative",
+            "L04-U06.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U06.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U06.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U06.insight.connection",
+          "type": "connection",
+          "body": "自動車の展示会で、同じ英文を二人から聞きました。I avoid moving cars. 通路を案内する係は、会場内でも走行中の車には近づかないと言います。展示を準備する係は、車を別の場所に移す作業はできるだけ人に頼むと言います。本編の I avoid reading messages before work.（仕事前にメッセージを読むのは避けます）にならうと、どちらの人が言ったことに近くなるでしょうか。"
+        },
+        {
+          "id": "L04-U06.insight.mechanism",
+          "type": "mechanism",
+          "body": "先に move a car（車を一台動かす）から組み立てます。move を moving に変えても、動かす対象として cars が後ろに置けます。avoid が指すのは「車を動かすこと」という作業の全体で、準備係の読みです。次は cars move（車が動く）から始めます。どんな車かを名詞の前で moving（動いている）と説明すれば、避ける対象は「動いている車」そのものになります。通路係の読みです。後ろの cars が動作を受ける側か、自分で動いている側かが入れ替わります。"
+        },
+        {
+          "id": "L04-U06.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の -ing 形の項では、動名詞を目的語に取る動詞に avoid を挙げる一方、名詞の前でその名詞を説明する -ing 形も扱っています。この二通りを使うと、I avoid it.（私はそれを避けます）の it を一つの作業と考える読みと、I avoid them.（私はそれらを避けます）の them を複数の車と考える読みを区別できます。ただし、資料がこの展示会の発言を二通りに分析しているわけではありません。"
+        },
+        {
+          "id": "L04-U06.insight.alternative",
+          "type": "alternative",
+          "body": "「avoid のすぐ後ろなら必ず作業を指す」と決めてみます。I avoid moving them.（それらを動かすのは避けます）なら、車の名を代名詞に替えても作業の読みが残ります。ところが I avoid fast cars.（速い車は避けます）では、同じ位置の fast は車の性質を言い、車そのものが避ける相手です。そこで moving cars を聞いたら、動かす対象を them に替えた言い方で相手の意図に合うか尋ねてみると、二通りを分ける手掛かりになります。"
+        },
+        {
+          "id": "L04-U06.insight.limitations",
+          "type": "limitations",
+          "body": "二つの読みを思い付けても、同じ頻度で使われるとは限りません。展示の仕事を知らない人は、歩行者と車の位置を先に思い浮かべるかもしれません。作業を断りたい人は I avoid moving the cars myself.（その車を自分で移動させるのは避けます）と自分の役割をはっきりさせられます。聞き返すなら、誰が車を動かすのかを確かめる方が確実です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U06.insight.claim1",
+          "statement": "avoid は動名詞を目的語に取ることがあり、名詞を前から説明する形容詞の働きも -ing 形にはある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "finaleGerund",
+              "locator": "-ing forms as nouns の object of a verb と -ing forms as adjectives の in front of a noun",
+              "relation": "avoid が挙がる一覧、動名詞の後に対象がある例、名詞の直前で説明する -ing 形の例を確認した。move の二つの読みを組み合わせるのは本稿独自の検討。"
+            }
+          ],
+          "limitations": "この二つの使い方から具体的な発言の解釈頻度は分からない。展示会の場面は二つの分析を比較するために構成した。",
+          "blockRef": "L04-U06.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "finaleGerund"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

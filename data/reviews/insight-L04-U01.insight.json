@@ -1,0 +1,29 @@
+{
+  "id": "insight-L04-U01.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U01.insight",
+  "contentHash": "44eb7458e5fb5ae408634700971441f860bc8ad1db8469875103994067848aa3",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleClause",
+      "locator": "Clauses の Clauses: coordinated、二つの if 節を or でつなぐ連絡の例",
+      "check": "Clauses: coordinated で同じ型の節の等位接続と、if 節を or で結ぶ例を直接確認。両方起きた日の扱いは通知目的を明示した独自分析。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "一方だけ、両方、どちらもない日の四通りを検査し、片方だけ有効という規約を外部条件として分離した。通知回数は時間差にも左右される。規約を加えた例は意味解釈の実証ではない。"
+}

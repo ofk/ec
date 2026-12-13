@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U01.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U01.insight",
+  "contentHash": "edbc87b32cc698ca85065b8ae1bfe24f07cad9b60109619ece8d4c97996e0087",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv1",
+      "locator": "Noun phrases の particular example と whole class の比較表と直前の段落",
+      "check": "Noun phrases の比較表と直前の段落で particular example と whole class の区別を照合。候補を絞る操作の成否は独自の配置で検査している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の根拠が名詞句の主要部と前後の説明だけで既存作と重なった。",
+      "resolution": "一般的な部屋の性質と一室の案内を対比する段落と主張に改稿し、参照表も変更した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "四室の配置で二条件を逆順にも適用し、各条件の該当室数が同じでも重なり次第で一意性が変わると示した。視認性や大小の基準も必要で、探索の速度まで主張しない。"
+}

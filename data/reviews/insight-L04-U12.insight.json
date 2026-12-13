@@ -1,0 +1,35 @@
+{
+  "id": "insight-L04-U12.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U12.insight",
+  "contentHash": "0ce315f6ed9b48012305c07ad6fed4f48fc02cd28616706c29e2e30c278289d5",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicArg",
+      "locator": "Purdue OWL, Toulmin Argument の qualifier と rebuttal、表示46〜52行",
+      "check": "Purdue OWL の Toulmin Argument で qualifier の例としての some、rebuttal が別の妥当な見方を認める働きをすることを確認。may の作用範囲の比較は独自の応用。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "最初の二文では対象の限定と同時に時制も変わっている。",
+      "resolution": "同じ試行日に限定した may have saved の対照を説明し、過去の記録への確信度が独立に変わる状況を示す。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "三人の所要時間短縮を特定し、一部の利用者についての報告と可能性としての予測を対比。時制を戻す対照と計測器の故障の想定で両方を同時に限定できると示す。参加者の偏りを挙げ、次に調べたい情報も明示した。"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "insight-L04-U09.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U09.insight",
+  "contentHash": "12e587bfefda48f07ee6d4720e02df93e6a165d6c0bffac16c55875ca9f17986",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPerf",
+      "locator": "British Council, Present perfect、have been and have gone、表示52〜65行",
+      "check": "British Council の Present perfect、have been and have gone で、行って戻った例、訪問経験、まだ戻らない場合の区別を確認。銀行からの帰着後の行動は独自の反例。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "帰着が報告されたら現在も受付にいるという早合点。",
+      "resolution": "再外出の例で現在位置の確認は別の問いだと示している。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 9
+  },
+  "rationale": "銀行から帰る矢印の有無で一往復を分析し、at と since の滞在で been 一語に依存する読みを崩す。帰着後の再外出まで入れて現在位置を推定できないと説明した。矢印の起点は場面で共有する必要があるという制約も明確。"
+}

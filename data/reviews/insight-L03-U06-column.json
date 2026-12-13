@@ -1,0 +1,29 @@
+{
+  "id": "insight-L03-U06-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U06-column",
+  "contentHash": "b4f21b15cf6bf58cbdd73daa8e3c2bc45406e5aa2804efadf48c4e9a8432294c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv6",
+      "locator": "Subject and object complements、Complements and adjuncts。ウェブ検索で閲覧した本文の該当段落（Complements which addを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "主語補語と目的語補語の対照、補語と付加部の違いを照合し、指定行の指紋を再現。呼び名と鍵を比べる検査は教材独自の応用。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L03-U06-column の不変部分を継承）。旧作の名付けと受け渡しに代え、主語補語と記事で重要な情報の違いを扱う。主語の変化を追う本編の分析を保持し、旧設問や解放条件も不変。 前回の所見　命名と授受を対照し、説明先を問う分析が原典に合う。myself を使う反例は同一人物であるだけでは足りないことを示す。be の挿入で変化や維持の意味まで再現できない限界も正確。 本文・配点等の継承元は scope-L03-U06-column。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。命名と授受を比べる内側の説明関係、I saw myself. の反例は、今回確認した補語の型に沿う。状態の説明から変化や維持を自動的に導けないという限界も同じ。Cambridge の既存照合を継承し、95点が妥当。 旧審査 contexts-L03-U06-column の判断と指摘を継承。her と Kim の命名と鍵の授受を比較し、同一人物の数ではなく、何の名前や状態を述べるかで説明関係を検査。I saw myself. が反例となり、be に置き換えても変化や維持は読み切れないという限界が具体的。追加の自立、歓迎される状態の理解にもつながる。Cambridge の主語・目的語の補語の照合を旧審査から継承し、同じ根拠を維持できる。"
+}

@@ -5212,6 +5212,84 @@
         "basicWish"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U08.insight",
+      "title": "if の後ろに残った will は何を頼んでいるのか",
+      "category": "未来の条件と引き受ける意思",
+      "depth": "phenomenon",
+      "summaryQuestion": "明日の条件に現在形を使うなら、なぜ if you will と相手に呼びかけられることがあるのか。",
+      "requiredUnitRefs": [
+        "L04-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U08-goal-reading",
+        "L04-U08-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "明日の条件に現在形を使うなら、なぜ if you will と相手に呼びかけられることがあるのか。",
+          "answerRefs": [
+            "L04-U08.insight.mechanism",
+            "L04-U08.insight.evidence",
+            "L04-U08.insight.alternative",
+            "L04-U08.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U08.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U08.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U08.insight.connection",
+          "type": "connection",
+          "body": "明日の合唱の練習で、楽譜を運ぶ人を探しています。If you bring the music, I’ll bring the chairs.（あなたが楽譜を持ってくるなら、私が椅子を持ってきます）。本編で学んだ通り、明日の条件なのに bring は現在形です。今度は役割分担を頼みたい人が、If you will bring the music, I’ll bring the chairs. と書きました。条件の中に入った will は校正で消してよいでしょうか。"
+        },
+        {
+          "id": "L04-U08.insight.mechanism",
+          "type": "mechanism",
+          "body": "一枚目のメモには、もう決まった分担で何が起こるかを記します。楽譜を運ぶ人の手がふさがるので、私が椅子を引き受けます。二枚目はこれから分担を決める相談です。「楽譜を持ってきてくださるなら、私が椅子を持ってきます」と、相手が引き受ける気があるかを条件に含める余地があります。明日を指すことは同じでも、先に確かめたいのが運搬の予定か、相手の意思かで will に任せられる仕事が変わります。"
+        },
+        {
+          "id": "L04-U08.insight.evidence",
+          "type": "evidence",
+          "body": "British Council が未来の条件を説明する箇所には、ふつう will を使わないという記述に続き、したい気持ちや引き受ける意思を表すときは使えるという説明があります。そこで if you will bring の部分を if you are willing to bring（持ってきてくれる気があるなら）と言い換えてみます。相談のメモなら意図がよく残ります。単なる未来の時刻を表すだけなら、このように「気がある」と言い換える理由はありません。"
+        },
+        {
+          "id": "L04-U08.insight.alternative",
+          "type": "alternative",
+          "body": "「条件の中にも明日のことなら will を入れてよい」と広げるとどうなるでしょう。If it rains tomorrow, we’ll practise inside.（明日雨が降れば屋内で練習します）。楽譜を運ぶ人には協力を頼めますが、普通の天気予報で雨が降る気になってくれるかを相談することはありません。日付を同じ明日にして、条件の中で人が決められることだけを天気に替えると、今の言い換えがうまく働かなくなります。"
+        },
+        {
+          "id": "L04-U08.insight.limitations",
+          "type": "limitations",
+          "body": "反対に、人が主語なら必ず will を足すという規則でもありません。最初の一文だけで分担の提案にもなります。引き受ける気を尋ねたつもりでも、声の強さや二人の関係で催促に聞こえることがあります。読み取れる意味の候補と、実際に相手が進んで手伝うかどうかを分け、最後に本人の返事を確認しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U08.insight.claim1",
+          "statement": "未来の時や条件を示す節では現在形を用いることが多い。will が希望や引き受ける意思を表す場合には条件節内でも用いられる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicTime",
+              "locator": "Verbs in time clauses and ʼifʼ clauses の Talking about the future",
+              "relation": "未来の時・条件に使う現在形、通常の will の扱い、意思がある場合の例外を確認した。合唱の分担と天気を置き換える検討は教材独自の例。"
+            }
+          ],
+          "limitations": "条件節の will をすべてこの一つの用法に限る説明ではない。丁寧さの程度や承諾の有無は文法から一律に決まらない。",
+          "blockRef": "L04-U08.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicTime"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

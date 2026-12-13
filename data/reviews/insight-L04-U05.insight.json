@@ -1,0 +1,35 @@
+{
+  "id": "insight-L04-U05.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U05.insight",
+  "contentHash": "7960d75802048ed1cef09195321f7988422865d9604851ab01a1ed7bf93129c0",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finalePurpose",
+      "locator": "Adjectives with to-infinitives の人を評価する形容詞、for と of の対比",
+      "check": "Adjectives with to-infinitives の人に対する評価、easy・hard の for、kind で of を使う例を照合。扉の重さによる評価の検査は作例。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "人を主語にした easy の短い例は意図しない別の読みを誘い、動作自体も削っていた。",
+      "resolution": "人物を主語にした同じ操作で作業の難易度を表せるかを述べる説明への変更を再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "点検票とお礼で人物と行為を固定し、重い扉への変更、客の有無を手間説への反例にした。一回の評価を人柄に広げず、形容詞ごとに型の確認を勧める。"
+}

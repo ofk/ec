@@ -5040,6 +5040,84 @@
         "cgAdv8"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U08.insight",
+      "title": "正午の「もう」と「まだ」は何時を指すのか",
+      "category": "現在完了と予想時刻",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ時刻に同じ仕事の完了を伝えるのに、どうして already の感じ方が人によって変わるのか。",
+      "requiredUnitRefs": [
+        "L03-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U08-goal-reading",
+        "L03-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ時刻に同じ仕事の完了を伝えるのに、どうして already の感じ方が人によって変わるのか。",
+          "answerRefs": [
+            "L03-U08.insight.mechanism",
+            "L03-U08.insight.evidence",
+            "L03-U08.insight.alternative",
+            "L03-U08.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U08.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U08.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U08.insight.connection",
+          "type": "connection",
+          "body": "昼の十二時、印刷所から We’ve already printed the posters.（ポスターはもう印刷しました）と届きました。店を出る前に、印刷が予定より早かったか記録する係がいます。already を聞き取ったので「早い」に丸を付けようとしています。本編で済んだ仕事と残っている仕事を区別できたら、今度は同じ知らせから予定とのずれまで判断できるか考えてみましょう。"
+        },
+        {
+          "id": "L03-U08.insight.mechanism",
+          "type": "mechanism",
+          "body": "時間の線を二本引きます。一方は作業記録で、印刷完了が十一時、連絡が十二時です。もう一方は、関係者が何時に終わると見込んでいたかです。受け取り係は午後三時と思っていました。印刷担当者は朝十時を目標にしていました。十一時は一人には早く、もう一人には遅い時刻です。すでに済んだという報告を受けた二人が、早かったかについて別の答えを出しても、作業記録を訂正する必要はありません。"
+        },
+        {
+          "id": "L03-U08.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today は、現在完了で already が実現したことを強調し、予想より早い場合が多いと説明します。ここで「多い」の部分が大切です。たとえば正午に電話があり「やはり印刷を止めてください」と頼まれました。店では目標時刻を過ぎて印刷を終えた場合にも We’ve already printed them.（もう印刷してしまいました）と返せます。取り消しを頼むには遅かったという事情があれば、完了を強調する理由が生まれます。"
+        },
+        {
+          "id": "L03-U08.insight.alternative",
+          "type": "alternative",
+          "body": "では、終わっていない側なら遅れが分かるでしょうか。別の印刷物について We haven’t printed the maps yet.（地図はまだ印刷していません）なら、午後の予定でもつじつまが合います。資料は、これからするつもりのことに使う yet と、期待したことが依然起きていないと強調する still も分けています。We still haven’t printed the maps.（地図は今もまだ印刷できていません）に替えると、何がそんなに長引いているのか尋ねたくなります。それでも契約上の締切が過ぎたとは言い切れません。"
+        },
+        {
+          "id": "L03-U08.insight.limitations",
+          "type": "limitations",
+          "body": "記録係はまず「正午には印刷済み」と書けます。「早い」に丸を付けるには、約束していた時刻と実際に終わった時刻を別々に確かめます。どれほど待てば still を使いたくなるか、どの人の予想を会話で共有しているかは、時刻表や一語だけから計算できません。約束の時刻が大事な仕事では、聞き手の予想に任せず数字も添える方が確実です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U08.insight.claim1",
+          "statement": "現在完了で already はすでに実現したことを強調し、予想より早いことが多い。yet で今後の予定が残ることを、still で期待したことの未実現が続くことを表せる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv8",
+              "locator": "Present perfect simple: uses の Yet、Already、Still",
+              "relation": "予定されながら未実施の動作、達成の強調、期待に反する未実現の持続を照合した。印刷の取り消しと二種類の予定時刻は教材で設定した判断材料。"
+            }
+          ],
+          "limitations": "予定との時間差や契約上の遅延を数値として示す表現ではない。発話場面ごとの印象も別の問題である。",
+          "blockRef": "L03-U08.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv8"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

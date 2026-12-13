@@ -4779,6 +4779,84 @@
         "cgAdv5"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U05.insight",
+      "title": "「ずっと速く」の英語は二語か三語か",
+      "category": "副詞の比較と差の大きさ",
+      "depth": "phenomenon",
+      "summaryQuestion": "なぜ much faster と much more quickly では「もっと」を表す印の数が違って見えるのか。",
+      "requiredUnitRefs": [
+        "L03-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U05-goal-reading",
+        "L03-U05-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "なぜ much faster と much more quickly では「もっと」を表す印の数が違って見えるのか。",
+          "answerRefs": [
+            "L03-U05.insight.mechanism",
+            "L03-U05.insight.evidence",
+            "L03-U05.insight.alternative",
+            "L03-U05.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U05.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U05.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U05.insight.connection",
+          "type": "connection",
+          "body": "同じ動画を二台の端末で再生します。A では画面が開くまで十秒、B では二秒かかりました。B loads the video much faster.（B は動画をずっと速く読み込みます）と報告します。ここで fast（速く）を quickly（素早く）に替えたい人が二つの案を出しました。much quickly と much more quickly です。「ずっと」と「速く」を一語ずつにすれば前の案で足りそうです。どこに違いが隠れているのでしょう。"
+        },
+        {
+          "id": "L03-U05.insight.mechanism",
+          "type": "mechanism",
+          "body": "報告を三段に分けます。初めは一台だけ見て fast と言い、次にもう一台と比べて faster と言い、最後に差の大きさを伝えるため much faster と言います。二段目で増えたのは単語ではなく、語尾の er です。もう一方の列に quickly、more quickly、much more quickly と書くと、同じ二段目の仕事を独立した more が引き受けます。三段目の much を付けても、二段目の印が要らなくなる理由はありません。"
+        },
+        {
+          "id": "L03-U05.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today の副詞の比較表では fast に対して faster が挙がり、more と比較の語尾を重ねる形には注意が示されています。さらに than を使う節の例には、much の後ろに比較の語尾を持つ副詞が続く型と、more と副詞の組が続く型の両方が見えます。この組み合わせなら、much を「比べていることを示す印」と考えてしまうより、二段目と三段目の役割を分ける説明がよく合います。"
+        },
+        {
+          "id": "L03-U05.insight.alternative",
+          "type": "alternative",
+          "body": "念のため「速さの差が大きいほど英語でも印を多く付ける」という案を試しましょう。十秒と二秒を百秒と二秒に替えても、much more faster と印を重ねる理由は生まれません。逆に十秒と九・九秒なら、ふつうの動画再生で大差だと強調するのをやめて faster や more quickly とだけ言えます。比較をやめずに取り去れるのは、両方の列で同じ much です。"
+        },
+        {
+          "id": "L03-U05.insight.limitations",
+          "type": "limitations",
+          "body": "ここで秒数を挙げたのは、語形を変える条件と、差を大きいと評価する条件を分けるためです。一日に何千回も同じ処理を繰り返す仕事なら、わずかな待ち時間も積み重なります。どこから much がふさわしいかを文法表は決めません。また early（早い時刻に）は末尾が ly に見えても earlier になるので、最後の二文字から二段目の作り方を予測し切ることもできません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U05.insight.claim1",
+          "statement": "速度を比べる副詞には faster と more quickly のように異なる型があり、どちらにも much を前置する例がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv5",
+              "locator": "Comparison: adverbs の比較変化表と Warning、Adverbs with more and most、Comparative adverbs: using than",
+              "relation": "fast と early の変化、二重に比較を示す形への注意、much に続く二通りの比較形を確認した。読み込み時間を動かす例は教材で役割を切り分けるための設定。"
+            }
+          ],
+          "limitations": "速度差を評価する数値の境目や、すべての副詞を綴りだけで分類する規則を示す記述ではない。",
+          "blockRef": "L03-U05.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv5"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

@@ -5276,6 +5276,84 @@
         "finalePassive"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U02.insight",
+      "title": "過去分詞で書く明日の修理",
+      "category": "時制と受動態",
+      "depth": "phenomenon",
+      "summaryQuestion": "過去分詞 repaired が入った報告から、修理はもう終わったと判断できるか。",
+      "requiredUnitRefs": [
+        "L04-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U02-goal-reading",
+        "L04-U02-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "過去分詞 repaired が入った報告から、修理はもう終わったと判断できるか。",
+          "answerRefs": [
+            "L04-U02.insight.mechanism",
+            "L04-U02.insight.evidence",
+            "L04-U02.insight.alternative",
+            "L04-U02.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U02.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U02.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U02.insight.connection",
+          "type": "connection",
+          "body": "金曜日の作業表から The door と repaired と on Friday だけが読めます。ドア、修理、金曜日。repaired は「過去分詞」と習ったので、もう直したのだろうと考えて、通行止めの札を外してよいでしょうか。破れた箇所に英語を少し書き戻すと、同じ三つの断片が、実施記録にも来週の予定にもなります。"
+        },
+        {
+          "id": "L04-U02.insight.mechanism",
+          "type": "mechanism",
+          "body": "The door was repaired on Friday.（ドアは金曜日に修理されました）と The door will be repaired on Friday.（ドアは金曜日に修理される予定です）を重ねます。変化した場所は was と will be の部分です。作業内容を識別する repaired は同じままです。水曜日に書いたばかりの連絡なら、前の文では直前の金曜日を、後の文では次に来る金曜日を考えるのが自然です。曜日の名に過去と未来の二種類の綴りがあるわけでもありません。"
+        },
+        {
+          "id": "L04-U02.insight.evidence",
+          "type": "evidence",
+          "body": "British Council は受け身の形を、be と過去分詞の組として示しています。時を替えた表の中で、作業を表す語は過去分詞の形を保ちます。ここでの「過去分詞」は、文の中でどの形を選ぶかを指定する名前です。たとえば The door is being repaired.（ドアは修理中です）なら、同じ語を残したまま、今はまだ作業の途中だと述べることもできます。"
+        },
+        {
+          "id": "L04-U02.insight.alternative",
+          "type": "alternative",
+          "body": "これに対して Our team repaired the door.（私たちの班がドアを直しました）では、ほかに was も will もありません。今度の repaired はそれ自身が過去の出来事を述べる形です。綴りが同じため、後ろだけ見ていると区別できません。別の動詞で Our team built the bridge.（私たちの班が橋を造りました）に替えても、受け身で見た built がそのまま使えます。この二語だけから全動詞で二つの形が同じだと結論することもできません。"
+        },
+        {
+          "id": "L04-U02.insight.limitations",
+          "type": "limitations",
+          "body": "時間が分かっても、別の問いが残ります。先週の金曜日に修理を終え、月曜日にまた壊れたなら、一つ目の記録は正しくても今は通れません。金曜の作業を述べた文がいつ書かれたかを調べることと、現在の通行可否を点検することは別の作業です。部品の名前、文が述べる時、今残っている結果を順に分けると、破れた記録から決められる範囲が見えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U02.insight.claim1",
+          "statement": "受け身では過去分詞を変えずに be を含む部分の形を替えて時間の違いを表せる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finalePassive",
+              "locator": "Passives の How we make the passive と時制別の表",
+              "relation": "同じ種類の修理について過去の記録と将来の予定を比較し、時を示す部分を特定する。"
+            }
+          ],
+          "limitations": "作業完了や現在の使用可否を実際に確認する資料ではない。",
+          "blockRef": "L04-U02.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "finalePassive"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

@@ -4915,6 +4915,84 @@
         "cgAdv1"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U01.insight",
+      "title": "長い案内ほど親切か",
+      "category": "名詞句と情報の選択",
+      "depth": "phenomenon",
+      "summaryQuestion": "the room next to the office と言っても部屋が決まらないとき、どんな語を足せばよいか。",
+      "requiredUnitRefs": [
+        "L03-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U01-goal-reading",
+        "L03-U01-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "the room next to the office と言っても部屋が決まらないとき、どんな語を足せばよいか。",
+          "answerRefs": [
+            "L03-U01.insight.mechanism",
+            "L03-U01.insight.evidence",
+            "L03-U01.insight.alternative",
+            "L03-U01.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U01.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U01.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U01.insight.connection",
+          "type": "connection",
+          "body": "事務室の左隣と右隣に一室ずつあります。案内係から the room next to the office（事務室の隣の部屋）と聞いても、どちらへ向かえばよいか決まりません。名前の前に一語足して the small room next to the office（事務室の隣の小さい部屋）としたら解決するでしょうか。大きさの違う部屋が建物にあるだけでは、まだ保証はありません。"
+        },
+        {
+          "id": "L03-U01.insight.mechanism",
+          "type": "mechanism",
+          "body": "部屋を四つ、紙の上に並べます。甲と乙が事務室の隣、丙と丁は廊下の向こう。甲と丙は小さく、乙と丁は大きいとします。まず小さい部屋だけ残すと甲と丙です。事務室に隣り合うという条件も課すと甲だけが残ります。逆に事務室の隣を先に選び、甲と乙から小さい方を探してもやはり甲です。候補の表を二度ふるいにかける順序は逆にできます。"
+        },
+        {
+          "id": "L03-U01.insight.evidence",
+          "type": "evidence",
+          "body": "Cambridge の名詞句の解説には、ある種類のもの一般を指す場合と、特定のものを指す場合の対照があります。Small rooms are easy to clean.（小さな部屋は掃除しやすい）と部屋一般の傾向を話すなら、甲でも丙でもよく、一室を選ばなくても話を続けられます。一方で、案内係が待ち合わせの一室を伝えるには、聞き手にも同じ一室が選べる必要があります。そこで先ほどの地図で、隣にあることと小さいことを重ねれば本当に一室だけ決まるかを試したのです。"
+        },
+        {
+          "id": "L03-U01.insight.alternative",
+          "type": "alternative",
+          "body": "一語足せば候補が半分になるという仮説は、配置を少し替えると崩れます。小さいのを甲と乙に替え、丙と丁はどちらも大きくします。小さい部屋は依然として二室、事務室の隣も二室ですが、条件を二つ重ねても二室です。片方の条件を満たす顔ぶれがもう片方と完全に重なったので、聞き手は新しい語を理解できても新たに候補を消せません。"
+        },
+        {
+          "id": "L03-U01.insight.limitations",
+          "type": "limitations",
+          "body": "二室のうち甲だけが青い扉なら the room with the blue door（青い扉の部屋）という別案が立ちます。ただし向こうの廊下にも青い扉があれば、位置の情報を残した方がよいかもしれません。実際の案内には、聞き手が扉を見られるか、同じ基準で「小さい」と呼べるかも関わります。条件を満たす部屋の数と、見つけるまでにかかる時間は別々に確かめる必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U01.insight.claim1",
+          "statement": "名詞句には、ある種類の人や物全体を指す使い方と、特定の例を指す使い方がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv1",
+              "locator": "Noun phrases の particular example と whole class の比較表と直前の段落",
+              "relation": "特定の一室を指定する案内と、一種類の部屋について一般に述べる場面を比べる。"
+            }
+          ],
+          "limitations": "どの条件が物を一意に定めるかは配置による。探索時間の実測資料ではない。",
+          "blockRef": "L03-U01.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv1"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

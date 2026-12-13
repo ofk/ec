@@ -5866,6 +5866,84 @@
         "basicSteps"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U11.insight",
+      "title": "二人の作業を一本の線に並べられるか",
+      "category": "談話のつながり",
+      "depth": "phenomenon",
+      "summaryQuestion": "Meanwhile で始まる作業の時間は、前の作業とどこまで重なるのか。",
+      "requiredUnitRefs": [
+        "L04-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U11-goal-reading",
+        "L04-U11-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "Meanwhile で始まる作業の時間は、前の作業とどこまで重なるのか。",
+          "answerRefs": [
+            "L04-U11.insight.b1",
+            "L04-U11.insight.b2",
+            "L04-U11.insight.b3",
+            "L04-U11.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U11.insight.b1"
+      ],
+      "connectionRefs": [
+        "L04-U11.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U11.insight.b0",
+          "type": "connection",
+          "body": "去年の展示で、箱に入れたままの作品が残ったため、二人の動きを確認しています。I was putting up the signs. Meanwhile, Jo opened the boxes.（私は案内板を取り付けていました。その間にジョーが箱を開けました）。私の作業は九時から九時半まででした。では、ジョーの作業開始も九時と記入してよいでしょうか。"
+        },
+        {
+          "id": "L04-U11.insight.b1",
+          "type": "mechanism",
+          "body": "この章では、失敗から再発防止策までを、順に並べ直しました。ここでは紙に横線を二本引いてみます。上の線で九時から九時半までを太く塗ります。次にジョーが九時十分に箱を開け始め、九時十五分には全部開け終えたと仮定します。下の線でその五分間を塗ってみると、上の線で示した時間の中に収まります。二文目を後から読んだのに、下の線を九時半より前へ戻って塗れます。Meanwhile（その間に）が、一文目の進行中の作業を時間の目印として使えるようにしているからです。"
+        },
+        {
+          "id": "L04-U11.insight.b2",
+          "type": "evidence",
+          "body": "ユタ大学ライティングセンターの段落内の接続表では、順序を案内する next（次に）と、時を表す meanwhile の掲載欄が分かれています。ここで Meanwhile を Next に替えると、開梱が作業の次の段階として読めます。順番に一人ずつ作業する予定なら、この書き方の方がそれを伝えやすいでしょう。先の二本線は、この教材の例に合わせて表の区別を試す道具です。"
+        },
+        {
+          "id": "L04-U11.insight.b3",
+          "type": "alternative",
+          "body": "もし meanwhile が二人の作業時間の一致を要求するなら、九時十分からの五分間という案は捨てなければなりません。ところが Meanwhile, at nine ten, Jo opened the boxes.（その間の九時十分にジョーが箱を開けました）と足しても、初めの報告と矛盾しません。二人が九時に同時に始めた場合にも meanwhile は使えますから、今度は「後から始める」という読みも必須ではありません。"
+        },
+        {
+          "id": "L04-U11.insight.b4",
+          "type": "limitations",
+          "body": "実際の調査では、九時二十分に箱の中身を二人で確認する機会があったかを知りたいとします。開梱が何時に済んだか、案内板の係が持ち場を離れられたかは、この二文からは分かりません。次回の手順書で確認の機会を確保したければ、二人の作業を並べた後に We check each box together at nine thirty.（九時半に一緒に箱を一つずつ確認します）と、合流する時刻と仕事を別に書き込みます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U11.insight.claim0",
+          "statement": "段落内で用いる接続表現の一覧は next を順序、meanwhile を時間を示す表現に分類している。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicSteps",
+              "locator": "University of Utah Writing Center, Transitions、Transitions within paragraphs 表の Sequence/Order と Time、表示83〜84行",
+              "relation": "二つの表現の分類を照合。時間帯の図と開梱の時刻を入れ替える実験は教材独自の検討。"
+            }
+          ],
+          "limitations": "表は個々の meanwhile の用法すべてを定義したものではなく、作業の開始・終了時刻を決める根拠にもならない。",
+          "blockRef": "L04-U11.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "basicSteps"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

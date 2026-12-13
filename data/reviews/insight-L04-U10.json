@@ -1,0 +1,51 @@
+{
+  "id": "insight-L04-U10",
+  "schemaVersion": 1,
+  "entityId": "L04-U10",
+  "contentHash": "5a329454fc65eb11f7ae9572d73d96f258f4ea77f89ffbdabd2f73ab7f13f750",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSay",
+      "locator": "Reporting and summarising の直接話法と要約。取得した本文表示の行 7〜25 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Reporting and summarising の二人の発言と、その内容を報告した短い要約を再照合。表示7〜25行の指紋が一致し、直接の記録と要約を区別できる。"
+    },
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Using Quotation Marks、Direct Quotations、米国式。取得した本文表示の行 28〜47 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Purdue OWL で引用符を対にする点、完全文の冒頭、米国式のコンマとピリオドの位置を確認。表記法や国による例外もある。表示28〜47行の指紋を再現。"
+    },
+    {
+      "sourceRef": "basicOne",
+      "locator": "one と ones の単数・複数、修飾語と組み合わせる例。取得した本文表示の行 7〜22 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "one と ones の項で、形容詞の後で一つの物や複数の物を指す例を読み、表示7〜22行の指紋を再現。色の異なる袋を選ぶ課題に合う。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U10 の照合記録「NGSL 1.2 原CSVで70見出しを照合。achievement 2001、respectively 2018、weekly 2661、monthly 2738、registration 2783 など。 変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。SFI Rank を照合。say 30、reply 1108、quote 1433。語義別の順位としては扱わない。」」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 PDF p.36 符号",
+      "check": "旧審査 contexts-L04-U10 の照合記録「変更のない箇所は旧審査 hear-L04-U10 から継承。旧版の記録「前版 codex-daily の照合を継承。符号の引用符を記録に補う筆記と、記号が区切る話者の理解が両方ある。」」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "紹介記事の再訪例で He が誰か確定しにくく、始球式の引用の訳も投げる動作と投球の区別が曖昧だった。",
+      "resolution": "主語を The actor と指定し、知事が始球式で投げるのを見たと訳した版で再照合。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。受賞の発言中で二つの my がジョーを指し、制服の one は同種の一着、them は複数の制服を受ける。改訂後の紹介記事では The actor liked it. と主体を明示。",
+  "translation": "旧審査の記録。respectively による頻度と団体の対応、受け手と支援者を分ける owe A to B、始球式を見たキムの発言を照合。二インチを約五センチとした丸め方も適切。",
+  "scope": "追加時の差分審査（前回 verified-L04-U10 の不変部分を継承）。既存の話者交替で I と it の参照先を取り直す作業に対して、一人の発言に話者情報が割り込む書き方を扱う。引用の境目を取る読み書きが共通で、新たな表記の検討を本編の採点要件に加えていない。 前回の所見　窓口の会話で引用符を補い、発言者が替わるたびに I を読み直す。原文の境界を示す手順と、色や種類で品物を選ぶ練習を各資料で別々に裏付けられる。誰の持ち物かを尋ね直す発話も維持できる。 本文・配点等の継承元は scope-L04-U10。 書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。中学校解説の言語材料一覧で引用符と代名詞を確認。原CSVで reply 1108位、quote 1433位。引用の境界に記号を補い、話者と指示対象を追う試験の目的は変わらない。 旧審査 contexts-L04-U10 の判断と指摘を継承。既習の発話者表示に加え、記事、印刷物、表彰、制服という異なる話題で代名詞の指示先を確認する。引用符の内外にある人称が示す人物を追える。",
+  "audio": "旧審査の記録。追加70語と引用原稿を確認。米語IPAで electricity は第3、undertake は第3音節に主強勢。honest の初めの母音と an の組合せも適切。TTS実聴なし。",
+  "assessment": "旧審査の記録。25場面75問では発言者を前にも後ろにも示す。試験の読解では引用符の欠落を明示し、作文は発言者と引用符を正しく記録し、会話は誰の持ち物かを確かめる。"
+}

@@ -5331,6 +5331,84 @@
         "basicVerb"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U07.insight",
+      "title": "許可と強制の文を並べると消える説明",
+      "category": "動詞が選ぶ不定詞の形",
+      "depth": "phenomenon",
+      "summaryQuestion": "許可を与えると to が消えるのなら、なぜ let と allow の後の形が違うのか。",
+      "requiredUnitRefs": [
+        "L04-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U07-goal-reading",
+        "L04-U07-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "許可を与えると to が消えるのなら、なぜ let と allow の後の形が違うのか。",
+          "answerRefs": [
+            "L04-U07.insight.mechanism",
+            "L04-U07.insight.evidence",
+            "L04-U07.insight.alternative",
+            "L04-U07.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U07.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U07.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U07.insight.connection",
+          "type": "connection",
+          "body": "ホールの係の人が、私たちを早く中に入れてくれました。The staff let us enter early.（係の人たちは私たちが早めに入るのを許してくれました）。本編で let の後の人と動作を見分けたら、今度は動作の前に to が見えない理由を考えます。「好きにしてよいと許されているので、命令や依頼のように to で動作を指定しなくてよい」という説明はどうでしょう。"
+        },
+        {
+          "id": "L04-U07.insight.mechanism",
+          "type": "mechanism",
+          "body": "その説明が正しければ、同じ許可を別の動詞で表しても to は消えるはずです。The staff allowed us to enter early.（係の人たちは私たちに早めの入場を許可しました）と並べます。入場時刻も、係の人も、入れる人も変わりません。ところが allow の後ろで使うのは us to enter です。許可かどうかを判断する欄と、最初の動詞がどんな形を後ろに取るかを記録する欄は、分けておく必要がありそうです。"
+        },
+        {
+          "id": "L04-U07.insight.evidence",
+          "type": "evidence",
+          "body": "British Council の不定詞を後ろに取る動詞の説明を使い、逆方向からも調べます。let と同じく人の後に原形が続く動詞に make があり、allow と同じく人の後に to と原形が続く動詞に force があります。そこで係が入場を強いた場合を作ります。The staff made us enter early. と The staff forced us to enter early. は、どちらも「係の人たちは私たちを早く入場させました」と強制を表せます。許可から強制へと大きく意味を動かしても、二通りの並びは残ります。"
+        },
+        {
+          "id": "L04-U07.insight.alternative",
+          "type": "alternative",
+          "body": "では make を見たら必ず原形だけと決めればよいのでしょうか。係の人には触れず、私たちの経験として We were made to enter early.（私たちは早く入場させられました）と書きます。資料にも make がこの受け身の形になると to が現れるという注意があります。動詞が同じでも、誰の側からどんな形で述べたかを変えると、覚えていた並びが崩れます。"
+        },
+        {
+          "id": "L04-U07.insight.limitations",
+          "type": "limitations",
+          "body": "ここで比べたのは、許可か強制かという大きな区別です。強制にどれほど抵抗があったか、係の人がどんな手段を使ったかまでは比べていません。実際に依頼を組み立てるときは、どの動詞で意図を伝えるか選んでから、人と動作を含めた短い用例をそっくり思い出すと、to を気持ちの強さから推測せずに済みます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U07.insight.claim1",
+          "statement": "能動の let と make は名詞句の後に原形を取り、allow と force は名詞句の後に to 不定詞を取る型がある。make の受け身には to が現れる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "basicVerb",
+              "locator": "Verbs followed by the infinitive の verb + noun + to + infinitive、make and let",
+              "relation": "allow、force を含む動詞一覧、原形を取る let と make、受け身の make での to を確認した。同じ時刻の入場で許可と強制を比較したのは教材の例。"
+            }
+          ],
+          "limitations": "許可や強制の細かな意味と強さが二語ずつ完全に一致するとはいえない。挙げた動詞の型に限る。",
+          "blockRef": "L04-U07.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "basicVerb"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

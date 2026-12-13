@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U06.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U06.insight",
+  "contentHash": "c0f58e749c13e54388e273382b5a0eebefe4c7e528e1338b7d11b1f995b6b6b7",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv6",
+      "locator": "Complements の Subject and object complements と Complements and adjuncts",
+      "check": "Complements の Subject and object complements で become と主語の補語、Complements and adjuncts で意味を完成させる補語と追加情報の付加部を確認。読者の優先度は仮定。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿では新店長が決まる日の予告と就任日が異なるだけで就任が一日遅れたと読んでいた。",
+      "resolution": "予告を月曜の就任に修正。火曜に店長になったという記事と同じ出来事で比べられることを再確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "就任の予告と結果の日付をずらして補語と付加部の削除を試す。日付を文頭に移して末尾説を崩し、別の動詞や会話の断片では検査条件が異なると明記。編集判断と文法の区別が出ている。"
+}

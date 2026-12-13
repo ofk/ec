@@ -5826,6 +5826,84 @@
         "basicArg"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U12.insight",
+      "title": "「一部の人」と「かもしれない」は交換できるか",
+      "category": "論証と意味の範囲",
+      "depth": "phenomenon",
+      "summaryQuestion": "図書館の改善案で、some を may に替えても慎重さは同じように保たれるか。",
+      "requiredUnitRefs": [
+        "L04-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U12-goal-reading",
+        "L04-U12-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "図書館の改善案で、some を may に替えても慎重さは同じように保たれるか。",
+          "answerRefs": [
+            "L04-U12.insight.b1",
+            "L04-U12.insight.b2",
+            "L04-U12.insight.b3",
+            "L04-U12.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U12.insight.b1"
+      ],
+      "connectionRefs": [
+        "L04-U12.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U12.insight.b0",
+          "type": "connection",
+          "body": "図書館が予約用の端末を試しています。試した十人のうち三人は、いつもの方法より早く予約できました。七人の所要時間は変わりません。この記録を見て Some users saved time.（利用者の一部は時間を節約できた）と書けます。では Users may save time.（利用者は時間を節約できるかもしれない）と書き替えるだけで、同じ試行結果を控えめに報告したことになるでしょうか。"
+        },
+        {
+          "id": "L04-U12.insight.b1",
+          "type": "mechanism",
+          "body": "調べる場所を二か所に分けます。some が付くのは users（利用者）です。対象の範囲を限り、その中に実際に時間を短縮した人がいたと述べます。一方、ここでの may は「利用者が時間を節約する」という見通しを可能性として示します。明日初めて試すサービスについても後者なら使えます。観察済みの例が少なくとも一人いるという報告は、後者からは取り出せません。"
+        },
+        {
+          "id": "L04-U12.insight.b2",
+          "type": "evidence",
+          "body": "Purdue OWL が紹介するトゥールミンの議論のモデルには、主張があらゆる場合に成り立つとは限らないことを示す限定表現があります。具体例の一つが some です。別の見方にも理由があると認める働きも、限定表現とは分けて説明されています。ここでの二つの英語表現は、どの部分の言い切りを避けたかによって、資料に求める証拠がどう変わるかを調べるための比較です。"
+        },
+        {
+          "id": "L04-U12.insight.b3",
+          "type": "alternative",
+          "body": "時制まで替わったせいだという疑問が残ります。そこで期間を同じ試行日に固定して Some users may have saved time.（一部の利用者は時間を節約できたかもしれない）と書きます。may have saved は過去の出来事について可能性を述べる形です。計測器が故障して三人の記録が正確か分からなくなれば、同じ人々と同じ日について、こちらを選ぶ理由ができます。人数の範囲と記録への確信は同時に限定できるのです。"
+        },
+        {
+          "id": "L04-U12.insight.b4",
+          "type": "limitations",
+          "body": "さらに、計測値が正しくても、予約に慣れた人だけが参加したなら、初めて使う人にも速いとは言えません。改善案に「初めて利用する人も対象に次の試行を行う」と書けば、次に調べるべき異論が具体化します。十人の架空の記録で検査できるのは報告と予測の違いまでで、実際の図書館での導入効果は別に測る必要があります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U12.insight.claim0",
+          "statement": "トゥールミンの議論を解説した Purdue OWL は、主張の適用を限定する語の例に some を挙げ、別の妥当な見方への言及も区別している。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "basicArg",
+              "locator": "Purdue OWL, Toulmin Argument の qualifier と rebuttal、表示46〜52行",
+              "relation": "限定表現の定義と例、別の見方への応答の位置付けを照合。some と may の作用範囲の比較は教材の独自分析。"
+            }
+          ],
+          "limitations": "助動詞の文法研究や図書館の実測を扱う出典ではない。",
+          "blockRef": "L04-U12.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "basicArg"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

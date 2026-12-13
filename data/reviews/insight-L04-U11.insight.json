@@ -1,0 +1,35 @@
+{
+  "id": "insight-L04-U11.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U11.insight",
+  "contentHash": "f4067e08d8117b574edfa976a35b1c41b2f69375620bf42cb1f5e42817f7e74f",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicSteps",
+      "locator": "University of Utah Writing Center, Transitions、Transitions within paragraphs 表の Sequence/Order と Time、表示83〜84行",
+      "check": "ユタ大学 Writing Center、Transitions within paragraphs 表で next が Sequence/Order、meanwhile が Time に挙がることを照合。二人の作業時間を比較する部分は教材の自作例。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初案は and と but の対照から期待を補う点で別章の新作と重なった。",
+      "resolution": "next と meanwhile の対比を使い、開梱と案内板の二本の時間関係を検証する改稿版を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二本の時間線に五分の作業を入れて、文の提示順から開始位置を決められないことを示す。同時開始と途中開始の両方が可能で、合流の機会は別に指定する必要がある。資料が示すのは機能別の分類までで、例の時刻は仮定として読める。"
+}

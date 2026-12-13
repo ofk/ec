@@ -5002,6 +5002,84 @@
         "cgAdv3"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U03.insight",
+      "title": "読み直しと書き直しの担当者",
+      "category": "語形成と出来事の意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "Jo will rewrite the last line. と言えば、最初に書いたのもジョーだと分かるのか。",
+      "requiredUnitRefs": [
+        "L03-U03"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U03-goal-reading",
+        "L03-U03-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "Jo will rewrite the last line. と言えば、最初に書いたのもジョーだと分かるのか。",
+          "answerRefs": [
+            "L03-U03.insight.mechanism",
+            "L03-U03.insight.evidence",
+            "L03-U03.insight.alternative",
+            "L03-U03.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U03.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U03.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U03.insight.connection",
+          "type": "connection",
+          "body": "編集の伝言に Jo will rewrite the last line.（ジョーが最後の一行を書き直します）とあります。最初の原稿が見つからず、誰が書いたのか知りたいとき、この伝言を根拠にジョーを初稿の担当者として記録できるでしょうか。「もう一度」という意味があるなら、ジョーが一度は書いているようにも思えます。"
+        },
+        {
+          "id": "L03-U03.insight.mechanism",
+          "type": "mechanism",
+          "body": "作業台を二列に分け、左に前の版、右に次の版を置きます。最初はどちらの執筆者の欄にもジョーと書きます。次に左だけミアと書き替えます。ミアが提出した原稿をジョーが引き継ぎ、一行目は残し、最後だけ別の表現にする仕事です。先ほどの伝言はこの割り当てでも使えます。古い一行と新しい一行には、同じ原稿の同じ役割を占めるというつながりがあり、そのつながりは執筆者を替えても保てます。"
+        },
+        {
+          "id": "L03-U03.insight.evidence",
+          "type": "evidence",
+          "body": "Cambridge の語形成の解説は、土台の前に加える部分と、後ろに付いて語の種類を示す部分とを分けます。本章の write（書く）に戻ると、rewrite の前の re- は書く作業を前の状態と関係付けます。一方 writer（書き手）の後ろの -er は人を指す名詞を作ります。rewrite の中には前の書き手の名前を記録しておく場所はありません。とはいえ形が見えないだけで意味の制約までないとは決められないので、前の担当者を替える検査が役立ちます。"
+        },
+        {
+          "id": "L03-U03.insight.alternative",
+          "type": "alternative",
+          "body": "すべての繰り返しで担当交替が同じように自然かも調べましょう。Mia read the note.（ミアがメモを読みました）の後で、初めてメモを手にしたジョーに、自分が先ほど見落とした箇所を探すため reread（読み直す）よう頼んだとします。先ほど何も読んでいないジョーには、どこを自分が見落としたと言うのか、という疑問が残ります。この目的なら同じ人の二回の読みに注目するのが自然です。"
+        },
+        {
+          "id": "L03-U03.insight.limitations",
+          "type": "limitations",
+          "body": "違いをすべて接頭辞の意味に帰すことはできません。作業の種類と、見落としの確認という目的も変えました。同じ編集作業の中で、初稿の担当者だけを伏せたり示したりし、引き継ぎの説明が要るかを比較すれば、何を同じと見ているかをさらに調べられます。伝言だけで執筆履歴を確定するには、左の欄の情報が足りません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U03.insight.claim1",
+          "statement": "語の土台の前に付く接頭辞と、後ろに付いて品詞を示す働きがある接尾辞を区別できる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv3",
+              "locator": "Word formation の Prefixes、Suffixes 冒頭と品詞の表",
+              "relation": "write を土台に繰り返しを示す部分と担当者を示す部分の働きを分けて考える。"
+            }
+          ],
+          "limitations": "re- の付いた個々の語の意味や同じ人が行うかを調べた資料ではない。担当の交替は教材独自の検査。",
+          "blockRef": "L03-U03.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv3"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

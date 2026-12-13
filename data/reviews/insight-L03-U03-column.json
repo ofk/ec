@@ -1,0 +1,29 @@
+{
+  "id": "insight-L03-U03-column",
+  "schemaVersion": 1,
+  "entityId": "L03-U03-column",
+  "contentHash": "3d3835dc566540dd6c18641a4a0da7fb57088d79560622c867392c590e316eca",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv3",
+      "locator": "Prefixes・Suffixes・Conversion、接尾辞の分類表。ウェブ検索で閲覧した本文の該当段落（The main purposeを含む行、UTF-8・改行なし）の指紋。原ページの全量取得は未確認。",
+      "check": "Suffixes の行為者名詞の二形式と Conversion の名詞から動詞への転換例を照合。指定段落の指紋を再現し、文字列だけで判定できない点を支持する。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L03-U03-column の不変部分を継承）。接尾辞と語幹を切る旧作に対して前の版を書いた人物を動かす。章で扱う読み直しと書き直しの区別、以前の語義や綴りに影響しない。 前回の所見　人を表す形が複数あることと、形を足さず品詞が変わることの両方を原典で確認した。water と printer で切り方と対象を別に検査でき、成立史や心内の処理は断定しない。 本文・配点等の継承元は scope-L03-U03-column。 書誌の確認状態のみを変更（ngsl、junior）。今回の差分審査。write の綴りを戻して writer を分析し、water で切り分け、printer で人を表すかを別に検査する。今回の二見出しの順位から成立史や処理方法を推論しない。cgAdv3 の旧証跡と organizer などへの応用関係を保つため95点を継承する。 旧審査 contexts-L03-U03-column の判断と指摘を継承。writer の分析で元の write の e を復元することから出発し、water と printer で分割可能性と人を表すかどうかを別に検査する。追加例 organizer、interviewer は人を表す対応を観察でき、病院の場面の treatment では別の接尾辞が現れる。成立史や心内の処理を断定していない。旧 hear 版と解放前提・本文が同じで、資料照合と従来の評価を維持できる。"
+}

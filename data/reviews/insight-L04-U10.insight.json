@@ -1,0 +1,35 @@
+{
+  "id": "insight-L04-U10.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U10.insight",
+  "contentHash": "caf0dff9199e5d4c966a7229c807f5cae2c6517d7add15a2620d2d7e99df41b6",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicQuote",
+      "locator": "Purdue OWL, Using Quotation Marks、Direct Quotations の規則2〜5、表示37〜47行",
+      "check": "Purdue OWL の Direct Quotations 規則2〜5にある完全文の大文字、中断後の扱い、米国式のコンマ位置を確認。競技会は作者の作例である。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初案の日本語では条件を述べる引用が句点で切れ、二文の例と紛らわしかった。",
+      "resolution": "条件を含めた一つの発言として訳し、話者情報をどこに差し込んだのか別に説明する形を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "Jo said とコンマを取り除くと if 以下の条件が前の節につながる。続きが独立した文になる例では同じ話者でも大文字となり、固有名詞と I で逆推論の限界も示した。音声からの一意な復元まで主張しない。"
+}

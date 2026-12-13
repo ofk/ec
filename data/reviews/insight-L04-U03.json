@@ -1,0 +1,46 @@
+{
+  "id": "insight-L04-U03",
+  "schemaVersion": 1,
+  "entityId": "L04-U03",
+  "contentHash": "09b58f0a9782608b3a9f59a45dcd95faa296350b9f7e294b24ae7cb688103332",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "旧審査 contexts-L04-U03 の照合記録「NGSL 1.2 原CSVで六十九語の Lemma と SFI Rank に一致。rank 1535、graduate 1548、permit 1589、coin 2609、stamp 2654、envelope 2656 など。品詞に分けた順位とはしていない。 変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「ローカル原表の見出し順位を確認。that 15、find 81、who 44。語義別順位は推定しない。」」"
+    },
+    {
+      "sourceRef": "primary",
+      "locator": "外国語 第2 英語 PDF pp.159–161",
+      "check": "旧審査 contexts-L04-U03 の照合記録「変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「既習の単文・日常表現との接続を確認。章の中心構文自体の小学校履修を意味しない。」」"
+    },
+    {
+      "sourceRef": "junior",
+      "locator": "第2章第9節 英語 1・2、PDF pp.146–149",
+      "check": "旧審査 contexts-L04-U03 の照合記録「変更のない箇所は旧審査 hear-L04-U03 から継承。旧版の記録「中学の制限関係節。主格 that、which、who が読解の三例に現れ、目的格 that と which は赤と青の本を区別する英作文で直接使用する。」」"
+    },
+    {
+      "sourceRef": "finaleRelative",
+      "locator": "Grammar explanation と Omitting the relative pronoun。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Grammar explanation と who/that、which/that の各項で対象を限定する働きと語の組み合わせを照合。本文23〜69行の指紋が一致。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "楽器の種類が未指定なのに弾く楽器に限定する訳だった。",
+      "resolution": "導入の和訳を「楽器の演奏を確かにものにしました」とし、幅を保った。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "旧審査の記録。who improved their grades で卒業生が動作主となり、the graduate I met では同じ名詞が会った相手になる。融資を保証した人と承認した側、申請した投資家と申請対象の許可証も区別されている。",
+  "translation": "旧審査の記録。私が贈った楽器という関係を保ったまま演奏方法を限定しない訳に修正された。largely と entirely を大部分と全体、previously を以前の支払いとして読み分けている。",
+  "scope": "追加時の差分審査（前回 verified-L04-U03 の不変部分を継承）。関係代名詞を残すかが旧作の焦点。新作は所有者と発見者を復元し、章の落とし物場面で二つの人物欄を検査する。whose を扱うのは任意の発展部分で、作文の指定語や進級基準は不変。 前回の所見　落とし物を見つけた人と見つかった対象を絞る課題は、人に who、物に which、どちらにも that を使う原典の説明に合う。読解での省略可能性と条件指定の作文を区別した旧承認を維持する。 本文・配点等の継承元は scope-L04-U03。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。小学校本文の単文と区別して、中学校本文PDF149頁の制限用法で主格三種と目的格二種を再確認した。人と物を選ぶ読解、指定された関係詞を残す作文と一致。保存原表で that 15位、who 44位を確認したが、関係詞用法だけの順位ではない。新旧指紋を照合し、過去の訳の修正も保持している。 旧審査 contexts-L04-U03 の判断と指摘を継承。旧 hear 版と指紋を照合し、二十四場面の導入注と七十二解答を確認。関係代名詞を残す主語と省略できる目的語を、農家と輸出する品物、封筒と切手など複数の話題で取り出せる。",
+  "audio": "旧審査の記録。六十九語・二十四例の米語TTS原稿を確認。名詞 graduate は語末 /uət/、permit は第一強勢、動詞 export は第二強勢。名詞 abuse は末尾が /s/。実聴しておらず、同じ綴りの別品詞の読みは未確認。",
+  "assessment": "旧審査の記録。主語と目的語が入れ替わる説明を読む・聞く課題、which を残す作文、尋ね直しを含む発話を維持。省略可能な形を練習していても、指定のある課題では which を使う条件が明確。"
+}

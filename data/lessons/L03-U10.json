@@ -4996,6 +4996,84 @@
         "cgAdv10"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U10.insight",
+      "title": "断っても規則違反にならない must",
+      "category": "語用論と助動詞",
+      "depth": "phenomenon",
+      "summaryQuestion": "You must join us. が強い誘いに聞こえるとき、相手は参加する義務を負うのか。",
+      "requiredUnitRefs": [
+        "L03-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U10-goal-listening",
+        "L03-U10-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "You must join us. が強い誘いに聞こえるとき、相手は参加する義務を負うのか。",
+          "answerRefs": [
+            "L03-U10.insight.b1",
+            "L03-U10.insight.b2",
+            "L03-U10.insight.b3",
+            "L03-U10.insight.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U10.insight.b1"
+      ],
+      "connectionRefs": [
+        "L03-U10.insight.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U10.insight.b0",
+          "type": "connection",
+          "body": "島の音楽祭で演奏を終えたあなたに、地元の主催者が昨年の朝食会の写真を見せて言います。You must join us tomorrow.（明日はぜひ一緒にどうぞ）。ところがあなたは朝一番の便で島を出ます。残念だと伝えて帰る予定を変えなくても、参加規則を破ることにはなりそうにありません。章で義務を伝えるときに使った must の強さは、どこに行ったのでしょうか。"
+        },
+        {
+          "id": "L03-U10.insight.b1",
+          "type": "mechanism",
+          "body": "ここでは、発言の後で二つの欄を別々に更新してみます。一つは聞き手が守るべき決まり、もう一つは話し手がどれほど相手の参加を歓迎しているかです。朝食会の主催者が席を用意して迎えたいという場面では、二つ目の欄に強い印が付きます。遠慮している人には、自分が行っても迷惑ではないと判断する材料が増えます。欠席を違反とする規則が新たにできたとは限りません。"
+        },
+        {
+          "id": "L03-U10.insight.b2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、公的な規則を知らせる使い方のほかに、丁寧な招待や強い勧めに must を使う場合を挙げています。朝食会では You may join us.（参加してもかまいません）と言うこともできます。これで許可は伝わっても、誰かがぜひ来てほしいと願っているところまでは読み取れません。歓迎を表すことと参加を認めることでも、更新する情報が少し違います。"
+        },
+        {
+          "id": "L03-U10.insight.b3",
+          "type": "alternative",
+          "body": "話す人の肩書だけを手掛かりにすれば十分でしょうか。同じ主催者が、翌朝の開場作業を引き受けた係に、全員で集まることが契約の条件だと説明した直後に You must join us tomorrow. と言う場面を作ります。今度は「明日は必ず合流してください」という読みが自然です。話す人を固定して、相手が事前にどんな約束をしたかを変えるだけでも解釈が動きます。"
+        },
+        {
+          "id": "L03-U10.insight.b4",
+          "type": "limitations",
+          "body": "強い勧めが負担になることはあります。主催者に繰り返し誘われて断りにくかったとしても、それは欠席で規約上の不利益が生じることとは違います。両方が同時に成り立つ場合もあるので、運営記録を作るなら、欠席時に代役を立てる決まりがあるかを確かめます。歓迎の強さだけを測っても、誰に何の責任があるかは判定できません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U10.insight.claim0",
+          "statement": "must には招待や勧めの用法があり、規則や義務を明示する用法と区別して例示される。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv10",
+              "locator": "English Grammar Today, Must、Rules and laws と Invitations and encouragement",
+              "relation": "掲示と招待の用例分類を照合。同じ主催者が同じ文を使う比較は独自の場面。"
+            }
+          ],
+          "limitations": "個別の発言の強制力や参加規約、誘いを受けた相手の心理を実測した資料ではない。",
+          "blockRef": "L03-U10.insight.b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv10"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

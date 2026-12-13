@@ -5419,6 +5419,84 @@
         "finaleReport"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L04-U04.insight",
+      "title": "返事を待つ if",
+      "category": "間接話法と発話の目的",
+      "depth": "phenomenon",
+      "summaryQuestion": "Jo asked if the door was open. で、ドアが閉まっていたら質問も起こらないのか。",
+      "requiredUnitRefs": [
+        "L04-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U04-goal-reading",
+        "L04-U04-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "Jo asked if the door was open. で、ドアが閉まっていたら質問も起こらないのか。",
+          "answerRefs": [
+            "L04-U04.insight.mechanism",
+            "L04-U04.insight.evidence",
+            "L04-U04.insight.alternative",
+            "L04-U04.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U04.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L04-U04.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U04.insight.connection",
+          "type": "connection",
+          "body": "守衛の日誌に Jo asked if the door was open. と書かれています。初めに習った if を「もし」と読み、「もしドアが開いていたら、ジョーが尋ねた」と考えた人がいます。ところが同じ時刻の点検欄には「閉まっていた」と記録されています。日誌と点検記録は食い違うのでしょうか。"
+        },
+        {
+          "id": "L04-U04.insight.mechanism",
+          "type": "mechanism",
+          "body": "一つの質問を二つの結末まで追います。ジョーは扉の見えない階にいて、Is the door open?（ドアは開いていますか）と電話で尋ねます。守衛が「開いています」と答えた場合も、「閉まっています」と答えた場合も、質問があったことは変わりません。先ほどの日誌が記したのは「ジョーがドアは開いているか尋ねた」という出来事です。二通りの答えが残るのは、何が質問の対象だったかだけを記録したためです。"
+        },
+        {
+          "id": "L04-U04.insight.evidence",
+          "type": "evidence",
+          "body": "Cambridge の間接話法の解説は、はい・いいえで答えられる問いを報告する形に if と whether を挙げています。ここでも Jo asked whether the door was open. と書き換えられます。whether は「開いていたかどうか」という選択を明示します。いつ、どこで、と問うときには不足した情報を疑問詞が示しますが、この場合に決めたいのは、ドアが開いているという説明が当たっているかどうかです。"
+        },
+        {
+          "id": "L04-U04.insight.alternative",
+          "type": "alternative",
+          "body": "では asked の後ろの if は全部そう読めるでしょうか。Jo asked me to call if the door was open.（ジョーはドアが開いていたら電話するよう私に頼みました）を比べます。今度はもう to call で、頼んだ行動が分かっています。開いていた場合に限って電話してほしいという依頼なら、扉が閉まっていた日は電話せずに済みます。if の後ろは同じでも、前にある行動の条件を示す読みが生まれました。"
+        },
+        {
+          "id": "L04-U04.insight.limitations",
+          "type": "limitations",
+          "body": "二つ目の文でも、頼むこと自体はドアの状態が判明する前に行えます。何が条件に左右されるのかを取り違えないために、記録の欄を「質問や依頼があったか」「何を答えるか」「次に何をするか」に分けてみましょう。最初の文には、応答があったことすら書かれていません。点検結果を知ってから読んでも、守衛がどう返事したかは空欄のままです。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U04.insight.claim1",
+          "statement": "肯否を尋ねる質問や選択の質問を間接的に報告するときに if または whether が使える。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleReport",
+              "locator": "Indirect speech: reporting questions、Reporting yes-no questions and alternative questions",
+              "relation": "質問内容を導く if を、行動が起こるための条件を示す if と比較する。"
+            }
+          ],
+          "limitations": "置き換えの検査はこの例の範囲で行う。元の発言の一語一句や返答の内容までは復元できない。",
+          "blockRef": "L04-U04.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "finaleReport"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

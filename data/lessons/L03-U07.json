@@ -4930,6 +4930,84 @@
         "cgAdv7"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U07.insight",
+      "title": "映像の向きが変わる一語",
+      "category": "目的語の役割と語順",
+      "depth": "phenomenon",
+      "summaryQuestion": "show の後ろに人が二組並んだら、どちらが画面を見る側だと分かるのか。",
+      "requiredUnitRefs": [
+        "L03-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U07-goal-reading",
+        "L03-U07-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "show の後ろに人が二組並んだら、どちらが画面を見る側だと分かるのか。",
+          "answerRefs": [
+            "L03-U07.insight.mechanism",
+            "L03-U07.insight.evidence",
+            "L03-U07.insight.alternative",
+            "L03-U07.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U07.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U07.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U07.insight.connection",
+          "type": "connection",
+          "body": "ダンス大会で、審査員と踊り手が別々の部屋にいます。両方の部屋にカメラと大きな画面があり、一度に映像を送れるのは片方向だけです。Show the judges the dancers.（審査員に踊り手を見せてください）と指示されました。次の係の人は、同じつもりで Show the judges to the dancers. と書き直しました。手順書に to を一語加えただけです。カメラと画面のスイッチを押す場所は変わるでしょうか。"
+        },
+        {
+          "id": "L03-U07.insight.mechanism",
+          "type": "mechanism",
+          "body": "本編の Tell me the price.（私に値段を教えて）なら、値段が説明を聞くことはないので、聞き手と情報を常識からも選べます。ところが今回の二組はどちらも見る側になれます。show に二つの目的語を直接続ける形では、先の the judges が見せてもらう側、後の the dancers が見える対象です。そこで踊り手の部屋のカメラを使い、審査員の部屋で画面をつけます。"
+        },
+        {
+          "id": "L03-U07.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today の間接目的語の項で、二つの目的語を並べる順序と、to に受け手を続ける言い換えを確認できます。show も両方を取る動詞の表にあります。元の向きを保つなら Show the dancers to the judges.（踊り手を審査員に見せてください）。係の人の案は to の後ろが the dancers なので「審査員を踊り手に見せてください」となります。映像を逆に送る指示です。"
+        },
+        {
+          "id": "L03-U07.insight.alternative",
+          "type": "alternative",
+          "body": "「審査する人が見るに決まっている」という推測でも、最初の一文ならスイッチを正しく押せます。その推測を試すため、開会式で踊り手に審査員を紹介する場面を作ります。Show the dancers the judges.（踊り手に審査員を見せてください）がこの目的に合います。二つの部屋をそのままに、今度は係の人の案に戻しても方向が合います。場面から考えた向きと英語の指示が食い違ったときに、見落としていた一語を探せます。"
+        },
+        {
+          "id": "L03-U07.insight.limitations",
+          "type": "limitations",
+          "body": "ここでは生中継で人の姿を見せるという仕事を先に決めました。show は写真や資料を実際に手に取って示すときにも使えます。文だけからカメラの存在までは分かりません。また、誰かのために何かを作るときには for を使う言い換えもあります。動詞を確かめた上で、誰が何を受け取る手順なのか、矢印の始点と終点を声に出して確認してみてください。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U07.insight.claim1",
+          "statement": "show は間接目的語を直接目的語より前に置く型と、直接目的語の後で to に受け手を続ける型の両方を取れる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv7",
+              "locator": "Objects の Direct objects と Indirect objects、to と for の動詞一覧",
+              "relation": "直接目的語が人でもよいこと、二種類の語順、to の表にある show を確認した。両側が見る人になれる生中継で判断を検査した。"
+            }
+          ],
+          "limitations": "あらゆる動詞が同じ言い換えを許すとは限らない。映像の向きは場面を指定して読み取った結果である。",
+          "blockRef": "L03-U07.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv7"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

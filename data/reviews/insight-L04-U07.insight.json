@@ -1,0 +1,35 @@
+{
+  "id": "insight-L04-U07.insight",
+  "schemaVersion": 1,
+  "entityId": "L04-U07.insight",
+  "contentHash": "e138ed289d0bdac63ca234ecb14a1d8c6291ecb3624b2e111030e3574534be78",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicVerb",
+      "locator": "Verbs followed by the infinitive の verb + noun + to + infinitive、make and let",
+      "check": "Verbs followed by the infinitive の動詞表で allow と force、make and let 節で能動の原形と受け身の made に続く to を確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "受け身の例文に行為者の語句がないのに、係の人を後ろに回したと説明していた。",
+      "resolution": "係員には言及しないとした修正を確認。誰を文に出すかの説明が英文と一致した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "許可なら原形という案を allow、強制なら to という逆の案を make で検査。受け身の make で動詞名だけの判定も退ける。強制の程度までは同じとしない。"
+}

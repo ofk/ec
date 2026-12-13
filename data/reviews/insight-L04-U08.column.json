@@ -1,0 +1,34 @@
+{
+  "id": "insight-L04-U08.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U08.column",
+  "contentHash": "0dcf461003b0ae234e1daf45537ea35530334317f97b438f641f418937bdf6e9",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicTime",
+      "locator": "Talking about the future と Making hypotheses。取得した本文表示の行 12〜55 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "Talking about the future と Making hypotheses で未来の条件と現在に反する想定を照合。同じ解説の /comment/166902 表示12〜55行の指紋が一致。"
+    },
+    {
+      "sourceRef": "basicWish",
+      "locator": "Wishes と Hypotheses の現在・未来の用法。取得した本文表示の行 7〜79 の非空行（演習リンクを除く、NFC、LF結合）の指紋。",
+      "check": "現在の願いに過去形、現在・未来の想定に would や could を用いる説明を照合。表示7〜79行で指紋を再現し、不可能性の強さまで決める根拠としない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L04-U08.column の不変部分を継承）。旧作は過去形と現在の仮定を比べた。新作では明日の条件を固定して will が引き受ける意思を示す場合を問う。時と条件を区別する本文と両立し、従来の解釈を維持。 前回の所見　鍵の過去の所持と現在の仮定を分け、未来の if に続く現在形と if のない願いも比較できる。原典の二記述を隔たりとして結ぶのは教材側の整理で、あり得る確率を示さない点も妥当。 本文・配点等の継承元は scope-L04-U08.column。 書誌の確認状態のみを変更（ngsl、juniorGuide）。今回の差分審査。had で示す過去の所持と現時点の仮定、未来条件の現在形と wish の対比は、再確認した現在と異なる想定の扱いと整合。仮定が絶対不可能を意味しない留保は不変で、British Council 2資料の旧照合を継承して96点を維持。 旧審査 contexts-L04-U08.column の判断と指摘を継承。had の過去の所持と現在の仮定を区別し、現在形を使う未来条件と if のない wish から単純な if 必須説を退ける。仮定が絶対不可能を表すわけではない限界が、追加のテントを借りる案にも整合。British Council 2資料との照合は旧審査を継承し、時間と事実との隔たりを分ける採点根拠を維持。"
+}

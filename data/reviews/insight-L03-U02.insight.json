@@ -1,0 +1,35 @@
+{
+  "id": "insight-L03-U02.insight",
+  "schemaVersion": 1,
+  "entityId": "L03-U02.insight",
+  "contentHash": "3008ba2f59d4a431a7b9d037f60c726153b3954ba9379c1ac2f9ea6a232e529b",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "cgAdv2",
+      "locator": "Collocation 冒頭の typical collocations と incorrect/untypical collocations の表、強弱を対比する Compare 表",
+      "check": "Collocation 冒頭の典型的な組と誤りまたは非典型の組の表、Compare の強弱の表を照合。業務日誌の数値は独自の仮定で掲載例の出現率と混同していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "初稿の強弱の主張が旧作の根拠と同じで、日誌で測る予測との対照が弱かった。",
+      "resolution": "典型・非典型表で辞書の判断を確かめる構成に改め、日誌での方向別の予測値と切り分けた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "母数を千行と十行に替えて順位を逆転させ、逆向きの予測でも一割になる計算を照合。部署の分担や書式の写しという代替説明から、典型性の判断に必要な追加比較へ進む。"
+}

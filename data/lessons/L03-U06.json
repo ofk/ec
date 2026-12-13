@@ -4544,6 +4544,84 @@
         "cgAdv6"
       ],
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L03-U06.insight",
+      "title": "ニュースを短くするとき、消せるのはどの情報か",
+      "category": "補語と追加情報",
+      "depth": "phenomenon",
+      "summaryQuestion": "文として残せる情報と、読者がいちばん知りたい情報は、なぜ一致しないことがあるのか。",
+      "requiredUnitRefs": [
+        "L03-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U06-goal-reading",
+        "L03-U06-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "文として残せる情報と、読者がいちばん知りたい情報は、なぜ一致しないことがあるのか。",
+          "answerRefs": [
+            "L03-U06.insight.mechanism",
+            "L03-U06.insight.evidence",
+            "L03-U06.insight.alternative",
+            "L03-U06.insight.limitations"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U06.insight.mechanism"
+      ],
+      "connectionRefs": [
+        "L03-U06.insight.connection"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U06.insight.connection",
+          "type": "connection",
+          "body": "地元紙が「月曜日に新しい店長が就任する」という予告を出しました。次の原稿は Mia became the manager on Tuesday.（ミアは火曜日に店長になりました）。読者はミアが選ばれることをほぼ知っていて、一日遅れたことに驚いています。急に紙面が狭くなり、the manager（店長）と on Tuesday（火曜日に）の片方を削るよう言われました。驚きの小さい方を削っても、原稿は一文として読めるでしょうか。"
+        },
+        {
+          "id": "L03-U06.insight.mechanism",
+          "type": "mechanism",
+          "body": "本編で became の後ろの語が誰を説明しているか調べました。その関係を使って、まず Mia became the manager.（ミアは店長になりました）を読みます。変化した人がミア、変化した先の役職が店長。日付を失ってもこの二つが残ります。今度は Mia became on Tuesday. としてみます。火曜日が分かっても、ミアが何になったのかを言う場所が空いたままです。「いつ」を正確に伝える語は、「どんな状態に変わったか」という問いには答えてくれません。"
+        },
+        {
+          "id": "L03-U06.insight.evidence",
+          "type": "evidence",
+          "body": "English Grammar Today は、become の後で主語について情報を足す要素を主語の補語として扱います。また、意味を完成させるために必要な補語と、情報を付け足す付加部を区別しています。この区別を編集に使うと、日付を落とす案には文の形が保たれるという利点があり、同時に記事にしたかった新事実を失うという欠点があります。文法上は追加の情報でも、読者にとって真っ先に知りたいことになり得ます。"
+        },
+        {
+          "id": "L03-U06.insight.alternative",
+          "type": "alternative",
+          "body": "ここで「最後に置かれた所ならいつでも消せる」と予想して、日付を前へ運びます。On Tuesday, Mia became the manager.（火曜日にミアは店長になりました）。今度は末尾を落とすと、肝心の変化の行き先が消えます。一方、Mia started work on Tuesday.（ミアは火曜日に仕事を始めました）なら、Mia started on Tuesday.（ミアは火曜日に始めました）として、前の記事から何を始めたのか補える場面があります。省けるものは動詞の使い方にも左右されます。"
+        },
+        {
+          "id": "L03-U06.insight.limitations",
+          "type": "limitations",
+          "body": "見出しなら「火曜日に新店長」など、そもそも短い断片で済ませる方法もあります。会話で就任日だけ聞かれた返事なら On Tuesday. で十分です。削ってみる検査をするときは、同じ動詞を同じ意味で使い、独立した通常の一文を残すという条件を固定しましょう。その結果と、ニュースとして何を残すかの判断の両方を見て、書き換えを選べます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U06.insight.claim1",
+          "statement": "become は主語を説明する補語を伴う用法がある。補語は意味を完成させるために必要であり、付加部は情報を追加する。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv6",
+              "locator": "Complements の Subject and object complements と Complements and adjuncts",
+              "relation": "become の後に来る主語の説明と、補語と付加部の必要性の差を確認した。ニュースの日付と役職を削る操作は教材独自の適用。"
+            }
+          ],
+          "limitations": "情報の新しさや編集上の重要性を測る検査ではない。ここでは通常の一文としての読みを扱う。",
+          "blockRef": "L03-U06.insight.evidence"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv6"
+      ],
+      "reviewStatus": "reviewed"
     }
   ]
 }

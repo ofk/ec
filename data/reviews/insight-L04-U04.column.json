@@ -1,0 +1,29 @@
+{
+  "id": "insight-L04-U04.column",
+  "schemaVersion": 1,
+  "entityId": "L04-U04.column",
+  "contentHash": "ba5247f3d19aa80da737cc716a42bc75bd9c9bd8cebaa6287520050149eb8dbc",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "finaleReport",
+      "locator": "Indirect speech: reporting questions と typical errors。検索時の本文抜粋から空行を除く。SHA-256 はウェブ取得時の抽出テキストの該当範囲（行番号を除き LF 結合）。",
+      "check": "Reporting wh-questions、Who, whom and what と典型的誤用の倒置例を照合。報告疑問の見出しから when の最初の正例まで26行と誤用節7行を空行だけ除き LF 連結し、指紋を確認。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "追加時の差分審査（前回 verified-L04-U04.column の不変部分を継承）。旧作の疑問詞節の語順に対し、新作は肯否を問う if と行動の条件を表す if を識別する。章の質問内容と答えを分ける到達目標が保たれ、旧作と読み分けを補える。 前回の所見　疑問詞そのものが主語なら並びの差が見えない例と、外側が質問でも内側は平叙文の語順のままという対照が成立する。直接引用や依頼の含みまで一般化しない。旧審査で保留された抜粋指紋も今回は一致した。 本文・配点等の継承元は scope-L04-U04.column。 書誌の確認状態のみを変更（ngsl、primary、junior）。今回の差分審査。where the bus is と直接の質問の語順を対照し、who 自体が主語なら語順に差が出ない例も残る。今回照合した学校資料の型と、語順の根拠となる finaleReport の既存の掲載内容確認を分けた。抜粋指紋の独立再現は未確認のままで、旧評価95点を維持する。 旧審査 contexts-L04-U04.column の判断と指摘を継承。応募先を尋ねる where I should mail の例も、外側に疑問符があっても内側が平叙文の並びになる。who 自体が主語なら語順が変わらない例もあり、直接引用と依頼の含みを別に扱う。本文・解放前提は旧 hear 版と同一。旧版が照合した掲載内容と採点を継承し、抜粋指紋は今回も独立再現していない。"
+}
