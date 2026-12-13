@@ -1,5 +1,64 @@
 # 実装状態（2026-12-14）
 
+## 完全版の検証結果（2026-12-14）
+
+L00-U01〜L09-U12を収録した。既定の `mise run build` で本課程108章とC1志向の発展課程12章を `dist/personal/` に、別紙試験を `generated/finals-personal/` に出力する。`mise run preview` でローカル閲覧できる。以下は `8062717` 時点の全課程の検証記録。これより前の日誌は作業当時の結果で、旧版の不足件数は現行の値と区別する。
+
+| 範囲     |  章 |  語義 | 構文・用法 | 英文・対話 |  活動 | 別文脈の復習 | 発展コラム | 別紙 |
+| -------- | --: | ----: | ---------: | ---------: | ----: | -----------: | ---------: | ---: |
+| L00〜L04 |  60 | 2,433 |        841 |      1,147 | 3,266 |          941 |        120 |    5 |
+| L05・L06 |  24 |   338 |        133 |        229 |   687 |          133 |         48 |    2 |
+| L07・L08 |  24 |   243 |        106 |        202 |   606 |          106 |         48 |    2 |
+| L09      |  12 |    60 |         36 |         84 |   252 |           36 |         24 |    1 |
+| 合計     | 120 | 3,074 |      1,116 |      1,662 | 4,811 |        1,216 |        240 |   10 |
+
+### 必修範囲と審査
+
+- D03〜06。語義3,074件、構文・用法1,116件（うち語彙用法984件）、音声目標120件、技能目標480件。掲載・導入・説明・想起練習・再訪・転移・評価仕様の各段階で全件。四技能の章試験仕様120件と別紙の段階試験10件。これは出題範囲であり、抽出式の個々の試験で全語義を問う保証はない。音声なしの章合格では聴解・発話、スキップでは全技能が未評価のまま。
+- 見出しは大文字小文字を区別せず2,879語。NGSL 1.2 の2,809見出しはL08までに揃い、未導入・期限超過・重複配当・除外は0。補充70見出し。全3,074語義に復習先があり、2,874語義は1〜3章先、各末尾の計200語義はL04・06・08・09の総復習79問（順に146・26・17・11語義）。通常例文への偶然の再登場はこの数に含めない。
+- D07・12。別担当の独立AI審査は現行指紋で本文120/120、発展コラム240/240（各90〜100点、平均96.425点）、復習120/120、別紙10/10。指摘欄は順に219・380・173・30件。継承した指摘や同一修正の複数記録を含み、固有の誤り件数ではない。未解決の重大指摘0件。旧版を含む本文・コラムの記録1,153件と現在の360件を区別する。書誌は使用294件。合成音声の審査は台本と設定・生成結果を対象とした。
+- D15。現行小学校63/63と中学校79/79で指導・練習・評価仕様を照合。項目別の独立審査と評価の限界は `reports/coverage.json` の `school` と `data/school-reviews/` に記録。CEFRは教材の能力目標、学校範囲・英検は参考目安。学習者の履修・習得や外部資格を認定するものではない。
+
+### 検証と利用上の制約
+
+- D01・02・08〜11。`mise run verify` 終了0（`generated/fullEnd.log`）。format:check、lint、Astro検査、型検査、完全版validate、単体・統合84件、verify:audio、既定のbuild、Chromium 140件。幅320・390・1,280 px、文字100・150％で3,452ページを検査。リンク48,085件。解放前・再読込時のコラム、スキップ・音声なし、採点から振り返りへの移動、復習と戻り先、採点票や進捗の復元からの修了まで含む。
+- 音声は単語3,074件・例文等1,662件・復習1,216件で学習用5,952件。別紙の10件を加えた5,962件は再合成と保存波形を照合。別に、入力7,971件と出力9,405件のハッシュ、WAVE全件の形式・非無音と配布先でのバイト一致を再確認し、不一致0件（`generated/recheck-local.json`）。総再生時間は約4時間22分。学習所要時間とは異なる。
+- 段階ごとの回帰検査でも成功。`mise run verify:school` は単体等72件・ブラウザー107件、`verify:b1` は78件・122件、`verify:b2` は79件・135件（`generated/upperSchool31.log`、`generated/readingB1.log`、`generated/fullB2.log`）。各時点の集計。学校項目の個別審査追加後に4範囲のvalidateも再実行した。
+- D13・14・16。利用方法とバックアップは [README](../README.md)。既定の完全版は個人のローカル利用向け。合成音声の再配布・外部AIへの音声ファイル送信は不可。NGSLと派生配列はCC BY-SA 4.0。CI追加・リモート作成・push・公開・デプロイは行っていない。コミットフックの部分検証はレポートを更新するので、完全版のレポートは `mise run validate` でも再生成できる。
+- 未収録の章・別紙試験、検査での未充足IDは0件。人による全件試聴・専門査読、実話者の変種の聞き取り、初見の難度、外部AIによる採点の再現性、実際の受験者の学習時間と7日後・30日後の成績は未検証。L09の別紙では、延べ語数に対する登録語形との未一致は読解80/444、聴解46/254。固有名・活用形・語注付きの表現を含み、個人の未知語率ではない。指示や語注の負荷は初見試行で再確認する。学習効率の優位や公的資格の取得は推定しない。
+
+### 後半課程のローカルコミット
+
+開始時点は `afa4cc9`。各行には主に関係するADRを示す。作業単位ごとの対象章と発展コラムの審査結果は下の日誌にある。今回の検証記録自体のIDは `git log` で確認できる。
+
+| ID        | 主なADR    | 件名                                                                                        |
+| --------- | ---------- | ------------------------------------------------------------------------------------------- |
+| `f0d08e1` | 0027・0028 | feat(course): validate cumulative B1 and B2 editions and bound spaced review                |
+| `779758a` | 0029       | feat(curriculum): freeze upper vocabulary and four-skill assessment plans                   |
+| `40d4843` | 0030       | feat(lessons): teach exception conditions and verify the first B1 unit                      |
+| `8189da1` | 0029       | feat(lessons): practice device adjustments and the scope of rules in B1                     |
+| `eca89f6` | 0029       | feat(lessons): connect reports, concessions and restrictive clauses in B1                   |
+| `08b3005` | 0029       | feat(lessons): infer senses, demonstrate setup and distinguish failures from causes         |
+| `e2d74de` | 0031       | feat(course): complete L05 and guard all exams against sentence reuse                       |
+| `596f620` | 0029       | feat(lessons): practice timed scanning, numerical clarification and connected instructions  |
+| `e15bc8f` | 0029       | feat(lessons): teach contextual word sense, discourse shifts and reproducible reports       |
+| `4e8264f` | 0032       | feat(lessons): teach conditional updates and clarify disagreements across speakers          |
+| `3006278` | 0027・0028 | feat(lessons): complete the B1 course and verify cumulative graduation                      |
+| `237c9c3` | 0029       | feat(lessons): separate actors, attachments and nonfinite clauses in B2                     |
+| `5950696` | 0029       | feat(lessons): distinguish evidence, unreal conditions and contrastive focus                |
+| `78c4775` | 0033       | feat(lessons): check multi-paragraph arguments and preserve reading structure               |
+| `672a8fc` | 0032・0033 | feat(lessons): finish B2 argumentation and verify multi-speaker exams                       |
+| `4adc82e` | 0034       | feat(lessons): clarify interview roles and verify every waveform against its script         |
+| `4c7b281` | 0033       | feat(lessons): model dependency changes, design costs and courteous disagreement            |
+| `70d8935` | 0033       | feat(lessons): distinguish recovery times, partial agreement and specification requirements |
+| `74ea22d` | 0035       | feat(reading): add distinct retrieval and revisit texts across B1                           |
+| `31ad5c3` | 0035       | feat(lessons): complete B2 and enforce retrieval and revisit across all four skills         |
+| `8ca04ba` | 0029・0035 | feat(lessons): adapt requests and track presuppositions and digressions                     |
+| `8f06bb8` | 0033・0035 | feat(lessons): reconstruct research methods and qualify claims against standards            |
+| `ccf4c15` | 0032・0036 | feat(lessons): edit and negotiate across English varieties and align exam instructions      |
+| `b75a469` | 0027・0036 | feat(lessons): finish the C1 capstone and all ten assessed course levels                    |
+| `8062717` | 0037       | feat(coverage): verify the evidence and limits of all 142 school mappings                   |
+
 ## 学校基準142項目の独立照合（2026-12-14）
 
 ADR-0037。計画・教材の章単位の審査に加え、学校基準の指紋と現行の章審査を結んだ。51章について3人の独立AI担当が各50・45・47件を照合。小学校63/63、中学校79/79の指導・練習・評価への対応と各項目の限界を記録。身振り、実物を示す動作、実地での交流、抽出されなかった語の定着は直接測れない。L01-U09の技能共通の指示を考慮し、解答の句読点を採点するのは作文に限ると試験官用の指示に追記。評価配分は維持した。L00-U09の二項の区切りとL00-U11の短い操作指示は限られた場面での評価である。
