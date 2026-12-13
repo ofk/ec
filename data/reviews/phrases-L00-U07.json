@@ -1,0 +1,35 @@
+{
+  "id": "phrases-L00-U07",
+  "schemaVersion": 1,
+  "entityId": "L00-U07",
+  "contentHash": "ad7a6955565bd69f80641da26d86aae00c6b5818b87f26a11512eb23a8f02040",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 書くことア、語順への気付き",
+      "check": "英語と日本語の語順を比較し、聞き慣れた型の英文を写して一箇所を置き換える。付録の言語材料と書く活動に関する記述に対応。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "SFI Rank を追加語も含めて原表で照合。help 133、call 105、they 13、can 38、which 39、there 40、know 41、more 42、get 43、who 44。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Transitive and intransitive verbs",
+      "check": "British Council で節の主語を名詞句とする説明、他動詞と目的語、命令文の例外と help の両用を確認。練習リンクを除く指定区間の指紋も再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "We call Jo. の発信者と We get more calls の受信者を区別。Which team は help の主語、Who do you know there? の Who は知っている相手を尋ねる。",
+  "translation": "曜日ごとの着信が増える側と応援を受ける側が英語と日本語で一致。金曜への転移で They と Ken の変更が保たれる。",
+  "scope": "既習の help の相手は後置し、班を問うまとまりを主語に置く。目的語を問う who の例を主語と決め付けない。some など後続語彙を必要としない。",
+  "audio": "s3 で二人の名前を一まとまりとして追い、追加の which team と who の行為者を確認。know の語頭と who の w の扱いも整合。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 17件）。権利条件により WAV の実聴と音質判定は含めていない。",
+  "assessment": "書き写しは Sue と Tim を入れ替え、音声での訂正は別人名を使う。新作は班と人を尋ねる範囲に限るため、発信者・受信者を問う目的を保持できる。"
+}

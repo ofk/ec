@@ -110,10 +110,47 @@ export function vocabulary(csv: Buffer, baseline: Lexicon, lessons: Lesson[]) {
     throw Error("NGSL 分母・重複・前倒し");
   const words = lessons.flatMap((l) => l.words.map((w) => ({ lemma: w.lemma, unitRef: l.id })));
   const introduced = new Set(words.map((w) => w.lemma));
+  const first = new Map<string, string>();
+  for (const w of words)
+    if (!first.has(w.lemma) || w.unitRef < first.get(w.lemma)!) first.set(w.lemma, w.unitRef);
+  // Include priority moves such as greetings in each deadline, not merely a rank cutoff.
+  const byLevel = limits.map((_, i) => {
+    const level = "L0" + i;
+    const end = level + "-U12";
+    const due = assignments.filter((row) => row.unitRef <= end);
+    const onTime = due.filter(
+      (row) => first.has(row.lemma) && first.get(row.lemma)! <= row.unitRef,
+    );
+    const delayed = due.filter(
+      (row) =>
+        first.has(row.lemma) && first.get(row.lemma)! > row.unitRef && first.get(row.lemma)! <= end,
+    );
+    const absent = due.filter((row) => !first.has(row.lemma) || first.get(row.lemma)! > end);
+    return {
+      level,
+      due: due.length,
+      onTime: onTime.length,
+      delayed: delayed.length,
+      notIntroduced: absent.length,
+    };
+  });
+  const byUnit = expectedUnits.slice(0, limits.length * 12).map((unitRef) => {
+    const due = assignments.filter((row) => row.unitRef === unitRef);
+    return {
+      unitRef,
+      due: due.length,
+      missing: due.filter((row) => !first.has(row.lemma)).map((row) => row.lemma),
+      late: due
+        .filter((row) => first.has(row.lemma) && first.get(row.lemma)! > unitRef)
+        .map((row) => ({ lemma: row.lemma, first: first.get(row.lemma) })),
+    };
+  });
   return {
     attribution:
       "NGSL 1.2, Browne, Culligan & Phillips (2023), https://www.newgeneralservicelist.com/new-general-service-list / 章割当を追加 / https://creativecommons.org/licenses/by-sa/4.0/",
     assignments,
+    byLevel,
+    byUnit,
     missing: assignments.filter((a) => !introduced.has(a.lemma)).map((a) => a.lemma),
     extra: [...introduced].filter((l) => !lemmas.has(l)),
     duplicates: [],
@@ -256,6 +293,20 @@ export function coverage(
     constructions: summarize("constructionRefs"),
     phonology: summarize("phonologyRefs"),
     skills: summarize("skills"),
+    // Separate objective references from a recorded task a learner can actually hear.
+    listening: lessons.map((l) => ({
+      unitRef: l.id,
+      tasks: l.activities
+        .filter(
+          (a) =>
+            a.sentenceRef &&
+            l.sentences.some((s) => s.id === a.sentenceRef) &&
+            plans
+              .find((p) => p.id === l.id)
+              ?.objectives.some((o) => o.skill === "listening" && a.objectiveRefs.includes(o.id)),
+        )
+        .map((a) => ({ id: a.id, stage: a.stage, sentenceRef: a.sentenceRef })),
+    })),
     wordCounts,
     school: { primary: schools(true), junior: schools(false) },
     missingPlans: expectedUnits.filter((id) => !plans.some((p) => p.id === id)),

@@ -1,0 +1,29 @@
+{
+  "id": "phrases-L00-U09.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U09.column",
+  "contentHash": "b0290828dcacfd8784f650d4805dd8c86ee67ee5df59a19bf9cd08d1884bdf23",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "wordClass",
+      "locator": "Phrase classes の検索本文",
+      "check": "Cambridge の検索表示で、名詞句や動詞句の主要部とその前後の修飾語を説明する段落を確認。複数品詞、接尾辞と併せた3段落の指紋も再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "主要部と訂正で目立つ位置を区別し、場所を後置すると最後の名詞だけでは探す対象を選べないと示す。追加した the file from last year でも同じ検査が使える。名詞の省略が起こる会話への適用限界も明示した。"
+}

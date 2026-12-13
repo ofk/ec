@@ -1,0 +1,29 @@
+{
+  "id": "phrases-L00-U11.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U11.column",
+  "contentHash": "e11e662d857cb4e90bff2175d0c8b0293328681b157316848a3d640a2b4c9468",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech, Example の Linking",
+      "check": "TeachingEnglish の冒頭と Example の Linking を照合。語末子音と後続の語頭母音がつながる傾向を示し、全発話の絶対的な義務ではない。抽出指紋も再現した。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "open の /n/ と new の /n/ が同じ原理だけで所属を決められない反例になっている。語を入れ替え、消える範囲を比べる検査を追加の use it にも応用できる。連結の頻度を合成音声から推定していない。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "phrases-L00-U06",
+  "schemaVersion": 1,
+  "entityId": "L00-U06",
+  "contentHash": "d900d45489b3e5797c946aaa538f8e7625c3b4d8adf9480cadc5e90cdaf700fa",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root / codex-advanced",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 目標、基本表現の書き写しと語順",
+      "check": "付録の身近な話題での誘い・依頼や応答を確認。作業の担当を伝える平叙文と相手の都合を尋ねるまとまりを併せて練習できる。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "SFI Rank を追加語も含めて原表で照合。work 67、plan 232、we 16、go 31、so 32、all 33、if 34、one 35、would 36、about 37。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "wordClass",
+      "locator": "Major word classes、Typical word-class suffixes の検索本文",
+      "check": "Cambridge の検索表示で book が複数の品詞にまたがる例、接尾辞による判別の限界、主要部を説明する段落を確認。3段落の抽出指紋も再現。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "筆記の We plan. 一文は元の例文と同形だった。",
+      "resolution": "主語を They と We に分けて二つの行動を報告する設定に直り、U03の追加例で彼らを示す形も紹介済み。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "a plan と We plan. に about the plan が加わり、同じ語が名詞になる別の位置を確認できる。Would you like to talk about …? は誘いとして自然。",
+  "translation": "If you have one minute の条件と so の前の満室という事情を区別した訳。移動先を外から受付に変える転移も英語と一致。",
+  "scope": "初学段階では would を誘いの中で、if を相手に時間がある場合に限った依頼で使う。条件法一般の運用を求めていない。",
+  "audio": "We plan. の内容語に加え、話題を導く about の後部強勢と would の l を読まない記述を確認。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 17件）。権利条件により WAV の実聴と音質判定は含めていない。",
+  "assessment": "U03 で導入した They を使い、計画する人と働く人が異なる二文に組み替える。追加の誘いと場所の変更は動詞の形だけで品詞を決められないことも示す。"
+}

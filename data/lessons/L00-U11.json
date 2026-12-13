@@ -7,7 +7,7 @@
     "ngsl",
     "connectedSpeech"
   ],
-  "introduction": "指示を電話で受け、同僚に取り次ぎます。短い指示は、一つに聞こえる音の列から動作と対象を取り出す練習になります。まず説明の音だけで操作を想像してください。",
+  "introduction": "指示を電話で受け、同僚に取り次ぎます。短い指示は、一つに聞こえる音の列から動作と対象を取り出す練習になります。まず説明の音だけで操作を想像してください。 最後に、同じ場面で使える短い表現も練習します。",
   "words": [
     {
       "id": "open.access",
@@ -59,6 +59,153 @@
         "variant": "米語",
         "sha256": "c30ec08c113cd492989a2313b7b269b892b9cbfe36eed3a020d2b7276f5f6bfe"
       }
+    },
+    {
+      "id": "L00-U11.use.employ",
+      "lemma": "use",
+      "pos": "動詞",
+      "forms": [
+        "use",
+        "uses",
+        "used",
+        "using"
+      ],
+      "ipa": "/juːz/",
+      "syllables": 1,
+      "stress": "一音節。最後は声を伴う /z/。",
+      "meaning": "使う。",
+      "register": "どの道具やデータを使うか指示します。",
+      "pattern": "use it",
+      "exampleRef": "L00-U11.phrase1",
+      "selection": "NGSL 1.2 見出し順位 68。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U11-phrase-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c8c268bd4bd6730627ed337b26e542ead47e5e8f4261d10c6f48b9be7eb470cf"
+      }
+    },
+    {
+      "id": "L00-U11.than.comparison",
+      "lemma": "than",
+      "pos": "接続詞・前置詞",
+      "forms": [
+        "than"
+      ],
+      "ipa": "/ðən/",
+      "syllables": 1,
+      "stress": "一音節。強調のない形です。",
+      "meaning": "〜より。",
+      "register": "比べる相手を後ろに置きます。",
+      "pattern": "faster than",
+      "exampleRef": "L00-U11.phrase2",
+      "selection": "NGSL 1.2 見出し順位 69。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U11-phrase-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b3445f97b69f5de8566fb18c29dba817fe9661fcc554bd9409819cbf01d16dc7"
+      }
+    },
+    {
+      "id": "L00-U11.now.present",
+      "lemma": "now",
+      "pos": "副詞",
+      "forms": [
+        "now"
+      ],
+      "ipa": "/naʊ/",
+      "syllables": 1,
+      "stress": "一音節。口を少しずつ閉じます。",
+      "meaning": "今、今すぐ。",
+      "register": "操作を始める時点を示します。",
+      "pattern": "open it now",
+      "exampleRef": "L00-U11.phrase1",
+      "selection": "NGSL 1.2 見出し順位 70。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U11-phrase-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "721369d23c2766916982befd948cb2f382567da95f1be20e5e468549724bdb5a"
+      }
+    },
+    {
+      "id": "L00-U11.then.next",
+      "lemma": "then",
+      "pos": "副詞",
+      "forms": [
+        "then"
+      ],
+      "ipa": "/ðɛn/",
+      "syllables": 1,
+      "stress": "一音節。than の弱い音と聞き比べます。",
+      "meaning": "その次に。",
+      "register": "一つ目の操作を受けて次の動作に移ります。",
+      "pattern": "then use it",
+      "exampleRef": "L00-U11.phrase1",
+      "selection": "NGSL 1.2 見出し順位 71。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U11-phrase-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "295c513602d4a4adaeee0c5904376361fd7da3e19055b3f82954a3f7f597374c"
+      }
+    },
+    {
+      "id": "L00-U11.also.addition",
+      "lemma": "also",
+      "pos": "副詞",
+      "forms": [
+        "also"
+      ],
+      "ipa": "/ˈɔːlsoʊ/",
+      "syllables": 2,
+      "stress": "最初の音節に強さを置きます。",
+      "meaning": "さらに、〜も。",
+      "register": "直前の作業にもう一つ足します。",
+      "pattern": "also put",
+      "exampleRef": "L00-U11.phrase3",
+      "selection": "NGSL 1.2 見出し順位 72。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U11-phrase-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d94f34acea4502cb059ac0f4345dbd690661cb53f14a9e365aefdf3fee41b750"
+      }
+    },
+    {
+      "id": "L00-U11.into.interior",
+      "lemma": "into",
+      "pos": "前置詞",
+      "forms": [
+        "into"
+      ],
+      "ipa": "/ˈɪntuː/",
+      "syllables": 2,
+      "stress": "単独では最初の音節を強めます。",
+      "meaning": "〜の中へ。",
+      "register": "外から内へ動かす先を言います。",
+      "pattern": "into the bag",
+      "exampleRef": "L00-U11.phrase3",
+      "selection": "NGSL 1.2 見出し順位 73。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U11-phrase-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a65813692c315da245c8d0fc1a73ce5170f95887da8a84cdbf90e82788246080"
+      }
     }
   ],
   "constructions": [
@@ -69,6 +216,14 @@
       "conditions": "動詞の原形は人や時に合わせた変化を付けない形です。it はここでは動作の対象となる目的語です。",
       "contrast": "Open the file. は物を名指しします。Open it. では、直前の会話や指差しからどれを開くかが分かる必要があります。",
       "exampleRef": "L00-U11.s1"
+    },
+    {
+      "id": "L00-U11.phrase",
+      "form": "動詞 ＋ it ＋ now ／ Then ＋ 動詞 ／ Also ＋ 動詞",
+      "meaning": "急ぐ操作、順番、追加を聞き分けます。",
+      "conditions": "今すぐなら now、次にすることなら then、付け加えるなら also を使います。",
+      "contrast": "faster than は「〜より速い」という比較のまとまりです。操作をつなぐ then とはこの発音例では母音が違います。速い会話で区別しにくければ、比較か手順かで判断します。",
+      "exampleRef": "L00-U11.phrase1"
     }
   ],
   "phonology": [
@@ -203,6 +358,147 @@
         "variant": "米語",
         "sha256": "183bb5740647577a4d35e12fcf0f7318267b0f54427532ed1ec47430c6d52aea"
       }
+    },
+    {
+      "id": "L00-U11.phrase1",
+      "en": "Open it now. Then use it.",
+      "ja": "今すぐそれを開いて。それから使ってください。",
+      "analysis": "話題のアプリを開いて使います。use の最後の /z/ を次の母音につなぎます。",
+      "constructionRefs": [
+        "L00-U11.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Open",
+          "gloss": "開いて"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        },
+        {
+          "surface": "now",
+          "senseRef": "L00-U11.now.present"
+        },
+        {
+          "surface": "Then",
+          "senseRef": "L00-U11.then.next"
+        },
+        {
+          "surface": "use",
+          "senseRef": "L00-U11.use.employ"
+        },
+        {
+          "surface": "it",
+          "gloss": "それを"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-phrase-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9e4ed6a32b11c55645f0b65726ba7dee1aef37eb3eed7df73903818db8c98fce"
+      }
+    },
+    {
+      "id": "L00-U11.phrase2",
+      "en": "This app is faster than the other one.",
+      "ja": "このアプリはもう一方より速いです。",
+      "analysis": "faster than の後に比較の相手が来ます。one はここではアプリのことです。",
+      "constructionRefs": [
+        "L00-U11.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "gloss": "この"
+        },
+        {
+          "surface": "app",
+          "gloss": "アプリ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜です"
+        },
+        {
+          "surface": "faster",
+          "gloss": "より速い"
+        },
+        {
+          "surface": "than",
+          "senseRef": "L00-U11.than.comparison"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "other",
+          "gloss": "もう一方の"
+        },
+        {
+          "surface": "one",
+          "gloss": "同種の物"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-phrase-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e983a08ac52e6a63a6a86d651b14f75099d98626d949c15ae29833fb44832583"
+      }
+    },
+    {
+      "id": "L00-U11.phrase3",
+      "en": "Also put the pen into the bag.",
+      "ja": "ペンもかばんに入れてください。",
+      "analysis": "端末の準備に加え、持ち物の指示が一つ増えます。",
+      "constructionRefs": [
+        "L00-U11.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Also",
+          "senseRef": "L00-U11.also.addition"
+        },
+        {
+          "surface": "put",
+          "gloss": "入れて"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "into",
+          "senseRef": "L00-U11.into.interior"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "bag",
+          "gloss": "かばん"
+        }
+      ],
+      "audio": {
+        "id": "L00-U11-phrase-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d173020411a5d51d84091093650fcfbe509dd62e9df25e17d2b895c6fa3117d7"
+      }
     }
   ],
   "activities": [
@@ -238,7 +534,14 @@
         "open.access",
         "it.object",
         "L00-U11.command",
-        "L00-U11.sound.link"
+        "L00-U11.sound.link",
+        "L00-U11.use.employ",
+        "L00-U11.than.comparison",
+        "L00-U11.now.present",
+        "L00-U11.then.next",
+        "L00-U11.also.addition",
+        "L00-U11.into.interior",
+        "L00-U11.phrase"
       ],
       "sentenceRef": "L00-U11.s1"
     },
@@ -291,6 +594,27 @@
         "it.object",
         "L00-U11.command",
         "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.phrase.retrieval",
+      "stage": "retrieval",
+      "prompt": "今すぐ開く、次に使う、こちらのアプリはもう一方より速い、加えてペンをかばんへ。この四つを英文に戻し、then と than を聞き分ける手掛かりを言います。",
+      "answer": "Open it now. Then use it. This app is faster than the other one. Also put the pen into the bag.",
+      "reason": "比較の faster の後は than、次の操作 use を導くのは then です。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "L00-U11.use.employ",
+        "L00-U11.than.comparison",
+        "L00-U11.now.present",
+        "L00-U11.then.next",
+        "L00-U11.also.addition",
+        "L00-U11.into.interior",
+        "L00-U11.phrase"
       ]
     },
     {
@@ -395,6 +719,27 @@
       ]
     },
     {
+      "id": "L00-U11.phrase.revisit",
+      "stage": "revisit",
+      "prompt": "時間を空け、今使う物と後で開く物を入れ替えます。「今すぐこのアプリを使って。もう一方より速いです。それからファイルを開いて。本もかばんに入れて」。",
+      "answer": "Use this app now. It is faster than the other one. Then open the file. Also put the book into the bag.",
+      "reason": "最初の it は比較されるアプリを指します。追加する物は book、移動先は bag です。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "L00-U11.use.employ",
+        "L00-U11.than.comparison",
+        "L00-U11.now.present",
+        "L00-U11.then.next",
+        "L00-U11.also.addition",
+        "L00-U11.into.interior",
+        "L00-U11.phrase"
+      ]
+    },
+    {
       "id": "L00-U11.transfer",
       "stage": "transfer",
       "prompt": "荷物の受け取り口で、特定の袋を指差して開けるよう伝えます。指が見えない電話ならどう変えますか。",
@@ -411,6 +756,27 @@
         "it.object",
         "L00-U11.command",
         "L00-U11.sound.link"
+      ]
+    },
+    {
+      "id": "L00-U11.phrase.transfer",
+      "stage": "transfer",
+      "prompt": "駅で新しい券売機（machine）を使います。こちらはもう一台より速いと説明し、今すぐ使い、その後で切符（ticket）をかばんへ入れ、ペンも入れるよう伝えます。",
+      "answer": "This machine is faster than the other one. Use it now. Then put the ticket into the bag. Also put the pen into the bag.",
+      "reason": "手順を先に言うと比較が作業の一つに聞こえかねません。比較の後に今、次、追加と整理できます。",
+      "objectiveRefs": [
+        "L00-U11.goal.reading",
+        "L00-U11.goal.writing",
+        "L00-U11.goal.speaking"
+      ],
+      "targets": [
+        "L00-U11.use.employ",
+        "L00-U11.than.comparison",
+        "L00-U11.now.present",
+        "L00-U11.then.next",
+        "L00-U11.also.addition",
+        "L00-U11.into.interior",
+        "L00-U11.phrase"
       ]
     }
   ],

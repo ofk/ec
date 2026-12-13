@@ -1,0 +1,35 @@
+{
+  "id": "phrases-L00-U02",
+  "schemaVersion": 1,
+  "entityId": "L00-U02",
+  "contentHash": "b10e389e5ec3abbd369e91093fe4987ba281a3e261f5b0dfe7359b68170a6e7c",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root / codex-basic",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "第2章 聞くことウ、PDF pp.26–27",
+      "check": "付録の文字名の聞き取り、大小の活字体の識別・書写と身近な物の受け渡しに対応。新しい指示文の習熟をアルファベットの達成と混同しない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "SFI Rank を追加語も含めて原表で照合。pen 2320、pin 見出し外、the 1、be 2、and 3、of 4、to 5、a 6、in 7、have 8。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "pinTrajectory",
+      "locator": "§§2.1–2.3、Fig.2、§4",
+      "check": "原論文 §§2–4 を照合。1人の聞き手 J、18面接、91対37の語群、中点の非有意と20–80%の距離差95 Hz、長さの差30 ms、その相関を確認。測定・結果行の指紋を再現。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "This is the pen. の特定済みの一本と a box of pins の一箱を区別。次の文で the box と受け、Take の目的語を and で二つ結んで届け先を付ける。",
+  "translation": "一本の留め針と一箱のペンへ入れ替える再訪で、単複と品目が一致。in the desk を引き出しなど机の内部とする補足がある。",
+  "scope": "元の大小文字と字名の課題を残し、箱ごとの中身・場所・宛先をひとまとまりで扱う。be の活用一覧から未習の活用を答えさせない。",
+  "audio": "E と I の字名、pen と pin の並び、pins の入る伝言を照合。複数の s だけでは筆記具か留め具かは決められない。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 19件）。権利条件により WAV の実聴と音質判定は含めていない。",
+  "assessment": "大文字・小文字での棚札作りと再確認の応答を残し、新作では the から have までを本章の用法に限って分散させる。写真を机から運ぶ転移課題では品名・置き場所・届け先の三つが変わる。"
+}

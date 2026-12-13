@@ -71,3 +71,46 @@ test("school alignment keeps all missing teaching and word-count requirements vi
     ).toBe(true);
   }
 });
+
+test("initial level teaches every due frequency item with real examples and three productive tasks", () => {
+  const lessons = readdirSync("data/lessons")
+    .filter((f) => f.startsWith("L00-"))
+    .map((f) => lesson.parse(json("data/lessons/" + f)));
+  const result = vocabulary(
+    readFileSync("reference-data/raw/NGSL_1.2_stats.csv"),
+    lexicon.parse(json("reference-data/lexicon.json")),
+    lessons,
+  );
+  expect(result.byLevel[0]).toEqual({
+    level: "L00",
+    due: 82,
+    onTime: 82,
+    delayed: 0,
+    notIntroduced: 0,
+  });
+  expect(result.byUnit.flatMap((r) => r.missing)).toEqual(result.missing);
+  expect(result.byUnit.filter((r) => r.unitRef.startsWith("L00")).flatMap((r) => r.late)).toEqual(
+    [],
+  );
+  for (const l of lessons.slice(1)) {
+    const p = plan.parse(json("data/curriculum/units/" + l.id + ".json"));
+    const words = l.words.filter((w) => w.id.startsWith(l.id + "."));
+    expect(words.length).toBeGreaterThan(0);
+    for (const word of words) {
+      expect(
+        l.sentences
+          .find((s) => s.id === word.exampleRef)
+          ?.tokens.some((t) => t.senseRef === word.id),
+      ).toBe(true);
+      for (const stage of ["retrieval", "revisit", "transfer"]) {
+        const activity = l.activities.find((a) => a.stage === stage && a.targets.includes(word.id));
+        const tokens: string[] = activity?.answer.toLowerCase().match(/[\p{L}’'-]+/gu) ?? [];
+        expect(
+          word.forms.some((form) => tokens.includes(form.toLowerCase())),
+          word.id + " " + stage,
+        ).toBe(true);
+      }
+      for (const section of p.exam.sections) expect(section.instructions).toContain(word.lemma);
+    }
+  }
+});

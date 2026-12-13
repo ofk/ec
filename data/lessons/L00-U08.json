@@ -22,7 +22,7 @@
     "footChildren",
     "footPersistence"
   ],
-  "introduction": "本と袋を貸し出します。伝票で同じ s を書いても、聞こえる語尾は同じとは限りません。数えられる物を一個から二個に変え、直前の音を観察します。",
+  "introduction": "本と袋を貸し出します。伝票で同じ s を書いても、聞こえる語尾は同じとは限りません。数えられる物を一個から二個に変え、直前の音を観察します。 最後に、同じ場面で使える短い表現も練習します。",
   "words": [
     {
       "id": "book.volume",
@@ -97,6 +97,188 @@
         "variant": "米語",
         "sha256": "31d9b558553ff5bac88ff8511f1b637e3637b80a80fffed60b966821ed95330e"
       }
+    },
+    {
+      "id": "L00-U08.like.enjoy",
+      "lemma": "like",
+      "pos": "動詞",
+      "forms": [
+        "like",
+        "likes",
+        "liked",
+        "liking"
+      ],
+      "ipa": "/laɪk/",
+      "syllables": 1,
+      "stress": "一音節。最後を /k/ で止めます。",
+      "meaning": "気に入る、好きだ。",
+      "register": "相手が手に取った物について好みを尋ねます。",
+      "pattern": "I like this book.",
+      "exampleRef": "L00-U08.phrase1",
+      "selection": "NGSL 1.2 見出し順位 45。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a4c629768b47b113ca0fb1ae9f14bb12b05499ab2b804319a66992819f3c06cc"
+      }
+    },
+    {
+      "id": "L00-U08.when.time",
+      "lemma": "when",
+      "pos": "副詞",
+      "forms": [
+        "when"
+      ],
+      "ipa": "/wɛn/",
+      "syllables": 1,
+      "stress": "一音節。質問の出だしを明瞭に。",
+      "meaning": "いつ。",
+      "register": "時刻よりも広く、時期を尋ねられます。",
+      "pattern": "When can we meet?",
+      "exampleRef": "L00-U08.phrase3",
+      "selection": "NGSL 1.2 見出し順位 46。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b90ab82a73d3f8b3896ec7777b80e794cef6976ea4fe2826c802072dd620e232"
+      }
+    },
+    {
+      "id": "L00-U08.think.opinion",
+      "lemma": "think",
+      "pos": "動詞",
+      "forms": [
+        "think",
+        "thinks",
+        "thought",
+        "thinking"
+      ],
+      "ipa": "/θɪŋk/",
+      "syllables": 1,
+      "stress": "一音節。出だしは舌先に息を通します。",
+      "meaning": "〜だと思う。",
+      "register": "自分の考えとして言うときに使います。",
+      "pattern": "I think we can",
+      "exampleRef": "L00-U08.phrase2",
+      "selection": "NGSL 1.2 見出し順位 47。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3f894295c83472465f30264849c25acc703de38b7363e1d6cb872004e1728802"
+      }
+    },
+    {
+      "id": "L00-U08.make.create",
+      "lemma": "make",
+      "pos": "動詞",
+      "forms": [
+        "make",
+        "makes",
+        "made",
+        "making"
+      ],
+      "ipa": "/meɪk/",
+      "syllables": 1,
+      "stress": "一音節。母音が滑ります。",
+      "meaning": "作る。",
+      "register": "これから用意する物を続けます。",
+      "pattern": "make two bags",
+      "exampleRef": "L00-U08.phrase2",
+      "selection": "NGSL 1.2 見出し順位 48。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "42db6dde36264e389d4a071985849f88061df0b63c9f0e6786299f7287a9a486"
+      }
+    },
+    {
+      "id": "L00-U08.time.clock",
+      "lemma": "time",
+      "pos": "名詞",
+      "forms": [
+        "time",
+        "times"
+      ],
+      "ipa": "/taɪm/",
+      "syllables": 1,
+      "stress": "一音節。最後に唇を閉じます。",
+      "meaning": "時刻。",
+      "register": "何時かを尋ねる言い方です。",
+      "pattern": "What time",
+      "exampleRef": "L00-U08.phrase4",
+      "selection": "NGSL 1.2 見出し順位 49。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6e01e850b58b83ff7e16dc2e3bbc7994fe7bd2790fe12f8ce611ff84b02e0711"
+      }
+    },
+    {
+      "id": "L00-U08.see.perceive",
+      "lemma": "see",
+      "pos": "動詞",
+      "forms": [
+        "see",
+        "sees",
+        "saw",
+        "seen",
+        "seeing"
+      ],
+      "ipa": "/siː/",
+      "syllables": 1,
+      "stress": "一音節。長い母音です。",
+      "meaning": "見える、目にする。",
+      "register": "視野に入る物を知らせるときに使います。",
+      "pattern": "I see two books.",
+      "exampleRef": "L00-U08.phrase1",
+      "selection": "NGSL 1.2 見出し順位 50。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a4bb871872ec968185a37c0fa10491f9c7e9ee340257b21b0e497e56a3694c12"
+      }
+    },
+    {
+      "id": "L00-U08.what.thing",
+      "lemma": "what",
+      "pos": "代名詞・限定詞",
+      "forms": [
+        "what"
+      ],
+      "ipa": "/wʌt/",
+      "syllables": 1,
+      "stress": "一音節。唇を丸めてから開きます。",
+      "meaning": "何、何の。",
+      "register": "時刻を尋ねるときは time の前に置きます。",
+      "pattern": "What time can we meet?",
+      "exampleRef": "L00-U08.phrase4",
+      "selection": "NGSL 1.2 見出し順位 51。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U08-phrase-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c4d88c58ecd7c815e4807aed6d7f910e516180006bc75699be6415258461d50a"
+      }
     }
   ],
   "constructions": [
@@ -107,6 +289,14 @@
       "conditions": "book のように基本の形に s を足す名詞が多く、bus（バス）は buses と書きます。",
       "contrast": "a book と two books。一つを示す a は two に替えます。例外に child → children（子ども）があります。",
       "exampleRef": "L00-U08.s1"
+    },
+    {
+      "id": "L00-U08.phrase",
+      "form": "I see ＋ 見える物. ／ I like ＋ 好みの物. ／ I think we can ＋ 動作.",
+      "meaning": "店頭の品を見て、好みと提案を伝えます。",
+      "conditions": "見えている数と欲しい数が違うこともあります。I think we can は「私たちなら〜できそうだ」のまとまりで覚えます。",
+      "contrast": "When can we meet? は「いつ会えますか」。What time can we meet? では「何時に」と時刻に絞ります。",
+      "exampleRef": "L00-U08.phrase1"
     }
   ],
   "phonology": [
@@ -276,6 +466,178 @@
         "variant": "米語",
         "sha256": "829b80b3687a95c0a0eed4fa46eed889e1b46ecf8544eb1c7ef90e83e9494eaf"
       }
+    },
+    {
+      "id": "L00-U08.phrase1",
+      "en": "I see two books. I like this book.",
+      "ja": "本が二冊見えます。この本が好きです。",
+      "analysis": "二冊が目に入っても、気に入った方だけを指せます。",
+      "constructionRefs": [
+        "L00-U08.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "see",
+          "senseRef": "L00-U08.see.perceive"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "books",
+          "gloss": "本の複数"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "like",
+          "senseRef": "L00-U08.like.enjoy"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-phrase-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bf52e410cb97c20989baa49257cb872a4abda9e86167bf98813791e091cac0f9"
+      }
+    },
+    {
+      "id": "L00-U08.phrase2",
+      "en": "I think we can make two bags.",
+      "ja": "私たちなら袋を二つ作れると思います。",
+      "analysis": "本を入れる袋の数も語尾に表れます。",
+      "constructionRefs": [
+        "L00-U08.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "think",
+          "senseRef": "L00-U08.think.opinion"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "make",
+          "senseRef": "L00-U08.make.create"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "bags",
+          "gloss": "袋の複数"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-phrase-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a9719e0e660bfc4713696917bb3f282546cf76195e3e8b7029681f4e1b33233d"
+      }
+    },
+    {
+      "id": "L00-U08.phrase3",
+      "en": "When can we meet?",
+      "ja": "いつ会えますか。",
+      "analysis": "受け渡しの約束をします。曜日でも答えられます。",
+      "constructionRefs": [
+        "L00-U08.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "When",
+          "senseRef": "L00-U08.when.time"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-phrase-audio-10",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c56cf61e2fac24fa9182408dcb39a03978da20f1b5154fda3d6e9c02cd6e2c70"
+      }
+    },
+    {
+      "id": "L00-U08.phrase4",
+      "en": "What time can we meet?",
+      "ja": "何時に会えますか。",
+      "analysis": "同じ日の中で時刻を絞ります。",
+      "constructionRefs": [
+        "L00-U08.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "What",
+          "senseRef": "L00-U08.what.thing"
+        },
+        {
+          "surface": "time",
+          "senseRef": "L00-U08.time.clock"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        }
+      ],
+      "audio": {
+        "id": "L00-U08-phrase-audio-11",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f6b8e18c0149678001f402d6c900fcbd40e29a0dc6f7db881c0f1143e2e45c3d"
+      }
     }
   ],
   "activities": [
@@ -313,7 +675,15 @@
         "bag.container",
         "two.count",
         "L00-U08.plural",
-        "L00-U08.sound.endings"
+        "L00-U08.sound.endings",
+        "L00-U08.like.enjoy",
+        "L00-U08.when.time",
+        "L00-U08.think.opinion",
+        "L00-U08.make.create",
+        "L00-U08.time.clock",
+        "L00-U08.see.perceive",
+        "L00-U08.what.thing",
+        "L00-U08.phrase"
       ]
     },
     {
@@ -368,6 +738,28 @@
         "two.count",
         "L00-U08.plural",
         "L00-U08.sound.endings"
+      ]
+    },
+    {
+      "id": "L00-U08.phrase.retrieval",
+      "stage": "retrieval",
+      "prompt": "目の前の本は二冊、好きなのはこの一冊。袋を二つ作れそうだと伝え、いつ会えるか尋ねてから時刻を聞き直します。",
+      "answer": "I see two books. I like this book. I think we can make two bags. When can we meet? What time can we meet?",
+      "reason": "見えた物と提案する品の両方に数を添えます。when を what time に替えると質問が具体的になります。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "L00-U08.like.enjoy",
+        "L00-U08.when.time",
+        "L00-U08.think.opinion",
+        "L00-U08.make.create",
+        "L00-U08.time.clock",
+        "L00-U08.see.perceive",
+        "L00-U08.what.thing",
+        "L00-U08.phrase"
       ]
     },
     {
@@ -478,6 +870,28 @@
       ]
     },
     {
+      "id": "L00-U08.phrase.revisit",
+      "stage": "revisit",
+      "prompt": "二つの袋を見つけ、その両方が気に入りました。同じ物を二つ作れそうです。四つの動詞を思い出し、会う時期と時刻を順に質問します。",
+      "answer": "I see two bags. I like the bags. I think we can make two bags. When can we meet? What time can we meet?",
+      "reason": "二つを既に示したので the bags と受けられます。bags の語末は /z/ です。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "L00-U08.like.enjoy",
+        "L00-U08.when.time",
+        "L00-U08.think.opinion",
+        "L00-U08.make.create",
+        "L00-U08.time.clock",
+        "L00-U08.see.perceive",
+        "L00-U08.what.thing",
+        "L00-U08.phrase"
+      ]
+    },
+    {
       "id": "L00-U08.transfer",
       "stage": "transfer",
       "prompt": "備品を確認し、音声で聞いた個数を入れ替えて別の支店用に記入します。さらに二台のバスも手配するつもりで読み上げてください。",
@@ -497,6 +911,28 @@
         "L00-U08.sound.endings"
       ],
       "sentenceRef": "L00-U08.s4"
+    },
+    {
+      "id": "L00-U08.phrase.transfer",
+      "stage": "transfer",
+      "prompt": "展示会で二脚の椅子（chair）を見て、この一脚が気に入りました。二脚作れそうだと仲間に伝え、作業で会う日と時刻を詰めます。",
+      "answer": "I see two chairs. I like this chair. I think we can make two chairs. When can we meet? What time can we meet?",
+      "reason": "椅子も数に応じて chair と chairs を使い分けます。気に入った一脚と作る数は別です。",
+      "objectiveRefs": [
+        "L00-U08.goal.reading",
+        "L00-U08.goal.writing",
+        "L00-U08.goal.speaking"
+      ],
+      "targets": [
+        "L00-U08.like.enjoy",
+        "L00-U08.when.time",
+        "L00-U08.think.opinion",
+        "L00-U08.make.create",
+        "L00-U08.time.clock",
+        "L00-U08.see.perceive",
+        "L00-U08.what.thing",
+        "L00-U08.phrase"
+      ]
     }
   ],
   "columns": [

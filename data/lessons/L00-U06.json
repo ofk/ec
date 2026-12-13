@@ -7,7 +7,7 @@
     "ngsl",
     "wordClass"
   ],
-  "introduction": "掲示の Work は「仕事」という項目名にも、「働いて」という指示にもなります。辞書で候補を集めたら、次はその語が入る場所を確認します。",
+  "introduction": "掲示の Work は「仕事」という項目名にも、「働いて」という指示にもなります。辞書で候補を集めたら、次はその語が入る場所を確認します。 最後に、同じ場面で使える短い表現も練習します。",
   "words": [
     {
       "id": "work.labor",
@@ -80,6 +80,178 @@
         "variant": "米語",
         "sha256": "9e732d30adf99395defea4a5895fa6606db0e39fb728379a3be31e82975e3275"
       }
+    },
+    {
+      "id": "L00-U06.go.move",
+      "lemma": "go",
+      "pos": "動詞",
+      "forms": [
+        "go",
+        "goes",
+        "went",
+        "gone",
+        "going"
+      ],
+      "ipa": "/ɡoʊ/",
+      "syllables": 1,
+      "stress": "母音を滑らせて一音節。",
+      "meaning": "行く。",
+      "register": "話し合う場所を変えるときの移動。",
+      "pattern": "go outside",
+      "exampleRef": "L00-U06.phrase3",
+      "selection": "NGSL 1.2 見出し順位 31。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2ba3f0261b951110a15fb6581134f645a1e082b0351cea477c3613aa79bb1df1"
+      }
+    },
+    {
+      "id": "L00-U06.so.result",
+      "lemma": "so",
+      "pos": "接続詞",
+      "forms": [
+        "so"
+      ],
+      "ipa": "/soʊ/",
+      "syllables": 1,
+      "stress": "短くても母音は一続き。",
+      "meaning": "それで、だから。",
+      "register": "事情を先に伝え、次の行動を提案する。",
+      "pattern": "so let's go",
+      "exampleRef": "L00-U06.phrase3",
+      "selection": "NGSL 1.2 見出し順位 32。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9000e4b6756b1b9bb0cdb29293e8c2367618c0f9c9aca0bb27f1f7e43969dd09"
+      }
+    },
+    {
+      "id": "L00-U06.all.entire",
+      "lemma": "all",
+      "pos": "限定詞",
+      "forms": [
+        "all"
+      ],
+      "ipa": "/ɔl/",
+      "syllables": 1,
+      "stress": "最後の l まで一音節。",
+      "meaning": "すべての。",
+      "register": "ここでは部屋を一つ残らず含める。",
+      "pattern": "all the rooms",
+      "exampleRef": "L00-U06.phrase3",
+      "selection": "NGSL 1.2 見出し順位 33。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a8d2fc891ce55e50dc3b4faf88f3b11c3a4f3d515aacb2d768199a2df1240231"
+      }
+    },
+    {
+      "id": "L00-U06.if.condition",
+      "lemma": "if",
+      "pos": "接続詞",
+      "forms": [
+        "if"
+      ],
+      "ipa": "/ɪf/",
+      "syllables": 1,
+      "stress": "短い母音から f へ息を通す。",
+      "meaning": "もし〜なら。",
+      "register": "相手に時間がある場合だけ頼む。",
+      "pattern": "if you have time",
+      "exampleRef": "L00-U06.phrase2",
+      "selection": "NGSL 1.2 見出し順位 34。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e8b45ce50ea11cf147e56b89d1bd652292b1ac965df917962f1fd03a6ea3bbf0"
+      }
+    },
+    {
+      "id": "L00-U06.one.single",
+      "lemma": "one",
+      "pos": "数詞",
+      "forms": [
+        "one"
+      ],
+      "ipa": "/wʌn/",
+      "syllables": 1,
+      "stress": "最初に唇を丸めて /w/ を出す。",
+      "meaning": "一、ひとつの。",
+      "register": "使いたい時間を短く具体的に示す。",
+      "pattern": "one minute",
+      "exampleRef": "L00-U06.phrase2",
+      "selection": "NGSL 1.2 見出し順位 35。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "eb78ac088da86fa460b4a1a4c213b008621c5314c49440ca1423cc5f115c79d0"
+      }
+    },
+    {
+      "id": "L00-U06.would.polite",
+      "lemma": "would",
+      "pos": "助動詞",
+      "forms": [
+        "would"
+      ],
+      "ipa": "/wʊd/",
+      "syllables": 1,
+      "stress": "一音節で、綴りの l は読まない。",
+      "meaning": "〜しませんか。",
+      "register": "Would you like to ...? と相手の意向を丁寧に尋ねる。",
+      "pattern": "Would you like to talk?",
+      "exampleRef": "L00-U06.phrase1",
+      "selection": "NGSL 1.2 見出し順位 36。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c622852a3657e026417120d333de6b7ebabd5952cdbbc83aea3e14bc78c4bc0d"
+      }
+    },
+    {
+      "id": "L00-U06.about.topic",
+      "lemma": "about",
+      "pos": "前置詞",
+      "forms": [
+        "about"
+      ],
+      "ipa": "/əˈbaʊt/",
+      "syllables": 2,
+      "stress": "後ろの bout に強勢。",
+      "meaning": "〜について。",
+      "register": "話し合いたい話題をすぐ後ろに置く。",
+      "pattern": "about the plan",
+      "exampleRef": "L00-U06.phrase1",
+      "selection": "NGSL 1.2 見出し順位 37。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U06-phrase-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c7aba56be201659e373cab925886526001d776fde6ff61a8bb9c06c5942a4295"
+      }
     }
   ],
   "constructions": [
@@ -90,6 +262,14 @@
       "conditions": "ここでの we は主語。後ろに現在の動作・習慣を述べる動詞を置きます。",
       "contrast": "a plan は一つの案を指す名詞のまとまりで、誰かが計画するとはまだ述べていません。",
       "exampleRef": "L00-U06.s1"
+    },
+    {
+      "id": "L00-U06.phrase",
+      "form": "Would you like to talk about ...? と打ち合わせの調整",
+      "meaning": "何について話すかを示して誘い、時間や場所を相談します。",
+      "conditions": "相手の都合を残して誘うときは最初の問いをひとまとまりで使います。時間に条件を付けるなら If、事情を受けて移動を提案するなら so が目印です。",
+      "contrast": "We plan. は「私たちが計画を立てます」。話題にするときの about the plan は「その計画について」です。",
+      "exampleRef": "L00-U06.phrase1"
     }
   ],
   "phonology": [
@@ -216,6 +396,159 @@
         "variant": "米語",
         "sha256": "b5d8f49b821407c8840c2d95ba079f0dadabc3f7e8058299c001610922dbcc4b"
       }
+    },
+    {
+      "id": "L00-U06.phrase1",
+      "en": "Would you like to talk about the plan?",
+      "ja": "その計画について話しませんか。",
+      "analysis": "最初の四語で誘い、about の後ろで話題を絞ります。plan はここでは名詞です。",
+      "constructionRefs": [
+        "L00-U06.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Would",
+          "senseRef": "L00-U06.would.polite"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "like",
+          "gloss": "〜したい"
+        },
+        {
+          "surface": "to",
+          "gloss": "次に動作を続ける印"
+        },
+        {
+          "surface": "talk",
+          "gloss": "話す"
+        },
+        {
+          "surface": "about",
+          "senseRef": "L00-U06.about.topic"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-phrase-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ab81de45840a335d9b82ba89dbe8ac0c9d0eb068c01c24c3542e90d8d539e458"
+      }
+    },
+    {
+      "id": "L00-U06.phrase2",
+      "en": "If you have one minute, call me.",
+      "ja": "もし一分あれば、私に電話してください。",
+      "analysis": "条件が先、お願いが後です。one が数えるのは minute です。",
+      "constructionRefs": [
+        "L00-U06.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "If",
+          "senseRef": "L00-U06.if.condition"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "have",
+          "gloss": "時間がある"
+        },
+        {
+          "surface": "one",
+          "senseRef": "L00-U06.one.single"
+        },
+        {
+          "surface": "minute",
+          "gloss": "分"
+        },
+        {
+          "surface": "call",
+          "gloss": "電話する"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-phrase-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1b6cf24c5dd7161ae2cf265b712ee95a17164449cc4c26ade003a592bdf24cf0"
+      }
+    },
+    {
+      "id": "L00-U06.phrase3",
+      "en": "All the rooms are full, so let's go outside.",
+      "ja": "全部屋が埋まっているので、外へ行きましょう。",
+      "analysis": "all は部屋全部を含めます。so の後ろは、そこでどうするかという提案です。",
+      "constructionRefs": [
+        "L00-U06.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "All",
+          "senseRef": "L00-U06.all.entire"
+        },
+        {
+          "surface": "the",
+          "gloss": "その"
+        },
+        {
+          "surface": "rooms",
+          "gloss": "部屋の複数形"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "full",
+          "gloss": "いっぱいの"
+        },
+        {
+          "surface": "so",
+          "senseRef": "L00-U06.so.result"
+        },
+        {
+          "surface": "let's",
+          "gloss": "一緒に〜しよう"
+        },
+        {
+          "surface": "go",
+          "senseRef": "L00-U06.go.move"
+        },
+        {
+          "surface": "outside",
+          "gloss": "外へ"
+        }
+      ],
+      "audio": {
+        "id": "L00-U06-phrase-audio-10",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2c9312c6446f0fdb8d79b5a2d295327b8f417a7925c5af18264e768ca7076eea"
+      }
     }
   ],
   "activities": [
@@ -253,7 +586,15 @@
         "plan.design",
         "we.team",
         "L00-U06.category",
-        "L00-U06.sound.wordStress"
+        "L00-U06.sound.wordStress",
+        "L00-U06.go.move",
+        "L00-U06.so.result",
+        "L00-U06.all.entire",
+        "L00-U06.if.condition",
+        "L00-U06.one.single",
+        "L00-U06.would.polite",
+        "L00-U06.about.topic",
+        "L00-U06.phrase"
       ]
     },
     {
@@ -308,6 +649,28 @@
         "we.team",
         "L00-U06.category",
         "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.phrase.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠し、移動、だから、全部の、もし、一つの、丁寧な誘いの最初の一語、話題の印を英語で言います。続いて「計画について話しませんか」と声を掛けます。",
+      "answer": "go、so、all、if、one、would、about。Would you like to talk about the plan?",
+      "reason": "誘いの始まりが would、話題の直前が about です。二つの場所を入れ替えていないか確かめます。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "L00-U06.go.move",
+        "L00-U06.so.result",
+        "L00-U06.all.entire",
+        "L00-U06.if.condition",
+        "L00-U06.one.single",
+        "L00-U06.would.polite",
+        "L00-U06.about.topic",
+        "L00-U06.phrase"
       ]
     },
     {
@@ -418,6 +781,28 @@
       ]
     },
     {
+      "id": "L00-U06.phrase.revisit",
+      "stage": "revisit",
+      "prompt": "少し後で「仕事について話しませんか」「もし一分あれば電話して」「部屋は全部埋まっているから外へ行こう」を再現します。",
+      "answer": "Would you like to talk about work? If you have one minute, call me. All the rooms are full, so let's go outside.",
+      "reason": "ここで work は仕事という話題です。if の後に時間の条件、so の後に移動の提案があるか聞き直します。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "L00-U06.go.move",
+        "L00-U06.so.result",
+        "L00-U06.all.entire",
+        "L00-U06.if.condition",
+        "L00-U06.one.single",
+        "L00-U06.would.polite",
+        "L00-U06.about.topic",
+        "L00-U06.phrase"
+      ]
+    },
+    {
       "id": "L00-U06.transfer",
       "stage": "transfer",
       "prompt": "別部署への申し送りです。見出しを「仕事」、本文を「私たちは計画し、働きます」として、行動を強めて読みます。",
@@ -435,6 +820,28 @@
         "we.team",
         "L00-U06.category",
         "L00-U06.sound.wordStress"
+      ]
+    },
+    {
+      "id": "L00-U06.phrase.transfer",
+      "stage": "transfer",
+      "prompt": "会議の相手に、もし一分あれば計画の話をしないかと誘います。部屋はすべて使用中なので、外ではなく受付まで移動しようと提案します。受付は the front desk です。",
+      "answer": "If you have one minute, would you like to talk about the plan? All the rooms are full, so let's go to the front desk.",
+      "reason": "一分という条件を誘いの前に置きます。行き先が以前のままなら、go の後ろだけを to the front desk に替えます。",
+      "objectiveRefs": [
+        "L00-U06.goal.reading",
+        "L00-U06.goal.writing",
+        "L00-U06.goal.speaking"
+      ],
+      "targets": [
+        "L00-U06.go.move",
+        "L00-U06.so.result",
+        "L00-U06.all.entire",
+        "L00-U06.if.condition",
+        "L00-U06.one.single",
+        "L00-U06.would.polite",
+        "L00-U06.about.topic",
+        "L00-U06.phrase"
       ]
     }
   ],

@@ -8,7 +8,7 @@
     "sendEntry",
     "getEntry"
   ],
-  "introduction": "ファイルの受け渡しを担当します。画面のこちらと向こうを紙に描き、どちらが何をするかを決めましょう。矢印を一本引いて、両端から同じ出来事を説明します。",
+  "introduction": "ファイルの受け渡しを担当します。画面のこちらと向こうを紙に描き、どちらが何をするかを決めましょう。矢印を一本引いて、両端から同じ出来事を説明します。 最後に、同じ場面で使える短い表現も練習します。",
   "words": [
     {
       "id": "send.transmit",
@@ -88,6 +88,179 @@
         "variant": "米語",
         "sha256": "9352040c0bbc0980b41edc6bc36a623aa96f403f5059419bc326731ea27a8d1d"
       }
+    },
+    {
+      "id": "L00-U10.no.none",
+      "lemma": "no",
+      "pos": "限定詞",
+      "forms": [
+        "no"
+      ],
+      "ipa": "/noʊ/",
+      "syllables": 1,
+      "stress": "母音を滑らせて一音節。",
+      "meaning": "一つも〜ない。",
+      "register": "物の名前の前に置いて、数がゼロだと伝える。",
+      "pattern": "no files",
+      "exampleRef": "L00-U10.phrase2",
+      "selection": "NGSL 1.2 見出し順位 60。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2a4445bc3a60ef56e4307d3b86afab31251d9ef6e72df8ac906d058ac06b6243"
+      }
+    },
+    {
+      "id": "L00-U10.well.skill",
+      "lemma": "well",
+      "pos": "副詞",
+      "forms": [
+        "well",
+        "better",
+        "best"
+      ],
+      "ipa": "/wɛl/",
+      "syllables": 1,
+      "stress": "最初に唇を丸め、最後は l。",
+      "meaning": "上手に、うまく。",
+      "register": "ここでは説明の仕方を評価する。",
+      "pattern": "explain things well",
+      "exampleRef": "L00-U10.phrase3",
+      "selection": "NGSL 1.2 見出し順位 61。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a4293a3f5b8fb1dbf8db278ca348ffaa3025aa12126736173bb465f9c3980597"
+      }
+    },
+    {
+      "id": "L00-U10.because.cause",
+      "lemma": "because",
+      "pos": "接続詞",
+      "forms": [
+        "because"
+      ],
+      "ipa": "/bɪˈkəz/",
+      "syllables": 2,
+      "stress": "後ろの音節に強勢。",
+      "meaning": "〜なので。",
+      "register": "その相手にお願いする理由を後から添える。",
+      "pattern": "because you explain things well",
+      "exampleRef": "L00-U10.phrase3",
+      "selection": "NGSL 1.2 見出し順位 62。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "fa02ee4bbd8a0657dea4b537ee67b1d308da22a2eed7c8dca0eb87735d04858e"
+      }
+    },
+    {
+      "id": "L00-U10.very.degree",
+      "lemma": "very",
+      "pos": "副詞",
+      "forms": [
+        "very"
+      ],
+      "ipa": "/ˈvɛri/",
+      "syllables": 2,
+      "stress": "最初を強く。v は下唇と上の歯で。",
+      "meaning": "とても。",
+      "register": "ここでは「上手に」の程度を強める。",
+      "pattern": "very well",
+      "exampleRef": "L00-U10.phrase3",
+      "selection": "NGSL 1.2 見出し順位 63。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f244d396705d4a125970968ee6a462b652dc063c3788ef22426805862fb11e78"
+      }
+    },
+    {
+      "id": "L00-U10.just.only",
+      "lemma": "just",
+      "pos": "副詞",
+      "forms": [
+        "just"
+      ],
+      "ipa": "/dʒʌst/",
+      "syllables": 1,
+      "stress": "語頭の閉鎖と摩擦を一続きに。",
+      "meaning": "ほんの、〜だけ。",
+      "register": "ここでは頼みたい時間が短いことを伝える。",
+      "pattern": "just a minute",
+      "exampleRef": "L00-U10.phrase1",
+      "selection": "NGSL 1.2 見出し順位 64。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c142b3d3e88ca8e873dcf14cd01a56b2999ea5ce6cb1a2b4f087552e5b9a12d2"
+      }
+    },
+    {
+      "id": "L00-U10.come.approach",
+      "lemma": "come",
+      "pos": "動詞",
+      "forms": [
+        "come",
+        "comes",
+        "came",
+        "coming"
+      ],
+      "ipa": "/kʌm/",
+      "syllables": 1,
+      "stress": "末尾の m で唇を閉じる。",
+      "meaning": "来る。",
+      "register": "こちらの画面を見てもらうため、相手を呼ぶ。",
+      "pattern": "come here",
+      "exampleRef": "L00-U10.phrase1",
+      "selection": "NGSL 1.2 見出し順位 65。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ded787493e4f8dab2232eec5ef68751e153e93e09e8db6013945b214622944ab"
+      }
+    },
+    {
+      "id": "L00-U10.could.request",
+      "lemma": "could",
+      "pos": "助動詞",
+      "forms": [
+        "could"
+      ],
+      "ipa": "/kʊd/",
+      "syllables": 1,
+      "stress": "単独の発音。綴りの l は読まない。",
+      "meaning": "〜していただけますか。",
+      "register": "Could you ...? で同僚に丁寧にお願いする。",
+      "pattern": "Could you come here?",
+      "exampleRef": "L00-U10.phrase1",
+      "selection": "NGSL 1.2 見出し順位 66。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U10-phrase-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "298f32106b78ac493e792f7b11101a8a7996f230c5673f1a3e0a37eec5c6acf2"
+      }
     }
   ],
   "constructions": [
@@ -98,6 +271,14 @@
       "conditions": "人を表す部分を主語、物を表す部分をここでは目的語と呼びます。二者間で受け渡しが成立する手順です。",
       "contrast": "主語が同じ We でも、send ならこちらから外へ、get ならこちらへ向かう矢印です。",
       "exampleRef": "L00-U10.s1"
+    },
+    {
+      "id": "L00-U10.phrase",
+      "form": "Could you come here for ...? と受信状況の相談",
+      "meaning": "少し来てもらえるか頼み、画面の様子と相手を頼った理由を伝えます。",
+      "conditions": "自分が受け取り側で、同じ職場の相手に手元の画面を見てもらえる場面です。時間は for の後、理由は because の後をまとめて聞きます。",
+      "contrast": "We send the files. は「私たちがファイルを送ります」。No files here. は「ここにはファイルがありません」。送っていないとまでは言えません。",
+      "exampleRef": "L00-U10.phrase1"
     }
   ],
   "phonology": [
@@ -256,6 +437,159 @@
         "variant": "米語",
         "sha256": "94291c594f36eebd4fa2718585ec85619f6da3b979c629dd873e22a2951da6d9"
       }
+    },
+    {
+      "id": "L00-U10.phrase1",
+      "en": "Could you come here for just a minute?",
+      "ja": "ほんの少し、こちらに来ていただけますか。",
+      "analysis": "Could you come here? がお願いの中心。for just a minute を付けて短い時間でよいと知らせます。",
+      "constructionRefs": [
+        "L00-U10.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Could",
+          "senseRef": "L00-U10.could.request"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた"
+        },
+        {
+          "surface": "come",
+          "senseRef": "L00-U10.come.approach"
+        },
+        {
+          "surface": "here",
+          "gloss": "ここへ"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "just",
+          "senseRef": "L00-U10.just.only"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "minute",
+          "gloss": "分"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-phrase-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "7c9aaedb1b11dee56f595854cdb5af912484e09e926c3585b40fb65b3537d3ea"
+      }
+    },
+    {
+      "id": "L00-U10.phrase2",
+      "en": "There are no files in my inbox.",
+      "ja": "私の受信箱にはファイルが一つもありません。",
+      "analysis": "no は files の数をゼロとします。自分の受信箱を確認した結果です。",
+      "constructionRefs": [
+        "L00-U10.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "There",
+          "gloss": "物の有無を示す出だし"
+        },
+        {
+          "surface": "are",
+          "gloss": "ある"
+        },
+        {
+          "surface": "no",
+          "senseRef": "L00-U10.no.none"
+        },
+        {
+          "surface": "files",
+          "gloss": "ファイルの複数形"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "inbox",
+          "gloss": "受信箱"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-phrase-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "90f354658361dc69688994aa295b746d8822afbfb8d10b716f5f0ef8b8a00e43"
+      }
+    },
+    {
+      "id": "L00-U10.phrase3",
+      "en": "I'm asking you because you explain things very well.",
+      "ja": "説明がとても上手なので、あなたにお願いしています。",
+      "analysis": "because の後ろは、この人を選んだ理由です。very well で説明の仕方をほめています。",
+      "constructionRefs": [
+        "L00-U10.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "I'm",
+          "gloss": "私は"
+        },
+        {
+          "surface": "asking",
+          "gloss": "頼んでいる"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたに"
+        },
+        {
+          "surface": "because",
+          "senseRef": "L00-U10.because.cause"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたは"
+        },
+        {
+          "surface": "explain",
+          "gloss": "説明する"
+        },
+        {
+          "surface": "things",
+          "gloss": "物事"
+        },
+        {
+          "surface": "very",
+          "senseRef": "L00-U10.very.degree"
+        },
+        {
+          "surface": "well",
+          "senseRef": "L00-U10.well.skill"
+        }
+      ],
+      "audio": {
+        "id": "L00-U10-phrase-audio-10",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "38033a42dc56cb2104ee7228cbfaf6001a7a1d16c01af1b048ec2f816e289c82"
+      }
     }
   ],
   "activities": [
@@ -293,7 +627,15 @@
         "get.receive",
         "you.addressee",
         "L00-U10.direction",
-        "L00-U10.sound.onset"
+        "L00-U10.sound.onset",
+        "L00-U10.no.none",
+        "L00-U10.well.skill",
+        "L00-U10.because.cause",
+        "L00-U10.very.degree",
+        "L00-U10.just.only",
+        "L00-U10.come.approach",
+        "L00-U10.could.request",
+        "L00-U10.phrase"
       ]
     },
     {
@@ -348,6 +690,28 @@
         "you.addressee",
         "L00-U10.direction",
         "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.phrase.retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠し「来ていただけますか」「ほんの少し」「ファイルは一つもない」「〜なので」「とても上手に」を思い出し、最初の二つでこちらへ呼びます。",
+      "answer": "Could you come?、just a minute、no files、because、very well。Could you come here for just a minute?",
+      "reason": "come の後に行き先の here、for の後に時間を置きます。no は物の名前、very は well の前です。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "L00-U10.no.none",
+        "L00-U10.well.skill",
+        "L00-U10.because.cause",
+        "L00-U10.very.degree",
+        "L00-U10.just.only",
+        "L00-U10.come.approach",
+        "L00-U10.could.request",
+        "L00-U10.phrase"
       ]
     },
     {
@@ -458,6 +822,28 @@
       ]
     },
     {
+      "id": "L00-U10.phrase.revisit",
+      "stage": "revisit",
+      "prompt": "少し後、受信箱にファイルが一つもないと伝え、ほんの少し来てもらえるか頼みます。相手を選んだのは説明がとても上手だからです。",
+      "answer": "There are no files in my inbox. Could you come here for just a minute? I'm asking you because you explain things very well.",
+      "reason": "観察した事実、お願い、理由の順です。送信者が何も送らなかったと決めつけていないか確かめます。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "L00-U10.no.none",
+        "L00-U10.well.skill",
+        "L00-U10.because.cause",
+        "L00-U10.very.degree",
+        "L00-U10.just.only",
+        "L00-U10.come.approach",
+        "L00-U10.could.request",
+        "L00-U10.phrase"
+      ]
+    },
+    {
       "id": "L00-U10.transfer",
       "stage": "transfer",
       "prompt": "遠くの担当者へ本を送る手順です。受け手を先に述べ、次に自分たちの作業を伝えます。",
@@ -475,6 +861,28 @@
         "you.addressee",
         "L00-U10.direction",
         "L00-U10.sound.onset"
+      ]
+    },
+    {
+      "id": "L00-U10.phrase.transfer",
+      "stage": "transfer",
+      "prompt": "今度は共同のフォルダーにファイルが一つもありません。チームで、教え方がとても上手な同僚をほんの二分呼びます。私たちのフォルダーは our folder、教えるは teach、二分は two minutes です。",
+      "answer": "There are no files in our folder. Could you come here for just two minutes? We're asking you because you teach very well.",
+      "reason": "最初の my inbox を our folder に、時間を二分に替えます。We're asking は「私たちがお願いしています」。誰が頼むかと、誰が来るかを分けて確かめます。",
+      "objectiveRefs": [
+        "L00-U10.goal.reading",
+        "L00-U10.goal.writing",
+        "L00-U10.goal.speaking"
+      ],
+      "targets": [
+        "L00-U10.no.none",
+        "L00-U10.well.skill",
+        "L00-U10.because.cause",
+        "L00-U10.very.degree",
+        "L00-U10.just.only",
+        "L00-U10.come.approach",
+        "L00-U10.could.request",
+        "L00-U10.phrase"
       ]
     }
   ],

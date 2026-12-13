@@ -7,7 +7,7 @@
     "ngsl",
     "pinTrajectory"
   ],
-  "introduction": "窓口でペンを頼むと、留め針が出てきました。つづりを伝え直すときに使う「文字の名前」と、単語を発音するときの「音」を分けて覚えましょう。",
+  "introduction": "窓口でペンを頼むと、留め針が出てきました。つづりを伝え直すときに使う「文字の名前」と、単語を発音するときの「音」を分けて覚えましょう。 最後に、同じ場面で使える短い表現も練習します。",
   "words": [
     {
       "id": "pen.ink",
@@ -56,6 +56,209 @@
         "variant": "米語",
         "sha256": "35791b04e54cb0a576e794c686ad6ba4c479ab38327462d26ca9b7dc03cc5499"
       }
+    },
+    {
+      "id": "L00-U02.the.definite",
+      "lemma": "the",
+      "pos": "冠詞",
+      "forms": [
+        "the"
+      ],
+      "ipa": "/ðə/",
+      "syllables": 1,
+      "stress": "一音節。強く読む形には /ðiː/ もあります。",
+      "meaning": "どれかが分かる物を示す。",
+      "register": "窓口でお互いに探していた一本を示すとき。",
+      "pattern": "the pen",
+      "exampleRef": "L00-U02.phrase1",
+      "selection": "NGSL 1.2 見出し順位 1。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ecf9f8ae28696fb05b237e481dfc2132c8071a73d4f69a0dae0bae4d8823d870"
+      }
+    },
+    {
+      "id": "L00-U02.be.identity",
+      "lemma": "be",
+      "pos": "動詞",
+      "forms": [
+        "be",
+        "am",
+        "is",
+        "are",
+        "was",
+        "were",
+        "been",
+        "being"
+      ],
+      "ipa": "/biː/",
+      "syllables": 1,
+      "stress": "一音節。例の is は /ɪz/。",
+      "meaning": "〜です。",
+      "register": "目の前の物を何と呼ぶか確かめるときは This is の組で使います。",
+      "pattern": "This is the pen.",
+      "exampleRef": "L00-U02.phrase1",
+      "selection": "NGSL 1.2 見出し順位 2。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "57b32a1ab504e2cb3d755f5f731e725a1a40c83e47a57ded69a8dc0816cda36a"
+      }
+    },
+    {
+      "id": "L00-U02.and.join",
+      "lemma": "and",
+      "pos": "接続詞",
+      "forms": [
+        "and"
+      ],
+      "ipa": "/ænd/",
+      "syllables": 1,
+      "stress": "一音節。間をつなぐときは弱くも読みます。",
+      "meaning": "〜と…。",
+      "register": "渡す物を二つ並べ、両方だと伝えます。",
+      "pattern": "the pen and the box",
+      "exampleRef": "L00-U02.phrase4",
+      "selection": "NGSL 1.2 見出し順位 3。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d0f1bf40af621a8332bd31681594350817210a5cf88d01d3596eb1d6e1cd6cce"
+      }
+    },
+    {
+      "id": "L00-U02.of.contents",
+      "lemma": "of",
+      "pos": "前置詞",
+      "forms": [
+        "of"
+      ],
+      "ipa": "/əv/",
+      "syllables": 1,
+      "stress": "一音節。弱く読む例です。",
+      "meaning": "〜の入った。",
+      "register": "箱の中身を説明するときは box の後に続けます。",
+      "pattern": "a box of pins",
+      "exampleRef": "L00-U02.phrase2",
+      "selection": "NGSL 1.2 見出し順位 4。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d8f7bf07c35d9c48e0168ad2eb92ade3a2f0558a88f31ecf847b9b53a9a17519"
+      }
+    },
+    {
+      "id": "L00-U02.to.destination",
+      "lemma": "to",
+      "pos": "前置詞",
+      "forms": [
+        "to"
+      ],
+      "ipa": "/tuː/",
+      "syllables": 1,
+      "stress": "一音節。子音の前で弱い /tə/ にもなります。",
+      "meaning": "〜へ、〜の所へ。",
+      "register": "運ぶ先を人の名前で示せます。",
+      "pattern": "to Kim",
+      "exampleRef": "L00-U02.phrase4",
+      "selection": "NGSL 1.2 見出し順位 5。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b57bb8bd0bc796264d4ac0c16d93b35be400e7e2ffd72cc431807333d789b6bc"
+      }
+    },
+    {
+      "id": "L00-U02.a.single",
+      "lemma": "a",
+      "pos": "冠詞",
+      "forms": [
+        "a",
+        "an"
+      ],
+      "ipa": "/ə/",
+      "syllables": 1,
+      "stress": "一音節。強調すると /eɪ/。",
+      "meaning": "一つの。",
+      "register": "初めて箱を一つ紹介するときに使います。",
+      "pattern": "a box",
+      "exampleRef": "L00-U02.phrase2",
+      "selection": "NGSL 1.2 見出し順位 6。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "84fbf4e70afa703aa7614ea1c8c8f01eb9f56e40bc8065ae810e352d14ee501f"
+      }
+    },
+    {
+      "id": "L00-U02.in.inside",
+      "lemma": "in",
+      "pos": "前置詞",
+      "forms": [
+        "in"
+      ],
+      "ipa": "/ɪn/",
+      "syllables": 1,
+      "stress": "一音節。最後は鼻へ息を通します。",
+      "meaning": "〜の中に。",
+      "register": "どこに入っているかを場所と一緒に伝えます。",
+      "pattern": "in the bag",
+      "exampleRef": "L00-U02.phrase3",
+      "selection": "NGSL 1.2 見出し順位 7。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d9b7a31af772c8a6870911f0b06cb0cef4ef8bc3bb60e90bf893dedb7d32c768"
+      }
+    },
+    {
+      "id": "L00-U02.have.possess",
+      "lemma": "have",
+      "pos": "動詞",
+      "forms": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "ipa": "/hæv/",
+      "syllables": 1,
+      "stress": "一音節。最後は下唇を上の歯に寄せます。",
+      "meaning": "持っている。",
+      "register": "窓口で手元にある品を伝えます。",
+      "pattern": "I have a box.",
+      "exampleRef": "L00-U02.phrase2",
+      "selection": "NGSL 1.2 見出し順位 8。語義単位の順位ではありません。短い表現の中で使い方を覚えます。",
+      "audio": {
+        "id": "L00-U02-phrase-audio-8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4386d15f9013204d4eb18116b6a2905b43115dbbfc5cf5806b8d28e7979d444b"
+      }
     }
   ],
   "constructions": [
@@ -66,6 +269,14 @@
       "conditions": "大文字にしても普通の品名の読みは同じです。",
       "contrast": "PIN を暗証番号の意味で読む場合もあります。この章の場面は文具庫です。",
       "exampleRef": "L00-U02.s1"
+    },
+    {
+      "id": "L00-U02.phrase",
+      "form": "This is the ＋ 品名. ／ I have a box of ＋ 中身. ／ in ＋ 容器 ／ to ＋ 届け先",
+      "meaning": "窓口で品物を特定し、箱の中身や渡す先を伝えます。",
+      "conditions": "探している一本を指すなら This is the pen.、新しく一箱あると知らせるなら I have a box. とひとまとまりで言います。",
+      "contrast": "in the bag は「かばんの中に」、to Kim は「キムの所へ」。今ある場所とこれから運ぶ先を分けましょう。",
+      "exampleRef": "L00-U02.phrase1"
     }
   ],
   "phonology": [
@@ -207,6 +418,178 @@
         "variant": "米語",
         "sha256": "46bd85c852ceae0d69aa9fa8ec441d0357b48677a1faded82d22d14a2fd73e48"
       }
+    },
+    {
+      "id": "L00-U02.phrase1",
+      "en": "This is the pen.",
+      "ja": "これがお探しのペンです。",
+      "analysis": "目の前の一本を示し、最後の pen で品名を伝えます。",
+      "constructionRefs": [
+        "L00-U02.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "gloss": "これ"
+        },
+        {
+          "surface": "is",
+          "senseRef": "L00-U02.be.identity"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L00-U02.the.definite"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-phrase-audio-9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a0a6a6b3cd1a715669198e328a18ca7b8c8d20211b4c4c8f278d749af2fdb89a"
+      }
+    },
+    {
+      "id": "L00-U02.phrase2",
+      "en": "I have a box of pins.",
+      "ja": "留め針を一箱持っています。",
+      "analysis": "箱の中身は pins。pin が複数なら末尾に s が付きます。",
+      "constructionRefs": [
+        "L00-U02.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "have",
+          "senseRef": "L00-U02.have.possess"
+        },
+        {
+          "surface": "a",
+          "senseRef": "L00-U02.a.single"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "of",
+          "senseRef": "L00-U02.of.contents"
+        },
+        {
+          "surface": "pins",
+          "gloss": "留め針の複数"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-phrase-audio-10",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "60cf39ee39e001e704335d0a4f9bbf125fe85b051bebd4b5ecb1da13b99b8a92"
+      }
+    },
+    {
+      "id": "L00-U02.phrase3",
+      "en": "The box is in the bag.",
+      "ja": "その箱はかばんの中です。",
+      "analysis": "前の一箱を the box と呼び直します。",
+      "constructionRefs": [
+        "L00-U02.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "senseRef": "L00-U02.the.definite"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "is",
+          "senseRef": "L00-U02.be.identity"
+        },
+        {
+          "surface": "in",
+          "senseRef": "L00-U02.in.inside"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L00-U02.the.definite"
+        },
+        {
+          "surface": "bag",
+          "gloss": "かばん"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-phrase-audio-11",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1fe505c00a930fb4ffc8fdb36300e7be47fc20bd5116f71c61a390a1b200957e"
+      }
+    },
+    {
+      "id": "L00-U02.phrase4",
+      "en": "Take the pen and the box to Kim.",
+      "ja": "そのペンと箱をキムの所へ持っていってください。",
+      "analysis": "and の両側が運ぶ品です。to の後ろが届け先です。",
+      "constructionRefs": [
+        "L00-U02.phrase"
+      ],
+      "tokens": [
+        {
+          "surface": "Take",
+          "gloss": "持っていく"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L00-U02.the.definite"
+        },
+        {
+          "surface": "pen",
+          "gloss": "ペン"
+        },
+        {
+          "surface": "and",
+          "senseRef": "L00-U02.and.join"
+        },
+        {
+          "surface": "the",
+          "senseRef": "L00-U02.the.definite"
+        },
+        {
+          "surface": "box",
+          "gloss": "箱"
+        },
+        {
+          "surface": "to",
+          "senseRef": "L00-U02.to.destination"
+        },
+        {
+          "surface": "Kim",
+          "gloss": "人名キム"
+        }
+      ],
+      "audio": {
+        "id": "L00-U02-phrase-audio-12",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "512b7409faf6b3bb7611037a4d2ec11aab82cae9540b17d5ca8aa8113eb6ae95"
+      }
     }
   ],
   "activities": [
@@ -242,7 +625,16 @@
         "pen.ink",
         "pin.fastener",
         "L00-U02.label",
-        "L00-U02.sound.vowelPair"
+        "L00-U02.sound.vowelPair",
+        "L00-U02.the.definite",
+        "L00-U02.be.identity",
+        "L00-U02.and.join",
+        "L00-U02.of.contents",
+        "L00-U02.to.destination",
+        "L00-U02.a.single",
+        "L00-U02.in.inside",
+        "L00-U02.have.possess",
+        "L00-U02.phrase"
       ]
     },
     {
@@ -294,6 +686,29 @@
         "pin.fastener",
         "L00-U02.label",
         "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.phrase.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠して窓口の伝言を言います。「これが例のペンです。留め針を一箱持っています。箱はかばんの中です。ペンと箱をキムの所へ持っていって」。",
+      "answer": "This is the pen. I have a box of pins. The box is in the bag. Take the pen and the box to Kim.",
+      "reason": "pen の母音を pins にも使うと中身がペンに変わります。箱の中身を言う所だけ母音を替えます。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "L00-U02.the.definite",
+        "L00-U02.be.identity",
+        "L00-U02.and.join",
+        "L00-U02.of.contents",
+        "L00-U02.to.destination",
+        "L00-U02.a.single",
+        "L00-U02.in.inside",
+        "L00-U02.have.possess",
+        "L00-U02.phrase"
       ]
     },
     {
@@ -399,6 +814,29 @@
       ]
     },
     {
+      "id": "L00-U02.phrase.revisit",
+      "stage": "revisit",
+      "prompt": "時間を空け、今度は留め針一本を指し、持っているのはペン一箱と伝えます。箱はかばんの中。留め針と箱をベン（Ben）に届けるよう頼み、短文をメモします。",
+      "answer": "This is the pin. I have a box of pens. The box is in the bag. Take the pin and the box to Ben.",
+      "reason": "pin は一本、pens は箱の中の複数のペンです。真ん中の文字を見直し、声に出します。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "L00-U02.the.definite",
+        "L00-U02.be.identity",
+        "L00-U02.and.join",
+        "L00-U02.of.contents",
+        "L00-U02.to.destination",
+        "L00-U02.a.single",
+        "L00-U02.in.inside",
+        "L00-U02.have.possess",
+        "L00-U02.phrase"
+      ]
+    },
+    {
       "id": "L00-U02.transfer",
       "stage": "transfer",
       "prompt": "電話で「一番目と三番目が書く道具、真ん中が留め具」と伝え、文字の違いを聞き返されたら小文字で返信してください。",
@@ -415,6 +853,29 @@
         "pin.fastener",
         "L00-U02.label",
         "L00-U02.sound.vowelPair"
+      ]
+    },
+    {
+      "id": "L00-U02.phrase.transfer",
+      "stage": "transfer",
+      "prompt": "展示の準備です。写真（photo）一枚を示し、留め針を一箱持っていると伝えます。箱は机（desk）の中です。写真と箱をスー（Sue）の所に持っていくよう指示します。",
+      "answer": "This is the photo. I have a box of pins. The box is in the desk. Take the photo and the box to Sue.",
+      "reason": "in the desk は引き出しなど机の中。机の上とは違います。品名を替えても二品をつなぐ and を残します。",
+      "objectiveRefs": [
+        "L00-U02.goal.reading",
+        "L00-U02.goal.writing",
+        "L00-U02.goal.speaking"
+      ],
+      "targets": [
+        "L00-U02.the.definite",
+        "L00-U02.be.identity",
+        "L00-U02.and.join",
+        "L00-U02.of.contents",
+        "L00-U02.to.destination",
+        "L00-U02.a.single",
+        "L00-U02.in.inside",
+        "L00-U02.have.possess",
+        "L00-U02.phrase"
       ]
     }
   ],

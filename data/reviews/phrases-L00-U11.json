@@ -1,0 +1,41 @@
+{
+  "id": "phrases-L00-U11",
+  "schemaVersion": 1,
+  "entityId": "L00-U11",
+  "contentHash": "dea314447475e92af60f0383f0e9ada7687e5ea3f403fe4eceb41a467584889d",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語科 音声（イ）、読むことイ",
+      "check": "付録の音声のつながりと短い指示の理解に対応。実際に動作を示してから文字を確認する順は維持されている。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats.csv の Lemma と SFI Rank",
+      "check": "SFI Rank を追加語も含めて原表で照合。open 214、it 9、use 68、than 69、now 70、then 71、also 72、into 73。順位は個別の語義の頻度を表さない。"
+    },
+    {
+      "sourceRef": "connectedSpeech",
+      "locator": "Connected speech, Example の Linking",
+      "check": "TeachingEnglish の冒頭と Example の Linking を照合。語末子音と後続の語頭母音がつながる傾向を示し、全発話の絶対的な義務ではない。抽出指紋も再現した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "than と then の母音がいつも明確に違うように読めた。",
+      "resolution": "この例に限った対比とし、聞き分けにくい場合は比較か手順かを判断する説明が入った。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Open it. の it を共有した対象に使い、新たな Then use it. では同じアプリを受ける。faster than の比較と Then による操作の追加を区別できる。",
+  "translation": "比較されるアプリ、再訪で次に開くファイル、転移で使う券売機としまう切符が、代名詞や持ち物の名称に対応する。into はかばんの中への移動。",
+  "scope": "now、then、also で急ぎの操作、次の操作、追加を区別。比較は faster than … のまとまりを利用し、未習の比較級を作らせない。",
+  "audio": "Open it. の /n/ に加え、use it の語末の /z/ と続く母音を照合。then と than は指定した発音例と文中の手掛かりを併用する。 既存分を含む原稿と生成記録を確認（TTS/米語/meSpeak 2.0.2 en-us/formant/64, 15件）。権利条件により WAV の実聴と音質判定は含めていない。",
+  "assessment": "操作を選ぶ聴解と動作を二つ続ける筆記の目的を保持。新しい券売機の例では、速さの比較と何をいつかばんに入れるかを再構成する。"
+}

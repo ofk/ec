@@ -1,0 +1,34 @@
+{
+  "id": "phrases-L00-U10.column",
+  "schemaVersion": 1,
+  "entityId": "L00-U10.column",
+  "contentHash": "f345f06a61ac121a137d738071ad3968a52675a4bf648b376023d0512bdf019e",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-daily",
+  "author": "codex-root",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "sendEntry",
+      "locator": "mail / email の語義",
+      "check": "Cambridge の send のメール等に関する定義で、送り出して別の場所に向かわせる語義を確認した。"
+    },
+    {
+      "sourceRef": "getEntry",
+      "locator": "RECEIVE の語義",
+      "check": "Cambridge の get で物を受け取る語義が明示される。実際のファイルの到着保証とは別問題。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 23,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "送信後の中断と別人からの受領を対にした検討があり、ファイルが見当たらない事実だけでは未送信を示せないという追加活動と整合する。Cambridge の該当定義二件を検索表示で照合済み。抽出行の指紋は独立再現未確認。"
+}
