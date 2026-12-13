@@ -1,0 +1,575 @@
+{
+  "id": "L03-U11",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv11"
+  ],
+  "introduction": "集合時間の連絡を聞き、数字だけをメモすると「八時は取り消し」「八時ごろ」の区別が消えます。弱く短い部分も含めて聞きます。",
+  "summary": "訂正前、訂正後、場所の三欄に書き、幅のある時刻には印を付けましょう。最後に相手と時刻を復唱します。",
+  "words": [
+    {
+      "id": "L03-U11.at.time",
+      "lemma": "at",
+      "forms": [
+        "at"
+      ],
+      "ipa": "/æt/",
+      "pos": "前置詞",
+      "syllables": 1,
+      "stress": "強形は /æt/。会話では弱形 /ət/ も。",
+      "meaning": "〜時に",
+      "register": "時刻に結び付けます。",
+      "selection": "NGSL 1.2 見出し順位 23。語義別頻度は不明。音の弱形・語境界・短い精聴の対象。",
+      "pattern": "at eight",
+      "exampleRef": "L03-U11-line1",
+      "audio": {
+        "id": "L03-U11-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "74dd43cbfeeb645483316d8f909a77e7511e952de76ac004b0dbc250e1a7cac6"
+      }
+    },
+    {
+      "id": "L03-U11.about.approximate",
+      "lemma": "about",
+      "forms": [
+        "about"
+      ],
+      "ipa": "/əˈbaʊt/",
+      "pos": "副詞",
+      "syllables": 2,
+      "stress": "後ろの音節に強勢。",
+      "meaning": "およそ",
+      "register": "ここでは時刻の精度を下げます。",
+      "selection": "NGSL 1.2 見出し順位 37。語義別頻度は不明。音の弱形・語境界・短い精聴の対象。",
+      "pattern": "at about nine",
+      "exampleRef": "L03-U11-line2",
+      "audio": {
+        "id": "L03-U11-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c7aba56be201659e373cab925886526001d776fde6ff61a8bb9c06c5942a4295"
+      }
+    },
+    {
+      "id": "L03-U11.eight.number",
+      "lemma": "eight",
+      "forms": [
+        "eight"
+      ],
+      "ipa": "/eɪt/",
+      "pos": "数詞",
+      "syllables": 1,
+      "stress": "二重母音を一つに保つ。",
+      "meaning": "八・八時",
+      "register": "時刻は場面で午前・午後を確かめます。",
+      "selection": "NGSL 1.2 外の場面補助語。音の弱形・語境界・短い精聴の対象。",
+      "pattern": "about eight",
+      "exampleRef": "L03-U11-line1",
+      "audio": {
+        "id": "L03-U11-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "503c5f74d7a8f0fc7bb8c1d06f4c6935062166ec948d1b43dc4efbac4e64e2b1"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U11-line1",
+      "en": "The bus leaves at eight.",
+      "ja": "バスは八時に出ます。",
+      "analysis": "at が時刻を出発に結びます。about はありません。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "bus",
+          "gloss": "バス"
+        },
+        {
+          "surface": "leaves",
+          "gloss": "出発する"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "eight",
+          "senseRef": "L03-U11.eight.number"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U11.reductions"
+      ],
+      "audio": {
+        "id": "L03-U11-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4263510894c679210255d6cc1e205607fdd9c4d78124c1fad73a5b16fb394031"
+      }
+    },
+    {
+      "id": "L03-U11-line2",
+      "en": "Meet me at about eight.",
+      "ja": "八時ごろに私と会ってください。",
+      "analysis": "at の後ろに about eight という幅のある時刻が入ります。",
+      "tokens": [
+        {
+          "surface": "Meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "about",
+          "senseRef": "L03-U11.about.approximate"
+        },
+        {
+          "surface": "eight",
+          "senseRef": "L03-U11.eight.number"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U11.reductions"
+      ],
+      "audio": {
+        "id": "L03-U11-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "4e6c99b89e8f26386804f519b26eeab94b6d0953a7b8505d07f95a48d9f5b50b"
+      }
+    },
+    {
+      "id": "L03-U11-line3",
+      "en": "Not at eight. Meet me at about nine by the door.",
+      "ja": "八時ではありません。九時ごろ、ドアのそばで会いましょう。",
+      "analysis": "否定の範囲は最初の時刻だけです。新しい時刻には幅があります。",
+      "tokens": [
+        {
+          "surface": "Not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "eight",
+          "senseRef": "L03-U11.eight.number"
+        },
+        {
+          "surface": "Meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "about",
+          "senseRef": "L03-U11.about.approximate"
+        },
+        {
+          "surface": "nine",
+          "gloss": "九時"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜のそばに"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U11.reductions"
+      ],
+      "audio": {
+        "id": "L03-U11-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "c55bbcf9798404b1f205ebf8dbff6ac367a7b3052ee71abbb45523bca2f5172e"
+      }
+    },
+    {
+      "id": "L03-U11-line4",
+      "en": "At about eight? No, at eight.",
+      "ja": "八時ごろ？　いいえ、八時に。",
+      "analysis": "数字はどちらも同じで、違うのは時刻の精度です。",
+      "tokens": [
+        {
+          "surface": "At",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "about",
+          "senseRef": "L03-U11.about.approximate"
+        },
+        {
+          "surface": "eight",
+          "senseRef": "L03-U11.eight.number"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "at",
+          "senseRef": "L03-U11.at.time"
+        },
+        {
+          "surface": "eight",
+          "senseRef": "L03-U11.eight.number"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U11.reductions"
+      ],
+      "audio": {
+        "id": "L03-U11-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e80a9500dd55c8d8817bb12e1a9caab842729fd31b1b76e688d9ec3787d9c0cf"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U11.reductions",
+      "form": "at＋時刻 ／ at＋about＋時刻",
+      "meaning": "at は出来事を時刻に結び、about はその数値を概算にします。数字を聞いたら前に否定や概数の表現がないか確認します。",
+      "conditions": "正確さが必要なら、指定時刻が集合の目安か締め切りかを確かめます。at だけで秒単位の精度が保証されるわけではありません。",
+      "contrast": "at eight は八時という指定、at about eight は八時の周辺。by eight なら期限として八時までに、の意味もあります。",
+      "exampleRef": "L03-U11-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U11.sound.reduction",
+      "rule": "at about eight では弱い at の末尾 /t/ から about の /ə/ に続け、about の末尾も eight の母音へつなげます。about の後半と eight を聞きます。",
+      "contrast": "確認の末尾を上げ、訂正では否定の直後に一区切り。訂正した時刻を強く、末尾を下げて言ってみます。音調は一例で、合成音声がこの通りとは限りません。",
+      "exampleRef": "L03-U11-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U11-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "At about nine. 九時前も候補でしょうか。",
+      "answer": "はい、少し前も考えられます。",
+      "reason": "about の許す幅は用件次第です。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading"
+      ],
+      "targets": [
+        "L03-U11.reductions"
+      ]
+    },
+    {
+      "id": "L03-U11-explanation",
+      "stage": "explanation",
+      "prompt": "「at＋時刻 ／ at＋about＋時刻」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "at は出来事を時刻に結び、about はその数値を概算にします。数字を聞いたら前に否定や概数の表現がないか確認します。　at eight ／ at about nine ／ about eight",
+      "reason": "at eight は八時という指定、at about eight は八時の周辺。by eight なら期限として八時までに、の意味もあります。 確認の末尾を上げ、訂正では否定の直後に一区切り。訂正した時刻を強く、末尾を下げて言ってみます。音調は一例で、合成音声がこの通りとは限りません。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-listening",
+        "L03-U11-goal-writing",
+        "L03-U11-goal-speaking"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ]
+    },
+    {
+      "id": "L03-U11-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。Meet me at about eight.",
+      "answer": "Meet me at about eight.　八時ごろに私と会ってください。",
+      "reason": "at の後ろに about eight という幅のある時刻が入ります。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-writing"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ],
+      "sentenceRef": "L03-U11-line2"
+    },
+    {
+      "id": "L03-U11-completion",
+      "stage": "completion",
+      "prompt": "「八時ごろ」at ___ eight。",
+      "answer": "about",
+      "reason": "数字のすぐ前に置きます。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-writing"
+      ],
+      "targets": [
+        "L03-U11.reductions"
+      ]
+    },
+    {
+      "id": "L03-U11-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「〜時に、およそ、八・八時」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「at about eight では弱い at の末尾 /t/ から about の /ə/ に続け、about の末尾も eight の母音へつなげます。about の後半と eight を聞きます。」を意識します。",
+      "answer": "at /æt/ ／ about /əˈbaʊt/ ／ eight /eɪt/。例　at eight ／ at about nine ／ about eight",
+      "reason": "正確さが必要なら、指定時刻が集合の目安か締め切りかを確かめます。at だけで秒単位の精度が保証されるわけではありません。 確認の末尾を上げ、訂正では否定の直後に一区切り。訂正した時刻を強く、末尾を下げて言ってみます。音調は一例で、合成音声がこの通りとは限りません。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-listening",
+        "L03-U11-goal-writing",
+        "L03-U11-goal-speaking"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ]
+    },
+    {
+      "id": "L03-U11-processing",
+      "stage": "processing",
+      "prompt": "The shop opens at eight. Our bus arrives at about eight. 到着時に店は必ず開いていますか。",
+      "answer": "いいえ。",
+      "reason": "バスが八時より早く着く可能性があります。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading"
+      ],
+      "targets": [
+        "L03-U11.reductions"
+      ]
+    },
+    {
+      "id": "L03-U11-listening",
+      "stage": "listening",
+      "prompt": "取り消された時刻、新しい集合時刻と精度、集合場所を聞き取ります。",
+      "answer": "八時を取り消し、九時ごろにドアのそば。　Not at eight. Meet me at about nine by the door.　八時ではありません。九時ごろ、ドアのそばで会いましょう。",
+      "reason": "Not を最初の時刻に結び、後の about を残します。",
+      "objectiveRefs": [
+        "L03-U11-goal-listening"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.eight.number",
+        "L03-U11.about.approximate",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ],
+      "sentenceRef": "L03-U11-line3"
+    },
+    {
+      "id": "L03-U11-writing",
+      "stage": "writing",
+      "prompt": "会議は八時から、部屋の準備は七時ごろからと一行ずつ書きます。",
+      "answer": "The meeting starts at eight. We start getting the room ready at about seven.",
+      "reason": "二つ目だけに about が必要です。getting the room ready は部屋を用意することです。",
+      "objectiveRefs": [
+        "L03-U11-goal-writing"
+      ],
+      "targets": [
+        "L03-U11.reductions"
+      ]
+    },
+    {
+      "id": "L03-U11-speaking",
+      "stage": "speaking",
+      "prompt": "「八時ごろですか」と上げ調子で確かめます。相手役になり「いいえ、八時半ごろです」と時刻を強調して訂正します。at の末尾から次の音をつなぎ、No で一度区切ります。",
+      "answer": "At about eight? No, at about eight thirty.",
+      "reason": "数字だけを交換し、概算である点は保ちます。聞き手が訂正後の数字を復唱できるか試します。",
+      "objectiveRefs": [
+        "L03-U11-goal-speaking"
+      ],
+      "targets": [
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ]
+    },
+    {
+      "id": "L03-U11-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。確認の末尾を上げ、訂正では否定の直後に一区切り。訂正した時刻を強く、末尾を下げて言ってみます。音調は一例で、合成音声がこの通りとは限りません。",
+      "answer": "At about eight? No, at eight.　八時ごろ？　いいえ、八時に。",
+      "reason": "数字はどちらも同じで、違うのは時刻の精度です。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U11-goal-listening",
+        "L03-U11-goal-speaking"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ],
+      "sentenceRef": "L03-U11-line4"
+    },
+    {
+      "id": "L03-U11-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「at＋時刻 ／ at＋about＋時刻」を口頭で再現します。さらに at・about・eight を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "at eight ／ at about nine ／ about eight。音の確認　at /æt/ ／ about /əˈbaʊt/ ／ eight /eɪt/",
+      "reason": "〜時に、およそ、八・八時。at about eight では弱い at の末尾 /t/ から about の /ə/ に続け、about の末尾も eight の母音へつなげます。about の後半と eight を聞きます。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-listening",
+        "L03-U11-goal-writing",
+        "L03-U11-goal-speaking"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ]
+    },
+    {
+      "id": "L03-U11-transfer",
+      "stage": "transfer",
+      "prompt": "列車の時刻を確認する友人に、出発は八時、改札に集まるのは七時四十分ごろと連絡します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "The train leaves at eight. Let's meet at the gate at about seven forty.",
+      "reason": "at the gate は場所、後ろの at は時刻を受けます。 at about eight では弱い at の末尾 /t/ から about の /ə/ に続け、about の末尾も eight の母音へつなげます。about の後半と eight を聞きます。",
+      "objectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-listening",
+        "L03-U11-goal-writing",
+        "L03-U11-goal-speaking"
+      ],
+      "targets": [
+        "L03-U11.at.time",
+        "L03-U11.about.approximate",
+        "L03-U11.eight.number",
+        "L03-U11.reductions",
+        "L03-U11.sound.reduction"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U11-column",
+      "title": "約の一語で何分まで遅れてよいのか",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "at about eight が許す幅は、時計の読み方だけから決まるのか。",
+      "requiredUnitRefs": [
+        "L03-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U11-goal-reading",
+        "L03-U11-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "at about eight が許す幅は、時計の読み方だけから決まるのか。",
+          "answerRefs": [
+            "L03-U11-column-b1",
+            "L03-U11-column-b2",
+            "L03-U11-column-b3",
+            "L03-U11-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U11-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U11-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U11-column-b0",
+          "type": "connection",
+          "body": "友人と休日に会う時刻と、八時五分の列車に乗るための集合時刻。どちらも at about eight（八時ごろ）と言われたとします。八時四分に着けば四分の差なのに、後者ではもう列車に間に合わないかもしれません。時計が刻む間隔は同じです。時間表現のどの部分が共通で、何が変わったのでしょうか。"
+        },
+        {
+          "id": "L03-U11-column-b1",
+          "type": "mechanism",
+          "body": "句の内側から組み立てます。eight は会話の中で八時という基準を指定します。about をそこに加えると、八時そのものに加えて、八時と大きく違わない候補も含められます。さらに at で、その時間帯と待ち合わせを結びます。つまり駅で集まるという出来事を曖昧にしたというより、数値がどれほど正確かの指定を変えたと考えられます。at about eight thirty（八時半ごろ）のように、数字を細かくしたままでも概算にできます。"
+        },
+        {
+          "id": "L03-U11-column-b2",
+          "type": "evidence",
+          "body": "English Grammar Today は about が時刻だけでなく数や量の精度も下げる例を扱っています。独自の例なら about eight people（八人ほど）です。七人は一人少なく、九人は一人多い。差の単位は人数なので、時刻の例と同じ「五分以内」の規則を入れる場所はありません。ある値を基準とし、その周りの値でも用が足りる場合に使うという働きなら両方を説明できます。"
+        },
+        {
+          "id": "L03-U11-column-b3",
+          "type": "alternative",
+          "body": "「数値の一定割合までずれてよい」という案もあります。しかし時計を十二時間表示から二十四時間表示に替え、夜の八時を二十時と言い換えただけで、待てる時間が二倍以上になるわけではありません。また終電前には、早すぎることより遅すぎることの損失が大きく、同じ四分の差を同じ許容度で扱えない事情があります。"
+        },
+        {
+          "id": "L03-U11-column-b4",
+          "type": "limitations",
+          "body": "ここで区別したいのは、言い方が時刻に幅を持たせることと、その幅のどこまで行動を認めるかです。資料は一律の許容分数を与えません。列車に乗るなら、集合の目安とは別に最終の時刻を聞くほうが確実です。相手の予定を知ることも、この短い語を解釈する材料になります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U11-column-claim",
+          "statement": "副詞の about は時刻や数・量を概算として述べるのに使われる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv11",
+              "locator": "About as an adverb の説明と例",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "許されるずれの分数や遅刻に関する規範はこの記述から決まらない。",
+          "blockRef": "L03-U11-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv11"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

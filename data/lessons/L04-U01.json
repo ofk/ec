@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U01",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "finaleClause"
+  ],
+  "introduction": "明日の作業について「部屋が空けば、今日のうちに終えられると思う」と連絡が来ました。「今日終わる」とだけ転送すると、条件も確実さも変わってしまいます。",
+  "summary": "見込みの文を、誰の判断か、何が可能か、どんな条件かの三つに戻し、どれも落とさず引き継ぎましょう。",
+  "words": [
+    {
+      "id": "L04-U01.think.opinion",
+      "lemma": "think",
+      "forms": [
+        "think",
+        "thinks",
+        "thought",
+        "thinking"
+      ],
+      "ipa": "/θɪŋk/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "〜だと思う",
+      "pos": "動詞",
+      "register": "判断を述べるとき後ろに文を置けます。",
+      "pattern": "I think we can finish.",
+      "selection": "NGSL 1.2 見出し順位 47。語義別の順位は不明。条件付きの見込みを説明するために選んだ語。",
+      "exampleRef": "L04-U01.line0",
+      "audio": {
+        "id": "L04-U01-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3f894295c83472465f30264849c25acc703de38b7363e1d6cb872004e1728802"
+      }
+    },
+    {
+      "id": "L04-U01.if.condition",
+      "lemma": "if",
+      "forms": [
+        "if"
+      ],
+      "ipa": "/ɪf/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "もし〜なら",
+      "pos": "接続詞",
+      "register": "条件を導きます。",
+      "pattern": "if the rain stops",
+      "selection": "NGSL 1.2 見出し順位 34。語義別の順位は不明。条件付きの見込みを説明するために選んだ語。",
+      "exampleRef": "L04-U01.line0",
+      "audio": {
+        "id": "L04-U01-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e8b45ce50ea11cf147e56b89d1bd652292b1ac965df917962f1fd03a6ea3bbf0"
+      }
+    },
+    {
+      "id": "L04-U01.possible.feasible",
+      "lemma": "possible",
+      "forms": [
+        "possible"
+      ],
+      "ipa": "/ˈpɑsəbəl/",
+      "syllables": 3,
+      "stress": "最初に強勢。",
+      "meaning": "可能な",
+      "pos": "形容詞",
+      "register": "方法や予定の実現性を述べます。",
+      "pattern": "It is possible.",
+      "selection": "NGSL 1.2 見出し順位 290。語義別の順位は不明。条件付きの見込みを説明するために選んだ語。",
+      "exampleRef": "L04-U01.line1",
+      "audio": {
+        "id": "L04-U01-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b22188062c31d4aabafaa76de399ea1955181b6cb65e00c7540aab78f81155fa"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U01.embedding",
+      "form": "I think ［結果 if 条件］／If 条件, I think ［結果］",
+      "meaning": "主語と動詞を中心にしたまとまりを節と呼びます。I think の外枠の中に、何を見込むかという内容の節を入れ、その結果に if で条件を付けられます。",
+      "conditions": "I think we can finish today if Jo comes. なら、I think が判断の持ち主、we can finish today が見込み、if Jo comes が条件です。未来の条件にも現在形 comes を使えます。",
+      "contrast": "条件を冒頭で提示することもできます。possible は「可能な」で、実行を決めたとは限りません。条件を満たしたかも別に確かめましょう。",
+      "exampleRef": "L04-U01.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U01.sound.clause",
+      "rule": "長い内容は条件節の境目で軽く切り、I think とその内容を短い一息でつなぎます。",
+      "contrast": "if の直後で大きく止まると条件の主語が離れます。音の切れ目がなければ主語と動詞の組をたどります。",
+      "exampleRef": "L04-U01.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U01.line0",
+      "en": "I think we can meet if the rain stops.",
+      "ja": "雨がやめば会えると思います。",
+      "analysis": "私の判断の中身は we can meet。何が前提かを if 以下で示します。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "think",
+          "senseRef": "L04-U01.think.opinion"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "if",
+          "senseRef": "L04-U01.if.condition"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "rain",
+          "gloss": "雨"
+        },
+        {
+          "surface": "stops",
+          "gloss": "止む"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U01.embedding"
+      ],
+      "audio": {
+        "id": "L04-U01-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "5a10b5f10ec9c8eb5019a5a85708cc4e1ef96c515c32e2296c47dd2c2a19846c"
+      }
+    },
+    {
+      "id": "L04-U01.line1",
+      "en": "If everyone comes, I think it is possible.",
+      "ja": "全員が来れば、それは可能だと思います。",
+      "analysis": "it は既に話題の案。everyone は全員を一つにまとめ、comes と合わせます。",
+      "tokens": [
+        {
+          "surface": "If",
+          "senseRef": "L04-U01.if.condition"
+        },
+        {
+          "surface": "everyone",
+          "gloss": "全員"
+        },
+        {
+          "surface": "comes",
+          "gloss": "来る"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "think",
+          "senseRef": "L04-U01.think.opinion"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "possible",
+          "senseRef": "L04-U01.possible.feasible"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U01.embedding"
+      ],
+      "audio": {
+        "id": "L04-U01-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "b0790c2ce3404df784a8eccbd97b123cdb94ebe66cfd177dfcd2d98b10bb3489"
+      }
+    },
+    {
+      "id": "L04-U01.line2",
+      "en": "I think we can use the room if the team comes early.",
+      "ja": "班が早く来れば、部屋を使えると思います。",
+      "analysis": "use the room が可能になること、the team comes early がその条件です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "think",
+          "senseRef": "L04-U01.think.opinion"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "use",
+          "gloss": "使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "if",
+          "senseRef": "L04-U01.if.condition"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        },
+        {
+          "surface": "comes",
+          "gloss": "来る"
+        },
+        {
+          "surface": "early",
+          "gloss": "早く"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U01.embedding"
+      ],
+      "audio": {
+        "id": "L04-U01-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "39da19c53a245b20fd342f16ebbeef675b2d376879d23682eb54d6db52f1e403"
+      }
+    },
+    {
+      "id": "L04-U01.line3",
+      "en": "If it rains, I think we can meet at the station.",
+      "ja": "雨が降れば、駅で会えると思います。",
+      "analysis": "it rains は「雨が降る」。条件を前に出し、判断と行動を後ろに残しています。",
+      "tokens": [
+        {
+          "surface": "If",
+          "senseRef": "L04-U01.if.condition"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ"
+        },
+        {
+          "surface": "rains",
+          "gloss": "雨が降る"
+        },
+        {
+          "surface": "I",
+          "gloss": "私"
+        },
+        {
+          "surface": "think",
+          "senseRef": "L04-U01.think.opinion"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "できる"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U01.embedding"
+      ],
+      "audio": {
+        "id": "L04-U01-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6deb20cdf70b3d468535b4b469e676da7d8fc1143b07b2b1ccda6f65c3cc9f88"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U01-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I think we can finish if Ken comes. から、ケンがもう来たと報告できますか。",
+      "answer": "できません。",
+      "reason": "if は仮定する条件を表し、その実現を断言しません。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading"
+      ],
+      "targets": [
+        "L04-U01.embedding"
+      ]
+    },
+    {
+      "id": "L04-U01-explanation",
+      "stage": "explanation",
+      "prompt": "条件付きの見込みを説明するとき、何に注目するか。",
+      "answer": "If it rains, I think we can meet at the station. 雨が降れば、駅で会えると思います。",
+      "reason": "it rains は「雨が降る」。条件を前に出し、判断と行動を後ろに残しています。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading",
+        "L04-U01-goal-listening",
+        "L04-U01-goal-writing",
+        "L04-U01-goal-speaking"
+      ],
+      "targets": [
+        "L04-U01.think.opinion",
+        "L04-U01.if.condition",
+        "L04-U01.possible.feasible",
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ]
+    },
+    {
+      "id": "L04-U01-worked",
+      "stage": "worked",
+      "prompt": "I think we can meet if the rain stops. を区切って意味を取る。",
+      "answer": "雨がやめば会えると思います。",
+      "reason": "私の判断の中身は we can meet。何が前提かを if 以下で示します。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading"
+      ],
+      "targets": [
+        "L04-U01.embedding"
+      ]
+    },
+    {
+      "id": "L04-U01-completion",
+      "stage": "completion",
+      "prompt": "I think we can start ___ the room is ready. 「部屋の準備ができれば」の一語は？",
+      "answer": "if",
+      "reason": "we can start に、the room is ready という条件を足します。ready は「準備ができた」です。",
+      "objectiveRefs": [
+        "L04-U01-goal-writing"
+      ],
+      "targets": [
+        "L04-U01.embedding"
+      ]
+    },
+    {
+      "id": "L04-U01-retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、〜だと思う／もし〜なら／可能な に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "think、if、possible。I think ［結果 if 条件］／If 条件, I think ［結果］。長い内容は条件節の境目で軽く切り、I think とその内容を短い一息でつなぎます。",
+      "reason": "条件を冒頭で提示することもできます。possible は「可能な」で、実行を決めたとは限りません。条件を満たしたかも別に確かめましょう。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading",
+        "L04-U01-goal-listening",
+        "L04-U01-goal-writing",
+        "L04-U01-goal-speaking"
+      ],
+      "targets": [
+        "L04-U01.think.opinion",
+        "L04-U01.if.condition",
+        "L04-U01.possible.feasible",
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ]
+    },
+    {
+      "id": "L04-U01-processing",
+      "stage": "processing",
+      "prompt": "Jo thinks we can call if Kim is here. 誰の見込みで、何が条件でしょう。",
+      "answer": "ジョーの見込み。キムがここにいることです。",
+      "reason": "Jo は thinks の主語、we は電話する人、Kim は条件の中の主語です。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading"
+      ],
+      "targets": [
+        "L04-U01.embedding"
+      ]
+    },
+    {
+      "id": "L04-U01-listening",
+      "stage": "listening",
+      "prompt": "何を使えるという見込みですか。班はどうする必要がありますか。",
+      "answer": "部屋を使える見込み。班が早く来ることが条件です。",
+      "reason": "if より後ろの early（早く）は comes を説明します。使用許可の確定とは言っていません。",
+      "objectiveRefs": [
+        "L04-U01-goal-listening"
+      ],
+      "targets": [
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ],
+      "sentenceRef": "L04-U01.line2"
+    },
+    {
+      "id": "L04-U01-writing",
+      "stage": "writing",
+      "prompt": "雨がやめば今日出発できると思う、と同僚に一文で書いてください。出発には start を使います。",
+      "answer": "I think we can start today if the rain stops.",
+      "reason": "判断の I think から始め、if の後ろでは rain に合わせて stops を使います。",
+      "objectiveRefs": [
+        "L04-U01-goal-writing"
+      ],
+      "targets": [
+        "L04-U01.embedding"
+      ]
+    },
+    {
+      "id": "L04-U01-speaking",
+      "stage": "speaking",
+      "prompt": "班が早く来れば今日終えられそうだと伝え、条件を聞き返されたら条件だけ復唱します。",
+      "answer": "I think we can finish today if the team comes early. — If the team comes early.",
+      "reason": "結果と条件の境目で軽く切り、聞き返しには求められた部分を強く言います。",
+      "objectiveRefs": [
+        "L04-U01-goal-speaking"
+      ],
+      "targets": [
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ]
+    },
+    {
+      "id": "L04-U01-repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「班が早く来れば、部屋を使えると思います。」を文字を見ずに復唱する。",
+      "answer": "I think we can use the room if the team comes early.",
+      "reason": "use the room が可能になること、the team comes early がその条件です。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L04-U01-goal-speaking"
+      ],
+      "targets": [
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ],
+      "sentenceRef": "L04-U01.line2"
+    },
+    {
+      "id": "L04-U01-revisit",
+      "stage": "revisit",
+      "prompt": "数分後、think、if、possible の意味と使い方を思い出し、「全員が来れば、それは可能だと思います。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "I think we can finish.（〜だと思う）、if the rain stops（もし〜なら）、It is possible.（可能な）。If everyone comes, I think it is possible.",
+      "reason": "it は既に話題の案。everyone は全員を一つにまとめ、comes と合わせます。 if の直後で大きく止まると条件の主語が離れます。音の切れ目がなければ主語と動詞の組をたどります。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading",
+        "L04-U01-goal-listening",
+        "L04-U01-goal-writing",
+        "L04-U01-goal-speaking"
+      ],
+      "targets": [
+        "L04-U01.think.opinion",
+        "L04-U01.if.condition",
+        "L04-U01.possible.feasible",
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ]
+    },
+    {
+      "id": "L04-U01-transfer",
+      "stage": "transfer",
+      "prompt": "会議の代案を考えます。全員が駅にいればそこで会えると思う、と発話。「可能か」と聞き返されたら、同じ条件を文頭に出して言い直す。",
+      "answer": "I think we can meet at the station if everyone is there. If everyone is there, I think it’s possible.",
+      "reason": "there は駅を指し、it’s possible は案の実現性だけを述べます。条件を前に出した後の区切りに注意します。",
+      "objectiveRefs": [
+        "L04-U01-goal-reading",
+        "L04-U01-goal-listening",
+        "L04-U01-goal-writing",
+        "L04-U01-goal-speaking"
+      ],
+      "targets": [
+        "L04-U01.think.opinion",
+        "L04-U01.if.condition",
+        "L04-U01.possible.feasible",
+        "L04-U01.embedding",
+        "L04-U01.sound.clause"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U01.column",
+      "title": "見込みの中にある条件",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "動詞が三つあるのに、なぜ三つの事実として報告できないのでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U01"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U01-goal-reading",
+        "L04-U01-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "動詞が三つあるのに、なぜ三つの事実として報告できないのでしょうか。",
+          "answerRefs": [
+            "L04-U01.block0",
+            "L04-U01.block1",
+            "L04-U01.block2",
+            "L04-U01.block3",
+            "L04-U01.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U01.block1"
+      ],
+      "connectionRefs": [
+        "L04-U01.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U01.block0",
+          "type": "connection",
+          "body": "I think we can meet if the rain stops.（雨がやめば会えると思う）から、I think、we can meet、the rain stops の三部分を切り出してみます。どれにも主語と動詞が見つかります。では「私が考える」「私たちが会える」「雨がやむ」を三つとも独立した事実として記録してよいでしょうか。最後の一つは条件を述べただけで、雨の予報すら聞かされていません。"
+        },
+        {
+          "id": "L04-U01.block1",
+          "type": "mechanism",
+          "body": "元の文を作る順序を考えます。まず「会える」に条件を付け、「雨がやめば会える」という一つの案を組み立てます。次に、その案全体を「私はそう思う」の「そう」に相当する位置に置きます。内側の動詞にも主語がありますが、外側で何の仕事をするかは別の問題です。主語と動詞のまとまりが別のまとまりの部品になることを、節の埋め込みと呼びます。"
+        },
+        {
+          "id": "L04-U01.block2",
+          "type": "evidence",
+          "body": "Cambridge の English Grammar Today は、主節が単独で文になれることと、従属節がほかの部分に依存することを対比しています。従属節にも時制が表される場合があり、if の付いた条件も例に含まれます。ここで stops に現在形の印があっても、それを含む条件が独立した報告になるとは限りません。"
+        },
+        {
+          "id": "L04-U01.block3",
+          "type": "alternative",
+          "body": "もっと単純に「一番前の主語と動詞だけが主節」とする方法はどうでしょう。If the rain stops, I think we can meet.（雨がやめば、会えると思う）と条件を冒頭に出すと、この方法は雨の話を主節と誤認します。if を捨てずにまとまりを追う方法なら、語順が違っても条件の内容を回収できます。ただし条件の位置を変えれば、何を先に話題にするかは変わります。"
+        },
+        {
+          "id": "L04-U01.block4",
+          "type": "limitations",
+          "body": "さらに、条件が「会う」ことに掛かるのか、「判断する」ことに掛かるのかは文脈にも左右されます。実行条件を先に相談しているのか、ある情報が得られた後で判断し直す話なのかを確かめる必要があります。節の境界を見つけることは、どの報告を独立させてよいかを調べる第一歩です。相手が実際に会う約束をしたかまで、動詞の数だけで判定することはできません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U01.claim",
+          "statement": "従属節にも時制を持つものがあり、if で始まる節は主節の前にも現れる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finaleClause",
+              "locator": "Main (independent) clauses and subordinate (dependent) clauses",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "節の形式だけでは、条件の掛かり先や話者の約束の有無を常に確定できない。",
+          "blockRef": "L04-U01.block2"
+        }
+      ],
+      "sourceRefs": [
+        "finaleClause"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

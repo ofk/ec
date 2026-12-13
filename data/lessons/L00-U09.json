@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primaryGuide",
+    "ngsl",
+    "wordClass"
+  ],
+  "introduction": "ファイル名の先頭に情報が増えても、何を選べばよいかを見失わないようにします。語を足せる場所と、まとめて取り替えられる範囲を調べます。",
+  "words": [
+    {
+      "id": "new.recent",
+      "lemma": "new",
+      "pos": "形容詞",
+      "ipa": "/nuː/",
+      "forms": [
+        "new"
+      ],
+      "syllables": 1,
+      "stress": "一音節。米語の一例。",
+      "meaning": "新しい。",
+      "register": "古いものと区別するときに使う。",
+      "pattern": "a new file",
+      "exampleRef": "L00-U09.s1",
+      "selection": "NGSL 1.2 見出し順位 79。語義別の順位は不明。変更対象と操作を分けて読むために選んだ語。",
+      "audio": {
+        "id": "L00-U09-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "cf7a95cd9a3ef5beac1b7ae5c26d4f82e461b8968beb8b7994289639fa6b3926"
+      }
+    },
+    {
+      "id": "file.document",
+      "lemma": "file",
+      "pos": "名詞",
+      "ipa": "/faɪl/",
+      "forms": [
+        "file",
+        "files"
+      ],
+      "syllables": 1,
+      "stress": "ここでは一音節。母音を滑らせて l へ。",
+      "meaning": "情報をまとめたファイル。",
+      "register": "書類にも電子データにも使う。",
+      "pattern": "the file",
+      "exampleRef": "L00-U09.s1",
+      "selection": "NGSL 1.2 見出し順位 835。語義別の順位は不明。変更対象と操作を分けて読むために選んだ語。",
+      "audio": {
+        "id": "L00-U09-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "fb1eced2ea7ad91f8399a47c95bc7bd395565c1af11f56e6bafb561a2df1598e"
+      }
+    },
+    {
+      "id": "the.known",
+      "lemma": "the",
+      "pos": "冠詞",
+      "ipa": "/ðə/",
+      "forms": [
+        "the"
+      ],
+      "syllables": 1,
+      "stress": "子音の前では通常弱く読む。",
+      "meaning": "相手も特定できる物を指す印。",
+      "register": "物が一つに決まる場面。",
+      "pattern": "the new ＋ 名詞",
+      "exampleRef": "L00-U09.s1",
+      "selection": "NGSL 1.2 見出し順位 1。語義別の順位は不明。変更対象と操作を分けて読むために選んだ語。",
+      "audio": {
+        "id": "L00-U09-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "ecf9f8ae28696fb05b237e481dfc2132c8071a73d4f69a0dae0bae4d8823d870"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L00-U09.phrases",
+      "form": "the ＋ new ＋ 名詞",
+      "meaning": "名詞を中心とするまとまりを名詞句と呼びます。",
+      "conditions": "new は物の性質を絞り、the はどれか分かるという前提を置きます。",
+      "contrast": "We check the new file. は私たちが新しいファイルを確認する文。check 以下は動作を述べる動詞句、the 以下はその中に入った名詞句です。",
+      "exampleRef": "L00-U09.s1"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L00-U09.sound.grouping",
+      "rule": "the new file は一まとまりで読みます。切れ目は必ずしも無音ではありません。",
+      "contrast": "名詞句を読み上げるときは途中の the のすぐ後で息を継がず、次の項目との境界で区切ります。",
+      "exampleRef": "L00-U09.s1"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L00-U09.s1",
+      "en": "The new file.",
+      "ja": "例の新しいファイル。",
+      "analysis": "中心は file。new を取っても種類は変わりません。",
+      "constructionRefs": [
+        "L00-U09.phrases"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "new",
+          "senseRef": "new.recent"
+        },
+        {
+          "surface": "file",
+          "senseRef": "file.document"
+        }
+      ],
+      "audio": {
+        "id": "L00-U09-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "d48772e9ebd25754957e1cf23c54ad39b91a562eb6a34194fc91165493862a4e"
+      }
+    },
+    {
+      "id": "L00-U09.s2",
+      "en": "A new file.",
+      "ja": "新しいファイル一つ。",
+      "analysis": "初めて候補を提示します。",
+      "constructionRefs": [
+        "L00-U09.phrases"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "new",
+          "senseRef": "new.recent"
+        },
+        {
+          "surface": "file",
+          "senseRef": "file.document"
+        }
+      ],
+      "audio": {
+        "id": "L00-U09-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6a04af0679ea3f38a6262f7953a64e7ff7247f2168cd9d2b84193ee505fc9429"
+      }
+    },
+    {
+      "id": "L00-U09.s3",
+      "en": "The new book. The file.",
+      "ja": "例の新しい本。例のファイル。",
+      "analysis": "新しいのは最初の物です。",
+      "constructionRefs": [
+        "L00-U09.phrases"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "new",
+          "senseRef": "new.recent"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "file",
+          "senseRef": "file.document"
+        }
+      ],
+      "audio": {
+        "id": "L00-U09-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "f6cf41b2a818bc72ebd52c379669889e5c10be652f1151c1b464296cd7305fd6"
+      }
+    },
+    {
+      "id": "L00-U09.s4",
+      "en": "The book. The new file.",
+      "ja": "例の本。例の新しいファイル。",
+      "analysis": "今度は二番目の物が新しいと明示されます。",
+      "constructionRefs": [
+        "L00-U09.phrases"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "book",
+          "gloss": "本"
+        },
+        {
+          "surface": "The",
+          "senseRef": "the.known"
+        },
+        {
+          "surface": "new",
+          "senseRef": "new.recent"
+        },
+        {
+          "surface": "file",
+          "senseRef": "file.document"
+        }
+      ],
+      "audio": {
+        "id": "L00-U09-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "6866df9beaea256fa2b0071dfc706177d17e04c494a85b9f00fb0db884666467"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L00-U09.diagnosis",
+      "stage": "diagnosis",
+      "prompt": "the new file はそれだけで何かを実行する指示ですか。",
+      "answer": "対象を名指しただけです。",
+      "reason": "動作を指定する語がありません。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.explanation",
+      "stage": "explanation",
+      "prompt": "古い版と新しい版の二つがある場合、なぜ the file だけでは困りますか。",
+      "answer": "二つともファイルだからです。the new file なら新しい方に絞れます。",
+      "reason": "名詞が種類を、形容詞が追加の条件を与えます。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading",
+        "L00-U09.goal.listening",
+        "L00-U09.goal.writing",
+        "L00-U09.goal.speaking"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.worked",
+      "stage": "worked",
+      "prompt": "We check the new file. のうち、確認する対象だけを抜き出します。",
+      "answer": "the new file。",
+      "reason": "check は「確認する」。後ろの三語がその対象です。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.completion",
+      "stage": "completion",
+      "prompt": "既に話題の新しいファイルなら ___ new file の最初に何を置きますか。",
+      "answer": "the。",
+      "reason": "相手もどれか分かる設定です。",
+      "objectiveRefs": [
+        "L00-U09.goal.writing"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.retrieval",
+      "stage": "retrieval",
+      "prompt": "新しいファイルを初めて紹介し、次に同じものを特定して言い直します。各まとまりを一息で。",
+      "answer": "A new file. The new file.",
+      "reason": "同じ物でも共有した後は冠詞が変わります。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading",
+        "L00-U09.goal.listening",
+        "L00-U09.goal.writing",
+        "L00-U09.goal.speaking"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.processing",
+      "stage": "processing",
+      "prompt": "We check the new book. から動詞句と、その中の名詞句を抜き出します。",
+      "answer": "check the new book ／ the new book。",
+      "reason": "対象が本に変わってもまとまりの関係は同じです。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.listening",
+      "stage": "listening",
+      "prompt": "二項目を聞き、new が付く対象だけを日本語で答えます。",
+      "answer": "本。",
+      "reason": "切れ目の後ろは the file だけです。",
+      "objectiveRefs": [
+        "L00-U09.goal.listening"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ],
+      "sentenceRef": "L00-U09.s3"
+    },
+    {
+      "id": "L00-U09.writing",
+      "stage": "writing",
+      "prompt": "二つあるうちの新しい方のファイルを指すラベルを書きます。",
+      "answer": "The new file.",
+      "reason": "どれか共有できるので the を置きます。",
+      "objectiveRefs": [
+        "L00-U09.goal.writing"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.speaking",
+      "stage": "speaking",
+      "prompt": "本と新しいファイルを別々の項目として告げてください。",
+      "answer": "The book. ／ The new file.",
+      "reason": "区切りを book の後に置き、二項目目に new を収めます。",
+      "objectiveRefs": [
+        "L00-U09.goal.speaking"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.repetition",
+      "stage": "repetition",
+      "prompt": "区切りを保って復唱し、新しいのはどちらか即答できたら紙を伏せます。",
+      "answer": "The book. The new file.",
+      "reason": "the が次の項目の始まりを知らせます。",
+      "objectiveRefs": [
+        "L00-U09.goal.speaking"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ],
+      "sentenceRef": "L00-U09.s4"
+    },
+    {
+      "id": "L00-U09.revisit",
+      "stage": "revisit",
+      "prompt": "file、new、the を並べ直します。続いて冠詞だけを替えて、初めての一つとして読みます。",
+      "answer": "the new file → a new file。",
+      "reason": "中心の名詞とその条件は同じです。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading",
+        "L00-U09.goal.listening",
+        "L00-U09.goal.writing",
+        "L00-U09.goal.speaking"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    },
+    {
+      "id": "L00-U09.transfer",
+      "stage": "transfer",
+      "prompt": "入荷したばかりの袋と、既に話題の新しいファイルを二つの札に分けます。袋は初めて紹介します。",
+      "answer": "A new bag. ／ The new file.",
+      "reason": "初めての袋には a、特定済みのファイルには the。new 自体は冠詞を決めません。",
+      "objectiveRefs": [
+        "L00-U09.goal.reading",
+        "L00-U09.goal.listening",
+        "L00-U09.goal.writing",
+        "L00-U09.goal.speaking"
+      ],
+      "targets": [
+        "new.recent",
+        "file.document",
+        "the.known",
+        "L00-U09.phrases",
+        "L00-U09.sound.grouping"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L00-U09.column",
+      "title": "まとまりの中にまとまりがある",
+      "category": "文法と解釈",
+      "depth": "phenomenon",
+      "summaryQuestion": "the new file の中心は、なぜ聞き取りで一番目立つ語とは限らないか。",
+      "requiredUnitRefs": [
+        "L00-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L00-U09.goal.reading",
+        "L00-U09.goal.listening"
+      ],
+      "questions": [
+        {
+          "question": "the new file の中心は、なぜ聞き取りで一番目立つ語とは限らないか。",
+          "answerRefs": [
+            "L00-U09.b1",
+            "L00-U09.b2",
+            "L00-U09.b3",
+            "L00-U09.b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L00-U09.b1"
+      ],
+      "connectionRefs": [
+        "L00-U09.b0"
+      ],
+      "blocks": [
+        {
+          "id": "L00-U09.b0",
+          "type": "connection",
+          "body": "古い版を開こうとする相手に the NEW file と言い直す。音で一番目立つのは new だ。ところがファイルと本を取り違えた相手には the new FILE と言う方が役に立つ。二つの発話で、指そうとした物は同じままでもよい。何を訂正したいかによって強調する場所が動いたためだ。"
+        },
+        {
+          "id": "L00-U09.b1",
+          "type": "mechanism",
+          "body": "句の中心に当たる語を主要部と呼ぶ。中心を決める基準を「そのまとまりが何の仲間として扱われるか」に置いてみる。the new file の指す物はファイルの一種だ。new を落とせばどのファイルかは曖昧になり得るが、対象の種類は保たれる。file を book に替えれば、同じ形容詞と冠詞が付いていても本を選ぶことになる。強さの調節と語の置換で、動く性質が異なる。"
+        },
+        {
+          "id": "L00-U09.b2",
+          "type": "evidence",
+          "body": "English Grammar Today の句の説明では、名詞や動詞などが主要部となり、その前後に別の語句を伴う。本章の We check the new file. では、check から始まるまとまりが動作を述べる。その内部で file を中心とした三語がひとまとまりの対象になる。外側と内側の二つの中心を区別することで、物だけを替える操作と作業を替える操作が別だと表せる。"
+        },
+        {
+          "id": "L00-U09.b3",
+          "type": "alternative",
+          "body": "では最後の語を中心にすればいつでも十分か。the file on the desk（机の上のファイル）という言い方を考える。on the desk は置き場所を足した部分で、最後は desk（机）だが、探す物は机にはならない。最後の語を取る方法が先ほど成功したのは、中心の後ろに条件を足していなかったためだ。"
+        },
+        {
+          "id": "L00-U09.b4",
+          "type": "limitations",
+          "body": "一方、名詞を落とせるかだけを判定基準にしても、会話で省略される情報が混じる。ここで扱ったのは物の種類を保つ置換と、訂正による強調の移動という二つの観察である。冠詞と名詞の階層をどんな理論で記述するかまでを決める証拠ではない。まず何を頼まれたか、次にどの性質が対比されたかを分けて聞こう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L00-U09.evidence0",
+          "statement": "名詞句の主要部に対し、その前後に別の語句が付く場合がある。",
+          "limitations": "この説明は全ての統語理論を比較した結論ではない。",
+          "status": "established",
+          "blockRef": "L00-U09.b2",
+          "evidence": [
+            {
+              "sourceRef": "wordClass",
+              "locator": "Phrase classes、head と前後の要素",
+              "relation": "本文の照合対象は「名詞句の主要部に対し、その前後に別の語句が付く場合がある。」。独自例の効果は評価対象外。"
+            }
+          ]
+        }
+      ],
+      "sourceRefs": [
+        "wordClass"
+      ],
+      "reviewStatus": "pending"
+    }
+  ],
+  "summary": "品名を先に確かめ、条件をまとめます。次回は new の位置を動かし、どちらの物を限定しているかを声だけで復元します。"
+}

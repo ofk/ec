@@ -1,0 +1,584 @@
+{
+  "id": "L03-U12",
+  "schemaVersion": 1,
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "junior",
+    "cgAdv12"
+  ],
+  "introduction": "一つの告知から、事実、提案、未決事項を区別します。聞き手として確認し、次は提案する側として、反対があっても相談を続けられるようにします。",
+  "summary": "短い文章で問題と代案をまとめ、別の人の質問に答えられたら段階の総合評価に進む準備です。章試験の結果と段階修了の判定は別です。",
+  "words": [
+    {
+      "id": "L03-U12.idea.proposal",
+      "lemma": "idea",
+      "forms": [
+        "idea",
+        "ideas"
+      ],
+      "ipa": "/aɪˈdiːə/",
+      "pos": "名詞",
+      "syllables": 3,
+      "stress": "二番目の音節に強勢。",
+      "meaning": "考え・提案",
+      "register": "実行案を話すとき。",
+      "selection": "NGSL 1.2 見出し順位 251。語義別頻度は不明。A2前半の統合課題の対象。",
+      "pattern": "a good idea",
+      "exampleRef": "L03-U12-line1",
+      "audio": {
+        "id": "L03-U12-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "3fd9332e5cbe70ace2e73764abf9b82e6131cfe8d98796ad7998f521b6b9c552"
+      }
+    },
+    {
+      "id": "L03-U12.agree.accept",
+      "lemma": "agree",
+      "forms": [
+        "agree",
+        "agrees",
+        "agreed"
+      ],
+      "ipa": "/əˈɡriː/",
+      "pos": "動詞",
+      "syllables": 2,
+      "stress": "後半が強い。",
+      "meaning": "同意する",
+      "register": "考えが一致した部分を示します。",
+      "selection": "NGSL 1.2 見出し順位 420。語義別頻度は不明。A2前半の統合課題の対象。",
+      "pattern": "agree with you",
+      "exampleRef": "L03-U12-line2",
+      "audio": {
+        "id": "L03-U12-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "bf54ef69fe4ee7188e235062f3be7cd639bca3e4d4989f8372130b4bcb163280"
+      }
+    },
+    {
+      "id": "L03-U12.instead.alternative",
+      "lemma": "instead",
+      "forms": [
+        "instead"
+      ],
+      "ipa": "/ɪnˈstɛd/",
+      "pos": "副詞",
+      "syllables": 2,
+      "stress": "後ろの音節を強く。",
+      "meaning": "その代わりに",
+      "register": "先に話題に出た行動を別案に替える場合。",
+      "selection": "NGSL 1.2 見出し順位 553。語義別頻度は不明。A2前半の統合課題の対象。",
+      "pattern": "use the hall instead",
+      "exampleRef": "L03-U12-line3",
+      "audio": {
+        "id": "L03-U12-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "58954eafad412554e7351f1a82d10856bb291feae55a3d568ca423b49537c409"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L03-U12-line1",
+      "en": "Your idea sounds good.",
+      "ja": "あなたの案はよさそうです。",
+      "analysis": "sounds good は話を聞いて好ましいと伝える定型表現です。",
+      "tokens": [
+        {
+          "surface": "Your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "idea",
+          "senseRef": "L03-U12.idea.proposal"
+        },
+        {
+          "surface": "sounds",
+          "gloss": "〜のように感じられる"
+        },
+        {
+          "surface": "good",
+          "gloss": "良い"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U12.suggestion"
+      ],
+      "audio": {
+        "id": "L03-U12-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1994bf645ef2f24d91707f020cc59364163cf3f9b67a532f8a6119f33f14d25e"
+      }
+    },
+    {
+      "id": "L03-U12-line2",
+      "en": "I agree with Jo about the time.",
+      "ja": "時刻についてはジョーに賛成です。",
+      "analysis": "with が相手、about が同意の及ぶ話題です。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "agree",
+          "senseRef": "L03-U12.agree.accept"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜の付いた・〜と"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名ジョー"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U12.suggestion"
+      ],
+      "audio": {
+        "id": "L03-U12-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "969e59831bbf0950ebe22fae43c0cc61341e8342800fd994b639dd7ce0cb6609"
+      }
+    },
+    {
+      "id": "L03-U12-line3",
+      "en": "The park is wet. Let's meet in the hall instead.",
+      "ja": "公園はぬれています。代わりにホールで会いましょう。",
+      "analysis": "公園が先に出ているので代わりの場所が分かります。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "park",
+          "gloss": "公園"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜だ・いる"
+        },
+        {
+          "surface": "wet",
+          "gloss": "ぬれた"
+        },
+        {
+          "surface": "Let's",
+          "gloss": "〜しよう"
+        },
+        {
+          "surface": "meet",
+          "gloss": "会う"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "instead",
+          "senseRef": "L03-U12.instead.alternative"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U12.suggestion"
+      ],
+      "audio": {
+        "id": "L03-U12-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2033088f0480d81d458f2933bfeafdfc2ddf858e7fe6f9fe4d02651bd0ac5c93"
+      }
+    },
+    {
+      "id": "L03-U12-line4",
+      "en": "I agree about the day, but not the time.",
+      "ja": "日には賛成ですが、時刻には賛成しません。",
+      "analysis": "同じ提案の二つの部分を分けています。",
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "agree",
+          "senseRef": "L03-U12.agree.accept"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "day",
+          "gloss": "日"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "not",
+          "gloss": "否定"
+        },
+        {
+          "surface": "the",
+          "gloss": "文脈で決まる対象"
+        },
+        {
+          "surface": "time",
+          "gloss": "時間"
+        }
+      ],
+      "constructionRefs": [
+        "L03-U12.suggestion"
+      ],
+      "audio": {
+        "id": "L03-U12-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "e606546e644e7a7220ca2bbaedb88a335f237e43ab0d7a149c2b3ed31c19e4fd"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L03-U12.suggestion",
+      "form": "I agree with 人 about 話題 ／ Let's＋動詞＋instead",
+      "meaning": "提案の一部に同意し、他の点は別案に替えられます。That sounds good. は「よさそうですね」、How about Sunday? は「日曜はどうですか」という短い提案です。",
+      "conditions": "agree は動詞なので I agree. と言えます。同意する人と同意した部分を分けると、会話を続けやすくなります。",
+      "contrast": "a good idea は好意的な評価。実行を確定するには日や場所を改めて確認します。",
+      "exampleRef": "L03-U12-line2"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L03-U12.sound.response",
+      "rule": "I agree about the DAY, but not the TIME. では対照を作る二語を際立たせます。",
+      "contrast": "I を強めれば自分の立場を他の人と対比できます。声の強さだけで賛否を決めず、否定も確認します。",
+      "exampleRef": "L03-U12-line4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "L03-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "That sounds good. だけで集合時刻は決まりますか。",
+      "answer": "決まりません。",
+      "reason": "提案を評価したことと時刻を伝えたことは別です。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading"
+      ],
+      "targets": [
+        "L03-U12.suggestion"
+      ]
+    },
+    {
+      "id": "L03-U12-explanation",
+      "stage": "explanation",
+      "prompt": "「I agree with 人 about 話題 ／ Let's＋動詞＋instead」の組み立て方を説明し、例を音でも比べてください。",
+      "answer": "提案の一部に同意し、他の点は別案に替えられます。That sounds good. は「よさそうですね」、How about Sunday? は「日曜はどうですか」という短い提案です。　a good idea ／ agree with you ／ use the hall instead",
+      "reason": "a good idea は好意的な評価。実行を確定するには日や場所を改めて確認します。 I を強めれば自分の立場を他の人と対比できます。声の強さだけで賛否を決めず、否定も確認します。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-listening",
+        "L03-U12-goal-writing",
+        "L03-U12-goal-speaking"
+      ],
+      "targets": [
+        "L03-U12.idea.proposal",
+        "L03-U12.agree.accept",
+        "L03-U12.instead.alternative",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ]
+    },
+    {
+      "id": "L03-U12-worked",
+      "stage": "worked",
+      "prompt": "次の英文で判断の鍵になる語句を探します。I agree with Jo about the time.",
+      "answer": "I agree with Jo about the time.　時刻についてはジョーに賛成です。",
+      "reason": "with が相手、about が同意の及ぶ話題です。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-writing"
+      ],
+      "targets": [
+        "L03-U12.agree.accept",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ],
+      "sentenceRef": "L03-U12-line2"
+    },
+    {
+      "id": "L03-U12-completion",
+      "stage": "completion",
+      "prompt": "「あなたに賛成です」I agree ___ you.",
+      "answer": "with",
+      "reason": "人を受ける前置詞を選びます。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-writing"
+      ],
+      "targets": [
+        "L03-U12.suggestion"
+      ]
+    },
+    {
+      "id": "L03-U12-retrieval",
+      "stage": "retrieval",
+      "prompt": "画面を隠します。「考え・提案、同意する、その代わりに」をそれぞれ英語で言い、短い用例と一緒に書いてください。声に出すときは「I agree about the DAY, but not the TIME. では対照を作る二語を際立たせます。」を意識します。",
+      "answer": "idea /aɪˈdiːə/ ／ agree /əˈɡriː/ ／ instead /ɪnˈstɛd/。例　a good idea ／ agree with you ／ use the hall instead",
+      "reason": "agree は動詞なので I agree. と言えます。同意する人と同意した部分を分けると、会話を続けやすくなります。 I を強めれば自分の立場を他の人と対比できます。声の強さだけで賛否を決めず、否定も確認します。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-listening",
+        "L03-U12-goal-writing",
+        "L03-U12-goal-speaking"
+      ],
+      "targets": [
+        "L03-U12.idea.proposal",
+        "L03-U12.agree.accept",
+        "L03-U12.instead.alternative",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ]
+    },
+    {
+      "id": "L03-U12-processing",
+      "stage": "processing",
+      "prompt": "The hall is closed on Friday. The park is open. Let's have our class there instead. 告知の事情と提案の概要を二点でまとめます。",
+      "answer": "金曜のホールは休み。代わりに開いている公園で授業をしようという提案です。",
+      "reason": "there は直前の park、instead は元の会場からの変更を表します。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading"
+      ],
+      "targets": [
+        "L03-U12.suggestion"
+      ]
+    },
+    {
+      "id": "L03-U12-listening",
+      "stage": "listening",
+      "prompt": "最初の予定を変える理由と新しい場所を聞き取ってください。",
+      "answer": "公園がぬれているため、ホールを提案。　The park is wet. Let's meet in the hall instead.　公園はぬれています。代わりにホールで会いましょう。",
+      "reason": "理由を先に、新しい場所を後に述べています。",
+      "objectiveRefs": [
+        "L03-U12-goal-listening"
+      ],
+      "targets": [
+        "L03-U12.instead.alternative",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ],
+      "sentenceRef": "L03-U12-line3"
+    },
+    {
+      "id": "L03-U12-writing",
+      "stage": "writing",
+      "prompt": "関心のある活動を一つ挙げ、予定が合わない事情と代案を三文で書きます。活動名は自分で変えてください。",
+      "answer": "I like reading. I work on Friday. Let's meet on Sunday instead.",
+      "reason": "関心、障害、変更点を一つずつ書きます。曜日の頭は大文字です。",
+      "objectiveRefs": [
+        "L03-U12-goal-writing"
+      ],
+      "targets": [
+        "L03-U12.suggestion"
+      ]
+    },
+    {
+      "id": "L03-U12-speaking",
+      "stage": "speaking",
+      "prompt": "準備なしで「土曜の午後に集まろう」に日だけ賛成して別の時間を尋ねます。相手の返事が「朝ならよい」なら、その場で皆に案を二文で発表します。",
+      "answer": "I agree about the day. How about the morning?　発表例　Saturday is fine. Let's meet in the morning because we're both free.",
+      "reason": "対話では質問を返し、発表では参加できる二人の事情を根拠にします。",
+      "objectiveRefs": [
+        "L03-U12-goal-speaking"
+      ],
+      "targets": [
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ]
+    },
+    {
+      "id": "L03-U12-repetition",
+      "stage": "repetition",
+      "prompt": "音声を聞き、意味を思い浮かべてから、ひとまとまりで言い直します。I を強めれば自分の立場を他の人と対比できます。声の強さだけで賛否を決めず、否定も確認します。",
+      "answer": "I agree about the day, but not the time.　日には賛成ですが、時刻には賛成しません。",
+      "reason": "同じ提案の二つの部分を分けています。 内容を落とさず滑らかに言えたら、自分の場面に移ります。",
+      "objectiveRefs": [
+        "L03-U12-goal-listening",
+        "L03-U12-goal-speaking"
+      ],
+      "targets": [
+        "L03-U12.agree.accept",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ],
+      "sentenceRef": "L03-U12-line4"
+    },
+    {
+      "id": "L03-U12-revisit",
+      "stage": "revisit",
+      "prompt": "別の作業を一つ挟んでから「I agree with 人 about 話題 ／ Let's＋動詞＋instead」を口頭で再現します。さらに idea・agree・instead を使う短い表現を一つずつ書き、どの意味で使ったかと一緒に録音してください。",
+      "answer": "a good idea ／ agree with you ／ use the hall instead。音の確認　idea /aɪˈdiːə/ ／ agree /əˈɡriː/ ／ instead /ɪnˈstɛd/",
+      "reason": "考え・提案、同意する、その代わりに。I agree about the DAY, but not the TIME. では対照を作る二語を際立たせます。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-listening",
+        "L03-U12-goal-writing",
+        "L03-U12-goal-speaking"
+      ],
+      "targets": [
+        "L03-U12.idea.proposal",
+        "L03-U12.agree.accept",
+        "L03-U12.instead.alternative",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ]
+    },
+    {
+      "id": "L03-U12-transfer",
+      "stage": "transfer",
+      "prompt": "勉強会を外で行う案が出ました。発想と日時には賛成でも、雨なら会場を室内に変える案を出します。 この場面のメモを作り、口頭でも伝えます。章の語をすべて使い、録音を聞き直して要点を復元してください。",
+      "answer": "That's a good idea. I agree about the day and time. If it rains, let's use the hall instead.",
+      "reason": "同意の範囲を明示したうえで、場所だけを条件付きで変更しています。 I agree about the DAY, but not the TIME. では対照を作る二語を際立たせます。",
+      "objectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-listening",
+        "L03-U12-goal-writing",
+        "L03-U12-goal-speaking"
+      ],
+      "targets": [
+        "L03-U12.idea.proposal",
+        "L03-U12.agree.accept",
+        "L03-U12.instead.alternative",
+        "L03-U12.suggestion",
+        "L03-U12.sound.response"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L03-U12-column",
+      "title": "賛成はどこまでを引き受けるのか",
+      "category": "英語学",
+      "depth": "phenomenon",
+      "summaryQuestion": "I agree. という返事を聞いただけで、相手は作業まで引き受けたと考えてよいか。",
+      "requiredUnitRefs": [
+        "L03-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L03-U12-goal-reading",
+        "L03-U12-goal-writing"
+      ],
+      "questions": [
+        {
+          "question": "I agree. という返事を聞いただけで、相手は作業まで引き受けたと考えてよいか。",
+          "answerRefs": [
+            "L03-U12-column-b1",
+            "L03-U12-column-b2",
+            "L03-U12-column-b3",
+            "L03-U12-column-b4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L03-U12-column-b1"
+      ],
+      "connectionRefs": [
+        "L03-U12-column-b0"
+      ],
+      "blocks": [
+        {
+          "id": "L03-U12-column-b0",
+          "type": "connection",
+          "body": "「金曜に会議を開こう。会場はジョーが取るとよいのでは」と話したあとで、ジョーが I agree.（賛成です）と言いました。翌朝、誰も会場を予約していません。聞き損ねた単語は一つもないのに、どうして担当を巡って認識のずれが起きるのでしょうか。"
+        },
+        {
+          "id": "L03-U12-column-b1",
+          "type": "mechanism",
+          "body": "最初の発言を分けます。金曜という日の選択、会議を開くという行動、会場を確保する必要、担当者の候補です。I agree. には、何に賛成したかを示す語がありません。話の焦点が日程なら日だけを、担当者選びならジョーが取るという案を、聞き手が補って理解する余地があります。I agree about the day.（日には賛成だ）と言うと、少なくとも日程についての答えは確かになります。"
+        },
+        {
+          "id": "L03-U12-column-b2",
+          "type": "evidence",
+          "body": "Cambridge Dictionary の agree の項には、同じ意見を持つという使い方と、提案を受け入れる、あるいは相談して決めるという使い方があります。この違いに注目すると、日程が適切だと評価することと、自分が予約することに同意したと伝えることを分けられます。さらに同じ辞書では数値などが一致する場合も扱います。二つの集計表が一致しても、表は約束などしません。何が何と一致しているのかは、主語と後続の表現を合わせて絞る必要があります。"
+        },
+        {
+          "id": "L03-U12-column-b3",
+          "type": "alternative",
+          "body": "一方、短い返事には何の効力もないという読みも強すぎます。「ジョー、会場の予約をお願いする案でいいですか」と直接聞かれた直後なら、I agree. を引き受けの返事と解釈する理由は大きくなります。直前の問いが一つの選択肢まで絞っているからです。語の意味をいくつ辞書から集めても、どの問いに答えたかが分からなければ判断は残ります。"
+        },
+        {
+          "id": "L03-U12-column-b4",
+          "type": "limitations",
+          "body": "実務では I'll book the room.（私が部屋を予約します）まで言い足すと担当が明示されます。それでも予約が既に完了したことにはなりません。意見の一致、行動の引き受け、実際の完了という三段階を別々に確かめることで、曖昧な返答のどこを聞き返すべきか分かります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L03-U12-column-claim",
+          "statement": "agree は意見の一致や提案の受入れ、複数の情報が一致することにも使われる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "cgAdv12",
+              "locator": "agree verb の HAVE THE SAME OPINION、SAY YES、BE THE SAME",
+              "relation": "記述と用例の対照。本文の応用例は本教材で作成。"
+            }
+          ],
+          "limitations": "個々の会話で何が約束されたかは語義だけで判定できない。",
+          "blockRef": "L03-U12-column-b2"
+        }
+      ],
+      "sourceRefs": [
+        "cgAdv12"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}

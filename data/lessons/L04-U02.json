@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "id": "L04-U02",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ngsl",
+    "primary",
+    "junior",
+    "finalePassive"
+  ],
+  "introduction": "修理の連絡で、作業中の人、壊れた物、既に終わった作業を分けます。どこまで担当者が分かるかにも注意してください。",
+  "summary": "名詞に「する側」「影響を受ける側」を書き、文全体で時を担う語に印を付けてください。",
+  "words": [
+    {
+      "id": "L04-U02.build.construct",
+      "lemma": "build",
+      "forms": [
+        "build",
+        "builds",
+        "built",
+        "building"
+      ],
+      "ipa": "/bɪld/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "建てる、造る",
+      "pos": "動詞",
+      "register": "建物や橋などを造る場面で使います。",
+      "pattern": "build a bridge",
+      "selection": "NGSL 1.2 見出し順位 221。語義別の順位は不明。工事中の場所と壊れた設備を特定するために選んだ語。",
+      "exampleRef": "L04-U02.line0",
+      "audio": {
+        "id": "L04-U02-audio-1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "2ade5465af0d132106d5821c666b5cd8c7bd209161d13c0999a273c09425be57"
+      }
+    },
+    {
+      "id": "L04-U02.break.damage",
+      "lemma": "break",
+      "forms": [
+        "break",
+        "breaks",
+        "broke",
+        "broken",
+        "breaking"
+      ],
+      "ipa": "/breɪk/",
+      "syllables": 1,
+      "stress": "一音節。",
+      "meaning": "壊す、壊れる",
+      "pos": "動詞",
+      "register": "原因を述べる場合にも、物の変化を述べる場合にも使えます。",
+      "pattern": "a broken door",
+      "selection": "NGSL 1.2 見出し順位 368。語義別の順位は不明。工事中の場所と壊れた設備を特定するために選んだ語。",
+      "exampleRef": "L04-U02.line1",
+      "audio": {
+        "id": "L04-U02-audio-2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "0894c687cf078f7451cfce7d91d2a9d0269adc33e497bf3e4ce1dca88efb467f"
+      }
+    },
+    {
+      "id": "L04-U02.repair.fix",
+      "lemma": "repair",
+      "forms": [
+        "repair",
+        "repairs",
+        "repaired",
+        "repairing"
+      ],
+      "ipa": "/rɪˈpɛr/",
+      "syllables": 2,
+      "stress": "後ろに強勢。",
+      "meaning": "修理する",
+      "pos": "動詞",
+      "register": "壊れた物を目的語に取ります。",
+      "pattern": "repair a bike",
+      "selection": "NGSL 1.2 見出し順位 1878。語義別の順位は不明。工事中の場所と壊れた設備を特定するために選んだ語。",
+      "exampleRef": "L04-U02.line2",
+      "audio": {
+        "id": "L04-U02-audio-3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "08a8f96e5cc64e78609bbbfe9a64cc41698ab2e0a06a4b149a5b9e346c99fab9"
+      }
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L04-U02.passive",
+      "form": "名詞＋現在分詞句／過去分詞＋名詞／主語＋be＋過去分詞",
+      "meaning": "the people building a bridge は「橋を造っている人たち」。人が造る側です。a broken door は「壊れたドア」。ドアは変化を受けた側です。The door was repaired. は「ドアが修理された」と出来事を述べます。",
+      "conditions": "進行中の行為を名詞に付けるときは -ing 形に続く目的語も含めます。過去分詞は build → built、break → broken、repair → repaired。受け身の時制は is や was など be が担います。",
+      "contrast": "broken 自体には「昨日」という時の指定はありません。The door was repaired by Jo. の by Jo は「ジョーによって」。これがなければ、誰が修理したかは文だけでは決まりません。",
+      "exampleRef": "L04-U02.line0"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L04-U02.sound.participle",
+      "rule": "built /bɪlt/ の語末は /l/ と /t/ が続きます。repaired /rɪˈpɛrd/ の語尾は /d/ で、母音一つを足しません。",
+      "contrast": "broken は二音節です。built の末尾に母音を加えて二音節にしないようにします。",
+      "exampleRef": "L04-U02.line0"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L04-U02.line0",
+      "en": "The bridge was built by our team.",
+      "ja": "その橋は私たちの班が造りました。",
+      "analysis": "橋を出発点にして、was built で過去の出来事を、by our team で担当を表します。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bridge",
+          "gloss": "橋"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "built",
+          "senseRef": "L04-U02.build.construct"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜によって"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "team",
+          "gloss": "班"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U02.passive"
+      ],
+      "audio": {
+        "id": "L04-U02-audio-4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "a4cfc00891e44c9ffbb06677c0e1e6767274be00841fe0b2aaf5e3bc482280ac"
+      }
+    },
+    {
+      "id": "L04-U02.line1",
+      "en": "The people building the shop found a broken window.",
+      "ja": "店を建てている人たちが、壊れた窓を見つけました。",
+      "analysis": "building the shop は people に、broken は window に付きます。文の中心の動作は found です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "building",
+          "senseRef": "L04-U02.build.construct"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "shop",
+          "gloss": "店"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "broken",
+          "senseRef": "L04-U02.break.damage"
+        },
+        {
+          "surface": "window",
+          "gloss": "窓"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U02.passive"
+      ],
+      "audio": {
+        "id": "L04-U02-audio-5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "9ba177396ca88bf47f8267650bbdcea06bd530a59309a1a02843efd3a0361b9b"
+      }
+    },
+    {
+      "id": "L04-U02.line2",
+      "en": "The broken door was repaired on Friday.",
+      "ja": "壊れたドアは金曜に修理されました。",
+      "analysis": "broken はどのドアかを説明します。was repaired が起こった出来事です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "broken",
+          "senseRef": "L04-U02.break.damage"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "repaired",
+          "senseRef": "L04-U02.repair.fix"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U02.passive"
+      ],
+      "audio": {
+        "id": "L04-U02-audio-6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "25e6dd429d803c8945904087a74fe710707871161ea14a3ab24fc3812f7df7f5"
+      }
+    },
+    {
+      "id": "L04-U02.line3",
+      "en": "The man repairing the bike is Jo.",
+      "ja": "自転車を修理している男性がジョーです。",
+      "analysis": "repairing the bike は man の説明。大きな文の動詞は is です。",
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "man",
+          "gloss": "男性"
+        },
+        {
+          "surface": "repairing",
+          "senseRef": "L04-U02.repair.fix"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "bike",
+          "gloss": "自転車"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "Jo",
+          "gloss": "人名"
+        }
+      ],
+      "constructionRefs": [
+        "L04-U02.passive"
+      ],
+      "audio": {
+        "id": "L04-U02-audio-7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "method": "TTS",
+        "rightsRef": "formant",
+        "variant": "米語",
+        "sha256": "1b55fa3bc23c170bf113fa128540e6863f2d5d9410d4a0274c5dda44ef6d64ce"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "L04-U02-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The bike was repaired. から、直前に会った作業員が直したと分かりますか。",
+      "answer": "分かりません。",
+      "reason": "修理を受けた自転車は明示されていますが、担当者は書かれていません。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading"
+      ],
+      "targets": [
+        "L04-U02.passive"
+      ]
+    },
+    {
+      "id": "L04-U02-explanation",
+      "stage": "explanation",
+      "prompt": "工事中の場所と壊れた設備を特定するとき、何に注目するか。",
+      "answer": "The man repairing the bike is Jo. 自転車を修理している男性がジョーです。",
+      "reason": "repairing the bike は man の説明。大きな文の動詞は is です。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading",
+        "L04-U02-goal-listening",
+        "L04-U02-goal-writing",
+        "L04-U02-goal-speaking"
+      ],
+      "targets": [
+        "L04-U02.build.construct",
+        "L04-U02.break.damage",
+        "L04-U02.repair.fix",
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ]
+    },
+    {
+      "id": "L04-U02-worked",
+      "stage": "worked",
+      "prompt": "The bridge was built by our team. を区切って意味を取る。",
+      "answer": "その橋は私たちの班が造りました。",
+      "reason": "橋を出発点にして、was built で過去の出来事を、by our team で担当を表します。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading"
+      ],
+      "targets": [
+        "L04-U02.passive"
+      ]
+    },
+    {
+      "id": "L04-U02-completion",
+      "stage": "completion",
+      "prompt": "The window was ___ yesterday. に repair を入れて受け身にする。",
+      "answer": "repaired",
+      "reason": "過去の was に過去分詞を続けます。昨日という時刻の指定は yesterday です。",
+      "objectiveRefs": [
+        "L04-U02-goal-writing"
+      ],
+      "targets": [
+        "L04-U02.passive"
+      ]
+    },
+    {
+      "id": "L04-U02-retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を閉じ、建てる、造る／壊す、壊れる／修理する に対応する英語を順に言う。形の規則と発音の要点も一つずつ言う。",
+      "answer": "build、break、repair。名詞＋現在分詞句／過去分詞＋名詞／主語＋be＋過去分詞。built /bɪlt/ の語末は /l/ と /t/ が続きます。repaired /rɪˈpɛrd/ の語尾は /d/ で、母音一つを足しません。",
+      "reason": "broken 自体には「昨日」という時の指定はありません。The door was repaired by Jo. の by Jo は「ジョーによって」。これがなければ、誰が修理したかは文だけでは決まりません。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading",
+        "L04-U02-goal-listening",
+        "L04-U02-goal-writing",
+        "L04-U02-goal-speaking"
+      ],
+      "targets": [
+        "L04-U02.build.construct",
+        "L04-U02.break.damage",
+        "L04-U02.repair.fix",
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ]
+    },
+    {
+      "id": "L04-U02-processing",
+      "stage": "processing",
+      "prompt": "The woman building the bridge saw a broken bike. It was repaired on Tuesday. 造る人、壊れた物、火曜の出来事を分け、修理者が分かるか述べる。",
+      "answer": "橋を造る女性。壊れた自転車。火曜に自転車が修理されました。修理者は不明。",
+      "reason": "building は woman、broken は bike を限定。It を自転車と解釈しても、受け身には担当者がありません。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading"
+      ],
+      "targets": [
+        "L04-U02.passive"
+      ]
+    },
+    {
+      "id": "L04-U02-listening",
+      "stage": "listening",
+      "prompt": "音声で説明された物、作業内容、曜日は何ですか。担当者の名前も聞こえましたか。",
+      "answer": "壊れたドアを金曜に修理。名前はありません。",
+      "reason": "broken door のまとまりの後に was repaired が続き、曜日は on Friday です。",
+      "objectiveRefs": [
+        "L04-U02-goal-listening"
+      ],
+      "targets": [
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ],
+      "sentenceRef": "L04-U02.line2"
+    },
+    {
+      "id": "L04-U02-writing",
+      "stage": "writing",
+      "prompt": "店を建てている班が壊れたドアを見つけ、昨日それが修理されたと二文で伝える。",
+      "answer": "The team building the shop found a broken door. It was repaired yesterday.",
+      "reason": "造る側を -ing 形で、壊れた状態を過去分詞で示します。修理者を勝手に補いません。",
+      "objectiveRefs": [
+        "L04-U02-goal-writing"
+      ],
+      "targets": [
+        "L04-U02.passive"
+      ]
+    },
+    {
+      "id": "L04-U02-speaking",
+      "stage": "speaking",
+      "prompt": "自転車を直している人がキムだと案内。どの自転車かと聞かれたら壊れた赤いものだと答える。",
+      "answer": "The person repairing the bike is Kim. — The broken red bike.",
+      "reason": "person は「人」。repairing は人の作業、broken は自転車の状態です。",
+      "objectiveRefs": [
+        "L04-U02-goal-speaking"
+      ],
+      "targets": [
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ]
+    },
+    {
+      "id": "L04-U02-repetition",
+      "stage": "repetition",
+      "prompt": "先ほど聞いた「壊れたドアは金曜に修理されました。」を文字を見ずに復唱する。",
+      "answer": "The broken door was repaired on Friday.",
+      "reason": "broken はどのドアかを説明します。was repaired が起こった出来事です。 意味と区切りを保てたら録音なしで言う。",
+      "objectiveRefs": [
+        "L04-U02-goal-speaking"
+      ],
+      "targets": [
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ],
+      "sentenceRef": "L04-U02.line2"
+    },
+    {
+      "id": "L04-U02-revisit",
+      "stage": "revisit",
+      "prompt": "数分後、build、break、repair の意味と使い方を思い出し、「店を建てている人たちが、壊れた窓を見つけました。」を英語で言い直す。発音の違いも実演する。",
+      "answer": "build a bridge（建てる、造る）、a broken door（壊す、壊れる）、repair a bike（修理する）。The people building the shop found a broken window.",
+      "reason": "building the shop は people に、broken は window に付きます。文の中心の動作は found です。 broken は二音節です。built の末尾に母音を加えて二音節にしないようにします。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading",
+        "L04-U02-goal-listening",
+        "L04-U02-goal-writing",
+        "L04-U02-goal-speaking"
+      ],
+      "targets": [
+        "L04-U02.build.construct",
+        "L04-U02.break.damage",
+        "L04-U02.repair.fix",
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ]
+    },
+    {
+      "id": "L04-U02-transfer",
+      "stage": "transfer",
+      "prompt": "公園で橋を造る人が壊れた窓を見つけました。月曜に窓が修理され、橋は昨年造られたと伝える二つの別の記録も示し、built と repaired の音を比較する。",
+      "answer": "The people building the bridge found a broken window. It was repaired on Monday. The bridge was built last year.",
+      "reason": "last year は「昨年」。最初の文は工事当時の出来事と読めます。後の記録は受け身で、/d/ と /t/ の閉鎖を聞き分けます。",
+      "objectiveRefs": [
+        "L04-U02-goal-reading",
+        "L04-U02-goal-listening",
+        "L04-U02-goal-writing",
+        "L04-U02-goal-speaking"
+      ],
+      "targets": [
+        "L04-U02.build.construct",
+        "L04-U02.break.damage",
+        "L04-U02.repair.fix",
+        "L04-U02.passive",
+        "L04-U02.sound.participle"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L04-U02.column",
+      "title": "修理報告の主語と責任",
+      "category": "英語の形式と意味",
+      "depth": "phenomenon",
+      "summaryQuestion": "受け身に書き換えると、誰が何をしたという情報は必ず減るのでしょうか。",
+      "requiredUnitRefs": [
+        "L04-U02"
+      ],
+      "requiredObjectiveRefs": [
+        "L04-U02-goal-reading",
+        "L04-U02-goal-speaking"
+      ],
+      "questions": [
+        {
+          "question": "受け身に書き換えると、誰が何をしたという情報は必ず減るのでしょうか。",
+          "answerRefs": [
+            "L04-U02.block0",
+            "L04-U02.block1",
+            "L04-U02.block2",
+            "L04-U02.block3",
+            "L04-U02.block4"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L04-U02.block1"
+      ],
+      "connectionRefs": [
+        "L04-U02.block0"
+      ],
+      "blocks": [
+        {
+          "id": "L04-U02.block0",
+          "type": "connection",
+          "body": "Our team built the bridge.（私たちの班が橋を造った）と The bridge was built by our team.（橋は私たちの班によって造られた）を比較します。最初の文で主語だった集団が、次の文では最後に現れます。誰が何を造ったかを表に書けば同じ欄が埋まります。それでも施設の履歴を示す説明板で二文目を選ぶ理由があります。"
+        },
+        {
+          "id": "L04-U02.block1",
+          "type": "mechanism",
+          "body": "主語は文の中の位置や動詞との関係で決まり、造る側と造られる側は出来事の中の役割で決まります。受け身にすると後者の物を話の出発点にでき、行為者は必要なら by で示せます。橋がいつできたかを尋ねた直後なら、既に共有している橋から話し始め、その後に新しい時刻や担当を載せると、前の話題との接続が見えやすくなります。"
+        },
+        {
+          "id": "L04-U02.block2",
+          "type": "evidence",
+          "body": "British Council は、受け身を使う動機として、話題に合った情報を先頭に置くことのほか、行為者が不明、明白、あるいは明かしたくないことを挙げています。形式の説明では、行為者が by で明示される例と、明示する必要がない場合を分けています。受け身を選ぶことと、担当者を書かないことは、結び付く場合があっても同じ判断ではありません。"
+        },
+        {
+          "id": "L04-U02.block3",
+          "type": "alternative",
+          "body": "ここで The door was repaired.（ドアは修理された）という一行だけを見て、「誰かが責任を隠した」と結論するのは危険です。建物の利用者には通行できるかが重要で、担当部署は別の台帳に明記されているかもしれません。反対に能動文の They repaired the door.（彼らがドアを修理した）でも、前の記録に they の指す人がなければ担当は特定できません。"
+        },
+        {
+          "id": "L04-U02.block4",
+          "type": "limitations",
+          "body": "どちらの説明が妥当かを調べるなら、報告の読み手、尋ねられた情報、別の記録にある担当名を確かめます。形式を見つけるだけで動機を読み取ることはできません。まず主語を丸で囲み、次に出来事の各役割を拾い、分からない欄を空欄のまま残すと、伝達された情報とこちらの推測を区別できます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L04-U02.claim",
+          "statement": "受け身では行為者を明示する場合も省く場合もあり、話題や既知情報が選択に関わる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "finalePassive",
+              "locator": "Grammar explanation と How we make the passive",
+              "relation": "資料が直接報告・例示する範囲を照合。本文の比較例と予測は独自の説明。"
+            }
+          ],
+          "limitations": "省略から特定の書き手の意図は断定できない。",
+          "blockRef": "L04-U02.block2"
+        }
+      ],
+      "sourceRefs": [
+        "finalePassive"
+      ],
+      "reviewStatus": "pending"
+    }
+  ]
+}
