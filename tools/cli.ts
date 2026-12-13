@@ -6,8 +6,8 @@ import {
   writeFileSync,
   lstatSync,
 } from "node:fs";
-import { outline, lexicon, school } from "../schemas/catalog.ts";
-import { coverage, checkOutline, vocabulary } from "./coverage.ts";
+import { outline, lexicon, school, sequence } from "../schemas/catalog.ts";
+import { coverage, checkOutline, vocabulary, checkSequence } from "./coverage.ts";
 import { reviewRecord } from "../schemas/review.ts";
 import { reviewTargets, accepted } from "./reviews.ts";
 import { permitted } from "./validate.ts";
@@ -60,6 +60,7 @@ const recognized = new Set([
   "data/curriculum/outline.json",
   "reference-data/lexicon.json",
   "reference-data/school.json",
+  "reference-data/sequence.json",
   "reference-data/raw/NGSL_1.2_stats.csv",
 ]);
 for (const dir of ["data", "reference-data", "assets"]) {
@@ -102,7 +103,11 @@ for (const file of existsSync("assets") ? readdirSync("assets") : []) {
 const [course] = load("data/curriculum/outline.json", outline);
 const [baseline] = load("reference-data/school.json", school);
 const [ngsl] = load("reference-data/lexicon.json", lexicon);
+const [matrix] = load("reference-data/sequence.json", sequence);
+if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
+  "reference-data/sequence.json":
+    "34dcac5a5ef3bdb1f418713577636abf13c8ff41115af38495ce24df665f469e",
   "data/curriculum/outline.json":
     "92ddf74e64919d79d85a659dd01be1b56417674c8accccb63b521204ae208fec",
   "data/curriculum/units/L00-U01.json":
@@ -112,7 +117,7 @@ const pins = {
 for (const [path, hash] of Object.entries(pins))
   if (inputs[path] !== hash)
     issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
-for (const row of [course, baseline, ngsl])
+for (const row of [course, baseline, ngsl, matrix])
   if (row && !permitted(licenses, profile, row.rightsRef))
     issues.push(issue("RGT-01", row.id, "rightsRef", "基準の権利を確認"));
 if (course) issues.push(...checkOutline(course, sources, plans));

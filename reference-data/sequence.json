@@ -1,0 +1,1395 @@
+{
+  "schemaVersion": 1,
+  "id": "sequence",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "primary",
+    "primaryGuide",
+    "junior",
+    "juniorGuide",
+    "cefr",
+    "ngsl"
+  ],
+  "units": [
+    {
+      "id": "L00-U01",
+      "lemmas": [
+        "hello",
+        "hi"
+      ],
+      "constructionRef": "address.after",
+      "construction": "挨拶語の後の呼びかけ",
+      "phonologyRef": "greeting.beats",
+      "phonology": "挨拶の音節数",
+      "task": "チャットと対話で宛先を選ぶ"
+    },
+    {
+      "id": "L00-U02",
+      "lemmas": [
+        "pen",
+        "pin"
+      ],
+      "constructionRef": "L00-U02.label",
+      "construction": "名詞一語のラベルと字名",
+      "phonologyRef": "L00-U02.sound.vowelPair",
+      "phonology": "字名と短母音 /ɛ/ /ɪ/",
+      "task": "文具のラベルを聞いて大小の活字体で転記する"
+    },
+    {
+      "id": "L00-U03",
+      "lemmas": [
+        "ship",
+        "chip"
+      ],
+      "constructionRef": "L00-U03.noun-label",
+      "construction": "単数名詞を指す a",
+      "phonologyRef": "L00-U03.sound.digraph",
+      "phonology": "sh と ch の摩擦・破擦",
+      "task": "配送品と部品の札を取り違えず読み上げる"
+    },
+    {
+      "id": "L00-U04",
+      "lemmas": [
+        "meet",
+        "meat"
+      ],
+      "constructionRef": "L00-U04.sign",
+      "construction": "標識の名詞と動作の指示",
+      "phonologyRef": "L00-U04.sound.vowelTeams",
+      "phonology": "ee と ea、例外の短い母音",
+      "task": "待ち合わせと売り場の掲示を判別する"
+    },
+    {
+      "id": "L00-U05",
+      "lemmas": [
+        "paper",
+        "pencil"
+      ],
+      "constructionRef": "L00-U05.paired-items",
+      "construction": "二つの物を and で列挙",
+      "phonologyRef": "L00-U05.sound.stress",
+      "phonology": "二音節語の強勢と弱母音",
+      "task": "持参する文具を二つ伝える"
+    },
+    {
+      "id": "L00-U06",
+      "lemmas": [
+        "work",
+        "plan"
+      ],
+      "constructionRef": "L00-U06.category",
+      "construction": "同形の名詞と動詞の分布",
+      "phonologyRef": "L00-U06.sound.wordStress",
+      "phonology": "内容語と弱い機能語",
+      "task": "作業名と実行指示を区別する"
+    },
+    {
+      "id": "L00-U07",
+      "lemmas": [
+        "help",
+        "call"
+      ],
+      "constructionRef": "L00-U07.roles",
+      "construction": "主語と目的語の位置",
+      "phonologyRef": "L00-U07.sound.phraseAccent",
+      "phonology": "対照を置いた人名の強勢",
+      "task": "担当者と連絡先を交換して伝票を直す"
+    },
+    {
+      "id": "L00-U08",
+      "lemmas": [
+        "book",
+        "bag"
+      ],
+      "constructionRef": "L00-U08.plural",
+      "construction": "数詞と複数接尾辞",
+      "phonologyRef": "L00-U08.sound.endings",
+      "phonology": "複数語尾 /s/ /z/ /ɪz/",
+      "task": "貸出品を数えて記録する"
+    },
+    {
+      "id": "L00-U09",
+      "lemmas": [
+        "new",
+        "file"
+      ],
+      "constructionRef": "L00-U09.phrases",
+      "construction": "形容詞を含む名詞句と動詞句",
+      "phonologyRef": "L00-U09.sound.grouping",
+      "phonology": "句のまとまりと切れ目",
+      "task": "変更対象と操作を分けて読む"
+    },
+    {
+      "id": "L00-U10",
+      "lemmas": [
+        "send",
+        "get"
+      ],
+      "constructionRef": "L00-U10.direction",
+      "construction": "送り手と受け手の視点",
+      "phonologyRef": "L00-U10.sound.onset",
+      "phonology": "語頭子音と末尾の閉鎖",
+      "task": "書類の受け渡しを両側から報告する"
+    },
+    {
+      "id": "L00-U11",
+      "lemmas": [
+        "open",
+        "it"
+      ],
+      "constructionRef": "L00-U11.command",
+      "construction": "命令文と代名詞",
+      "phonologyRef": "L00-U11.sound.link",
+      "phonology": "子音と次の母音の連結",
+      "task": "口頭の操作を再現し次の人へ伝える"
+    },
+    {
+      "id": "L00-U12",
+      "lemmas": [
+        "check",
+        "list"
+      ],
+      "constructionRef": "L00-U12.sequence",
+      "construction": "確認の指示と対象リスト",
+      "phonologyRef": "L00-U12.sound.chunk",
+      "phonology": "区切りごとの核強勢",
+      "task": "出発前チェックを代行する"
+    },
+    {
+      "id": "L01-U01",
+      "lemmas": [
+        "start",
+        "stop"
+      ],
+      "constructionRef": "L01-U01.sv",
+      "construction": "主語と自動詞の一致",
+      "phonologyRef": "L01-U01.sound.cluster",
+      "phonology": "語頭の子音連続",
+      "task": "装置の起動と停止を実況する"
+    },
+    {
+      "id": "L01-U02",
+      "lemmas": [
+        "be",
+        "ready"
+      ],
+      "constructionRef": "L01-U02.copula",
+      "construction": "be と名詞・代名詞・形容詞の補語",
+      "phonologyRef": "L01-U02.sound.weakBe",
+      "phonology": "短縮と独立した be",
+      "task": "担当者を特定して準備状況を答える"
+    },
+    {
+      "id": "L01-U03",
+      "lemmas": [
+        "need",
+        "use"
+      ],
+      "constructionRef": "L01-U03.svo",
+      "construction": "他動詞の名詞・代名詞目的語",
+      "phonologyRef": "L01-U03.sound.object",
+      "phonology": "目的語の弱形",
+      "task": "必要な道具の用途を説明する"
+    },
+    {
+      "id": "L01-U04",
+      "lemmas": [
+        "give",
+        "show"
+      ],
+      "constructionRef": "L01-U04.recipient",
+      "construction": "受取手と渡す物",
+      "phonologyRef": "L01-U04.sound.giveStress",
+      "phonology": "新情報の強勢",
+      "task": "新人に渡す物と見せる物を区別する"
+    },
+    {
+      "id": "L01-U05",
+      "lemmas": [
+        "put",
+        "on"
+      ],
+      "constructionRef": "L01-U05.placement",
+      "construction": "場所の補部と前置詞句",
+      "phonologyRef": "L01-U05.sound.boundary",
+      "phonology": "put と母音の境界",
+      "task": "棚の配置を指示する"
+    },
+    {
+      "id": "L01-U06",
+      "lemmas": [
+        "we",
+        "they"
+      ],
+      "constructionRef": "L01-U06.reference",
+      "construction": "冠詞と人称代名詞の照応",
+      "phonologyRef": "L01-U06.sound.pronoun",
+      "phonology": "強形と弱形の人称代名詞",
+      "task": "二組の参加者を紹介する"
+    },
+    {
+      "id": "L01-U07",
+      "lemmas": [
+        "go",
+        "take"
+      ],
+      "constructionRef": "L01-U07.habit",
+      "construction": "三単現と頻度",
+      "phonologyRef": "L01-U07.sound.third",
+      "phonology": "動詞語尾の有声と無声",
+      "task": "通勤手段と習慣を説明する"
+    },
+    {
+      "id": "L01-U08",
+      "lemmas": [
+        "not",
+        "have"
+      ],
+      "constructionRef": "L01-U08.negation",
+      "construction": "be と do の否定位置",
+      "phonologyRef": "L01-U08.sound.negative",
+      "phonology": "短縮否定の聞き分け",
+      "task": "備品の有無と使用可否を訂正する"
+    },
+    {
+      "id": "L01-U09",
+      "lemmas": [
+        "do",
+        "you"
+      ],
+      "constructionRef": "L01-U09.polar",
+      "construction": "be と do の疑問文と応答",
+      "phonologyRef": "L01-U09.sound.rise",
+      "phonology": "確認の上昇と句末",
+      "task": "受付で利用条件を確かめる"
+    },
+    {
+      "id": "L01-U10",
+      "lemmas": [
+        "where",
+        "who"
+      ],
+      "constructionRef": "L01-U10.wh",
+      "construction": "疑問詞と指示・禁止",
+      "phonologyRef": "L01-U10.sound.fall",
+      "phonology": "情報疑問と指示の下降",
+      "task": "会場で場所や理由を尋ね人を案内する"
+    },
+    {
+      "id": "L01-U11",
+      "lemmas": [
+        "there",
+        "some"
+      ],
+      "constructionRef": "L01-U11.existential",
+      "construction": "存在文と単複",
+      "phonologyRef": "L01-U11.sound.weakSome",
+      "phonology": "there と後続の be",
+      "task": "部屋にある物の種類と数を伝える"
+    },
+    {
+      "id": "L01-U12",
+      "lemmas": [
+        "this",
+        "tool"
+      ],
+      "constructionRef": "L01-U12.demo",
+      "construction": "指示と用途の統合",
+      "phonologyRef": "L01-U12.sound.demoBeat",
+      "phonology": "名詞句の焦点",
+      "task": "道具を示して実演し質問を受ける"
+    },
+    {
+      "id": "L02-U01",
+      "lemmas": [
+        "visit",
+        "see"
+      ],
+      "constructionRef": "L02-U01.past",
+      "construction": "規則過去と不規則過去",
+      "phonologyRef": "L02-U01.sound.pastEnding",
+      "phonology": "過去語尾の三種",
+      "task": "昨日と普段の訪問先を区別する"
+    },
+    {
+      "id": "L02-U02",
+      "lemmas": [
+        "will",
+        "tomorrow"
+      ],
+      "constructionRef": "L02-U02.future",
+      "construction": "will と be going to",
+      "phonologyRef": "L02-U02.sound.futureWeak",
+      "phonology": "will の短縮",
+      "task": "予定とその場での決定を伝える"
+    },
+    {
+      "id": "L02-U03",
+      "lemmas": [
+        "know",
+        "wait"
+      ],
+      "constructionRef": "L02-U03.progressive",
+      "construction": "進行中の動作と状態",
+      "phonologyRef": "L02-U03.sound.nasal",
+      "phonology": "語末の鼻音",
+      "task": "待ち合わせの現在地と状況を伝える"
+    },
+    {
+      "id": "L02-U04",
+      "lemmas": [
+        "can",
+        "must"
+      ],
+      "constructionRef": "L02-U04.modal",
+      "construction": "能力・義務・助言と依頼",
+      "phonologyRef": "L02-U04.sound.canWeak",
+      "phonology": "can と否定の強勢",
+      "task": "規則を説明し代わりの作業を頼む"
+    },
+    {
+      "id": "L02-U05",
+      "lemmas": [
+        "water",
+        "cup"
+      ],
+      "constructionRef": "L02-U05.count",
+      "construction": "量と容器の数",
+      "phonologyRef": "L02-U05.sound.measure",
+      "phonology": "数量句の of の弱形",
+      "task": "飲み物を人数に合わせて注文する"
+    },
+    {
+      "id": "L02-U06",
+      "lemmas": [
+        "which",
+        "whose"
+      ],
+      "constructionRef": "L02-U06.possession",
+      "construction": "指示語・選択・所有",
+      "phonologyRef": "L02-U06.sound.whOnset",
+      "phonology": "which と whose の語頭",
+      "task": "持ち主不明の荷物を返す"
+    },
+    {
+      "id": "L02-U07",
+      "lemmas": [
+        "fast",
+        "small"
+      ],
+      "constructionRef": "L02-U07.compare",
+      "construction": "形容詞・副詞と比較級",
+      "phonologyRef": "L02-U07.sound.thanWeak",
+      "phonology": "比較の than",
+      "task": "配送方法を比較する"
+    },
+    {
+      "id": "L02-U08",
+      "lemmas": [
+        "often",
+        "near"
+      ],
+      "constructionRef": "L02-U08.adjunct",
+      "construction": "場所・時・頻度の付加部",
+      "phonologyRef": "L02-U08.sound.timeStress",
+      "phonology": "時刻を際立たせる強勢",
+      "task": "集合場所と頻度をすり合わせる"
+    },
+    {
+      "id": "L02-U09",
+      "lemmas": [
+        "but",
+        "because"
+      ],
+      "constructionRef": "L02-U09.coordinate",
+      "construction": "等位接続と理由節",
+      "phonologyRef": "L02-U09.sound.linkWords",
+      "phonology": "接続語の前後の切れ目",
+      "task": "候補日の制約と理由を述べる"
+    },
+    {
+      "id": "L02-U10",
+      "lemmas": [
+        "thank",
+        "please"
+      ],
+      "constructionRef": "L02-U10.request",
+      "construction": "定型依頼と丁寧な応答",
+      "phonologyRef": "L02-U10.sound.polite",
+      "phonology": "音調と発話意図",
+      "task": "自己紹介して助けを求め謝意を示す"
+    },
+    {
+      "id": "L02-U11",
+      "lemmas": [
+        "or",
+        "what"
+      ],
+      "constructionRef": "L02-U11.choice",
+      "construction": "選択疑問と感嘆文",
+      "phonologyRef": "L02-U11.sound.choiceTune",
+      "phonology": "列挙の上昇と最終下降",
+      "task": "予定を選び相手の提案に反応する"
+    },
+    {
+      "id": "L02-U12",
+      "lemmas": [
+        "day",
+        "different"
+      ],
+      "constructionRef": "L02-U12.routine",
+      "construction": "日課と相違点の接続",
+      "phonologyRef": "L02-U12.sound.contrast",
+      "phonology": "相違点への焦点",
+      "task": "生活習慣を交換して共通点と意見を報告する"
+    },
+    {
+      "id": "L03-U01",
+      "lemmas": [
+        "room",
+        "door"
+      ],
+      "constructionRef": "L03-U01.modifier",
+      "construction": "後置修飾と主要部",
+      "phonologyRef": "L03-U01.sound.headStress",
+      "phonology": "複合名詞の強勢",
+      "task": "案内板から該当の部屋を選ぶ"
+    },
+    {
+      "id": "L03-U02",
+      "lemmas": [
+        "make",
+        "run"
+      ],
+      "constructionRef": "L03-U02.polysemy",
+      "construction": "目的語で決まる動詞の語義",
+      "phonologyRef": "L03-U02.sound.collocation",
+      "phonology": "連語のまとまり",
+      "task": "会議の準備と進行を割り振る"
+    },
+    {
+      "id": "L03-U03",
+      "lemmas": [
+        "read",
+        "write"
+      ],
+      "constructionRef": "L03-U03.affix",
+      "construction": "接辞による品詞と意味の変化",
+      "phonologyRef": "L03-U03.sound.prefix",
+      "phonology": "接頭辞と語幹の強勢",
+      "task": "編集作業の再実行を依頼する"
+    },
+    {
+      "id": "L03-U04",
+      "lemmas": [
+        "all",
+        "both"
+      ],
+      "constructionRef": "L03-U04.quantifier",
+      "construction": "数量代名詞と of 句",
+      "phonologyRef": "L03-U04.sound.ofWeak",
+      "phonology": "of の短縮と連結",
+      "task": "在庫から対象を絞る"
+    },
+    {
+      "id": "L03-U05",
+      "lemmas": [
+        "more",
+        "slowly"
+      ],
+      "constructionRef": "L03-U05.degree",
+      "construction": "副詞の比較と程度",
+      "phonologyRef": "L03-U05.sound.degreeStress",
+      "phonology": "程度の対比",
+      "task": "実演の速さを調整する"
+    },
+    {
+      "id": "L03-U06",
+      "lemmas": [
+        "become",
+        "keep"
+      ],
+      "constructionRef": "L03-U06.complement",
+      "construction": "主格補語と目的格補語",
+      "phonologyRef": "L03-U06.sound.complementBeat",
+      "phonology": "補語への焦点",
+      "task": "役割と変化後の状態を述べる"
+    },
+    {
+      "id": "L03-U07",
+      "lemmas": [
+        "buy",
+        "tell"
+      ],
+      "constructionRef": "L03-U07.dative",
+      "construction": "二重目的語と to・for",
+      "phonologyRef": "L03-U07.sound.beneficiary",
+      "phonology": "前置詞の弱形",
+      "task": "代理購入と受け渡しを頼む"
+    },
+    {
+      "id": "L03-U08",
+      "lemmas": [
+        "finish",
+        "already"
+      ],
+      "constructionRef": "L03-U08.perfect",
+      "construction": "完了と現在の関連",
+      "phonologyRef": "L03-U08.sound.contractHave",
+      "phonology": "have の短縮",
+      "task": "作業が済んだか報告する"
+    },
+    {
+      "id": "L03-U09",
+      "lemmas": [
+        "when",
+        "arrive"
+      ],
+      "constructionRef": "L03-U09.pastProgressive",
+      "construction": "進行中の背景と出来事",
+      "phonologyRef": "L03-U09.sound.timeline",
+      "phonology": "節の境界と時間順",
+      "task": "到着時に起きていたことを説明する"
+    },
+    {
+      "id": "L03-U10",
+      "lemmas": [
+        "may",
+        "should"
+      ],
+      "constructionRef": "L03-U10.permission",
+      "construction": "許可・助言・禁止の区別",
+      "phonologyRef": "L03-U10.sound.modalNot",
+      "phonology": "助動詞と否定のまとまり",
+      "task": "施設の利用許可と注意点を確認する"
+    },
+    {
+      "id": "L03-U11",
+      "lemmas": [
+        "at",
+        "about"
+      ],
+      "constructionRef": "L03-U11.reductions",
+      "construction": "時刻の範囲を表す前置詞句",
+      "phonologyRef": "L03-U11.sound.reduction",
+      "phonology": "弱形と区切りと抑揚",
+      "task": "音声連絡から予定変更を復元する"
+    },
+    {
+      "id": "L03-U12",
+      "lemmas": [
+        "idea",
+        "agree"
+      ],
+      "constructionRef": "L03-U12.suggestion",
+      "construction": "提案への同意と留保",
+      "phonologyRef": "L03-U12.sound.response",
+      "phonology": "応答の焦点",
+      "task": "告知を要約し相談して代案を発表する"
+    },
+    {
+      "id": "L04-U01",
+      "lemmas": [
+        "think",
+        "if"
+      ],
+      "constructionRef": "L04-U01.embedding",
+      "construction": "主節と従属節の階層",
+      "phonologyRef": "L04-U01.sound.clause",
+      "phonology": "主節を保つ区切り",
+      "task": "条件付きの見込みを説明する"
+    },
+    {
+      "id": "L04-U02",
+      "lemmas": [
+        "build",
+        "break"
+      ],
+      "constructionRef": "L04-U02.passive",
+      "construction": "受動と現在・過去分詞の修飾",
+      "phonologyRef": "L04-U02.sound.participle",
+      "phonology": "分詞語尾と子音群",
+      "task": "工事中の場所と壊れた設備を特定する"
+    },
+    {
+      "id": "L04-U03",
+      "lemmas": [
+        "that",
+        "find"
+      ],
+      "constructionRef": "L04-U03.relative",
+      "construction": "制限関係節の主格と目的格",
+      "phonologyRef": "L04-U03.sound.restrictive",
+      "phonology": "限定のまとまり",
+      "task": "候補から人と物を一意に選ぶ"
+    },
+    {
+      "id": "L04-U04",
+      "lemmas": [
+        "ask",
+        "sure"
+      ],
+      "constructionRef": "L04-U04.indirect",
+      "construction": "伝達と間接疑問と形容詞の that 節",
+      "phonologyRef": "L04-U04.sound.embedTune",
+      "phonology": "埋込み節の平叙語順と音調",
+      "task": "問い合わせ内容と確定事項を引き継ぐ"
+    },
+    {
+      "id": "L04-U05",
+      "lemmas": [
+        "how",
+        "learn"
+      ],
+      "constructionRef": "L04-U05.infinitive",
+      "construction": "目的・補部・疑問詞と形式主語",
+      "phonologyRef": "L04-U05.sound.infWeak",
+      "phonology": "不定詞の to",
+      "task": "初めての人に操作方法を教える"
+    },
+    {
+      "id": "L04-U06",
+      "lemmas": [
+        "enjoy",
+        "avoid"
+      ],
+      "constructionRef": "L04-U06.gerund",
+      "construction": "動名詞の主語と目的語",
+      "phonologyRef": "L04-U06.sound.gerundStress",
+      "phonology": "長い主語の切れ目",
+      "task": "作業習慣の利点と避けたい行動を述べる"
+    },
+    {
+      "id": "L04-U07",
+      "lemmas": [
+        "let",
+        "want"
+      ],
+      "constructionRef": "L04-U07.control",
+      "construction": "目的語の後の原形と to",
+      "phonologyRef": "L04-U07.sound.bare",
+      "phonology": "to の有無と弱形",
+      "task": "作業を任せる人と許可を区別する"
+    },
+    {
+      "id": "L04-U08",
+      "lemmas": [
+        "would",
+        "could"
+      ],
+      "constructionRef": "L04-U08.conditional",
+      "construction": "時・理由・条件節と反事実",
+      "phonologyRef": "L04-U08.sound.conditionalBeat",
+      "phonology": "仮定節末の区切り",
+      "task": "現実の対策と仮の代案を比べる"
+    },
+    {
+      "id": "L04-U09",
+      "lemmas": [
+        "since",
+        "long"
+      ],
+      "constructionRef": "L04-U09.duration",
+      "construction": "現在完了進行と期間比較",
+      "phonologyRef": "L04-U09.sound.beenWeak",
+      "phonology": "have been の連続",
+      "task": "待ち時間と継続中の作業を比較する"
+    },
+    {
+      "id": "L04-U10",
+      "lemmas": [
+        "say",
+        "reply"
+      ],
+      "constructionRef": "L04-U10.quote",
+      "construction": "発言の引用と照応",
+      "phonologyRef": "L04-U10.sound.quoteTone",
+      "phonology": "引用境界の音調",
+      "task": "誰の発言かを保って伝える"
+    },
+    {
+      "id": "L04-U11",
+      "lemmas": [
+        "first",
+        "then"
+      ],
+      "constructionRef": "L04-U11.procedure",
+      "construction": "時間順と手順の再構成",
+      "phonologyRef": "L04-U11.sound.steps",
+      "phonology": "順序語と区切り",
+      "task": "失敗の経緯から手順を書き直す"
+    },
+    {
+      "id": "L04-U12",
+      "lemmas": [
+        "change",
+        "reason"
+      ],
+      "constructionRef": "L04-U12.argument",
+      "construction": "主張・根拠と代案の接続",
+      "phonologyRef": "L04-U12.sound.emphasis",
+      "phonology": "要点と対比への焦点",
+      "task": "公共サービスの資料を比較し提案を質疑する"
+    },
+    {
+      "id": "L05-U01",
+      "lemmas": [
+        "unless"
+      ],
+      "constructionRef": "L05-U01.condition",
+      "construction": "例外を伴う条件節",
+      "phonologyRef": "L05-U01.sound.unless",
+      "phonology": "unless の後半強勢",
+      "task": "適用条件を切り分ける"
+    },
+    {
+      "id": "L05-U02",
+      "lemmas": [
+        "turn"
+      ],
+      "constructionRef": "L05-U02.particle",
+      "construction": "句動詞と代名詞の位置",
+      "phonologyRef": "L05-U02.sound.particle",
+      "phonology": "不変化詞と前置詞の強勢差",
+      "task": "設定変更を依頼する"
+    },
+    {
+      "id": "L05-U03",
+      "lemmas": [
+        "under"
+      ],
+      "constructionRef": "L05-U03.extension",
+      "construction": "抽象関係の前置詞句",
+      "phonologyRef": "L05-U03.sound.prep",
+      "phonology": "前置詞の弱化",
+      "task": "制約下の手順を示す"
+    },
+    {
+      "id": "L05-U04",
+      "lemmas": [
+        "report"
+      ],
+      "constructionRef": "L05-U04.time",
+      "construction": "報告中の基準時",
+      "phonologyRef": "L05-U04.sound.before",
+      "phonology": "基準時を示す語の突出",
+      "task": "経緯と現状を分ける"
+    },
+    {
+      "id": "L05-U05",
+      "lemmas": [
+        "although"
+      ],
+      "constructionRef": "L05-U05.concession",
+      "construction": "譲歩と条件の対照",
+      "phonologyRef": "L05-U05.sound.concession",
+      "phonology": "譲歩節末の継続音調",
+      "task": "制約を認めて提案する"
+    },
+    {
+      "id": "L05-U06",
+      "lemmas": [
+        "include"
+      ],
+      "constructionRef": "L05-U06.nonfinite",
+      "construction": "関係節と分詞節",
+      "phonologyRef": "L05-U06.sound.relative",
+      "phonology": "関係節と挿入の切れ目",
+      "task": "対象者を限定する"
+    },
+    {
+      "id": "L05-U07",
+      "lemmas": [
+        "possible"
+      ],
+      "constructionRef": "L05-U07.derivation",
+      "construction": "否定接辞と品詞変換",
+      "phonologyRef": "L05-U07.sound.affix",
+      "phonology": "語形成に伴う強勢移動",
+      "task": "未知語の候補を吟味する"
+    },
+    {
+      "id": "L05-U08",
+      "lemmas": [
+        "install"
+      ],
+      "constructionRef": "L05-U08.manual",
+      "construction": "命令と禁止の並列",
+      "phonologyRef": "L05-U08.sound.instruction",
+      "phonology": "禁止の do not の強調",
+      "task": "導入手順を実演する"
+    },
+    {
+      "id": "L05-U09",
+      "lemmas": [
+        "fail"
+      ],
+      "constructionRef": "L05-U09.incident",
+      "construction": "原因節と結果節",
+      "phonologyRef": "L05-U09.sound.failure",
+      "phonology": "失敗した操作の対照強勢",
+      "task": "不具合を再現して報告する"
+    },
+    {
+      "id": "L05-U10",
+      "lemmas": [
+        "story"
+      ],
+      "constructionRef": "L05-U10.narrative",
+      "construction": "物語の照応と視点",
+      "phonologyRef": "L05-U10.sound.narrative",
+      "phonology": "段落間のピッチの立て直し",
+      "task": "長文の要点を他者に伝える"
+    },
+    {
+      "id": "L05-U11",
+      "lemmas": [
+        "mean"
+      ],
+      "constructionRef": "L05-U11.paraphrase",
+      "construction": "間接話法の時制",
+      "phonologyRef": "L05-U11.sound.question",
+      "phonology": "確認と情報要求の音調",
+      "task": "要約を確認し補う"
+    },
+    {
+      "id": "L05-U12",
+      "lemmas": [
+        "require"
+      ],
+      "constructionRef": "L05-U12.requirement",
+      "construction": "必要条件の受動表現",
+      "phonologyRef": "L05-U12.sound.obligation",
+      "phonology": "require の母音連続",
+      "task": "要件を抽出して説明する"
+    },
+    {
+      "id": "L06-U01",
+      "lemmas": [
+        "scan"
+      ],
+      "constructionRef": "L06-U01.scan",
+      "construction": "段落主題と詳細の対応",
+      "phonologyRef": "L06-U01.sound.pace",
+      "phonology": "速読時の内容語のまとまり",
+      "task": "制限時間内に必要事項を抽出する"
+    },
+    {
+      "id": "L06-U02",
+      "lemmas": [
+        "miss"
+      ],
+      "constructionRef": "L06-U02.repair",
+      "construction": "聞き返しと補足疑問",
+      "phonologyRef": "L06-U02.sound.repair",
+      "phonology": "数字の十台と十の倍数",
+      "task": "不明な数値を確認する"
+    },
+    {
+      "id": "L06-U03",
+      "lemmas": [
+        "pick"
+      ],
+      "constructionRef": "L06-U03.boundary",
+      "construction": "句動詞の項と語境界",
+      "phonologyRef": "L06-U03.sound.assimilation",
+      "phonology": "子音の同化と連結",
+      "task": "続けて伝えられた操作を特定する"
+    },
+    {
+      "id": "L06-U04",
+      "lemmas": [
+        "match"
+      ],
+      "constructionRef": "L06-U04.sense",
+      "construction": "多義語と補部制約",
+      "phonologyRef": "L06-U04.sound.lexical",
+      "phonology": "同じ綴りの品詞別強勢",
+      "task": "説明から辞書の適切な語義を選ぶ"
+    },
+    {
+      "id": "L06-U05",
+      "lemmas": [
+        "point"
+      ],
+      "constructionRef": "L06-U05.topic",
+      "construction": "段落間の照応表現",
+      "phonologyRef": "L06-U05.sound.topic",
+      "phonology": "主題を変える休止",
+      "task": "話題転換を追う"
+    },
+    {
+      "id": "L06-U06",
+      "lemmas": [
+        "expect"
+      ],
+      "constructionRef": "L06-U06.reproduce",
+      "construction": "期待と実際の対照節",
+      "phonologyRef": "L06-U06.sound.contrastive",
+      "phonology": "期待値と実測値を置く焦点",
+      "task": "再現手順を共有する"
+    },
+    {
+      "id": "L06-U07",
+      "lemmas": [
+        "progress"
+      ],
+      "constructionRef": "L06-U07.update",
+      "construction": "完了形を使った進捗比較",
+      "phonologyRef": "L06-U07.sound.update",
+      "phonology": "完了助動詞の弱化",
+      "task": "遅れと根拠を説明する"
+    },
+    {
+      "id": "L06-U08",
+      "lemmas": [
+        "suggest"
+      ],
+      "constructionRef": "L06-U08.hedge",
+      "construction": "疑問形による提案",
+      "phonologyRef": "L06-U08.sound.request",
+      "phonology": "緩和する上昇下降",
+      "task": "レビューの意図を確かめる"
+    },
+    {
+      "id": "L06-U09",
+      "lemmas": [
+        "repeat"
+      ],
+      "constructionRef": "L06-U09.clarify",
+      "construction": "言い換えを導く同格",
+      "phonologyRef": "L06-U09.sound.rephrase",
+      "phonology": "聞き返す語への焦点",
+      "task": "誤解を訂正し合意を取る"
+    },
+    {
+      "id": "L06-U10",
+      "lemmas": [
+        "support"
+      ],
+      "constructionRef": "L06-U10.stance",
+      "construction": "理由を導く節と限定",
+      "phonologyRef": "L06-U10.sound.reason",
+      "phonology": "理由節の核強勢",
+      "task": "判断を具体例で支える"
+    },
+    {
+      "id": "L06-U11",
+      "lemmas": [
+        "improve"
+      ],
+      "constructionRef": "L06-U11.monitor",
+      "construction": "結果を表す不定詞",
+      "phonologyRef": "L06-U11.sound.feedback",
+      "phonology": "比較する速度と正確さ",
+      "task": "再試行結果を評価する"
+    },
+    {
+      "id": "L06-U12",
+      "lemmas": [
+        "issue"
+      ],
+      "constructionRef": "L06-U12.handover",
+      "construction": "条件付き依頼と経緯",
+      "phonologyRef": "L06-U12.sound.handover",
+      "phonology": "長い説明の息継ぎ",
+      "task": "初見の障害報告を引き継ぐ"
+    },
+    {
+      "id": "L07-U01",
+      "lemmas": [
+        "analysis"
+      ],
+      "constructionRef": "L07-U01.nominal",
+      "construction": "動作名詞と意味上の主語",
+      "phonologyRef": "L07-U01.sound.nominal",
+      "phonology": "動詞と派生名詞の強勢移動",
+      "task": "名詞化された論点を展開する"
+    },
+    {
+      "id": "L07-U02",
+      "lemmas": [
+        "record"
+      ],
+      "constructionRef": "L07-U02.attachment",
+      "construction": "修飾先と補部の曖昧性",
+      "phonologyRef": "L07-U02.sound.attachment",
+      "phonology": "句境界と音調句境界のずれ",
+      "task": "二つの解釈を比較する"
+    },
+    {
+      "id": "L07-U03",
+      "lemmas": [
+        "remain"
+      ],
+      "constructionRef": "L07-U03.reduced",
+      "construction": "非定形節の主語制約",
+      "phonologyRef": "L07-U03.sound.reduced",
+      "phonology": "分詞節末の伸長",
+      "task": "省かれた主語を説明する"
+    },
+    {
+      "id": "L07-U04",
+      "lemmas": [
+        "might"
+      ],
+      "constructionRef": "L07-U04.certainty",
+      "construction": "完了不定詞と推量",
+      "phonologyRef": "L07-U04.sound.certainty",
+      "phonology": "推量の have の弱形",
+      "task": "証拠から確信度を調整する"
+    },
+    {
+      "id": "L07-U05",
+      "lemmas": [
+        "otherwise"
+      ],
+      "constructionRef": "L07-U05.counterfactual",
+      "construction": "過去反実と混合条件",
+      "phonologyRef": "L07-U05.sound.counterfactual",
+      "phonology": "would have の縮約",
+      "task": "異なる選択の結果を推論する"
+    },
+    {
+      "id": "L07-U06",
+      "lemmas": [
+        "focus"
+      ],
+      "constructionRef": "L07-U06.focus",
+      "construction": "分裂文と受動の選択",
+      "phonologyRef": "L07-U06.sound.focus",
+      "phonology": "分裂文の対比焦点",
+      "task": "情報の既知性に合わせて強調する"
+    },
+    {
+      "id": "L07-U07",
+      "lemmas": [
+        "therefore"
+      ],
+      "constructionRef": "L07-U07.infer",
+      "construction": "因果と推論を分ける接続",
+      "phonologyRef": "L07-U07.sound.logic",
+      "phonology": "推論を示す接続副詞の独立",
+      "task": "推論の飛躍を指摘する"
+    },
+    {
+      "id": "L07-U08",
+      "lemmas": [
+        "evidence"
+      ],
+      "constructionRef": "L07-U08.abstract",
+      "construction": "抽象名詞の補部",
+      "phonologyRef": "L07-U08.sound.abstract",
+      "phonology": "名詞句内のリズム",
+      "task": "主張の適用範囲を示す"
+    },
+    {
+      "id": "L07-U09",
+      "lemmas": [
+        "limit"
+      ],
+      "constructionRef": "L07-U09.qualify",
+      "construction": "限定詞と量化範囲",
+      "phonologyRef": "L07-U09.sound.quantifier",
+      "phonology": "only の焦点位置",
+      "task": "技術記事の例外を抽出する"
+    },
+    {
+      "id": "L07-U10",
+      "lemmas": [
+        "speaker"
+      ],
+      "constructionRef": "L07-U10.attribute",
+      "construction": "複数話者の間接報告",
+      "phonologyRef": "L07-U10.sound.speaker",
+      "phonology": "声質と話者交替の手掛かり",
+      "task": "反対意見を話者別に要約する"
+    },
+    {
+      "id": "L07-U11",
+      "lemmas": [
+        "option"
+      ],
+      "constructionRef": "L07-U11.evaluate",
+      "construction": "比較対象の省略と復元",
+      "phonologyRef": "L07-U11.sound.comparison",
+      "phonology": "比較の第二項の強調",
+      "task": "選択肢を評価する"
+    },
+    {
+      "id": "L07-U12",
+      "lemmas": [
+        "claim"
+      ],
+      "constructionRef": "L07-U12.critique",
+      "construction": "主張を限定する挿入節",
+      "phonologyRef": "L07-U12.sound.critique",
+      "phonology": "挿入句での音域の変化",
+      "task": "初見記事に根拠を添えて反論する"
+    },
+    {
+      "id": "L08-U01",
+      "lemmas": [
+        "lead"
+      ],
+      "constructionRef": "L08-U01.career",
+      "construction": "経験と期間の完了表現",
+      "phonologyRef": "L08-U01.sound.career",
+      "phonology": "経歴に含む年号の区切り",
+      "task": "担当範囲を正確に説明する"
+    },
+    {
+      "id": "L08-U02",
+      "lemmas": [
+        "solve"
+      ],
+      "constructionRef": "L08-U02.interview",
+      "construction": "手法を導く前置詞と節",
+      "phonologyRef": "L08-U02.sound.interview",
+      "phonology": "列挙から結論への音調",
+      "task": "技術面接で解決策を掘り下げる"
+    },
+    {
+      "id": "L08-U03",
+      "lemmas": [
+        "assume"
+      ],
+      "constructionRef": "L08-U03.constraint",
+      "construction": "前提を明示する条件表現",
+      "phonologyRef": "L08-U03.sound.clarify",
+      "phonology": "選択疑問の非最終音調",
+      "task": "未確定の要求を確認する"
+    },
+    {
+      "id": "L08-U04",
+      "lemmas": [
+        "component"
+      ],
+      "constructionRef": "L08-U04.architecture",
+      "construction": "機能を説明する関係節",
+      "phonologyRef": "L08-U04.sound.compound",
+      "phonology": "複合名詞内の強弱",
+      "task": "構成図から依存関係を説明する"
+    },
+    {
+      "id": "L08-U05",
+      "lemmas": [
+        "cost"
+      ],
+      "constructionRef": "L08-U05.tradeoff",
+      "construction": "比例比較と譲歩",
+      "phonologyRef": "L08-U05.sound.tradeoff",
+      "phonology": "比例構文の二つの山",
+      "task": "設計の得失を比較する"
+    },
+    {
+      "id": "L08-U06",
+      "lemmas": [
+        "concern"
+      ],
+      "constructionRef": "L08-U06.objection",
+      "construction": "婉曲な反対表現",
+      "phonologyRef": "L08-U06.sound.stance",
+      "phonology": "反対を緩和する音調",
+      "task": "提案に建設的に反論する"
+    },
+    {
+      "id": "L08-U07",
+      "lemmas": [
+        "recover"
+      ],
+      "constructionRef": "L08-U07.incidentTime",
+      "construction": "過去完了と時系列",
+      "phonologyRef": "L08-U07.sound.timelineReport",
+      "phonology": "時刻と小数の区別",
+      "task": "復旧までの経緯を報告する"
+    },
+    {
+      "id": "L08-U08",
+      "lemmas": [
+        "decide"
+      ],
+      "constructionRef": "L08-U08.agreement",
+      "construction": "決定を確認する付加疑問",
+      "phonologyRef": "L08-U08.sound.agreement",
+      "phonology": "付加疑問の上昇と下降",
+      "task": "議事と担当を確認する"
+    },
+    {
+      "id": "L08-U09",
+      "lemmas": [
+        "specification"
+      ],
+      "constructionRef": "L08-U09.norm",
+      "construction": "義務と推奨の助動詞",
+      "phonologyRef": "L08-U09.sound.norm",
+      "phonology": "must と推奨の対照",
+      "task": "仕様の規範性を整理する"
+    },
+    {
+      "id": "L08-U10",
+      "lemmas": [
+        "source"
+      ],
+      "constructionRef": "L08-U10.synthesis",
+      "construction": "出典を帰属させる挿入句",
+      "phonologyRef": "L08-U10.sound.source",
+      "phonology": "出典と主張の区切り",
+      "task": "二資料の共通点と差を示す"
+    },
+    {
+      "id": "L08-U11",
+      "lemmas": [
+        "present"
+      ],
+      "constructionRef": "L08-U11.present",
+      "construction": "談話の予告と参照",
+      "phonologyRef": "L08-U11.sound.presentation",
+      "phonology": "導入の音域と終結の下降",
+      "task": "デモの要点を印象づける"
+    },
+    {
+      "id": "L08-U12",
+      "lemmas": [
+        "deliver"
+      ],
+      "constructionRef": "L08-U12.agreementReport",
+      "construction": "合意事項の間接話法",
+      "phonologyRef": "L08-U12.sound.meeting",
+      "phonology": "発話権を譲る間",
+      "task": "会議後に実行計画を提出する"
+    },
+    {
+      "id": "L09-U01",
+      "lemmas": [
+        "appreciate"
+      ],
+      "constructionRef": "L09-U01.courtesy",
+      "construction": "依頼の距離を表す時制",
+      "phonologyRef": "L09-U01.sound.courtesy",
+      "phonology": "依頼の強調位置と圧力",
+      "task": "同僚向けの発言を顧客向けに調整する"
+    },
+    {
+      "id": "L09-U02",
+      "lemmas": [
+        "imply"
+      ],
+      "constructionRef": "L09-U02.implication",
+      "construction": "前提を伴う述語",
+      "phonologyRef": "L09-U02.sound.implication",
+      "phonology": "皮肉の読みを支える誇張と限界",
+      "task": "暗黙の前提を吟味する"
+    },
+    {
+      "id": "L09-U03",
+      "lemmas": [
+        "thread"
+      ],
+      "constructionRef": "L09-U03.thread",
+      "construction": "中断と復帰の談話標識",
+      "phonologyRef": "L09-U03.sound.thread",
+      "phonology": "話題復帰のピッチ再設定",
+      "task": "複数の論点を整理する"
+    },
+    {
+      "id": "L09-U04",
+      "lemmas": [
+        "derive"
+      ],
+      "constructionRef": "L09-U04.academic",
+      "construction": "専門語と共起制約",
+      "phonologyRef": "L09-U04.sound.academic",
+      "phonology": "接尾辞と語強勢",
+      "task": "論文の手法を述べる"
+    },
+    {
+      "id": "L09-U05",
+      "lemmas": [
+        "criterion"
+      ],
+      "constructionRef": "L09-U05.standard",
+      "construction": "定義域の限定節",
+      "phonologyRef": "L09-U05.sound.standard",
+      "phonology": "略語の読みと強勢",
+      "task": "規格の要求と注記を区別する"
+    },
+    {
+      "id": "L09-U06",
+      "lemmas": [
+        "argue"
+      ],
+      "constructionRef": "L09-U06.rebuttal",
+      "construction": "譲歩と反論の構成",
+      "phonologyRef": "L09-U06.sound.rebuttal",
+      "phonology": "留保表現の弱化",
+      "task": "主張を弱めず条件を限定する"
+    },
+    {
+      "id": "L09-U07",
+      "lemmas": [
+        "revise"
+      ],
+      "constructionRef": "L09-U07.edit",
+      "construction": "等位要素の並行性",
+      "phonologyRef": "L09-U07.sound.revision",
+      "phonology": "並列項目のリズム",
+      "task": "曖昧な仕様を編集する"
+    },
+    {
+      "id": "L09-U08",
+      "lemmas": [
+        "negotiate"
+      ],
+      "constructionRef": "L09-U08.bargain",
+      "construction": "留保付きの合意",
+      "phonologyRef": "L09-U08.sound.negotiation",
+      "phonology": "割り込みと発話継続",
+      "task": "複数当事者の制約を整理する"
+    },
+    {
+      "id": "L09-U09",
+      "lemmas": [
+        "accent"
+      ],
+      "constructionRef": "L09-U09.variety",
+      "construction": "口語の省略と修復",
+      "phonologyRef": "L09-U09.sound.variety",
+      "phonology": "母音の地域差と語末の r",
+      "task": "異なる話者から要件を聴取する"
+    },
+    {
+      "id": "L09-U10",
+      "lemmas": [
+        "respond"
+      ],
+      "constructionRef": "L09-U10.spontaneous",
+      "construction": "回答の再定式化",
+      "phonologyRef": "L09-U10.sound.spontaneous",
+      "phonology": "自己修復直後の強勢",
+      "task": "即興で質問の前提を正す"
+    },
+    {
+      "id": "L09-U11",
+      "lemmas": [
+        "integrate"
+      ],
+      "constructionRef": "L09-U11.integrate",
+      "construction": "根拠の階層と出典",
+      "phonologyRef": "L09-U11.sound.integration",
+      "phonology": "引用節のピッチと話者の区別",
+      "task": "異なる資料から結論を統合する"
+    },
+    {
+      "id": "L09-U12",
+      "lemmas": [
+        "assess"
+      ],
+      "constructionRef": "L09-U12.capstone",
+      "construction": "反証を織り込む条件構文",
+      "phonologyRef": "L09-U12.sound.defense",
+      "phonology": "反論の核と補足の音域",
+      "task": "専門提案を公聴の場で擁護する"
+    }
+  ]
+}

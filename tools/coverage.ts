@@ -1,4 +1,4 @@
-import type { Outline, School, Lexicon } from "../schemas/catalog.ts";
+import type { Outline, School, Lexicon, Sequence } from "../schemas/catalog.ts";
 import type { Source, Plan, Lesson } from "../schemas/model.ts";
 import { expectedUnits, issue, sha, type Issue } from "./validate.ts";
 export function checkOutline(course: Outline, sources: Source[], plans: Plan[]) {
@@ -125,6 +125,52 @@ export function vocabulary(csv: Buffer, baseline: Lexicon, lessons: Lesson[]) {
     ),
   };
 }
+export function checkSequence(
+  sequence: Sequence,
+  plans: Plan[],
+  lessons: Lesson[],
+  sources: Source[],
+) {
+  const issues: Issue[] = [];
+  for (const ref of sequence.sourceRefs)
+    if (!sources.some((s) => s.id === ref))
+      issues.push(issue("REF-01", ref, "sequence", "根拠が未定義"));
+  const ids = new Set<string>();
+  sequence.units.forEach((row, i) => {
+    const p = plans.find((p) => p.id === row.id);
+    const l = lessons.find((l) => l.id === row.id);
+    if (row.id !== expectedUnits[i])
+      issues.push(issue("CUR-01", row.id, "sequence", "章の順序または重複"));
+    for (const ref of [row.constructionRef, row.phonologyRef]) {
+      if (ids.has(ref)) issues.push(issue("CUR-02", row.id, ref, "重点IDの重複"));
+      ids.add(ref);
+    }
+    if (
+      p &&
+      (!p.constructionRefs.includes(row.constructionRef) ||
+        !p.phonologyRefs.includes(row.phonologyRef))
+    )
+      issues.push(issue("CUR-02", row.id, "sequence", "章の重点構文・音声が未割当"));
+    for (const lemma of row.lemmas)
+      if (l && !l.words.some((w) => w.lemma.toLowerCase() === lemma))
+        issues.push(issue("VOC-01", row.id, lemma, "章の重点語が未導入"));
+  });
+  return issues;
+}
+export function schoolWords(lessons: Pick<Lesson, "id" | "words">[]) {
+  const through = (unit: string) =>
+    new Set(
+      lessons.filter((l) => l.id <= unit).flatMap((l) => l.words.map((w) => w.lemma.toLowerCase())),
+    );
+  const primary = through("L02-U12"),
+    all = through("L04-U12");
+  return {
+    unit: "本教材の重複しない見出し語。学校の公的な語彙一覧ではない",
+    primary: primary.size,
+    juniorNew: all.size - primary.size,
+    total: all.size,
+  };
+}
 export function coverage(plans: Plan[], lessons: Lesson[], baseline: School) {
   function summarize(kind: "senseRefs" | "constructionRefs" | "phonologyRefs" | "skills") {
     const listed = plans.flatMap((p) =>
@@ -159,6 +205,7 @@ export function coverage(plans: Plan[], lessons: Lesson[], baseline: School) {
       assessed: listed,
     };
   }
+  const wordCounts = schoolWords(lessons);
   const schools = (primary: boolean) =>
     baseline.items
       .filter((r) => (r.section !== "junior") === primary)
@@ -166,8 +213,12 @@ export function coverage(plans: Plan[], lessons: Lesson[], baseline: School) {
         const p = plans.find((plan) => plan.id === r.unitRef);
         const m = p?.schoolMappings.find((row) => row.itemRef === r.id);
         const activities = lessons.find((l) => l.id === r.unitRef)?.activities ?? [];
+        const enoughWords =
+          (r.id !== "primary-022" || wordCounts.primary >= 600) &&
+          (r.id !== "junior-023" || wordCounts.juniorNew >= 1600);
         const taught =
           !!m &&
+          enoughWords &&
           activities.some(
             (a) =>
               a.stage === "explanation" &&
@@ -200,6 +251,7 @@ export function coverage(plans: Plan[], lessons: Lesson[], baseline: School) {
     constructions: summarize("constructionRefs"),
     phonology: summarize("phonologyRefs"),
     skills: summarize("skills"),
+    wordCounts,
     school: { primary: schools(true), junior: schools(false) },
     missingPlans: expectedUnits.filter((id) => !plans.some((p) => p.id === id)),
     missingFinals: expectedUnits

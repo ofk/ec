@@ -1,8 +1,8 @@
 import { test, expect } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
-import { outline, lexicon, school } from "../../schemas/catalog.ts";
-import { source } from "../../schemas/model.ts";
-import { vocabulary, checkOutline } from "../../tools/coverage.ts";
+import { outline, lexicon, school, sequence } from "../../schemas/catalog.ts";
+import { source, lesson, plan } from "../../schemas/model.ts";
+import { vocabulary, checkOutline, checkSequence, schoolWords } from "../../tools/coverage.ts";
 const json = (path: string) => JSON.parse(readFileSync(path, "utf8"));
 test("official frequency list is independent from lessons", () => {
   const csv = readFileSync("reference-data/raw/NGSL_1.2_stats.csv");
@@ -15,6 +15,31 @@ test("official frequency list is independent from lessons", () => {
   });
   expect(report.assignments.every((a) => a.unitRef <= "L08-U12")).toBe(true);
   expect(() => vocabulary(csv.subarray(1), ref, [])).toThrow();
+});
+test("sequence rejects omitted focus, duplicates, reordering and missing lemmas", () => {
+  const matrix = sequence.parse(json("reference-data/sequence.json"));
+  const p = plan.parse(json("data/curriculum/units/L00-U01.json"));
+  const l = lesson.parse(json("data/lessons/L00-U01.json"));
+  const sources = readdirSync("data/sources").map((f) => source.parse(json("data/sources/" + f)));
+  const errors = () => checkSequence(matrix, [p], [l], sources).map((x) => x.code);
+  expect(errors()).toEqual([]);
+  matrix.units[0].constructionRef = matrix.units[1].constructionRef;
+  matrix.units[1].id = matrix.units[0].id;
+  l.words.pop();
+  expect(errors()).toEqual(expect.arrayContaining(["CUR-02", "CUR-01", "VOC-01"]));
+});
+test("school totals exclude revisions, repeated lemmas and post-compulsory material", () => {
+  const l = lesson.parse(json("data/lessons/L00-U01.json"));
+  const row = (id: string, lemma: string) => ({ id, words: [{ ...l.words[0], lemma }] });
+  expect(
+    schoolWords([
+      l,
+      row("L02-U12", "one"),
+      row("L03-U01", "One"),
+      row("L04-U12", "two"),
+      row("L05-U01", "three"),
+    ]),
+  ).toMatchObject({ primary: 3, juniorNew: 1, total: 4 });
 });
 test("school scope and readiness cannot award a qualification", () => {
   const s = school.parse(json("reference-data/school.json"));
