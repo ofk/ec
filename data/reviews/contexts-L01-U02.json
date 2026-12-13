@@ -1,0 +1,51 @@
+{
+  "id": "contexts-L01-U02",
+  "schemaVersion": 1,
+  "entityId": "L01-U02",
+  "contentHash": "d1ab672dd7627f05f0661cd6a3ff0fa80af50c78485c854490d624d4dcf2ca14",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "変更のない箇所は旧審査 hear-L01-U02 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。主語と目的語の I と me、玄関で見えない話し手が名乗る it の例が両方存在する。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "basicLink",
+      "locator": "名詞と形容詞を許す動詞、形容詞だけを許す用法",
+      "check": "変更のない箇所は旧審査 hear-L01-U02 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。be が名詞・形容詞を後ろに取る動詞群にある。代名詞の具体例は別資料で確かめた。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVの Lemma と SFI Rank を十九語とも確認。last 101、child 102、show 110、feel 117、problem 120。個別の語義や複数形への順位付けはしていない。 変更のない箇所は旧審査 hear-L01-U02 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。be 2、ready 774、driver 1200、me 見出し外。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "変更のない箇所は旧審査 hear-L01-U02 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。自分について短く伝える活動に合う。実物提示や教室での実施までは推定しない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "変更のない箇所は旧審査 hear-L01-U02 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。対照表の be 動詞と三種の補語を、職業・話者の特定・準備状態に対応させている。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "当初の feel は人が考えを述べる用法と物の印象を述べる用法が混在していた。",
+      "resolution": "再訪の主語を The trip home とし、三つとも感じられる長さを補語で伝える例に統一。語義と課題の更新を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "The man between Jo and Kim is ... の主語は一人。still の位置は be の後と一般動詞の前を対照できる。長すぎると感じられる対象を主語にした feels too long が三場面を通じて一貫する。",
+  "translation": "last bus before noon を正午前の最終便として、down the road を勾配を決めずに道に沿って進む指示として訳している。tell は言葉で伝える行為、show は見せたり案内したりする行為として区別した。",
+  "scope": "旧 hear 版と同一の前提・目標を確認。乗り物、人物の位置、会社の課題といった七場面で二十一の産出解答を照合。受付での tell me、show me は相手が続くことを例に即して示し、後の章の二重目的語一般を試験で要求しない。",
+  "audio": "米語TTSの十九語・七例の原稿を照合。between と before は第二音節、company は第一音節が主強勢。life の単独形と名詞複数形 lives の /laɪvz/ を区別している。実聴なし。",
+  "assessment": "名乗りの me、職務の a driver、状態の ready が評価の中心。短縮の有無を含め、解答例の feel に置き換えて本人確認の採点を済ませる仕様にはなっていない。"
+}

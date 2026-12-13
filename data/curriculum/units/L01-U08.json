@@ -45,10 +45,37 @@
     "L01-U08.not.negative",
     "L01-U08.have.possess",
     "L01-U08.available.free",
-    "L01-U08.no.reply"
+    "L01-U08.no.reply",
+    "L01-U08.scene.hold",
+    "L01-U08.scene.against",
+    "L01-U08.scene.believe",
+    "L01-U08.scene.second",
+    "L01-U08.scene.though",
+    "L01-U08.scene.love",
+    "L01-U08.scene.increase",
+    "L01-U08.scene.job",
+    "L01-U08.scene.result",
+    "L01-U08.scene.away",
+    "L01-U08.scene.example",
+    "L01-U08.scene.happen",
+    "L01-U08.scene.offer",
+    "L01-U08.scene.young",
+    "L01-U08.scene.close",
+    "L01-U08.scene.program",
+    "L01-U08.scene.build",
+    "L01-U08.scene.service",
+    "L01-U08.scene.yes"
   ],
   "constructionRefs": [
-    "L01-U08.negation"
+    "L01-U08.negation",
+    "L01-U08.usage.hold",
+    "L01-U08.usage.offer",
+    "L01-U08.usage.young",
+    "L01-U08.usage.close",
+    "L01-U08.usage.build",
+    "L01-U08.usage.believe",
+    "L01-U08.usage.happen",
+    "L01-U08.usage.yes"
   ],
   "phonologyRefs": [
     "L01-U08.sound.negative"
@@ -67,7 +94,7 @@
         "count": 5,
         "points": 5,
         "anchor": "We have a fan. It isn’t available. 扇風機の所持と使用可否を区別して答える。",
-        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 情報を日本語で整理させる。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 情報を日本語で整理させる。 追加で扱える語彙は hold（手で押さえる）、against（〜にぴったり当てて）、offer（提供する）、service（サービス）、job（仕事）、young（若い）、love（大好きだ）、program（番組）、close（閉まる）、away（離れた所に）、build（作る）、second（二つ目の）、believe（信じる）、result（結果）、happen（起こる）、increase（増える）、yes（はい）、though（ただし）、example（例）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "否定の対象で2点、所持と使用可能性の違いで3点。意味の等しい答えも可。"
       },
       {
@@ -76,7 +103,7 @@
         "count": 5,
         "points": 5,
         "anchor": "話者にカードがなく、鍵は使用できると伝える。",
-        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 台本は見せず、日本語で要点を答えさせる。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 台本は見せず、日本語で要点を答えさせる。 追加で扱える語彙は hold（手で押さえる）、against（〜にぴったり当てて）、offer（提供する）、service（サービス）、job（仕事）、young（若い）、love（大好きだ）、program（番組）、close（閉まる）、away（離れた所に）、build（作る）、second（二つ目の）、believe（信じる）、result（結果）、happen（起こる）、increase（増える）、yes（はい）、though（ただし）、example（例）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "否定の対象で2点、所持と使用可能性の違いで3点。意味の等しい答えも可。"
       },
       {
@@ -85,7 +112,7 @@
         "count": 5,
         "points": 5,
         "anchor": "Jo には鍵がなく、扇風機も使用できないと書く。",
-        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 語順と文の区切りまで確認する。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 語順と文の区切りまで確認する。 追加で扱える語彙は hold（手で押さえる）、against（〜にぴったり当てて）、offer（提供する）、service（サービス）、job（仕事）、young（若い）、love（大好きだ）、program（番組）、close（閉まる）、away（離れた所に）、build（作る）、second（二つ目の）、believe（信じる）、result（結果）、happen（起こる）、increase（増える）、yes（はい）、though（ただし）、example（例）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、be と do の否定位置の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
       },
       {
@@ -94,7 +121,7 @@
         "count": 5,
         "points": 5,
         "anchor": "受付で貸出用ペンを持っているか聞かれたら否定し、カードも使用不可と答える。",
-        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 実際に応答を受けて条件を一つ変え、言い直しを求める。 追加で扱える語彙は hold（手で押さえる）、against（〜にぴったり当てて）、offer（提供する）、service（サービス）、job（仕事）、young（若い）、love（大好きだ）、program（番組）、close（閉まる）、away（離れた所に）、build（作る）、second（二つ目の）、believe（信じる）、result（結果）、happen（起こる）、increase（増える）、yes（はい）、though（ただし）、example（例）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、be と do の否定位置の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
       }
     ]

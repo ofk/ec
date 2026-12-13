@@ -52,10 +52,37 @@
     "L01-U06.we.group",
     "L01-U06.they.other",
     "L01-U06.team.group",
-    "L01-U06.the.identified"
+    "L01-U06.the.identified",
+    "L01-U06.scene.question",
+    "L01-U06.scene.during",
+    "L01-U06.scene.always",
+    "L01-U06.scene.big",
+    "L01-U06.scene.set",
+    "L01-U06.scene.study",
+    "L01-U06.scene.follow",
+    "L01-U06.scene.begin",
+    "L01-U06.scene.important",
+    "L01-U06.scene.under",
+    "L01-U06.scene.turn",
+    "L01-U06.scene.few",
+    "L01-U06.scene.bring",
+    "L01-U06.scene.early",
+    "L01-U06.scene.hand",
+    "L01-U06.scene.state",
+    "L01-U06.scene.move",
+    "L01-U06.scene.small",
+    "L01-U06.scene.since",
+    "L01-U06.scene.run"
   ],
   "constructionRefs": [
-    "L01-U06.reference"
+    "L01-U06.reference",
+    "L01-U06.usage.question",
+    "L01-U06.usage.begin",
+    "L01-U06.usage.big",
+    "L01-U06.usage.bring",
+    "L01-U06.usage.follow",
+    "L01-U06.usage.since",
+    "L01-U06.usage.state"
   ],
   "phonologyRefs": [
     "L01-U06.sound.pronoun"
@@ -74,7 +101,7 @@
         "count": 5,
         "points": 5,
         "anchor": "We have a key. They use the key. 同じ鍵を使うのはどちらか、根拠も示す。",
-        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 情報を日本語で整理させる。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 情報を日本語で整理させる。 追加で扱える語彙は question（質問）、during（〜の間に）、hand（手）、begin（始まる）、early（早く）、always（いつも）、big（大きい）、small（小さい）、move（動かす）、under（〜の下に）、bring（持ってくる）、few（少数の）、set（一組、ひとそろい）、follow（従う）、study（勉強する）、important（重要な）、since（〜なので）、run（作動する）、turn（電源を入れる・切る）、state（明示する）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "対象の集団で2点、再登場した物で3点。意味の等しい答えも可。"
       },
       {
@@ -83,7 +110,7 @@
         "count": 5,
         "points": 5,
         "anchor": "二つのチームを紹介し、話者の側がカードを持ち他方が使うと伝える。",
-        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 台本は見せず、日本語で要点を答えさせる。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 台本は見せず、日本語で要点を答えさせる。 追加で扱える語彙は question（質問）、during（〜の間に）、hand（手）、begin（始まる）、early（早く）、always（いつも）、big（大きい）、small（小さい）、move（動かす）、under（〜の下に）、bring（持ってくる）、few（少数の）、set（一組、ひとそろい）、follow（従う）、study（勉強する）、important（重要な）、since（〜なので）、run（作動する）、turn（電源を入れる・切る）、state（明示する）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "対象の集団で2点、再登場した物で3点。意味の等しい答えも可。"
       },
       {
@@ -92,7 +119,7 @@
         "count": 5,
         "points": 5,
         "anchor": "相手方が一つのチームを助け、私たちはそのチームに鍵を渡すと二文で書く。",
-        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 語順と文の区切りまで確認する。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 語順と文の区切りまで確認する。 追加で扱える語彙は question（質問）、during（〜の間に）、hand（手）、begin（始まる）、early（早く）、always（いつも）、big（大きい）、small（小さい）、move（動かす）、under（〜の下に）、bring（持ってくる）、few（少数の）、set（一組、ひとそろい）、follow（従う）、study（勉強する）、important（重要な）、since（〜なので）、run（作動する）、turn（電源を入れる・切る）、state（明示する）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、冠詞と人称代名詞の照応の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
       },
       {
@@ -101,7 +128,7 @@
         "count": 5,
         "points": 5,
         "anchor": "自分の組と別の組の持ち物を紹介し、追質問で一方の物を再度指す。",
-        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 実際に応答を受けて条件を一つ変え、言い直しを求める。 追加で扱える語彙は question（質問）、during（〜の間に）、hand（手）、begin（始まる）、early（早く）、always（いつも）、big（大きい）、small（小さい）、move（動かす）、under（〜の下に）、bring（持ってくる）、few（少数の）、set（一組、ひとそろい）、follow（従う）、study（勉強する）、important（重要な）、since（〜なので）、run（作動する）、turn（電源を入れる・切る）、state（明示する）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、冠詞と人称代名詞の照応の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
       }
     ]

@@ -135,7 +135,7 @@ for (const [path, hash] of Object.entries(pins))
     issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
 // The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
 for (const [start, end, hash] of [
-  [0, 36, "449f9e95b8e9ba5a62488de145f32bea10bc707a8df4bc4d0b3de6719c07be23"],
+  [0, 36, "f7a5254795dea5c996a9abc5403cf756226212d25bc64ceb6c690a34e9e809e2"],
   [36, 60, "106ccaec54fdbd50ecf0346e6ee44418ffe3c7a5f3117539a0dfdb06aee2b9c8"],
 ] as const) {
   const ids = expectedUnits.slice(start, end);

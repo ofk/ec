@@ -24,6 +24,10 @@ export function readCourse() {
   const course: Course = JSON.parse(readFileSync("generated/course.json", "utf8"));
   if (course.profile !== profile || course.edition !== edition)
     throw Error("compile this profile before rendering");
+  // Keep the CSV spelling in the canonical records, identifiers and rank checks.
+  for (const l of course.lessons)
+    for (const w of l.words)
+      if (w.lemma === "TRUE" || w.lemma === "FALSE") w.lemma = w.lemma.toLowerCase();
   buildCourse = course;
   return course;
 }

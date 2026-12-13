@@ -49,10 +49,36 @@
     "L01-U07.train.transport",
     "L01-U07.car.vehicle",
     "L01-U07.walk.onFoot",
-    "L01-U07.drive.operate"
+    "L01-U07.drive.operate",
+    "L01-U07.scene.money",
+    "L01-U07.scene.fact",
+    "L01-U07.scene.however",
+    "L01-U07.scene.area",
+    "L01-U07.scene.provide",
+    "L01-U07.scene.name",
+    "L01-U07.scene.friend",
+    "L01-U07.scene.month",
+    "L01-U07.scene.large",
+    "L01-U07.scene.business",
+    "L01-U07.scene.without",
+    "L01-U07.scene.information",
+    "L01-U07.scene.order",
+    "L01-U07.scene.government",
+    "L01-U07.scene.word",
+    "L01-U07.scene.issue",
+    "L01-U07.scene.market",
+    "L01-U07.scene.pay",
+    "L01-U07.scene.read"
   ],
   "constructionRefs": [
-    "L01-U07.habit"
+    "L01-U07.habit",
+    "L01-U07.usage.money",
+    "L01-U07.usage.friend",
+    "L01-U07.usage.large",
+    "L01-U07.usage.government",
+    "L01-U07.usage.read",
+    "L01-U07.usage.name",
+    "L01-U07.usage.issue"
   ],
   "phonologyRefs": [
     "L01-U07.sound.third"
@@ -71,7 +97,7 @@
         "count": 5,
         "points": 5,
         "anchor": "They usually take the bus. Kai goes by train. 習慣と手段を整理する。",
-        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。通う人と手段、ふだんの傾向を日本語で整理させる。車を運転する人まで文から分かるかを一度問う。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。通う人と手段、ふだんの傾向を日本語で整理させる。車を運転する人まで文から分かるかを一度問う。 追加で扱える語彙は money（お金）、pay（支払う）、month（月）、friend（友人）、market（市場）、large（大きい）、business（企業）、area（地域）、government（政府）、provide（提供する）、information（情報）、read（読む）、word（単語）、name（名前）、order（注文）、without（〜なしで）、issue（問題）、fact（事実）、however（しかし）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "通う人で2点、手段と頻度で3点。意味の等しい答えも可。"
       },
       {
@@ -80,7 +106,7 @@
         "count": 5,
         "points": 5,
         "anchor": "話者はふだん電車で通い、Lee はバスに乗ると告げる。",
-        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。台本を見せず、誰が徒歩で、誰が自分で運転するかを聞き分ける場面を含める。要点を日本語で答えさせる。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。台本を見せず、誰が徒歩で、誰が自分で運転するかを聞き分ける場面を含める。要点を日本語で答えさせる。 追加で扱える語彙は money（お金）、pay（支払う）、month（月）、friend（友人）、market（市場）、large（大きい）、business（企業）、area（地域）、government（政府）、provide（提供する）、information（情報）、read（読む）、word（単語）、name（名前）、order（注文）、without（〜なしで）、issue（問題）、fact（事実）、however（しかし）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "通う人で2点、手段と頻度で3点。意味の等しい答えも可。"
       },
       {
@@ -89,7 +115,7 @@
         "count": 5,
         "points": 5,
         "anchor": "Mai はいつもではないがたいていバスで通うと書く。",
-        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。手段のみ分かる人と自分で運転する人を区別して書かせる。語順と文の区切りまで確認する。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。手段のみ分かる人と自分で運転する人を区別して書かせる。語順と文の区切りまで確認する。 追加で扱える語彙は money（お金）、pay（支払う）、month（月）、friend（友人）、market（市場）、large（大きい）、business（企業）、area（地域）、government（政府）、provide（提供する）、information（情報）、read（読む）、word（単語）、name（名前）、order（注文）、without（〜なしで）、issue（問題）、fact（事実）、however（しかし）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、三単現と頻度の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
       },
       {
@@ -98,7 +124,7 @@
         "count": 5,
         "points": 5,
         "anchor": "普段の自分の通勤手段を言い、相手の求めに応じて別の一人についても言う。",
-        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。一度は徒歩と車での移動を対比させる。実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。新作4問に train（電車）、car（車）、walk（歩いて行く）、drive（自分で運転して行く）を分けて全て扱う。通常の手段には usually を使い、by car だけでは運転者を特定しない。一度は徒歩と車での移動を対比させる。実際に応答を受けて条件を一つ変え、言い直しを求める。 追加で扱える語彙は money（お金）、pay（支払う）、month（月）、friend（友人）、market（市場）、large（大きい）、business（企業）、area（地域）、government（政府）、provide（提供する）、information（情報）、read（読む）、word（単語）、name（名前）、order（注文）、without（〜なしで）、issue（問題）、fact（事実）、however（しかし）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、三単現と頻度の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
       }
     ]

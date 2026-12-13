@@ -1,0 +1,34 @@
+{
+  "id": "contexts-L01-U01.column",
+  "schemaVersion": 1,
+  "entityId": "L01-U01.column",
+  "contentHash": "4c11030c121d4bfebe7d8592ba8eb1b575c50e1f4f8425b7b4b74faad10de1f4",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicErg",
+      "locator": "British Council, Ergative verbs 冒頭から Common ergative verbs、試合の開始の例まで",
+      "check": "変更のない箇所は旧審査 lexical-L01-U01.column から継承。旧版の記録「今回原文を再確認。開閉・沸騰で、自動詞の主語が他動詞の目的語に対応する。start と stop の両方が一覧にあり、start には試合を使う例もある。コラムの送風機は同じ関係を試す独自例。」"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "British Council, Clause structure and verb patterns の Transitive and intransitive verbs、Other patterns",
+      "check": "変更のない箇所は旧審査 lexical-L01-U01.column から継承。旧版の記録「今回原文を再確認。歌う例では歌い手を主語に保ったまま目的語の有無が変わる。Other patterns の開閉と沸騰では変化を受ける物が文中で違う位置を占める。歌う例に扇風機と同じ役割交替は生じない。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 14,
+    "uncertainty": 9,
+    "connection": 10
+  },
+  "rationale": "旧 lexical 版の本文と解放前提は同一。資料照合は同版を継承。fan が変化する物のまま文中の位置を移し、動詞形まで変わるという予測に、目的語を除いても主語の役割が残る sing を対置している。追加した may stop も観察と原因を分ける説明に合う。文の構造だけで手動か自動かを断定しない点を含め、従来の評価を維持した。"
+}

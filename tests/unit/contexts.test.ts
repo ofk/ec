@@ -1,3 +1,6 @@
+import { expectedUnits } from "../../tools/validate.ts";
+import { vocabulary } from "../../tools/coverage.ts";
+import { lexicon } from "../../schemas/catalog.ts";
 import { readFileSync } from "node:fs";
 import { test, expect } from "vitest";
 import { plan, lesson } from "../../schemas/model.ts";
@@ -51,4 +54,15 @@ test("a gloss, repeated answer or an unrelated production cannot satisfy a conte
   expect(codes()).toContain("ASM-01");
   frame.lexicalRefs = [];
   expect(codes()).toContain("VOC-01");
+});
+test("all assigned headwords through L01 are taught by their chapter deadlines", () => {
+  const lessons = expectedUnits
+    .slice(0, 24)
+    .map((id) => lesson.parse(load("data/lessons/" + id + ".json")));
+  const report = vocabulary(
+    readFileSync("reference-data/raw/NGSL_1.2_stats.csv"),
+    lexicon.parse(load("reference-data/lexicon.json")),
+    lessons,
+  );
+  expect(report.byLevel[1]).toMatchObject({ due: 322, onTime: 322, delayed: 0, notIntroduced: 0 });
 });

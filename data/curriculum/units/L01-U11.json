@@ -52,10 +52,36 @@
     "L01-U11.there.existential",
     "L01-U11.some.unspecified",
     "L01-U11.chair.seat",
-    "L01-U11.room.space"
+    "L01-U11.room.space",
+    "L01-U11.scene.least",
+    "L01-U11.scene.age",
+    "L01-U11.scene.low",
+    "L01-U11.scene.speak",
+    "L01-U11.scene.within",
+    "L01-U11.scene.process",
+    "L01-U11.scene.public",
+    "L01-U11.scene.actually",
+    "L01-U11.scene.rather",
+    "L01-U11.scene.view",
+    "L01-U11.scene.together",
+    "L01-U11.scene.consider",
+    "L01-U11.scene.price",
+    "L01-U11.scene.parent",
+    "L01-U11.scene.hard",
+    "L01-U11.scene.party",
+    "L01-U11.scene.local",
+    "L01-U11.scene.often",
+    "L01-U11.scene.possible"
   ],
   "constructionRefs": [
-    "L01-U11.existential"
+    "L01-U11.existential",
+    "L01-U11.usage.least",
+    "L01-U11.usage.low",
+    "L01-U11.usage.speak",
+    "L01-U11.usage.process",
+    "L01-U11.usage.rather",
+    "L01-U11.usage.view",
+    "L01-U11.usage.party"
   ],
   "phonologyRefs": [
     "L01-U11.sound.weakSome"
@@ -74,7 +100,7 @@
         "count": 5,
         "points": 5,
         "anchor": "There are two chairs in Room B. There is a fan in Room C. それぞれの部屋の備品を書く。",
-        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 情報を日本語で整理させる。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 情報を日本語で整理させる。 追加で扱える語彙は least（少なくとも（atと共に））、age（年齢）、parent（親・保護者）、low（低い）、price（価格）、speak（話す）、public（公の）、often（よく）、process（処理する）、within（〜以内に）、possible（可能な）、rather（やや）、hard（硬い）、actually（実は）、view（意見）、consider（よく考える）、party（パーティー）、local（地元の）、together（一緒に）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "場所で2点、物の種類と数量で3点。意味の等しい答えも可。"
       },
       {
@@ -83,7 +109,7 @@
         "count": 5,
         "points": 5,
         "anchor": "部屋Aの椅子が複数あり、部屋Bには一脚と伝える。",
-        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 台本は見せず、日本語で要点を答えさせる。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 台本は見せず、日本語で要点を答えさせる。 追加で扱える語彙は least（少なくとも（atと共に））、age（年齢）、parent（親・保護者）、low（低い）、price（価格）、speak（話す）、public（公の）、often（よく）、process（処理する）、within（〜以内に）、possible（可能な）、rather（やや）、hard（硬い）、actually（実は）、view（意見）、consider（よく考える）、party（パーティー）、local（地元の）、together（一緒に）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "場所で2点、物の種類と数量で3点。意味の等しい答えも可。"
       },
       {
@@ -92,7 +118,7 @@
         "count": 5,
         "points": 5,
         "anchor": "部屋Cにペン一本と鍵が何本かあると二文で伝える。",
-        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 語順と文の区切りまで確認する。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 語順と文の区切りまで確認する。 追加で扱える語彙は least（少なくとも（atと共に））、age（年齢）、parent（親・保護者）、low（低い）、price（価格）、speak（話す）、public（公の）、often（よく）、process（処理する）、within（〜以内に）、possible（可能な）、rather（やや）、hard（硬い）、actually（実は）、view（意見）、consider（よく考える）、party（パーティー）、local（地元の）、together（一緒に）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、存在文と単複の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
       },
       {
@@ -101,7 +127,7 @@
         "count": 5,
         "points": 5,
         "anchor": "今いる部屋に何があるか報告し、個数を聞かれたら具体的な数を加える。",
-        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 実際に応答を受けて条件を一つ変え、言い直しを求める。 追加で扱える語彙は least（少なくとも（atと共に））、age（年齢）、parent（親・保護者）、low（低い）、price（価格）、speak（話す）、public（公の）、often（よく）、process（処理する）、within（〜以内に）、possible（可能な）、rather（やや）、hard（硬い）、actually（実は）、view（意見）、consider（よく考える）、party（パーティー）、local（地元の）、together（一緒に）。新作問題は本章の目標を保ち、場面に合う既習の用法を選んで出題する。出題を一部の語に偏らせず、未出題語の習得は推定しない。",
         "rubric": "課題の情報2点、存在文と単複の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
       }
     ]

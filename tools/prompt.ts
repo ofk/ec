@@ -49,7 +49,7 @@ export function prompt(
           "。第1問の固定指示「" +
           s.anchor +
           "」残り4問は新作。" +
-          s.instructions +
+          s.instructions.replace(/\b(TRUE|FALSE)(?=（)/g, (w) => w.toLowerCase()) +
           " 採点 " +
           s.rubric,
       ),

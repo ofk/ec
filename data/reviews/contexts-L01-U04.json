@@ -1,0 +1,40 @@
+{
+  "id": "contexts-L01-U04",
+  "schemaVersion": 1,
+  "entityId": "L01-U04",
+  "contentHash": "00c57b55def21a7824469ceb3d8158f7796dc6175999b41dcefd85da030d8554",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicDouble",
+      "locator": "冒頭の二重目的語表と to/for の対照表",
+      "check": "変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。間接目的語を置く型、物を先にする型、to に対応する三動詞、for の別例を本文で確認した。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVで追加二十語の Lemma と SFI Rank を照合。become 141 から must 160 まで。live 153 は品詞や母音の違いを分けた順位ではない。 変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。give 77、show 110、send 323、card 781。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。物を渡す相手、見せる相手に注目した説明を身近な事物の発話と比較した。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "変更のない箇所は旧審査 hear-L01-U04 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。対照表の間接目的語＋名詞に対応。代名詞の型はこの課題の範囲外。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "We send each child a photo. や I can send you the list ... で、相手の直後に送る物が続く。Each child lives と They live の一致、turn it off の代名詞の位置、楽器の play の例も自然。",
+  "translation": "at the end of next week は送る時点、by the end of next week は返答の期限として区別した。遅れる可能性と連絡の必要性、関心の対象を受ける it も訳と語注に合う。",
+  "scope": "旧 hear 版との指紋照合に加え、追加した七場面の語注と二十一解答を確認。写真や一覧を送る、映画の最後を見せる例で、受取手と物の位置を鍵とカード以外にも広げた。",
+  "audio": "二十語と七例の米語TTS原稿を確認。住む意味の live は /lɪv/、different は三音節、interest は二音節の表記。become は第二音節に強勢。実聴しておらず、live の単独再生がこの母音になるかは未確認。",
+  "assessment": "四技能で受取手と物、渡す・見せる・送るの違いを採点する仕様を維持。文中の相手と物を取り出す練習が追加された。追質問では訂正する情報にも注意が要る。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "contexts-L01-U03",
+  "schemaVersion": 1,
+  "entityId": "L01-U03",
+  "contentHash": "f910e0f9f1a5d056a2b9930cfbeeda1b47288cc3178845cd8fa419b47a101c54",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "basicPron",
+      "locator": "人称代名詞の主格・目的格の表と it の節",
+      "check": "変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。主語と目的語の欄で you と it が同形、I と we は異形の組になることを確認。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "Clause structure と Verb patterns、Other patterns",
+      "check": "変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。自動詞と他動詞について名詞句の位置や数が異なるという記述を確認。文脈による特定とは別の問題。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma, SFI Rank",
+      "check": "NGSL 1.2 原CSVの Lemma と SFI Rank に十七語の記載が一致。write 121、try 125、leave 126、put 139、another 140。語形 tries は try と対応した。 変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。SFI Rank を照合。need 90、use 68、key 659、it 9。語義別の順位としては扱わない。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "primaryGuide",
+      "locator": "外国語活動・外国語編 付録3 PDF pp.157–158 ほか",
+      "check": "変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。身近な物についての必要や用途を述べる活動。二人以上で情報を補う余地がある。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    },
+    {
+      "sourceRef": "juniorGuide",
+      "locator": "外国語編 対照表の文・文構造・文法事項 PDF p.139 ほか",
+      "check": "変更のない箇所は旧審査 hear-L01-U03 から継承。旧版の記録「前版（codex-daily）での出典照合を継承。対照表の動詞に続く名詞・代名詞の二用法を対象とする。 今回は出典の変更なく、聴解追加による主張の拡張なし。」"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "another の直後には単数名詞を置くという記述が例外のない規則に読めた。",
+      "resolution": "鍵・方法・レストランの三例に限定した説明に改め、解答の解説にも反映したことを確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "write your number と leave it で動詞ごとに目的語を判断する場面が自然。ask the same question と ask both teams for ... で尋ねる内容と相手の位置を比較できる。another は三例とも後ろに単数名詞がある。",
+  "translation": "カードそのものを置いていく指示と、そこに書く番号を訳し分けている。its own bag は各部品に対応した別の袋、a lot of points と a lot of time は個数と時間量に即して訳している。",
+  "scope": "旧 hear 版の鍵とペンの場面に、別の鍵を試す、番号を書く、部品を移す場面がつながる。六例の語注と各三活動、十八解答を照合。put の後の場所も用法として説明されている。",
+  "audio": "単語十七件と導入六件の米語TTS原稿・語形を確認。write は /raɪt/、another は三音節の第二に強勢、something は二音節の第一。音声の実聴なし。",
+  "assessment": "既存アンカーは必要とする人と使う人、名詞と it の照応を問う。追加語を試験範囲に含めても、この対照が採点の軸で、全語の習得を一つの課題から推定しない。"
+}

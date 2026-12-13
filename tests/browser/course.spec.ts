@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { key } from "../../src/lib/progress.ts";
 import { settingsFromEnv } from "../../tools/build-settings.ts";
-const { edition, outputKey } = settingsFromEnv();
+const { profile, edition, outputKey } = settingsFromEnv();
 const manifest = JSON.parse(readFileSync("generated/output-" + outputKey + ".json", "utf8"));
 const unit = "/units/L00-U01/";
 const exam = "/exam/L00-U01/";
@@ -30,31 +30,49 @@ async function followColumnLink(page: Page) {
   await expect(page.locator("#columns")).toBeInViewport();
 }
 const snapshot = (page: Page) => page.evaluate((k) => localStorage.getItem(k), key);
+const routes = Object.keys(manifest.files).filter((f) => f.endsWith("index.html"));
+test("output includes home, lesson and word pages", () => {
+  expect(manifest).toMatchObject({ profile, edition });
+  expect(routes).toContain("index.html");
+  expect(routes).toContain("units/L00-U01/index.html");
+  expect(routes.some((r) => r.startsWith("words/") && r !== "words/index.html")).toBe(true);
+});
 for (const width of [320, 390, 1280]) {
-  test("static routes, text zoom and no external dependencies " + width, async ({ page }) => {
-    const errors: string[] = [];
-    page.on("pageerror", (e) => errors.push(e.message));
-    page.on("request", (r) => {
-      if (!r.url().startsWith("http://127.0.0.1:4387/")) errors.push(r.url());
-    });
-    await page.setViewportSize({ width, height: 800 });
-    for (const file of Object.keys(manifest.files).filter((f) => f.endsWith("index.html"))) {
-      const url = "/" + file.replace("index.html", "");
-      expect((await page.goto(url))?.status()).toBe(200);
-      if (edition === "preview")
-        await expect(page.locator("header")).toContainText("開発プレビュー");
-      await expect(page.locator("h1")).toHaveCount(1);
-      for (const size of [100, 150]) {
-        const overflow = await page.evaluate((percent) => {
-          document.documentElement.style.fontSize = percent + "%";
-          return document.documentElement.scrollWidth - innerWidth;
-        }, size);
-        expect(overflow, url + " " + size).toBeLessThanOrEqual(0);
-      }
-      if (url === "/" && width === 390) await page.screenshot({ path: "generated/home.png" });
-    }
-    expect(errors).toEqual([]);
-  });
+  for (let start = 0; start < routes.length; start += 150) {
+    const group = routes.slice(start, start + 150);
+    test(
+      "static routes, text zoom and no external dependencies " +
+        width +
+        " " +
+        (start + 1) +
+        "–" +
+        (start + group.length),
+      async ({ page }) => {
+        const errors: string[] = [];
+        page.on("pageerror", (e) => errors.push(e.message));
+        page.on("request", (r) => {
+          if (!r.url().startsWith("http://127.0.0.1:4387/")) errors.push(r.url());
+        });
+        await page.setViewportSize({ width, height: 800 });
+        for (const file of group) {
+          const url = "/" + file.replace("index.html", "");
+          expect((await page.goto(url))?.status()).toBe(200);
+          if (edition === "preview")
+            await expect(page.locator("header")).toContainText("開発プレビュー");
+          await expect(page.locator("h1")).toHaveCount(1);
+          for (const size of [100, 150]) {
+            const overflow = await page.evaluate((percent) => {
+              document.documentElement.style.fontSize = percent + "%";
+              return document.documentElement.scrollWidth - innerWidth;
+            }, size);
+            expect(overflow, url + " " + size).toBeLessThanOrEqual(0);
+          }
+          if (url === "/" && width === 390) await page.screenshot({ path: "generated/home.png" });
+        }
+        expect(errors).toEqual([]);
+      },
+    );
+  }
 }
 test("reading, practice and incomplete evaluations stay locked", async ({ page }) => {
   await page.goto(column);
