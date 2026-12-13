@@ -44,8 +44,27 @@ run = "node tools/check-astro.ts"
 
 [tasks.gate]
 run = [
-  "test ! -d data && test ! -d reference-data",
+  "mise run validate:preview",
   "mise run format:check",
   "mise run lint",
   "mise run test",
+]
+
+[tasks.validate]
+run = "node tools/cli.ts validate personal"
+
+[tasks."validate:preview"]
+run = "node tools/cli.ts validate personal preview"
+
+[tasks.report]
+run = "node tools/cli.ts report personal"
+
+[tasks.verify]
+run = [
+  "mise run format:check",
+  "mise run lint",
+  "mise run validate",
+  "mise run test",
+  "mise run build",
+  "mise run test:e2e",
 ]

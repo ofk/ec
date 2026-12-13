@@ -20,3 +20,7 @@ Phase 0 で仕様 0.6 全文を確認。main は履歴・ステージ済み変�
 ## Phase 1
 
 mise run setup 成功（macOS arm64、Astro 7.5.1、Playwright Chromium 1259）。mise run gate で整形・lint・型・1テスト成功。mise run test:astro は TS2322/2339/1109 を検出。git hook run pre-commit はステージした不正 TS を終了 2 で拒否し、修正済み。既存 12-MILESTONES の行末空白3か所は Markdown 改行のため原本どおり。次は Phase 2。教材と基準は投入前のため hook も投入を拒否する。
+
+## Phase 2 基盤
+
+51b8227 に続いて ADR-0002。mise run gate で9テスト成功。mise run validate は不足120章と基準未凍結の121件で終了1。CLI の個別 JSON はファイル名と ID を揃える。部分コンパイルも空の教材を拒否する。次は Phase 3 の独立基準・章別割当と差集合。追加の DSL、代替、出力走査、独立レビュー照合は未完。
