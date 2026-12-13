@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U08.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U08.column.2",
+  "contentHash": "54c278cdf452b7903ee2021ea6cad4c15315689cbb7d71191762b36f944bdcfb",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bOverlap",
+      "locator": "§5.2、表2の選出方法、直前の話者と相づちの観察",
+      "check": "百件ずつの二種の標本で相づち・短い同意が74件と72件、説明側が相づちに重ねる場合もある。特徴の共起と抽出単位も確認。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "I'll come to that. の to に次の動作を導くという不定詞用法しか表示されなかった。",
+      "resolution": "come to で話題に触れるという説明が併記され、他の to にも対応することを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "三人での開催を二人の会話を指しやすい対談としていた。",
+      "resolution": "座談会を開くという設定と、取りやめの場合との比較個所の両方を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "発声の開始順と発言を続ける役割を分け、Right に反論が続く場合を対照にした。二種類の標本をそのまま一般の割合とみなさず、合成で聞ける範囲を超えた判定を求めていない。"
+}

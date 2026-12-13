@@ -1,0 +1,1617 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U08",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bNegotiate",
+    "bProvided",
+    "bZopa",
+    "bOverlap",
+    "bPragmatics",
+    "ngsl"
+  ],
+  "introduction": "明け方の市場を借りて映画を撮る交渉です。「その案でいい」という返事のすぐ後に別の人が話し始め、せっかくの条件が途切れます。撮影班に伝える前に、誰が何を引き受けられるのか、誰の確認がまだ必要かを見極めましょう。",
+  "summary": "交渉がまとまりかけた時点で、まだ満たされたか分からない条件を明示できましたか。中断前の最後の言葉を書き、続きとのつなぎ目を確かめます。関係者を一人ずつ順に入れ替え、同じ案を受け入れられる理由と難点を自分の言葉で言い直します。",
+  "words": [
+    {
+      "id": "L09-U08.focus.negotiate",
+      "lemma": "negotiate",
+      "pos": "動詞",
+      "forms": [
+        "negotiate",
+        "negotiates",
+        "negotiated",
+        "negotiating"
+      ],
+      "ipa": "/nɪˈɡoʊʃiˌeɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U08-term-negotiate",
+        "rightsRef": "formant",
+        "sha256": "3d4ac8948232851e3d11aff77503dfe82c6d1cc75d65b30695347d085230b738",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "合意を目指して交渉する",
+      "register": "相手は negotiate with の後、争点は negotiate over の後に置けます。話し合っている段階を指すとき、実際に合意できたかは別に確かめます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 2002。語義別の順位ではありません。",
+      "pattern": "We're negotiating with the market traders. They can accept the shoot as long as... // What about the noise? // Good point. As long as we film in silence and leave by six. The owner hasn't replied yet.　一人目「市場の商人たちと交渉中です。撮影は受け入れられるそうです、ただ条件が」。二人目「騒音はどうなりますか」。一人目「大切な点ですね。音を立てずに撮影し、六時までに立ち去ることが条件です。所有者からはまだ返事がありません」。",
+      "exampleRef": "L09-U08.worked"
+    },
+    {
+      "id": "L09-U08.scene.concession",
+      "lemma": "concession",
+      "pos": "名詞",
+      "forms": [
+        "concession"
+      ],
+      "ipa": "/kənˈsɛʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U08-term-concession",
+        "rightsRef": "formant",
+        "sha256": "3f159cbb2c3ef6d34de6522833e858c9db219c91e6f3a326bd83410558910ca5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "譲歩",
+      "register": "a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Was the concession reciprocal, or did only one side move?　譲歩は双方からでしたか、それとも一方だけが譲ったのですか。",
+      "exampleRef": "L09-U08.usage.concession.example"
+    },
+    {
+      "id": "L09-U08.scene.reciprocal",
+      "lemma": "reciprocal",
+      "pos": "形容詞",
+      "forms": [
+        "reciprocal"
+      ],
+      "ipa": "/rɪˈsɪprəkəl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U08-term-reciprocal",
+        "rightsRef": "formant",
+        "sha256": "fdcd75b189c7f821bc6423fd04f65015462cab0666d377550e64408550f15e60",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "相互の",
+      "register": "a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Was the concession reciprocal, or did only one side move?　譲歩は双方からでしたか、それとも一方だけが譲ったのですか。",
+      "exampleRef": "L09-U08.usage.concession.example"
+    },
+    {
+      "id": "L09-U08.scene.deadlock",
+      "lemma": "deadlock",
+      "pos": "名詞",
+      "forms": [
+        "deadlock"
+      ],
+      "ipa": "/ˈdɛdlɑk/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U08-term-deadlock",
+        "rightsRef": "formant",
+        "sha256": "3d269126e64b410ca7e4ada8f282a9a2e55cbf322dabffbc0c8afaf58fe2861f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "行き詰まり",
+      "register": "to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Did mediation break the deadlock or simply delay the decision?　仲介で行き詰まりを打開できましたか、それとも決定を先延ばしにしただけですか。",
+      "exampleRef": "L09-U08.usage.deadlock.example"
+    },
+    {
+      "id": "L09-U08.scene.mediation",
+      "lemma": "mediation",
+      "pos": "名詞",
+      "forms": [
+        "mediation"
+      ],
+      "ipa": "/ˌmidiˈeɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U08-term-mediation",
+        "rightsRef": "formant",
+        "sha256": "2750f9c724bdb8ef689ba9f4d5763e7c64f6ca630ac109fb2de57eddc60d6505",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "仲介",
+      "register": "to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Did mediation break the deadlock or simply delay the decision?　仲介で行き詰まりを打開できましたか、それとも決定を先延ばしにしただけですか。",
+      "exampleRef": "L09-U08.usage.deadlock.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U08.bargain",
+      "form": "We can agree to ＋ 名詞のまとまり ＋ as long as ＋ 条件を表す節 ／ We could accept … provided that …",
+      "meaning": "最初の部分で受け入れられる案を述べ、後ろでその返事が成り立つ範囲を絞ります。as long as はここでは条件を示します。provided that は改まった書面でも使う形です。",
+      "conditions": "We can agree to the move as long as the new site has water. から移転への承諾だけを抜き出さず、新しい場所の水の確保を並べます。その条件が満たされたと知っているのか、これから調べるのかを尋ねます。",
+      "contrast": "We could discuss the move. は話し合いに応じる余地を示すだけで、移転を受け入れるとは言い切っていません。何をすることに応じたのかを動詞で確かめます。",
+      "exampleRef": "L09-U08.worked"
+    },
+    {
+      "id": "L09-U08.usage.concession",
+      "lexicalRefs": [
+        "L09-U08.scene.concession",
+        "L09-U08.scene.reciprocal"
+      ],
+      "form": "The supplier requested a reciprocal concession on delivery dates.",
+      "meaning": "納入業者は見返りとして納期についての譲歩を求めました。",
+      "conditions": "a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "contrast": "Was the concession reciprocal, or did only one side move?　譲歩は双方からでしたか、それとも一方だけが譲ったのですか。",
+      "exampleRef": "L09-U08.usage.concession.example"
+    },
+    {
+      "id": "L09-U08.usage.deadlock",
+      "lexicalRefs": [
+        "L09-U08.scene.deadlock",
+        "L09-U08.scene.mediation"
+      ],
+      "form": "Both sides accepted mediation to break the deadlock.",
+      "meaning": "双方が行き詰まりを打開するために仲介を受け入れました。",
+      "conditions": "to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "contrast": "Did mediation break the deadlock or simply delay the decision?　仲介で行き詰まりを打開できましたか、それとも決定を先延ばしにしただけですか。",
+      "exampleRef": "L09-U08.usage.deadlock.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U08.sound.negotiation",
+      "rule": "相手が声の高さを少し上げ、まだ続きそうな調子で as long as と言ったら、条件まで待ちます。途中で発言が入ったら、聞き取った懸念に短く応じ、途切れた語句を繰り返して続きを言います。",
+      "contrast": "声が重なることも、短い相づちの後で元の話者が話を続けることもあります。合成音声では交替を順に示します。間の長さや声の高さだけで割り込みと決めず、文がどこで途切れ、誰がどう戻したかを確かめます。",
+      "exampleRef": "L09-U08.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U08.worked",
+      "en": "We're negotiating with the market traders. They can accept the shoot as long as... // What about the noise? // Good point. As long as we film in silence and leave by six. The owner hasn't replied yet.",
+      "ja": "一人目「市場の商人たちと交渉中です。撮影は受け入れられるそうです、ただ条件が」。二人目「騒音はどうなりますか」。一人目「大切な点ですね。音を立てずに撮影し、六時までに立ち去ることが条件です。所有者からはまだ返事がありません」。",
+      "analysis": "as long as の最初の発話では条件の中身が空いています。騒音の問いを受けて条件を導く部分をもう一度言い、静かな撮影と退去時刻の二つを示しました。所有者の意向はまだ分かりません。",
+      "audio": {
+        "id": "L09-U08-line-0",
+        "rightsRef": "formant",
+        "sha256": "74d6e97f3158fe423c6cd19bb7be7a06111975b5a9abcd13360fca3d321c27a0",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.bargain"
+      ],
+      "tokens": [
+        {
+          "surface": "We're",
+          "gloss": "we are の短縮形、進行中を示す"
+        },
+        {
+          "surface": "negotiating",
+          "senseRef": "L09-U08.focus.negotiate"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "market",
+          "gloss": "市場の"
+        },
+        {
+          "surface": "traders",
+          "gloss": "商人たち"
+        },
+        {
+          "surface": "They",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "accept",
+          "gloss": "受け入れる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "shoot",
+          "gloss": "撮影"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "What",
+          "gloss": "何・what about で〜はどうか"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "noise",
+          "gloss": "騒音"
+        },
+        {
+          "surface": "Good",
+          "gloss": "良い"
+        },
+        {
+          "surface": "point",
+          "gloss": "指摘"
+        },
+        {
+          "surface": "As",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "film",
+          "gloss": "撮影する"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "silence",
+          "gloss": "静けさ"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "leave",
+          "gloss": "立ち去る"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "six",
+          "gloss": "六時"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "owner",
+          "gloss": "所有者"
+        },
+        {
+          "surface": "hasn't",
+          "gloss": "has not の短縮形、現在完了の否定"
+        },
+        {
+          "surface": "replied",
+          "gloss": "返事をした"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        }
+      ]
+    },
+    {
+      "id": "L09-U08.listening.1",
+      "en": "We can accept the tour as long as... // Even in winter? // Yes, as long as the guide comes with us. We still need the driver's approval.",
+      "ja": "一人目「見学は受け入れられます、条件は」。二人目「冬でもですか」。一人目「はい、案内人が同行するなら。運転手の承認はまだ必要です」。",
+      "analysis": "割り込みでは冬のことが話題になりますが、復帰後に出た条件は同行です。最後に承認者を確認します。",
+      "audio": {
+        "id": "L09-U08-line-1",
+        "rightsRef": "formant",
+        "sha256": "f81cc65c0d947e4a540306ce5f7913c8e76a0ec2a7d3c2f8aa7a2fc2b180863d",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.bargain"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "accept",
+          "gloss": "受け入れる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "tour",
+          "gloss": "見学"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "Even",
+          "gloss": "〜でさえ"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "winter",
+          "gloss": "冬"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "comes",
+          "gloss": "来る"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちに・私たちと"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "driver's",
+          "gloss": "運転手の"
+        },
+        {
+          "surface": "approval",
+          "gloss": "承認"
+        }
+      ]
+    },
+    {
+      "id": "L09-U08.listening.2",
+      "en": "The builders are negotiating with the school. They can work at night as long as they have... // No lights near the houses, please. // Understood. They need light inside the hall. The school wants the neighbors to see the plan first.",
+      "ja": "一人目「工事担当者が学校と交渉しています。夜に作業できますが、何が必要かというと」。二人目「住宅の近くでは照明を使わないでください」。一人目「承知しました。必要なのはホールの中の明かりです。学校はまず近隣の方に計画を見てもらいたいそうです」。",
+      "analysis": "have の後を別の文で補い、明かりが必要な位置を絞っています。Understood. はここでは要望を聞いたと示す返事です。",
+      "audio": {
+        "id": "L09-U08-line-2",
+        "rightsRef": "formant",
+        "sha256": "170e0a78d827f9d797ef1c4b96792b18c16f6030b29633c1ef6d64571f827e74",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.bargain"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "builders",
+          "gloss": "工事担当者"
+        },
+        {
+          "surface": "are",
+          "gloss": "進行中を示す"
+        },
+        {
+          "surface": "negotiating",
+          "gloss": "交渉している"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校"
+        },
+        {
+          "surface": "They",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "work",
+          "gloss": "作業する・作業"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "night",
+          "gloss": "夜"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "they",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "have",
+          "gloss": "確保する"
+        },
+        {
+          "surface": "No",
+          "gloss": "一切ない・誰も〜ない"
+        },
+        {
+          "surface": "lights",
+          "gloss": "照明"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近くでは"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "houses",
+          "gloss": "住宅"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        },
+        {
+          "surface": "Understood",
+          "gloss": "承知しました"
+        },
+        {
+          "surface": "They",
+          "gloss": "その人たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "light",
+          "gloss": "明かり"
+        },
+        {
+          "surface": "inside",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "hall",
+          "gloss": "ホール"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校"
+        },
+        {
+          "surface": "wants",
+          "gloss": "〜を求めている"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "neighbors",
+          "gloss": "近隣の人々"
+        },
+        {
+          "surface": "to",
+          "gloss": "次の動作を導く、または come to で話題に触れる"
+        },
+        {
+          "surface": "see",
+          "gloss": "見る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        },
+        {
+          "surface": "first",
+          "gloss": "先に"
+        }
+      ]
+    },
+    {
+      "id": "L09-U08.listening.3",
+      "en": "The band could accept a shorter show provided that... // Has the audience agreed? // I'll come to that. The band wants the full fee. The audience has been offered a refund, but no one has replied.",
+      "ja": "一人目「バンドは条件次第で公演短縮を受け入れられそうです」。二人目「観客は同意したのですか」。一人目「その点にも触れます。バンドは出演料の全額を希望しています。観客には払い戻しを申し出ましたが、まだ誰からも返事がありません」。",
+      "analysis": "I'll come to that. と、観客の話を後で扱うことを伝えてから、途切れた条件を補っています。",
+      "audio": {
+        "id": "L09-U08-line-3",
+        "rightsRef": "formant",
+        "sha256": "cacb042ce5269f507237b7228899cc822d010661209aa94e2eac27efbd2a883d",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.bargain"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "band",
+          "gloss": "バンド"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できそうだ"
+        },
+        {
+          "surface": "accept",
+          "gloss": "受け入れる"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "shorter",
+          "gloss": "より短い"
+        },
+        {
+          "surface": "show",
+          "gloss": "公演"
+        },
+        {
+          "surface": "provided",
+          "gloss": "that と合わせて〜を条件に"
+        },
+        {
+          "surface": "that",
+          "gloss": "条件を導く・それ"
+        },
+        {
+          "surface": "Has",
+          "gloss": "現在完了を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "audience",
+          "gloss": "観客"
+        },
+        {
+          "surface": "agreed",
+          "gloss": "同意した"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形、今からすることを告げる"
+        },
+        {
+          "surface": "come",
+          "gloss": "come to で話題に触れる"
+        },
+        {
+          "surface": "to",
+          "gloss": "次の動作を導く、または come to で話題に触れる"
+        },
+        {
+          "surface": "that",
+          "gloss": "条件を導く・それ"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "band",
+          "gloss": "バンド"
+        },
+        {
+          "surface": "wants",
+          "gloss": "〜を求めている"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "full",
+          "gloss": "全額の"
+        },
+        {
+          "surface": "fee",
+          "gloss": "出演料"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "audience",
+          "gloss": "観客"
+        },
+        {
+          "surface": "has",
+          "gloss": "現在完了を作る"
+        },
+        {
+          "surface": "been",
+          "gloss": "受け身の be の過去分詞"
+        },
+        {
+          "surface": "offered",
+          "gloss": "提案された"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "refund",
+          "gloss": "払い戻し"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "no",
+          "gloss": "一切ない・誰も〜ない"
+        },
+        {
+          "surface": "one",
+          "gloss": "no one で誰も〜ない"
+        },
+        {
+          "surface": "has",
+          "gloss": "現在完了を作る"
+        },
+        {
+          "surface": "replied",
+          "gloss": "返事をした"
+        }
+      ]
+    },
+    {
+      "id": "L09-U08.listening.4",
+      "en": "The farmers can share the well as long as... // We can't pump water at night. // That's fine. As long as everyone keeps a daily record. The village council wants a weekly total. // We can do that if someone lends us a meter. // I'll ask the council this afternoon.",
+      "ja": "一人目「農家の人たちは井戸を共同で使えます、ただ」。二人目「夜は水をくみ上げられません」。一人目「それで構いません。条件はみんなが毎日記録することです。村の評議会は週ごとの合計を求めています」。二人目「誰かが計器を貸してくれるなら対応できます」。一人目「今日の午後、評議会に聞いてみます」。",
+      "analysis": "夜間にくみ上げられないという事情を受け入れたうえで、毎日の記録という条件を補います。午後は借用の可否を尋ねる予定で、貸与の約束は得られていません。",
+      "audio": {
+        "id": "L09-U08-line-4",
+        "rightsRef": "formant",
+        "sha256": "0834a4c19e3ab73846f5c85ca87d7638c1b10f31a3c34be95ca974bd85b5afc9",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.bargain"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "farmers",
+          "gloss": "農家の人たち"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "share",
+          "gloss": "共同で使う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "well",
+          "gloss": "井戸"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can't",
+          "gloss": "〜できない"
+        },
+        {
+          "surface": "pump",
+          "gloss": "くみ上げる"
+        },
+        {
+          "surface": "water",
+          "gloss": "水"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "night",
+          "gloss": "夜"
+        },
+        {
+          "surface": "That's",
+          "gloss": "that is の短縮形"
+        },
+        {
+          "surface": "fine",
+          "gloss": "差し支えない"
+        },
+        {
+          "surface": "As",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "long",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "as",
+          "gloss": "as long as で〜を条件に"
+        },
+        {
+          "surface": "everyone",
+          "gloss": "全員が"
+        },
+        {
+          "surface": "keeps",
+          "gloss": "記録を付ける"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "daily",
+          "gloss": "毎日の"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "village",
+          "gloss": "村の"
+        },
+        {
+          "surface": "council",
+          "gloss": "評議会"
+        },
+        {
+          "surface": "wants",
+          "gloss": "〜を求めている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "weekly",
+          "gloss": "週ごとの"
+        },
+        {
+          "surface": "total",
+          "gloss": "合計"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "do",
+          "gloss": "行う"
+        },
+        {
+          "surface": "that",
+          "gloss": "条件を導く・それ"
+        },
+        {
+          "surface": "if",
+          "gloss": "〜なら"
+        },
+        {
+          "surface": "someone",
+          "gloss": "誰かが"
+        },
+        {
+          "surface": "lends",
+          "gloss": "貸す"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちに・私たちと"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "meter",
+          "gloss": "計器"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "I will の短縮形、今からすることを告げる"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "council",
+          "gloss": "評議会"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "afternoon",
+          "gloss": "午後"
+        }
+      ]
+    },
+    {
+      "id": "L09-U08.usage.concession.example",
+      "en": "The supplier requested a reciprocal concession on delivery dates.",
+      "ja": "納入業者は見返りとして納期についての譲歩を求めました。",
+      "analysis": "a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "audio": {
+        "id": "L09-U08-line-5",
+        "rightsRef": "formant",
+        "sha256": "f2fb42ee490ca943429b6f6472a9c85ce14de5602e9900fe165a51d94839cf88",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.usage.concession"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "supplier",
+          "gloss": "納入業者"
+        },
+        {
+          "surface": "requested",
+          "gloss": "求めた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "reciprocal",
+          "senseRef": "L09-U08.scene.reciprocal"
+        },
+        {
+          "surface": "concession",
+          "senseRef": "L09-U08.scene.concession"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "delivery",
+          "gloss": "納入の"
+        },
+        {
+          "surface": "dates",
+          "gloss": "期日"
+        }
+      ]
+    },
+    {
+      "id": "L09-U08.usage.deadlock.example",
+      "en": "Both sides accepted mediation to break the deadlock.",
+      "ja": "双方が行き詰まりを打開するために仲介を受け入れました。",
+      "analysis": "to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "audio": {
+        "id": "L09-U08-line-6",
+        "rightsRef": "formant",
+        "sha256": "36fcac13c4d52932b0f829d7451955656bea51286390dc8956fead35ae5c6a80",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U08.usage.deadlock"
+      ],
+      "tokens": [
+        {
+          "surface": "Both",
+          "gloss": "双方の"
+        },
+        {
+          "surface": "sides",
+          "gloss": "当事者"
+        },
+        {
+          "surface": "accepted",
+          "gloss": "受け入れた"
+        },
+        {
+          "surface": "mediation",
+          "senseRef": "L09-U08.scene.mediation"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するために"
+        },
+        {
+          "surface": "break",
+          "gloss": "打開する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "deadlock",
+          "senseRef": "L09-U08.scene.deadlock"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U08-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "The artist is willing to negotiate over the fee. The gallery has approved the fee. 双方が同じ金額に同意済みですか。",
+      "answer": "画廊は承認済みですが、作家の同意はまだ確認できません。",
+      "reason": "willing の後の動作は交渉することで、金額の承認とは異なります。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「交渉・利害調整・複雑な会議」の手掛かりを探します。",
+      "answer": "We can agree to ＋ 名詞のまとまり ＋ as long as ＋ 条件を表す節 ／ We could accept … provided that …",
+      "reason": "相手は negotiate with の後、争点は negotiate over の後に置けます。話し合っている段階を指すとき、実際に合意できたかは別に確かめます。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading",
+        "L09-U08-goal-listening",
+        "L09-U08-goal-writing",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.scene.concession",
+        "L09-U08.scene.reciprocal",
+        "L09-U08.scene.deadlock",
+        "L09-U08.scene.mediation",
+        "L09-U08.bargain",
+        "L09-U08.usage.concession",
+        "L09-U08.usage.deadlock",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「市場の商人たちと交渉中です。撮影は受け入れられるそうです、ただ条件が」。二人目「騒音はどうなりますか」。一人目「大切な点ですね。音を立てずに撮影し、六時までに立ち去ることが条件です。所有者からはまだ返事がありません」。",
+      "answer": "We're negotiating with the market traders. They can accept the shoot as long as... // What about the noise? // Good point. As long as we film in silence and leave by six. The owner hasn't replied yet.",
+      "reason": "as long as の最初の発話では条件の中身が空いています。騒音の問いを受けて条件を導く部分をもう一度言い、静かな撮影と退去時刻の二つを示しました。所有者の意向はまだ分かりません。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading",
+        "L09-U08-goal-writing",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08-completion",
+      "stage": "completion",
+      "prompt": "「乗務員の承認が得られるなら変更を受け入れます」。We can agree to the change ___ the crew approves it. に as long as と even though のどちらを入れますか。",
+      "answer": "as long as",
+      "reason": "乗務員の承認を受諾の条件にします。even though は承認という事実を認めつつ予想外の結果を続ける場合に使えます。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading",
+        "L09-U08-goal-writing"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "条件の言い出しから最後までを一人目として言い直します。誰の承認が残っていますか。",
+      "answer": "As long as the guide comes with us. 運転手の承認が必要です。",
+      "reason": "割り込みでは冬のことが話題になりますが、復帰後に出た条件は同行です。最後に承認者を確認します。　音声を確認　We can accept the tour as long as... // Even in winter? // Yes, as long as the guide comes with us. We still need the driver's approval.　一人目「見学は受け入れられます、条件は」。二人目「冬でもですか」。一人目「はい、案内人が同行するなら。運転手の承認はまだ必要です」。",
+      "objectiveRefs": [
+        "L09-U08-goal-listening",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ],
+      "sentenceRef": "L09-U08.listening.1"
+    },
+    {
+      "id": "L09-U08.usage.concession.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。納入業者は見返りとして納期についての譲歩を求めました。",
+      "answer": "The supplier requested a reciprocal concession on delivery dates.",
+      "reason": "a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "objectiveRefs": [
+        "L09-U08-goal-writing",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.usage.concession",
+        "L09-U08.scene.concession",
+        "L09-U08.scene.reciprocal"
+      ]
+    },
+    {
+      "id": "L09-U08.usage.deadlock.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。双方が行き詰まりを打開するために仲介を受け入れました。",
+      "answer": "Both sides accepted mediation to break the deadlock.",
+      "reason": "to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "objectiveRefs": [
+        "L09-U08-goal-writing",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.usage.deadlock",
+        "L09-U08.scene.deadlock",
+        "L09-U08.scene.mediation"
+      ]
+    },
+    {
+      "id": "L09-U08-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The host agreed in principle, subject to the venue's approval. 確定までに誰の判断が残りますか。",
+      "answer": "会場側の承認が残ります。",
+      "reason": "原則合意を subject to 以下が条件付きにしています。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading"
+      ],
+      "targets": [
+        "L09-U08.bargain"
+      ]
+    },
+    {
+      "id": "L09-U08-processing",
+      "stage": "processing",
+      "prompt": "A bakery wants to deliver bread by bicycle. The baker, the riders and a hotel are negotiating over the handover. They have ruled out leaving the bread unattended.\n\nThe baker writes, “The first batch leaves here at six. We could bake a smaller batch half an hour earlier provided that the hotel pays for the whole batch, including any unsold rolls.” The riders need forty minutes for the journey, including loading. They cannot leave before six with a full load but can collect a smaller batch at five thirty.\n\nThe hotel manager replies, “Our kitchen must receive the bread by six fifteen. I can guarantee payment for every roll if there are no more than eighty. A cook will be there from six.” The bakery's smallest batch is ninety rolls.\n\nA nearby café has offered to take ten rolls every morning. Its letter does not mention payment or a collection point. 通常便と早い便の問題を分け、カフェの申し出がなぜ解決につながり得るか、まだ誰と何を交渉する必要があるかを英語で説明してください。",
+      "answer": "The regular load cannot arrive before 6:40. The smaller batch could arrive at 6:10, but the hotel's guarantee falls ten rolls short. Could the café pay for ten and collect them at the bakery? We would need the baker to accept separate guarantees, the hotel to guarantee the other eighty and the riders to confirm the timing with that arrangement.",
+      "reason": "五時半に出れば六時十分には料理人もいます。ただし少量でも九十個なので、ホテル単独で全数を保証する案は成立しません。カフェの引き取りでは支払いや受け渡し場所が不明です。ホテルに全数の支払いを求めた店とも条件を交渉し直します。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08-audio-task-1",
+      "stage": "listening",
+      "prompt": "割り込みの前後で何が明確になりましたか。関係者ごとの希望を整理し、照明を使う許可が出たか答えます。",
+      "answer": "工事担当者には夜間の屋内照明が必要で、二人目は住宅付近での照明を避けてほしいと言っています。学校は近隣の人に先に計画を見せたい意向です。使用許可が出たとは分かりません。",
+      "reason": "have の後を別の文で補い、明かりが必要な位置を絞っています。Understood. はここでは要望を聞いたと示す返事です。　音声を確認　The builders are negotiating with the school. They can work at night as long as they have... // No lights near the houses, please. // Understood. They need light inside the hall. The school wants the neighbors to see the plan first.　一人目「工事担当者が学校と交渉しています。夜に作業できますが、何が必要かというと」。二人目「住宅の近くでは照明を使わないでください」。一人目「承知しました。必要なのはホールの中の明かりです。学校はまず近隣の方に計画を見てもらいたいそうです」。",
+      "objectiveRefs": [
+        "L09-U08-goal-listening"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ],
+      "sentenceRef": "L09-U08.listening.2"
+    },
+    {
+      "id": "L09-U08-writing",
+      "stage": "writing",
+      "prompt": "本を共同製作します。作家は挿絵を十二点以上、出版社は総ページ数を六十四以内と希望。画家は一枚に一ページ使うことを条件に引き受けます。本文だけで五十四ページです。他のページは不要とします。変更が必要な理由と条件付きの合意案、残る確認先を英語でまとめます。",
+      "answer": "The text and twelve full-page pictures would take 66 pages. We could meet the publisher's limit provided that the author can cut two pages of text. Would the author agree to that? We should also ask the artist to confirm the number of pictures.",
+      "reason": "条件を組み合わせたときの超過を計算し、挿絵を減らさずに収める案の前提を示します。短縮や枚数への返事があったとは書きません。",
+      "objectiveRefs": [
+        "L09-U08-goal-writing"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain"
+      ]
+    },
+    {
+      "id": "L09-U08-speaking",
+      "stage": "speaking",
+      "prompt": "図書館の朗読会で録音を交渉します。朗読者は事前に編集版を確認できれば同意、会場は観客の声の収録を認めません。説明中「客席にマイクはありません」と口を挟まれます。受け止めてから朗読者の条件に戻り、会場側に確認方法を提案してください。",
+      "answer": "The reader can agree as long as… I see. A stage microphone might still pick up the audience. As I was saying, the reader needs to check the edited version first. Could we record a rehearsal without an audience and let the reader review it before release? Would that work for the venue?",
+      "reason": "途中の説明を聞いたうえで元の条件を補い、機材の位置と声の収録を区別します。会場の制約にも配慮して相手の判断を求めます。",
+      "objectiveRefs": [
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「市場の商人たちと交渉中です。撮影は受け入れられるそうです、ただ条件が」。二人目「騒音はどうなりますか」。一人目「大切な点ですね。音を立てずに撮影し、六時までに立ち去ることが条件です。所有者からはまだ返事がありません」。",
+      "answer": "We're negotiating with the market traders. They can accept the shoot as long as... // What about the noise? // Good point. As long as we film in silence and leave by six. The owner hasn't replied yet.",
+      "reason": "相手が声の高さを少し上げ、まだ続きそうな調子で as long as と言ったら、条件まで待ちます。途中で発言が入ったら、聞き取った懸念に短く応じ、途切れた語句を繰り返して続きを言います。",
+      "objectiveRefs": [
+        "L09-U08-goal-listening",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ],
+      "sentenceRef": "L09-U08.worked"
+    },
+    {
+      "id": "L09-U08-audio-task-2",
+      "stage": "revisit",
+      "prompt": "短縮をめぐる条件を英語で一文に戻します。観客はどの段階にいますか。",
+      "answer": "The band could accept a shorter show provided that it receives the full fee. 観客は払い戻しの提案を受け、まだ返答はありません。",
+      "reason": "I'll come to that. と、観客の話を後で扱うことを伝えてから、途切れた条件を補っています。　音声を確認　The band could accept a shorter show provided that... // Has the audience agreed? // I'll come to that. The band wants the full fee. The audience has been offered a refund, but no one has replied.　一人目「バンドは条件次第で公演短縮を受け入れられそうです」。二人目「観客は同意したのですか」。一人目「その点にも触れます。バンドは出演料の全額を希望しています。観客には払い戻しを申し出ましたが、まだ誰からも返事がありません」。",
+      "objectiveRefs": [
+        "L09-U08-goal-listening",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ],
+      "sentenceRef": "L09-U08.listening.3"
+    },
+    {
+      "id": "L09-U08.usage.concession.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。譲歩は双方からでしたか、それとも一方だけが譲ったのですか。",
+      "answer": "Was the concession reciprocal, or did only one side move?",
+      "reason": "最初の用例と比べましょう。The supplier requested a reciprocal concession on delivery dates.　a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "objectiveRefs": [
+        "L09-U08-goal-writing"
+      ],
+      "targets": [
+        "L09-U08.usage.concession",
+        "L09-U08.scene.concession",
+        "L09-U08.scene.reciprocal"
+      ]
+    },
+    {
+      "id": "L09-U08.usage.deadlock.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。仲介で行き詰まりを打開できましたか、それとも決定を先延ばしにしただけですか。",
+      "answer": "Did mediation break the deadlock or simply delay the decision?",
+      "reason": "最初の用例と比べましょう。Both sides accepted mediation to break the deadlock.　to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "objectiveRefs": [
+        "L09-U08-goal-writing"
+      ],
+      "targets": [
+        "L09-U08.usage.deadlock",
+        "L09-U08.scene.deadlock",
+        "L09-U08.scene.mediation"
+      ]
+    },
+    {
+      "id": "L09-U08-read-revisit",
+      "stage": "revisit",
+      "prompt": "Provided the union consents, we can negotiate hours, but wages remain fixed. 組合が同意した場合に変えられる範囲は？",
+      "answer": "交渉に入れるのは労働時間だけで、賃金は固定です。",
+      "reason": "条件成立後も but 以下の制約は残ります。時間の変更自体は未合意です。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading"
+      ],
+      "targets": [
+        "L09-U08.bargain"
+      ]
+    },
+    {
+      "id": "L09-U08-audio-task-3",
+      "stage": "transfer",
+      "prompt": "井戸の共同利用を取りまとめます。中断後に明かされた条件と評議会の希望を英語で書きます。「夜に作業が要りますか」と聞かれたら、代わりに何が未確定なのかも英語で答えます。",
+      "answer": "The farmers can share the well as long as everyone keeps a daily record. The council wants a weekly total. Night work wasn't required in this discussion. We still need to find out whether we can borrow a meter. I'll ask the council this afternoon.",
+      "reason": "夜間にくみ上げられないという事情を受け入れたうえで、毎日の記録という条件を補います。午後は借用の可否を尋ねる予定で、貸与の約束は得られていません。　音声を確認　The farmers can share the well as long as... // We can't pump water at night. // That's fine. As long as everyone keeps a daily record. The village council wants a weekly total. // We can do that if someone lends us a meter. // I'll ask the council this afternoon.　一人目「農家の人たちは井戸を共同で使えます、ただ」。二人目「夜は水をくみ上げられません」。一人目「それで構いません。条件はみんなが毎日記録することです。村の評議会は週ごとの合計を求めています」。二人目「誰かが計器を貸してくれるなら対応できます」。一人目「今日の午後、評議会に聞いてみます」。",
+      "objectiveRefs": [
+        "L09-U08-goal-listening",
+        "L09-U08-goal-writing",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ],
+      "sentenceRef": "L09-U08.listening.4"
+    },
+    {
+      "id": "L09-U08-transfer",
+      "stage": "transfer",
+      "prompt": "三者で地域の新聞を作ります。記者は We could share the interviews provided that the guests approve the final text.、印刷所は We need the text tonight to print tomorrow.、出演者側は We can't read it until tomorrow morning. と連絡してきました。英語で折り合えない点と暫定案を書きます。「明日には読めるから間に合う」と口を挟まれたら、相手の意見に触れてから、条件に戻って口頭で交渉してください。",
+      "answer": "We cannot meet tonight's deadline with approved interviews. We could print a shorter issue provided that the printer accepts it. I agree they can read the text tomorrow morning. But the guests must approve it before we share it. Could we hold those pages for the next issue and ask the printer about the new page count now?",
+      "reason": "読める時刻と承認の時刻を区別し、今夜締め切りの版に入れるには順序が合わないと説明します。短縮案を一方的に決めず、印刷所の確認を提案します。",
+      "objectiveRefs": [
+        "L09-U08-goal-reading",
+        "L09-U08-goal-writing",
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.focus.negotiate",
+        "L09-U08.bargain",
+        "L09-U08.sound.negotiation"
+      ]
+    },
+    {
+      "id": "L09-U08.usage.concession.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。恒久的な値引きを約束せずに相手の譲歩に応える提案をしてください。",
+      "answer": "Offer a reciprocal concession without committing to a permanent discount.",
+      "reason": "最初の用例と比べましょう。The supplier requested a reciprocal concession on delivery dates.　a reciprocal concession は既に相手が譲ったことに応じて示す譲歩にも使えます。双方が同じ金額を譲ることまでは含みません。",
+      "objectiveRefs": [
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.usage.concession",
+        "L09-U08.scene.concession",
+        "L09-U08.scene.reciprocal"
+      ]
+    },
+    {
+      "id": "L09-U08.usage.deadlock.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。どちらの責任にもせず、行き詰まりを打開するための仲介を提案します。",
+      "answer": "Propose mediation to break the deadlock without blaming either party.",
+      "reason": "最初の用例と比べましょう。Both sides accepted mediation to break the deadlock.　to break the deadlock は狙いを表します。仲介に合意しても対立していた条件で合意したことにはなりません。",
+      "objectiveRefs": [
+        "L09-U08-goal-speaking"
+      ],
+      "targets": [
+        "L09-U08.usage.deadlock",
+        "L09-U08.scene.deadlock",
+        "L09-U08.scene.mediation"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U08.column.1",
+      "title": "どの二組も日が合うのに開催できない",
+      "category": "交渉と論理",
+      "depth": "phenomenon",
+      "summaryQuestion": "三者の条件を二者ずつ突き合わせて全てに共通点があったら、一緒に合意できる案も必ず残りますか。",
+      "requiredUnitRefs": [
+        "L09-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U08-goal-reading",
+        "L09-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "三者の条件を二者ずつ突き合わせて全てに共通点があったら、一緒に合意できる案も必ず残りますか。",
+          "answerRefs": [
+            "L09-U08.column.1.p2",
+            "L09-U08.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U08.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U08.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U08.column.1.p1",
+          "type": "connection",
+          "body": "町の写真展で、写真家、被写体になった選手、聞き手の三人が、同じ会場で一度だけ座談会を開きます。日程を交渉するあなたに、三人がそれぞれ、ほかの二人のどちらと組んでも二人でなら日が合うと知らせてきました。本編で使った We could agree to that date provided that … に、残る一人も来られることを付け足せば、日取りは決められそうでしょうか。"
+        },
+        {
+          "id": "L09-U08.column.1.p2",
+          "type": "mechanism",
+          "body": "候補は月曜から水曜まで、一日一枠です。写真家は月曜と火曜、選手は火曜と水曜、聞き手は月曜と水曜だけを受け入れるとします。写真家と選手には火曜があり、選手と聞き手には水曜があり、聞き手と写真家には月曜があります。ところが火曜では聞き手が、水曜では写真家が、月曜では選手が来られません。どの日を先に押さえても、最後の人が難色を示す理由が分かります。"
+        },
+        {
+          "id": "L09-U08.column.1.p3",
+          "type": "evidence",
+          "body": "ハーバード大学ロースクールの交渉プログラムの記事に、交渉が不調に終わるより双方にとって望ましい解決案が残る範囲を調べる考え方が紹介されています。記事では金額の上限と下限が重なるかを確かめ、金額以外の条件にも注意を向けています。ここでは各人が示した日を全て、座談会を取りやめるよりはよいと本人が考える日と仮定しました。三人ともに望ましい案を探すには、三つの希望表で同じ一列に印がそろう必要があります。"
+        },
+        {
+          "id": "L09-U08.column.1.p4",
+          "type": "alternative",
+          "body": "もしかすると三者だから必ずこの困難が生じるのでしょうか。連続した日だけを提示する場合を調べます。全員の開始日のうち最も遅い日を選びます。その日を開始日とする人と残る各人に共通日があるなら、ほかの人もその日までに参加できる期間が始まっていて、終わってはいません。従ってその開始日には全員が参加できます。最初の例でこの推論を崩したのは、聞き手が月曜と水曜の間の火曜を外したことです。"
+        },
+        {
+          "id": "L09-U08.column.1.p5",
+          "type": "limitations",
+          "body": "交渉の記録には「誰と誰が了解したか」に加えて「同じ何を了解したか」を残しましょう。三つの組で了解した日が違えば、全員での合意の根拠にはなりません。曜日のほかに時間帯や費用が加われば、連続した曜日の話だけで実現を予測することもできません。まず火曜の都合が変わる余地を聞き、難しければ別の週を提案するなど、どの条件を動かせるかに戻ります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U08.column.1.c1",
+          "statement": "交渉不成立より望ましい案を当事者が共有するかどうかで、合意可能な範囲を考えられる。金額以外の条件も関わる。",
+          "status": "pedagogical_analogy",
+          "evidence": [
+            {
+              "sourceRef": "bZopa",
+              "locator": "Katie Shonk, How to Find the ZOPA in Business Negotiations、交渉を離れる境目と合意可能な範囲の説明",
+              "relation": "交渉相手の希望の重なりを三人の日程に置き換え、共通日と二者ずつの一致を区別した。"
+            }
+          ],
+          "limitations": "日程例と連続した予定の場合の証明は本稿の推論。原記事が三者の開催率や交渉行動を測定した結果ではない。",
+          "blockRef": "L09-U08.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bZopa"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U08.column.2",
+      "title": "二人の声が重なったら、止めたのは誰か",
+      "category": "会話分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "二人が同時に話した箇所を集めれば、人の話を遮って自分が話し始めた回数が分かるのでしょうか。",
+      "requiredUnitRefs": [
+        "L09-U08"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U08-goal-reading",
+        "L09-U08-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "二人が同時に話した箇所を集めれば、人の話を遮って自分が話し始めた回数が分かるのでしょうか。",
+          "answerRefs": [
+            "L09-U08.column.2.p2",
+            "L09-U08.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U08.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U08.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U08.column.2.p1",
+          "type": "connection",
+          "body": "市場での撮影の話に戻ります。一人目が We can accept the shoot と言い、二人目が Right. と短く答えました。一人目は as long as we film in silence と条件を続けます。一人目が条件を言い始めた瞬間、二人目の最後の音が少しだけ残っていました。この重なりを、一人目が二人目を遮って発言権を取った例として記録しますか。"
+        },
+        {
+          "id": "L09-U08.column.2.p2",
+          "type": "mechanism",
+          "body": "音を出した順序だけを見ると、後から声を出したのは一人目です。ところが Right. が「そこまで聞いています。どうぞ続けて」に当たる相づちなら、二人目は長く話す機会を取りに来たわけではありません。後から声を出した人が、元から条件を説明していた人で、望まれた通りに続けている可能性があります。声を出す順番と、誰が説明を引き受け続けているかとがずれます。"
+        },
+        {
+          "id": "L09-U08.column.2.p3",
+          "type": "evidence",
+          "body": "レヴィンソンとトレイラは二人の英語の電話会話を分析し、声の重なりから話し手の交替が起きた場合と、交替しなかった場合を分けました。それぞれ百件ずつ抜き出して調べた表では、相づちや短い同意があったのは前者で七十四件、後者で七十二件です。相づちを打つ側が後から声を足した例ばかりでなく、説明していた側が相づちに重ねて話した場合も報告しています。"
+        },
+        {
+          "id": "L09-U08.column.2.p4",
+          "type": "alternative",
+          "body": "では Right. が聞こえれば毎回そのまま続けてよいのでしょうか。二人目が Right, but the owner wants a deposit.（そうですね、でも所有者は保証金を求めています）と続けようとした場合、冒頭の音は似ていても、保証金の交渉へ移ろうとした可能性があります。どちらが文を最後まで言えたか、途切れた箇所を誰が繰り返したか、次に誰の質問への答えが続いたかを比べたいところです。"
+        },
+        {
+          "id": "L09-U08.column.2.p5",
+          "type": "limitations",
+          "body": "二百件のうち百四十六件という数を、そのまま日常会話の全ての重なりに対する割合とは扱えません。二種類から同数ずつ取り出した標本で、そもそも特徴は同じ一件に複数あり得ます。重なりだけを数えても誰が誰を遮ったかは決まりません。条件が聞こえなくなったときは、その場で Did you want to add something? と確かめてから、受け入れるための条件をもう一度言えます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U08.column.2.c1",
+          "statement": "話者交替に伴う重なりと伴わない重なりの標本の双方で、相づちや短い同意を含む例が多く、主たる話者が相づちに重ねて発話する例もある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bOverlap",
+              "locator": "Levinson & Torreira §5.2 Overlap、表2とその直前",
+              "relation": "話者交替による分類と相づちの有無を区別して表の二つの度数を読み、後から声を出した人に遮る意図まで帰せるかを考えた。"
+            }
+          ],
+          "limitations": "二種類から百件ずつを抽出し複数の特徴を認めた表で、交渉での無礼さを測った調査でも個々の話し手の意図を特定した結果でもない。",
+          "blockRef": "L09-U08.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bOverlap"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

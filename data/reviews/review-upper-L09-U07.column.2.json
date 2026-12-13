@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U07.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U07.column.2",
+  "contentHash": "a8fc731db70e8d1317695c36cd13587fef0955f8d143a0ae0e37b74ff99941dd",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aSingle",
+      "locator": "NASA Appendix C.2、C.4 Clarity と Completeness",
+      "check": "表記をそろえ責任主体を明示する助言、一要求一内容と完全性の点検を別々に確認した。倉庫での取り違えはこれらを分ける自作例である。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "案内人の台本で書き留める指示は出ておらず、直前の指示を取り消す訂正とするのは不適切。",
+      "resolution": "設問を最後の文の補足へ修正し、三つの依頼はそのままで新しい作業だけを否定することを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の ambiguous の和訳は解釈を二通りに限定していた。",
+      "resolution": "複数に解釈できる記述に修正され、英文と見出し語の意味を保つ。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ注文に属することを代名詞が担う例を、二つの番号を入れ替えても改訂後の別々の検査には通る反例で検証する。外部条項で一意に対応する場合と、番号自体の一意性は求めていないことも分けている。"
+}

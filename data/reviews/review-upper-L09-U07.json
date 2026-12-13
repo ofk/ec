@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L09-U07",
+  "schemaVersion": 1,
+  "entityId": "L09-U07",
+  "contentHash": "f59e5e0931cd41c660230ab4621b5ceb11d0d29692b36878df170bd0c9eb1757",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRevise",
+      "locator": "CHANGE と American Dictionary の動詞",
+      "check": "すでにある文章を改める意味と第一音節を弱く読む米語の発音を確認。復習のレシピ改訂でも同義を保つ。"
+    },
+    {
+      "sourceRef": "aParallel",
+      "locator": "Purdue OWL With infinitive phrases、列挙、Proofreading Strategies to Try",
+      "check": "並べた不定詞に to を繰り返す場合と一つで済ませる場合を確認。接続語の両側を確認し縦に並べてリズムを点検する方法も確認した。"
+    },
+    {
+      "sourceRef": "bMitTone",
+      "locator": "MIT 21G.223 Common intonation patterns、Series の図",
+      "check": "三項目の先の二つで上げ、末尾で下げる読みを裏付ける。同じ拍で始める手順は音の反復を意識した練習として扱われている。"
+    },
+    {
+      "sourceRef": "aSingle",
+      "locator": "NASA Appendix C.2、C.4 Clarity と Completeness",
+      "check": "表記をそろえ責任主体を明示する助言、一要求一内容と完全性の点検を別々に確認した。倉庫での取り違えはこれらを分ける自作例である。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 basic statistics の Lemma・SFI Rank",
+      "check": "revise は2688位。ambiguous、quantify、redundant、omission はこの順位表外の追加語とした。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "案内人の台本で書き留める指示は出ておらず、直前の指示を取り消す訂正とするのは不適切。",
+      "resolution": "設問を最後の文の補足へ修正し、三つの依頼はそのままで新しい作業だけを否定することを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の ambiguous の和訳は解釈を二通りに限定していた。",
+      "resolution": "複数に解釈できる記述に修正され、英文と見出し語の意味を保つ。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "一つの must の下の原形、weigh の後の名詞、目的語を取る label の違いを実際に分解できる。修理受付の未改訂例では動作をそろえ、返却物と保管記録の取り違えも解消する。",
+  "translation": "破れた場合でも清掃は課されるという条件を勝手に変えていない。著者への連絡、全項目の日付確認、日没前と暗くなった後の作業範囲を訳で追える。",
+  "scope": "義務の射程と誤りのある図の範囲を短問で確認し、印刷サービスでは担当者の慣行と責任者の確定事項を区別する。カメラの貸出規定では名詞の並列で条件を点検する。",
+  "audio": "列挙の高低は試せる読みの一つとした。依頼の三動作と末尾の否定を分ける台本および二話者で規則を限定する位置を確認し、実音声は対象外とした。",
+  "assessment": "見本と別に到着者の修飾範囲、編集対象の訂正、受付手順と鍵の変更、外部向け要約という初見課題を置いた。修理受付の作文とは要件の内容と指示対象が異なる。"
+}

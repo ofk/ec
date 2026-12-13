@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U08.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U08.column.1",
+  "contentHash": "cc64013883d8de5a9479380d92e8168f43144f209bbfdc50a5f2da7479e82641",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bZopa",
+      "locator": "合意可能な範囲、交渉から離れる限界と金額以外の論点",
+      "check": "当事者双方にとって不調よりも望ましい選択肢が共通にあるかという基準を確認。曜日と三者の交わりは独自の検証例。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "I'll come to that. の to に次の動作を導くという不定詞用法しか表示されなかった。",
+      "resolution": "come to で話題に触れるという説明が併記され、他の to にも対応することを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "三人での開催を二人の会話を指しやすい対談としていた。",
+      "resolution": "座談会を開くという設定と、取りやめの場合との比較個所の両方を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "曜日選択の三つの組全てを確かめ、全員に共通の日がない反例を構成。選択可能日が連続なら最も遅い開始日が共通になることも正しく論じ、時間と費用の別条件は除外。"
+}

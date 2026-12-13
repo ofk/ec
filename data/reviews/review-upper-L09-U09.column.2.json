@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L09-U09.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U09.column.2",
+  "contentHash": "a5689d4c2c3001f3e3ab036b97b1a27428d6cbfece2e001e83553ad57cff080d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucAdapt",
+      "locator": "Alexander & Nygaard, PubMed 抄録の実験1・2",
+      "check": "新語と別の話者にも及ぶ学習、練習とテストの発音の種類が同じ場合の成績と混合時の中間の結果を確認。抄録を越えた持続・日常会話への効果を主張していない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "メモの四を確定事項の想起として訳していた。",
+      "resolution": "メモに四とあったという記録に限定した。",
+      "blocking": false
+    },
+    {
+      "problem": "期間の for と依頼の Can you の語注が不足していた。",
+      "resolution": "一日中の期間と車の移動の依頼の両方に対応する語注となった。",
+      "blocking": false
+    },
+    {
+      "problem": "短問の eight は時刻ともとれ、北の入り口が試験と重なっていた。",
+      "resolution": "八台の照明を明示し、受付からロビーへの場所の訂正に替わった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "単語を覚えた場合、一人の声に慣れた場合、書き取り自体に慣れた場合の予測を分ける。二実験を照合して後二者だけでは説明しにくい差を指摘。成績の大きさと自然会話への転移は抄録から確定しない。"
+}

@@ -3,13 +3,31 @@ import { test, expect } from "vitest";
 import { finalExam } from "../../schemas/final.ts";
 import { lesson } from "../../schemas/model.ts";
 import { renderBatch, type Recording } from "../../tools/audio-batch.ts";
-import { dialogue, spokenTurn, renderRecording } from "../../tools/dialogue.ts";
+import { dialogue, speakers, spokenTurn, renderRecording } from "../../tools/dialogue.ts";
 import { sha } from "../../tools/validate.ts";
 test("the two synthetic voices differ on identical input and a duplicate profile is rejected", () => {
   const words = "Could you repeat the last word?";
   expect(sha(spokenTurn(words, "en-us", 145))).not.toBe(sha(spokenTurn(words, "en", 145)));
   expect(() => dialogue("One. // Two.", ["en-us", "en-us"], 145)).toThrow();
   expect(() => dialogue("One. // ", ["en-us", "en"], 145)).toThrow();
+});
+test("L09-U09 assigns three distinct English profiles across four listening dialogues", () => {
+  const unit = lesson.parse(JSON.parse(readFileSync("data/lessons/L09-U09.json", "utf8")));
+  const profiles = new Set<string>();
+  for (const n of [1, 2, 3, 4]) {
+    const row = unit.sentences.find((s) => s.id === "L09-U09.listening." + n);
+    if (!row) throw Error("聴解 " + n + " が必要");
+    const pair = speakers(row.audio);
+    expect(pair).toHaveLength(2);
+    expect(new Set(pair).size).toBe(2);
+    expect(row.en.split(" // ").length).toBeGreaterThanOrEqual(2);
+    pair.forEach((voice) => profiles.add(voice));
+  }
+  expect([...profiles].sort()).toEqual(["en", "en-sc", "en-us"]);
+  const waves = [...profiles].map((voice) =>
+    sha(spokenTurn("We need four more chairs here.", voice, 165)),
+  );
+  expect(new Set(waves).size).toBe(3);
 });
 test("dialogue recordings reproduce each turn in the assigned voice including the intervening silence", () => {
   const found: string[] = [];

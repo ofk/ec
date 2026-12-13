@@ -1,0 +1,40 @@
+{
+  "id": "review-upper-L09-U07.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U07.column.1",
+  "contentHash": "8c489354404eab11b2f865fbf94818f6b080cd7f503a8e1dce74a8c1abfd8755",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aParallel",
+      "locator": "Purdue OWL With infinitive phrases、列挙、Proofreading Strategies to Try",
+      "check": "並べた不定詞に to を繰り返す場合と一つで済ませる場合を確認。接続語の両側を確認し縦に並べてリズムを点検する方法も確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "案内人の台本で書き留める指示は出ておらず、直前の指示を取り消す訂正とするのは不適切。",
+      "resolution": "設問を最後の文の補足へ修正し、三つの依頼はそのままで新しい作業だけを否定することを確認した。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の ambiguous の和訳は解釈を二通りに限定していた。",
+      "resolution": "複数に解釈できる記述に修正され、英文と見出し語の意味を保つ。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "先頭音の一致を規則と仮定し、共有部分の境界を動かすと二つの許容例が説明できる。storage へ動詞を補えば責任まで変わる点を示し、文法的共有と語用的補充の限界を切り分ける。"
+}

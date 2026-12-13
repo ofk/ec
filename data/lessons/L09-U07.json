@@ -1,0 +1,1509 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U07",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aRevise",
+    "aParallel",
+    "bMitTone",
+    "aSingle",
+    "ngsl"
+  ],
+  "introduction": "手順書を短くしたところ、「点検、清掃、必要なら交換」の三項のうちどれをいつするかで、現場の読みが分かれました。文の形をそろえ、条件がかかる箇所を指定して、誰がどんな場面でどの行動を選ぶか確かめられる英文に直します。",
+  "summary": "提案した英文の各項目を一文ずつに戻し、元の担当者、対象、義務、例外が復元できるか比べましょう。一つの条件を満たさない例も作り、残りの項目の扱いが意図どおりか確かめます。判断に根拠がなければ、決定権を持つ相手への質問を残します。",
+  "words": [
+    {
+      "id": "L09-U07.focus.revise",
+      "lemma": "revise",
+      "pos": "動詞",
+      "forms": [
+        "revise",
+        "revises",
+        "revised",
+        "revising"
+      ],
+      "ipa": "/rɪˈvaɪz/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U07-term-revise",
+        "rightsRef": "formant",
+        "sha256": "ed9649445f09ce4bcc771a070572f52fb99dac1ec38f5425dd7740b489013059",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜を改訂する、見直して直す",
+      "register": "文章や計画の中身を改めるときに使います。revise a clause なら条項を直すことです。見直した結果を伝えるときは、何を明確にしたかに加え、実際の要求にも変更があったかを示します。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 2688。語義別の順位ではありません。",
+      "pattern": "Please revise the instructions. The assistant must inspect the filter, clean it, and record the date. If the filter is torn, the assistant must also replace it.　手順書を改訂してください。助手はフィルターを点検し、清掃し、日付を記録しなければなりません。フィルターが破れていれば、さらに交換もしなければなりません。",
+      "exampleRef": "L09-U07.worked"
+    },
+    {
+      "id": "L09-U07.scene.ambiguous",
+      "lemma": "ambiguous",
+      "pos": "形容詞",
+      "forms": [
+        "ambiguous"
+      ],
+      "ipa": "/æmˈbɪɡjuəs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U07-term-ambiguous",
+        "rightsRef": "formant",
+        "sha256": "a2680c8f8fad8dab17114209cbdadb8d0c2ffaa1bb4ff0ba87f33c4463be084e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "複数の解釈が可能な",
+      "register": "quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Did the author quantify the risk or leave the wording ambiguous?　筆者はリスクを数量で示しましたか、それとも複数に読める表現のままにしましたか。",
+      "exampleRef": "L09-U07.usage.ambiguous.example"
+    },
+    {
+      "id": "L09-U07.scene.quantify",
+      "lemma": "quantify",
+      "pos": "動詞",
+      "forms": [
+        "quantify",
+        "quantified"
+      ],
+      "ipa": "/ˈkwɑntəˌfaɪ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U07-term-quantify",
+        "rightsRef": "formant",
+        "sha256": "0a71e4301b65af50635f52b1255484e493c7dd9b10759c4078e42cd956a9fa19",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "数量で表す",
+      "register": "quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Did the author quantify the risk or leave the wording ambiguous?　筆者はリスクを数量で示しましたか、それとも複数に読める表現のままにしましたか。",
+      "exampleRef": "L09-U07.usage.ambiguous.example"
+    },
+    {
+      "id": "L09-U07.scene.redundant",
+      "lemma": "redundant",
+      "pos": "形容詞",
+      "forms": [
+        "redundant"
+      ],
+      "ipa": "/rɪˈdʌndənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U07-term-redundant",
+        "rightsRef": "formant",
+        "sha256": "7b67f9b1eb493f42e8b12b18a69139f214986c7ea8d6f5a41ccc58e8e3bbcc2b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "余分な",
+      "register": "redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Would the omission of this apparently redundant clause change the scope?　余分に見えるこの節を省くと適用範囲が変わりますか。",
+      "exampleRef": "L09-U07.usage.redundant.example"
+    },
+    {
+      "id": "L09-U07.scene.omission",
+      "lemma": "omission",
+      "pos": "名詞",
+      "forms": [
+        "omission"
+      ],
+      "ipa": "/oʊˈmɪʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U07-term-omission",
+        "rightsRef": "formant",
+        "sha256": "91b0e9bb78fe3f2f47d43dab33127d386fc80658703e67800f91a120de31a8c8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "省略",
+      "register": "redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Would the omission of this apparently redundant clause change the scope?　余分に見えるこの節を省くと適用範囲が変わりますか。",
+      "exampleRef": "L09-U07.usage.redundant.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U07.edit",
+      "form": "担当者 ＋ must ＋ 動詞の原形 …, 動詞の原形 …, and 動詞の原形 …",
+      "meaning": "一つの助動詞の下に同じ立場の行動を並べるなら、同じ型の動詞句にそろえます。これを並行構造と呼びます。最後の項目だけが任意なら、そこまで must を引き継がないよう、別の文で may を使う手があります。",
+      "conditions": "and の両側に何が来ているかを縦に書き出します。各項目の前に担当者と助動詞を置いて読みます。条件を一つ加えるたびに、各行にその条件が本当に要るか、要件を書いた人に確認します。",
+      "contrast": "We must weigh the parcel, a label, and a box. は三つの物を量る文です。We must weigh the parcel, label it, and pack it. は三つの作業の指示です。名詞にも動詞にもなる label には特に注意します。",
+      "exampleRef": "L09-U07.worked"
+    },
+    {
+      "id": "L09-U07.usage.ambiguous",
+      "lexicalRefs": [
+        "L09-U07.scene.ambiguous",
+        "L09-U07.scene.quantify"
+      ],
+      "form": "The target is ambiguous. Could you quantify the expected improvement?",
+      "meaning": "目標は複数に解釈できます。見込む改善を数値で示せますか。",
+      "conditions": "quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "contrast": "Did the author quantify the risk or leave the wording ambiguous?　筆者はリスクを数量で示しましたか、それとも複数に読める表現のままにしましたか。",
+      "exampleRef": "L09-U07.usage.ambiguous.example"
+    },
+    {
+      "id": "L09-U07.usage.redundant",
+      "lexicalRefs": [
+        "L09-U07.scene.redundant",
+        "L09-U07.scene.omission"
+      ],
+      "form": "The phrase looked redundant, but its omission changed the meaning.",
+      "meaning": "その句は余分に見えましたが、省くと意味が変わりました。",
+      "conditions": "redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "contrast": "Would the omission of this apparently redundant clause change the scope?　余分に見えるこの節を省くと適用範囲が変わりますか。",
+      "exampleRef": "L09-U07.usage.redundant.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U07.sound.revision",
+      "rule": "並べた三つの動作を一つずつ際立たせて読みます。途中では少し声を上げ、最後に下げて区切る読みを試せます。長い項目でも同じ拍で始め、核になる動詞を探します。",
+      "contrast": "項目の長さを無理にそろえる必要はありません。三つ目も同じ調子で始めた後に、条件の追加や前言の訂正が続く場合があります。録音を途中で止めて条件の範囲を決めないようにします。",
+      "exampleRef": "L09-U07.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U07.worked",
+      "en": "Please revise the instructions. The assistant must inspect the filter, clean it, and record the date. If the filter is torn, the assistant must also replace it.",
+      "ja": "手順書を改訂してください。助手はフィルターを点検し、清掃し、日付を記録しなければなりません。フィルターが破れていれば、さらに交換もしなければなりません。",
+      "analysis": "inspect、clean、record を一続きの三項として読み、replace は条件と一緒に別に伝えます。この書き方では破れた場合も清掃は必須です。破れた物の清掃を省きたいなら、要件自体を確かめ直します。",
+      "audio": {
+        "id": "L09-U07-line-0",
+        "rightsRef": "formant",
+        "sha256": "51b1e16007f0c2085c4efbbc363c81d973d1a4c3477849653e2421c4b2a7f815",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.edit"
+      ],
+      "tokens": [
+        {
+          "surface": "Please",
+          "gloss": "〜してください"
+        },
+        {
+          "surface": "revise",
+          "senseRef": "L09-U07.focus.revise"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "instructions",
+          "gloss": "手順書"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "assistant",
+          "gloss": "助手"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "inspect",
+          "gloss": "点検する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "filter",
+          "gloss": "フィルター"
+        },
+        {
+          "surface": "clean",
+          "gloss": "清掃する"
+        },
+        {
+          "surface": "it",
+          "gloss": "フィルターや合計を指す"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "date",
+          "gloss": "日付"
+        },
+        {
+          "surface": "If",
+          "gloss": "〜なら"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "filter",
+          "gloss": "フィルター"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜の状態である"
+        },
+        {
+          "surface": "torn",
+          "gloss": "破れた"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "assistant",
+          "gloss": "助手"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "also",
+          "gloss": "さらに"
+        },
+        {
+          "surface": "replace",
+          "gloss": "交換する"
+        },
+        {
+          "surface": "it",
+          "gloss": "フィルターや合計を指す"
+        }
+      ]
+    },
+    {
+      "id": "L09-U07.listening.1",
+      "en": "We need to revise the packing list. Keep the cloth, the brush and the small bottle. Remove the large one.",
+      "ja": "荷造りの一覧を改訂する必要があります。布とブラシと小瓶を残します。大きい瓶は外します。",
+      "analysis": "三つの名詞句が Keep の対象です。Remove で指示が変わります。",
+      "audio": {
+        "id": "L09-U07-line-1",
+        "rightsRef": "formant",
+        "sha256": "44accf542d14c4faf4e3f29e04a76e99b18b0074958c7bdd25ded497aa3063fc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.edit"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "〜する必要がある"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または適用先を示す"
+        },
+        {
+          "surface": "revise",
+          "gloss": "〜を改訂する、見直して直す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "packing",
+          "gloss": "荷造りの"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "Keep",
+          "gloss": "残す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "cloth",
+          "gloss": "布"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "brush",
+          "gloss": "ブラシ"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さい"
+        },
+        {
+          "surface": "bottle",
+          "gloss": "瓶"
+        },
+        {
+          "surface": "Remove",
+          "gloss": "外す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "large",
+          "gloss": "大きい"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは瓶"
+        }
+      ]
+    },
+    {
+      "id": "L09-U07.listening.2",
+      "en": "The editor must check the names, confirm the dates and contact the authors. // All the authors? // Sorry, let me revise that last point. Contact only the authors whose dates are missing. The other two checks apply to every entry.",
+      "ja": "一人目「編集者は名前を確認し、日付を確かめ、著者に連絡しなければなりません」。二人目「著者全員にですか」。一人目「すみません、最後を直します。日付が欠けている著者だけに連絡してください。ほかの二つの確認は全項目が対象です」。",
+      "analysis": "last point と other two checks を対照させると、訂正が及ぶ範囲を復元できます。",
+      "audio": {
+        "id": "L09-U07-line-2",
+        "rightsRef": "formant",
+        "sha256": "84f724e61b81fd59eff54fe93f49d266b2fcfccaccdf8d769573d1a391ab0a88",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.edit"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "editor",
+          "gloss": "編集者"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "names",
+          "gloss": "名前"
+        },
+        {
+          "surface": "confirm",
+          "gloss": "確かめる"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "dates",
+          "gloss": "日付、複数"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "contact",
+          "gloss": "連絡する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "authors",
+          "gloss": "著者"
+        },
+        {
+          "surface": "All",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "authors",
+          "gloss": "著者"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "すみません"
+        },
+        {
+          "surface": "let",
+          "gloss": "私に〜させる"
+        },
+        {
+          "surface": "me",
+          "gloss": "私が"
+        },
+        {
+          "surface": "revise",
+          "gloss": "〜を改訂する、見直して直す"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "point",
+          "gloss": "項目、点"
+        },
+        {
+          "surface": "Contact",
+          "gloss": "連絡する"
+        },
+        {
+          "surface": "only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "authors",
+          "gloss": "著者"
+        },
+        {
+          "surface": "whose",
+          "gloss": "その人の〜が"
+        },
+        {
+          "surface": "dates",
+          "gloss": "日付、複数"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜の状態にある"
+        },
+        {
+          "surface": "missing",
+          "gloss": "欠けている"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "other",
+          "gloss": "ほかの"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "checks",
+          "gloss": "確認作業"
+        },
+        {
+          "surface": "apply",
+          "gloss": "適用される"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または適用先を示す"
+        },
+        {
+          "surface": "every",
+          "gloss": "一つ一つの"
+        },
+        {
+          "surface": "entry",
+          "gloss": "記載項目"
+        }
+      ]
+    },
+    {
+      "id": "L09-U07.listening.3",
+      "en": "We asked the guide to count the visitors, collect their tickets and announce the total. We never asked her to write it down.",
+      "ja": "案内人に来場者を数え、切符を集め、合計人数を発表するよう頼みました。合計を書き留めるようにとは頼んでいません。",
+      "analysis": "announce the total までが頼んだ内容です。新しい主語 We と never が別の文を始めます。",
+      "audio": {
+        "id": "L09-U07-line-3",
+        "rightsRef": "formant",
+        "sha256": "f882659e5dbeec95d9921c7c1b7a0e99413cf5b34e2344a1bb878912eb44507b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.edit"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "asked",
+          "gloss": "依頼した"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または適用先を示す"
+        },
+        {
+          "surface": "count",
+          "gloss": "数える"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来場者"
+        },
+        {
+          "surface": "collect",
+          "gloss": "集める"
+        },
+        {
+          "surface": "their",
+          "gloss": "彼らの"
+        },
+        {
+          "surface": "tickets",
+          "gloss": "切符"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "announce",
+          "gloss": "発表する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "total",
+          "gloss": "合計"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "never",
+          "gloss": "一度も〜ない"
+        },
+        {
+          "surface": "asked",
+          "gloss": "依頼した"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女に"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または適用先を示す"
+        },
+        {
+          "surface": "write",
+          "gloss": "書く"
+        },
+        {
+          "surface": "it",
+          "gloss": "フィルターや合計を指す"
+        },
+        {
+          "surface": "down",
+          "gloss": "write と合わせて書き留める"
+        }
+      ]
+    },
+    {
+      "id": "L09-U07.listening.4",
+      "en": "Our draft says the driver must load the boxes, check the list and lock the door after dark. // Do we wait until dark to load the boxes? // No. Load the boxes and check the list before sunset. Only the rule about the door applies after dark.",
+      "ja": "一人目「草案では、運転手が箱を積み、一覧を確認し、暗くなってから扉を施錠することになっています」。二人目「暗くなるまで積み込みを待つのですか」。一人目「いいえ。日没前に箱を積み、一覧を確認してください。暗くなってから適用されるのは扉の規定だけです」。",
+      "analysis": "二つの時間表現は必ずしも同じ時刻を指しません。施錠義務のない時間に、施錠自体が禁止されるとは読めません。",
+      "audio": {
+        "id": "L09-U07-line-4",
+        "rightsRef": "formant",
+        "sha256": "8883ee775820b647321965f3cf59d39d0017189f5d7e5303e9fdaf93160814af",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.edit"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "draft",
+          "gloss": "草案"
+        },
+        {
+          "surface": "says",
+          "gloss": "述べている"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "load",
+          "gloss": "積む"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "boxes",
+          "gloss": "箱、複数"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "lock",
+          "gloss": "施錠する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "door",
+          "gloss": "扉"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "dark",
+          "gloss": "暗くなること"
+        },
+        {
+          "surface": "Do",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "wait",
+          "gloss": "待つ"
+        },
+        {
+          "surface": "until",
+          "gloss": "〜まで"
+        },
+        {
+          "surface": "dark",
+          "gloss": "暗くなること"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く、または適用先を示す"
+        },
+        {
+          "surface": "load",
+          "gloss": "積む"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "boxes",
+          "gloss": "箱、複数"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "Load",
+          "gloss": "積む"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "boxes",
+          "gloss": "箱、複数"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "list",
+          "gloss": "一覧"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜より前に"
+        },
+        {
+          "surface": "sunset",
+          "gloss": "日没"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "rule",
+          "gloss": "規則"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "door",
+          "gloss": "扉"
+        },
+        {
+          "surface": "applies",
+          "gloss": "適用される"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "dark",
+          "gloss": "暗くなること"
+        }
+      ]
+    },
+    {
+      "id": "L09-U07.usage.ambiguous.example",
+      "en": "The target is ambiguous. Could you quantify the expected improvement?",
+      "ja": "目標は複数に解釈できます。見込む改善を数値で示せますか。",
+      "analysis": "quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "audio": {
+        "id": "L09-U07-line-5",
+        "rightsRef": "formant",
+        "sha256": "afcd98fd63a944a8d20e1b5899cbf9c18de4e44c14ac23b286f43b5b260d647c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.usage.ambiguous"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "target",
+          "gloss": "目標"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "ambiguous",
+          "senseRef": "L09-U07.scene.ambiguous"
+        },
+        {
+          "surface": "Could",
+          "gloss": "丁寧な依頼を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "quantify",
+          "senseRef": "L09-U07.scene.quantify"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "expected",
+          "gloss": "予想される"
+        },
+        {
+          "surface": "improvement",
+          "gloss": "改善"
+        }
+      ]
+    },
+    {
+      "id": "L09-U07.usage.redundant.example",
+      "en": "The phrase looked redundant, but its omission changed the meaning.",
+      "ja": "その句は余分に見えましたが、省くと意味が変わりました。",
+      "analysis": "redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "audio": {
+        "id": "L09-U07-line-6",
+        "rightsRef": "formant",
+        "sha256": "22caf1bad290017f42443af4052a4ec1750a62aa8fca623b3c4b84d96b62ccea",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U07.usage.redundant"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "phrase",
+          "gloss": "句"
+        },
+        {
+          "surface": "looked",
+          "gloss": "〜に見えた"
+        },
+        {
+          "surface": "redundant",
+          "senseRef": "L09-U07.scene.redundant"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "its",
+          "gloss": "その句の"
+        },
+        {
+          "surface": "omission",
+          "senseRef": "L09-U07.scene.omission"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "meaning",
+          "gloss": "意味"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U07-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Staff must check the seals and replace damaged labels. 封印が傷んでいなければ、確認しなくてもよいという意味でしょうか。必須事項を二文に分けて答えます。",
+      "answer": "Staff must check the seals. Staff must replace damaged labels.",
+      "reason": "damaged は labels の直前で交換対象を絞ります。封印を確認する義務にはその条件が付きません。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「簡潔かつ正確な技術文書と編集」の手掛かりを探します。",
+      "answer": "担当者 ＋ must ＋ 動詞の原形 …, 動詞の原形 …, and 動詞の原形 …",
+      "reason": "文章や計画の中身を改めるときに使います。revise a clause なら条項を直すことです。見直した結果を伝えるときは、何を明確にしたかに加え、実際の要求にも変更があったかを示します。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading",
+        "L09-U07-goal-listening",
+        "L09-U07-goal-writing",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.scene.ambiguous",
+        "L09-U07.scene.quantify",
+        "L09-U07.scene.redundant",
+        "L09-U07.scene.omission",
+        "L09-U07.edit",
+        "L09-U07.usage.ambiguous",
+        "L09-U07.usage.redundant",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。手順書を改訂してください。助手はフィルターを点検し、清掃し、日付を記録しなければなりません。フィルターが破れていれば、さらに交換もしなければなりません。",
+      "answer": "Please revise the instructions. The assistant must inspect the filter, clean it, and record the date. If the filter is torn, the assistant must also replace it.",
+      "reason": "inspect、clean、record を一続きの三項として読み、replace は条件と一緒に別に伝えます。この書き方では破れた場合も清掃は必須です。破れた物の清掃を省きたいなら、要件自体を確かめ直します。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading",
+        "L09-U07-goal-writing",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07-completion",
+      "stage": "completion",
+      "prompt": "We must list the parts, ___ the price of each part, and sign the form. に checking、a check of、check のどれを選びますか。ほかの項目と同じ働きをしていると示します。",
+      "answer": "check。We must list the parts. We must check the price of each part. We must sign the form.",
+      "reason": "三項の前に We must を置いて元の内容を保てるかで調べます。check を使えば、価格の確認も行動として指示できます。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading",
+        "L09-U07-goal-writing"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "三項を一続きに復唱します。除くものと、数えた項目の種類を答えます。",
+      "answer": "the cloth, the brush and the small bottle。残す物が三つです。外すのは大きい瓶です。",
+      "reason": "三つの名詞句が Keep の対象です。Remove で指示が変わります。　音声を確認　We need to revise the packing list. Keep the cloth, the brush and the small bottle. Remove the large one.　荷造りの一覧を改訂する必要があります。布とブラシと小瓶を残します。大きい瓶は外します。",
+      "objectiveRefs": [
+        "L09-U07-goal-listening",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ],
+      "sentenceRef": "L09-U07.listening.1"
+    },
+    {
+      "id": "L09-U07.usage.ambiguous.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。目標は複数に解釈できます。見込む改善を数値で示せますか。",
+      "answer": "The target is ambiguous. Could you quantify the expected improvement?",
+      "reason": "quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "objectiveRefs": [
+        "L09-U07-goal-writing",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.usage.ambiguous",
+        "L09-U07.scene.ambiguous",
+        "L09-U07.scene.quantify"
+      ]
+    },
+    {
+      "id": "L09-U07.usage.redundant.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その句は余分に見えましたが、省くと意味が変わりました。",
+      "answer": "The phrase looked redundant, but its omission changed the meaning.",
+      "reason": "redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "objectiveRefs": [
+        "L09-U07-goal-writing",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.usage.redundant",
+        "L09-U07.scene.redundant",
+        "L09-U07.scene.omission"
+      ]
+    },
+    {
+      "id": "L09-U07-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Editors must date the note, identify its author and record any omissions. 義務はどこまで及びますか。",
+      "answer": "日付、著者の明示、省略箇所の記録の三つです。",
+      "reason": "三つの動詞が並列で、先頭の must を共有します。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading"
+      ],
+      "targets": [
+        "L09-U07.edit"
+      ]
+    },
+    {
+      "id": "L09-U07-processing",
+      "stage": "processing",
+      "prompt": "The draft for a printing service says, “The operator must check the address, attach a return label and send a confirmation if the customer asks.” The editor has to prepare a short version for the counter and a detailed version for staff.\n\nThe service manager says that every address is checked, even if a customer says nothing. She also explains that a confirmation is sent only on request. A new employee reports that he has always attached a return label. A colleague says she was told to ask each customer whether they wanted one. Neither can find a written rule about labels.\n\nThe editor suggests changing the verbs to three matching nouns and putting the condition at the top. Would that resolve the uncertainty? 二種類の掲示に共通する確定部分を英語で書き、未決部分には、実務の違いを区別できる一つの事例を使って責任者への問いを添えます。",
+      "answer": "We check every address. We send a confirmation if you ask for one, and only then. For the manager: If a customer asks for a confirmation but says nothing about a return label, must we attach a label, ask first, or leave it off? Moving the condition to the top could wrongly make the address check optional.",
+      "reason": "担当者の慣行が二通りあり、希望を確認することと自動的に貼ることは両立しない場合があります。品詞をそろえても方針は決まりません。確認通知だけを求めた例で、ラベルの扱いを切り分けます。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07-audio-task-1",
+      "stage": "listening",
+      "prompt": "最初の三動作と、訂正後の連絡先を挙げます。連絡先に合わせて、ほかの作業の対象も減らせますか。",
+      "answer": "名前と日付を確認し、著者に連絡します。連絡先だけを日付が抜けている著者に限定します。二つの確認は全項目に残ります。",
+      "reason": "last point と other two checks を対照させると、訂正が及ぶ範囲を復元できます。　音声を確認　The editor must check the names, confirm the dates and contact the authors. // All the authors? // Sorry, let me revise that last point. Contact only the authors whose dates are missing. The other two checks apply to every entry.　一人目「編集者は名前を確認し、日付を確かめ、著者に連絡しなければなりません」。二人目「著者全員にですか」。一人目「すみません、最後を直します。日付が欠けている著者だけに連絡してください。ほかの二つの確認は全項目が対象です」。",
+      "objectiveRefs": [
+        "L09-U07-goal-listening"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ],
+      "sentenceRef": "L09-U07.listening.2"
+    },
+    {
+      "id": "L09-U07-writing",
+      "stage": "writing",
+      "prompt": "修理受付の草案です。Staff must photograph the item, a note of its condition and return it if requested. 撮影と状態の記録は全品に必要です。依頼があるときに返すのは現物で、写真もメモも保管します。三つの動作を明確にし、保管の要件も入れて英文を書き直してください。",
+      "answer": "Staff must photograph each item and record its condition. They must keep the photo and the written record. If the owner asks for the item back, staff must return it.",
+      "reason": "名詞だった a note を record という動作に直します。条件の前に保管義務を置き、it が誰の何を指すかも確かめます。",
+      "objectiveRefs": [
+        "L09-U07-goal-writing"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit"
+      ]
+    },
+    {
+      "id": "L09-U07-speaking",
+      "stage": "speaking",
+      "prompt": "巡回員の仕事は展示室を開け、照明をつけ、温度を測ることです。三つを並べて英語で伝えます。新たに巡回員の代わりに技師が温度を測ると決まりました。「時刻も変わりますか」と聞かれたら、変更の範囲と確認したい点を答えます。",
+      "answer": "The attendant must open the gallery, switch on the lights and measure the temperature. Let me revise that. The technician will now measure the temperature. The attendant still has the first two duties. I haven't heard of a change in timing. Could we check the schedule?",
+      "reason": "三つの作業は残りますが、同じ主語の下には並べられなくなりました。時刻の情報は与えられていません。",
+      "objectiveRefs": [
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。手順書を改訂してください。助手はフィルターを点検し、清掃し、日付を記録しなければなりません。フィルターが破れていれば、さらに交換もしなければなりません。",
+      "answer": "Please revise the instructions. The assistant must inspect the filter, clean it, and record the date. If the filter is torn, the assistant must also replace it.",
+      "reason": "並べた三つの動作を一つずつ際立たせて読みます。途中では少し声を上げ、最後に下げて区切る読みを試せます。長い項目でも同じ拍で始め、核になる動詞を探します。",
+      "objectiveRefs": [
+        "L09-U07-goal-listening",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ],
+      "sentenceRef": "L09-U07.worked"
+    },
+    {
+      "id": "L09-U07-audio-task-2",
+      "stage": "revisit",
+      "prompt": "最初の to の働きがどこまで続くか、最後の文の補足も含めて説明します。",
+      "answer": "count、collect、announce の三つの動詞をまとめます。合計の発表は頼みましたが、書き留めることは依頼内容に含まれません。",
+      "reason": "announce the total までが頼んだ内容です。新しい主語 We と never が別の文を始めます。　音声を確認　We asked the guide to count the visitors, collect their tickets and announce the total. We never asked her to write it down.　案内人に来場者を数え、切符を集め、合計人数を発表するよう頼みました。合計を書き留めるようにとは頼んでいません。",
+      "objectiveRefs": [
+        "L09-U07-goal-listening",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ],
+      "sentenceRef": "L09-U07.listening.3"
+    },
+    {
+      "id": "L09-U07.usage.ambiguous.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。筆者はリスクを数量で示しましたか、それとも複数に読める表現のままにしましたか。",
+      "answer": "Did the author quantify the risk or leave the wording ambiguous?",
+      "reason": "最初の用例と比べましょう。The target is ambiguous. Could you quantify the expected improvement?　quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "objectiveRefs": [
+        "L09-U07-goal-writing"
+      ],
+      "targets": [
+        "L09-U07.usage.ambiguous",
+        "L09-U07.scene.ambiguous",
+        "L09-U07.scene.quantify"
+      ]
+    },
+    {
+      "id": "L09-U07.usage.redundant.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。余分に見えるこの節を省くと適用範囲が変わりますか。",
+      "answer": "Would the omission of this apparently redundant clause change the scope?",
+      "reason": "最初の用例と比べましょう。The phrase looked redundant, but its omission changed the meaning.　redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "objectiveRefs": [
+        "L09-U07-goal-writing"
+      ],
+      "targets": [
+        "L09-U07.usage.redundant",
+        "L09-U07.scene.redundant",
+        "L09-U07.scene.omission"
+      ]
+    },
+    {
+      "id": "L09-U07-read-revisit",
+      "stage": "revisit",
+      "prompt": "Revise the diagrams and captions that contain errors. 図は全て対象ですか。",
+      "answer": "全図か誤りのある図だけかは曖昧です。",
+      "reason": "that 以下が captions のみにかかる場合と、並列全体にかかる場合とで変わります。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading"
+      ],
+      "targets": [
+        "L09-U07.edit"
+      ]
+    },
+    {
+      "id": "L09-U07-audio-task-3",
+      "stage": "transfer",
+      "prompt": "二つの時点を分けた英語の指示に直します。日が沈んでもまだ明るい間はどうするか聞かれたら、草案だけでは分からない点を伝えてください。",
+      "answer": "The driver must load the boxes and check the list before sunset. After dark, the driver must lock the door. The draft doesn't say what to do with the door between sunset and darkness. Could we specify a time?",
+      "reason": "二つの時間表現は必ずしも同じ時刻を指しません。施錠義務のない時間に、施錠自体が禁止されるとは読めません。　音声を確認　Our draft says the driver must load the boxes, check the list and lock the door after dark. // Do we wait until dark to load the boxes? // No. Load the boxes and check the list before sunset. Only the rule about the door applies after dark.　一人目「草案では、運転手が箱を積み、一覧を確認し、暗くなってから扉を施錠することになっています」。二人目「暗くなるまで積み込みを待つのですか」。一人目「いいえ。日没前に箱を積み、一覧を確認してください。暗くなってから適用されるのは扉の規定だけです」。",
+      "objectiveRefs": [
+        "L09-U07-goal-listening",
+        "L09-U07-goal-writing",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ],
+      "sentenceRef": "L09-U07.listening.4"
+    },
+    {
+      "id": "L09-U07-transfer",
+      "stage": "transfer",
+      "prompt": "備品の貸出規定です。Borrowers must return the camera, the case and the cable if supplied. The camera and case always come together. Some kits have no cable. 何を貸し出したかに応じた英語の規定に直し、カメラとケースしか返っていなければ必ず規定違反かを問う人に、判断に必要な記録を説明します。",
+      "answer": "Borrowers must return the camera and the case. If the kit included a cable, they must return that too. Before we report a missing cable, we should check the list of items issued with the kit.",
+      "reason": "同じ return の対象を三つ並べても、条件の付く物は一つだけです。付属品の違いと返却の不足を分けます。",
+      "objectiveRefs": [
+        "L09-U07-goal-reading",
+        "L09-U07-goal-writing",
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.focus.revise",
+        "L09-U07.edit",
+        "L09-U07.sound.revision"
+      ]
+    },
+    {
+      "id": "L09-U07.usage.ambiguous.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。編集者が節約額を数値化しましたが、対象期間は曖昧なままです。どの日付を尋ねますか。",
+      "answer": "The editor quantified the savings, but the period remains ambiguous. Which dates would you request?",
+      "reason": "最初の用例と比べましょう。The target is ambiguous. Could you quantify the expected improvement?　quantify で量を示しても、基準や期間を省くと読み方が分かれます。ambiguous が何にかかるかに注目します。",
+      "objectiveRefs": [
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.usage.ambiguous",
+        "L09-U07.scene.ambiguous",
+        "L09-U07.scene.quantify"
+      ]
+    },
+    {
+      "id": "L09-U07.usage.redundant.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。査読者は注意書きを余分だと考えています。それを省くとどんな含みが生じるか説明します。",
+      "answer": "A reviewer considers the warning redundant. Explain what its omission would imply.",
+      "reason": "最初の用例と比べましょう。The phrase looked redundant, but its omission changed the meaning.　redundant は重複して役に立たないという評価。omission は省く行為や省かれた箇所です。削る前後で指す範囲や条件を比べます。",
+      "objectiveRefs": [
+        "L09-U07-goal-speaking"
+      ],
+      "targets": [
+        "L09-U07.usage.redundant",
+        "L09-U07.scene.redundant",
+        "L09-U07.scene.omission"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U07.column.1",
+      "title": "三つの動詞の前に to はいくつ要るか",
+      "category": "並行構造・不定詞",
+      "depth": "phenomenon",
+      "summaryQuestion": "一つ目の項目にだけ to がある文を、機械的に「形式が不一致」として差し戻すと、何を見落とすか。",
+      "requiredUnitRefs": [
+        "L09-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U07-goal-reading",
+        "L09-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "一つ目の項目にだけ to がある文を、機械的に「形式が不一致」として差し戻すと、何を見落とすか。",
+          "answerRefs": [
+            "L09-U07.column.1.p2",
+            "L09-U07.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U07.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U07.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U07.column.1.p1",
+          "type": "connection",
+          "body": "編集者が二人います。予定している作業を一人は We plan to scan, to label and to store the files.（ファイルを読み取り、名前を付けて保管する予定です）とし、もう一人は We plan to scan, label and store the files. としました。一つ目の作業だけが to で始まるのが気になるとします。各項の先頭を同じにするという基準では、二つ目の文だけが不合格になります。"
+        },
+        {
+          "id": "L09-U07.column.1.p2",
+          "type": "mechanism",
+          "body": "本編では must を三つの動詞が共有しました。ここでも plan to までを一つだけ用意し、その先に scan、label、store を順につないで三つの文を作れます。もう一人の表現では plan の後に、to から始まるまとまりを三つ並べたと考えられます。どこから先を一項とみなすかで、同じ音を何度聞くはずかという予測が変わります。"
+        },
+        {
+          "id": "L09-U07.column.1.p3",
+          "type": "evidence",
+          "body": "パデュー大学の文章作成教材は、不定詞を並べる際に、各動詞の前に to を付ける書き方と、初めにだけ置く書き方を並べています。校正の際には、繰り返される音やリズムを手掛かりにする方法も挙げています。ここでは二つの手掛かりを組み合わせ、先頭の音がそろわないときこそ、どこまでを後ろの項目でも使えるか考えます。"
+        },
+        {
+          "id": "L09-U07.column.1.p4",
+          "type": "alternative",
+          "body": "では We plan to scan, labeling and storage. という修正案を、同じ発想で救えるでしょうか。plan to の後ろに labeling や storage を置くと、必要な動詞の原形がありません。「後ろの項目では何かが省略されているはずだ」と決めて、実際には書かれていない行動を補うことになります。たとえば storage の前に arrange for を補えば、保管の手配だけを引き受ける解釈まで生まれます。"
+        },
+        {
+          "id": "L09-U07.column.1.p5",
+          "type": "limitations",
+          "body": "したがって、冒頭の二案はどちらも並行構造の点では使えます。必要な語を共有できることと、文脈に合う作業を推測して補うことには差があります。各項の頭で音の繰り返しが聞こえなくても、まず前にある語を戻して検査します。この検査に通ることから、三つの作業を一人が行うか、どの作業が最優先かまでは分かりません。予定の具体化には別の記述が必要です。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U07.column.1.c1",
+          "statement": "並列する不定詞では各動詞の前に to を繰り返す形と、先頭の動詞の前だけに置く形の両方が示されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aParallel",
+              "locator": "With infinitive phrases と校正時の音の繰り返しの確認",
+              "relation": "先頭の音だけで判定する案に対して、共通の語句に戻して各項を検査した。"
+            }
+          ],
+          "limitations": "項目を並べる形の助言だけから、作業を誰に割り当てるか、何を優先するかは決まらない。",
+          "blockRef": "L09-U07.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aParallel"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U07.column.2",
+      "title": "二つに分けて失われた一つの約束",
+      "category": "要求分析・指示対象の同一性",
+      "depth": "phenomenon",
+      "summaryQuestion": "一文に一つの要求だけを書くようにしたら、元の規定が禁じていた結果を許してしまうことがあるか。",
+      "requiredUnitRefs": [
+        "L09-U07"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U07-goal-reading",
+        "L09-U07-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "一文に一つの要求だけを書くようにしたら、元の規定が禁じていた結果を許してしまうことがあるか。",
+          "answerRefs": [
+            "L09-U07.column.2.p2",
+            "L09-U07.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U07.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U07.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U07.column.2.p1",
+          "type": "connection",
+          "body": "倉庫のラベル発行機を作っています。仕様には For each order, the system must generate a code and print it on a label. とあります。注文ごとにコードを生成し、それをラベルに印刷する仕組みです。担当者は試験項目を二つに分けるため、For each order, the system must generate a code. と For each order, the system must print a code on a label. に直しました。"
+        },
+        {
+          "id": "L09-U07.column.2.p2",
+          "type": "mechanism",
+          "body": "改訂前の it が指す先を線で結んでみます。生成したコードが印刷されるというつながりがあります。改訂後の a code という記述は、一つ目の文にも二つ目の文にもあります。どちらにも当てはまる同じコードを使うつもりだったとして、違うコードを使えば必ずどちらかの文に反するでしょうか。"
+        },
+        {
+          "id": "L09-U07.column.2.p3",
+          "type": "evidence",
+          "body": "米国航空宇宙局の要求の書き方に関する手引きには、一つの要求文で一つの考えを表しているかを問う項目があります。同時に、記述の完全さを確かめる項目や、対象を指す用語を一定にする助言もあります。ここでは、二文に分けて語をそろえた結果、完全さに関わるどんな検査が必要になるかを、倉庫の作例で考えます。"
+        },
+        {
+          "id": "L09-U07.column.2.p4",
+          "type": "alternative",
+          "body": "二件の注文のコードが順に七と九だったとします。ところが機械は、最初の注文のラベルに九を、次に七を印刷しました。各注文で一つずつコードを生成したかという検査には通ります。ラベルに何か一つコードがあるかという検査にも通ります。二文の a code がそれぞれ独立に選べると読む限り、取り違えを落とせません。一方で、別の条項が注文に結び付いたコードだけを有効と定義していれば状況は違います。"
+        },
+        {
+          "id": "L09-U07.column.2.p5",
+          "type": "limitations",
+          "body": "そこで二文目を For each order, the system must print the code generated for that order on a label. と直します。これで同じ注文の生成記録とラベルを突き合わせる検査が作れます。単に二つの文を作ったかよりも、前後を結ぶ関係を残せたかが肝心です。まだコード自体が注文ごとに異なる必要があるかは決まっていません。それも求めるなら、別に明記して確認します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U07.column.2.c1",
+          "statement": "要求を記すとき、一文に複数の要求を詰め込んでいないかと、記述が十分に完全かの両方を点検する手引きがある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aSingle",
+              "locator": "Appendix C、C.2 用語と主体、C.4 一つの考えと完全性に関する確認項目",
+              "relation": "コードの発行と印刷を分けた後、同じ注文に結び付くという条件を落としていないかを検査した。"
+            }
+          ],
+          "limitations": "倉庫の試験や英語の解釈は自作した検討であり、手引きの実施結果や効果測定ではない。",
+          "blockRef": "L09-U07.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aSingle"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U09",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucAccent",
+    "ucLast",
+    "ucEllipsis",
+    "ucRepair",
+    "ucR",
+    "ucAdapt",
+    "ngsl"
+  ],
+  "introduction": "異なる話者から、短い返事を挟みながら仕事の要件を引き継ぎます。場所や数量を聞き直すときは、誤解が生じた部分だけを見つけ、確かに聞こえた情報まで捨てないようにします。",
+  "summary": "聞き直した短い質問に、直前の発話から誰が何をするのかを補ってみます。訂正された数、初めから変わらなかった場所、まだ誰も答えていない点を別々の行に英語で書けますか。声を替えて取り組むときは、初めて聞く内容も使います。",
+  "words": [
+    {
+      "id": "L09-U09.focus.accent",
+      "lemma": "accent",
+      "pos": "名詞",
+      "forms": [
+        "accent",
+        "accents"
+      ],
+      "ipa": "/ˈækˌsɛnt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U09-term-accent",
+        "rightsRef": "formant",
+        "sha256": "c2cdf26d1543546dc6792566db6c3881081ffafc609acc8db5a6ed0e718dc2e5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "人や地域などに特徴的な発音",
+      "register": "会話でも研究でも使えます。a familiar accent なら聞き慣れた発音です。音節の強さを指す場合もありますが、ここでは人の話し方の特徴を表します。",
+      "selection": "本章の重点語。課題の文脈で選んだ補充語です。",
+      "pattern": "I'm getting used to your accent. Did you say the last car? // Yes. Need a ride? // Thanks. Where should I wait? // By the last car in the row.　一人目「あなたの発音に慣れてきました。最後の車と言いましたか」。二人目「ええ。乗っていきますか」。一人目「どうも。どこで待てばいいですか」。二人目「列の最後の車のそばです」。",
+      "exampleRef": "L09-U09.worked"
+    },
+    {
+      "id": "L09-U09.scene.clarification",
+      "lemma": "clarification",
+      "pos": "名詞",
+      "forms": [
+        "clarification"
+      ],
+      "ipa": "/ˌklærəfəˈkeɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L09-U09-term-clarification",
+        "rightsRef": "formant",
+        "sha256": "664678297ef06a74cbb8593b8f166edf19d48f6736266dc14bf11d6c6c95a8b9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不明点の説明",
+      "register": "ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Could you confirm the number, or do you need further clarification?　数を確認できますか、それとももう少し説明が必要ですか。",
+      "exampleRef": "L09-U09.usage.clarification.example"
+    },
+    {
+      "id": "L09-U09.scene.confirm",
+      "lemma": "confirm",
+      "pos": "動詞",
+      "forms": [
+        "confirm",
+        "confirmed"
+      ],
+      "ipa": "/kənˈfɝm/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U09-term-confirm",
+        "rightsRef": "formant",
+        "sha256": "42dd7ff8be27e9aa0d4bf0ae542faf3c3a92d48fd4760391dbaa9f65765a6cf0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "確認する",
+      "register": "ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "selection": "NGSL 1.2 見出し順位 1206。語義別の順位ではありません。",
+      "pattern": "Could you confirm the number, or do you need further clarification?　数を確認できますか、それとももう少し説明が必要ですか。",
+      "exampleRef": "L09-U09.usage.clarification.example"
+    },
+    {
+      "id": "L09-U09.scene.regional",
+      "lemma": "regional",
+      "pos": "形容詞",
+      "forms": [
+        "regional"
+      ],
+      "ipa": "/ˈridʒənəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U09-term-regional",
+        "rightsRef": "formant",
+        "sha256": "2c66cde7180134fc565d1d391034f1303a6eff620d587d7305b43fb16b273e09",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "地域による",
+      "register": "regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "selection": "NGSL 1.2 見出し順位 1805。語義別の順位ではありません。",
+      "pattern": "Is this regional variation or a difference between individual speakers?　これは地域差でしょうか、それとも話者個人の違いでしょうか。",
+      "exampleRef": "L09-U09.usage.regional.example"
+    },
+    {
+      "id": "L09-U09.scene.variation",
+      "lemma": "variation",
+      "pos": "名詞",
+      "forms": [
+        "variation"
+      ],
+      "ipa": "/ˌvɛriˈeɪʃən/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U09-term-variation",
+        "rightsRef": "formant",
+        "sha256": "eb4bb4dc03b6a02fe1c6b35d555a1b7782be6252abb8756e95dde092e1438559",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "違い",
+      "register": "regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "selection": "NGSL 1.2 見出し順位 2019。語義別の順位ではありません。",
+      "pattern": "Is this regional variation or a difference between individual speakers?　これは地域差でしょうか、それとも話者個人の違いでしょうか。",
+      "exampleRef": "L09-U09.usage.regional.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U09.variety",
+      "form": "日常会話の短い質問 (Do you) need …? ／ 先に出た語句を使った確認、訂正、再確認",
+      "meaning": "状況から明らかなら、質問の冒頭の主語と助動詞などを省くことがあります。返事の一部を繰り返して聞き返すと、何を確認したいかを相手に示せます。",
+      "conditions": "直前の発話のうち、確認したい場所や数量だけに印を付けます。相手が訂正したら、その部分を新しい値に替えて全文を返します。候補を絞れないときは Where exactly? などと尋ねます。",
+      "contrast": "Need a driver? は相手の必要を尋ねられます。A driver? は直前の語を問い返すことも、必要な人を一人提案することもでき、文脈がなければ同じ質問とは決められません。",
+      "exampleRef": "L09-U09.worked"
+    },
+    {
+      "id": "L09-U09.usage.clarification",
+      "lexicalRefs": [
+        "L09-U09.scene.clarification",
+        "L09-U09.scene.confirm"
+      ],
+      "form": "I asked for clarification before I confirmed the order.",
+      "meaning": "注文を確定する前に不明点の説明を求めました。",
+      "conditions": "ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "contrast": "Could you confirm the number, or do you need further clarification?　数を確認できますか、それとももう少し説明が必要ですか。",
+      "exampleRef": "L09-U09.usage.clarification.example"
+    },
+    {
+      "id": "L09-U09.usage.regional",
+      "lexicalRefs": [
+        "L09-U09.scene.regional",
+        "L09-U09.scene.variation"
+      ],
+      "form": "The recording illustrates regional variation in pronunciation.",
+      "meaning": "その録音は発音の地域差を例示しています。",
+      "conditions": "regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "contrast": "Is this regional variation or a difference between individual speakers?　これは地域差でしょうか、それとも話者個人の違いでしょうか。",
+      "exampleRef": "L09-U09.usage.regional.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U09.sound.variety",
+      "rule": "例として last は辞書の英音で /lɑːst/、米音で /læst/ です。car の r を休止前にも発音する話し方と、休止前には発音せず次の母音の前で発音する話し方があります。一国内でも違いがあります。",
+      "contrast": "異なる発音の設定を組み合わせた二話者の合成練習です。自然な会話で生じる違いを全て再現できるわけではありません。母音や r の有無から出身地を当てず、語の前後と相手の返答を確かめてください。",
+      "exampleRef": "L09-U09.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U09.worked",
+      "en": "I'm getting used to your accent. Did you say the last car? // Yes. Need a ride? // Thanks. Where should I wait? // By the last car in the row.",
+      "ja": "一人目「あなたの発音に慣れてきました。最後の車と言いましたか」。二人目「ええ。乗っていきますか」。一人目「どうも。どこで待てばいいですか」。二人目「列の最後の車のそばです」。",
+      "analysis": "最初の確認で車が定まり、Need a ride? は乗せる申し出になります。二人の last を聞き比べ、car で切るときと in が続くときで同じ車を指せることを確かめます。",
+      "audio": {
+        "id": "L09-U09-line-0",
+        "rightsRef": "formant",
+        "sha256": "d376789022f4fadafe6ddfb1a4f8ff062246452d319e794767454fb8d31efac4",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.variety"
+      ],
+      "tokens": [
+        {
+          "surface": "I'm",
+          "gloss": "私は〜です"
+        },
+        {
+          "surface": "getting",
+          "gloss": "〜になってきている"
+        },
+        {
+          "surface": "used",
+          "gloss": "to と合わせて慣れた"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "accent",
+          "senseRef": "L09-U09.focus.accent"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "say",
+          "gloss": "言う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "car",
+          "gloss": "車"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        },
+        {
+          "surface": "Need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "ride",
+          "gloss": "車で送ってもらうこと"
+        },
+        {
+          "surface": "Thanks",
+          "gloss": "ありがとう"
+        },
+        {
+          "surface": "Where",
+          "gloss": "どこに"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜すればよい"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "wait",
+          "gloss": "待つ"
+        },
+        {
+          "surface": "By",
+          "gloss": "〜のそばに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "car",
+          "gloss": "車"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "row",
+          "gloss": "列"
+        }
+      ]
+    },
+    {
+      "id": "L09-U09.listening.1",
+      "en": "Still need a car for the last trip? // No, just a driver. // For the whole day? // Just the last hour.",
+      "ja": "一人目「最後の移動にはまだ車が要りますか」。二人目「いえ、運転手だけです」。一人目「一日中ですか」。二人目「最後の一時間だけです」。",
+      "analysis": "just がまず手配する対象を、次に時間を絞っています。二度目の last の後ろの名詞にも注意します。",
+      "audio": {
+        "id": "L09-U09-line-1",
+        "rightsRef": "formant",
+        "sha256": "73a7d04ddb0100f2ab2e250d0d379b61f7394dce9d631555b1b915a71fb0994c",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.variety"
+      ],
+      "tokens": [
+        {
+          "surface": "Still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "car",
+          "gloss": "車"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "trip",
+          "gloss": "移動"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "For",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "whole",
+          "gloss": "丸ごとの"
+        },
+        {
+          "surface": "day",
+          "gloss": "一日"
+        },
+        {
+          "surface": "Just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "hour",
+          "gloss": "一時間"
+        }
+      ]
+    },
+    {
+      "id": "L09-U09.listening.2",
+      "en": "The last train leaves from platform six. // Six? I had four in my notes. // Four is the departure time. Go to platform six. // At the far end of the station? // Yes.",
+      "ja": "一人目「最終列車は六番線から出ます」。二人目「六ですか。メモには四と書いてありました」。一人目「四時というのは出発時刻です。六番線に行ってください」。二人目「駅の一番奥ですか」。一人目「そうです」。",
+      "analysis": "platform の後の数が番線です。four は時刻だと明示され、最後の問いに対して奥の位置も肯定されています。午前か午後かは分かりません。",
+      "audio": {
+        "id": "L09-U09-line-2",
+        "rightsRef": "formant",
+        "sha256": "83939647a154807eab46cf26910ffa67e83dcbd99670b01971e629c100c8cb98",
+        "voice": "meSpeak 2.0.2 en / en-sc",
+        "variant": "発話ごとに en と en-sc の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.variety"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "train",
+          "gloss": "列車"
+        },
+        {
+          "surface": "leaves",
+          "gloss": "出発する"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "platform",
+          "gloss": "乗り場"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "Six",
+          "gloss": "六"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "had",
+          "gloss": "書いてあった"
+        },
+        {
+          "surface": "four",
+          "gloss": "四"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "notes",
+          "gloss": "メモ"
+        },
+        {
+          "surface": "Four",
+          "gloss": "四"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "departure",
+          "gloss": "出発の"
+        },
+        {
+          "surface": "time",
+          "gloss": "時刻"
+        },
+        {
+          "surface": "Go",
+          "gloss": "行く"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "platform",
+          "gloss": "乗り場"
+        },
+        {
+          "surface": "six",
+          "gloss": "六"
+        },
+        {
+          "surface": "At",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "far",
+          "gloss": "遠い方の"
+        },
+        {
+          "surface": "end",
+          "gloss": "端"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "Yes",
+          "gloss": "はい"
+        }
+      ]
+    },
+    {
+      "id": "L09-U09.listening.3",
+      "en": "Got enough paper for the last class? // We have ten sheets. We need twelve. // Twelve more? // No, just two more. Leave them by the door, please.",
+      "ja": "一人目「最後の授業の紙は足りていますか」。二人目「十枚あります。十二枚要ります」。一人目「あと十二枚ですか」。二人目「いえ、あと二枚だけです。ドアのそばに置いてください」。",
+      "analysis": "more が付くと必要な総数から追加する数へ話が移ります。最後の them は追加分です。",
+      "audio": {
+        "id": "L09-U09-line-3",
+        "rightsRef": "formant",
+        "sha256": "10cd861707bf2edc8bec7066c67d03eeb30def6d905be77e78eea5e3dad945c6",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.variety"
+      ],
+      "tokens": [
+        {
+          "surface": "Got",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "enough",
+          "gloss": "十分な"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "class",
+          "gloss": "授業"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "have",
+          "gloss": "持っている"
+        },
+        {
+          "surface": "ten",
+          "gloss": "十"
+        },
+        {
+          "surface": "sheets",
+          "gloss": "紙を数える枚"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "twelve",
+          "gloss": "十二"
+        },
+        {
+          "surface": "Twelve",
+          "gloss": "十二"
+        },
+        {
+          "surface": "more",
+          "gloss": "さらに"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "just",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "more",
+          "gloss": "さらに"
+        },
+        {
+          "surface": "Leave",
+          "gloss": "置いておく"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜のそばに"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ]
+    },
+    {
+      "id": "L09-U09.listening.4",
+      "en": "Ready for the last scene? // Almost. Can you move the car back three meters? // Toward the river? // Away from it. And keep the door open. // The driver's door? // Both front doors, please.",
+      "ja": "一人目「最後の場面の準備はいいですか」。二人目「もう少しです。車を三メートル下げてもらえますか」。一人目「川の方へですか」。二人目「川から離れる方へ。ドアも開けておいてください」。一人目「運転席のドアですか」。二人目「前のドアを両方ともお願いします」。",
+      "analysis": "back の方向は川から離れる向きだと二人目が補います。最後の確認で、片方だけでは要件を満たさないことも分かります。",
+      "audio": {
+        "id": "L09-U09-line-4",
+        "rightsRef": "formant",
+        "sha256": "4ab3608b470eef1c8f133f688f71197373889cd26a4b06940c7ed4d92c033008",
+        "voice": "meSpeak 2.0.2 en / en-sc",
+        "variant": "発話ごとに en と en-sc の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.variety"
+      ],
+      "tokens": [
+        {
+          "surface": "Ready",
+          "gloss": "準備ができた"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜のために、〜の間"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "last",
+          "gloss": "最後の"
+        },
+        {
+          "surface": "scene",
+          "gloss": "場面"
+        },
+        {
+          "surface": "Almost",
+          "gloss": "ほとんど"
+        },
+        {
+          "surface": "Can",
+          "gloss": "〜できる、Can you で〜してもらえますか"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "move",
+          "gloss": "移動させる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "car",
+          "gloss": "車"
+        },
+        {
+          "surface": "back",
+          "gloss": "後ろへ"
+        },
+        {
+          "surface": "three",
+          "gloss": "三"
+        },
+        {
+          "surface": "meters",
+          "gloss": "メートル"
+        },
+        {
+          "surface": "Toward",
+          "gloss": "〜の方へ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "river",
+          "gloss": "川"
+        },
+        {
+          "surface": "Away",
+          "gloss": "離れる方へ"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "it",
+          "gloss": "ここでは川"
+        },
+        {
+          "surface": "And",
+          "gloss": "そして"
+        },
+        {
+          "surface": "keep",
+          "gloss": "〜のままにする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた状態で"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "driver's",
+          "gloss": "運転手の"
+        },
+        {
+          "surface": "door",
+          "gloss": "ドア"
+        },
+        {
+          "surface": "Both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "front",
+          "gloss": "前の"
+        },
+        {
+          "surface": "doors",
+          "gloss": "ドアの複数形"
+        },
+        {
+          "surface": "please",
+          "gloss": "お願いします"
+        }
+      ]
+    },
+    {
+      "id": "L09-U09.usage.clarification.example",
+      "en": "I asked for clarification before I confirmed the order.",
+      "ja": "注文を確定する前に不明点の説明を求めました。",
+      "analysis": "ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "audio": {
+        "id": "L09-U09-line-5",
+        "rightsRef": "formant",
+        "sha256": "52a08b492203fc3c3f9643dde579ca977750ff35607a3d8e0ac90127ee53b7d4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.usage.clarification"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "asked",
+          "gloss": "求めた"
+        },
+        {
+          "surface": "for",
+          "gloss": "求める内容を導く"
+        },
+        {
+          "surface": "clarification",
+          "senseRef": "L09-U09.scene.clarification"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "confirmed",
+          "senseRef": "L09-U09.scene.confirm"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "order",
+          "gloss": "注文"
+        }
+      ]
+    },
+    {
+      "id": "L09-U09.usage.regional.example",
+      "en": "The recording illustrates regional variation in pronunciation.",
+      "ja": "その録音は発音の地域差を例示しています。",
+      "analysis": "regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "audio": {
+        "id": "L09-U09-line-6",
+        "rightsRef": "formant",
+        "sha256": "cc364cff52c126eed6b3104877de34a338014bd487da99ec79907f93f1615819",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U09.usage.regional"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "recording",
+          "gloss": "録音"
+        },
+        {
+          "surface": "illustrates",
+          "gloss": "例示する"
+        },
+        {
+          "surface": "regional",
+          "senseRef": "L09-U09.scene.regional"
+        },
+        {
+          "surface": "variation",
+          "senseRef": "L09-U09.scene.variation"
+        },
+        {
+          "surface": "in",
+          "gloss": "違いが見られる対象を示す"
+        },
+        {
+          "surface": "pronunciation",
+          "gloss": "発音"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U09-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Two seats left. // Together? // No, one in each row. 二人目が確認したかった点と、その後も変わらなかった数を英語で示します。",
+      "answer": "The second speaker wanted to know if the seats were next to each other. Two seats were still available.",
+      "reason": "Together? は二席の位置関係に絞った質問です。否定は二席残っているという情報全体には及びません。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「多様な英語変種・自然な速度の聴解」の手掛かりを探します。",
+      "answer": "日常会話の短い質問 (Do you) need …? ／ 先に出た語句を使った確認、訂正、再確認",
+      "reason": "会話でも研究でも使えます。a familiar accent なら聞き慣れた発音です。音節の強さを指す場合もありますが、ここでは人の話し方の特徴を表します。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading",
+        "L09-U09-goal-listening",
+        "L09-U09-goal-writing",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.scene.clarification",
+        "L09-U09.scene.confirm",
+        "L09-U09.scene.regional",
+        "L09-U09.scene.variation",
+        "L09-U09.variety",
+        "L09-U09.usage.clarification",
+        "L09-U09.usage.regional",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「あなたの発音に慣れてきました。最後の車と言いましたか」。二人目「ええ。乗っていきますか」。一人目「どうも。どこで待てばいいですか」。二人目「列の最後の車のそばです」。",
+      "answer": "I'm getting used to your accent. Did you say the last car? // Yes. Need a ride? // Thanks. Where should I wait? // By the last car in the row.",
+      "reason": "最初の確認で車が定まり、Need a ride? は乗せる申し出になります。二人の last を聞き比べ、car で切るときと in が続くときで同じ車を指せることを確かめます。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading",
+        "L09-U09-goal-writing",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-completion",
+      "stage": "completion",
+      "prompt": "印刷担当が Need another copy? と尋ねました。ここでは相手の希望を聞いています。___ need another copy? の空所に二語補い、もう一部は必要だが大きさを変えたいと英語で答えます。",
+      "answer": "Do you need another copy? Yes, but could you make it larger?",
+      "reason": "need が原形のままです。相手を主語とする現在の質問に戻し、返答では部数を認めてから変更点を伝えます。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading",
+        "L09-U09-goal-writing"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "一人目が確認した二点について、二人目が必要とするものと時間を答えます。",
+      "answer": "運転手が最後の一時間だけ必要です。車の手配は不要です。",
+      "reason": "just がまず手配する対象を、次に時間を絞っています。二度目の last の後ろの名詞にも注意します。　音声を確認　Still need a car for the last trip? // No, just a driver. // For the whole day? // Just the last hour.　一人目「最後の移動にはまだ車が要りますか」。二人目「いえ、運転手だけです」。一人目「一日中ですか」。二人目「最後の一時間だけです」。",
+      "objectiveRefs": [
+        "L09-U09-goal-listening",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ],
+      "sentenceRef": "L09-U09.listening.1"
+    },
+    {
+      "id": "L09-U09.usage.clarification.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。注文を確定する前に不明点の説明を求めました。",
+      "answer": "I asked for clarification before I confirmed the order.",
+      "reason": "ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "objectiveRefs": [
+        "L09-U09-goal-writing",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.usage.clarification",
+        "L09-U09.scene.clarification",
+        "L09-U09.scene.confirm"
+      ]
+    },
+    {
+      "id": "L09-U09.usage.regional.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その録音は発音の地域差を例示しています。",
+      "answer": "The recording illustrates regional variation in pronunciation.",
+      "reason": "regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "objectiveRefs": [
+        "L09-U09-goal-writing",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.usage.regional",
+        "L09-U09.scene.regional",
+        "L09-U09.scene.variation"
+      ]
+    },
+    {
+      "id": "L09-U09-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "“Eight lamps at the front desk?” “In the lobby, actually. Eight is right.” 訂正後の数と場所は？",
+      "answer": "照明は八台、ロビーです。",
+      "reason": "actually で置き換えたのは場所で、最後に数量を確認しています。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading"
+      ],
+      "targets": [
+        "L09-U09.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-processing",
+      "stage": "processing",
+      "prompt": "The recording team sent this exchange to the editor. The first speaker was in the studio. The second was checking the labels outside.\n\n“Got the last two interviews?” “Just the one from the farm. The other one was at the market, right?” “It started there, but we had to finish it in the car. Look under travel.” “Found two files under travel. Both parts of the interview?” “Only the shorter one. The longer file is traffic noise. The first part is still on my phone.”\n\nThe editor's draft says that both interviews are complete and that all the material under travel can be published as speech. 省略された確認の対象を補って原稿の二点を訂正し、まだ必要な受け渡しを英語で依頼してください。",
+      "answer": "The second speaker asked whether both files contained parts of the market interview. Only the shorter file does. The longer one contains traffic noise. The team found the farm interview, but the editor still needs the beginning of the market interview. Could the first speaker send it from the phone?",
+      "reason": "二つの interviews と二つの files を区別します。one の指すものは会話の途中で変わります。市場で収録した前半の所在が分かっても、編集者に届いたことにはなりません。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-audio-task-1",
+      "stage": "listening",
+      "prompt": "一人目は二つの数をどう区別しましたか。二人目が最後に確かめた位置も答えます。",
+      "answer": "出発は四時、場所は駅の一番奥の六番線です。",
+      "reason": "platform の後の数が番線です。four は時刻だと明示され、最後の問いに対して奥の位置も肯定されています。午前か午後かは分かりません。　音声を確認　The last train leaves from platform six. // Six? I had four in my notes. // Four is the departure time. Go to platform six. // At the far end of the station? // Yes.　一人目「最終列車は六番線から出ます」。二人目「六ですか。メモには四と書いてありました」。一人目「四時というのは出発時刻です。六番線に行ってください」。二人目「駅の一番奥ですか」。一人目「そうです」。",
+      "objectiveRefs": [
+        "L09-U09-goal-listening"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ],
+      "sentenceRef": "L09-U09.listening.2"
+    },
+    {
+      "id": "L09-U09-writing",
+      "stage": "writing",
+      "prompt": "通訳を手配中です。依頼メモは「午前中ずっと」。その後の確認は All morning? // Just the interviews. Both of them. The first ends at ten. The other starts at noon. です。拘束する範囲と、時間を確定するために必要な質問を英語で担当者に送ります。",
+      "answer": "We need an interpreter for both interviews only, including the one at noon. When does the first interview start and when does the second one end?",
+      "reason": "正午に始まる回は午前中というメモから抜けます。二つの面接の間まで必要だとは述べていません。",
+      "objectiveRefs": [
+        "L09-U09-goal-writing"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-speaking",
+      "stage": "speaking",
+      "prompt": "客から「大きな箱が五つ要る」と英語で言われました。短く大きさを確かめ、「ごめんなさい。大きいのは見本です。小さいのを五つ」と返されたら、何を渡すか復唱します。「見本も届けますか」と聞かれた場合に備え、受取人に確認することも伝えてください。",
+      "answer": "Five large ones? All right, five small boxes, then. I'll ask the recipient whether to send the sample as well.",
+      "reason": "数を変えず、大きさだけを訂正したことを示します。見本の配送は保留します。",
+      "objectiveRefs": [
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「あなたの発音に慣れてきました。最後の車と言いましたか」。二人目「ええ。乗っていきますか」。一人目「どうも。どこで待てばいいですか」。二人目「列の最後の車のそばです」。",
+      "answer": "I'm getting used to your accent. Did you say the last car? // Yes. Need a ride? // Thanks. Where should I wait? // By the last car in the row.",
+      "reason": "例として last は辞書の英音で /lɑːst/、米音で /læst/ です。car の r を休止前にも発音する話し方と、休止前には発音せず次の母音の前で発音する話し方があります。一国内でも違いがあります。",
+      "objectiveRefs": [
+        "L09-U09-goal-listening",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ],
+      "sentenceRef": "L09-U09.worked"
+    },
+    {
+      "id": "L09-U09-audio-task-2",
+      "stage": "revisit",
+      "prompt": "一人目の問い返しを受けた後で何枚をどこへ届けるのか、計算も含めて答えます。",
+      "answer": "合計十二枚から手持ちの十枚を引き、二枚をドアのそばへ届けます。",
+      "reason": "more が付くと必要な総数から追加する数へ話が移ります。最後の them は追加分です。　音声を確認　Got enough paper for the last class? // We have ten sheets. We need twelve. // Twelve more? // No, just two more. Leave them by the door, please.　一人目「最後の授業の紙は足りていますか」。二人目「十枚あります。十二枚要ります」。一人目「あと十二枚ですか」。二人目「いえ、あと二枚だけです。ドアのそばに置いてください」。",
+      "objectiveRefs": [
+        "L09-U09-goal-listening",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ],
+      "sentenceRef": "L09-U09.listening.3"
+    },
+    {
+      "id": "L09-U09.usage.clarification.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。数を確認できますか、それとももう少し説明が必要ですか。",
+      "answer": "Could you confirm the number, or do you need further clarification?",
+      "reason": "最初の用例と比べましょう。I asked for clarification before I confirmed the order.　ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "objectiveRefs": [
+        "L09-U09-goal-writing"
+      ],
+      "targets": [
+        "L09-U09.usage.clarification",
+        "L09-U09.scene.clarification",
+        "L09-U09.scene.confirm"
+      ]
+    },
+    {
+      "id": "L09-U09.usage.regional.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。これは地域差でしょうか、それとも話者個人の違いでしょうか。",
+      "answer": "Is this regional variation or a difference between individual speakers?",
+      "reason": "最初の用例と比べましょう。The recording illustrates regional variation in pronunciation.　regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "objectiveRefs": [
+        "L09-U09-goal-writing"
+      ],
+      "targets": [
+        "L09-U09.usage.regional",
+        "L09-U09.scene.regional",
+        "L09-U09.scene.variation"
+      ]
+    },
+    {
+      "id": "L09-U09-read-revisit",
+      "stage": "revisit",
+      "prompt": "“Another twelve folders for York?” “Twelve in all, including the four there.” 新たに送る数は？",
+      "answer": "八冊です。",
+      "reason": "追加という解釈を in all で訂正し、既にある四冊を総数から引きます。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading"
+      ],
+      "targets": [
+        "L09-U09.variety"
+      ]
+    },
+    {
+      "id": "L09-U09-audio-task-3",
+      "stage": "transfer",
+      "prompt": "撮影係として、距離と向き、開けておく箇所を聞き取り、一人目の問い返しで判明した二点を短い英語の指示にして書きます。準備が済んだと仮定し、二人目へ口頭でも報告します。",
+      "answer": "Move the car three meters away from the river and leave both front doors open. 口頭では The car is now three meters farther from the river. Both front doors are open.",
+      "reason": "back の方向は川から離れる向きだと二人目が補います。最後の確認で、片方だけでは要件を満たさないことも分かります。　音声を確認　Ready for the last scene? // Almost. Can you move the car back three meters? // Toward the river? // Away from it. And keep the door open. // The driver's door? // Both front doors, please.　一人目「最後の場面の準備はいいですか」。二人目「もう少しです。車を三メートル下げてもらえますか」。一人目「川の方へですか」。二人目「川から離れる方へ。ドアも開けておいてください」。一人目「運転席のドアですか」。二人目「前のドアを両方ともお願いします」。",
+      "objectiveRefs": [
+        "L09-U09-goal-listening",
+        "L09-U09-goal-writing",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ],
+      "sentenceRef": "L09-U09.listening.4"
+    },
+    {
+      "id": "L09-U09-transfer",
+      "stage": "transfer",
+      "prompt": "取材班の連絡です。“Last ferry?” “Already gone. We'll need a room here.” 現地から次の追記が届きました。One room available near the pier. Two beds, but only one guest allowed under the booking. 二人で泊まれると考えた同僚のために、短いやり取りを補って事情を英文で整理し、宿に何を確認するか口頭でも伝えてください。",
+      "answer": "We missed the last ferry. There's a room with two beds near the pier, but the booking covers only one person. 口頭では Can we change the booking to include a second guest? If not, is there another place nearby?",
+      "reason": "便の運航と乗船の成否を区別しつつ、宿が必要な理由を復元します。ベッド数が分かっても人数制限の変更は交渉が必要です。",
+      "objectiveRefs": [
+        "L09-U09-goal-reading",
+        "L09-U09-goal-writing",
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.focus.accent",
+        "L09-U09.variety",
+        "L09-U09.sound.variety"
+      ]
+    },
+    {
+      "id": "L09-U09.usage.clarification.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。行き先について説明を求め、訂正後の住所を確認しましょう。",
+      "answer": "Ask for clarification about the destination and then confirm the revised address.",
+      "reason": "最初の用例と比べましょう。I asked for clarification before I confirmed the order.　ask for clarification で不足を埋め、confirm the order で注文の内容を確定します。数字が曖昧なら桁を一つずつ復唱できます。",
+      "objectiveRefs": [
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.usage.clarification",
+        "L09-U09.scene.clarification",
+        "L09-U09.scene.confirm"
+      ]
+    },
+    {
+      "id": "L09-U09.usage.regional.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。この母音に地域差があると考えています。ほかにどんな録音を比較しますか。",
+      "answer": "You suspect regional variation in this vowel. What further recordings would you compare?",
+      "reason": "最初の用例と比べましょう。The recording illustrates regional variation in pronunciation.　regional variation in の後には違いが見られる部分を続けます。声を二つ比べただけでは、地域、個人、話す場面の影響を切り分けられません。",
+      "objectiveRefs": [
+        "L09-U09-goal-speaking"
+      ],
+      "targets": [
+        "L09-U09.usage.regional",
+        "L09-U09.scene.regional",
+        "L09-U09.scene.variation"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U09.column.1",
+      "title": "一台の車から二通りの予測",
+      "category": "音韻と語境界",
+      "depth": "phenomenon",
+      "summaryQuestion": "car is の境目で r が聞こえた。car だけを言ってもらえば同じ音が聞こえるか。",
+      "requiredUnitRefs": [
+        "L09-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U09-goal-reading",
+        "L09-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "car is の境目で r が聞こえた。car だけを言ってもらえば同じ音が聞こえるか。",
+          "answerRefs": [
+            "L09-U09.column.1.p2",
+            "L09-U09.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U09.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U09.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U09.column.1.p1",
+          "type": "connection",
+          "body": "本編の会話に戻り、迎えの車の位置を確かめた後で、相手が The last car is mine.（最後の車は私のです）と言ったとします。car の終わりで舌の形が変わる感じがして、r が聞こえました。「この人は語末の r を発音する」とメモしてよいでしょうか。同じ人が Which car? と聞き返した場面を想像し、そこで予想する音を決めておきます。"
+        },
+        {
+          "id": "L09-U09.column.1.p2",
+          "type": "mechanism",
+          "body": "手掛かりは、書いたときに空白があるかと、口を動かすときにどんな音が続くかの違いです。car is と一息で言えば、つづりでは r で単語が終わっていても、次に母音が続きます。一方、Which car? と言い切ると後ろに休止が来ます。もう一つ、car keys（車の鍵）では次に子音が来ます。三つの条件で、同じ語が比較できます。"
+        },
+        {
+          "id": "L09-U09.column.1.p3",
+          "type": "evidence",
+          "body": "ヨーク大学の解説によると、スコットランドや北米などには、休止の前でも子音の前でも r を発音する話し方が広くあります。一方、英国南部の話者の多くはそうした位置では r を発音せず、母音が続くときには発音します。このように次の母音につながる r を linking-r と呼びます。どちらの話し方でも、冒頭の car is で r が聞こえることは説明できます。"
+        },
+        {
+          "id": "L09-U09.column.1.p4",
+          "type": "alternative",
+          "body": "「では母音の前で r が聞こえれば、つづりに r がある」と逆向きに考えるのはどうでしょう。例えば The idea is good.（その考えはいい）で、idea と is の間に r を入れる人もいます。解説が紹介する説では、語末につづりの r がある語で母音の前に r を発音する型ができ、同じような母音で終わる別の語にも類推で広がりました。こうして現れる r を intrusive-r といいます。"
+        },
+        {
+          "id": "L09-U09.column.1.p5",
+          "type": "limitations",
+          "body": "そこで最初の予測を試すなら、同じ人に car を休止の前と子音の前でも言ってもらいます。母音の前だけで r が聞こえれば、二つ目の話し方と合います。ただし、数回の聞き取りで一人の全ての発音や出身地を決められません。類推という説明も、ある時代に型が広がった経緯についての説で、話者がその場でつづりを思い浮かべると主張するものではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U09.column.1.c1",
+          "statement": "語末の r を休止・子音の前で発音しない人でも、後続の母音の前で発音することがある。つづりに r のない語へ類推で型が広がったという説もある。",
+          "status": "supported_hypothesis",
+          "evidence": [
+            {
+              "sourceRef": "ucR",
+              "locator": "The question、How does the pattern of language change by analogy work?",
+              "relation": "同じ car で後続音を変えた予測を比較し、逆に聞こえた r からつづりを予測するときの反例を考えた。"
+            }
+          ],
+          "limitations": "大学の研究解説に基づく。類推による拡張は論文の説で、全話者の発音を指定する規則ではない。",
+          "blockRef": "L09-U09.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucR"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U09.column.2",
+      "title": "その声に慣れたのか、似た発音にも慣れたのか",
+      "category": "音声知覚と学習の転移",
+      "depth": "phenomenon",
+      "summaryQuestion": "初対面の人が練習にない単語を発音しても聞き取れるなら、練習で何を学んだと考えられるか。",
+      "requiredUnitRefs": [
+        "L09-U09"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U09-goal-reading",
+        "L09-U09-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "初対面の人が練習にない単語を発音しても聞き取れるなら、練習で何を学んだと考えられるか。",
+          "answerRefs": [
+            "L09-U09.column.2.p2",
+            "L09-U09.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U09.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U09.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U09.column.2.p1",
+          "type": "connection",
+          "body": "I'm getting used to your accent. と言う人は、相手の話がだいぶ分かるようになったのかもしれません。ところが同じ人から毎日同じ行き先を聞くうち、最初の一音で答えを予想できるようになっただけかもしれません。聞き取れる範囲が広がったかを調べるなら、次の日は行き先を替えますか。話し手を替えますか。"
+        },
+        {
+          "id": "L09-U09.column.2.p2",
+          "type": "mechanism",
+          "body": "まず練習で聞いた単語を一つも使わず、同じ人の声で出します。それでも伸びがあるなら、答えの丸暗記以外に何かを学んでいそうです。今度は新しい単語に加え、声の持ち主も替えます。その人の発音が練習相手に似ているときにだけ伸びが残れば、一人の声の記憶を越えて、共通する音の特徴が手掛かりになったという説明ができます。"
+        },
+        {
+          "id": "L09-U09.column.2.p3",
+          "type": "evidence",
+          "body": "Alexander と Nygaard の研究の抄録には、韓国語の影響を受けた英語の発音で単語を聞く練習が報告されています。実験一では、練習時と同じ話者の組でも、別の話者の組でも、新しい単語を使ったテストで練習しなかった人たちを上回りました。声を替えたら学んだことが全て消える、という予想には合いません。"
+        },
+        {
+          "id": "L09-U09.column.2.p4",
+          "type": "alternative",
+          "body": "ただ、聞こえた語を書き取る作業自体に慣れたのなら、発音の特徴を問わず役立つはずです。実験二では、スペイン語または韓国語の影響を受けた英語を使い、初めての話者による新しい単語を書き取ってもらいました。練習とテストで発音の種類が一致したときは、異なる種類で練習したときや練習しなかったときより成績がよく、混合して練習した場合は中間でした。作業への慣れだけではこの差を説明しにくくなります。"
+        },
+        {
+          "id": "L09-U09.column.2.p5",
+          "type": "limitations",
+          "body": "著者たちは母音の音響的な特徴や誤り方からも、発音に繰り返し現れる特徴を学ぶという見方を示しています。ここで確認したのは抄録の結果までです。個々の学習者の変化量や、別の言語背景を持つ話者との自然な会話、まして今回の合成練習での伸びは分かりません。自分で試すなら、同じ語を繰り返す場合と初めての語を使う場合を分け、話し手を替えても何を正しく聞き取れたかを記録しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U09.column.2.c1",
+          "statement": "練習とは異なる話者による新しい語でも成績の差があり、練習とテストで発音の種類が一致する場合に書き取りの成績がよりよかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucAdapt",
+              "locator": "PubMed Abstract、実験1・2と著者の解釈",
+              "relation": "単語の記憶、一人の声への慣れ、作業への慣れと、発音の特徴の学習とを、異なる予測に分けて調べた。"
+            }
+          ],
+          "limitations": "抄録に示された比較に限る。発音の多様な日常会話で同じ効果の大きさや持続期間を予測できない。",
+          "blockRef": "L09-U09.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucAdapt"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

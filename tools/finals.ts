@@ -119,6 +119,7 @@ export function scoreFinal(exam: FinalExam, raw: unknown) {
 export function examKit(exam: FinalExam) {
   const number = (rows: string[]) => rows.map((row, i) => i + 1 + ". " + row).join("\n");
   const key = identity(exam);
+  const language = exam.levelRef >= "L07" ? "日本語または英語" : "日本語";
   const title = [
     exam.id + " v" + exam.version + "　" + exam.title,
     "内部評価　" + exam.minutes + "分　四技能 各25点　総合80点以上かつ各15点以上",
@@ -128,10 +129,10 @@ export function examKit(exam: FinalExam) {
     [
       title,
       exam.guide,
-      "読解　英文を読み、日本語で答えます。",
+      `読解　英文を読み、${language}で答えます。`,
       exam.reading.passage,
       number(exam.reading.items.map((x) => x[0])),
-      "聴解　問題を先に読み、音声を2回聞いて日本語で答えます。",
+      `聴解　問題を先に読み、音声を2回聞いて${language}で答えます。`,
       number(exam.listening.items.map((x) => x[0])),
       "作文　英語で書きます。",
       exam.writing.task,
@@ -144,6 +145,7 @@ export function examKit(exam: FinalExam) {
       "受験者には paper.txt だけを渡し、聴解で listen.wav を2回再生します。聞き取れない音声や実施できない技能があれば判定を保留します。",
       "発話での相手役の台詞・追質問",
       exam.speaking.followUp,
+      `読解と聴解の解答言語は${language}です。`,
       "読解と聴解は各問5点または0点。意味が一致する別解を認めます。採点は全技能が済んでから行います。",
       "読解の解答",
       number(exam.reading.items.map((x) => x[1])),

@@ -1,0 +1,61 @@
+{
+  "id": "review-upper-L09-U08",
+  "schemaVersion": 1,
+  "entityId": "L09-U08",
+  "contentHash": "0c426c115b7ee6c4fe25e678a186518a448b04ba7658bf580146e3f61b741396",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bNegotiate",
+      "locator": "American Dictionary の DISCUSS、Business English の with、on/over",
+      "check": "交渉に参加する相手と交渉内容を示す二種類の前置詞、合意を目指す語義、米語発音を確認。"
+    },
+    {
+      "sourceRef": "bProvided",
+      "locator": "As long as, so long as, providing, etc.",
+      "check": "条件を課す用法と、会話の as long as、改まった文の provided (that) の傾向を照合。使える場面を一方に固定していない。"
+    },
+    {
+      "sourceRef": "bZopa",
+      "locator": "合意可能な範囲、交渉から離れる限界と金額以外の論点",
+      "check": "当事者双方にとって不調よりも望ましい選択肢が共通にあるかという基準を確認。曜日と三者の交わりは独自の検証例。"
+    },
+    {
+      "sourceRef": "bOverlap",
+      "locator": "§5.2、表2の選出方法、直前の話者と相づちの観察",
+      "check": "百件ずつの二種の標本で相づち・短い同意が74件と72件、説明側が相づちに重ねる場合もある。特徴の共起と抽出単位も確認。"
+    },
+    {
+      "sourceRef": "bPragmatics",
+      "locator": "§5 低い境界音調と話者交替を示す情報",
+      "check": "声の幅や高さ、間の取り方と発話の継続・話者交替・相づちに関する記述を照合。本文でそれだけを理由に割り込みと断定しない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 with basic statistics / Lemma・SFI Rank",
+      "check": "negotiate は2002位。reciprocal、concession、deadlock、mediation は交渉の課題に補った語で、NGSL の順位を仮定しない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "I'll come to that. の to に次の動作を導くという不定詞用法しか表示されなかった。",
+      "resolution": "come to で話題に触れるという説明が併記され、他の to にも対応することを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "三人での開催を二人の会話を指しやすい対談としていた。",
+      "resolution": "座談会を開くという設定と、取りやめの場合との比較個所の両方を確認。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "条件提示の途中で入る質問に答え、元の話に戻す進行が自然。交渉の用意、条件の提示、承認の三段階を混ぜていない。",
+  "translation": "撮影終了時刻と所有者の返事、出演料と観客への払い戻し、日々の記録と週合計の違いを保つ。come to that の語注修正後も不定詞用法が残る。",
+  "scope": "短問の原則合意に必要な承認、組合の条件を満たしても残る固定賃金に加え、三者間での利害と代案を引き出す。",
+  "audio": "negotiate と mediation の強勢、交替する話者の割当と未完の条件句を確認。声の重なり自体を合成で示すとはしていない。実音声は試聴していない。",
+  "assessment": "パン九十個に対し保証は八十個で、カフェとの支払い条件や店の同意を要する。六時十分着の余裕、印刷可能なページ数も確認。別紙の時間延長・試験日交渉や立地の調整と独立。"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L09-U09.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U09.column.1",
+  "contentHash": "d3806651632c647afeed3f9afb90965f3ecd481fd504d09f8a7abb2869264870",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucR",
+      "locator": "York English Language Toolkit, The question と analogy の説明",
+      "check": "次に来る母音を条件に語末の r が現れる話し方と、綴りに r のない語への類推を照合。後続母音の条件で二つの予想が同じになり得る点は妥当。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "メモの四を確定事項の想起として訳していた。",
+      "resolution": "メモに四とあったという記録に限定した。",
+      "blocking": false
+    },
+    {
+      "problem": "期間の for と依頼の Can you の語注が不足していた。",
+      "resolution": "一日中の期間と車の移動の依頼の両方に対応する語注となった。",
+      "blocking": false
+    },
+    {
+      "problem": "短問の eight は時刻ともとれ、北の入り口が試験と重なっていた。",
+      "resolution": "八台の照明を明示し、受付からロビーへの場所の訂正に替わった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "car の後に母音、休止、子音を置く予測を同じ人の声で比較し、idea では綴りへの逆推論も検査した。音を手掛かりに出身を特定する誤りや類推による歴史的説明の一般化を避けている。"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "review-upper-L09-U09",
+  "schemaVersion": 1,
+  "entityId": "L09-U09",
+  "contentHash": "28477e56f829bbec5722792ec5a538bba6fa46aa49d665d7f7400d7df38f569d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucAccent",
+      "locator": "Collins accent の見出しと英米の発音、名詞の諸義",
+      "check": "人や地域の発音の特徴と音節の卓立という異なる意味を確認。見本・復習とも前者で米語音表記と整合。"
+    },
+    {
+      "sourceRef": "ucLast",
+      "locator": "Cambridge Pronunciation, last の英米欄",
+      "check": "辞書の UK /lɑːst/、US /læst/ は章の対照に一致。英米各地が一つの発音だとは説明しない。"
+    },
+    {
+      "sourceRef": "ucEllipsis",
+      "locator": "Cambridge Grammar, Textual ellipsis と Situational ellipsis",
+      "check": "くだけた会話で状況から分かる主語と助動詞を文頭で落とす用法を確認。短い疑問を全文に戻す点と、直前の発話の一部だけに尋ね直す点を分けた。"
+    },
+    {
+      "sourceRef": "ucRepair",
+      "locator": "Dingemanse ら、他者による修復開始の3形式と応答",
+      "check": "相手に候補を示して確認する形式と、範囲を限定して明確化を求める形式、繰り返しの役割を確認。番線と時刻、必要な総数と追加分を区別できる。"
+    },
+    {
+      "sourceRef": "ucR",
+      "locator": "York English Language Toolkit, The question と analogy の説明",
+      "check": "次に来る母音を条件に語末の r が現れる話し方と、綴りに r のない語への類推を照合。後続母音の条件で二つの予想が同じになり得る点は妥当。"
+    },
+    {
+      "sourceRef": "ucAdapt",
+      "locator": "Alexander & Nygaard, PubMed 抄録の実験1・2",
+      "check": "新語と別の話者にも及ぶ学習、練習とテストの発音の種類が同じ場合の成績と混合時の中間の結果を確認。抄録を越えた持続・日常会話への効果を主張していない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 統計表・SFI Rank",
+      "check": "ファイルの指紋と confirm 1206、regional 1805、variation 2019を確認。accent、clarification は同綴りの見出しがなく、会話の聞き取り直しに必要な語として区別されている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "メモの四を確定事項の想起として訳していた。",
+      "resolution": "メモに四とあったという記録に限定した。",
+      "blocking": false
+    },
+    {
+      "problem": "期間の for と依頼の Can you の語注が不足していた。",
+      "resolution": "一日中の期間と車の移動の依頼の両方に対応する語注となった。",
+      "blocking": false
+    },
+    {
+      "problem": "短問の eight は時刻ともとれ、北の入り口が試験と重なっていた。",
+      "resolution": "八台の照明を明示し、受付からロビーへの場所の訂正に替わった。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "Need a ride? から状況に応じた申し出を取り出せる。Together?、Twelve more?、The driver’s door? は二席の関係、追加枚数、対象となる扉を絞る問いで、主語と助動詞を補う例とも区別できる。",
+  "translation": "メモの四と番線の六を訂正後の訳で照合。最後の移動に必要な運転手と一時間の条件を分け、川から離れる向きの指示にも依頼形の語注がある。",
+  "scope": "二話者間で確認する語句だけを抜き出し、総数や場所、時間のどれが未確定かを区別する。地域差を出身の推定に使わず、語の周囲と応答を確かめる。",
+  "audio": "アクセントの意味・米語表記、last の母音差、car の後続音、各会話の交替と en-us/en および en/en-sc の設定、語と文の音声IDを確認。実際に各母音や語末の r が実現されるかと自然速度の達成は試聴していない。",
+  "assessment": "音源ファイルの区別、面接時刻、移動方向、宿の人数制限を扱える。短問は照明の数と場所、追加するファイルの数で、台車の配置、椅子、港、部屋番号を扱う試験とは異なる。"
+}
