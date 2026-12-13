@@ -7,6 +7,7 @@ import {
   modes,
   parseResult,
   restore,
+  retention,
   review,
   summarize,
   type Progress,
@@ -98,7 +99,7 @@ function draw() {
       link.textContent = r.unit;
       const v = state.visits.find((row) => row.unit === r.unit);
       const attempts = state.attempts.filter((a) => a.assessmentId === r.exam);
-      const delayed = attempts.filter((a) => a.mode === "retention").at(-1);
+      const delayed = retention(state, r);
       const p = document.createElement("p");
       p.append(
         link,
@@ -107,9 +108,26 @@ function draw() {
           " · " +
           (mastered(state, r) ? "章合格" : "未合格") +
           " · 定着" +
-          (delayed ? (summarize(delayed, r).passed ? "基準到達" : "要確認") : "未確認"),
+          (delayed.length ? "確認" : "未確認"),
       );
       find("history").append(p);
+      for (const item of delayed) {
+        const line = document.createElement("p");
+        line.textContent =
+          item.days +
+          "日後　" +
+          item.status +
+          " · " +
+          new Date(item.from).toLocaleString("ja-JP") +
+          " から ";
+        if (item.status === "受験時期") {
+          const test = document.createElement("a");
+          test.href = "/exam/" + r.unit + "/?mode=retention";
+          test.textContent = "定着を確認する";
+          line.append(test);
+        }
+        find("history").append(line);
+      }
       for (const a of attempts) {
         const entry = document.createElement("p");
         entry.textContent =
@@ -180,6 +198,7 @@ if (current) {
 const exam = document.querySelector<HTMLElement>("[data-exam]")?.dataset.exam;
 if (exam) {
   const mode = find<HTMLSelectElement>("mode");
+  if (new URL(location.href).searchParams.get("mode") === "retention") mode.value = "retention";
   let session: Session;
   let pending: Attempt | undefined;
   function clear() {
@@ -196,12 +215,18 @@ if (exam) {
     };
     const r = catalog.rules.find((rule) => rule.exam === exam)!;
     const prev = state.attempts.filter((a) => a.assessmentId === exam).at(-1);
+    const weak = prev ? summarize(prev, r).weak : [];
     const weakness =
-      prev && session.mode === "practice" ? "\n重点練習 " + summarize(prev, r).weak.join("、") : "";
+      session.mode === "practice" && weak.length
+        ? "重点練習 " +
+          weak.join("、") +
+          "。この技能の新作4問は前回のつまずきに焦点を合わせ、一問ごとに解説する。\n"
+        : "";
     area("prompt").value =
+      weakness +
       area("prompt")
         .dataset.template!.replaceAll("{attempt}", session.attemptId)
-        .replaceAll("{mode}", session.mode) + weakness;
+        .replaceAll("{mode}", session.mode);
     area("result").value = "";
     find("copy-status").textContent = "";
   }
@@ -233,6 +258,11 @@ if (exam) {
   find("save").onclick = () => {
     if (pending && write((d) => addAttempt(d, pending!))) {
       find("score").textContent = describe(pending) + "　保存しました。";
+      const rule = catalog.rules.find((r) => r.exam === exam)!;
+      const back = document.createElement("a");
+      back.href = "/units/" + rule.unit + "/";
+      back.textContent = mastered(state, rule) ? "章に戻る・コラムを読む" : "章を復習する";
+      find("score").append(" ", back);
       find("save").hidden = true;
       pending = undefined;
     }

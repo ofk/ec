@@ -170,3 +170,49 @@ test("no JavaScript", async ({ browser }) => {
   await expect(page.locator("[data-required] details")).toHaveCount(0);
   await page.close();
 });
+
+test("delayed score cannot revoke mastery and is not credited early", async ({ page }) => {
+  const start = Date.parse("2026-12-01T01:00:00Z");
+  await page.clock.setFixedTime(new Date(start));
+  await page.addInitScript(() =>
+    Object.defineProperty(navigator, "clipboard", {
+      value: {
+        writeText: async (t: string) => {
+          if (!t.includes("assessmentId")) throw Error("prompt");
+        },
+      },
+    }),
+  );
+  const data = await result(page);
+  await page.click("#copy");
+  await expect(page.locator("#copy-status")).toHaveText("コピーしました。");
+  await submit(page, data);
+  await submit(page, await result(page, "retention"));
+  await page.goto("/progress/");
+  await expect(page.locator("#history")).toContainText("7日後　予定");
+  await page.clock.setFixedTime(new Date(start + 7 * 86400000));
+  await page.reload();
+  await page.getByText("定着を確認する").click();
+  await expect(page.locator("#mode")).toHaveValue("retention");
+  const later = await result(page, "retention");
+  for (const item of later.items) item.earned = 1;
+  await submit(page, later);
+  await page.goto("/progress/");
+  await expect(page.locator("#history")).toContainText("7日後　要再練習");
+  await expect(page.locator("#history")).toContainText("30日後　予定");
+  await page.goto(unit);
+  await expect(page.locator("[data-required] details")).toHaveCount(2);
+});
+test("storage unavailable keeps the text readable and the gate closed", async ({ page }) => {
+  await page.addInitScript(() =>
+    Object.defineProperty(window, "localStorage", {
+      get() {
+        throw Error("unavailable");
+      },
+    }),
+  );
+  await page.goto(column);
+  await expect(page.locator("#warning")).toBeVisible();
+  await expect(page.locator("[data-required] details")).toHaveCount(0);
+  await expect(page.locator("article h1")).toBeVisible();
+});

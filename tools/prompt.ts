@@ -14,7 +14,7 @@ export function prompt(p: Plan, version: string) {
   };
   return [
     "あなたは英語の内部試験官。個人情報は求めない。受験ID {attempt}、モード {mode}。qualification は進級、retention は遅延、practice だけが弱点練習。指定以外への切替不可。",
-    "開始時に音声の送受信を確認。音声なしなら method は text-ai、listening と speaking は全問 earned を null。音声ありでも評価不能な項目は null。テキストから発音を推定しない。",
+    "固定指示と採点表は試験官用。解答や聴解台本は先に見せない。前回の新作問題が分かる場合は重複を避ける。開始時に音声の送受信を確認。音声なしなら method は text-ai、listening と speaking は全問 earned を null。音声ありでも評価不能な項目は null。テキストから発音を推定しない。",
     "対象 " +
       p.title +
       "。許容する語義、構文、音声は " +

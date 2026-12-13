@@ -237,3 +237,35 @@ export function addAttempt(state: Progress, attempt: Attempt) {
   }
   state.attempts.push(attempt);
 }
+
+export function retention(state: Progress, rule: Rule, now = Date.now()) {
+  const history = state.attempts
+    .filter((a) => a.assessmentId === rule.exam)
+    .sort((a, b) => a.at.localeCompare(b.at));
+  const first = history.find((a) => a.mode === "qualification" && summarize(a, rule).passed);
+  if (!first) return [];
+  const start = Date.parse(first.at),
+    day = 86_400_000;
+  return [7, 30].map((days) => {
+    const from = start + days * day;
+    const until = days === 7 ? start + 30 * day : Infinity;
+    const attempt = history.find(
+      (a) =>
+        a.mode === "retention" &&
+        Date.parse(a.at) >= from &&
+        Date.parse(a.at) < until &&
+        Date.parse(a.at) <= now &&
+        summarize(a, rule).total !== null,
+    );
+    const status = attempt
+      ? summarize(attempt, rule).passed
+        ? "基準到達"
+        : "要再練習"
+      : now < from
+        ? "予定"
+        : now >= until
+          ? "未測定"
+          : "受験時期";
+    return { days, from: new Date(from).toISOString(), status };
+  });
+}

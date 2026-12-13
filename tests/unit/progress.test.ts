@@ -96,3 +96,30 @@ test("local calendar, leap day, repeated answers and lapse", () => {
   expect(review("x", d, false, d.due).due).toBe("2024-03-04");
   expect(localDay(new Date(2026, 11, 31, 23, 59))).toBe("2026-12-31");
 });
+
+import { retention } from "../../src/lib/progress.ts";
+test("only the first complete assessment per elapsed interval measures retention", () => {
+  const start = Date.parse("2026-12-01T01:00:00Z"),
+    day = 86400000;
+  const state = empty(catalog);
+  const at = (days: number) => new Date(start + days * day).toISOString();
+  state.attempts.push({ ...attempt, mode: "retention", at: at(0) });
+  expect(retention(state, rule)).toEqual([]);
+  state.attempts.push({ ...attempt, at: at(1) });
+  const delayed = { ...attempt, mode: "retention" as const };
+  state.attempts.push(
+    { ...delayed, at: at(2) },
+    { ...delayed, at: at(8), scores: Array(20).fill(null) },
+  );
+  const status = (d: number) => retention(state, rule, Date.parse(at(d))).map((t) => t.status);
+  expect(status(7.99)).toEqual(["予定", "予定"]);
+  expect(status(8)).toEqual(["受験時期", "予定"]);
+  expect(status(31)).toEqual(["未測定", "受験時期"]);
+  state.attempts.push(
+    { ...delayed, at: at(8.5), scores: Array(20).fill(0) },
+    { ...delayed, at: at(10) },
+    { ...delayed, at: at(31) },
+  );
+  expect(status(31)).toEqual(["要再練習", "基準到達"]);
+  expect(mastered(state, rule)).toBe(true);
+});
