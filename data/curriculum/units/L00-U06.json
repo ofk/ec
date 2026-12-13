@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U06",
+  "title": "単語の種類と文中の機能",
+  "prerequisites": [
+    "L00-U05"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U06.reading",
+      "canDo": "文字で識別 — we の後に置く動詞と名札の名詞を区別する",
+      "criterion": "指示された箇所を特定し、同形の名詞と動詞の分布を手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U06.listening",
+      "canDo": "音で識別 — we の後に置く動詞と名札の名詞を区別する",
+      "criterion": "文字に頼らず対象を選び、内容語と弱い機能語を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U06.writing",
+      "canDo": "書いて伝達 — we の後に置く動詞と名札の名詞を区別する",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U06.speaking",
+      "canDo": "声で伝達 — we の後に置く動詞と名札の名詞を区別する",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "work.labor",
+    "plan.design",
+    "we.team"
+  ],
+  "constructionRefs": [
+    "L00-U06.category"
+  ],
+  "phonologyRefs": [
+    "L00-U06.sound.wordStress"
+  ],
+  "schoolMappings": [],
+  "exam": {
+    "id": "exam-L00-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U06.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "見出し Work と文 We work. で同じ綴りが果たす役割を説明する。",
+        "instructions": "作業名と実行指示を区別する課題。指示された箇所を特定し、同形の名詞と動詞の分布を手掛かりに意味を説明する。既習語 work / plan / we と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U06.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "作業と計画の一方を we で始まる短文で伝える。行動と強く聞こえた語を尋ねる。",
+        "instructions": "作業名と実行指示を区別する課題。文字に頼らず対象を選び、内容語と弱い機能語を聞き分ける。既習語 work / plan / we と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U06.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「私たちは計画を立てる」を主語から二語で書く。",
+        "instructions": "作業名と実行指示を区別する課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 work / plan / we と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U06.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "作業の名札を読み、誰の動きか聞かれたら自分たちの動作として言い直す。",
+        "instructions": "作業名と実行指示を区別する課題。相手が意図を再現できるように発音し、確認に応じる。既習語 work / plan / we と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

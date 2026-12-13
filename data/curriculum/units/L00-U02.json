@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U02",
+  "title": "音素と文字・短母音",
+  "prerequisites": [
+    "L00-U01"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U02.reading",
+      "canDo": "文字で識別 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
+      "criterion": "指示された箇所を特定し、名詞一語のラベルと字名を手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U02.listening",
+      "canDo": "音で識別 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
+      "criterion": "文字に頼らず対象を選び、字名と短母音 /ɛ/ /ɪ/を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U02.writing",
+      "canDo": "書いて伝達 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U02.speaking",
+      "canDo": "声で伝達 — 字名と語中の短母音を分けて A〜Z の大小を対応させる",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "pen.ink",
+    "pin.fastener"
+  ],
+  "constructionRefs": [
+    "L00-U02.label"
+  ],
+  "phonologyRefs": [
+    "L00-U02.sound.vowelPair"
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-003",
+      "objectiveRef": "L00-U02.listening",
+      "teachingRef": "L00-U02.explanation",
+      "practiceRef": "L00-U02.listening",
+      "rationale": "文字名から識別を「文具のラベルを聞いて大小の活字体で転記する」場面の聴取で確かめる。"
+    },
+    {
+      "itemRef": "primary-004",
+      "objectiveRef": "L00-U02.reading",
+      "teachingRef": "L00-U02.explanation",
+      "practiceRef": "L00-U02.processing",
+      "rationale": "活字体の読みを「文具のラベルを聞いて大小の活字体で転記する」場面の読み分けで確かめる。"
+    },
+    {
+      "itemRef": "primary-012",
+      "objectiveRef": "L00-U02.writing",
+      "teachingRef": "L00-U02.explanation",
+      "practiceRef": "L00-U02.writing",
+      "rationale": "大文字小文字を書くを「文具のラベルを聞いて大小の活字体で転記する」場面の筆記で確かめる。"
+    },
+    {
+      "itemRef": "primary-015",
+      "objectiveRef": "L00-U02.speaking",
+      "teachingRef": "L00-U02.explanation",
+      "practiceRef": "L00-U02.speaking",
+      "rationale": "発音を「文具のラベルを聞いて大小の活字体で転記する」場面の発声で確かめる。"
+    },
+    {
+      "itemRef": "primary-020",
+      "objectiveRef": "L00-U02.reading",
+      "teachingRef": "L00-U02.explanation",
+      "practiceRef": "L00-U02.processing",
+      "rationale": "大小の活字体を「文具のラベルを聞いて大小の活字体で転記する」場面の読み分けで確かめる。"
+    }
+  ],
+  "exam": {
+    "id": "exam-L00-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U02.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "PIN の大小を書き分け、中央の字名と語中の音を説明する。",
+        "instructions": "文具のラベルを聞いて大小の活字体で転記する課題。指示された箇所を特定し、名詞一語のラベルと字名を手掛かりに意味を説明する。既習語 pen / pin と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U02.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "文具の二語を区別する発音で一語を読み、次に中央の文字の名称を一度言う。語と字を選ばせる。",
+        "instructions": "文具のラベルを聞いて大小の活字体で転記する課題。文字に頼らず対象を選び、字名と短母音 /ɛ/ /ɪ/を聞き分ける。既習語 pen / pin と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U02.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "「ペン」の棚札に大文字、次の行に小文字で同じ語を書く。",
+        "instructions": "文具のラベルを聞いて大小の活字体で転記する課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 pen / pin と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U02.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "留め針のラベルを一語で読み、聞き返されたら中央の文字名を伝える。",
+        "instructions": "文具のラベルを聞いて大小の活字体で転記する課題。相手が意図を再現できるように発音し、確認に応じる。既習語 pen / pin と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

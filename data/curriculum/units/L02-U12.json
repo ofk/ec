@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U12",
+  "rightsRef": "author",
+  "title": "A1総合・初見短文と口頭課題",
+  "prerequisites": [
+    "L02-U11"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U12.goal.reading",
+      "skill": "reading",
+      "canDo": "日課の共通点と違いを記述から読み取る",
+      "criterion": "日課の共通点と違いを正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U12.goal.listening",
+      "skill": "listening",
+      "canDo": "短い紹介全体の主旨と予定変更を聞き取る",
+      "criterion": "短い紹介全体の主旨と予定変更の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U12.goal.writing",
+      "skill": "writing",
+      "canDo": "生活習慣を交換して共通点と意見を報告するための短い英文を書く",
+      "criterion": "日課と相違点の接続の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U12.goal.speaking",
+      "skill": "speaking",
+      "canDo": "生活習慣を交換して共通点と意見を報告するために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、日課と相違点の接続の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-013",
+      "objectiveRef": "L02-U12.goal.speaking",
+      "teachingRef": "L02-U12.explanation",
+      "practiceRef": "L02-U12.speaking",
+      "rationale": "生活習慣の多様性について、生活習慣を交換して共通点と意見を報告するために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "activity-014",
+      "objectiveRef": "L02-U12.goal.speaking",
+      "teachingRef": "L02-U12.explanation",
+      "practiceRef": "L02-U12.speaking",
+      "rationale": "異文化交流について、生活習慣を交換して共通点と意見を報告するために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "primary-003",
+      "objectiveRef": "L02-U12.goal.listening",
+      "teachingRef": "L02-U12.explanation",
+      "practiceRef": "L02-U12.listening",
+      "rationale": "話の大意について、短い紹介全体の主旨と予定変更を聞き取る課題で確認する。"
+    },
+    {
+      "itemRef": "primary-008",
+      "objectiveRef": "L02-U12.goal.speaking",
+      "teachingRef": "L02-U12.explanation",
+      "practiceRef": "L02-U12.speaking",
+      "rationale": "即時の問答について、生活習慣を交換して共通点と意見を報告するために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "primary-011",
+      "objectiveRef": "L02-U12.goal.speaking",
+      "teachingRef": "L02-U12.explanation",
+      "practiceRef": "L02-U12.speaking",
+      "rationale": "意見の整理と発表について、生活習慣を交換して共通点と意見を報告するために質問と応答を交わす課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U12.day.calendar",
+    "L02-U12.different.unlike",
+    "L02-U12.same.equal"
+  ],
+  "constructionRefs": [
+    "L02-U12.routine"
+  ],
+  "phonologyRefs": [
+    "L02-U12.sound.contrast"
+  ],
+  "exam": {
+    "id": "test-L02-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U12.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Mina works every day but Sunday. Jo works on Sundays too. Jo will visit Mina on Friday, not Thursday. 休みの違いと変更後の訪問日を答える。but は「〜を除き」。",
+        "instructions": "各人の生活を国全体と同一視しない。日課、都合の確認、時・場所・理由を変え、未習の地域名に注を添える。 新作では日課の共通点と違いを記述から読み取る力を測る。",
+        "rubric": "日課の共通点と違いを正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U12.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "二人の生活習慣について平日は同じ時刻に働き、休日の予定が違うと三文で伝える。話の大意と違いを問う。",
+        "instructions": "各人の生活を国全体と同一視しない。日課、都合の確認、時・場所・理由を変え、未習の地域名に注を添える。 新作では短い紹介全体の主旨と予定変更を聞き取る力を測る。台本は見せない。",
+        "rubric": "短い紹介全体の主旨と予定変更の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U12.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "架空の自己紹介に、普段の仕事と明日の予定を加える。相手とは開始時刻が違うと伝える。",
+        "instructions": "各人の生活を国全体と同一視しない。日課、都合の確認、時・場所・理由を変え、未習の地域名に注を添える。 新作では生活習慣を交換して共通点と意見を報告するための短い英文を書く力を測る。",
+        "rubric": "日課と相違点の接続の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U12.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "別の地域の人に日課を尋ね、回答に即して約束を提案する。追質問後に共通点、違い、自分の意見を順に話す。",
+        "instructions": "各人の生活を国全体と同一視しない。日課、都合の確認、時・場所・理由を変え、未習の地域名に注を添える。 新作では生活習慣を交換して共通点と意見を報告するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、日課と相違点の接続の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

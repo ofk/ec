@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U03",
+  "rightsRef": "author",
+  "title": "進行形・状態動詞の基本",
+  "prerequisites": [
+    "L02-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U03.goal.reading",
+      "skill": "reading",
+      "canDo": "進行中の行動と既に知っていることを記述から読み取る",
+      "criterion": "進行中の行動と既に知っていることを正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U03.goal.listening",
+      "skill": "listening",
+      "canDo": "場所と待ち合わせ相手の状況を聞き取る",
+      "criterion": "場所と待ち合わせ相手の状況の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U03.goal.writing",
+      "skill": "writing",
+      "canDo": "待ち合わせの現在地と状況を伝えるための短い英文を書く",
+      "criterion": "進行中の動作と状態の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U03.goal.speaking",
+      "skill": "speaking",
+      "canDo": "待ち合わせの現在地と状況を伝えるために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、進行中の動作と状態の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-067",
+      "objectiveRef": "L02-U03.goal.writing",
+      "teachingRef": "L02-U03.explanation",
+      "practiceRef": "L02-U03.writing",
+      "rationale": "現在進行について、待ち合わせの現在地と状況を伝えるための短い英文を書く課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U03.know.familiar",
+    "L02-U03.wait.stay",
+    "L02-U03.station.train"
+  ],
+  "constructionRefs": [
+    "L02-U03.progressive"
+  ],
+  "phonologyRefs": [
+    "L02-U03.sound.nasal"
+  ],
+  "exam": {
+    "id": "test-L02-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U03.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We know the station. We are waiting for Amy. 何を知っていて誰を待っているか。",
+        "instructions": "wait の主語を替え be の一致と -ing、know の通常の状態用法を扱う。音声は waiting の語末も聞き取らせる。 新作では進行中の行動と既に知っていることを記述から読み取る力を測る。",
+        "rubric": "進行中の行動と既に知っていることを正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U03.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Nico は駅で待っている、Mo はその駅を知っていると伝え、待つ人と場所を問う。",
+        "instructions": "wait の主語を替え be の一致と -ing、know の通常の状態用法を扱う。音声は waiting の語末も聞き取らせる。 新作では場所と待ち合わせ相手の状況を聞き取る力を測る。台本は見せない。",
+        "rubric": "場所と待ち合わせ相手の状況の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U03.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "今 Kai を駅で待っていることと、Kai がその駅を知っていることを書く。",
+        "instructions": "wait の主語を替え be の一致と -ing、know の通常の状態用法を扱う。音声は waiting の語末も聞き取らせる。 新作では待ち合わせの現在地と状況を伝えるための短い英文を書く力を測る。",
+        "rubric": "進行中の動作と状態の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U03.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "あなたは駅で仲間を待つ。何をしているか答え、追質問で駅を知っているか答える。",
+        "instructions": "wait の主語を替え be の一致と -ing、know の通常の状態用法を扱う。音声は waiting の語末も聞き取らせる。 新作では待ち合わせの現在地と状況を伝えるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、進行中の動作と状態の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

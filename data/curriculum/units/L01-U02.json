@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U02",
+  "rightsRef": "author",
+  "title": "beと状態・SVC",
+  "prerequisites": [
+    "L01-U01"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U02.reading",
+      "skill": "reading",
+      "canDo": "短い英文から指している人、職務・本人確認・準備の区別を特定する",
+      "criterion": "指している人と職務・本人確認・準備の区別を文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U02.listening",
+      "skill": "listening",
+      "canDo": "音声から指している人、職務・本人確認・準備の区別を聞き取る",
+      "criterion": "指している人と職務・本人確認・準備の区別を文字なしで復元できる"
+    },
+    {
+      "id": "L01-U02.writing",
+      "skill": "writing",
+      "canDo": "担当者を特定して準備状況を答えるための英文を書く",
+      "criterion": "be と名詞・代名詞・形容詞の補語を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U02.speaking",
+      "skill": "speaking",
+      "canDo": "担当者を特定して準備状況を答える場面で相手に応じて話す",
+      "criterion": "短縮と独立した beに注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-044",
+      "objectiveRef": "L01-U02.writing",
+      "teachingRef": "L01-U02.explanation",
+      "practiceRef": "L01-U02.writing",
+      "rationale": "担当者を特定して準備状況を答える活動で「be補語名詞」を扱う。me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。"
+    },
+    {
+      "itemRef": "primary-045",
+      "objectiveRef": "L01-U02.speaking",
+      "teachingRef": "L01-U02.explanation",
+      "practiceRef": "L01-U02.speaking",
+      "rationale": "担当者を特定して準備状況を答える活動で「be補語代名詞」を扱う。me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。"
+    },
+    {
+      "itemRef": "primary-046",
+      "objectiveRef": "L01-U02.writing",
+      "teachingRef": "L01-U02.explanation",
+      "practiceRef": "L01-U02.writing",
+      "rationale": "担当者を特定して準備状況を答える活動で「be補語形容詞」を扱う。me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U02.be.link",
+    "L01-U02.ready.prepared",
+    "L01-U02.driver.person",
+    "L01-U02.me.identity"
+  ],
+  "constructionRefs": [
+    "L01-U02.copula"
+  ],
+  "phonologyRefs": [
+    "L01-U02.sound.weakBe"
+  ],
+  "exam": {
+    "id": "test-L01-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U02.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "It’s me. I’m your driver. 誰が何を名乗ったか答える。",
+        "instructions": "me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。 情報を日本語で整理させる。",
+        "rubric": "指している人で2点、職務・本人確認・準備の区別で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U02.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Lee が運転手で自分も準備ができていると短縮形を交えて伝える。",
+        "instructions": "me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "指している人で2点、職務・本人確認・準備の区別で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U02.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "自分が運転手で準備もできていると二文で書く。",
+        "instructions": "me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、be と名詞・代名詞・形容詞の補語の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U02.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "ドア越しに自分だと伝え、追って運転手だと名乗る。",
+        "instructions": "me・a driver・ready の三種を各技能で出し、人物と状態を変える。短縮と非短縮を含める。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、be と名詞・代名詞・形容詞の補語の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

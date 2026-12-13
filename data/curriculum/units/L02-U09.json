@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U09",
+  "rightsRef": "author",
+  "title": "接続詞and/but/because・短い理由",
+  "prerequisites": [
+    "L02-U08"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U09.goal.reading",
+      "skill": "reading",
+      "canDo": "予定の追加と対立、都合がつかない理由を記述から読み取る",
+      "criterion": "予定の追加と対立、都合がつかない理由を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U09.goal.listening",
+      "skill": "listening",
+      "canDo": "候補日と制約の因果関係を聞き取る",
+      "criterion": "候補日と制約の因果関係の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U09.goal.writing",
+      "skill": "writing",
+      "canDo": "候補日の制約と理由を述べるための短い英文を書く",
+      "criterion": "等位接続と理由節の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U09.goal.speaking",
+      "skill": "speaking",
+      "canDo": "候補日の制約と理由を述べるために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、等位接続と理由節の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-026",
+      "objectiveRef": "L02-U09.goal.writing",
+      "teachingRef": "L02-U09.explanation",
+      "practiceRef": "L02-U09.writing",
+      "rationale": "重文について、候補日の制約と理由を述べるための短い英文を書く課題で確認する。"
+    },
+    {
+      "itemRef": "junior-062",
+      "objectiveRef": "L02-U09.goal.reading",
+      "teachingRef": "L02-U09.explanation",
+      "practiceRef": "L02-U09.processing",
+      "rationale": "接続詞について、予定の追加と対立、都合がつかない理由を記述から読み取る課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U09.but.contrast",
+    "L02-U09.because.cause",
+    "L02-U09.and.add"
+  ],
+  "constructionRefs": [
+    "L02-U09.coordinate"
+  ],
+  "phonologyRefs": [
+    "L02-U09.sound.linkWords"
+  ],
+  "exam": {
+    "id": "test-L02-U09",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U09.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I can meet on Monday, but I can’t meet on Tuesday because I work. 会える曜日と断る理由を答える。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では予定の追加と対立、都合がつかない理由を記述から読み取る力を測る。",
+        "rubric": "予定の追加と対立、都合がつかない理由を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U09.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "金曜は仕事で無理だが月曜なら可能と伝え、理由と候補日を問う。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日と制約の因果関係を聞き取る力を測る。台本は見せない。",
+        "rubric": "候補日と制約の因果関係の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U09.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "火曜には会えるが木曜は仕事で無理と、but と because で伝える。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日の制約と理由を述べるための短い英文を書く力を測る。",
+        "rubric": "等位接続と理由節の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U09.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "予定を二つ and でつなぎ、会う誘いを受ける。追質問で、別の日は無理な理由を加える。",
+        "instructions": "曜日は日本語訳を添える。独立した節を結ぶ and/but と理由の because を使い、理由が修飾する範囲を問う。 新作では候補日の制約と理由を述べるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、等位接続と理由節の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

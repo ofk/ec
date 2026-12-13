@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U03",
+  "title": "子音・連結文字・基本フォニックス",
+  "prerequisites": [
+    "L00-U02"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U03.reading",
+      "canDo": "文字で識別 — sh と ch の語頭を区別して一個の品名を選ぶ",
+      "criterion": "指示された箇所を特定し、単数名詞を指す aを手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U03.listening",
+      "canDo": "音で識別 — sh と ch の語頭を区別して一個の品名を選ぶ",
+      "criterion": "文字に頼らず対象を選び、sh と ch の摩擦・破擦を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U03.writing",
+      "canDo": "書いて伝達 — sh と ch の語頭を区別して一個の品名を選ぶ",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U03.speaking",
+      "canDo": "声で伝達 — sh と ch の語頭を区別して一個の品名を選ぶ",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "ship.vessel",
+    "chip.component",
+    "a.indefinite"
+  ],
+  "constructionRefs": [
+    "L00-U03.noun-label"
+  ],
+  "phonologyRefs": [
+    "L00-U03.sound.digraph"
+  ],
+  "schoolMappings": [],
+  "exam": {
+    "id": "exam-L00-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U03.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "箱の a ship と a chip から模型の船の方を選び、先頭の二字を記す。",
+        "instructions": "配送品と部品の札を取り違えず読み上げる課題。指示された箇所を特定し、単数名詞を指す aを手掛かりに意味を説明する。既習語 ship / chip / a と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U03.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "部品か船の一方に a を付けて発音。どちらを指すかと手掛かりを尋ねる。",
+        "instructions": "配送品と部品の札を取り違えず読み上げる課題。文字に頼らず対象を選び、sh と ch の摩擦・破擦を聞き分ける。既習語 ship / chip / a と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U03.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "一隻の船を箱の内容欄に二語で記入する。",
+        "instructions": "配送品と部品の札を取り違えず読み上げる課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 ship / chip / a と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U03.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "チップが一個欲しいと品名だけ二語で告げ、船かと確認されたら言い直す。",
+        "instructions": "配送品と部品の札を取り違えず読み上げる課題。相手が意図を再現できるように発音し、確認に応じる。既習語 ship / chip / a と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

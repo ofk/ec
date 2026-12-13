@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U08",
+  "rightsRef": "author",
+  "title": "beと一般動詞の否定",
+  "prerequisites": [
+    "L01-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U08.reading",
+      "skill": "reading",
+      "canDo": "短い英文から否定の対象、所持と使用可能性の違いを特定する",
+      "criterion": "否定の対象と所持と使用可能性の違いを文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U08.listening",
+      "skill": "listening",
+      "canDo": "音声から否定の対象、所持と使用可能性の違いを聞き取る",
+      "criterion": "否定の対象と所持と使用可能性の違いを文字なしで復元できる"
+    },
+    {
+      "id": "L01-U08.writing",
+      "skill": "writing",
+      "canDo": "備品の有無と使用可否を訂正するための英文を書く",
+      "criterion": "be と do の否定位置を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U08.speaking",
+      "skill": "speaking",
+      "canDo": "備品の有無と使用可否を訂正する場面で相手に応じて話す",
+      "criterion": "短縮否定の聞き分けに注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-028",
+      "objectiveRef": "L01-U08.writing",
+      "teachingRef": "L01-U08.explanation",
+      "practiceRef": "L01-U08.writing",
+      "rationale": "備品の有無と使用可否を訂正する活動で「否定平叙」を扱う。be と have の否定を必ず対照し、完全形・短縮形を混ぜる。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U08.not.negative",
+    "L01-U08.have.possess",
+    "L01-U08.available.free",
+    "L01-U08.no.reply"
+  ],
+  "constructionRefs": [
+    "L01-U08.negation"
+  ],
+  "phonologyRefs": [
+    "L01-U08.sound.negative"
+  ],
+  "exam": {
+    "id": "test-L01-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U08.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We have a fan. It isn’t available. 扇風機の所持と使用可否を区別して答える。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 情報を日本語で整理させる。",
+        "rubric": "否定の対象で2点、所持と使用可能性の違いで3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U08.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "話者にカードがなく、鍵は使用できると伝える。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "否定の対象で2点、所持と使用可能性の違いで3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U08.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "私には鍵がなく、カードも使用できないと書く。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、be と do の否定位置の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U08.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "受付でカードがあるか聞かれたら否定し、代わりの鍵も使用不可と答える。",
+        "instructions": "be と have の否定を必ず対照し、完全形・短縮形を混ぜる。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、be と do の否定位置の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

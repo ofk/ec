@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U05",
+  "rightsRef": "author",
+  "title": "可算・不可算、数量、複数形",
+  "prerequisites": [
+    "L02-U04"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U05.goal.reading",
+      "skill": "reading",
+      "canDo": "容器の数と飲み物の量を記述から読み取る",
+      "criterion": "容器の数と飲み物の量を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U05.goal.listening",
+      "skill": "listening",
+      "canDo": "必要な水の杯数と注文内容を聞き取る",
+      "criterion": "必要な水の杯数と注文内容の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U05.goal.writing",
+      "skill": "writing",
+      "canDo": "飲み物を人数に合わせて注文するための短い英文を書く",
+      "criterion": "量と容器の数の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U05.goal.speaking",
+      "skill": "speaking",
+      "canDo": "飲み物を人数に合わせて注文するために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、量と容器の数の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L02-U05.water.drink",
+    "L02-U05.cup.vessel",
+    "L02-U05.two.number"
+  ],
+  "constructionRefs": [
+    "L02-U05.count"
+  ],
+  "phonologyRefs": [
+    "L02-U05.sound.measure"
+  ],
+  "exam": {
+    "id": "test-L02-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U05.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Three cups of water for two people. 水は何杯か。人数も説明。",
+        "instructions": "一から三までの数と water、cup を使用。量としての水と cup の単複を区別し、自明な提供単位なら省略を許容。 新作では容器の数と飲み物の量を記述から読み取る力を測る。",
+        "rubric": "容器の数と飲み物の量を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U05.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "水二杯と空のカップ一つの注文を聞かせ、水の杯数と必要な容器の総数を問う。",
+        "instructions": "一から三までの数と water、cup を使用。量としての水と cup の単複を区別し、自明な提供単位なら省略を許容。 新作では必要な水の杯数と注文内容を聞き取る力を測る。台本は見せない。",
+        "rubric": "必要な水の杯数と注文内容の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U05.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "同僚二人へ水を一杯ずつ、別に空のカップを一つ頼むメモを書く。",
+        "instructions": "一から三までの数と water、cup を使用。量としての水と cup の単複を区別し、自明な提供単位なら省略を許容。 新作では飲み物を人数に合わせて注文するための短い英文を書く力を測る。",
+        "rubric": "量と容器の数の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U05.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "あなたと友人の分の水を注文する。もう一人来たら合計の杯数を伝える。",
+        "instructions": "一から三までの数と water、cup を使用。量としての水と cup の単複を区別し、自明な提供単位なら省略を許容。 新作では飲み物を人数に合わせて注文するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、量と容器の数の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

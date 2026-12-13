@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U08",
+  "title": "基本語形変化・複数の入口",
+  "prerequisites": [
+    "L00-U07"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U08.reading",
+      "canDo": "文字で識別 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
+      "criterion": "指示された箇所を特定し、数詞と複数接尾辞を手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U08.listening",
+      "canDo": "音で識別 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
+      "criterion": "文字に頼らず対象を選び、複数語尾 /s/ /z/ /ɪz/を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U08.writing",
+      "canDo": "書いて伝達 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U08.speaking",
+      "canDo": "声で伝達 — 数と名詞語尾を対応させ、直前音から複数形の発音を選ぶ",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "book.volume",
+    "bag.container",
+    "two.count"
+  ],
+  "constructionRefs": [
+    "L00-U08.plural"
+  ],
+  "phonologyRefs": [
+    "L00-U08.sound.endings"
+  ],
+  "schoolMappings": [],
+  "exam": {
+    "id": "exam-L00-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U08.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "two bags と a book について総点数と各語尾を判断する。",
+        "instructions": "貸出品を数えて記録する課題。指示された箇所を特定し、数詞と複数接尾辞を手掛かりに意味を説明する。既習語 book / bag / two と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U08.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "二冊または二袋を一度だけ英語で読み、品名と語末の音の有声性を尋ねる。",
+        "instructions": "貸出品を数えて記録する課題。文字に頼らず対象を選び、複数語尾 /s/ /z/ /ɪz/を聞き分ける。既習語 book / bag / two と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U08.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "一袋と本二冊を、数を含むひと続きのリストにする。",
+        "instructions": "貸出品を数えて記録する課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 book / bag / two と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U08.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "本を一冊から二冊に注文変更し、袋についても同じ訂正をする。",
+        "instructions": "貸出品を数えて記録する課題。相手が意図を再現できるように発音し、確認に応じる。既習語 book / bag / two と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

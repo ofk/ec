@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U01",
+  "rightsRef": "author",
+  "title": "現在と過去の対比・規則/不規則形",
+  "prerequisites": [
+    "L01-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U01.goal.reading",
+      "skill": "reading",
+      "canDo": "普段の行き先と昨日実際に訪ねた先を記述から読み取る",
+      "criterion": "普段の行き先と昨日実際に訪ねた先を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U01.goal.listening",
+      "skill": "listening",
+      "canDo": "規則形と不規則形に共通する過去の意味を聞き取る",
+      "criterion": "規則形と不規則形に共通する過去の意味の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U01.goal.writing",
+      "skill": "writing",
+      "canDo": "昨日と普段の訪問先を区別するための短い英文を書く",
+      "criterion": "規則過去と不規則過去の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U01.goal.speaking",
+      "skill": "speaking",
+      "canDo": "昨日と普段の訪問先を区別するために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、規則過去と不規則過去の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-042",
+      "objectiveRef": "L02-U01.goal.reading",
+      "teachingRef": "L02-U01.explanation",
+      "practiceRef": "L02-U01.processing",
+      "rationale": "基本過去について、普段の行き先と昨日実際に訪ねた先を記述から読み取る課題で確認する。"
+    },
+    {
+      "itemRef": "junior-066",
+      "objectiveRef": "L02-U01.goal.writing",
+      "teachingRef": "L02-U01.explanation",
+      "practiceRef": "L02-U01.writing",
+      "rationale": "過去について、昨日と普段の訪問先を区別するための短い英文を書く課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U01.visit.go",
+    "L02-U01.see.meet",
+    "L02-U01.yesterday.time"
+  ],
+  "constructionRefs": [
+    "L02-U01.past"
+  ],
+  "phonologyRefs": [
+    "L02-U01.sound.pastEnding"
+  ],
+  "exam": {
+    "id": "test-L02-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U01.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I visit Sam on Mondays. Yesterday I saw Lin. の習慣と昨日会った相手を区別する。",
+        "instructions": "visit と see で人物を替える。現在・過去を混ぜ、過去に規則・不規則の両方を含める。音声では visited の音節も確認。 新作では普段の行き先と昨日実際に訪ねた先を記述から読み取る力を測る。",
+        "rubric": "普段の行き先と昨日実際に訪ねた先を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U01.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Tess が昨日訪ねたのは Jo、普段会うのは Kim と英語で伝え、時と人を問う。",
+        "instructions": "visit と see で人物を替える。現在・過去を混ぜ、過去に規則・不規則の両方を含める。音声では visited の音節も確認。 新作では規則形と不規則形に共通する過去の意味を聞き取る力を測る。台本は見せない。",
+        "rubric": "規則形と不規則形に共通する過去の意味の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U01.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "普段は Ren を訪ね、昨日は Kai に会ったと二文で書く。",
+        "instructions": "visit と see で人物を替える。現在・過去を混ぜ、過去に規則・不規則の両方を含める。音声では visited の音節も確認。 新作では昨日と普段の訪問先を区別するための短い英文を書く力を測る。",
+        "rubric": "規則過去と不規則過去の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U01.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "あなたが昨日訪ねた人を架空の名で答える。追質問で、普段会う人に話を移す。",
+        "instructions": "visit と see で人物を替える。現在・過去を混ぜ、過去に規則・不規則の両方を含める。音声では visited の音節も確認。 新作では昨日と普段の訪問先を区別するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、規則過去と不規則過去の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

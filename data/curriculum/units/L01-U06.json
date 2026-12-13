@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U06",
+  "rightsRef": "author",
+  "title": "名詞句・代名詞・冠詞の入口",
+  "prerequisites": [
+    "L01-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U06.reading",
+      "skill": "reading",
+      "canDo": "短い英文から対象の集団、再登場した物を特定する",
+      "criterion": "対象の集団と再登場した物を文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U06.listening",
+      "skill": "listening",
+      "canDo": "音声から対象の集団、再登場した物を聞き取る",
+      "criterion": "対象の集団と再登場した物を文字なしで復元できる"
+    },
+    {
+      "id": "L01-U06.writing",
+      "skill": "writing",
+      "canDo": "二組の参加者を紹介するための英文を書く",
+      "criterion": "冠詞と人称代名詞の照応を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U06.speaking",
+      "skill": "speaking",
+      "canDo": "二組の参加者を紹介する場面で相手に応じて話す",
+      "criterion": "強形と弱形の人称代名詞に注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-040",
+      "objectiveRef": "L01-U06.reading",
+      "teachingRef": "L01-U06.explanation",
+      "practiceRef": "L01-U06.processing",
+      "rationale": "二組の参加者を紹介する活動で「基礎代名詞」を扱う。a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。"
+    },
+    {
+      "itemRef": "junior-053",
+      "objectiveRef": "L01-U06.speaking",
+      "teachingRef": "L01-U06.explanation",
+      "practiceRef": "L01-U06.speaking",
+      "rationale": "二組の参加者を紹介する活動で「人称代名詞」を扱う。a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U06.we.group",
+    "L01-U06.they.other",
+    "L01-U06.team.group",
+    "L01-U06.the.identified"
+  ],
+  "constructionRefs": [
+    "L01-U06.reference"
+  ],
+  "phonologyRefs": [
+    "L01-U06.sound.pronoun"
+  ],
+  "exam": {
+    "id": "test-L01-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U06.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We have a key. They use the key. 同じ鍵を使うのはどちらか、根拠も示す。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 情報を日本語で整理させる。",
+        "rubric": "対象の集団で2点、再登場した物で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U06.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "二つのチームを紹介し、話者の側がカードを持ち他方が使うと伝える。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "対象の集団で2点、再登場した物で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U06.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "自分たちがチームで、別の人たちがそのチームを助けると二文で書く。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、冠詞と人称代名詞の照応の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U06.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "自分の組と別の組の持ち物を紹介し、追質問で一方の物を再度指す。",
+        "instructions": "a と the を対照し、we と they の対象が文脈から一意に決まるようにする。対比を強く読む場合も含める。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、冠詞と人称代名詞の照応の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U11",
+  "title": "音→意味・綴り→音・短文生成",
+  "prerequisites": [
+    "L00-U10"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U11.reading",
+      "canDo": "文字で識別 — 短い操作指示を音で捉え、目的語を it で受ける",
+      "criterion": "指示された箇所を特定し、命令文と代名詞を手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U11.listening",
+      "canDo": "音で識別 — 短い操作指示を音で捉え、目的語を it で受ける",
+      "criterion": "文字に頼らず対象を選び、子音と次の母音の連結を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U11.writing",
+      "canDo": "書いて伝達 — 短い操作指示を音で捉え、目的語を it で受ける",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U11.speaking",
+      "canDo": "声で伝達 — 短い操作指示を音で捉え、目的語を it で受ける",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "open.access",
+    "it.object"
+  ],
+  "constructionRefs": [
+    "L00-U11.command"
+  ],
+  "phonologyRefs": [
+    "L00-U11.sound.link"
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-001",
+      "objectiveRef": "L00-U11.listening",
+      "teachingRef": "L00-U11.explanation",
+      "practiceRef": "L00-U11.listening",
+      "rationale": "身近な語の聞き取りを「口頭の操作を再現し次の人へ伝える」場面の聴取で確かめる。"
+    },
+    {
+      "itemRef": "primary-001",
+      "objectiveRef": "L00-U11.listening",
+      "teachingRef": "L00-U11.explanation",
+      "practiceRef": "L00-U11.listening",
+      "rationale": "身近な表現の聴取を「口頭の操作を再現し次の人へ伝える」場面の聴取で確かめる。"
+    },
+    {
+      "itemRef": "primary-005",
+      "objectiveRef": "L00-U11.reading",
+      "teachingRef": "L00-U11.explanation",
+      "practiceRef": "L00-U11.processing",
+      "rationale": "音で覚えた表現を読むを「口頭の操作を再現し次の人へ伝える」場面の読み分けで確かめる。"
+    },
+    {
+      "itemRef": "primary-016",
+      "objectiveRef": "L00-U11.listening",
+      "teachingRef": "L00-U11.explanation",
+      "practiceRef": "L00-U11.listening",
+      "rationale": "音のつながりを「口頭の操作を再現し次の人へ伝える」場面の聴取で確かめる。"
+    }
+  ],
+  "exam": {
+    "id": "exam-L00-U11",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U11.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "音で覚えた Send it. と Open it. を読み、後で聞かせる指示の方を指す。",
+        "instructions": "口頭の操作を再現し次の人へ伝える課題。指示された箇所を特定し、命令文と代名詞を手掛かりに意味を説明する。既習語 open / it と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U11.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "二つの既習操作から選び、it を続けて自然な速さで読む。操作と二語の境界を尋ねる。",
+        "instructions": "口頭の操作を再現し次の人へ伝える課題。文字に頼らず対象を選び、子音と次の母音の連結を聞き分ける。既習語 open / it と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U11.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "話題の文書を開くよう it を使って指示し、次に送るよう書き添える。",
+        "instructions": "口頭の操作を再現し次の人へ伝える課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 open / it と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U11.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "対象を尋ねられたらファイルと答え、次にそれを開くよう二語で言う。",
+        "instructions": "口頭の操作を再現し次の人へ伝える課題。相手が意図を再現できるように発音し、確認に応じる。既習語 open / it と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

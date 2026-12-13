@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U07",
+  "rightsRef": "author",
+  "title": "形容詞・副詞・比較の基本",
+  "prerequisites": [
+    "L02-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U07.goal.reading",
+      "skill": "reading",
+      "canDo": "二つの便の速さと箱の大きさを記述から読み取る",
+      "criterion": "二つの便の速さと箱の大きさを正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U07.goal.listening",
+      "skill": "listening",
+      "canDo": "比較の基準と差の向きを聞き取る",
+      "criterion": "比較の基準と差の向きの要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U07.goal.writing",
+      "skill": "writing",
+      "canDo": "配送方法を比較するための短い英文を書く",
+      "criterion": "形容詞・副詞と比較級の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U07.goal.speaking",
+      "skill": "speaking",
+      "canDo": "配送方法を比較するために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、形容詞・副詞と比較級の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-072",
+      "objectiveRef": "L02-U07.goal.reading",
+      "teachingRef": "L02-U07.explanation",
+      "practiceRef": "L02-U07.processing",
+      "rationale": "形容詞比較について、二つの便の速さと箱の大きさを記述から読み取る課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U07.fast.speed",
+    "L02-U07.small.size",
+    "L02-U07.than.compare"
+  ],
+  "constructionRefs": [
+    "L02-U07.compare"
+  ],
+  "phonologyRefs": [
+    "L02-U07.sound.thanWeak"
+  ],
+  "exam": {
+    "id": "test-L02-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U07.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Box C is smaller than box A. Box A arrives faster. 小さい箱と先に届く箱を選ぶ。",
+        "instructions": "A/B 等を指定。比較級 -er と than、fast の形容詞用法と副詞用法を含める。出発時刻は同じとする。 新作では二つの便の速さと箱の大きさを記述から読み取る力を測る。",
+        "rubric": "二つの便の速さと箱の大きさを正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U07.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "青い箱は赤より小さく、赤の方が速く着くと伝え、どちらが何で勝るか問う。",
+        "instructions": "A/B 等を指定。比較級 -er と than、fast の形容詞用法と副詞用法を含める。出発時刻は同じとする。 新作では比較の基準と差の向きを聞き取る力を測る。台本は見せない。",
+        "rubric": "比較の基準と差の向きの要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U07.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "X便はY便より速いが、Xの箱はYより小さいと二文で書く。",
+        "instructions": "A/B 等を指定。比較級 -er と than、fast の形容詞用法と副詞用法を含める。出発時刻は同じとする。 新作では配送方法を比較するための短い英文を書く力を測る。",
+        "rubric": "形容詞・副詞と比較級の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U07.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "二種類の配送を比べて速い方を薦める。追質問で、箱はどちらが小さいかと理由を尋ねる。",
+        "instructions": "A/B 等を指定。比較級 -er と than、fast の形容詞用法と副詞用法を含める。出発時刻は同じとする。 新作では配送方法を比較するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、形容詞・副詞と比較級の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

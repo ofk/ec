@@ -117,6 +117,17 @@ const pins = {
 for (const [path, hash] of Object.entries(pins))
   if (inputs[path] !== hash)
     issues.push(issue("CUR-02", path, "hash", "凍結した基準・章仕様に差分", path));
+// The digest covers the ordered unit ID and the SHA-256 of the exact plan file.
+for (const [start, end, hash] of [
+  [0, 36, "70be596f67c1ebb0f982cf1d06bd6d8b4e3f1111bb5a4cc0078bc5a3d184b631"],
+] as const) {
+  const ids = expectedUnits.slice(start, end);
+  const rows = ids.map((id) => id + " " + inputs["data/curriculum/units/" + id + ".json"]);
+  if (sha(rows.join("\n")) !== hash)
+    issues.push(
+      issue("CUR-02", ids[0], "batch", "章仕様・目標・評価の固定範囲に変更 " + ids.at(-1)),
+    );
+}
 for (const row of [course, baseline, ngsl, matrix])
   if (row && !permitted(licenses, profile, row.rightsRef))
     issues.push(issue("RGT-01", row.id, "rightsRef", "基準の権利を確認"));

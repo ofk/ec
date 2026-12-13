@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U05",
+  "title": "音節・強勢・発音表記",
+  "prerequisites": [
+    "L00-U04"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U05.reading",
+      "canDo": "文字で識別 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
+      "criterion": "指示された箇所を特定し、二つの物を and で列挙を手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U05.listening",
+      "canDo": "音で識別 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
+      "criterion": "文字に頼らず対象を選び、二音節語の強勢と弱母音を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U05.writing",
+      "canDo": "書いて伝達 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U05.speaking",
+      "canDo": "声で伝達 — 二品の強い音節を特定し、弱い and を挟んで列挙する",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "paper.material",
+    "pencil.graphite",
+    "and.join"
+  ],
+  "constructionRefs": [
+    "L00-U05.paired-items"
+  ],
+  "phonologyRefs": [
+    "L00-U05.sound.stress"
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-012",
+      "objectiveRef": "L00-U05.speaking",
+      "teachingRef": "L00-U05.explanation",
+      "practiceRef": "L00-U05.speaking",
+      "rationale": "日本語とリズムを比較を「持参する文具を二つ伝える」場面の発声で確かめる。"
+    },
+    {
+      "itemRef": "primary-017",
+      "objectiveRef": "L00-U05.speaking",
+      "teachingRef": "L00-U05.explanation",
+      "practiceRef": "L00-U05.speaking",
+      "rationale": "強勢を「持参する文具を二つ伝える」場面の発声で確かめる。"
+    }
+  ],
+  "exam": {
+    "id": "exam-L00-U05",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U05.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "pencil and paper の二つの名詞を音節に分け、強い箇所に印を付ける。",
+        "instructions": "持参する文具を二つ伝える課題。指示された箇所を特定し、二つの物を and で列挙を手掛かりに意味を説明する。既習語 paper / pencil / and と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U05.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "紙と鉛筆を英語で一回ずつ順不同に列挙。先に聞こえた物と各語の強勢位置を尋ねる。",
+        "instructions": "持参する文具を二つ伝える課題。文字に頼らず対象を選び、二音節語の強勢と弱母音を聞き分ける。既習語 paper / pencil / and と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U05.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "参加者への持ち物メモに紙を先、鉛筆を後にして三語を記す。",
+        "instructions": "持参する文具を二つ伝える課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 paper / pencil / and と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U05.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "二つの品を英語で告げ、日本語でペンシルと言う時とのリズムの違いを指摘する。",
+        "instructions": "持参する文具を二つ伝える課題。相手が意図を再現できるように発音し、確認に応じる。既習語 paper / pencil / and と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

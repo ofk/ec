@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U12",
+  "title": "基礎統合・次段階への準備",
+  "prerequisites": [
+    "L00-U11"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U12.reading",
+      "canDo": "文字で識別 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
+      "criterion": "指示された箇所を特定し、確認の指示と対象リストを手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U12.listening",
+      "canDo": "音で識別 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
+      "criterion": "文字に頼らず対象を選び、区切りごとの核強勢を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U12.writing",
+      "canDo": "書いて伝達 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U12.speaking",
+      "canDo": "声で伝達 — 出発前の短い連絡を読み上げ、確認対象と順序を引き継ぐ",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "check.verify",
+    "list.record"
+  ],
+  "constructionRefs": [
+    "L00-U12.sequence"
+  ],
+  "phonologyRefs": [
+    "L00-U12.sound.chunk"
+  ],
+  "schoolMappings": [],
+  "exam": {
+    "id": "exam-L00-U12",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U12.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Check the list. Send the file. の最初の対象と次の操作を順に報告する。",
+        "instructions": "出発前チェックを代行する課題。指示された箇所を特定し、確認の指示と対象リストを手掛かりに意味を説明する。既習語 check / list と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U12.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "開く、送る、確認するから異なる二動作を選び対象を伴って発音。順序と対象を尋ねる。",
+        "instructions": "出発前チェックを代行する課題。文字に頼らず対象を選び、区切りごとの核強勢を聞き分ける。既習語 check / list と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U12.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "リストを開いてからそれを確認するという内容を二文で記す。",
+        "instructions": "出発前チェックを代行する課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 check / list と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U12.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "紙のリストを確認し、次にファイルを送るよう頼む。相手が順序を逆に確認したら直す。",
+        "instructions": "出発前チェックを代行する課題。相手が意図を再現できるように発音し、確認に応じる。既習語 check / list と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

@@ -79,6 +79,15 @@ test("隔離テスト用の禁止素材を全成果物から排除し、依存�
     expect(bibliography).toContain("Browne, C.");
     expect(bibliography).toContain("https://creativecommons.org/licenses/by-sa/4.0/");
     expect(bibliography).toContain("章割当");
+    const planPath = path("data/curriculum/units/L00-U02.json");
+    const original = readFileSync(planPath, "utf8");
+    const edited = JSON.parse(original);
+    edited.exam.sections[0].anchor = "変更した問題";
+    writeFileSync(planPath, JSON.stringify(edited));
+    const changed = run();
+    expect(changed.status).toBe(1);
+    expect(changed.stderr).toContain("CUR-02");
+    writeFileSync(planPath, original);
     const audio = path("data/rights/formant.json");
     const rights = JSON.parse(readFileSync(audio, "utf8"));
     rights.verification = "pending";

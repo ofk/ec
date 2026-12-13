@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U11",
+  "rightsRef": "author",
+  "title": "存在・there is、数量の入口",
+  "prerequisites": [
+    "L01-U10"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U11.reading",
+      "skill": "reading",
+      "canDo": "短い英文から場所、物の種類と数量を特定する",
+      "criterion": "場所と物の種類と数量を文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U11.listening",
+      "skill": "listening",
+      "canDo": "音声から場所、物の種類と数量を聞き取る",
+      "criterion": "場所と物の種類と数量を文字なしで復元できる"
+    },
+    {
+      "id": "L01-U11.writing",
+      "skill": "writing",
+      "canDo": "部屋にある物の種類と数を伝えるための英文を書く",
+      "criterion": "存在文と単複を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U11.speaking",
+      "skill": "speaking",
+      "canDo": "部屋にある物の種類と数を伝える場面で相手に応じて話す",
+      "criterion": "there と後続の beに注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-002",
+      "objectiveRef": "L01-U11.listening",
+      "teachingRef": "L01-U11.explanation",
+      "practiceRef": "L01-U11.listening",
+      "rationale": "部屋にある物の種類と数を伝える活動で「基本表現の理解」を扱う。some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。"
+    },
+    {
+      "itemRef": "junior-049",
+      "objectiveRef": "L01-U11.writing",
+      "teachingRef": "L01-U11.explanation",
+      "practiceRef": "L01-U11.writing",
+      "rationale": "部屋にある物の種類と数を伝える活動で「存在構文」を扱う。some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U11.there.existential",
+    "L01-U11.some.unspecified",
+    "L01-U11.chair.seat",
+    "L01-U11.room.space"
+  ],
+  "constructionRefs": [
+    "L01-U11.existential"
+  ],
+  "phonologyRefs": [
+    "L01-U11.sound.weakSome"
+  ],
+  "exam": {
+    "id": "test-L01-U11",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U11.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "There are two chairs in Room B. There is a fan in Room C. それぞれの部屋の備品を書く。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 情報を日本語で整理させる。",
+        "rubric": "場所で2点、物の種類と数量で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U11.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "部屋Aの椅子が複数あり、部屋Bには一脚と伝える。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "場所で2点、物の種類と数量で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U11.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "部屋Cに扇風機一台と椅子が何脚かあると二文で伝える。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、存在文と単複の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U11.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "今いる部屋に何があるか報告し、個数を聞かれたら具体的な数を加える。",
+        "instructions": "some と数詞を含め、there is と there are の対比を取る。数を特定できない場合はその旨も正解とする。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、存在文と単複の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

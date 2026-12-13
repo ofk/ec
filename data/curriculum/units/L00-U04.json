@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "L00-U04",
+  "title": "長母音・母音字列・例外",
+  "prerequisites": [
+    "L00-U03"
+  ],
+  "rightsRef": "author",
+  "objectives": [
+    {
+      "skill": "reading",
+      "id": "L00-U04.reading",
+      "canDo": "文字で識別 — 同音語を場面で選び、母音字列の例外を見抜く",
+      "criterion": "指示された箇所を特定し、標識の名詞と動作の指示を手掛かりに意味を説明する"
+    },
+    {
+      "skill": "listening",
+      "id": "L00-U04.listening",
+      "canDo": "音で識別 — 同音語を場面で選び、母音字列の例外を見抜く",
+      "criterion": "文字に頼らず対象を選び、ee と ea、例外の短い母音を聞き分ける"
+    },
+    {
+      "skill": "writing",
+      "id": "L00-U04.writing",
+      "canDo": "書いて伝達 — 同音語を場面で選び、母音字列の例外を見抜く",
+      "criterion": "場面に合う語を選び、大小、綴りと語順を保つ"
+    },
+    {
+      "skill": "speaking",
+      "id": "L00-U04.speaking",
+      "canDo": "声で伝達 — 同音語を場面で選び、母音字列の例外を見抜く",
+      "criterion": "相手が意図を再現できるように発音し、確認に応じる"
+    }
+  ],
+  "senseRefs": [
+    "meet.encounter",
+    "meat.food"
+  ],
+  "constructionRefs": [
+    "L00-U04.sign"
+  ],
+  "phonologyRefs": [
+    "L00-U04.sound.vowelTeams"
+  ],
+  "schoolMappings": [],
+  "exam": {
+    "id": "exam-L00-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L00-U04.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "案内の Meet Pat. と Meat のうち人との合流を指す方とその根拠を答える。",
+        "instructions": "待ち合わせと売り場の掲示を判別する課題。指示された箇所を特定し、標識の名詞と動作の指示を手掛かりに意味を説明する。既習語 meet / meat と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "対象の特定3、読み取った根拠2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L00-U04.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "食料品売り場という状況を示して /miːt/ を一度発音。綴りを選び、音だけで判断できるか述べさせる。",
+        "instructions": "待ち合わせと売り場の掲示を判別する課題。文字に頼らず対象を選び、ee と ea、例外の短い母音を聞き分ける。既習語 meet / meat と前章までの表現を使い、物の指定・順番・伝える相手を変える。音声だけで提示し、区別できない発音の問題は交換する。",
+        "rubric": "聞き取った内容3、音または順序の手掛かり2。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L00-U04.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "同僚 Jo と合流するという指示を二語で書く。",
+        "instructions": "待ち合わせと売り場の掲示を判別する課題。場面に合う語を選び、大小、綴りと語順を保つ。既習語 meet / meat と前章までの表現を使い、物の指定・順番・伝える相手を変える。同じ意味の別解を認める。",
+        "rubric": "意図の実現2、語順と語形2、綴りと文字の区別1。意味を保つ別解は減点しない。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L00-U04.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "買い物リストの肉を読み上げ、待ち合わせと誤解されたら綴りで補う。",
+        "instructions": "待ち合わせと売り場の掲示を判別する課題。相手が意図を再現できるように発音し、確認に応じる。既習語 meet / meat と前章までの表現を使い、物の指定・順番・伝える相手を変える。相手から一度、内容の確認を求める。",
+        "rubric": "伝えた内容2、音の区別と分かりやすさ2、確認への応答1。意味を保つ別解は減点しない。"
+      }
+    ]
+  }
+}

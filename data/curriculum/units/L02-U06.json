@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U06",
+  "rightsRef": "author",
+  "title": "冠詞・指示・所有の再訪",
+  "prerequisites": [
+    "L02-U05"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U06.goal.reading",
+      "skill": "reading",
+      "canDo": "候補の選択と持ち主の特定を記述から読み取る",
+      "criterion": "候補の選択と持ち主の特定を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U06.goal.listening",
+      "skill": "listening",
+      "canDo": "指示された品とその所有者を聞き取る",
+      "criterion": "指示された品とその所有者の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U06.goal.writing",
+      "skill": "writing",
+      "canDo": "持ち主不明の荷物を返すための短い英文を書く",
+      "criterion": "指示語・選択・所有の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U06.goal.speaking",
+      "skill": "speaking",
+      "canDo": "持ち主不明の荷物を返すために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、指示語・選択・所有の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-031",
+      "objectiveRef": "L02-U06.goal.writing",
+      "teachingRef": "L02-U06.explanation",
+      "practiceRef": "L02-U06.writing",
+      "rationale": "whichについて、持ち主不明の荷物を返すための短い英文を書く課題で確認する。"
+    },
+    {
+      "itemRef": "junior-032",
+      "objectiveRef": "L02-U06.goal.speaking",
+      "teachingRef": "L02-U06.explanation",
+      "practiceRef": "L02-U06.speaking",
+      "rationale": "whoseについて、持ち主不明の荷物を返すために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "junior-054",
+      "objectiveRef": "L02-U06.goal.reading",
+      "teachingRef": "L02-U06.explanation",
+      "practiceRef": "L02-U06.processing",
+      "rationale": "指示代名詞について、候補の選択と持ち主の特定を記述から読み取る課題で確認する。"
+    },
+    {
+      "itemRef": "junior-055",
+      "objectiveRef": "L02-U06.goal.writing",
+      "teachingRef": "L02-U06.explanation",
+      "practiceRef": "L02-U06.writing",
+      "rationale": "疑問代名詞について、持ち主不明の荷物を返すための短い英文を書く課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U06.which.choice",
+    "L02-U06.whose.owner",
+    "L02-U06.mine.possess"
+  ],
+  "constructionRefs": [
+    "L02-U06.possession"
+  ],
+  "phonologyRefs": [
+    "L02-U06.sound.whOnset"
+  ],
+  "exam": {
+    "id": "test-L02-U06",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U06.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Which is yours? — That is mine. 対象は近くか遠くか。mine は誰を指すか。",
+        "instructions": "this/that、mine/yours、所有格、which/whose を単独でも扱い、疑問詞・指示語が代名詞として働く課題を出す。 新作では候補の選択と持ち主の特定を記述から読み取る力を測る。",
+        "rubric": "候補の選択と持ち主の特定を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U06.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "二つのかばんを想定し、Whose is this? と That is Pat’s. を別の発話として聞かせ、問いの焦点と後者の所有者を問う。",
+        "instructions": "this/that、mine/yours、所有格、which/whose を単独でも扱い、疑問詞・指示語が代名詞として働く課題を出す。 新作では指示された品とその所有者を聞き取る力を測る。台本は見せない。",
+        "rubric": "指示された品とその所有者の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U06.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "二つからどちらが相手の物かを尋ね、もう片方は誰の物かも尋ねる。疑問代名詞を使う。",
+        "instructions": "this/that、mine/yours、所有格、which/whose を単独でも扱い、疑問詞・指示語が代名詞として働く課題を出す。 新作では持ち主不明の荷物を返すための短い英文を書く力を測る。",
+        "rubric": "指示語・選択・所有の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U06.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "落とし物係として遠くの物の所有者を尋ねる。自分の物を聞かれたら近くを指して代名詞で応じる。",
+        "instructions": "this/that、mine/yours、所有格、which/whose を単独でも扱い、疑問詞・指示語が代名詞として働く課題を出す。 新作では持ち主不明の荷物を返すために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、指示語・選択・所有の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

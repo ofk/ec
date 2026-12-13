@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U07",
+  "rightsRef": "author",
+  "title": "三単現・現在の習慣",
+  "prerequisites": [
+    "L01-U06"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U07.reading",
+      "skill": "reading",
+      "canDo": "短い英文から通う人、手段と頻度を特定する",
+      "criterion": "通う人と手段と頻度を文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U07.listening",
+      "skill": "listening",
+      "canDo": "音声から通う人、手段と頻度を聞き取る",
+      "criterion": "通う人と手段と頻度を文字なしで復元できる"
+    },
+    {
+      "id": "L01-U07.writing",
+      "skill": "writing",
+      "canDo": "通勤手段と習慣を説明するための英文を書く",
+      "criterion": "三単現と頻度を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U07.speaking",
+      "skill": "speaking",
+      "canDo": "通勤手段と習慣を説明する場面で相手に応じて話す",
+      "criterion": "動詞語尾の有声と無声に注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-065",
+      "objectiveRef": "L01-U07.writing",
+      "teachingRef": "L01-U07.explanation",
+      "practiceRef": "L01-U07.writing",
+      "rationale": "通勤手段と習慣を説明する活動で「現在」を扱う。三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U07.go.travel",
+    "L01-U07.take.ride",
+    "L01-U07.bus.transport",
+    "L01-U07.usually.frequency"
+  ],
+  "constructionRefs": [
+    "L01-U07.habit"
+  ],
+  "phonologyRefs": [
+    "L01-U07.sound.third"
+  ],
+  "exam": {
+    "id": "test-L01-U07",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U07.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "They usually take the bus. Kai goes by train. 習慣と手段を整理する。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。 情報を日本語で整理させる。",
+        "rubric": "通う人で2点、手段と頻度で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U07.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "話者はふだん電車で通い、Lee はバスに乗ると告げる。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "通う人で2点、手段と頻度で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U07.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "Mai はいつもではないがたいていバスで通うと書く。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、三単現と頻度の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U07.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "普段の自分の通勤手段を言い、相手の求めに応じて別の一人についても言う。",
+        "instructions": "三人称単数の go と take を含め、一人と複数、電車とバスを入れ替える。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、三単現と頻度の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

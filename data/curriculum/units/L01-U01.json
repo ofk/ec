@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U01",
+  "rightsRef": "author",
+  "title": "主語・定形動詞・基本SV",
+  "prerequisites": [
+    "L00-U12"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U01.reading",
+      "skill": "reading",
+      "canDo": "短い英文から装置の種類、起動と停止の違いを特定する",
+      "criterion": "装置の種類と起動と停止の違いを文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U01.listening",
+      "skill": "listening",
+      "canDo": "音声から装置の種類、起動と停止の違いを聞き取る",
+      "criterion": "装置の種類と起動と停止の違いを文字なしで復元できる"
+    },
+    {
+      "id": "L01-U01.writing",
+      "skill": "writing",
+      "canDo": "装置の起動と停止を実況するための英文を書く",
+      "criterion": "主語と自動詞の一致を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U01.speaking",
+      "skill": "speaking",
+      "canDo": "装置の起動と停止を実況する場面で相手に応じて話す",
+      "criterion": "語頭の子音連続に注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-026",
+      "objectiveRef": "L01-U01.writing",
+      "teachingRef": "L01-U01.explanation",
+      "practiceRef": "L01-U01.writing",
+      "rationale": "装置の起動と停止を実況する活動で「単文」を扱う。一台と複数台を変え、現在形の肯定単文と st の音を扱う。"
+    },
+    {
+      "itemRef": "primary-027",
+      "objectiveRef": "L01-U01.writing",
+      "teachingRef": "L01-U01.explanation",
+      "practiceRef": "L01-U01.writing",
+      "rationale": "装置の起動と停止を実況する活動で「肯定平叙」を扱う。一台と複数台を変え、現在形の肯定単文と st の音を扱う。"
+    },
+    {
+      "itemRef": "primary-043",
+      "objectiveRef": "L01-U01.reading",
+      "teachingRef": "L01-U01.explanation",
+      "practiceRef": "L01-U01.processing",
+      "rationale": "装置の起動と停止を実況する活動で「SV」を扱う。一台と複数台を変え、現在形の肯定単文と st の音を扱う。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U01.start.run",
+    "L01-U01.stop.halt",
+    "L01-U01.fan.machine",
+    "L01-U01.motor.device"
+  ],
+  "constructionRefs": [
+    "L01-U01.sv"
+  ],
+  "phonologyRefs": [
+    "L01-U01.sound.cluster"
+  ],
+  "exam": {
+    "id": "test-L01-U01",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U01.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "The motor starts. The fans stop. 二行の記録を装置ごとに説明する。",
+        "instructions": "一台と複数台を変え、現在形の肯定単文と st の音を扱う。 情報を日本語で整理させる。",
+        "rubric": "装置の種類で2点、起動と停止の違いで3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U01.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "扇風機一台が止まり複数のモーターが動き出す様子を英語の短文二つで聞かせる。",
+        "instructions": "一台と複数台を変え、現在形の肯定単文と st の音を扱う。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "装置の種類で2点、起動と停止の違いで3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U01.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "試運転で扇風機が二台とも停止する様子を一文で報告する。",
+        "instructions": "一台と複数台を変え、現在形の肯定単文と st の音を扱う。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、主語と自動詞の一致の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U01.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "モーター一台の起動を実況し、次に二台の場合を言う。",
+        "instructions": "一台と複数台を変え、現在形の肯定単文と st の音を扱う。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、主語と自動詞の一致の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

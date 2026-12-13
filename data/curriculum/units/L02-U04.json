@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U04",
+  "rightsRef": "author",
+  "title": "助動詞can/must/should・依頼",
+  "prerequisites": [
+    "L02-U03"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U04.goal.reading",
+      "skill": "reading",
+      "canDo": "できる作業・必須の作業・勧めの違いを記述から読み取る",
+      "criterion": "できる作業・必須の作業・勧めの違いを正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U04.goal.listening",
+      "skill": "listening",
+      "canDo": "依頼内容と引き受けの可否を聞き取る",
+      "criterion": "依頼内容と引き受けの可否の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U04.goal.writing",
+      "skill": "writing",
+      "canDo": "規則を説明し代わりの作業を頼むための短い英文を書く",
+      "criterion": "能力・義務・助言と依頼の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U04.goal.speaking",
+      "skill": "speaking",
+      "canDo": "規則を説明し代わりの作業を頼むために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、能力・義務・助言と依頼の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-006",
+      "objectiveRef": "L02-U04.goal.speaking",
+      "teachingRef": "L02-U04.explanation",
+      "practiceRef": "L02-U04.speaking",
+      "rationale": "指示と依頼への応答について、規則を説明し代わりの作業を頼むために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "primary-033",
+      "objectiveRef": "L02-U04.goal.speaking",
+      "teachingRef": "L02-U04.explanation",
+      "practiceRef": "L02-U04.speaking",
+      "rationale": "can疑問について、規則を説明し代わりの作業を頼むために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "junior-063",
+      "objectiveRef": "L02-U04.goal.reading",
+      "teachingRef": "L02-U04.explanation",
+      "practiceRef": "L02-U04.processing",
+      "rationale": "助動詞について、できる作業・必須の作業・勧めの違いを記述から読み取る課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U04.can.able",
+    "L02-U04.must.duty",
+    "L02-U04.should.advice"
+  ],
+  "constructionRefs": [
+    "L02-U04.modal"
+  ],
+  "phonologyRefs": [
+    "L02-U04.sound.canWeak"
+  ],
+  "exam": {
+    "id": "test-L02-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U04.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "You must call Rui. You should call Val. 必須の電話と勧めにとどまる電話を区別。",
+        "instructions": "can の依頼と能力、must の義務、should の助言を区別し、主語と役割を替える。音声では can と否定も扱う。 新作ではできる作業・必須の作業・勧めの違いを記述から読み取る力を測る。",
+        "rubric": "できる作業・必須の作業・勧めの違いを正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U04.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Can you help Oli? You must wait here. を聞かせ、依頼と指示を問う。",
+        "instructions": "can の依頼と能力、must の義務、should の助言を区別し、主語と役割を替える。音声では can と否定も扱う。 新作では依頼内容と引き受けの可否を聞き取る力を測る。台本は見せない。",
+        "rubric": "依頼内容と引き受けの可否の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U04.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "電話は自分でできるが、相手には待つ義務があると書く。助言ならどう変えるかも示す。",
+        "instructions": "can の依頼と能力、must の義務、should の助言を区別し、主語と役割を替える。音声では can と否定も扱う。 新作では規則を説明し代わりの作業を頼むための短い英文を書く力を測る。",
+        "rubric": "能力・義務・助言と依頼の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U04.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "Can you call Jan? にできないと答える。代わりに誰かに頼むよう助言されたら、試験官に頼む。",
+        "instructions": "can の依頼と能力、must の義務、should の助言を区別し、主語と役割を替える。音声では can と否定も扱う。 新作では規則を説明し代わりの作業を頼むために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、能力・義務・助言と依頼の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

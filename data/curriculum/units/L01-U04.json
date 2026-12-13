@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U04",
+  "rightsRef": "author",
+  "title": "動詞の項・give/send等",
+  "prerequisites": [
+    "L01-U03"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U04.reading",
+      "skill": "reading",
+      "canDo": "短い英文から受取手、物と引渡し方法を特定する",
+      "criterion": "受取手と物と引渡し方法を文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U04.listening",
+      "skill": "listening",
+      "canDo": "音声から受取手、物と引渡し方法を聞き取る",
+      "criterion": "受取手と物と引渡し方法を文字なしで復元できる"
+    },
+    {
+      "id": "L01-U04.writing",
+      "skill": "writing",
+      "canDo": "新人に渡す物と見せる物を区別するための英文を書く",
+      "criterion": "受取手と渡す物を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U04.speaking",
+      "skill": "speaking",
+      "canDo": "新人に渡す物と見せる物を区別する場面で相手に応じて話す",
+      "criterion": "新情報の強勢に注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-041",
+      "objectiveRef": "L01-U04.writing",
+      "teachingRef": "L01-U04.explanation",
+      "practiceRef": "L01-U04.writing",
+      "rationale": "新人に渡す物と見せる物を区別する活動で「二重目的語と名詞」を扱う。give・show・send のいずれも受取手と物を動詞の直後にこの順で置く。カードと鍵を使い、訂正箇所に強勢を置く。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U04.give.hand",
+    "L01-U04.show.display",
+    "L01-U04.send.dispatch",
+    "L01-U04.card.pass"
+  ],
+  "constructionRefs": [
+    "L01-U04.recipient"
+  ],
+  "phonologyRefs": [
+    "L01-U04.sound.giveStress"
+  ],
+  "exam": {
+    "id": "test-L01-U04",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U04.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I send Ken a card. I show Emi the key. 二人が受けるものと方法を説明する。",
+        "instructions": "give・show・send のいずれも受取手と物を動詞の直後にこの順で置く。カードと鍵を使い、訂正箇所に強勢を置く。 情報を日本語で整理させる。",
+        "rubric": "受取手で2点、物と引渡し方法で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U04.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Kai にカードを渡し Rio に同じカードを見せると伝える。",
+        "instructions": "give・show・send のいずれも受取手と物を動詞の直後にこの順で置く。カードと鍵を使い、訂正箇所に強勢を置く。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "受取手で2点、物と引渡し方法で3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U04.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "私が Jun に鍵を渡し Lea にカードを送る手順を書く。",
+        "instructions": "give・show・send のいずれも受取手と物を動詞の直後にこの順で置く。カードと鍵を使い、訂正箇所に強勢を置く。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、受取手と渡す物の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U04.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "受付担当として Sam にカードを見せることを伝え、次にそれを渡すと伝える。",
+        "instructions": "give・show・send のいずれも受取手と物を動詞の直後にこの順で置く。カードと鍵を使い、訂正箇所に強勢を置く。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、受取手と渡す物の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}

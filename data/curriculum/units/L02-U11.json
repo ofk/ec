@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U11",
+  "rightsRef": "author",
+  "title": "日常・仕事の短いやり取り",
+  "prerequisites": [
+    "L02-U10"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U11.goal.reading",
+      "skill": "reading",
+      "canDo": "候補の数と感嘆の対象を記述から読み取る",
+      "criterion": "候補の数と感嘆の対象を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U11.goal.listening",
+      "skill": "listening",
+      "canDo": "時刻の選択肢と相手の反応を聞き取る",
+      "criterion": "時刻の選択肢と相手の反応の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U11.goal.writing",
+      "skill": "writing",
+      "canDo": "予定を選び相手の提案に反応するための短い英文を書く",
+      "criterion": "選択疑問と感嘆文の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U11.goal.speaking",
+      "skill": "speaking",
+      "canDo": "予定を選び相手の提案に反応するために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、選択疑問と感嘆文の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "activity-011",
+      "objectiveRef": "L02-U11.goal.speaking",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.speaking",
+      "rationale": "日常について意見を言うについて、予定を選び相手の提案に反応するために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "primary-002",
+      "objectiveRef": "L02-U11.goal.listening",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.listening",
+      "rationale": "具体情報の聴取について、時刻の選択肢と相手の反応を聞き取る課題で確認する。"
+    },
+    {
+      "itemRef": "primary-007",
+      "objectiveRef": "L02-U11.goal.speaking",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.speaking",
+      "rationale": "思いの交換について、予定を選び相手の提案に反応するために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "primary-009",
+      "objectiveRef": "L02-U11.goal.speaking",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.speaking",
+      "rationale": "日常の発表について、予定を選び相手の提案に反応するために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "junior-021",
+      "objectiveRef": "L02-U11.goal.writing",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.writing",
+      "rationale": "感嘆符について、予定を選び相手の提案に反応するための短い英文を書く課題で確認する。"
+    },
+    {
+      "itemRef": "junior-030",
+      "objectiveRef": "L02-U11.goal.writing",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.writing",
+      "rationale": "選択疑問について、予定を選び相手の提案に反応するための短い英文を書く課題で確認する。"
+    },
+    {
+      "itemRef": "junior-033",
+      "objectiveRef": "L02-U11.goal.reading",
+      "teachingRef": "L02-U11.explanation",
+      "practiceRef": "L02-U11.processing",
+      "rationale": "基本感嘆文について、候補の数と感嘆の対象を記述から読み取る課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U11.or.option",
+    "L02-U11.what.exclaim",
+    "L02-U11.idea.proposal"
+  ],
+  "constructionRefs": [
+    "L02-U11.choice"
+  ],
+  "phonologyRefs": [
+    "L02-U11.sound.choiceTune"
+  ],
+  "exam": {
+    "id": "test-L02-U11",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U11.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "Tea or water? — Tea, please. What a good idea! 選んだ物と評価を読み、感嘆符の役割を答える。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では候補の数と感嘆の対象を記述から読み取る力を測る。",
+        "rubric": "候補の数と感嘆の対象を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U11.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "会うのは火曜六時か金曜七時かを英語で提案し、各曜日と時刻の組を聞き取らせる。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では時刻の選択肢と相手の反応を聞き取る力を測る。台本は見せない。",
+        "rubric": "時刻の選択肢と相手の反応の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U11.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "朝と夕方の二択を英語で示し、相手の名案に What で感嘆する。句読点も付ける。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では予定を選び相手の提案に反応するための短い英文を書く力を測る。",
+        "rubric": "選択疑問と感嘆文の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U11.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "普段の休憩について短く発表する。相手から二択の提案を受け、選択と意見を答えて、相手の希望を聞き返す。",
+        "instructions": "日常の予定と好みを扱う。選択肢の or と通常の yes/no、What a ...! の使い分けを含める。時刻・曜日を入れ替える。 新作では予定を選び相手の提案に反応するために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、選択疑問と感嘆文の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

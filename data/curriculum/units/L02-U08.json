@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U08",
+  "rightsRef": "author",
+  "title": "場所・時・頻度の付加部",
+  "prerequisites": [
+    "L02-U07"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U08.goal.reading",
+      "skill": "reading",
+      "canDo": "待ち合わせの場所・時刻・頻度を記述から読み取る",
+      "criterion": "待ち合わせの場所・時刻・頻度を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U08.goal.listening",
+      "skill": "listening",
+      "canDo": "どの予定が訂正されたかを聞き取る",
+      "criterion": "どの予定が訂正されたかの要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U08.goal.writing",
+      "skill": "writing",
+      "canDo": "集合場所と頻度をすり合わせるための短い英文を書く",
+      "criterion": "場所・時・頻度の付加部の形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U08.goal.speaking",
+      "skill": "speaking",
+      "canDo": "集合場所と頻度をすり合わせるために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、場所・時・頻度の付加部の使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [],
+  "senseRefs": [
+    "L02-U08.often.frequency",
+    "L02-U08.near.close",
+    "L02-U08.meet.gather"
+  ],
+  "constructionRefs": [
+    "L02-U08.adjunct"
+  ],
+  "phonologyRefs": [
+    "L02-U08.sound.timeStress"
+  ],
+  "exam": {
+    "id": "test-L02-U08",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U08.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "We often meet near the station at six. Today we meet at seven. 普段の場所と今日の変更点を答える。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では待ち合わせの場所・時刻・頻度を記述から読み取る力を測る。",
+        "rubric": "待ち合わせの場所・時刻・頻度を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U08.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "駅の近くで八時に会ってほしいと頼んでから時刻だけ九時に直し、最終の場所と時を問う。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作ではどの予定が訂正されたかを聞き取る力を測る。台本は見せない。",
+        "rubric": "どの予定が訂正されたかの要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U08.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "普段は五時によく駅の近くで会うが明日は六時と連絡。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では集合場所と頻度をすり合わせるための短い英文を書く力を測る。",
+        "rubric": "場所・時・頻度の付加部の形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U08.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "よく会う場所を相手に説明。追質問では、七時の提案を断り八時を提案する。",
+        "instructions": "often と時刻 at、場所 near で、時刻は五時〜九時。現在・明日の予定を対照し、時刻訂正は対照強勢で。 新作では集合場所と頻度をすり合わせるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、場所・時・頻度の付加部の使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

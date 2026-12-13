@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "L02-U02",
+  "rightsRef": "author",
+  "title": "未来の予定・will / be going to",
+  "prerequisites": [
+    "L02-U01"
+  ],
+  "objectives": [
+    {
+      "id": "L02-U02.goal.reading",
+      "skill": "reading",
+      "canDo": "既にある予定と会話中の申し出を記述から読み取る",
+      "criterion": "既にある予定と会話中の申し出を正確に特定3点、根拠となる表現2点。"
+    },
+    {
+      "id": "L02-U02.goal.listening",
+      "skill": "listening",
+      "canDo": "明日の出来事と応答の意図を聞き取る",
+      "criterion": "明日の出来事と応答の意図の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+    },
+    {
+      "id": "L02-U02.goal.writing",
+      "skill": "writing",
+      "canDo": "予定とその場での決定を伝えるための短い英文を書く",
+      "criterion": "will と be going toの形2点、意図と情報2点、綴りと区切り1点。"
+    },
+    {
+      "id": "L02-U02.goal.speaking",
+      "skill": "speaking",
+      "canDo": "予定とその場での決定を伝えるために質問と応答を交わす",
+      "criterion": "情報を伝えて応答2点、will と be going toの使い方2点、通じる発音1点。"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "junior-029",
+      "objectiveRef": "L02-U02.goal.speaking",
+      "teachingRef": "L02-U02.explanation",
+      "practiceRef": "L02-U02.speaking",
+      "rationale": "will疑問について、予定とその場での決定を伝えるために質問と応答を交わす課題で確認する。"
+    },
+    {
+      "itemRef": "junior-071",
+      "objectiveRef": "L02-U02.goal.writing",
+      "teachingRef": "L02-U02.explanation",
+      "practiceRef": "L02-U02.writing",
+      "rationale": "未来表現について、予定とその場での決定を伝えるための短い英文を書く課題で確認する。"
+    }
+  ],
+  "senseRefs": [
+    "L02-U02.will.decision",
+    "L02-U02.tomorrow.next",
+    "L02-U02.call.phone"
+  ],
+  "constructionRefs": [
+    "L02-U02.future"
+  ],
+  "phonologyRefs": [
+    "L02-U02.sound.futureWeak"
+  ],
+  "exam": {
+    "id": "test-L02-U02",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 25,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L02-U02.goal.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I’m going to call Pat tomorrow. / Good. I’ll call Lee. 誰に電話するのが元の予定か。後の人の申し出も説明。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では既にある予定と会話中の申し出を記述から読み取る力を測る。",
+        "rubric": "既にある予定と会話中の申し出を正確に特定3点、根拠となる表現2点。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L02-U02.goal.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Will you call Mai tomorrow? と聞かせ、依頼の相手と日を答えさせる。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では明日の出来事と応答の意図を聞き取る力を測る。台本は見せない。",
+        "rubric": "明日の出来事と応答の意図の要点3点、具体情報2点。耳で判断し日本語の応答も可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L02-U02.goal.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "明日 Sue に電話する既定の予定を述べ、相手が Jan に電話するか will で尋ねる。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では予定とその場での決定を伝えるための短い英文を書く力を測る。",
+        "rubric": "will と be going toの形2点、意図と情報2点、綴りと区切り1点。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L02-U02.goal.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "電話が鳴る場面で応対を申し出る。続けて別の人に明日の電話を will で頼む。",
+        "instructions": "電話の場面。will 疑問、短縮形、be going to を混ぜる。予定の有無は状況で明示し、自然な別解を認める。 新作では予定とその場での決定を伝えるために質問と応答を交わす力を測る。応答に合わせた追質問を一つ行う。",
+        "rubric": "情報を伝えて応答2点、will と be going toの使い方2点、通じる発音1点。"
+      }
+    ]
+  }
+}

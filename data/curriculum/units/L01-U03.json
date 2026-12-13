@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "L01-U03",
+  "rightsRef": "author",
+  "title": "一般動詞とSVO",
+  "prerequisites": [
+    "L01-U02"
+  ],
+  "objectives": [
+    {
+      "id": "L01-U03.reading",
+      "skill": "reading",
+      "canDo": "短い英文から使う人、必要な物と実際に使う物の違いを特定する",
+      "criterion": "使う人と必要な物と実際に使う物の違いを文中の手掛かりで説明できる"
+    },
+    {
+      "id": "L01-U03.listening",
+      "skill": "listening",
+      "canDo": "音声から使う人、必要な物と実際に使う物の違いを聞き取る",
+      "criterion": "使う人と必要な物と実際に使う物の違いを文字なしで復元できる"
+    },
+    {
+      "id": "L01-U03.writing",
+      "skill": "writing",
+      "canDo": "必要な道具の用途を説明するための英文を書く",
+      "criterion": "他動詞の名詞・代名詞目的語を用いて情報を欠かさず伝えられる"
+    },
+    {
+      "id": "L01-U03.speaking",
+      "skill": "speaking",
+      "canDo": "必要な道具の用途を説明する場面で相手に応じて話す",
+      "criterion": "目的語の弱形に注意し、求められた内容を伝え直せる"
+    }
+  ],
+  "schoolMappings": [
+    {
+      "itemRef": "primary-047",
+      "objectiveRef": "L01-U03.writing",
+      "teachingRef": "L01-U03.explanation",
+      "practiceRef": "L01-U03.writing",
+      "rationale": "必要な道具の用途を説明する活動で「目的語名詞」を扱う。名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。"
+    },
+    {
+      "itemRef": "primary-048",
+      "objectiveRef": "L01-U03.reading",
+      "teachingRef": "L01-U03.explanation",
+      "practiceRef": "L01-U03.processing",
+      "rationale": "必要な道具の用途を説明する活動で「目的語代名詞」を扱う。名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。"
+    }
+  ],
+  "senseRefs": [
+    "L01-U03.need.require",
+    "L01-U03.use.operate",
+    "L01-U03.key.lock",
+    "L01-U03.it.object"
+  ],
+  "constructionRefs": [
+    "L01-U03.svo"
+  ],
+  "phonologyRefs": [
+    "L01-U03.sound.object"
+  ],
+  "exam": {
+    "id": "test-L01-U03",
+    "version": 1,
+    "mode": "qualification",
+    "minutes": 20,
+    "minimum": 80,
+    "skillMinimum": 60,
+    "sections": [
+      {
+        "skill": "reading",
+        "objectiveRef": "L01-U03.reading",
+        "count": 5,
+        "points": 5,
+        "anchor": "I need the key. Jo uses it. 代名詞の指す物と誰が何をするかを答える。",
+        "instructions": "名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。 情報を日本語で整理させる。",
+        "rubric": "使う人で2点、必要な物と実際に使う物の違いで3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "listening",
+        "objectiveRef": "L01-U03.listening",
+        "count": 5,
+        "points": 5,
+        "anchor": "Mia が鍵を必要とし、Tom がそれを使うと二文で聞かせる。",
+        "instructions": "名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。 台本は見せず、日本語で要点を答えさせる。",
+        "rubric": "使う人で2点、必要な物と実際に使う物の違いで3点。意味の等しい答えも可。"
+      },
+      {
+        "skill": "writing",
+        "objectiveRef": "L01-U03.writing",
+        "count": 5,
+        "points": 5,
+        "anchor": "鍵が必要で、ドアに使うと二文で書く。ドアには for the door が使える。",
+        "instructions": "名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。 語順と文の区切りまで確認する。",
+        "rubric": "課題の情報2点、他動詞の名詞・代名詞目的語の正確さ2点、表記と区切り1点。意味と条件を満たす別解を認める。"
+      },
+      {
+        "skill": "speaking",
+        "objectiveRef": "L01-U03.speaking",
+        "count": 5,
+        "points": 5,
+        "anchor": "相手の鍵を借りたい状況で必要な物を言い、なぜか聞かれたら用途に触れる。",
+        "instructions": "名詞と it の両方を含め、鍵とペン、必要と実際の使用を替える。 実際に応答を受けて条件を一つ変え、言い直しを求める。",
+        "rubric": "課題の情報2点、他動詞の名詞・代名詞目的語の正確さ2点、聞き取りやすさと応答1点。意味と条件を満たす別解を認める。"
+      }
+    ]
+  }
+}
