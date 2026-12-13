@@ -16,6 +16,7 @@ type Course = Pick<BuildSettings, "profile" | "edition"> & {
   outline: Outline;
   lessons: Lesson[];
   recaps: Spiral[];
+  readingLengths: Record<string, number>;
   plans: Plan[];
   finals: NonNullable<Catalog["finals"]>;
   mapped: NonNullable<Catalog["mapped"]>;
@@ -36,9 +37,17 @@ export function readCourse() {
   buildCourse = course;
   return course;
 }
-export function progressCatalog({ lessons, plans, outline, finals, mapped }: Course): Catalog {
+export function progressCatalog({
+  lessons,
+  plans,
+  outline,
+  finals,
+  mapped,
+  readingLengths,
+}: Course): Catalog {
   return {
     version: outline.version,
+    readingLengths,
     finals,
     mapped,
     levels: outline.levels.map((l) => ({

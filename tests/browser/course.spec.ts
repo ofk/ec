@@ -456,6 +456,7 @@ test("save and cancel an examiner sheet without awarding chapter or school credi
     writing: [4, 4, 4, 4, 4],
     speaking: [4, 4, 4, 4, 4],
   };
+  await page.fill("#reading-time", "45");
   await page.fill("#exam-sheet", JSON.stringify(result));
   await page.click("#check-sheet");
   await expect(page.locator("#sheet-score")).toContainText("80/100");
@@ -463,6 +464,7 @@ test("save and cancel an examiner sheet without awarding chapter or school credi
   await page.click("#save-sheet");
   await page.reload();
   await expect(page.locator("#result-L00")).toContainText("0/12章合格 · 段階試験合格");
+  await expect(page.locator("#result-L00")).toContainText("初見読解 45秒");
   await expect(page.locator("#school-result")).toContainText("未修了");
   await page.click("#export");
   expect(JSON.parse(await page.inputValue("#backup-text")).finals).toHaveLength(1);
@@ -507,4 +509,24 @@ test("a new insight remains locked via a direct link and opens only after chapte
   await page.reload();
   await expect(column.locator("summary")).toBeVisible();
   await expect(column.getByText("根拠と限界")).toBeHidden();
+});
+test("study minutes survive reload without chapter credit, duplicate records or implicit baselines", async ({
+  page,
+}) => {
+  await page.goto("/progress/");
+  await page.click("#study summary");
+  await page.fill("#study-minutes", "18");
+  await page.selectOption("#study-prior", "見覚えがある");
+  await page.click("#study-form button");
+  await expect(page.locator("#study-total")).toContainText("18分");
+  await page.fill("#study-minutes", "4");
+  await page.click("#study-form button");
+  await expect(page.locator("#study-notice")).toContainText("1件");
+  await page.reload();
+  await page.click("#study summary");
+  await expect(page.locator("#study-log")).toContainText("見覚えがある");
+  await expect(page.locator("#school-result")).toContainText("0/142");
+  page.once("dialog", (d) => d.accept());
+  await page.click("#study-log button");
+  await expect(page.locator("#study-total")).toHaveText("未記録");
 });

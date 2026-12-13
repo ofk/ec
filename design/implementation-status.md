@@ -1,5 +1,9 @@
 # 実装状態（2026-12-13）
 
+## 事前知識・時間・初見読解の任意記録（2026-12-13）
+
+前回 `1091d9c`。[ADR-0025](decisions/0025-observations.md) で章別・日別の学習分数、初日の自己評価、段階試験での初見読解秒と分速を追加。測らなかった値は未記録。再受験と初見を分離。v1の旧履歴を読み込み、取消可能。合否とコラムには影響しない。`mise run gate` 65件、`build:preview` と記録・取消のブラウザ検証2件に成功（`generated/observationGate.log` と `generated/observationE.log`）。実際の学習者のデータは未取得。
+
 ## 点検者向けのローカル出力（2026-12-13）
 
 前回 `26ee0d5`。[ADR-0024](decisions/0024-school-audit.md) に従い、学校版コンパイル時だけ `generated/audit-school/index.html` を生成する。教材別・音声別に絞り込み、試聴・所見・要修正を区別。個別記録をファイルで再開し、重複・旧指紋を拒否。学習者の履歴と正本の独立審査には取り込まない。`mise run gate` 63件成功（`generated/auditGate.log`）。学校全件でのブラウザ検証は復習の残りを収録後。人の実聴・査読件数は0。

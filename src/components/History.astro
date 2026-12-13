@@ -28,6 +28,13 @@
       <input id="exam-duration" type="number" min="1" max="1440" />
     </label>
     <label>
+      初見読解の秒数（任意）
+      <input id="reading-time" type="number" min="1" max="86400" />
+      <small>
+        初めて見る段階試験の本文を、設問を除いて一度読むのに要した時間です。再受験・既読・計測なしなら空欄にします。
+      </small>
+    </label>
+    <label>
       採点票のJSON
       <textarea id="exam-sheet" rows="6" spellcheck="false"></textarea>
     </label>
@@ -42,6 +49,35 @@
 </section>
 <h2>章の成績と定着</h2>
 <p id="retention-results"></p>
+<details class="panel" id="study">
+  <summary>学習時間と学習前の状態（任意）</summary>
+  <p>
+    教材の学習に使った時間を、同じ日・章はまとめて記入します。休憩・コラム・試験の時間を除きます。自己記録は採点に使いません。
+  </p>
+  <form id="study-form">
+    <label>
+      章<select id="study-unit"></select>
+    </label>
+    <label>
+      学習日
+      <input id="study-day" type="date" required />
+    </label>
+    <label>
+      学習時間（分）
+      <input id="study-minutes" type="number" min="1" max="1440" required />
+    </label>
+    <label>
+      学習前の状態（この章の初日だけ）
+      <select id="study-prior">
+        <option value="">記録しない</option>
+      </select>
+    </label>
+    <button>学習時間を保存</button>
+  </form>
+  <p id="study-notice" role="status"></p>
+  <p id="study-total"></p>
+  <div id="study-log"></div>
+</details>
 <div id="history"></div>
 <h2>外部試験の自己記録</h2>
 <ul id="external"></ul>

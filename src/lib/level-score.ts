@@ -1,7 +1,12 @@
 export const parts = ["reading", "listening", "writing", "speaking"] as const;
 export type ExamKey = { id: string; version: number; fingerprint: string };
 export type Sheet = ExamKey & Record<(typeof parts)[number], number[]>;
-export type Sitting = { day: string; minutes: number | null; sheet: Sheet };
+export type Sitting = {
+  day: string;
+  minutes: number | null;
+  readingSeconds?: number;
+  sheet: Sheet;
+};
 
 export function validSheet(value: unknown, keys: ExamKey[]): Sheet {
   if (

@@ -524,6 +524,9 @@ if (errors.length) {
     plans: used,
     lessons,
     recaps,
+    readingLengths: Object.fromEntries(
+      finals.map((f) => [f.id, f.reading.passage.trim().split(/\s+/u).length]),
+    ),
     sources: sources
       .filter(
         (s) =>

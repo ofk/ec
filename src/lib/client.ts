@@ -1,6 +1,8 @@
 import {
   addAttempt,
   addSitting,
+  checkStudy,
+  familiarity,
   sittingId,
   attainment,
   parseSitting,
@@ -218,7 +220,16 @@ function drawLevels() {
           (i ? "再受験 " + i : "初回") +
           "　" +
           gradeLabel(a) +
-          (a.minutes ? " · " + a.minutes + "分" : ""),
+          (a.minutes ? " · " + a.minutes + "分" : "") +
+          (a.wordsPerMinute !== null
+            ? " · 初見読解 " +
+              a.readingSeconds +
+              "秒、約" +
+              a.wordsPerMinute +
+              "語/分（読解 " +
+              a.parts[0].score +
+              "/25）"
+            : ""),
       );
       const cancel = add(p, "button", "記録を取り消す");
       cancel.onclick = () => {
@@ -246,6 +257,39 @@ function drawLevels() {
       find("exam-day").focus();
     };
   }
+  const log = find("study-log");
+  log.replaceChildren();
+  find("study-total").textContent = state.study.length
+    ? "記入分の合計 " +
+      state.study.reduce((n, s) => n + s.minutes, 0) +
+      "分 · " +
+      new Set(state.study.map((s) => s.unit)).size +
+      "章"
+    : "未記録";
+  for (const s of state.study.toSorted((a, b) => b.day.localeCompare(a.day))) {
+    const row = add(
+      log,
+      "p",
+      s.day +
+        "　" +
+        s.unit +
+        "　" +
+        s.minutes +
+        "分" +
+        (s.prior ? " · 学習前は「" + s.prior + "」" : ""),
+    );
+    add(row, "button", "取り消す").onclick = () => {
+      if (
+        confirm(s.day + " " + s.unit + " の学習時間を取り消しますか？") &&
+        write((d) => {
+          d.study = d.study.filter((x) => x.unit !== s.unit || x.day !== s.day);
+        })
+      ) {
+        find("study-notice").textContent = "記録を取り消しました。";
+        draw();
+      }
+    };
+  }
   const lines = [7, 30].map((days) => {
     const observations = catalog.rules
       .flatMap((r) => retention(state, r))
@@ -266,9 +310,43 @@ function drawLevels() {
   find("retention-results").textContent =
     "四技能の初回合格から計測し、各期間の最初の評価済み試験を集計します。" + lines.join("。");
 }
+if (find("study-form")) {
+  const form = find<HTMLFormElement>("study-form"),
+    unit = find<HTMLSelectElement>("study-unit"),
+    day = find<HTMLInputElement>("study-day"),
+    minutes = find<HTMLInputElement>("study-minutes"),
+    prior = find<HTMLSelectElement>("study-prior"),
+    notice = find("study-notice");
+  for (const r of catalog.rules) unit.add(new Option(r.unit + " " + (r.title ?? ""), r.unit));
+  for (const choice of familiarity) prior.add(new Option(choice, choice));
+  day.value = today();
+  day.max = today();
+  form.onsubmit = (ev) => {
+    ev.preventDefault();
+    const row = {
+      unit: unit.value,
+      day: day.value,
+      minutes: Number(minutes.value),
+      prior: prior.value || null,
+    };
+    try {
+      checkStudy([...state.study, row], catalog);
+    } catch (e) {
+      notice.textContent = e instanceof Error ? e.message : "日付・分数を確認してください。";
+      return;
+    }
+    if (write((d) => d.study.push(row))) {
+      minutes.value = "";
+      prior.value = "";
+      notice.textContent = row.unit + " の学習時間を保存しました。";
+      draw();
+    }
+  };
+}
 if (find("exam-sheet")) {
   const day = find<HTMLInputElement>("exam-day"),
     minutes = find<HTMLInputElement>("exam-duration"),
+    seconds = find<HTMLInputElement>("reading-time"),
     sheet = area("exam-sheet"),
     score = find("sheet-score"),
     save = find("save-sheet");
@@ -280,11 +358,12 @@ if (find("exam-sheet")) {
     score.textContent = "";
     save.hidden = true;
   }
-  for (const field of [day, minutes, sheet]) field.oninput = invalidate;
+  for (const field of [day, minutes, seconds, sheet]) field.oninput = invalidate;
   find("check-sheet").onclick = () => {
     invalidate();
     try {
-      const s = parseSitting(sheet.value, day.value, minutes.value, catalog);
+      const s = parseSitting(sheet.value, day.value, minutes.value, catalog, seconds.value);
+      addSitting({ ...state, finals: [...state.finals] }, s);
       score.textContent =
         s.sheet.id + "　" + s.day + "　" + gradeLabel(grade(s.sheet, catalog.finals ?? []));
       pending = s;
@@ -305,6 +384,7 @@ if (find("exam-sheet")) {
       invalidate();
       sheet.value = "";
       minutes.value = "";
+      seconds.value = "";
       draw();
       score.textContent = added
         ? "保存しました。" + s.sheet.id + "　" + gradeLabel(grade(s.sheet, catalog.finals ?? []))

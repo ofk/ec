@@ -17,6 +17,7 @@ export type Catalog = {
   version: string;
   rules: Rule[];
   finals?: ExamKey[];
+  readingLengths?: Record<string, number>;
   levels?: { id: string; exam: string; cefr: string; hints: string; goal: string }[];
   mapped?: { id: string; unit: string; objective: string }[];
 };
@@ -54,12 +55,15 @@ export type Attempt = Session & {
   method: "audio-ai" | "text-ai";
 };
 type Card = { id: string; day: string; due: string; step: number };
+export const familiarity = ["初めて学ぶ", "見覚えがある", "自力で使える"] as const;
+export type Study = { unit: string; day: string; minutes: number; prior: string | null };
 export type Progress = {
   schemaVersion: 1;
   curriculumVersion: string;
   scheduler: 1;
   attempts: Attempt[];
   finals: Sitting[];
+  study: Study[];
   skips: { unit: string; at: string }[];
   cards: Card[];
   visits: { unit: string; first: string; last: string; block: string; read: boolean }[];
@@ -72,6 +76,7 @@ export function empty(catalog: Catalog): Progress {
     scheduler: 1,
     attempts: [],
     finals: [],
+    study: [],
     skips: [],
     cards: [],
     visits: [],
@@ -202,11 +207,13 @@ export function restore(input: string, catalog: Catalog): Progress {
     Object.assign(obj, { skips: [] });
   if (obj && typeof obj === "object" && !Array.isArray(obj) && !Object.hasOwn(obj, "finals"))
     Object.assign(obj, { finals: [] });
+  if (obj && typeof obj === "object" && !Array.isArray(obj) && !Object.hasOwn(obj, "study"))
+    Object.assign(obj, { study: [] });
   shape(
     obj,
-    "schemaVersion curriculumVersion scheduler attempts visits cards external skips finals",
+    "schemaVersion curriculumVersion scheduler attempts visits cards external skips finals study",
   );
-  const { attempts, visits, cards, external, skips, finals, ...header } = obj;
+  const { attempts, visits, cards, external, skips, finals, study, ...header } = obj;
   same(header, { schemaVersion: 1, curriculumVersion: catalog.version, scheduler: 1 });
   check(
     Array.isArray(attempts) &&
@@ -220,11 +227,14 @@ export function restore(input: string, catalog: Catalog): Progress {
     check(!seen.has(id));
     seen.add(id);
   }
+  check(Array.isArray(study));
+  checkStudy(study, catalog);
   check(Array.isArray(finals));
   for (const record of finals) {
     const validated = checkSitting(record, catalog);
     unique(sittingId(validated));
   }
+  checkFirstReading(finals);
   for (const s of skips) {
     shape(s, "unit at");
     check(iso(s.at) && catalog.rules.some((r) => r.unit === s.unit));
@@ -326,19 +336,43 @@ export function retention(state: Progress, rule: Rule, now = Date.now()) {
   });
 }
 export function checkSitting(value: unknown, catalog: Catalog): Sitting {
-  shape(value, "day minutes sheet");
+  const timed =
+    value !== null && typeof value === "object" && Object.hasOwn(value, "readingSeconds");
+  shape(value, timed ? "day minutes sheet readingSeconds" : "day minutes sheet");
   const { day, minutes, sheet } = value;
   check(typeof day === "string" && isDay(day));
   check(
     minutes === null ||
       (typeof minutes === "number" && Number.isInteger(minutes) && minutes > 0 && minutes <= 1440),
   );
-  return { day, minutes, sheet: validSheet(sheet, catalog.finals ?? []) };
+  const result: Sitting = { day, minutes, sheet: validSheet(sheet, catalog.finals ?? []) };
+  if (timed) {
+    const seconds = value.readingSeconds;
+    check(
+      typeof seconds === "number" &&
+        Number.isInteger(seconds) &&
+        seconds > 0 &&
+        seconds <= 60 * (minutes ?? 1440),
+    );
+    result.readingSeconds = seconds;
+  }
+  return result;
 }
-export function parseSitting(input: string, day: string, minutes: string, catalog: Catalog) {
+export function parseSitting(
+  input: string,
+  day: string,
+  minutes: string,
+  catalog: Catalog,
+  seconds = "",
+) {
   if (day > localDay(new Date())) throw Error("受験日が未来です。");
   return checkSitting(
-    { day, minutes: minutes === "" ? null : Number(minutes), sheet: readJson(input, 4096) },
+    {
+      day,
+      minutes: minutes === "" ? null : Number(minutes),
+      sheet: readJson(input, 4096),
+      ...(seconds ? { readingSeconds: Number(seconds) } : {}),
+    },
     catalog,
   );
 }
@@ -347,6 +381,7 @@ export function sittingId(s: Sitting) {
 }
 export function addSitting(state: Progress, s: Sitting) {
   if (state.finals.some((other) => sittingId(other) === sittingId(s))) return false;
+  checkFirstReading([...state.finals, s]);
   state.finals.push(s);
   return true;
 }
@@ -357,7 +392,17 @@ export function attainment(state: Progress, catalog: Catalog, day = localDay(new
     const attempts = state.finals
       .filter((s) => s.day <= day && s.sheet.id === l.exam)
       .sort((a, b) => a.day.localeCompare(b.day))
-      .map((s) => ({ ...s, ...grade(s.sheet, catalog.finals ?? []) }));
+      .map((s, i) => {
+        const length = catalog.readingLengths?.[s.sheet.id];
+        return {
+          ...s,
+          ...grade(s.sheet, catalog.finals ?? []),
+          wordsPerMinute:
+            i === 0 && length && s.readingSeconds
+              ? Math.round((length * 60) / s.readingSeconds)
+              : null,
+        };
+      });
     const examPass = attempts.some((s) => s.pass);
     return { ...l, passed, attempts, examPass, complete: passed === 12 && examPass };
   });
@@ -384,4 +429,38 @@ export function attainment(state: Progress, catalog: Catalog, day = localDay(new
       levels.some((l) => l.id === id && l.complete),
     );
   return { levels, incomplete, baseline, done, covered: map.length - incomplete.length };
+}
+function checkFirstReading(sittings: Sitting[]) {
+  const seen = new Set<string>();
+  for (const s of sittings.toSorted((a, b) => a.day.localeCompare(b.day))) {
+    if (seen.has(s.sheet.id) && s.readingSeconds !== undefined)
+      throw Error("初見読解の秒数を記入できるのは初回の受験だけです。");
+    seen.add(s.sheet.id);
+  }
+}
+export function checkStudy(rows: Study[], catalog: Catalog) {
+  const seen = new Set<string>(),
+    days = new Map<string, number>(),
+    first = new Map<string, string>();
+  for (const row of rows) {
+    shape(row, "unit day minutes prior");
+    const { unit, day, minutes, prior } = row;
+    check(
+      catalog.rules.some((r) => r.unit === unit) &&
+        isDay(day) &&
+        Number.isInteger(minutes) &&
+        minutes > 0 &&
+        (prior === null || familiarity.some((v) => v === prior)),
+    );
+    const id = unit + "/" + day;
+    if (seen.has(id))
+      throw Error("同じ日・章は1件です。変更時は元の記録を取り消し、合計を記入してください。");
+    seen.add(id);
+    const total = (days.get(day) ?? 0) + minutes;
+    if (total > 1440) throw Error("1日の合計分数を確認してください。");
+    days.set(day, total);
+    if (!first.has(unit) || day < first.get(unit)!) first.set(unit, day);
+  }
+  if (rows.some((r) => r.prior !== null && first.get(r.unit) !== r.day))
+    throw Error("学習前の状態は各章の一番早い日だけに記入してください。");
 }

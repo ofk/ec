@@ -95,3 +95,38 @@ test("only level tests and actual required skill evidence can complete the schoo
   s.finals.pop();
   expect(attainment(s, catalog).done).toBe(false);
 });
+test("measured reading speed applies only to the first unseen paper and preserves accuracy", () => {
+  const c = { ...catalog, readingLengths: { "final-L00": 30 } };
+  const state = empty(c);
+  const s = parseSitting(JSON.stringify(complete(finals[0])), day, "12", c, "15");
+  addSitting(state, s);
+  expect(attainment(state, c).levels[0].attempts[0]).toMatchObject({
+    wordsPerMinute: 120,
+    parts: expect.arrayContaining([{ skill: "reading", score: 20 }]),
+  });
+  expect(() => addSitting(state, { ...s, day: "2026-02-01" })).toThrow();
+  expect(() => parseSitting(JSON.stringify(s.sheet), day, "2", c, "121")).toThrow();
+  expect(() =>
+    restore(JSON.stringify({ ...state, finals: [s, { ...s, day: "2026-02-01" }] }), c),
+  ).toThrow();
+  expect(restore(JSON.stringify(state), c)).toEqual(state);
+});
+test("optional dated learning time records are bounded, reversible and never confer credit", () => {
+  const s = empty(catalog);
+  const row = { unit: "L00-U01", day, minutes: 12, prior: "見覚えがある" };
+  s.study.push(row);
+  expect(restore(JSON.stringify(s), catalog)).toEqual(s);
+  expect(restore(JSON.stringify({ ...s, study: undefined }), catalog).study).toEqual([]);
+  expect(attainment(s, catalog).covered).toBe(0);
+  for (const extra of [
+    {},
+    { unit: "L00-U02", minutes: 1440 },
+    { day: "2026-02-02" },
+    { unit: "absent" },
+    { day: "2026-02-31", prior: null },
+  ]) {
+    expect(() =>
+      restore(JSON.stringify({ ...s, study: [row, { ...row, ...extra }] }), catalog),
+    ).toThrow();
+  }
+});
