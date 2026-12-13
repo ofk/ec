@@ -1,0 +1,1730 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U06",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucExpect",
+    "ucSteps",
+    "ucCause",
+    "ucContrast",
+    "ucMetamorphic",
+    "ngsl"
+  ],
+  "introduction": "資料を電子化する係です。画面の枚数が、用意した原稿の枚数と合いません。今の説明だけで交代した人が同じ結果を出せるか、いったん手順を書いてみましょう。予想と表示を取り違えた人は接続詞を、設定を落とした人は操作を表す動詞を先に拾い直します。",
+  "summary": "試した操作、予想、実際の結果の三つを相手に伝え、同じ条件でやり直してもらえそうですか。数値を落としたら聞き直し、原因を決めつけたら以前の失敗報告へ戻ります。最後は別の場面で、直した点を自分で確かめます。",
+  "words": [
+    {
+      "id": "L06-U06.focus.expect",
+      "lemma": "expect",
+      "pos": "動詞",
+      "forms": [
+        "expect",
+        "expects",
+        "expected",
+        "expecting"
+      ],
+      "ipa": "/ɪkˈspɛkt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U06-term-expect",
+        "rightsRef": "formant",
+        "sha256": "174edac7061786098fe6ad303967d3a7c945353d13856b0db49024cd6537e665",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "〜と予想する",
+      "register": "起こると見込むことを述べます。後に名詞を置いて結果を示したり、名詞と to で始まる動作を続けて、何がどうなると見込んだかを言ったりします。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 314。語義別の順位ではありません。",
+      "pattern": "I put six pages in the scanner. I expected the screen to show six, but it showed five.　原稿を六枚、読み取り機に入れました。画面には六と出ると思いましたが、五と出ました。",
+      "exampleRef": "L06-U06.worked"
+    },
+    {
+      "id": "L06-U06.scene.embarrass",
+      "lemma": "embarrass",
+      "pos": "動詞",
+      "forms": [
+        "embarrass",
+        "embarrassed",
+        "embarrassing"
+      ],
+      "ipa": "/ɪmˈbærəs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U06-term-embarrass",
+        "rightsRef": "formant",
+        "sha256": "f4c13010e30333694ae0ffe227a5b16fddc606fd43e2d1380b3e66c7b9330bd9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "恥ずかしい思いをさせる",
+      "register": "embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "selection": "NGSL 1.2 見出し順位 2464。語義別の順位ではありません。",
+      "pattern": "She embraced the change, although all the praise embarrassed her.　彼女は称賛の声に照れながらもその変化を受け入れました。",
+      "exampleRef": "L06-U06.usage.embarrass.example"
+    },
+    {
+      "id": "L06-U06.scene.embrace",
+      "lemma": "embrace",
+      "pos": "動詞",
+      "forms": [
+        "embrace",
+        "embraced"
+      ],
+      "ipa": "/ɪmˈbreɪs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U06-term-embrace",
+        "rightsRef": "formant",
+        "sha256": "24ee6782ceb3ffc36c609bd5f59c5c06122c749ef837c4751fc2c34a068aa7a8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "受け入れる",
+      "register": "embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "selection": "NGSL 1.2 見出し順位 2472。語義別の順位ではありません。",
+      "pattern": "She embraced the change, although all the praise embarrassed her.　彼女は称賛の声に照れながらもその変化を受け入れました。",
+      "exampleRef": "L06-U06.usage.embarrass.example"
+    },
+    {
+      "id": "L06-U06.scene.praise",
+      "lemma": "praise",
+      "pos": "名詞",
+      "forms": [
+        "praise"
+      ],
+      "ipa": "/preɪz/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U06-term-praise",
+        "rightsRef": "formant",
+        "sha256": "c795068fba0a94e64f98d38939eace754a46265efb52ddcd3b604dcc3af16b1d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "称賛",
+      "register": "embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "selection": "NGSL 1.2 見出し順位 2473。語義別の順位ではありません。",
+      "pattern": "She embraced the change, although all the praise embarrassed her.　彼女は称賛の声に照れながらもその変化を受け入れました。",
+      "exampleRef": "L06-U06.usage.embarrass.example"
+    },
+    {
+      "id": "L06-U06.scene.gallery",
+      "lemma": "gallery",
+      "pos": "名詞",
+      "forms": [
+        "gallery"
+      ],
+      "ipa": "/ˈɡæləri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U06-term-gallery",
+        "rightsRef": "formant",
+        "sha256": "a83d2e602a858362c64a18e9ffe398ebedad9327c9423921778ead8c245a4d41",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "美術展示室",
+      "register": "format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "selection": "NGSL 1.2 見出し順位 2465。語義別の順位ではありません。",
+      "pattern": "What format did the gallery choose for the literary discussion?　美術展示室は文学を論じる会にどんな形式を選びましたか。",
+      "exampleRef": "L06-U06.usage.gallery.example"
+    },
+    {
+      "id": "L06-U06.scene.format",
+      "lemma": "format",
+      "pos": "名詞",
+      "forms": [
+        "format"
+      ],
+      "ipa": "/ˈfɔrmæt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U06-term-format",
+        "rightsRef": "formant",
+        "sha256": "081fc7d6e849b154d3bd977b17a19134bd751083f8c81f9a60f6a3fb4388616c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "形式",
+      "register": "format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "selection": "NGSL 1.2 見出し順位 2469。語義別の順位ではありません。",
+      "pattern": "What format did the gallery choose for the literary discussion?　美術展示室は文学を論じる会にどんな形式を選びましたか。",
+      "exampleRef": "L06-U06.usage.gallery.example"
+    },
+    {
+      "id": "L06-U06.scene.literary",
+      "lemma": "literary",
+      "pos": "形容詞",
+      "forms": [
+        "literary"
+      ],
+      "ipa": "/ˈlɪtəˌrɛri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U06-term-literary",
+        "rightsRef": "formant",
+        "sha256": "6fbefd8ee1fb8a1f870e2d1f2ecc47f779ebb8f96a292a968758946b0ceb3285",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "文学の",
+      "register": "format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "selection": "NGSL 1.2 見出し順位 2470。語義別の順位ではありません。",
+      "pattern": "What format did the gallery choose for the literary discussion?　美術展示室は文学を論じる会にどんな形式を選びましたか。",
+      "exampleRef": "L06-U06.usage.gallery.example"
+    },
+    {
+      "id": "L06-U06.scene.genetic",
+      "lemma": "genetic",
+      "pos": "形容詞",
+      "forms": [
+        "genetic"
+      ],
+      "ipa": "/dʒəˈnɛtɪk/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U06-term-genetic",
+        "rightsRef": "formant",
+        "sha256": "0fa0de6a56f6e599266dd3c196c59b313723b1c98c52ae3a1dd304d16f315a39",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "遺伝に関する",
+      "register": "alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "selection": "NGSL 1.2 見出し順位 2466。語義別の順位ではありません。",
+      "pattern": "The article asks how far genetic differences govern aggressive behavior.　記事では遺伝的な差が攻撃的な行動をどの程度左右するかを問っています。",
+      "exampleRef": "L06-U06.usage.genetic.example"
+    },
+    {
+      "id": "L06-U06.scene.govern",
+      "lemma": "govern",
+      "pos": "動詞",
+      "forms": [
+        "govern"
+      ],
+      "ipa": "/ˈɡʌvɚn/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U06-term-govern",
+        "rightsRef": "formant",
+        "sha256": "248b7d2e0fb4543cdff11f9e6cb1b73196b1fe7472b6a6b799884e0949b4ee64",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "左右する",
+      "register": "alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "selection": "NGSL 1.2 見出し順位 2471。語義別の順位ではありません。",
+      "pattern": "The article asks how far genetic differences govern aggressive behavior.　記事では遺伝的な差が攻撃的な行動をどの程度左右するかを問っています。",
+      "exampleRef": "L06-U06.usage.genetic.example"
+    },
+    {
+      "id": "L06-U06.scene.aggressive",
+      "lemma": "aggressive",
+      "pos": "形容詞",
+      "forms": [
+        "aggressive"
+      ],
+      "ipa": "/əˈɡrɛsɪv/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U06-term-aggressive",
+        "rightsRef": "formant",
+        "sha256": "d48b58ffb881ee2ce2eba2076111b2d31e44241e18cf5e2fb4e525d9a2fc360f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "攻撃的な",
+      "register": "alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "selection": "NGSL 1.2 見出し順位 2467。語義別の順位ではありません。",
+      "pattern": "The article asks how far genetic differences govern aggressive behavior.　記事では遺伝的な差が攻撃的な行動をどの程度左右するかを問っています。",
+      "exampleRef": "L06-U06.usage.genetic.example"
+    },
+    {
+      "id": "L06-U06.scene.chest",
+      "lemma": "chest",
+      "pos": "名詞",
+      "forms": [
+        "chest"
+      ],
+      "ipa": "/tʃɛst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U06-term-chest",
+        "rightsRef": "formant",
+        "sha256": "38aee519bde21a82faaf43383371bae74df97ead329e6dd2701f5f1cb42995d5",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "胸",
+      "register": "has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "selection": "NGSL 1.2 見出し順位 2468。語義別の順位ではありません。",
+      "pattern": "Is the pump inside the robot's chest or behind it?　ポンプはロボットの胸の中ですか、それとも胸の後ろですか。",
+      "exampleRef": "L06-U06.usage.chest.example"
+    },
+    {
+      "id": "L06-U06.scene.pump",
+      "lemma": "pump",
+      "pos": "名詞",
+      "forms": [
+        "pump",
+        "pumps"
+      ],
+      "ipa": "/pʌmp/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U06-term-pump",
+        "rightsRef": "formant",
+        "sha256": "47616b1762a143eb564a5589efcbefc834cdf79d7fbb7f35b4a644c78fa8b89f",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ポンプ",
+      "register": "has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "selection": "NGSL 1.2 見出し順位 2475。語義別の順位ではありません。",
+      "pattern": "Is the pump inside the robot's chest or behind it?　ポンプはロボットの胸の中ですか、それとも胸の後ろですか。",
+      "exampleRef": "L06-U06.usage.chest.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U06.reproduce",
+      "form": "I expected ＋ 対象 ＋ to ＋ 動詞の原形, but ＋ 実際に起きたこと",
+      "meaning": "予想の中で動作をするのは expected の後ろの対象です。but からは別の節です。ここでは試して確かめたことを続け、予想を現実として報告しないようにします。",
+      "conditions": "同じ初期状態に戻す方法と、押す場所や回数を先に書きます。次に予想を一つ置き、実際に見た値を単位とともに示します。違いが出た回数は実行した回数と並べて記録します。",
+      "contrast": "I expected it to stop at five.（五で止まると予想しました）だけでは、止まったかは分かりません。It stopped at five.（五で止まりました）なら実際の動作を伝えます。何が五かは別に示す必要があります。",
+      "exampleRef": "L06-U06.worked"
+    },
+    {
+      "id": "L06-U06.usage.embarrass",
+      "lexicalRefs": [
+        "L06-U06.scene.embarrass",
+        "L06-U06.scene.embrace",
+        "L06-U06.scene.praise"
+      ],
+      "form": "Public praise embarrassed me at first, but I learned to embrace it.",
+      "meaning": "初めは人前で褒められるのが恥ずかしかったのですが、受け入れられるようになりました。",
+      "conditions": "embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "contrast": "She embraced the change, although all the praise embarrassed her.　彼女は称賛の声に照れながらもその変化を受け入れました。",
+      "exampleRef": "L06-U06.usage.embarrass.example"
+    },
+    {
+      "id": "L06-U06.usage.gallery",
+      "lexicalRefs": [
+        "L06-U06.scene.gallery",
+        "L06-U06.scene.format",
+        "L06-U06.scene.literary"
+      ],
+      "form": "The gallery changed the format of its literary events.",
+      "meaning": "その美術展示室では文学イベントの形式を変えました。",
+      "conditions": "format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "contrast": "What format did the gallery choose for the literary discussion?　美術展示室は文学を論じる会にどんな形式を選びましたか。",
+      "exampleRef": "L06-U06.usage.gallery.example"
+    },
+    {
+      "id": "L06-U06.usage.genetic",
+      "lexicalRefs": [
+        "L06-U06.scene.genetic",
+        "L06-U06.scene.govern",
+        "L06-U06.scene.aggressive"
+      ],
+      "form": "Do genetic factors alone govern aggressive behavior?",
+      "meaning": "攻撃的な行動を左右するのは遺伝的な要因だけでしょうか。",
+      "conditions": "alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "contrast": "The article asks how far genetic differences govern aggressive behavior.　記事では遺伝的な差が攻撃的な行動をどの程度左右するかを問っています。",
+      "exampleRef": "L06-U06.usage.genetic.example"
+    },
+    {
+      "id": "L06-U06.usage.chest",
+      "lexicalRefs": [
+        "L06-U06.scene.chest",
+        "L06-U06.scene.pump"
+      ],
+      "form": "The robot has a small pump in its chest.",
+      "meaning": "ロボットの胸には小さなポンプがあります。",
+      "conditions": "has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "contrast": "Is the pump inside the robot's chest or behind it?　ポンプはロボットの胸の中ですか、それとも胸の後ろですか。",
+      "exampleRef": "L06-U06.usage.chest.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U06.sound.contrastive",
+      "rule": "予想した数と表示された数が違ったら、両方の数を際立たせます。数が同じでも単位が違えば、seconds と minutes のように違う方を対にして読みます。",
+      "contrast": "強く聞こえた方だけを実測値にせず、expected 以下の範囲を押さえます。but の後から、どこで確認した値なのかを拾い、単位を付けて復唱します。",
+      "exampleRef": "L06-U06.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U06.worked",
+      "en": "I put six pages in the scanner. I expected the screen to show six, but it showed five.",
+      "ja": "原稿を六枚、読み取り機に入れました。画面には六と出ると思いましたが、五と出ました。",
+      "analysis": "最初の six は入力です。次の six と最後の five を対にします。the screen が to show の動作をするものです。原稿が実際に一枚抜けたかは表示だけでは分かりません。",
+      "audio": {
+        "id": "L06-U06-line-0",
+        "rightsRef": "formant",
+        "sha256": "09e0c20f67f9aadaccdaf12212e2bbc383de8e97b9fa9cb7b7d8d86e67e2e8fc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.reproduce"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "put",
+          "gloss": "入れた"
+        },
+        {
+          "surface": "six",
+          "gloss": "六、六枚の"
+        },
+        {
+          "surface": "pages",
+          "gloss": "ページ、原稿の枚数"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "scanner",
+          "gloss": "読み取り機"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "expected",
+          "senseRef": "L06-U06.focus.expect"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "screen",
+          "gloss": "画面"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、または〜へ"
+        },
+        {
+          "surface": "show",
+          "gloss": "表示する"
+        },
+        {
+          "surface": "six",
+          "gloss": "六、六枚の"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "showed",
+          "gloss": "表示した"
+        },
+        {
+          "surface": "five",
+          "gloss": "五"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.listening.1",
+      "en": "I expected the lift to stop on the fourth floor, but it stopped on the fifth.",
+      "ja": "エレベーターは四階に止まると思いましたが、五階に止まりました。",
+      "analysis": "fourth と fifth をどちらも聞き取り、but の後の階を結果として残します。",
+      "audio": {
+        "id": "L06-U06-line-1",
+        "rightsRef": "formant",
+        "sha256": "ea348ee2ba39c129b28bf322b77352058be78b51172dd2b766d38119ea4907d8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.reproduce"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "expected",
+          "gloss": "〜と予想する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "lift",
+          "gloss": "エレベーター"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、または〜へ"
+        },
+        {
+          "surface": "stop",
+          "gloss": "止まる"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の階に、作動状態に、または〜の画面上で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "fourth",
+          "gloss": "四番目の"
+        },
+        {
+          "surface": "floor",
+          "gloss": "階"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "止まった"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の階に、作動状態に、または〜の画面上で"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "fifth",
+          "gloss": "五番目の"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.listening.2",
+      "en": "I pressed Start once. I expected the bell to ring for three seconds, but it rang for three minutes.",
+      "ja": "開始を一度押しました。ベルは三秒間鳴ると思っていましたが、三分間鳴りました。",
+      "analysis": "二度出てくる three の後ろを比べ、長さの単位を復唱します。once は押した回数です。",
+      "audio": {
+        "id": "L06-U06-line-2",
+        "rightsRef": "formant",
+        "sha256": "67fdd03747ba4c316ecf7f48a9ac77ebcc2e944e2ea262ff21917f7347f71e0c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.reproduce"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "pressed",
+          "gloss": "押した"
+        },
+        {
+          "surface": "Start",
+          "gloss": "開始、始動"
+        },
+        {
+          "surface": "once",
+          "gloss": "一回"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "expected",
+          "gloss": "〜と予想する"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "bell",
+          "gloss": "ベル"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、または〜へ"
+        },
+        {
+          "surface": "ring",
+          "gloss": "鳴る"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "three",
+          "gloss": "三"
+        },
+        {
+          "surface": "seconds",
+          "gloss": "秒"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "rang",
+          "gloss": "鳴った"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜の間"
+        },
+        {
+          "surface": "three",
+          "gloss": "三"
+        },
+        {
+          "surface": "minutes",
+          "gloss": "分"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.listening.3",
+      "en": "I set the speed to low and turned the fan on. I expected a slow start, but it started at full speed. I tried twice more. It started slowly both times.",
+      "ja": "速さを低に設定して扇風機をつけました。ゆっくり回り出すと予想しましたが、最初から最高速で回りました。あと二回試すと、どちらもゆっくり回り出しました。",
+      "analysis": "slow と full の対比に注意します。twice more は最初の一回に加えた回数で、最後の both はその追加分です。",
+      "audio": {
+        "id": "L06-U06-line-3",
+        "rightsRef": "formant",
+        "sha256": "dcecfaf3b0621154a0b7e15417c910d6104e9fea823e1d5d86a9a587ae32dfc6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.reproduce"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "set",
+          "gloss": "設定した"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "speed",
+          "gloss": "速さ"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、または〜へ"
+        },
+        {
+          "surface": "low",
+          "gloss": "低い状態"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "turned",
+          "gloss": "on と組んで電源を入れた"
+        },
+        {
+          "surface": "the",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "fan",
+          "gloss": "扇風機"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の階に、作動状態に、または〜の画面上で"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "expected",
+          "gloss": "〜と予想する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "slow",
+          "gloss": "ゆっくりした"
+        },
+        {
+          "surface": "start",
+          "gloss": "開始、始動"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "started",
+          "gloss": "動き始めた"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "full",
+          "gloss": "最大の"
+        },
+        {
+          "surface": "speed",
+          "gloss": "速さ"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "tried",
+          "gloss": "試した"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二回"
+        },
+        {
+          "surface": "more",
+          "gloss": "さらに"
+        },
+        {
+          "surface": "It",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "started",
+          "gloss": "動き始めた"
+        },
+        {
+          "surface": "slowly",
+          "gloss": "ゆっくりと"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "times",
+          "gloss": "回"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.listening.4",
+      "en": "I opened a blank form and typed my name once. I expected to see it once, but it appeared twice. The same thing happened on a second blank form.",
+      "ja": "空の用紙を開き、自分の名前を一度入力しました。一度だけ表示されると思いましたが、二度出ました。二枚目の空の用紙でも同じことが起きました。",
+      "analysis": "名前が出た回数と用紙を替えた回数は別です。空の状態から一度だけ入力する所を再現します。",
+      "audio": {
+        "id": "L06-U06-line-4",
+        "rightsRef": "formant",
+        "sha256": "33e76a0c25e572d97b07e9f9db4adbcfef790954cc7874ffb74db8b09573d1fc",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.reproduce"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "opened",
+          "gloss": "開いた"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "blank",
+          "gloss": "空白の"
+        },
+        {
+          "surface": "form",
+          "gloss": "記入用紙"
+        },
+        {
+          "surface": "and",
+          "gloss": "そして"
+        },
+        {
+          "surface": "typed",
+          "gloss": "入力した"
+        },
+        {
+          "surface": "my",
+          "gloss": "私の"
+        },
+        {
+          "surface": "name",
+          "gloss": "名前"
+        },
+        {
+          "surface": "once",
+          "gloss": "一回"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "expected",
+          "gloss": "〜と予想する"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜すること、または〜へ"
+        },
+        {
+          "surface": "see",
+          "gloss": "目にする"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "once",
+          "gloss": "一回"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは、それを"
+        },
+        {
+          "surface": "appeared",
+          "gloss": "現れた"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二回"
+        },
+        {
+          "surface": "The",
+          "gloss": "話題の"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "thing",
+          "gloss": "こと"
+        },
+        {
+          "surface": "happened",
+          "gloss": "起きた"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜の階に、作動状態に、または〜の画面上で"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "second",
+          "gloss": "二枚目の"
+        },
+        {
+          "surface": "blank",
+          "gloss": "空白の"
+        },
+        {
+          "surface": "form",
+          "gloss": "記入用紙"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.usage.embarrass.example",
+      "en": "Public praise embarrassed me at first, but I learned to embrace it.",
+      "ja": "初めは人前で褒められるのが恥ずかしかったのですが、受け入れられるようになりました。",
+      "analysis": "embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "audio": {
+        "id": "L06-U06-line-5",
+        "rightsRef": "formant",
+        "sha256": "8707f988f12aad7736ef0ffdce67ac1d189de21d4d5c9b5660920602acc74498",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.usage.embarrass"
+      ],
+      "tokens": [
+        {
+          "surface": "Public",
+          "gloss": "人前での"
+        },
+        {
+          "surface": "praise",
+          "senseRef": "L06-U06.scene.praise"
+        },
+        {
+          "surface": "embarrassed",
+          "senseRef": "L06-U06.scene.embarrass"
+        },
+        {
+          "surface": "me",
+          "gloss": "私。ここでは本人を指す。"
+        },
+        {
+          "surface": "at",
+          "gloss": "first と合わせて初めは"
+        },
+        {
+          "surface": "first",
+          "gloss": "at first で初めは"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "learned",
+          "gloss": "できるようになった"
+        },
+        {
+          "surface": "to",
+          "gloss": "動詞の原形を導く"
+        },
+        {
+          "surface": "embrace",
+          "senseRef": "L06-U06.scene.embrace"
+        },
+        {
+          "surface": "it",
+          "gloss": "人前での称賛"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.usage.gallery.example",
+      "en": "The gallery changed the format of its literary events.",
+      "ja": "その美術展示室では文学イベントの形式を変えました。",
+      "analysis": "format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "audio": {
+        "id": "L06-U06-line-6",
+        "rightsRef": "formant",
+        "sha256": "d17f95bd09c9cf8070774e53785b637e12fecf1828ef23dbcf4762137d048f11",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.usage.gallery"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "gallery",
+          "senseRef": "L06-U06.scene.gallery"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変更した"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "format",
+          "senseRef": "L06-U06.scene.format"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "its",
+          "gloss": "その展示室の"
+        },
+        {
+          "surface": "literary",
+          "senseRef": "L06-U06.scene.literary"
+        },
+        {
+          "surface": "events",
+          "gloss": "催し"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.usage.genetic.example",
+      "en": "Do genetic factors alone govern aggressive behavior?",
+      "ja": "攻撃的な行動を左右するのは遺伝的な要因だけでしょうか。",
+      "analysis": "alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "audio": {
+        "id": "L06-U06-line-7",
+        "rightsRef": "formant",
+        "sha256": "6561273e9b47d04a358b41470e17bba04c865d7f0a9157b0bdeade20d85a0bba",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.usage.genetic"
+      ],
+      "tokens": [
+        {
+          "surface": "Do",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "genetic",
+          "senseRef": "L06-U06.scene.genetic"
+        },
+        {
+          "surface": "factors",
+          "gloss": "要因"
+        },
+        {
+          "surface": "alone",
+          "gloss": "〜だけ"
+        },
+        {
+          "surface": "govern",
+          "senseRef": "L06-U06.scene.govern"
+        },
+        {
+          "surface": "aggressive",
+          "senseRef": "L06-U06.scene.aggressive"
+        },
+        {
+          "surface": "behavior",
+          "gloss": "行動"
+        }
+      ]
+    },
+    {
+      "id": "L06-U06.usage.chest.example",
+      "en": "The robot has a small pump in its chest.",
+      "ja": "ロボットの胸には小さなポンプがあります。",
+      "analysis": "has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "audio": {
+        "id": "L06-U06-line-8",
+        "rightsRef": "formant",
+        "sha256": "7dba55b1463b21c1651cd2b5bd12d4aaebfaa1b2adadc644dc74d3509cefa19c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U06.usage.chest"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "robot",
+          "gloss": "ロボット"
+        },
+        {
+          "surface": "has",
+          "gloss": "備えている"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さい"
+        },
+        {
+          "surface": "pump",
+          "senseRef": "L06-U06.scene.pump"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中に。"
+        },
+        {
+          "surface": "its",
+          "gloss": "そのロボットの"
+        },
+        {
+          "surface": "chest",
+          "senseRef": "L06-U06.scene.chest"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U06-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "I expected a blue light. A red light came on. 装置で実際に確かめた色と、それを示す動詞は何ですか。",
+      "answer": "赤で、came on が実際に点灯したことを示します。",
+      "reason": "青は予想の中です。二文目の動詞では明かりの変化が述べられています。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「Issue・再現手順・依頼」の手掛かりを探します。",
+      "answer": "I expected ＋ 対象 ＋ to ＋ 動詞の原形, but ＋ 実際に起きたこと",
+      "reason": "起こると見込むことを述べます。後に名詞を置いて結果を示したり、名詞と to で始まる動作を続けて、何がどうなると見込んだかを言ったりします。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading",
+        "L06-U06-goal-listening",
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.scene.embarrass",
+        "L06-U06.scene.embrace",
+        "L06-U06.scene.praise",
+        "L06-U06.scene.gallery",
+        "L06-U06.scene.format",
+        "L06-U06.scene.literary",
+        "L06-U06.scene.genetic",
+        "L06-U06.scene.govern",
+        "L06-U06.scene.aggressive",
+        "L06-U06.scene.chest",
+        "L06-U06.scene.pump",
+        "L06-U06.reproduce",
+        "L06-U06.usage.embarrass",
+        "L06-U06.usage.gallery",
+        "L06-U06.usage.genetic",
+        "L06-U06.usage.chest",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。原稿を六枚、読み取り機に入れました。画面には六と出ると思いましたが、五と出ました。",
+      "answer": "I put six pages in the scanner. I expected the screen to show six, but it showed five.",
+      "reason": "最初の six は入力です。次の six と最後の five を対にします。the screen が to show の動作をするものです。原稿が実際に一枚抜けたかは表示だけでは分かりません。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading",
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06-completion",
+      "stage": "completion",
+      "prompt": "「画面が変わると思いました」。I expected the screen ___ change. に to と for のどちらを入れますか。",
+      "answer": "to",
+      "reason": "変わる物を先に言い、予想した動作を to と動詞の原形で示します。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading",
+        "L06-U06-goal-writing"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "予想と結果を順に英語で復唱して、実際に止まった階を答えてください。",
+      "answer": "I expected the lift to stop on the fourth floor, but it stopped on the fifth. 五階です。",
+      "reason": "fourth と fifth をどちらも聞き取り、but の後の階を結果として残します。　音声を確認　I expected the lift to stop on the fourth floor, but it stopped on the fifth.　エレベーターは四階に止まると思いましたが、五階に止まりました。",
+      "objectiveRefs": [
+        "L06-U06-goal-listening",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ],
+      "sentenceRef": "L06-U06.listening.1"
+    },
+    {
+      "id": "L06-U06.usage.embarrass.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。初めは人前で褒められるのが恥ずかしかったのですが、受け入れられるようになりました。",
+      "answer": "Public praise embarrassed me at first, but I learned to embrace it.",
+      "reason": "embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.embarrass",
+        "L06-U06.scene.embarrass",
+        "L06-U06.scene.embrace",
+        "L06-U06.scene.praise"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.gallery.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その美術展示室では文学イベントの形式を変えました。",
+      "answer": "The gallery changed the format of its literary events.",
+      "reason": "format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.gallery",
+        "L06-U06.scene.gallery",
+        "L06-U06.scene.format",
+        "L06-U06.scene.literary"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.genetic.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。攻撃的な行動を左右するのは遺伝的な要因だけでしょうか。",
+      "answer": "Do genetic factors alone govern aggressive behavior?",
+      "reason": "alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.genetic",
+        "L06-U06.scene.genetic",
+        "L06-U06.scene.govern",
+        "L06-U06.scene.aggressive"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.chest.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ロボットの胸には小さなポンプがあります。",
+      "answer": "The robot has a small pump in its chest.",
+      "reason": "has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.chest",
+        "L06-U06.scene.chest",
+        "L06-U06.scene.pump"
+      ]
+    },
+    {
+      "id": "L06-U06-processing",
+      "stage": "processing",
+      "prompt": "I started with an empty folder. I chose three photos and pressed Copy once. I expected three files, but there were six. I tried again without removing the six files. The number rose to twelve. A friend said the second test proved the problem always happened. I made another empty folder, followed the same steps and found only three files in it. 初めの試行と同じ開始条件を満たすのはどれですか。その二回を使って、友人の結論をどう修正しますか。",
+      "answer": "最後の試行も空の保存場所からです。空の状態から始めた二回のうち、六個になったのは一回だけで、必ず起きるとは言えません。",
+      "reason": "途中の試行には前回の六個が残っています。毎回三枚を選んでも、開始時の状態をそろえないと同じ記録としては比較できません。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06-audio-task-1",
+      "stage": "listening",
+      "prompt": "ボタンを何回押しましたか。予想と結果で同じ数が出る箇所を単位付きで答えてください。",
+      "answer": "一回押しました。予想は三秒、実際は三分です。",
+      "reason": "二度出てくる three の後ろを比べ、長さの単位を復唱します。once は押した回数です。　音声を確認　I pressed Start once. I expected the bell to ring for three seconds, but it rang for three minutes.　開始を一度押しました。ベルは三秒間鳴ると思っていましたが、三分間鳴りました。",
+      "objectiveRefs": [
+        "L06-U06-goal-listening"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ],
+      "sentenceRef": "L06-U06.listening.2"
+    },
+    {
+      "id": "L06-U06-writing",
+      "stage": "writing",
+      "prompt": "音量をゼロにして上げるボタンを一回押します。一段上がると期待したのに三段上がりました。初めにゼロへ戻す方法で二回試し、二回とも同じでした。同僚が再現できるよう英語で書いてください。",
+      "answer": "Set the volume to zero and press the up button once. I expected it to go up one step, but it went up three. I tried twice, starting from zero each time, and got the same result.",
+      "reason": "二回続けて押す試し方と区別するため、各回で戻す値を添えます。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce"
+      ]
+    },
+    {
+      "id": "L06-U06-speaking",
+      "stage": "speaking",
+      "prompt": "地図を一段拡大すれば道の名前が読めると思っていましたが、逆に消えました。予想と実際を英語で伝えてください。「町の名前も消えましたか」と聞かれたら、まだ未確認と答えます。",
+      "answer": "I zoomed in one level on the map. I expected to see the street names more clearly, but they disappeared. I haven't checked the town names yet.",
+      "reason": "clearly と disappeared で、読みやすくなるという予想と見えなくなったという観測を対比します。",
+      "objectiveRefs": [
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。原稿を六枚、読み取り機に入れました。画面には六と出ると思いましたが、五と出ました。",
+      "answer": "I put six pages in the scanner. I expected the screen to show six, but it showed five.",
+      "reason": "予想した数と表示された数が違ったら、両方の数を際立たせます。数が同じでも単位が違えば、seconds と minutes のように違う方を対にして読みます。",
+      "objectiveRefs": [
+        "L06-U06-goal-listening",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ],
+      "sentenceRef": "L06-U06.worked"
+    },
+    {
+      "id": "L06-U06-audio-task-2",
+      "stage": "revisit",
+      "prompt": "設定と、全部で何回のうち何回だけ予想と違ったかを伝えてください。",
+      "answer": "設定は低です。最初の一回だけ違い、全体では三回中一回でした。",
+      "reason": "slow と full の対比に注意します。twice more は最初の一回に加えた回数で、最後の both はその追加分です。　音声を確認　I set the speed to low and turned the fan on. I expected a slow start, but it started at full speed. I tried twice more. It started slowly both times.　速さを低に設定して扇風機をつけました。ゆっくり回り出すと予想しましたが、最初から最高速で回りました。あと二回試すと、どちらもゆっくり回り出しました。",
+      "objectiveRefs": [
+        "L06-U06-goal-listening",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ],
+      "sentenceRef": "L06-U06.listening.3"
+    },
+    {
+      "id": "L06-U06.usage.embarrass.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼女は称賛の声に照れながらもその変化を受け入れました。",
+      "answer": "She embraced the change, although all the praise embarrassed her.",
+      "reason": "最初の用例と比べましょう。Public praise embarrassed me at first, but I learned to embrace it.　embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing"
+      ],
+      "targets": [
+        "L06-U06.usage.embarrass",
+        "L06-U06.scene.embarrass",
+        "L06-U06.scene.embrace",
+        "L06-U06.scene.praise"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.gallery.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。美術展示室は文学を論じる会にどんな形式を選びましたか。",
+      "answer": "What format did the gallery choose for the literary discussion?",
+      "reason": "最初の用例と比べましょう。The gallery changed the format of its literary events.　format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing"
+      ],
+      "targets": [
+        "L06-U06.usage.gallery",
+        "L06-U06.scene.gallery",
+        "L06-U06.scene.format",
+        "L06-U06.scene.literary"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.genetic.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。記事では遺伝的な差が攻撃的な行動をどの程度左右するかを問っています。",
+      "answer": "The article asks how far genetic differences govern aggressive behavior.",
+      "reason": "最初の用例と比べましょう。Do genetic factors alone govern aggressive behavior?　alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing"
+      ],
+      "targets": [
+        "L06-U06.usage.genetic",
+        "L06-U06.scene.genetic",
+        "L06-U06.scene.govern",
+        "L06-U06.scene.aggressive"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.chest.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。ポンプはロボットの胸の中ですか、それとも胸の後ろですか。",
+      "answer": "Is the pump inside the robot's chest or behind it?",
+      "reason": "最初の用例と比べましょう。The robot has a small pump in its chest.　has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "objectiveRefs": [
+        "L06-U06-goal-writing"
+      ],
+      "targets": [
+        "L06-U06.usage.chest",
+        "L06-U06.scene.chest",
+        "L06-U06.scene.pump"
+      ]
+    },
+    {
+      "id": "L06-U06-audio-task-3",
+      "stage": "transfer",
+      "prompt": "別の人が試すための英語の手順を書き、何回分の結果か、予想とのずれを含めて口頭で引き継ぎます。",
+      "answer": "Open a blank form and type your name once. I expected to see my name once, but it appeared twice on each of two forms.",
+      "reason": "名前が出た回数と用紙を替えた回数は別です。空の状態から一度だけ入力する所を再現します。　音声を確認　I opened a blank form and typed my name once. I expected to see it once, but it appeared twice. The same thing happened on a second blank form.　空の用紙を開き、自分の名前を一度入力しました。一度だけ表示されると思いましたが、二度出ました。二枚目の空の用紙でも同じことが起きました。",
+      "objectiveRefs": [
+        "L06-U06-goal-listening",
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ],
+      "sentenceRef": "L06-U06.listening.4"
+    },
+    {
+      "id": "L06-U06-transfer",
+      "stage": "transfer",
+      "prompt": "作業の引き継ぎです。Open an empty list. Add the same song twice. The guide says each song can appear only once. I saw two copies. On my next try I used a different song and started with the old list. The second song appeared only once. 他の人が最初の結果を追試するための手順を英語で書き、予想と観測を伝え、次の試行で直ったと判断できるかを口頭で答えます。",
+      "answer": "Start with an empty list. Add the first song twice. I expected it to appear once, but it appeared twice. I can't tell if the problem is fixed. The next test used a different song and a list that wasn't empty. Please try the first test again.",
+      "reason": "曲名も開始時の状態も替わっています。元の曲が最初の手順でどうなるかを確かめるまでは、問題が直ったとは言えません。",
+      "objectiveRefs": [
+        "L06-U06-goal-reading",
+        "L06-U06-goal-writing",
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.focus.expect",
+        "L06-U06.reproduce",
+        "L06-U06.sound.contrastive"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.embarrass.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。誰にも恥ずかしい思いをさせずに褒め合う文化を受け入れるにはどうしますか。",
+      "answer": "How can we embrace a culture of praise without embarrassing anyone?",
+      "reason": "最初の用例と比べましょう。Public praise embarrassed me at first, but I learned to embrace it.　embarrass の目的語が恥ずかしさを感じる人です。embrace の対象が考え方や状況なら、腕で抱き締める意味から離れて受け入れる意味になります。",
+      "objectiveRefs": [
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.embarrass",
+        "L06-U06.scene.embarrass",
+        "L06-U06.scene.embrace",
+        "L06-U06.scene.praise"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.gallery.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。美術展示室で開く文学の夕べに向く形式を提案してください。",
+      "answer": "Suggest a format for a literary evening at the gallery.",
+      "reason": "最初の用例と比べましょう。The gallery changed the format of its literary events.　format はここではイベントの進め方です。ファイルの保存形式を指す場合と区別しましょう。its は gallery を受けています。",
+      "objectiveRefs": [
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.gallery",
+        "L06-U06.scene.gallery",
+        "L06-U06.scene.format",
+        "L06-U06.scene.literary"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.genetic.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。話者はあらゆる攻撃的行動が遺伝的な要因で決まると主張していますか。",
+      "answer": "Does the speaker claim that genetic factors govern all aggressive behavior?",
+      "reason": "最初の用例と比べましょう。Do genetic factors alone govern aggressive behavior?　alone の位置が質問の範囲を決めます。ここで問われているのは遺伝以外の要因の関与で、質問自体はどの要因の効果も実証しません。",
+      "objectiveRefs": [
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.genetic",
+        "L06-U06.scene.genetic",
+        "L06-U06.scene.govern",
+        "L06-U06.scene.aggressive"
+      ]
+    },
+    {
+      "id": "L06-U06.usage.chest.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。ロボットの胸を描いたこの図でポンプの位置に印を付けてください。",
+      "answer": "Mark the position of the pump on this drawing of the robot's chest.",
+      "reason": "最初の用例と比べましょう。The robot has a small pump in its chest.　has a small pump の pump は名詞です。in its chest の its はロボットを指し、部品がどこにあるかを示しています。",
+      "objectiveRefs": [
+        "L06-U06-goal-speaking"
+      ],
+      "targets": [
+        "L06-U06.usage.chest",
+        "L06-U06.scene.chest",
+        "L06-U06.scene.pump"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U06.column.1",
+      "title": "予想した相手を責めているのか",
+      "category": "語彙意味論と対人関係",
+      "depth": "phenomenon",
+      "summaryQuestion": "I expected you to call. だけを伝言に残すと、なぜ相手には非難のようにも聞こえるか。",
+      "requiredUnitRefs": [
+        "L06-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U06-goal-reading",
+        "L06-U06-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "I expected you to call. だけを伝言に残すと、なぜ相手には非難のようにも聞こえるか。",
+          "answerRefs": [
+            "L06-U06.column.1.p2",
+            "L06-U06.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U06.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U06.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U06.column.1.p1",
+          "type": "connection",
+          "body": "本編では機械の表示がどうなると見込んでいたかを伝えました。機械を相手にしている間は、予想が外れたと言えばそれで済みそうです。ところが友人に I expected you to call.（君が電話してくると思っていたよ）と伝言を残したら、「約束した覚えはないよ」と返信がありました。こちらが頼んだわけでもないのに、何を打ち消そうとしているのでしょう。"
+        },
+        {
+          "id": "L06-U06.column.1.p2",
+          "type": "mechanism",
+          "body": "一週間の連絡記録を見ます。友人は七日続けて八時に電話してくれました。今日も八時に電話があるだろうと考えたのなら、予想の出所は繰り返しです。今度は一度も電話してこなかった人が、今日に限って連絡係を引き受けたとします。この相手にも同じ文を言えます。今度は連絡するのが相手の役目で、こちらはそれを求めてよいという読みがしやすくなります。"
+        },
+        {
+          "id": "L06-U06.column.1.p3",
+          "type": "evidence",
+          "body": "コリンズの学習英英辞典は、起きると信じていることを述べる用法と、してもらうのが当然だと考えていることを述べる用法とを分けています。どちらの用法にも、expect と動作の間にその動作をする人や物を置く形が見られます。そこで二つの読みを意図的に引き離すため、普段から電話を忘れる人が、今回も連絡係に選ばれた場合を考えます。電話は来そうにないと予想しながら、その人には連絡してほしいと思うことができます。"
+        },
+        {
+          "id": "L06-U06.column.1.p4",
+          "type": "alternative",
+          "body": "もし過去形 expected に非難の意味が入っているなら、I expected you to call, and you did.（君が電話をくれると思っていたら、その通りだった）と続けると、電話がなかったことを責めながら電話を認める矛盾が起きるはずです。この続きでは、知らせをもらった喜びさえ伝えられます。返事がなかった直後に一文だけを残したという状況も、非難を感じさせる手掛かりになりそうです。"
+        },
+        {
+          "id": "L06-U06.column.1.p5",
+          "type": "limitations",
+          "body": "いちばん初めの返信は、友人が自分の義務だとは認めていないという説明に合います。それでも、送り手が本当に怒っていたかは決まりません。電話を見込んだ理由が七日間の習慣なら、You've called every day this week.（今週は毎日電話してくれたよね）と根拠を添えれば、予想の出所を共有できます。声の調子や関係の近さによる受け取り方の違いは、この作例では測っていません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U06.column.1.c1",
+          "statement": "出来事の予想と、当然行うべきことを人に期待する意味があり、いずれにも目的語と不定詞を取る形がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "ucExpect",
+              "locator": "Collins COBUILD の expect、動詞1と3の定義と目的語に続く不定詞の例",
+              "relation": "習慣と担当を別々に変え、起こりそうかどうかと義務の有無が分かれる状況を作った。"
+            }
+          ],
+          "limitations": "特定の発言の非難の強さや、相手が約束した事実を辞書の記載だけで決められない。",
+          "blockRef": "L06-U06.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucExpect"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U06.column.2",
+      "title": "正しい合計を知らずに、誤りを見つけられるか",
+      "category": "ソフトウェアの検査",
+      "depth": "phenomenon",
+      "summaryQuestion": "I expected の後に具体的な答えを置けないとき、二つの結果の間にどんな予想を置けるか。",
+      "requiredUnitRefs": [
+        "L06-U06"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U06-goal-reading",
+        "L06-U06-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "I expected の後に具体的な答えを置けないとき、二つの結果の間にどんな予想を置けるか。",
+          "answerRefs": [
+            "L06-U06.column.2.p2",
+            "L06-U06.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U06.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U06.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U06.column.2.p1",
+          "type": "connection",
+          "body": "町の古本市で、一冊の値段を一行ずつ入れると合計が出る計算表を使っています。百冊の値段を入力しました。暗算で正しい答えを出すのは大変です。それでも、手元には同じ百冊の値段を逆の順に並べた表もあります。二つの表で合計を出せば、どんな英文で予想を伝えられるでしょう。ここでは値段はすべて一円単位で、割引も追加の料金もないとします。"
+        },
+        {
+          "id": "L06-U06.column.2.p2",
+          "type": "mechanism",
+          "body": "I expected both totals to be the same.（両方の合計は一致すると思いました）なら、正しい金額を言わずに予想を書けます。価格の合計は足す順番を替えても変わりません。仮に一方が一万五千円、もう一方が一万六千円なら、同じ値段を一度ずつ正しく足したという説明は成り立ちません。両方間違っていることもあり、どちらの表を信用してよいかまでは分かりません。"
+        },
+        {
+          "id": "L06-U06.column.2.p3",
+          "type": "evidence",
+          "body": "リンらは科学計算を扱う論文の導入で、入力を一つずつ見て正しい答えが決めにくいとき、関係する複数の入力に対して結果の間に成り立つはずの関係を用いる検査を説明しています。これをメタモルフィックテストといいます。論文には三角関数を用いた例があり、ここでは古本の順を逆にする場合に置き換えました。著者らの提案する探索的な方法に踏み込まず、検査前に予想を決めておく場合だけを考えています。"
+        },
+        {
+          "id": "L06-U06.column.2.p4",
+          "type": "alternative",
+          "body": "ところが、全く同じ合計が出ても安心はできません。仮に計算表が、どんな値を入れても一万円とだけ表示するとします。逆順の検査には通ります。この説明を試すには、今度は一冊だけ百円上げて、残りの九十九冊を変えずに再計算します。正しい計算なら合計も百円増えるはずです。一万円で固定の表では増えません。それでも、いつも正しい額に十円足す表なら、順序を逆にする検査にも、百円増やす検査にも通ります。"
+        },
+        {
+          "id": "L06-U06.column.2.p5",
+          "type": "limitations",
+          "body": "予想を二つの出力の関係で書けば、正しい合計を前もって知らずに矛盾を示せる場合があります。ただし、検査に使った条件も報告に残します。入力した順に最初の数冊だけを特別価格にするような別の計算では、そもそも入力順が価格に影響するかもしれません。入力の作り方と計算の決まりを確認し、関係が崩れたという観測と、不具合の箇所についての推測を区別しましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U06.column.2.c1",
+          "statement": "単独の正しい出力が入手しにくいとき、関連する入力の組に対して期待した出力間の関係を検査する方法がある。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "ucMetamorphic",
+              "locator": "Exploratory Metamorphic Testing for Scientific Software の Abstract と図1の前後にある従来手法の説明",
+              "relation": "足す順と一冊の価格を変え、単独の正答を知らなくても検出できる矛盾と見逃す誤りの両方を示した。"
+            }
+          ],
+          "limitations": "金額の例は教材が独自に置いた条件のもとでの推論で、論文の科学計算の結果や探索的手法の効果を示すものではない。",
+          "blockRef": "L06-U06.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucMetamorphic"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

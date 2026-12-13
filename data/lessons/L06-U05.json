@@ -1,0 +1,1646 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U05",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bPoint",
+    "bCohesion",
+    "bPragmatics",
+    "bRetrieval",
+    "ngsl"
+  ],
+  "introduction": "二つの部署から、同じ計画について短い連絡が届きました。片方には「その点に賛成です」とだけ書いてあります。何への賛成かを特定してから、まだ話し合っていないことを一つ挙げてください。指すものが曖昧なら前の段落を読み直し、話題の境目を逃したら次の話の出だしに戻ります。",
+  "summary": "一つの名詞で受けたのは人や物でしたか、前の人の意見全体でしたか。その名詞の位置に元の説明を戻して確認します。明日は別の短い報告を聞き、少し間があった所と話題が変わった所を別々に記録し、どこで聞き直す必要があったか比べましょう。",
+  "words": [
+    {
+      "id": "L06-U05.focus.point",
+      "lemma": "point",
+      "pos": "名詞",
+      "forms": [
+        "point",
+        "points"
+      ],
+      "ipa": "/pɔɪnt/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U05-term-point",
+        "rightsRef": "formant",
+        "sha256": "782b231be9a22ef2579dfe21c70c89fcdec2d189be1f33163244b07ac33b8142",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "論点、話の中の指摘",
+      "register": "会議や報告で、話し合う内容を指す数えられる名詞です。your point about ... なら、相手が何について述べたかを添えられます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 131。語義別の順位ではありません。",
+      "pattern": "Lee says the desks are too low. I agree with this point. As for the chairs, we are still testing them.　リーは机が低すぎると言います。その指摘に賛成です。椅子については、まだ試しているところです。",
+      "exampleRef": "L06-U05.worked"
+    },
+    {
+      "id": "L06-U05.scene.province",
+      "lemma": "province",
+      "pos": "名詞",
+      "forms": [
+        "province"
+      ],
+      "ipa": "/ˈprɑvəns/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U05-term-province",
+        "rightsRef": "formant",
+        "sha256": "e9f4db9c175d40d903d33805fb21cadcf481f55966d1fdd1e614245d3f345f81",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "州",
+      "register": "小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "selection": "NGSL 1.2 見出し順位 2452。語義別の順位ではありません。",
+      "pattern": "Did the announcement say where in the province the march would end?　発表では州内のどこで行進が終わると言っていましたか。",
+      "exampleRef": "L06-U05.usage.province.example"
+    },
+    {
+      "id": "L06-U05.scene.march",
+      "lemma": "march",
+      "pos": "名詞",
+      "forms": [
+        "march"
+      ],
+      "ipa": "/mɑrtʃ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U05-term-march",
+        "rightsRef": "formant",
+        "sha256": "d7a2a55816a4285ad7e5867838f1e19bbd139315ccb4953d883be6a87185a3e4",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "行進",
+      "register": "小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "selection": "NGSL 1.2 見出し順位 2453。語義別の順位ではありません。",
+      "pattern": "Did the announcement say where in the province the march would end?　発表では州内のどこで行進が終わると言っていましたか。",
+      "exampleRef": "L06-U05.usage.province.example"
+    },
+    {
+      "id": "L06-U05.scene.announcement",
+      "lemma": "announcement",
+      "pos": "名詞",
+      "forms": [
+        "announcement"
+      ],
+      "ipa": "/əˈnaʊnsmənt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U05-term-announcement",
+        "rightsRef": "formant",
+        "sha256": "cf165fdacc4566a959628a1e5757d122f392b154a9915186f1defcc91a29c333",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "発表",
+      "register": "小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "selection": "NGSL 1.2 見出し順位 2458。語義別の順位ではありません。",
+      "pattern": "Did the announcement say where in the province the march would end?　発表では州内のどこで行進が終わると言っていましたか。",
+      "exampleRef": "L06-U05.usage.province.example"
+    },
+    {
+      "id": "L06-U05.scene.evaluation",
+      "lemma": "evaluation",
+      "pos": "名詞",
+      "forms": [
+        "evaluation"
+      ],
+      "ipa": "/ɪˌvæljuˈeɪʃən/",
+      "stress": "第4音節に主な強勢があります。",
+      "syllables": 5,
+      "audio": {
+        "id": "L06-U05-term-evaluation",
+        "rightsRef": "formant",
+        "sha256": "2a617a094b24774974114f7c1e0c3339ac457c2b6798de5f837662bd60407879",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "評価",
+      "register": "what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "selection": "NGSL 1.2 見出し順位 2454。語義別の順位ではありません。",
+      "pattern": "Does your evaluation mention both our weaknesses and what we accomplished?　評価書は私たちの弱点と成果の両方に触れていますか。",
+      "exampleRef": "L06-U05.usage.evaluation.example"
+    },
+    {
+      "id": "L06-U05.scene.weakness",
+      "lemma": "weakness",
+      "pos": "名詞",
+      "forms": [
+        "weakness",
+        "weaknesses"
+      ],
+      "ipa": "/ˈwiknəs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U05-term-weakness",
+        "rightsRef": "formant",
+        "sha256": "35f42ba0eeea61db1b21355860e7143c5c2aa035fcf6d1f0c75dfef0c107d24e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "弱点",
+      "register": "what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "selection": "NGSL 1.2 見出し順位 2457。語義別の順位ではありません。",
+      "pattern": "Does your evaluation mention both our weaknesses and what we accomplished?　評価書は私たちの弱点と成果の両方に触れていますか。",
+      "exampleRef": "L06-U05.usage.evaluation.example"
+    },
+    {
+      "id": "L06-U05.scene.accomplish",
+      "lemma": "accomplish",
+      "pos": "動詞",
+      "forms": [
+        "accomplish",
+        "accomplished"
+      ],
+      "ipa": "/əˈkɑmplɪʃ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U05-term-accomplish",
+        "rightsRef": "formant",
+        "sha256": "b27dbf5f28b2d164ffc1677a7047a69af38bc21a246a4fb110b0df23a9a5e3aa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "達成する",
+      "register": "what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "selection": "NGSL 1.2 見出し順位 2456。語義別の順位ではありません。",
+      "pattern": "Does your evaluation mention both our weaknesses and what we accomplished?　評価書は私たちの弱点と成果の両方に触れていますか。",
+      "exampleRef": "L06-U05.usage.evaluation.example"
+    },
+    {
+      "id": "L06-U05.scene.compromise",
+      "lemma": "compromise",
+      "pos": "名詞",
+      "forms": [
+        "compromise"
+      ],
+      "ipa": "/ˈkɑmprəmaɪz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U05-term-compromise",
+        "rightsRef": "formant",
+        "sha256": "612ade388526873508f044351734e4906a78e1f3706e80e12469f94de79be638",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "妥協案",
+      "register": "reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2455。語義別の順位ではありません。",
+      "pattern": "Did both teams accept the compromise before the contest?　コンテストの前に両チームは妥協案を受け入れましたか。",
+      "exampleRef": "L06-U05.usage.compromise.example"
+    },
+    {
+      "id": "L06-U05.scene.contest",
+      "lemma": "contest",
+      "pos": "名詞",
+      "forms": [
+        "contest"
+      ],
+      "ipa": "/ˈkɑntɛst/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U05-term-contest",
+        "rightsRef": "formant",
+        "sha256": "8e0e5c10a880d814654d4951d14a88b2992b93bc8407afbc0d4a696ff8cb462e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "コンテスト",
+      "register": "reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "selection": "NGSL 1.2 見出し順位 2462。語義別の順位ではありません。",
+      "pattern": "Did both teams accept the compromise before the contest?　コンテストの前に両チームは妥協案を受け入れましたか。",
+      "exampleRef": "L06-U05.usage.compromise.example"
+    },
+    {
+      "id": "L06-U05.scene.glance",
+      "lemma": "glance",
+      "pos": "名詞",
+      "forms": [
+        "glance"
+      ],
+      "ipa": "/ɡlæns/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U05-term-glance",
+        "rightsRef": "formant",
+        "sha256": "650e3116e81acddbe3edd4751c441ad81ee815cd4c0066e0f37b5f3c6fd6515d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一目",
+      "register": "a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2460。語義別の順位ではありません。",
+      "pattern": "At first glance, the opera schedule looks simple.　一見するとオペラの日程表は簡単そうです。",
+      "exampleRef": "L06-U05.usage.glance.example"
+    },
+    {
+      "id": "L06-U05.scene.opera",
+      "lemma": "opera",
+      "pos": "名詞",
+      "forms": [
+        "opera"
+      ],
+      "ipa": "/ˈɑpərə/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U05-term-opera",
+        "rightsRef": "formant",
+        "sha256": "93990b9124318a7bd0a38304b9ec25f764047836f89b066dc6960f0ad781a291",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "オペラ",
+      "register": "a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "selection": "NGSL 1.2 見出し順位 2461。語義別の順位ではありません。",
+      "pattern": "At first glance, the opera schedule looks simple.　一見するとオペラの日程表は簡単そうです。",
+      "exampleRef": "L06-U05.usage.glance.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U05.topic",
+      "form": "前の段落の意見。This point ＋ 動詞。As for ＋ 新しい話題, ＋ 主語と動詞。",
+      "meaning": "this に続く名詞で、前に述べた事柄をどんなものとして受け取ったか示せます。this point は意見や指摘を、this change は変更を指す手掛かりです。as for は「〜については」と別の話題を取り上げます。",
+      "conditions": "候補を一つに決めず、前の段落で誰が何を言ったか、何が変わったかを一行ずつ抜き出します。後ろの動詞に合う内容を選び、まだ二つ残れば about の後ろに話題を補って聞き返します。",
+      "contrast": "We bought two desks. They are heavy.（机を二台買いました。重いです）の they は二台の机です。This purchase was necessary.（この購入は必要でした）なら買った行為全体を受けます。",
+      "exampleRef": "L06-U05.worked"
+    },
+    {
+      "id": "L06-U05.usage.province",
+      "lexicalRefs": [
+        "L06-U05.scene.province",
+        "L06-U05.scene.march",
+        "L06-U05.scene.announcement"
+      ],
+      "form": "The announcement described a march across the province.",
+      "meaning": "発表では州を横断する行進について説明していました。",
+      "conditions": "小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "contrast": "Did the announcement say where in the province the march would end?　発表では州内のどこで行進が終わると言っていましたか。",
+      "exampleRef": "L06-U05.usage.province.example"
+    },
+    {
+      "id": "L06-U05.usage.evaluation",
+      "lexicalRefs": [
+        "L06-U05.scene.evaluation",
+        "L06-U05.scene.weakness",
+        "L06-U05.scene.accomplish"
+      ],
+      "form": "The evaluation lists one weakness and explains what we accomplished.",
+      "meaning": "評価書は弱点を一つ挙げ、私たちが達成したことを説明しています。",
+      "conditions": "what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "contrast": "Does your evaluation mention both our weaknesses and what we accomplished?　評価書は私たちの弱点と成果の両方に触れていますか。",
+      "exampleRef": "L06-U05.usage.evaluation.example"
+    },
+    {
+      "id": "L06-U05.usage.compromise",
+      "lexicalRefs": [
+        "L06-U05.scene.compromise",
+        "L06-U05.scene.contest"
+      ],
+      "form": "The judges reached a compromise on the rules of the contest.",
+      "meaning": "審査員はコンテストの規則について妥協点を見いだしました。",
+      "conditions": "reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "contrast": "Did both teams accept the compromise before the contest?　コンテストの前に両チームは妥協案を受け入れましたか。",
+      "exampleRef": "L06-U05.usage.compromise.example"
+    },
+    {
+      "id": "L06-U05.usage.glance",
+      "lexicalRefs": [
+        "L06-U05.scene.glance",
+        "L06-U05.scene.opera"
+      ],
+      "form": "A quick glance at the ticket told me the opera started at six.",
+      "meaning": "券をちらっと見るとオペラは六時に始まると分かりました。",
+      "conditions": "a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "contrast": "At first glance, the opera schedule looks simple.　一見するとオペラの日程表は簡単そうです。",
+      "exampleRef": "L06-U05.usage.glance.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U05.sound.topic",
+      "rule": "論点が切り替わる所で短く間を置き、次の話題を少し広い声の幅で始める練習をします。その後、as for の後ろの名詞まで一続きで言います。",
+      "contrast": "言葉を探すためにも間ができます。休止を聞いたら、次に同じ説明が続くか、新しい項目の名前が出てくるかを合わせて確かめます。",
+      "exampleRef": "L06-U05.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U05.worked",
+      "en": "Lee says the desks are too low. I agree with this point. As for the chairs, we are still testing them.",
+      "ja": "リーは机が低すぎると言います。その指摘に賛成です。椅子については、まだ試しているところです。",
+      "analysis": "this point には机という物より、机が低すぎるという意見が合います。point の後で間を置き、As for the chairs から対象を替えます。最後の them は椅子です。",
+      "audio": {
+        "id": "L06-U05-line-0",
+        "rightsRef": "formant",
+        "sha256": "44eaa4957731181d0aace574404ebf55307b20649d71312f956f151a88f4b446",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.topic"
+      ],
+      "tokens": [
+        {
+          "surface": "Lee",
+          "gloss": "リー、人名"
+        },
+        {
+          "surface": "says",
+          "gloss": "言う"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "desks",
+          "gloss": "机"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である・進行中を示す"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "low",
+          "gloss": "低い"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "agree",
+          "gloss": "賛成する"
+        },
+        {
+          "surface": "with",
+          "gloss": "賛成の対象を示す"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "point",
+          "senseRef": "L06-U05.focus.point"
+        },
+        {
+          "surface": "As",
+          "gloss": "for と合わせて「〜については」"
+        },
+        {
+          "surface": "for",
+          "gloss": "as と合わせて話題を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "chairs",
+          "gloss": "椅子"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である・進行中を示す"
+        },
+        {
+          "surface": "still",
+          "gloss": "引き続き・まだ"
+        },
+        {
+          "surface": "testing",
+          "gloss": "試している"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.listening.1",
+      "en": "One point is still unclear. How do we return the key?",
+      "ja": "一つまだ不明な点があります。鍵はどうやって返すのでしょうか。",
+      "analysis": "point の中身が後から示されます。二文目は最初の話を具体化しています。",
+      "audio": {
+        "id": "L06-U05-line-1",
+        "rightsRef": "formant",
+        "sha256": "08a6cd014e3029ed8b401ef4fea2bd6289d189219c6497eb27f4e1a9ab3e7ea2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.topic"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "point",
+          "gloss": "論点、話の中の指摘"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "still",
+          "gloss": "引き続き・まだ"
+        },
+        {
+          "surface": "unclear",
+          "gloss": "不明な"
+        },
+        {
+          "surface": "How",
+          "gloss": "どのように"
+        },
+        {
+          "surface": "do",
+          "gloss": "質問を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "return",
+          "gloss": "返す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "key",
+          "gloss": "鍵"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.listening.2",
+      "en": "We now send receipts by email. This change saves paper. As for payment, we still take cash.",
+      "ja": "今は領収書をメールで送ります。この変更で紙を節約できます。支払いについては、今も現金を受け付けます。",
+      "analysis": "This change が最初の文を受け、As for payment が新しい項目を導きます。領収書の扱いと支払いの方法を混ぜません。",
+      "audio": {
+        "id": "L06-U05-line-2",
+        "rightsRef": "formant",
+        "sha256": "bffaac978cbb2e0a3ab93710a04b930b9ed855c5b8ef5ff34673c7e629fa6a20",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.topic"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "now",
+          "gloss": "今・さて"
+        },
+        {
+          "surface": "send",
+          "gloss": "送る"
+        },
+        {
+          "surface": "receipts",
+          "gloss": "領収書"
+        },
+        {
+          "surface": "by",
+          "gloss": "手段を示す"
+        },
+        {
+          "surface": "email",
+          "gloss": "電子メール"
+        },
+        {
+          "surface": "This",
+          "gloss": "この"
+        },
+        {
+          "surface": "change",
+          "gloss": "変更"
+        },
+        {
+          "surface": "saves",
+          "gloss": "節約する"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙"
+        },
+        {
+          "surface": "As",
+          "gloss": "for と合わせて「〜については」"
+        },
+        {
+          "surface": "for",
+          "gloss": "as と合わせて話題を示す"
+        },
+        {
+          "surface": "payment",
+          "gloss": "支払い"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "引き続き・まだ"
+        },
+        {
+          "surface": "take",
+          "gloss": "受け付ける"
+        },
+        {
+          "surface": "cash",
+          "gloss": "現金"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.listening.3",
+      "en": "A guest said the beds were too short. We discussed that point at lunch. Now let's talk about breakfast.",
+      "ja": "宿泊客がベッドが短すぎると言いました。昼食時にその点を話し合いました。次に朝食の話をしましょう。",
+      "analysis": "at lunch は時を示します。that point には客の指摘を戻してみます。話題の境目には Now と次の話を促す言い方があります。",
+      "audio": {
+        "id": "L06-U05-line-3",
+        "rightsRef": "formant",
+        "sha256": "8bc1fcfbc4db1bc6c408e2b66b4c935532848e13728e452c6ab8cde792a78810",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.topic"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一人の・一つの"
+        },
+        {
+          "surface": "guest",
+          "gloss": "宿泊客"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "beds",
+          "gloss": "ベッド"
+        },
+        {
+          "surface": "were",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "too",
+          "gloss": "〜すぎる"
+        },
+        {
+          "surface": "short",
+          "gloss": "短い"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "discussed",
+          "gloss": "話し合った"
+        },
+        {
+          "surface": "that",
+          "gloss": "その"
+        },
+        {
+          "surface": "point",
+          "gloss": "論点、話の中の指摘"
+        },
+        {
+          "surface": "at",
+          "gloss": "時を示す"
+        },
+        {
+          "surface": "lunch",
+          "gloss": "昼食"
+        },
+        {
+          "surface": "Now",
+          "gloss": "今・さて"
+        },
+        {
+          "surface": "let's",
+          "gloss": "〜しましょう"
+        },
+        {
+          "surface": "talk",
+          "gloss": "話す"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "breakfast",
+          "gloss": "朝食"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.listening.4",
+      "en": "We stopped using plastic bags. This decision reduced waste. As for glass bottles, we need a place to store them.",
+      "ja": "プラスチックの袋を使うのをやめました。この決定でごみが減りました。ガラス瓶については、保管する場所が必要です。",
+      "analysis": "最初の二文をまとめ、決定済みのことと未解決のことを分けます。them の中身を具体的な名詞に戻して相談します。",
+      "audio": {
+        "id": "L06-U05-line-4",
+        "rightsRef": "formant",
+        "sha256": "10720c78774bcca58a988b3e727fbba3159edf25cfab0af90bb517b971a7544e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.topic"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "やめた"
+        },
+        {
+          "surface": "using",
+          "gloss": "使うこと"
+        },
+        {
+          "surface": "plastic",
+          "gloss": "プラスチック製の"
+        },
+        {
+          "surface": "bags",
+          "gloss": "袋"
+        },
+        {
+          "surface": "This",
+          "gloss": "この"
+        },
+        {
+          "surface": "decision",
+          "gloss": "決定"
+        },
+        {
+          "surface": "reduced",
+          "gloss": "減らした"
+        },
+        {
+          "surface": "waste",
+          "gloss": "ごみ"
+        },
+        {
+          "surface": "As",
+          "gloss": "for と合わせて「〜については」"
+        },
+        {
+          "surface": "for",
+          "gloss": "as と合わせて話題を示す"
+        },
+        {
+          "surface": "glass",
+          "gloss": "ガラス製の"
+        },
+        {
+          "surface": "bottles",
+          "gloss": "瓶"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "a",
+          "gloss": "一人の・一つの"
+        },
+        {
+          "surface": "place",
+          "gloss": "場所"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜するための"
+        },
+        {
+          "surface": "store",
+          "gloss": "保管する"
+        },
+        {
+          "surface": "them",
+          "gloss": "それらを"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.usage.province.example",
+      "en": "The announcement described a march across the province.",
+      "ja": "発表では州を横断する行進について説明していました。",
+      "analysis": "小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "audio": {
+        "id": "L06-U05-line-5",
+        "rightsRef": "formant",
+        "sha256": "72392359dcb2e22ecb184b23601f5868aaebe7dce94d3c6f35eb8644639fada2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.usage.province"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "announcement",
+          "senseRef": "L06-U05.scene.announcement"
+        },
+        {
+          "surface": "described",
+          "gloss": "説明した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "march",
+          "senseRef": "L06-U05.scene.march"
+        },
+        {
+          "surface": "across",
+          "gloss": "〜を横断して"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "province",
+          "senseRef": "L06-U05.scene.province"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.usage.evaluation.example",
+      "en": "The evaluation lists one weakness and explains what we accomplished.",
+      "ja": "評価書は弱点を一つ挙げ、私たちが達成したことを説明しています。",
+      "analysis": "what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "audio": {
+        "id": "L06-U05-line-6",
+        "rightsRef": "formant",
+        "sha256": "2aad23e00b5010b380b99b0d892093e1d13122291866a1c5780e705fd5a7d24c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.usage.evaluation"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "evaluation",
+          "senseRef": "L06-U05.scene.evaluation"
+        },
+        {
+          "surface": "lists",
+          "gloss": "挙げる"
+        },
+        {
+          "surface": "one",
+          "gloss": "一、ひとつの。"
+        },
+        {
+          "surface": "weakness",
+          "senseRef": "L06-U05.scene.weakness"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "explains",
+          "gloss": "説明する"
+        },
+        {
+          "surface": "what",
+          "gloss": "〜したこと"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "accomplished",
+          "senseRef": "L06-U05.scene.accomplish"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.usage.compromise.example",
+      "en": "The judges reached a compromise on the rules of the contest.",
+      "ja": "審査員はコンテストの規則について妥協点を見いだしました。",
+      "analysis": "reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "audio": {
+        "id": "L06-U05-line-7",
+        "rightsRef": "formant",
+        "sha256": "2fe52a0b8b1bbbf0fd578b4d2a0ad8690165dd1c5c7e7679b234be5ac56c40b8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.usage.compromise"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "judges",
+          "gloss": "審査員"
+        },
+        {
+          "surface": "reached",
+          "gloss": "達した"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "compromise",
+          "senseRef": "L06-U05.scene.compromise"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rules",
+          "gloss": "規則"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "contest",
+          "senseRef": "L06-U05.scene.contest"
+        }
+      ]
+    },
+    {
+      "id": "L06-U05.usage.glance.example",
+      "en": "A quick glance at the ticket told me the opera started at six.",
+      "ja": "券をちらっと見るとオペラは六時に始まると分かりました。",
+      "analysis": "a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "audio": {
+        "id": "L06-U05-line-8",
+        "rightsRef": "formant",
+        "sha256": "101451fe07cb8e068e479e58e454dcb937247cec347287cb69358e541c7c719b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U05.usage.glance"
+      ],
+      "tokens": [
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "quick",
+          "gloss": "短い"
+        },
+        {
+          "surface": "glance",
+          "senseRef": "L06-U05.scene.glance"
+        },
+        {
+          "surface": "at",
+          "gloss": "視線の先や時刻を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "券"
+        },
+        {
+          "surface": "told",
+          "gloss": "知らせた"
+        },
+        {
+          "surface": "me",
+          "gloss": "私。ここでは本人を指す。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "opera",
+          "senseRef": "L06-U05.scene.opera"
+        },
+        {
+          "surface": "started",
+          "gloss": "始まった"
+        },
+        {
+          "surface": "at",
+          "gloss": "視線の先や時刻を示す"
+        },
+        {
+          "surface": "six",
+          "gloss": "六時"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U05-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We moved the piano upstairs. This change made the room quieter. 静かになった理由として挙げたのは何ですか。",
+      "answer": "ピアノを上の階へ移したことです。",
+      "reason": "this change に当たる変化を動詞まで含めて取り出します。部屋が静かになったという結果とは別です。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「段落・話題・指示語」の手掛かりを探します。",
+      "answer": "前の段落の意見。This point ＋ 動詞。As for ＋ 新しい話題, ＋ 主語と動詞。",
+      "reason": "会議や報告で、話し合う内容を指す数えられる名詞です。your point about ... なら、相手が何について述べたかを添えられます。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading",
+        "L06-U05-goal-listening",
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.scene.province",
+        "L06-U05.scene.march",
+        "L06-U05.scene.announcement",
+        "L06-U05.scene.evaluation",
+        "L06-U05.scene.weakness",
+        "L06-U05.scene.accomplish",
+        "L06-U05.scene.compromise",
+        "L06-U05.scene.contest",
+        "L06-U05.scene.glance",
+        "L06-U05.scene.opera",
+        "L06-U05.topic",
+        "L06-U05.usage.province",
+        "L06-U05.usage.evaluation",
+        "L06-U05.usage.compromise",
+        "L06-U05.usage.glance",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。リーは机が低すぎると言います。その指摘に賛成です。椅子については、まだ試しているところです。",
+      "answer": "Lee says the desks are too low. I agree with this point. As for the chairs, we are still testing them.",
+      "reason": "this point には机という物より、机が低すぎるという意見が合います。point の後で間を置き、As for the chairs から対象を替えます。最後の them は椅子です。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading",
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-completion",
+      "stage": "completion",
+      "prompt": "「ケンは道が狭すぎると言います。その指摘について話し合いましょう」。Ken says the road is too narrow. Let's discuss this ___. 空所は point と road のどちらですか。",
+      "answer": "point",
+      "reason": "road なら道路そのものを議題にします。ここではケンが問題として述べた内容を受けます。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading",
+        "L06-U05-goal-writing"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "不明な点が一つあることを英語で復唱し、その内容を後続の問いから抜き出してください。",
+      "answer": "One point is still unclear.　鍵の返し方です。",
+      "reason": "point の中身が後から示されます。二文目は最初の話を具体化しています。　音声を確認　One point is still unclear. How do we return the key?　一つまだ不明な点があります。鍵はどうやって返すのでしょうか。",
+      "objectiveRefs": [
+        "L06-U05-goal-listening",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ],
+      "sentenceRef": "L06-U05.listening.1"
+    },
+    {
+      "id": "L06-U05.usage.province.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。発表では州を横断する行進について説明していました。",
+      "answer": "The announcement described a march across the province.",
+      "reason": "小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.province",
+        "L06-U05.scene.province",
+        "L06-U05.scene.march",
+        "L06-U05.scene.announcement"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.evaluation.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。評価書は弱点を一つ挙げ、私たちが達成したことを説明しています。",
+      "answer": "The evaluation lists one weakness and explains what we accomplished.",
+      "reason": "what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.evaluation",
+        "L06-U05.scene.evaluation",
+        "L06-U05.scene.weakness",
+        "L06-U05.scene.accomplish"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.compromise.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。審査員はコンテストの規則について妥協点を見いだしました。",
+      "answer": "The judges reached a compromise on the rules of the contest.",
+      "reason": "reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.compromise",
+        "L06-U05.scene.compromise",
+        "L06-U05.scene.contest"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.glance.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。券をちらっと見るとオペラは六時に始まると分かりました。",
+      "answer": "A quick glance at the ticket told me the opera started at six.",
+      "reason": "a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.glance",
+        "L06-U05.scene.glance",
+        "L06-U05.scene.opera"
+      ]
+    },
+    {
+      "id": "L06-U05-processing",
+      "stage": "processing",
+      "prompt": "〔前段〕The team put a second desk by the door. Visitors can now get a ticket in half the time.〔次段〕This change helped visitors, but it left less space near the door. As for the ticket price, we need a separate meeting. 待ち時間と空き場所の両方に関係する変更を示し、別の会議で扱うことと区別してください。",
+      "answer": "入口のそばに二台目の机を置いたことです。発券は速くなりましたが、空き場所が減りました。別の会議は券の価格についてです。",
+      "reason": "this change の候補のうち、時間が短くなっただけでは場所を取る説明がつきません。机の追加なら両方につながります。As for の後に価格が出ます。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-audio-task-1",
+      "stage": "listening",
+      "prompt": "紙を節約できる理由と、話題が変わった後も続いている対応を答えてください。",
+      "answer": "領収書をメールで送るようにしたからです。支払いでは引き続き現金を受け付けます。",
+      "reason": "This change が最初の文を受け、As for payment が新しい項目を導きます。領収書の扱いと支払いの方法を混ぜません。　音声を確認　We now send receipts by email. This change saves paper. As for payment, we still take cash.　今は領収書をメールで送ります。この変更で紙を節約できます。支払いについては、今も現金を受け付けます。",
+      "objectiveRefs": [
+        "L06-U05-goal-listening"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ],
+      "sentenceRef": "L06-U05.listening.2"
+    },
+    {
+      "id": "L06-U05-writing",
+      "stage": "writing",
+      "prompt": "自習室の閉まる時刻が早すぎるという学生の意見を書き、次の段落を this point でその意見に触れる文から始め、別の論点として座席数を取り上げます。あと六脚必要だとしてください。段落の境目には改行を入れてください。",
+      "answer": "Students say the study room closes too early.\n\nWe should discuss this point. As for seating, we need six more chairs.",
+      "reason": "this point が閉室時刻への指摘を受けます。座席については別の話として不足数を例示しました。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-speaking",
+      "stage": "speaking",
+      "prompt": "同僚の「図が複雑すぎる」に賛成し、次に表の話に移ってください。「表も複雑ですか」と聞かれたら、表は簡単だが小さすぎると補います。",
+      "answer": "I agree with your point about the diagram. As for the table, let's look at it together. It's simple, but it's too small.",
+      "reason": "二つの話題を一息でつなげず、diagram の後で区切ります。最後の it は表を指すので図への指摘を誤って広げません。",
+      "objectiveRefs": [
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。リーは机が低すぎると言います。その指摘に賛成です。椅子については、まだ試しているところです。",
+      "answer": "Lee says the desks are too low. I agree with this point. As for the chairs, we are still testing them.",
+      "reason": "論点が切り替わる所で短く間を置き、次の話題を少し広い声の幅で始める練習をします。その後、as for の後ろの名詞まで一続きで言います。",
+      "objectiveRefs": [
+        "L06-U05-goal-listening",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ],
+      "sentenceRef": "L06-U05.worked"
+    },
+    {
+      "id": "L06-U05-audio-task-2",
+      "stage": "revisit",
+      "prompt": "話し合ったのは昼食の内容ですか。何の話から何に移るか説明します。",
+      "answer": "昼食は話し合った時です。ベッドの長さから朝食の話に移ります。",
+      "reason": "at lunch は時を示します。that point には客の指摘を戻してみます。話題の境目には Now と次の話を促す言い方があります。　音声を確認　A guest said the beds were too short. We discussed that point at lunch. Now let's talk about breakfast.　宿泊客がベッドが短すぎると言いました。昼食時にその点を話し合いました。次に朝食の話をしましょう。",
+      "objectiveRefs": [
+        "L06-U05-goal-listening",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ],
+      "sentenceRef": "L06-U05.listening.3"
+    },
+    {
+      "id": "L06-U05.usage.province.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。発表では州内のどこで行進が終わると言っていましたか。",
+      "answer": "Did the announcement say where in the province the march would end?",
+      "reason": "最初の用例と比べましょう。The announcement described a march across the province.　小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing"
+      ],
+      "targets": [
+        "L06-U05.usage.province",
+        "L06-U05.scene.province",
+        "L06-U05.scene.march",
+        "L06-U05.scene.announcement"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.evaluation.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。評価書は私たちの弱点と成果の両方に触れていますか。",
+      "answer": "Does your evaluation mention both our weaknesses and what we accomplished?",
+      "reason": "最初の用例と比べましょう。The evaluation lists one weakness and explains what we accomplished.　what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing"
+      ],
+      "targets": [
+        "L06-U05.usage.evaluation",
+        "L06-U05.scene.evaluation",
+        "L06-U05.scene.weakness",
+        "L06-U05.scene.accomplish"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.compromise.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。コンテストの前に両チームは妥協案を受け入れましたか。",
+      "answer": "Did both teams accept the compromise before the contest?",
+      "reason": "最初の用例と比べましょう。The judges reached a compromise on the rules of the contest.　reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing"
+      ],
+      "targets": [
+        "L06-U05.usage.compromise",
+        "L06-U05.scene.compromise",
+        "L06-U05.scene.contest"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.glance.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。一見するとオペラの日程表は簡単そうです。",
+      "answer": "At first glance, the opera schedule looks simple.",
+      "reason": "最初の用例と比べましょう。A quick glance at the ticket told me the opera started at six.　a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "objectiveRefs": [
+        "L06-U05-goal-writing"
+      ],
+      "targets": [
+        "L06-U05.usage.glance",
+        "L06-U05.scene.glance",
+        "L06-U05.scene.opera"
+      ]
+    },
+    {
+      "id": "L06-U05-audio-task-3",
+      "stage": "transfer",
+      "prompt": "引き継ぎ係です。決定と結果を英語で書き、まだ解決していない保管場所の相談を口頭で始めましょう。",
+      "answer": "We stopped using plastic bags and reduced waste. Now, where can we store the glass bottles?",
+      "reason": "最初の二文をまとめ、決定済みのことと未解決のことを分けます。them の中身を具体的な名詞に戻して相談します。　音声を確認　We stopped using plastic bags. This decision reduced waste. As for glass bottles, we need a place to store them.　プラスチックの袋を使うのをやめました。この決定でごみが減りました。ガラス瓶については、保管する場所が必要です。",
+      "objectiveRefs": [
+        "L06-U05-goal-listening",
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ],
+      "sentenceRef": "L06-U05.listening.4"
+    },
+    {
+      "id": "L06-U05-transfer",
+      "stage": "transfer",
+      "prompt": "二つの部署のメモです。Sales says the box is hard to open. Design agrees with that point. Design also wants a different color. 共通認識を英語で書き、色はどちらの希望か示して、営業部も賛成か確認する問いを声に出します。",
+      "answer": "Both teams agree that the box is hard to open. The design team wants a different color. Does the sales team agree with that idea too?",
+      "reason": "that point は開けにくさの指摘を受けます。色はその後に加わったので、二部署がともに希望しているという記録にはできません。",
+      "objectiveRefs": [
+        "L06-U05-goal-reading",
+        "L06-U05-goal-writing",
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.focus.point",
+        "L06-U05.topic",
+        "L06-U05.sound.topic"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.province.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。行進は別の州から始まります。案内を更新できますか。",
+      "answer": "The march starts in another province. Could you update the announcement?",
+      "reason": "最初の用例と比べましょう。The announcement described a march across the province.　小文字の march はここでは行進、月の名前なら March です。音だけでは同じなので、その前の a や後の経路が聞き分けに役立ちます。",
+      "objectiveRefs": [
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.province",
+        "L06-U05.scene.province",
+        "L06-U05.scene.march",
+        "L06-U05.scene.announcement"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.evaluation.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。評価書ではまず達成したことを述べ、その後で弱点を一つ挙げてください。",
+      "answer": "Start the evaluation with what you accomplished. Then name one weakness.",
+      "reason": "最初の用例と比べましょう。The evaluation lists one weakness and explains what we accomplished.　what we accomplished は「達成したこと」というまとまりです。評価書の中で弱点の話から成果の話へ移る所に注意します。",
+      "objectiveRefs": [
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.evaluation",
+        "L06-U05.scene.evaluation",
+        "L06-U05.scene.weakness",
+        "L06-U05.scene.accomplish"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.compromise.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。コンテストの日程について妥協案が要ります。明日会えますか。",
+      "answer": "We need a compromise on the date of the contest. Can we meet tomorrow?",
+      "reason": "最初の用例と比べましょう。The judges reached a compromise on the rules of the contest.　reach a compromise は双方が歩み寄って妥協を成立させること。on の後に調整したい論点を置けます。",
+      "objectiveRefs": [
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.compromise",
+        "L06-U05.scene.compromise",
+        "L06-U05.scene.contest"
+      ]
+    },
+    {
+      "id": "L06-U05.usage.glance.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。オペラのプログラムをざっと見てください。誰が最初に歌いますか。",
+      "answer": "Take a glance at the opera program. Who sings first?",
+      "reason": "最初の用例と比べましょう。A quick glance at the ticket told me the opera started at six.　a glance at の後ろは視線の先です。時刻の前の at は時間を指定します。同じ語でも次の語から役割を区別できます。",
+      "objectiveRefs": [
+        "L06-U05-goal-speaking"
+      ],
+      "targets": [
+        "L06-U05.usage.glance",
+        "L06-U05.scene.glance",
+        "L06-U05.scene.opera"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U05.column.1",
+      "title": "前を指して、先を読ませる名詞",
+      "category": "談話と照応",
+      "depth": "phenomenon",
+      "summaryQuestion": "This point と One point の違いだけで、説明を前に探すか後ろに探すか決められるか。",
+      "requiredUnitRefs": [
+        "L06-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U05-goal-reading",
+        "L06-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "This point と One point の違いだけで、説明を前に探すか後ろに探すか決められるか。",
+          "answerRefs": [
+            "L06-U05.column.1.p2",
+            "L06-U05.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U05.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U05.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U05.column.1.p1",
+          "type": "connection",
+          "body": "「調理台が低い。鍋を置く場所も狭い」と二つの指摘が届きました。次の段落は We should discuss this point.（この点を話し合いましょう）です。本編の読み方で中身を補えば、直前の置き場所でしょうか。今度は次の行も開きます。The height matters more than the width.（幅より高さが大切です）。初めの予想を維持しますか。"
+        },
+        {
+          "id": "L06-U05.column.1.p2",
+          "type": "mechanism",
+          "body": "point は、内容の具体的な細部を抜きにして「指摘」という種類を伝えられる語です。場所の狭さと台の低さのどちらもこの型に合うため、this を付けても一つに定まるとは限りません。後から高さの重要性が示されると、一つ目の指摘を本題と見る理由が増えます。ただし両方を比べるという話題全体を一つの論点とする可能性も残ります。指し先の長さは単語の数からは決まりません。"
+        },
+        {
+          "id": "L06-U05.column.1.p3",
+          "type": "evidence",
+          "body": "モナシュ大学の文章指導では、前後にある複数の語句の内容を抽象的な名詞でまとめられることを解説し、説明が後ろに続く場合も示しています。これを利用して One point needs attention. The counter is too low.（一つ注意すべき点があります。調理台が低すぎます）と書けます。聞き手は何を注意するかの欄をまず用意し、次の文を使って中身を埋められます。"
+        },
+        {
+          "id": "L06-U05.column.1.p4",
+          "type": "alternative",
+          "body": "それなら this なら前、one なら後ろと固定すればよいでしょうか。台の低さと狭さの両方を説明済みの話し手が One point matters more than the other.（一方の論点がもう一方より重要です）と言えば、比べる相手は前にいます。逆に会議の冒頭で Remember this point. The counter must fit through the door.（次の点を覚えてください。調理台が戸口を通らなければなりません）と切り出せば、後の文で初めて内容を紹介できます。"
+        },
+        {
+          "id": "L06-U05.column.1.p5",
+          "type": "limitations",
+          "body": "初めの二つの候補のうち一方に限定したければ、this point about the height（この高さについての指摘）と書き直します。前後のどちらに探すかは、すでに何が共有され、どんな説明が続くかと合わせて決めます。この例は読みの候補の比較です。実際の読者の視線がどこへ動きやすいか、何秒で曖昧さが解消されるかは測っていません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U05.column.1.c1",
+          "statement": "語句をまとめる抽象名詞が指す内容は先行する情報の中にも、後続する情報の中にもあり得る。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bCohesion",
+              "locator": "Reference words、Shell nouns の説明と例の後の解説",
+              "relation": "調理台についての二つの指摘を前後に配し、this と one だけで方向が決まるか試した。"
+            }
+          ],
+          "limitations": "大学の指導例は point の対立を測定していない。候補間の優先度は自作の文脈からの推論。",
+          "blockRef": "L06-U05.column.1.p3"
+        },
+        {
+          "id": "L06-U05.column.1.c2",
+          "statement": "point は口頭や書面で伝える考えや意見を指せる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bPoint",
+              "locator": "Business English の可算名詞の最初の定義",
+              "relation": "複数の個別の指摘を同じ名詞で受けられる出発点とした。"
+            }
+          ],
+          "limitations": "辞書から前後の探索順や個々の読者の理解時間は定まらない。",
+          "blockRef": "L06-U05.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bCohesion",
+        "bPoint"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U05.column.2",
+      "title": "八割を拾えたのに、見出しの半分以上が間違い？",
+      "category": "情報検索と談話の分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "会議の録音から議題の切り替えを八割も拾えたのに、付けた見出しの半分以上が誤りになるのはなぜか。",
+      "requiredUnitRefs": [
+        "L06-U05"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U05-goal-reading",
+        "L06-U05-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "会議の録音から議題の切り替えを八割も拾えたのに、付けた見出しの半分以上が誤りになるのはなぜか。",
+          "answerRefs": [
+            "L06-U05.column.2.p2",
+            "L06-U05.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U05.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U05.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U05.column.2.p1",
+          "type": "connection",
+          "body": "会議の録音に見出しを付ける仕事です。We need more… chairs.（もっと……椅子が必要です）と話し手が長く止まりました。椅子の費用を説明してから、ほとんど間を置かず As for lunch, we have a new plan.（昼食については新しい案があります）と続けました。長い空白の直後に必ず見出しを付けると、椅子の話の途中で一個余分に付き、昼食の議題には付きません。この二つの失敗をどう数え分けますか。"
+        },
+        {
+          "id": "L06-U05.column.2.p2",
+          "type": "mechanism",
+          "body": "先に、長い空白の印を消した書き起こしを読み、議題が替わったと思う所に線を引きます。次に、音声の空白だけで付けた見出しと突き合わせます。線の側から見て見出しがなければ見逃しです。見出しの側から見て線がなければ余分な見出しです。ここで長い空白のたびに先に線を引いておけば、誤りは一つも出ません。けれども椅子と昼食の例に気付けるかどうかは検査できなくなります。"
+        },
+        {
+          "id": "L06-U05.column.2.p3",
+          "type": "evidence",
+          "body": "ハーシュバーグの概説は、談話の区切りを音声の特徴とは独立に決めてから両者の対応を調べる仕事を紹介しています。ここでは得られた二組の印を比べるのに、情報検索の教科書の二つの尺度を借ります。必要な文書のうちどれだけ探し出せたかが再現率、見つけた文書のうちどれだけが必要なものだったかが適合率です。必要な文書を議題の切り替え、見つけた文書を見出しに置き換えてみましょう。"
+        },
+        {
+          "id": "L06-U05.column.2.p4",
+          "type": "alternative",
+          "body": "架空の会議で議題が十回替わり、そのうち八回には長い空白がありました。見逃しは二回で、再現率は十回中八回、八割です。一方、議題の途中にも長い空白が十二回ありました。付いた見出しは計二十個で、適合率は二十個中八個、四割です。では見出しをもう二個付けて見逃しを一個減らせたらどうでしょう。再現率は十回中九回に上がります。適合率も二十二個中九個で、わずかですが上がります。見出しを増やすと必ず適合率が下がるわけでもありません。"
+        },
+        {
+          "id": "L06-U05.column.2.p5",
+          "type": "limitations",
+          "body": "二つの割合は分母が違うため、八割と四割は両立します。議題を漏らさず探す下書きなら見逃し、参加者に渡す索引なら余分な印も数えてから、使い方を決めましょう。会議の数値は計算の例です。実際には読み手の間で議題の切り替え位置がずれることがあり、どこまで近ければ一致とするかを先に決めておく必要もあります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U05.column.2.c1",
+          "statement": "適合率では検索された文書の数、再現率では該当する文書の数を分母にし、両方に属する文書の数を分子にする。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bRetrieval",
+              "locator": "§8.3 Evaluation of unranked retrieval sets、式8.1と8.2",
+              "relation": "この関係を見出しと議題の境界に当てはめ、余分な見出しと見逃しを別々に数えた。"
+            }
+          ],
+          "limitations": "原典は文書検索の定義であり、会議での実測や最適な区切り方を示さない。",
+          "blockRef": "L06-U05.column.2.p3"
+        },
+        {
+          "id": "L06-U05.column.2.c2",
+          "statement": "談話構造の区切りを音響的な候補とは独立に判定し、その対応を調べた研究がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bPragmatics",
+              "locator": "§5.3 Topic Structure の末尾、Grosz、Hirschberg、Nakatani らの研究の紹介",
+              "relation": "空白の位置をそのまま正解にしないようにして検出の成績を数えた。"
+            }
+          ],
+          "limitations": "書き起こしで線を引く方法と数値は本稿の説明用で、原典の手順や実験値の再現ではない。",
+          "blockRef": "L06-U05.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bRetrieval",
+        "bPragmatics"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

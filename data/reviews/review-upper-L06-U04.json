@@ -1,0 +1,56 @@
+{
+  "id": "review-upper-L06-U04",
+  "schemaVersion": 1,
+  "entityId": "L06-U04",
+  "contentHash": "f5251c1228d9a19bad9750a6f5ba8fd8539af89de5922596b281021188a3b1b6",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aMatch",
+      "locator": "Cambridge Dictionary, match の名詞 COMPETITION・SUITABLE、動詞 LOOK SIMILAR・CHOOSE",
+      "check": "検索結果に表示された原辞書項目の三定義で指紋を再現。競技、調和や類似、合うものの選択を区別できる。比較のどの観点が必要かは辞書からは決まらない。"
+    },
+    {
+      "sourceRef": "aRecord",
+      "locator": "Cambridge Dictionary, English pronunciation of record の米語二欄",
+      "check": "検索表示の米語二行で指紋を再現し、動詞は後ろ、名詞は初めに主強勢が置かれることを確認。合成音は未試聴。"
+    },
+    {
+      "sourceRef": "aNVStress",
+      "locator": "Sonderegger, §1.1 N/V pairs の二音節語の分類",
+      "check": "著者PDFの38〜45行で指紋を再現。fracture は両方前、cement は両方後、convict は前から後。逆向きの組が確認されていないことと発音の揺れの言及を確認した。"
+    },
+    {
+      "sourceRef": "basicClause",
+      "locator": "British Council, Clause structure and verb patterns、Transitive and intransitive verbs",
+      "check": "7〜113行で指紋を再現。目的語の有無と、その位置を確かめる説明が対応し、自他の交替の判断を一音節の語の強勢に依存させない。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 stats CSV、Lemma と SFI Rank",
+      "check": "match 850位、mutual 2439位、laboratory 2442位、roughly 2450位など13件の配当を照合。語義と品詞の区分は文脈で行っている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "クラブを始める start の訳が装置の起動になり、共通の情熱だけで人数を二人に固定していた。",
+      "resolution": "設立するに直し、主文と復習で人数を限定しない訳とした。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の covered を能動で説明し、研究室の友人を過去の知人と限定していた。",
+      "resolution": "受け身に直した語注と、時期を加えない友人の訳を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "後ろの目的語と対応先を手掛かりに二度の match を読む場面や、試合と記録を含む台本で名詞と動詞を区別できる。補助語では mortgage を完済することと支払いを助けることの差が保たれる。",
+  "translation": "start a club の設立、ほこりに覆われた横棒、研究室の友人の修正と、mutual から人数を確定しない改訂を確認した。",
+  "scope": "重点語と補助四組を配当と照合。品詞、発音、前後の名詞という調べ方を自分で選んだ後、違う場面に移る課題になっている。",
+  "audio": "record の主強勢と、一音節の match では強勢の位置によって品詞を区別できない点を確認。台本と音声の割当を点検した。合成音の品詞による読み分けは実聴していない。",
+  "assessment": "支払いと注文の対応、電話記録、一覧の名前・日付、色見本に対する名詞句を試験で扱う。練習のロッカーや座席の作業とは違い、競技の読みを退ける理由を場面と品詞から述べる。"
+}

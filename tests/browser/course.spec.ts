@@ -627,3 +627,13 @@ if (edition !== "school") {
     await expect(page.locator("#review")).toBeInViewport();
   });
 }
+if (routes.includes("units/L06-U05/index.html")) {
+  test("upper course paragraph break is visible in the worked writing answer", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    await page.goto("/units/L06-U05/#L06-U05-writing");
+    await page.locator("#L06-U05-writing summary").click();
+    const answer = page.locator("#L06-U05-writing strong");
+    await expect(answer).toHaveCSS("white-space", "pre-line");
+    expect(await answer.innerText()).toMatch(/early\.\n\nWe should discuss/);
+  });
+}

@@ -1,0 +1,1669 @@
+{
+  "schemaVersion": 1,
+  "id": "L06-U04",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aMatch",
+    "aRecord",
+    "aNVStress",
+    "basicClause",
+    "ngsl"
+  ],
+  "introduction": "写真を整理するアプリに match という指示が出ました。辞書には「試合」も「合う」もあります。いったん候補を選び、決め手にした前後の語を控えます。うまく選べなければ、例文、品詞、発音のどこを調べると候補を減らせるでしょうか。",
+  "summary": "辞書を閉じて、同じ綴りの語を別の意味で一度使ってみます。先ほどと違うのは後ろの語、場面、強勢のどれでしょう。明日は初見の一文で候補を二つ残し、一つを外せる情報があるか確かめましょう。",
+  "words": [
+    {
+      "id": "L06-U04.focus.match",
+      "lemma": "match",
+      "pos": "動詞",
+      "forms": [
+        "match",
+        "matches",
+        "matched",
+        "matching"
+      ],
+      "ipa": "/mætʃ/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U04-term-match",
+        "rightsRef": "formant",
+        "sha256": "0ca256d2d03aac1ef3db6d0859414b8b70a134eee022c31f5dce95e39d3bff47",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "対応付ける",
+      "register": "テストの指示や資料の整理で、match A to B や match A with B で対応する二つを結びます。単に二つが一致するときの The numbers match. とは使い方が違います。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 850。語義別の順位ではありません。",
+      "pattern": "Match each photo to a name. Keep a record of your choices.　写真を一枚ずつ名前と対応付けてください。選んだ結果を記録に残してください。",
+      "exampleRef": "L06-U04.worked"
+    },
+    {
+      "id": "L06-U04.scene.mutual",
+      "lemma": "mutual",
+      "pos": "形容詞",
+      "forms": [
+        "mutual"
+      ],
+      "ipa": "/ˈmjutʃuəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U04-term-mutual",
+        "rightsRef": "formant",
+        "sha256": "ea3925cfef08dde07fa75650997741b86651c620e0efcfcd530fd0d2a9371dbd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "共通の",
+      "register": "mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "selection": "NGSL 1.2 見出し順位 2439。語義別の順位ではありません。",
+      "pattern": "Does a mutual passion for art motivate the partners?　二人の共同経営者の原動力は、美術への共通の情熱ですか。",
+      "exampleRef": "L06-U04.usage.mutual.example"
+    },
+    {
+      "id": "L06-U04.scene.passion",
+      "lemma": "passion",
+      "pos": "名詞",
+      "forms": [
+        "passion"
+      ],
+      "ipa": "/ˈpæʃən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U04-term-passion",
+        "rightsRef": "formant",
+        "sha256": "d24b6e6b5b47dc59ad920f07223b984aff5b615354d22ffd7c5faf9fe78eab1b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "情熱",
+      "register": "mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "selection": "NGSL 1.2 見出し順位 2445。語義別の順位ではありません。",
+      "pattern": "Does a mutual passion for art motivate the partners?　二人の共同経営者の原動力は、美術への共通の情熱ですか。",
+      "exampleRef": "L06-U04.usage.mutual.example"
+    },
+    {
+      "id": "L06-U04.scene.motivate",
+      "lemma": "motivate",
+      "pos": "動詞",
+      "forms": [
+        "motivate",
+        "motivated",
+        "motivates"
+      ],
+      "ipa": "/ˈmoʊtəveɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U04-term-motivate",
+        "rightsRef": "formant",
+        "sha256": "12cec90a5fe09229d4805375e9e49d247cf01d06a378e835a85cbb6e5a9afbf6",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "意欲を起こさせる",
+      "register": "mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "selection": "NGSL 1.2 見出し順位 2441。語義別の順位ではありません。",
+      "pattern": "Does a mutual passion for art motivate the partners?　二人の共同経営者の原動力は、美術への共通の情熱ですか。",
+      "exampleRef": "L06-U04.usage.mutual.example"
+    },
+    {
+      "id": "L06-U04.scene.rail",
+      "lemma": "rail",
+      "pos": "名詞",
+      "forms": [
+        "rail"
+      ],
+      "ipa": "/reɪl/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U04-term-rail",
+        "rightsRef": "formant",
+        "sha256": "a679e078717efa6454879506e30633bea81a6a41e8a828885afe98836e2acb70",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "柵の横棒",
+      "register": "roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "selection": "NGSL 1.2 見出し順位 2440。語義別の順位ではありません。",
+      "pattern": "Is there dust on roughly a third of the rail?　横棒の三分の一ほどにほこりが付いていますか。",
+      "exampleRef": "L06-U04.usage.rail.example"
+    },
+    {
+      "id": "L06-U04.scene.roughly",
+      "lemma": "roughly",
+      "pos": "副詞",
+      "forms": [
+        "roughly"
+      ],
+      "ipa": "/ˈrʌfli/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U04-term-roughly",
+        "rightsRef": "formant",
+        "sha256": "31fb801046a9aa22e0213ed991252a063d6477260dbc13f3cefdbeeaac855a6e",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "およそ",
+      "register": "roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "selection": "NGSL 1.2 見出し順位 2450。語義別の順位ではありません。",
+      "pattern": "Is there dust on roughly a third of the rail?　横棒の三分の一ほどにほこりが付いていますか。",
+      "exampleRef": "L06-U04.usage.rail.example"
+    },
+    {
+      "id": "L06-U04.scene.dust",
+      "lemma": "dust",
+      "pos": "名詞",
+      "forms": [
+        "dust"
+      ],
+      "ipa": "/dʌst/",
+      "stress": "一音節。",
+      "syllables": 1,
+      "audio": {
+        "id": "L06-U04-term-dust",
+        "rightsRef": "formant",
+        "sha256": "9a0a9d72bc427ca51a11ed2791d499c0e3b08ae7541a2ba78940fe2f391a9ff7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ほこり",
+      "register": "roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "selection": "NGSL 1.2 見出し順位 2448。語義別の順位ではありません。",
+      "pattern": "Is there dust on roughly a third of the rail?　横棒の三分の一ほどにほこりが付いていますか。",
+      "exampleRef": "L06-U04.usage.rail.example"
+    },
+    {
+      "id": "L06-U04.scene.laboratory",
+      "lemma": "laboratory",
+      "pos": "名詞",
+      "forms": [
+        "laboratory"
+      ],
+      "ipa": "/ˈlæbrətɔri/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L06-U04-term-laboratory",
+        "rightsRef": "formant",
+        "sha256": "4f20921e43511eff5d73015eda9b898eb6d3b20fea2ac3c691b3d78be44005b9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "研究室",
+      "register": "dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "selection": "NGSL 1.2 見出し順位 2442。語義別の順位ではありません。",
+      "pattern": "Will the champion dedicate his next race to the laboratory staff?　優勝者は次のレースを研究室の職員にささげるのでしょうか。",
+      "exampleRef": "L06-U04.usage.laboratory.example"
+    },
+    {
+      "id": "L06-U04.scene.dedicate",
+      "lemma": "dedicate",
+      "pos": "動詞",
+      "forms": [
+        "dedicate",
+        "dedicated"
+      ],
+      "ipa": "/ˈdɛdəkeɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U04-term-dedicate",
+        "rightsRef": "formant",
+        "sha256": "4e49a8f6102a6752b3fffb9651ae4082bfbcb27c51cc23466ec6e8994767d14c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "ささげる",
+      "register": "dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "selection": "NGSL 1.2 見出し順位 2449。語義別の順位ではありません。",
+      "pattern": "Will the champion dedicate his next race to the laboratory staff?　優勝者は次のレースを研究室の職員にささげるのでしょうか。",
+      "exampleRef": "L06-U04.usage.laboratory.example"
+    },
+    {
+      "id": "L06-U04.scene.champion",
+      "lemma": "champion",
+      "pos": "名詞",
+      "forms": [
+        "champion"
+      ],
+      "ipa": "/ˈtʃæmpiən/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U04-term-champion",
+        "rightsRef": "formant",
+        "sha256": "25245b75d06f40253a1f92aa47aa5bdee9a41e052a59c81b1dec54ed8e5b753d",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "優勝者",
+      "register": "dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "selection": "NGSL 1.2 見出し順位 2446。語義別の順位ではありません。",
+      "pattern": "Will the champion dedicate his next race to the laboratory staff?　優勝者は次のレースを研究室の職員にささげるのでしょうか。",
+      "exampleRef": "L06-U04.usage.laboratory.example"
+    },
+    {
+      "id": "L06-U04.scene.mortgage",
+      "lemma": "mortgage",
+      "pos": "名詞",
+      "forms": [
+        "mortgage"
+      ],
+      "ipa": "/ˈmɔrɡɪdʒ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U04-term-mortgage",
+        "rightsRef": "formant",
+        "sha256": "ecbea8d57decc17dae1a94df42b2599d5144f965875c6e618377c31ed48ec9ec",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "住宅ローン",
+      "register": "fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2443。語義別の順位ではありません。",
+      "pattern": "Did his promotion help him fulfill his promise to pay half the mortgage?　彼は昇進したおかげで住宅ローンの半分を払うという約束を果たせましたか。",
+      "exampleRef": "L06-U04.usage.mortgage.example"
+    },
+    {
+      "id": "L06-U04.scene.promotion",
+      "lemma": "promotion",
+      "pos": "名詞",
+      "forms": [
+        "promotion"
+      ],
+      "ipa": "/prəˈmoʊʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L06-U04-term-promotion",
+        "rightsRef": "formant",
+        "sha256": "5e11ecf71ef94cce390473e269f53cf8bda9d8f4eb702f9b2b3d9b3b31e7c9db",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "昇進",
+      "register": "fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2444。語義別の順位ではありません。",
+      "pattern": "Did his promotion help him fulfill his promise to pay half the mortgage?　彼は昇進したおかげで住宅ローンの半分を払うという約束を果たせましたか。",
+      "exampleRef": "L06-U04.usage.mortgage.example"
+    },
+    {
+      "id": "L06-U04.scene.fulfill",
+      "lemma": "fulfill",
+      "pos": "動詞",
+      "forms": [
+        "fulfill",
+        "fulfilled"
+      ],
+      "ipa": "/fʊlˈfɪl/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L06-U04-term-fulfill",
+        "rightsRef": "formant",
+        "sha256": "cfcbc08f297b7535a709d643ea911af9aa60644336c136ed940db7171d1944be",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "果たす",
+      "register": "fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "selection": "NGSL 1.2 見出し順位 2447。語義別の順位ではありません。",
+      "pattern": "Did his promotion help him fulfill his promise to pay half the mortgage?　彼は昇進したおかげで住宅ローンの半分を払うという約束を果たせましたか。",
+      "exampleRef": "L06-U04.usage.mortgage.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L06-U04.sense",
+      "form": "Match ＋ 組にする物 ＋ to または with ＋ 対応先",
+      "meaning": "後ろにどんなまとまりを置くとその意味になるかを、辞書の説明や用例で調べます。動詞の意味を完成させるのに必要な部分を補部と呼びます。ここでは対応させる二項を示しています。",
+      "conditions": "語の直前も見ます。a match なら名詞を調べます。命令文の先頭で、後ろに名詞が続き、さらに to で対応先が示されるなら、二つを組にする動詞の例と比べます。",
+      "contrast": "The codes match. は「コードが一致しています」。The match starts soon. は文脈が競技なら「試合がもう始まります」。最初の訳に固定せず、後ろに別の動詞があるかも調べます。",
+      "exampleRef": "L06-U04.worked"
+    },
+    {
+      "id": "L06-U04.usage.mutual",
+      "lexicalRefs": [
+        "L06-U04.scene.mutual",
+        "L06-U04.scene.passion",
+        "L06-U04.scene.motivate"
+      ],
+      "form": "Our mutual passion for music motivated us to start a club.",
+      "meaning": "音楽への共通の情熱から私たちはクラブを設立しました。",
+      "conditions": "mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "contrast": "Does a mutual passion for art motivate the partners?　二人の共同経営者の原動力は、美術への共通の情熱ですか。",
+      "exampleRef": "L06-U04.usage.mutual.example"
+    },
+    {
+      "id": "L06-U04.usage.rail",
+      "lexicalRefs": [
+        "L06-U04.scene.rail",
+        "L06-U04.scene.roughly",
+        "L06-U04.scene.dust"
+      ],
+      "form": "Dust covered roughly half the rail.",
+      "meaning": "横棒のおよそ半分がほこりに覆われていました。",
+      "conditions": "roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "contrast": "Is there dust on roughly a third of the rail?　横棒の三分の一ほどにほこりが付いていますか。",
+      "exampleRef": "L06-U04.usage.rail.example"
+    },
+    {
+      "id": "L06-U04.usage.laboratory",
+      "lexicalRefs": [
+        "L06-U04.scene.laboratory",
+        "L06-U04.scene.dedicate",
+        "L06-U04.scene.champion"
+      ],
+      "form": "The champion dedicated her victory to the team at the sports laboratory.",
+      "meaning": "優勝者は勝利をスポーツ研究室のチームにささげました。",
+      "conditions": "dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "contrast": "Will the champion dedicate his next race to the laboratory staff?　優勝者は次のレースを研究室の職員にささげるのでしょうか。",
+      "exampleRef": "L06-U04.usage.laboratory.example"
+    },
+    {
+      "id": "L06-U04.usage.mortgage",
+      "lexicalRefs": [
+        "L06-U04.scene.mortgage",
+        "L06-U04.scene.promotion",
+        "L06-U04.scene.fulfill"
+      ],
+      "form": "After her promotion, she fulfilled her promise to pay off the mortgage.",
+      "meaning": "彼女は昇進後、住宅ローンを完済するという約束を果たしました。",
+      "conditions": "fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "contrast": "Did his promotion help him fulfill his promise to pay half the mortgage?　彼は昇進したおかげで住宅ローンの半分を払うという約束を果たせましたか。",
+      "exampleRef": "L06-U04.usage.mortgage.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L06-U04.sound.lexical",
+      "rule": "同じ綴りでも二音節の record は、記録を表す名詞なら前半の /rɛk/、記録する動詞なら後半の /kɔrd/ が強くなります。",
+      "contrast": "record を見たら周囲から品詞を予測し、辞書の強勢記号がどの音節の前にあるかを確かめます。match は一音節なので、この位置の違いでは選べません。",
+      "exampleRef": "L06-U04.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L06-U04.worked",
+      "en": "Match each photo to a name. Keep a record of your choices.",
+      "ja": "写真を一枚ずつ名前と対応付けてください。選んだ結果を記録に残してください。",
+      "analysis": "最初の命令では each photo と a name を結びます。a の次の record は名詞で前半を強めます。写真を選ぶ操作と、選んだ結果の記録を分けます。",
+      "audio": {
+        "id": "L06-U04-line-0",
+        "rightsRef": "formant",
+        "sha256": "f78c7caefec8d2832c56da13af77129630667c63ad3065edc2a590584c06ba75",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.sense"
+      ],
+      "tokens": [
+        {
+          "surface": "Match",
+          "senseRef": "L06-U04.focus.match"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "photo",
+          "gloss": "写真"
+        },
+        {
+          "surface": "to",
+          "gloss": "対応先または動作を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "name",
+          "gloss": "名前"
+        },
+        {
+          "surface": "Keep",
+          "gloss": "残す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録、または記録する"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "choices",
+          "gloss": "選択の結果"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.listening.1",
+      "en": "Match the sound to the bird. Then record your answer.",
+      "ja": "音を鳥と対応付けてください。その後、答えを記録してください。",
+      "analysis": "record の後ろに記録する対象が続きます。Then で次の動作を示しています。",
+      "audio": {
+        "id": "L06-U04-line-1",
+        "rightsRef": "formant",
+        "sha256": "cd49ad5d48bbd22d8cd04a33363fe6c864259d78ee3bdad28cb4318b2500d099",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.sense"
+      ],
+      "tokens": [
+        {
+          "surface": "Match",
+          "gloss": "対応付ける"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sound",
+          "gloss": "音"
+        },
+        {
+          "surface": "to",
+          "gloss": "対応先または動作を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "bird",
+          "gloss": "鳥"
+        },
+        {
+          "surface": "Then",
+          "gloss": "その後"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録する"
+        },
+        {
+          "surface": "your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "answer",
+          "gloss": "答え"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.listening.2",
+      "en": "The coach checked the record after the match. A goal was missing. She asked us to record the final score again.",
+      "ja": "コーチは試合の後、記録を調べました。得点が一つ抜けていました。私たちに最終得点をもう一度記録するよう頼みました。",
+      "analysis": "最初の record は the の後の名詞です。asked us to の後には頼まれた動作が続きます。match もここでは試合を表す名詞です。",
+      "audio": {
+        "id": "L06-U04-line-2",
+        "rightsRef": "formant",
+        "sha256": "bd2f263270d53a8e59c1df6367609281211105f7a9b34dead92c653c9f6270f2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.sense"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "coach",
+          "gloss": "コーチ"
+        },
+        {
+          "surface": "checked",
+          "gloss": "確かめた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録、または記録する"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "match",
+          "gloss": "試合"
+        },
+        {
+          "surface": "A",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "goal",
+          "gloss": "得点"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "missing",
+          "gloss": "抜けている"
+        },
+        {
+          "surface": "She",
+          "gloss": "彼女は"
+        },
+        {
+          "surface": "asked",
+          "gloss": "依頼した"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちに"
+        },
+        {
+          "surface": "to",
+          "gloss": "対応先または動作を示す"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録、または記録する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "final",
+          "gloss": "最終の"
+        },
+        {
+          "surface": "score",
+          "gloss": "得点"
+        },
+        {
+          "surface": "again",
+          "gloss": "もう一度"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.listening.3",
+      "en": "The colors match, but the names are different. Match each label to the right jar before lunch.",
+      "ja": "色は一致していますが、名前が違います。昼食前にラベルを一枚ずつ正しい瓶と対応付けてください。",
+      "analysis": "一度目は色が同じだという報告です。二度目は each label の後に対応先があります。",
+      "audio": {
+        "id": "L06-U04-line-3",
+        "rightsRef": "formant",
+        "sha256": "f88faf00ce0f0668cf2f1e4a905202dcf8d5d934b026d46a3c5d7493f43ffbc2",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.sense"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "colors",
+          "gloss": "色、複数"
+        },
+        {
+          "surface": "match",
+          "gloss": "一致する"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "names",
+          "gloss": "名前、複数"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "different",
+          "gloss": "異なる"
+        },
+        {
+          "surface": "Match",
+          "gloss": "対応付ける"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "label",
+          "gloss": "ラベル"
+        },
+        {
+          "surface": "to",
+          "gloss": "対応先または動作を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "right",
+          "gloss": "正しい"
+        },
+        {
+          "surface": "jar",
+          "gloss": "瓶"
+        },
+        {
+          "surface": "before",
+          "gloss": "〜の前に"
+        },
+        {
+          "surface": "lunch",
+          "gloss": "昼食"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.listening.4",
+      "en": "This is a record of lost bags. Match each bag to its owner. Two bags look the same, so check the numbers inside.",
+      "ja": "これは紛失したかばんの記録です。それぞれのかばんを持ち主と対応付けてください。二つのかばんは見た目が同じなので、中の番号を調べてください。",
+      "analysis": "record は物を示す名詞、match は行う操作です。見た目だけで相手を決めないようにします。",
+      "audio": {
+        "id": "L06-U04-line-4",
+        "rightsRef": "formant",
+        "sha256": "ee1900c5afd7d8993a672679661ff547cce3deebed7c1e2e7eaa069b34f4e499",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.sense"
+      ],
+      "tokens": [
+        {
+          "surface": "This",
+          "gloss": "これ"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "record",
+          "gloss": "記録、または記録する"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜についての"
+        },
+        {
+          "surface": "lost",
+          "gloss": "紛失した"
+        },
+        {
+          "surface": "bags",
+          "gloss": "かばん複数"
+        },
+        {
+          "surface": "Match",
+          "gloss": "対応付ける"
+        },
+        {
+          "surface": "each",
+          "gloss": "それぞれの"
+        },
+        {
+          "surface": "bag",
+          "gloss": "かばん"
+        },
+        {
+          "surface": "to",
+          "gloss": "対応先または動作を示す"
+        },
+        {
+          "surface": "its",
+          "gloss": "それの"
+        },
+        {
+          "surface": "owner",
+          "gloss": "持ち主"
+        },
+        {
+          "surface": "Two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "bags",
+          "gloss": "かばん複数"
+        },
+        {
+          "surface": "look",
+          "gloss": "〜に見える"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "same",
+          "gloss": "同じ"
+        },
+        {
+          "surface": "so",
+          "gloss": "そこで"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "numbers",
+          "gloss": "番号"
+        },
+        {
+          "surface": "inside",
+          "gloss": "内側にある"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.usage.mutual.example",
+      "en": "Our mutual passion for music motivated us to start a club.",
+      "ja": "音楽への共通の情熱から私たちはクラブを設立しました。",
+      "analysis": "mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "audio": {
+        "id": "L06-U04-line-5",
+        "rightsRef": "formant",
+        "sha256": "f5bde053eafbcef3ddbe7d11ee021b8bd984bb6e31e684009f8caff7114e40d0",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.usage.mutual"
+      ],
+      "tokens": [
+        {
+          "surface": "Our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "mutual",
+          "senseRef": "L06-U04.scene.mutual"
+        },
+        {
+          "surface": "passion",
+          "senseRef": "L06-U04.scene.passion"
+        },
+        {
+          "surface": "for",
+          "gloss": "情熱の対象を示す"
+        },
+        {
+          "surface": "music",
+          "gloss": "音楽"
+        },
+        {
+          "surface": "motivated",
+          "senseRef": "L06-U04.scene.motivate"
+        },
+        {
+          "surface": "us",
+          "gloss": "私たちに"
+        },
+        {
+          "surface": "to",
+          "gloss": "起こした行動を示す"
+        },
+        {
+          "surface": "start",
+          "gloss": "設立する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "club",
+          "gloss": "クラブ"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.usage.rail.example",
+      "en": "Dust covered roughly half the rail.",
+      "ja": "横棒のおよそ半分がほこりに覆われていました。",
+      "analysis": "roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "audio": {
+        "id": "L06-U04-line-6",
+        "rightsRef": "formant",
+        "sha256": "d491f7ed494653a91573eb2fc7bd4075bc2e2d0d490785eee6d6c611e23e6fa1",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.usage.rail"
+      ],
+      "tokens": [
+        {
+          "surface": "Dust",
+          "senseRef": "L06-U04.scene.dust"
+        },
+        {
+          "surface": "covered",
+          "gloss": "覆った"
+        },
+        {
+          "surface": "roughly",
+          "senseRef": "L06-U04.scene.roughly"
+        },
+        {
+          "surface": "half",
+          "gloss": "半分"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rail",
+          "senseRef": "L06-U04.scene.rail"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.usage.laboratory.example",
+      "en": "The champion dedicated her victory to the team at the sports laboratory.",
+      "ja": "優勝者は勝利をスポーツ研究室のチームにささげました。",
+      "analysis": "dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "audio": {
+        "id": "L06-U04-line-7",
+        "rightsRef": "formant",
+        "sha256": "0412243267771eda6f3275f7904ff289af255c750b6059a87748bc2330f6e052",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.usage.laboratory"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "champion",
+          "senseRef": "L06-U04.scene.champion"
+        },
+        {
+          "surface": "dedicated",
+          "senseRef": "L06-U04.scene.dedicate"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "victory",
+          "gloss": "勝利"
+        },
+        {
+          "surface": "to",
+          "gloss": "ささげる相手を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "team",
+          "gloss": "共に活動するチーム。"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜にいる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "sports",
+          "gloss": "スポーツの"
+        },
+        {
+          "surface": "laboratory",
+          "senseRef": "L06-U04.scene.laboratory"
+        }
+      ]
+    },
+    {
+      "id": "L06-U04.usage.mortgage.example",
+      "en": "After her promotion, she fulfilled her promise to pay off the mortgage.",
+      "ja": "彼女は昇進後、住宅ローンを完済するという約束を果たしました。",
+      "analysis": "fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "audio": {
+        "id": "L06-U04-line-8",
+        "rightsRef": "formant",
+        "sha256": "39cf9ec69c5dbc2da7999a39a82d06ed947757efd872056117a968f42dbc1a91",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L06-U04.usage.mortgage"
+      ],
+      "tokens": [
+        {
+          "surface": "After",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "promotion",
+          "senseRef": "L06-U04.scene.promotion"
+        },
+        {
+          "surface": "she",
+          "gloss": "彼女。"
+        },
+        {
+          "surface": "fulfilled",
+          "senseRef": "L06-U04.scene.fulfill"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "promise",
+          "gloss": "約束"
+        },
+        {
+          "surface": "to",
+          "gloss": "約束の内容を示す"
+        },
+        {
+          "surface": "pay",
+          "gloss": "off と合わせて完済する"
+        },
+        {
+          "surface": "off",
+          "gloss": "pay off で完済する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "mortgage",
+          "senseRef": "L06-U04.scene.mortgage"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L06-U04-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "We watched a match. 「対応付けました」と訳してよいでしょうか。",
+      "answer": "いいえ。例えば試合を見ましたという読みです。",
+      "reason": "動詞は watched です。a の後ろには名詞が来ており、何と何を組にするかという指示ではありません。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「文脈からの語義推測・辞書活用」の手掛かりを探します。",
+      "answer": "Match ＋ 組にする物 ＋ to または with ＋ 対応先",
+      "reason": "テストの指示や資料の整理で、match A to B や match A with B で対応する二つを結びます。単に二つが一致するときの The numbers match. とは使い方が違います。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading",
+        "L06-U04-goal-listening",
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.scene.mutual",
+        "L06-U04.scene.passion",
+        "L06-U04.scene.motivate",
+        "L06-U04.scene.rail",
+        "L06-U04.scene.roughly",
+        "L06-U04.scene.dust",
+        "L06-U04.scene.laboratory",
+        "L06-U04.scene.dedicate",
+        "L06-U04.scene.champion",
+        "L06-U04.scene.mortgage",
+        "L06-U04.scene.promotion",
+        "L06-U04.scene.fulfill",
+        "L06-U04.sense",
+        "L06-U04.usage.mutual",
+        "L06-U04.usage.rail",
+        "L06-U04.usage.laboratory",
+        "L06-U04.usage.mortgage",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。写真を一枚ずつ名前と対応付けてください。選んだ結果を記録に残してください。",
+      "answer": "Match each photo to a name. Keep a record of your choices.",
+      "reason": "最初の命令では each photo と a name を結びます。a の次の record は名詞で前半を強めます。写真を選ぶ操作と、選んだ結果の記録を分けます。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading",
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04-completion",
+      "stage": "completion",
+      "prompt": "説明カードを道具と組にします。Match each card ___ the correct tool. に to、of のどちらを入れますか。",
+      "answer": "to",
+      "reason": "対応先は the correct tool です。動詞の後ろの二つの名詞のまとまりを確認します。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading",
+        "L06-U04-goal-writing"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "最初の操作を英語で復唱します。次の record はどちらの音節を強める語ですか。",
+      "answer": "Match the sound to the bird.　record は後半です。",
+      "reason": "record の後ろに記録する対象が続きます。Then で次の動作を示しています。　音声を確認　Match the sound to the bird. Then record your answer.　音を鳥と対応付けてください。その後、答えを記録してください。",
+      "objectiveRefs": [
+        "L06-U04-goal-listening",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ],
+      "sentenceRef": "L06-U04.listening.1"
+    },
+    {
+      "id": "L06-U04.usage.mutual.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。音楽への共通の情熱から私たちはクラブを設立しました。",
+      "answer": "Our mutual passion for music motivated us to start a club.",
+      "reason": "mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.mutual",
+        "L06-U04.scene.mutual",
+        "L06-U04.scene.passion",
+        "L06-U04.scene.motivate"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.rail.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。横棒のおよそ半分がほこりに覆われていました。",
+      "answer": "Dust covered roughly half the rail.",
+      "reason": "roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.rail",
+        "L06-U04.scene.rail",
+        "L06-U04.scene.roughly",
+        "L06-U04.scene.dust"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.laboratory.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。優勝者は勝利をスポーツ研究室のチームにささげました。",
+      "answer": "The champion dedicated her victory to the team at the sports laboratory.",
+      "reason": "dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.laboratory",
+        "L06-U04.scene.laboratory",
+        "L06-U04.scene.dedicate",
+        "L06-U04.scene.champion"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.mortgage.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。彼女は昇進後、住宅ローンを完済するという約束を果たしました。",
+      "answer": "After her promotion, she fulfilled her promise to pay off the mortgage.",
+      "reason": "fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.mortgage",
+        "L06-U04.scene.mortgage",
+        "L06-U04.scene.promotion",
+        "L06-U04.scene.fulfill"
+      ]
+    },
+    {
+      "id": "L06-U04-processing",
+      "stage": "processing",
+      "prompt": "The club keeps two sets of numbers. The numbers on our old shirts match the numbers in last year's photo. This year the players have new shirts, and some have changed teams. Please match each player to a locker using the new list. Do not use the photo. A key is waiting inside each locker. 二度の match は同じ意味ですか。ロッカーを探す友人に、写真を頼れない理由も伝えます。",
+      "answer": "初めは古いシャツと写真の番号が一致するという意味です。次は選手一人ずつをロッカーと対応付ける指示です。写真は昨年のもので、今の割り当ては新しい一覧で見る必要があります。",
+      "reason": "一度目の match では二種類の番号が主語と目的語です。二度目は Please の次に動詞が来て、to で割り当て先を示します。一致したものが古い情報同士であることを見失わないようにします。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04-audio-task-1",
+      "stage": "listening",
+      "prompt": "試合の後に調べた物と、後で頼まれた作業を分けます。同じ綴りの語の強勢はどう変わりますか。",
+      "answer": "記録を調べ、最終得点の記録をやり直すよう頼みました。record は前半から後半に変わります。",
+      "reason": "最初の record は the の後の名詞です。asked us to の後には頼まれた動作が続きます。match もここでは試合を表す名詞です。　音声を確認　The coach checked the record after the match. A goal was missing. She asked us to record the final score again.　コーチは試合の後、記録を調べました。得点が一つ抜けていました。私たちに最終得点をもう一度記録するよう頼みました。",
+      "objectiveRefs": [
+        "L06-U04-goal-listening"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ],
+      "sentenceRef": "L06-U04.listening.2"
+    },
+    {
+      "id": "L06-U04-writing",
+      "stage": "writing",
+      "prompt": "教員に、各作品を作者と対応付けてその結果を記録するよう二文で頼みます。match と、動詞の record を使います。",
+      "answer": "Please match each work to its author. Record the results.",
+      "reason": "each work の対応先を to で示します。後半は結果を記録する動作です。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense"
+      ]
+    },
+    {
+      "id": "L06-U04-speaking",
+      "stage": "speaking",
+      "prompt": "赤い箱と青い箱を、それぞれのふたと組にするよう頼みます。「同じ色なら十分ですか」と問われたら、番号が一致するかも確認するよう答えます。",
+      "answer": "Please match each box to its lid. No, check that the numbers match too.",
+      "reason": "初めは対応先を示し、最後は二つの番号を一組の主語にします。",
+      "objectiveRefs": [
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。写真を一枚ずつ名前と対応付けてください。選んだ結果を記録に残してください。",
+      "answer": "Match each photo to a name. Keep a record of your choices.",
+      "reason": "同じ綴りでも二音節の record は、記録を表す名詞なら前半の /rɛk/、記録する動詞なら後半の /kɔrd/ が強くなります。",
+      "objectiveRefs": [
+        "L06-U04-goal-listening",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ],
+      "sentenceRef": "L06-U04.worked"
+    },
+    {
+      "id": "L06-U04-audio-task-2",
+      "stage": "revisit",
+      "prompt": "一致を述べた所を英語で再現します。二度目に必要な操作も答えます。",
+      "answer": "The colors match.　ラベルと正しい瓶を組にします。",
+      "reason": "一度目は色が同じだという報告です。二度目は each label の後に対応先があります。　音声を確認　The colors match, but the names are different. Match each label to the right jar before lunch.　色は一致していますが、名前が違います。昼食前にラベルを一枚ずつ正しい瓶と対応付けてください。",
+      "objectiveRefs": [
+        "L06-U04-goal-listening",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ],
+      "sentenceRef": "L06-U04.listening.3"
+    },
+    {
+      "id": "L06-U04.usage.mutual.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。二人の共同経営者の原動力は、美術への共通の情熱ですか。",
+      "answer": "Does a mutual passion for art motivate the partners?",
+      "reason": "最初の用例と比べましょう。Our mutual passion for music motivated us to start a club.　mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing"
+      ],
+      "targets": [
+        "L06-U04.usage.mutual",
+        "L06-U04.scene.mutual",
+        "L06-U04.scene.passion",
+        "L06-U04.scene.motivate"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.rail.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。横棒の三分の一ほどにほこりが付いていますか。",
+      "answer": "Is there dust on roughly a third of the rail?",
+      "reason": "最初の用例と比べましょう。Dust covered roughly half the rail.　roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing"
+      ],
+      "targets": [
+        "L06-U04.usage.rail",
+        "L06-U04.scene.rail",
+        "L06-U04.scene.roughly",
+        "L06-U04.scene.dust"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.laboratory.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。優勝者は次のレースを研究室の職員にささげるのでしょうか。",
+      "answer": "Will the champion dedicate his next race to the laboratory staff?",
+      "reason": "最初の用例と比べましょう。The champion dedicated her victory to the team at the sports laboratory.　dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing"
+      ],
+      "targets": [
+        "L06-U04.usage.laboratory",
+        "L06-U04.scene.laboratory",
+        "L06-U04.scene.dedicate",
+        "L06-U04.scene.champion"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.mortgage.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。彼は昇進したおかげで住宅ローンの半分を払うという約束を果たせましたか。",
+      "answer": "Did his promotion help him fulfill his promise to pay half the mortgage?",
+      "reason": "最初の用例と比べましょう。After her promotion, she fulfilled her promise to pay off the mortgage.　fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "objectiveRefs": [
+        "L06-U04-goal-writing"
+      ],
+      "targets": [
+        "L06-U04.usage.mortgage",
+        "L06-U04.scene.mortgage",
+        "L06-U04.scene.promotion",
+        "L06-U04.scene.fulfill"
+      ]
+    },
+    {
+      "id": "L06-U04-audio-task-3",
+      "stage": "transfer",
+      "prompt": "受付の人に資料の種類を英語で書き、組にする二項と間違えないための確認方法を口頭で伝えます。",
+      "answer": "This is a record of lost bags. Match each bag to its owner by checking the number inside.",
+      "reason": "record は物を示す名詞、match は行う操作です。見た目だけで相手を決めないようにします。　音声を確認　This is a record of lost bags. Match each bag to its owner. Two bags look the same, so check the numbers inside.　これは紛失したかばんの記録です。それぞれのかばんを持ち主と対応付けてください。二つのかばんは見た目が同じなので、中の番号を調べてください。",
+      "objectiveRefs": [
+        "L06-U04-goal-listening",
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ],
+      "sentenceRef": "L06-U04.listening.4"
+    },
+    {
+      "id": "L06-U04-transfer",
+      "stage": "transfer",
+      "prompt": "A record of ticket sales is on the wall. Match each ticket to a seat. Record any empty seats. 係に向け、すでにある資料と作業後に記録する内容を英語で書きます。作業を口頭で説明し、同じ綴りの二語の読み分けも示します。",
+      "answer": "We have a record of ticket sales. We need a list of empty seats. Match each ticket to a seat and record the empty ones.",
+      "reason": "名詞の record は前半、操作の record は後半を強めます。何と何を組にするかを抜かさず伝えます。",
+      "objectiveRefs": [
+        "L06-U04-goal-reading",
+        "L06-U04-goal-writing",
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.focus.match",
+        "L06-U04.sense",
+        "L06-U04.sound.lexical"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.mutual.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。サッカーへの共通の情熱がどのように生徒たちを協力へ導いたか説明してください。",
+      "answer": "Explain how a mutual passion for football motivated the students to work together.",
+      "reason": "最初の用例と比べましょう。Our mutual passion for music motivated us to start a club.　mutual は相互に向け合う場合と、一つの関心を共有する場合があります。ここでの情熱の対象は for の後のものです。",
+      "objectiveRefs": [
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.mutual",
+        "L06-U04.scene.mutual",
+        "L06-U04.scene.passion",
+        "L06-U04.scene.motivate"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.rail.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。横棒のほこりを拭き取るのにおよそ五分かかりました。",
+      "answer": "It took roughly five minutes to wipe the dust off the rail.",
+      "reason": "最初の用例と比べましょう。Dust covered roughly half the rail.　roughly は数字や割合の前なら概数を示せます。手荒く扱ったという意味とは区別しましょう。",
+      "objectiveRefs": [
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.rail",
+        "L06-U04.scene.rail",
+        "L06-U04.scene.roughly",
+        "L06-U04.scene.dust"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.laboratory.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。なぜその優勝者がこの研究室の人々に本をささげたのか説明してください。",
+      "answer": "Explain why the champion dedicated a book to the people in this laboratory.",
+      "reason": "最初の用例と比べましょう。The champion dedicated her victory to the team at the sports laboratory.　dedicate A to B の A はささげるもの、B は相手です。ここでは競技に勝った人が champion です。",
+      "objectiveRefs": [
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.laboratory",
+        "L06-U04.scene.laboratory",
+        "L06-U04.scene.dedicate",
+        "L06-U04.scene.champion"
+      ]
+    },
+    {
+      "id": "L06-U04.usage.mortgage.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。昇進前にもう、住宅ローンの支払いを助けるという約束を果たしました。",
+      "answer": "I fulfilled my promise to help with the mortgage even before the promotion.",
+      "reason": "最初の用例と比べましょう。After her promotion, she fulfilled her promise to pay off the mortgage.　fulfill の直後は約束のように実現する事柄です。promotion は仕事上の地位が上がることで、商品の宣伝ではありません。",
+      "objectiveRefs": [
+        "L06-U04-goal-speaking"
+      ],
+      "targets": [
+        "L06-U04.usage.mortgage",
+        "L06-U04.scene.mortgage",
+        "L06-U04.scene.promotion",
+        "L06-U04.scene.fulfill"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L06-U04.column.1",
+      "title": "二つが合うとはどこまで同じか",
+      "category": "語彙意味論",
+      "depth": "phenomenon",
+      "summaryQuestion": "They match. という答えが正しくても、二つを入れ替えて困るのはなぜか。",
+      "requiredUnitRefs": [
+        "L06-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U04-goal-reading",
+        "L06-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "They match. という答えが正しくても、二つを入れ替えて困るのはなぜか。",
+          "answerRefs": [
+            "L06-U04.column.1.p2",
+            "L06-U04.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U04.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L06-U04.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U04.column.1.p1",
+          "type": "connection",
+          "body": "修理店で上着のボタンを二つ選びました。店員に Do they match?（二つは合いますか）と聞き、They match. と答えてもらいます。一つは生地の色を確かめるための見本、もう一つは実際に縫い付ける部品です。ここで「見本の方を縫い付けておきますね」と言われると困る場合を作ってください。見た目は同じでも、表からは分からない違いがあるかもしれません。"
+        },
+        {
+          "id": "L06-U04.column.1.p2",
+          "type": "mechanism",
+          "body": "候補のボタンごとに、色、直径、裏の足の長さを記入します。色と直径は二つとも同じ、足だけは見本の方が長いとします。色合わせの作業では、見るべき欄を一つに絞って同じだと言えます。部品の交換なら、布の厚さに合う足の長さも知りたいはずです。どちらの会話でも主語は二つのボタンで、動詞の後ろに目的語を置かずに済みます。違いを作るのは何について比べたかです。"
+        },
+        {
+          "id": "L06-U04.column.1.p3",
+          "type": "evidence",
+          "body": "Cambridge の辞書は、動詞の match に似ていたり同じだったり、よく調和したりする意味を載せています。対応するものを選ぶ用法も別に立てています。ここではまず前者に絞ります。二色がよく合うことと同じ色であることさえ区別できます。上着とボタンの色をわざと違わせても、取り合わせがよいと評する人はいます。辞書で一つの欄を選べた段階でも、何が等しいと報告してよいかはまだ残ります。"
+        },
+        {
+          "id": "L06-U04.column.1.p4",
+          "type": "alternative",
+          "body": "「後ろに何も来ないときは完全な一致を表す」という説明も考えられます。それなら、Does the color match?（色は合いますか）に続けて二つのボタンを見せた場合も、相手は裏の足まで点検しなければ They match. と言えないはずです。逆に「この機械にどちらを入れても同じ位置で止まるか」という問いなら、色が違っても寸法の一致だけが返事の根拠になり得ます。確認する項目が変わり、語順がそのままでも返事に必要な証拠が変わります。"
+        },
+        {
+          "id": "L06-U04.column.1.p5",
+          "type": "limitations",
+          "body": "返事が本当でも、交換できるという判断は、作業に必要な項目まで比べたときに初めて支えられます。どの色が調和するかを話し手全員が同じように判断する保証もありません。伝票を書くなら、The colors match, but the backs are different.（色は一致しますが、裏は違います）のように、比べた部分を表に出すと点検しやすくなります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U04.column.1.c1",
+          "statement": "似ている、同じである、調和するという用法と、合うものを選ぶ用法が記載されている。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aMatch",
+              "locator": "match verb の LOOK SIMILAR、CHOOSE と名詞 SUITABLE",
+              "relation": "二つを主語にする場面を固定し、比較の基準を替えたときにどの項目まで一致を主張できるかを調べた。"
+            }
+          ],
+          "limitations": "ボタンの比較項目は自作例であり、辞書から色の好みや交換の可否は判断できない。",
+          "blockRef": "L06-U04.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aMatch"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L06-U04.column.2",
+      "title": "同じ綴りなら動詞で強勢を後ろに動かすか",
+      "category": "音韻論",
+      "depth": "phenomenon",
+      "summaryQuestion": "二音節で名詞にも動詞にもなる語を見つけたら、record と同じ読み分けを予測してよいか。",
+      "requiredUnitRefs": [
+        "L06-U04"
+      ],
+      "requiredObjectiveRefs": [
+        "L06-U04-goal-reading",
+        "L06-U04-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "二音節で名詞にも動詞にもなる語を見つけたら、record と同じ読み分けを予測してよいか。",
+          "answerRefs": [
+            "L06-U04.column.2.p2",
+            "L06-U04.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L06-U04.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L06-U04.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L06-U04.column.2.p1",
+          "type": "connection",
+          "body": "Please record it.（記録してください）と Keep the record.（記録を残してください）を声に出し、どちらの音節に重みを置いたかを、語の横に一か二で記します。順番を名詞、動詞と決めれば、record の答えは一と二です。さて、辞書のどこかに、名詞で二、動詞で二という組はあるでしょうか。動詞を後ろで強く読むという予想が当たっても、名詞との区別までできるとは限りません。"
+        },
+        {
+          "id": "L06-U04.column.2.p2",
+          "type": "mechanism",
+          "body": "二つの音節のどちらに主強勢があるかだけを記録するなら、各品詞に二つずつ候補があります。名詞から順に一と一、一と二、二と一、二と二の四通りです。ここで初めて、名詞と動詞で必ず位置を変えるという説と、品詞によっては変わる語もあるという説を比べられます。位置が変わった例だけを十語集めると、どちらの説でも同じ説明ができてしまいます。"
+        },
+        {
+          "id": "L06-U04.column.2.p3",
+          "type": "evidence",
+          "body": "Cambridge の米語の発音表示で record は、動詞の強勢記号が後ろの音節、名詞では初めの音節の前にあります。Sonderegger が二音節で同じ綴りの名詞と動詞を整理した箇所を見ると、強勢が一定の組の中に fracture（ひび、ひびが入る）のように両方とも前、cement（セメント、しっかり結び付ける）のように両方とも後という例もあります。二つとも、位置を変えない組です。"
+        },
+        {
+          "id": "L06-U04.column.2.p4",
+          "type": "alternative",
+          "body": "それなら「同じままか、動詞だけを後ろにするか」の二択が絶対でしょうか。残った二と一という組について、同じ資料では調べられた範囲で該当例がないとしています。ところが、四つのます目を紙に描けることは、実際に四つとも埋まる証拠にはなりません。逆に、空いているます目があることだけで、その言語で新しい発音が絶対に生まれないとも証明できません。発音に揺れがある語では一語に一つの数字を振ること自体を見直す必要があります。"
+        },
+        {
+          "id": "L06-U04.column.2.p5",
+          "type": "limitations",
+          "body": "知らない語では綴りから機械的に強勢を動かさず、名詞と動詞の両方を辞書で確かめます。聞き取りで前半が強くても、fracture なら品詞は決まりません。冠詞の後か、頼み事の先頭の動詞かも見直します。二音節という入り口を忘れると、一音節の match まで同じ表で調べるという別の間違いを招きます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L06-U04.column.2.c1",
+          "statement": "record の米語発音では、名詞と動詞で主強勢の位置が異なる。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aRecord",
+              "locator": "English pronunciation of record、米語の動詞と名詞",
+              "relation": "主強勢の位置を名詞、動詞の順で記す比較の出発点にした。"
+            }
+          ],
+          "limitations": "一組だけでほかの語の発音を決めることはできない。",
+          "blockRef": "L06-U04.column.2.p3"
+        },
+        {
+          "id": "L06-U04.column.2.c2",
+          "statement": "二音節で同じ綴りの名詞と動詞に、両方とも前、両方とも後、名詞が前で動詞が後という型を挙げ、発音が揺れる組も記述している。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aNVStress",
+              "locator": "§1.1 N/V pairs、四つの組合せと揺れの例",
+              "relation": "主強勢の位置が必ず替わるという仮説を、替わらない二つの型で検査した。"
+            }
+          ],
+          "limitations": "調査範囲にない組合せを不可能とは断定せず、歴史的な要因や現在の話者数の比率は扱わない。",
+          "blockRef": "L06-U04.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aRecord",
+        "aNVStress"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

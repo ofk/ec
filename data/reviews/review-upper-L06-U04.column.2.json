@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L06-U04.column.2",
+  "schemaVersion": 1,
+  "entityId": "L06-U04.column.2",
+  "contentHash": "9657eeba4824c23dc9fab5dfb2ea1934b435a0334452eab9be5edcfe2d69a762",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRecord",
+      "locator": "Cambridge Dictionary, English pronunciation of record の米語二欄",
+      "check": "検索表示の米語二行で指紋を再現し、動詞は後ろ、名詞は初めに主強勢が置かれることを確認。合成音は未試聴。"
+    },
+    {
+      "sourceRef": "aNVStress",
+      "locator": "Sonderegger, §1.1 N/V pairs の二音節語の分類",
+      "check": "著者PDFの38〜45行で指紋を再現。fracture は両方前、cement は両方後、convict は前から後。逆向きの組が確認されていないことと発音の揺れの言及を確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "クラブを始める start の訳が装置の起動になり、共通の情熱だけで人数を二人に固定していた。",
+      "resolution": "設立するに直し、主文と復習で人数を限定しない訳とした。",
+      "blocking": false
+    },
+    {
+      "problem": "復習の covered を能動で説明し、研究室の友人を過去の知人と限定していた。",
+      "resolution": "受け身に直した語注と、時期を加えない友人の訳を確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 14,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "二音節の二品詞の強勢位置を四通りに展開し、動かない型を二例示して全て動くという予測に反例を与える。未確認の型を論理的不可能とせず、揺れも拾う。記述の対象は同綴異品詞の一現象に限定している。"
+}

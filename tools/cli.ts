@@ -188,7 +188,7 @@ if (contexts) issues.push(...contexts.issues);
 if (matrix) issues.push(...checkSequence(matrix, plans, lessons, sources));
 const pins = {
   "reference-data/upper-vocabulary.json":
-    "2a726e0dd59c205d12816d5a72885bcb0aaa8ffe6de940f0f1c3b0e4bbd58641",
+    "d755f33c9bdf836823933a16871d7a06cba479beb27c1b50028bf7eda44f20ac",
   "data/sources/footChildren.json":
     "3191e686f6ddaeb576c1114969db61dd6a4b43b91d96e5d1518e4159ffc71290",
   "data/sources/footCognate.json":

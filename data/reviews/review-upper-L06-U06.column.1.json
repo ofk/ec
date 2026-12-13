@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L06-U06.column.1",
+  "schemaVersion": 1,
+  "entityId": "L06-U06.column.1",
+  "contentHash": "94f4d3500aa55d88a29a2e7a42984337ce9fc61f9c72f3ec1779efe18cbaed3b",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucExpect",
+      "locator": "Collins COBUILD の動詞1・3と目的語を取る不定詞の型、発音",
+      "check": "期待する対象を不定詞の意味上の主体にする形、出来事を予想する用法と相手の義務だと考える用法の二つを確認。後者の存在だけで個々の発話を非難と断定できない。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "L4 の on にフォーム画面の意味がなく、補助5 の learned to の to が場所を表す訳だった。",
+      "resolution": "フォーム画面と原形を導く語注に更新されたのを確認。",
+      "blocking": false
+    },
+    {
+      "problem": "地図の発話の条件が重複し、曲の追試の返答は直ったかに直接答えていなかった。",
+      "resolution": "地図を一段拡大する英語と和文を再確認。曲の再試行では修正を判断できないと明示し、その理由を二つ返した。",
+      "blocking": false
+    },
+    {
+      "problem": "独立聴解例の at ten が時刻か経過時間か曖昧だった。",
+      "resolution": "after ten minutes、after seven に修正した配当表を照合した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 18,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "同じ目的語と不定詞で習慣からの予想と役目に基づく要求を入れ替え、電話が実際に来たと続ける反証を示した。語義の根拠は十分で、伝言の語用上の含みは作例からの推論に留める。"
+}
