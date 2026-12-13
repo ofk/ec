@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L09-U12.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U12.column.1",
+  "contentHash": "85181d0b21e31a2927292879543429e00669e58966d99379363e5c71c1d20fb7",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucDisprove",
+      "locator": "Stanford Encyclopedia of Philosophy、Pierre Duhem §2.1",
+      "check": "予測と観測の不一致から単独の仮説を指定できないという論点と、物理学への範囲の限定を確認。何でも調整で守れるとの混同を避け、資料館は独自の類推と明記している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解の on や to に面や方向を示す旧語注が残り、in と at も状況が不明瞭だった。",
+      "resolution": "記録の根拠、地上階、合意、書面、季節と曜日、祭りの場、廃棄物を減らす目的を文別の語注で再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "補助金資料の五十枠と十枠の区別、祭りの今年と昨年で重量記録の範囲が違うことが明示されていなかった。",
+      "resolution": "五十枠は再参加者用に確保と明記。今年の廃棄物だけが全内訳となり、昨年の包装分を確認する根拠が明らかになった。",
+      "blocking": false
+    },
+    {
+      "problem": "最初のコラムの出典が例の計算段落を指していた。",
+      "resolution": "物理学における検証とその適用範囲を説明する第四段落に参照を合わせた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "札を外す約束と因果説明を撤回する判断を対比する。単独70人と二人組10組が計90人でも記録は80になり、効果なしで80という説明とも整合する。数え直しだけで迷った人が減ったと確定できない点まで提示。哲学の出典は二次解説で、資料館での実測とは区別した。"
+}

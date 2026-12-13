@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L09-U10.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U10.column.1",
+  "contentHash": "51e267bd28c5475896b8eaf2b6de235e12765e83712d47a78725d762beed16de",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aComplex",
+      "locator": "IEP Fallacies、Complex Question の定義と例の解説",
+      "check": "争い得る評価を問いの前提に入れることが論点先取になり得る。作例で waste と spend を比べ、目的への答えを評価への同意と区別した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "旧発話は特定の参加者の成功を全体へ広げる問いで、章試験の参加者からの一般化と近かった。",
+      "resolution": "紙地図の配布終了と壁の掲示、撮影許可の未確認を扱う形に変更。変更対象に強勢を置き、追問で代替手段を調べる流れを再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 19,
+    "mechanism": 24,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "評価を残した問いと取り去った問いに同じ目的の答えが成立することを試し、評価が共有済みなら問題が変わる反例を示す。明示的な承認と沈黙を分け、話し手の意図は断定しない。"
+}

@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U12",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "ucAssess",
+    "ucIf",
+    "ucContrast",
+    "ucAside",
+    "ucDisprove",
+    "ucValue",
+    "ngsl"
+  ],
+  "introduction": "最後の公聴会では、提案を通すことと提案を検証できる形にすることの違いを考えます。試行の数字を使って根拠を示し、反対者から追加の事情を聞いたら、どんな観測が出ればあなたの提案を変えるのかを英語で約束します。",
+  "summary": "総合課題の答えを、根拠を挙げた箇所、反論に答えた箇所、自説を撤回する箇所に分けます。英語で言えなかった判断を一つ選び、必要な語を調べ、翌週に別の公開提案で同じ判断を説明します。文章を伏せて録音し、聴き直して条件の抜けを記録しましょう。",
+  "words": [
+    {
+      "id": "L09-U12.focus.assess",
+      "lemma": "assess",
+      "pos": "動詞",
+      "forms": [
+        "assess",
+        "assesses",
+        "assessed",
+        "assessing"
+      ],
+      "ipa": "/əˈsɛs/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U12-term-assess",
+        "rightsRef": "formant",
+        "sha256": "b466202d3c49e724357cfbdb55f3a44010f6f7b726abe773b2adcd7032a59d35",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "資料などを基に評価する",
+      "register": "調査・報告で assess the impact of … は影響を評価することです。assess whether … なら、本当にそうか調べて判断する内容を文で続けます。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1499。語義別の順位ではありません。",
+      "pattern": "Your passes will bring in more visitors. // More visits, perhaps, but not necessarily more visitors. We'll assess the number of people who come. If it falls, I'll withdraw the proposal.　一人目「その定期券で来場者が増えるでしょう」。二人目「来場回数なら、増えるかもしれませんが、来場者数まで増えるとは限りません。実際に来た人数を評価します。減ったら提案を取り下げます」。",
+      "exampleRef": "L09-U12.worked"
+    },
+    {
+      "id": "L09-U12.scene.feasible",
+      "lemma": "feasible",
+      "pos": "形容詞",
+      "forms": [
+        "feasible"
+      ],
+      "ipa": "/ˈfizəbəl/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U12-term-feasible",
+        "rightsRef": "formant",
+        "sha256": "a4f1a2042fca11dcafe6491b2a6ee21399dad32b8a9b5cc45f62dda93c78b271",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "実行可能な",
+      "register": "feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Which tradeoff makes the cheaper option feasible?　費用の安い案が実行できるのは、何を得て何を譲るからですか。",
+      "exampleRef": "L09-U12.usage.feasible.example"
+    },
+    {
+      "id": "L09-U12.scene.tradeoff",
+      "lemma": "tradeoff",
+      "pos": "名詞",
+      "forms": [
+        "tradeoff",
+        "tradeoffs"
+      ],
+      "ipa": "/ˈtreɪdˌɔf/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U12-term-tradeoff",
+        "rightsRef": "formant",
+        "sha256": "3757517d3435a80acfc789650fd9442fb05777922990d6549ba1d4cbc63a4ecd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "一方を得るために他方を譲る関係",
+      "register": "feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Which tradeoff makes the cheaper option feasible?　費用の安い案が実行できるのは、何を得て何を譲るからですか。",
+      "exampleRef": "L09-U12.usage.feasible.example"
+    },
+    {
+      "id": "L09-U12.scene.contingency",
+      "lemma": "contingency",
+      "pos": "名詞",
+      "forms": [
+        "contingency"
+      ],
+      "ipa": "/kənˈtɪndʒənsi/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U12-term-contingency",
+        "rightsRef": "formant",
+        "sha256": "d3361feb29881624203b1f15178b4c337d727dc6e211868983c7e420f20c5c9b",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "不測の事態",
+      "register": "come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Will the contingency plan stand up to public scrutiny?　その不測の事態への対応計画は市民の厳しい検討に耐えるでしょうか。",
+      "exampleRef": "L09-U12.usage.contingency.example"
+    },
+    {
+      "id": "L09-U12.scene.scrutiny",
+      "lemma": "scrutiny",
+      "pos": "名詞",
+      "forms": [
+        "scrutiny"
+      ],
+      "ipa": "/ˈskrutəni/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U12-term-scrutiny",
+        "rightsRef": "formant",
+        "sha256": "30d5863a0999bac650b35232bb6c1a928531c3bacd56eeab022a118fd9560b06",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "精査",
+      "register": "come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Will the contingency plan stand up to public scrutiny?　その不測の事態への対応計画は市民の厳しい検討に耐えるでしょうか。",
+      "exampleRef": "L09-U12.usage.contingency.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U12.capstone",
+      "form": "If ＋ 現在形で示す観測条件, I will ＋ 方針を変える行動. ／ If ＋ 過去形の仮定, I would ＋ 行動.",
+      "meaning": "次の試行で起こり得る結果を想定し、取るべき行動を先に示すには、if の後を現在形、主節を will と動詞の原形にできます。今の状況から遠い仮定として考えるなら、過去形と would の組合せもあります。",
+      "conditions": "まず評価する対象と比較先を定めます。どの値や記録が出れば、何をどこまで変えるかを書きます。反対の結果が出たら本当に元の案を守れるのか、別の要件が残っていないかも調べます。",
+      "contrast": "If we had a second hall, I would run both events. は今は使えない二つ目の会場を想像して言えます。If the second hall becomes available, I will run both events. は空きが出たら実行する方針を伝えます。",
+      "exampleRef": "L09-U12.worked"
+    },
+    {
+      "id": "L09-U12.usage.feasible",
+      "lexicalRefs": [
+        "L09-U12.scene.feasible",
+        "L09-U12.scene.tradeoff"
+      ],
+      "form": "The plan is feasible, but it involves a tradeoff between speed and accuracy.",
+      "meaning": "計画は実行可能ですが、速さと正確さを両立しにくいという問題があります。",
+      "conditions": "feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "contrast": "Which tradeoff makes the cheaper option feasible?　費用の安い案が実行できるのは、何を得て何を譲るからですか。",
+      "exampleRef": "L09-U12.usage.feasible.example"
+    },
+    {
+      "id": "L09-U12.usage.contingency",
+      "lexicalRefs": [
+        "L09-U12.scene.contingency",
+        "L09-U12.scene.scrutiny"
+      ],
+      "form": "The contingency plan came under scrutiny after the delay.",
+      "meaning": "遅延を受け、不測の事態に備える計画が精査の対象になりました。",
+      "conditions": "come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "contrast": "Will the contingency plan stand up to public scrutiny?　その不測の事態への対応計画は市民の厳しい検討に耐えるでしょうか。",
+      "exampleRef": "L09-U12.usage.contingency.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U12.sound.defense",
+      "rule": "反論で入れ替える語を際立たせます。その後に短い補足を挟むときは、直前の語句で声の高さを大きく動かし、補足での動きを相対的に小さくする読みを試します。音域とはここでは高い音と低い音の幅です。",
+      "contrast": "カナダ英語の朗読研究には、挿入句が一つの文を比較したとき、挿入箇所よりも直前の句で音域の違いが出た報告があります。この練習では対比の置き方を試します。合成音声がこの読みを再現するとは限りません。条件の語も聞き落とさないようにします。",
+      "exampleRef": "L09-U12.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U12.worked",
+      "en": "Your passes will bring in more visitors. // More visits, perhaps, but not necessarily more visitors. We'll assess the number of people who come. If it falls, I'll withdraw the proposal.",
+      "ja": "一人目「その定期券で来場者が増えるでしょう」。二人目「来場回数なら、増えるかもしれませんが、来場者数まで増えるとは限りません。実際に来た人数を評価します。減ったら提案を取り下げます」。",
+      "analysis": "visits に声の高さの動きを付け、perhaps を小さな幅で挟んでから visitors を際立たせます。it は人数です。比較する期間や、同じ人の再来場をどう区別するかはまだ議論が必要です。",
+      "audio": {
+        "id": "L09-U12-line-0",
+        "rightsRef": "formant",
+        "sha256": "f7379c77c8417f39d4189fae915f550e559d3ec9ff18c0a3154a13c86385200d",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.capstone"
+      ],
+      "tokens": [
+        {
+          "surface": "Your",
+          "gloss": "あなたの"
+        },
+        {
+          "surface": "passes",
+          "gloss": "定期券、複数"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する見込み、〜する方針"
+        },
+        {
+          "surface": "bring",
+          "gloss": "in と合わせて呼び込む、back と合わせて戻す"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜の中で、bring に続いて呼び込む"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来場者、複数"
+        },
+        {
+          "surface": "More",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "visits",
+          "gloss": "来場した回数"
+        },
+        {
+          "surface": "perhaps",
+          "gloss": "おそらく、かもしれない"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "necessarily",
+          "gloss": "必ずしも"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来場者、複数"
+        },
+        {
+          "surface": "We'll",
+          "gloss": "私たちは〜するつもりです"
+        },
+        {
+          "surface": "assess",
+          "senseRef": "L09-U12.focus.assess"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "number",
+          "gloss": "数"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "who",
+          "gloss": "人に説明を加える"
+        },
+        {
+          "surface": "come",
+          "gloss": "来る"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、ここでは人数または移動案"
+        },
+        {
+          "surface": "falls",
+          "gloss": "減る"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "私は〜するつもりです"
+        },
+        {
+          "surface": "withdraw",
+          "gloss": "撤回する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "proposal",
+          "gloss": "提案"
+        }
+      ]
+    },
+    {
+      "id": "L09-U12.listening.1",
+      "en": "You promised faster repairs. // Faster replies, actually, based on last month's records. We still need to assess repair times. If they increase, we'll bring back the old system.",
+      "ja": "一人目「修理を速くすると約束しましたね」。二人目「正確には応答を速くすることです。先月の記録に基づいています。修理時間はまだ評価が必要です。長くなれば以前の仕組みに戻します」。",
+      "analysis": "replies が repairs と対照をなします。they が指すのは直前に評価対象とした repair times です。",
+      "audio": {
+        "id": "L09-U12-line-1",
+        "rightsRef": "formant",
+        "sha256": "06c69423ae3b4850948bce9fac389b1407cb2646379f901433e45dd7cbb13338",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.capstone"
+      ],
+      "tokens": [
+        {
+          "surface": "You",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "promised",
+          "gloss": "約束した"
+        },
+        {
+          "surface": "faster",
+          "gloss": "より速い"
+        },
+        {
+          "surface": "repairs",
+          "gloss": "修理"
+        },
+        {
+          "surface": "Faster",
+          "gloss": "より速い"
+        },
+        {
+          "surface": "replies",
+          "gloss": "応答"
+        },
+        {
+          "surface": "actually",
+          "gloss": "正確には"
+        },
+        {
+          "surface": "based",
+          "gloss": "on と合わせて基づいた"
+        },
+        {
+          "surface": "on",
+          "gloss": "based on で〜に基づいて"
+        },
+        {
+          "surface": "last",
+          "gloss": "この前の"
+        },
+        {
+          "surface": "month's",
+          "gloss": "月の"
+        },
+        {
+          "surface": "records",
+          "gloss": "記録"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "still",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要がある"
+        },
+        {
+          "surface": "to",
+          "gloss": "need to で〜する必要がある"
+        },
+        {
+          "surface": "assess",
+          "gloss": "評価する"
+        },
+        {
+          "surface": "repair",
+          "gloss": "修理の"
+        },
+        {
+          "surface": "times",
+          "gloss": "かかった時間、複数"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "they",
+          "gloss": "それらが"
+        },
+        {
+          "surface": "increase",
+          "gloss": "増える、長くなる"
+        },
+        {
+          "surface": "we'll",
+          "gloss": "私たちは〜するつもりです"
+        },
+        {
+          "surface": "bring",
+          "gloss": "in と合わせて呼び込む、back と合わせて戻す"
+        },
+        {
+          "surface": "back",
+          "gloss": "もとの状態に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "以前の"
+        },
+        {
+          "surface": "system",
+          "gloss": "仕組み"
+        }
+      ]
+    },
+    {
+      "id": "L09-U12.listening.2",
+      "en": "We could close the smaller gallery and show all the paintings upstairs. // Not all of them. Six, according to the loan agreement, must stay on the ground floor. // If the owners agree to a move in writing, will you support it? // Only if the larger room can hold the entire collection as well.",
+      "ja": "一人目「小さい展示室を閉め、絵を全部上の階に展示することもできます」。二人目「全部は無理です。六点は、貸借契約によれば、地上階に残さなければなりません」。一人目「所有者が書面で移動に同意したら、賛成しますか」。二人目「大きい部屋に全作品が収まるという条件も満たす場合に限ります」。",
+      "analysis": "according to 以下に出所があり、only if 以降が追加条件です。他に条件がないとまでは言えません。",
+      "audio": {
+        "id": "L09-U12-line-2",
+        "rightsRef": "formant",
+        "sha256": "0023e9cc546c7958d9935c1e402e250c807fce779e569fb9dc3ab8c5479b1ce0",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.capstone"
+      ],
+      "tokens": [
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜することもできる"
+        },
+        {
+          "surface": "close",
+          "gloss": "閉める"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "smaller",
+          "gloss": "小さい方の"
+        },
+        {
+          "surface": "gallery",
+          "gloss": "展示室"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "show",
+          "gloss": "展示する"
+        },
+        {
+          "surface": "all",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "paintings",
+          "gloss": "絵画、複数"
+        },
+        {
+          "surface": "upstairs",
+          "gloss": "上の階で"
+        },
+        {
+          "surface": "Not",
+          "gloss": "〜ではない"
+        },
+        {
+          "surface": "all",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "them",
+          "gloss": "それら"
+        },
+        {
+          "surface": "Six",
+          "gloss": "六"
+        },
+        {
+          "surface": "according",
+          "gloss": "to と合わせて〜によれば"
+        },
+        {
+          "surface": "to",
+          "gloss": "according to で〜によると、agree to で〜に同意する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "loan",
+          "gloss": "貸し借りの"
+        },
+        {
+          "surface": "agreement",
+          "gloss": "契約"
+        },
+        {
+          "surface": "must",
+          "gloss": "〜しなければならない"
+        },
+        {
+          "surface": "stay",
+          "gloss": "とどまる"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜階に"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "ground",
+          "gloss": "floor と合わせて地上階"
+        },
+        {
+          "surface": "floor",
+          "gloss": "階"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "owners",
+          "gloss": "所有者たち"
+        },
+        {
+          "surface": "agree",
+          "gloss": "同意する"
+        },
+        {
+          "surface": "to",
+          "gloss": "according to で〜によると、agree to で〜に同意する"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "move",
+          "gloss": "移動"
+        },
+        {
+          "surface": "in",
+          "gloss": "in writing で書面で"
+        },
+        {
+          "surface": "writing",
+          "gloss": "in と合わせて書面で"
+        },
+        {
+          "surface": "will",
+          "gloss": "〜する見込み、〜する方針"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "support",
+          "gloss": "支持する"
+        },
+        {
+          "surface": "it",
+          "gloss": "それ、ここでは人数または移動案"
+        },
+        {
+          "surface": "Only",
+          "gloss": "〜の場合に限る"
+        },
+        {
+          "surface": "if",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "larger",
+          "gloss": "大きい方の"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "hold",
+          "gloss": "収容する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "entire",
+          "gloss": "全ての"
+        },
+        {
+          "surface": "collection",
+          "gloss": "所蔵・展示作品の全体"
+        },
+        {
+          "surface": "as",
+          "gloss": "as well で〜もまた、as many で同数の"
+        },
+        {
+          "surface": "well",
+          "gloss": "as と合わせて〜もまた"
+        }
+      ]
+    },
+    {
+      "id": "L09-U12.listening.3",
+      "en": "If we had another month, I would compare both designs in winter. We don't. If the new sign is harder to read in the rain, I'll recommend keeping the old one. The review is on Friday.",
+      "ja": "もうひと月あれば、冬に両方のデザインを比べるのですが。その時間はありません。雨の中で新しい看板の方が読みにくければ、古い方を残すよう提言します。審査は金曜です。",
+      "analysis": "最初の仮定には We don't. が続きます。後半では雨という条件の下で比べる方針が示されますが、審査までに実際に雨が降るかは不明です。",
+      "audio": {
+        "id": "L09-U12-line-3",
+        "rightsRef": "formant",
+        "sha256": "ed177e9e7e24f0682397a776cb0742f7ce402986243c8ff41e5a35a5dc942837",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.capstone"
+      ],
+      "tokens": [
+        {
+          "surface": "If",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "had",
+          "gloss": "あるとしたら"
+        },
+        {
+          "surface": "another",
+          "gloss": "もう一つの"
+        },
+        {
+          "surface": "month",
+          "gloss": "ひと月"
+        },
+        {
+          "surface": "I",
+          "gloss": "私。"
+        },
+        {
+          "surface": "would",
+          "gloss": "〜するだろう"
+        },
+        {
+          "surface": "compare",
+          "gloss": "比べる"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "designs",
+          "gloss": "デザイン、複数"
+        },
+        {
+          "surface": "in",
+          "gloss": "季節に、雨の中で"
+        },
+        {
+          "surface": "winter",
+          "gloss": "冬"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "don't",
+          "gloss": "〜ない"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "new",
+          "gloss": "新しい"
+        },
+        {
+          "surface": "sign",
+          "gloss": "看板"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "harder",
+          "gloss": "より難しい"
+        },
+        {
+          "surface": "to",
+          "gloss": "harder to read でより読みにくい"
+        },
+        {
+          "surface": "read",
+          "gloss": "読む"
+        },
+        {
+          "surface": "in",
+          "gloss": "季節に、雨の中で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "rain",
+          "gloss": "雨"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "私は〜するつもりです"
+        },
+        {
+          "surface": "recommend",
+          "gloss": "勧める"
+        },
+        {
+          "surface": "keeping",
+          "gloss": "残すこと"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "old",
+          "gloss": "以前の"
+        },
+        {
+          "surface": "one",
+          "gloss": "ここでは看板"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "review",
+          "gloss": "審査"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である"
+        },
+        {
+          "surface": "on",
+          "gloss": "曜日に付けて〜に"
+        },
+        {
+          "surface": "Friday",
+          "gloss": "金曜日"
+        }
+      ]
+    },
+    {
+      "id": "L09-U12.listening.4",
+      "en": "Why replace paper signs with painted boards at the festival? // To cut waste. We used half as many signs this year. // Half as many signs, yes, but the boards are heavier. Did you weigh what you threw away? // No. If the boards produce more waste by weight, I'll withdraw the plan.",
+      "ja": "一人目「祭りで紙の看板を塗装した板に替えるのはなぜですか」。二人目「廃棄物を減らすためです。今年は看板の数が半分でした」。一人目「数なら確かに半分ですが、板は重いですね。廃棄した物の重さは量りましたか」。二人目「いいえ。廃棄物が重さで増えるなら計画を取り下げます」。",
+      "analysis": "重い板でも再利用すれば捨てる量は少ないかもしれません。枚数や一枚の重さだけでは撤回の条件を満たしたか判断できません。",
+      "audio": {
+        "id": "L09-U12-line-4",
+        "rightsRef": "formant",
+        "sha256": "0e3bea9690defbc8b2e885da83f2e2b9b73092e2e2f88caa86ced06bbf2be14f",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.capstone"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "gloss": "なぜ"
+        },
+        {
+          "surface": "replace",
+          "gloss": "取り替える"
+        },
+        {
+          "surface": "paper",
+          "gloss": "紙の"
+        },
+        {
+          "surface": "signs",
+          "gloss": "看板、複数"
+        },
+        {
+          "surface": "with",
+          "gloss": "交換後の物を示す"
+        },
+        {
+          "surface": "painted",
+          "gloss": "塗装した"
+        },
+        {
+          "surface": "boards",
+          "gloss": "板、複数"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜の場で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "festival",
+          "gloss": "祭り"
+        },
+        {
+          "surface": "To",
+          "gloss": "目的を表す、〜するために"
+        },
+        {
+          "surface": "cut",
+          "gloss": "減らす"
+        },
+        {
+          "surface": "waste",
+          "gloss": "廃棄物"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たち。"
+        },
+        {
+          "surface": "used",
+          "gloss": "使った"
+        },
+        {
+          "surface": "half",
+          "gloss": "半分"
+        },
+        {
+          "surface": "as",
+          "gloss": "as well で〜もまた、as many で同数の"
+        },
+        {
+          "surface": "many",
+          "gloss": "as many で同じくらい多くの"
+        },
+        {
+          "surface": "signs",
+          "gloss": "看板、複数"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "year",
+          "gloss": "年"
+        },
+        {
+          "surface": "Half",
+          "gloss": "半分"
+        },
+        {
+          "surface": "as",
+          "gloss": "as well で〜もまた、as many で同数の"
+        },
+        {
+          "surface": "many",
+          "gloss": "as many で同じくらい多くの"
+        },
+        {
+          "surface": "signs",
+          "gloss": "看板、複数"
+        },
+        {
+          "surface": "yes",
+          "gloss": "確かに"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "boards",
+          "gloss": "板、複数"
+        },
+        {
+          "surface": "are",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "heavier",
+          "gloss": "より重い"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "weigh",
+          "gloss": "重さを量る"
+        },
+        {
+          "surface": "what",
+          "gloss": "〜したもの"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなた、あなたたち。"
+        },
+        {
+          "surface": "threw",
+          "gloss": "away と合わせて捨てた"
+        },
+        {
+          "surface": "away",
+          "gloss": "threw と合わせて捨てた"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "If",
+          "gloss": "もし〜なら。"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "boards",
+          "gloss": "板、複数"
+        },
+        {
+          "surface": "produce",
+          "gloss": "出す、発生させる"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "waste",
+          "gloss": "廃棄物"
+        },
+        {
+          "surface": "by",
+          "gloss": "基準を示す"
+        },
+        {
+          "surface": "weight",
+          "gloss": "重さ"
+        },
+        {
+          "surface": "I'll",
+          "gloss": "私は〜するつもりです"
+        },
+        {
+          "surface": "withdraw",
+          "gloss": "撤回する"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        }
+      ]
+    },
+    {
+      "id": "L09-U12.usage.feasible.example",
+      "en": "The plan is feasible, but it involves a tradeoff between speed and accuracy.",
+      "ja": "計画は実行可能ですが、速さと正確さを両立しにくいという問題があります。",
+      "analysis": "feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "audio": {
+        "id": "L09-U12-line-5",
+        "rightsRef": "formant",
+        "sha256": "25d912cb650d11e7a4717b5f99409c0d78c641ea87e6e1e2371c02c8e4e124fa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.usage.feasible"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        },
+        {
+          "surface": "is",
+          "gloss": "〜である、〜の状態にある"
+        },
+        {
+          "surface": "feasible",
+          "senseRef": "L09-U12.scene.feasible"
+        },
+        {
+          "surface": "but",
+          "gloss": "ただし、しかし。"
+        },
+        {
+          "surface": "it",
+          "gloss": "その計画"
+        },
+        {
+          "surface": "involves",
+          "gloss": "伴う"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "tradeoff",
+          "senseRef": "L09-U12.scene.tradeoff"
+        },
+        {
+          "surface": "between",
+          "gloss": "〜の間の"
+        },
+        {
+          "surface": "speed",
+          "gloss": "速さ"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と、そして"
+        },
+        {
+          "surface": "accuracy",
+          "gloss": "正確さ"
+        }
+      ]
+    },
+    {
+      "id": "L09-U12.usage.contingency.example",
+      "en": "The contingency plan came under scrutiny after the delay.",
+      "ja": "遅延を受け、不測の事態に備える計画が精査の対象になりました。",
+      "analysis": "come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "audio": {
+        "id": "L09-U12-line-6",
+        "rightsRef": "formant",
+        "sha256": "3f551385735b196320dd382ad8d939688e040f1981bc1c4b6988df757da7bb4c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U12.usage.contingency"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "contingency",
+          "senseRef": "L09-U12.scene.contingency"
+        },
+        {
+          "surface": "plan",
+          "gloss": "計画"
+        },
+        {
+          "surface": "came",
+          "gloss": "under と合わせて〜を受けることになった"
+        },
+        {
+          "surface": "under",
+          "gloss": "〜の対象に"
+        },
+        {
+          "surface": "scrutiny",
+          "senseRef": "L09-U12.scene.scrutiny"
+        },
+        {
+          "surface": "after",
+          "gloss": "〜の後で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "delay",
+          "gloss": "遅延"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U12-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "If the second trial costs more than the first, I'll cancel the order. Both cost the same. 注文が確定したと記録できますか。理由を英語で一文添えます。",
+      "answer": "できません。Equal costs rule out this reason for cancellation, but there may be others.",
+      "reason": "費用の増加は取り消す条件として挙げられましたが、唯一の条件とは述べていません。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「C1志向の総合課題・継続学習設計」の手掛かりを探します。",
+      "answer": "If ＋ 現在形で示す観測条件, I will ＋ 方針を変える行動. ／ If ＋ 過去形の仮定, I would ＋ 行動.",
+      "reason": "調査・報告で assess the impact of … は影響を評価することです。assess whether … なら、本当にそうか調べて判断する内容を文で続けます。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading",
+        "L09-U12-goal-listening",
+        "L09-U12-goal-writing",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.scene.feasible",
+        "L09-U12.scene.tradeoff",
+        "L09-U12.scene.contingency",
+        "L09-U12.scene.scrutiny",
+        "L09-U12.capstone",
+        "L09-U12.usage.feasible",
+        "L09-U12.usage.contingency",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「その定期券で来場者が増えるでしょう」。二人目「来場回数なら、増えるかもしれませんが、来場者数まで増えるとは限りません。実際に来た人数を評価します。減ったら提案を取り下げます」。",
+      "answer": "Your passes will bring in more visitors. // More visits, perhaps, but not necessarily more visitors. We'll assess the number of people who come. If it falls, I'll withdraw the proposal.",
+      "reason": "visits に声の高さの動きを付け、perhaps を小さな幅で挟んでから visitors を際立たせます。it は人数です。比較する期間や、同じ人の再来場をどう区別するかはまだ議論が必要です。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading",
+        "L09-U12-goal-writing",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12-completion",
+      "stage": "completion",
+      "prompt": "今も予備の部屋はありません。If we ___ a spare room now, we ___ keep the exhibits here. に have と will の形をそれぞれ変えて入れます。続いて、来月部屋が空けば実際にここで保管するという方針に直します。",
+      "answer": "If we had a spare room now, we would keep the exhibits here. If a room becomes available next month, we will keep the exhibits here.",
+      "reason": "最初の過去形は現在の事実から離れた仮定です。来月の見込みを開いたまま具体的な方針を述べる文では、未来の出来事でも if の後は現在形にできます。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading",
+        "L09-U12-goal-writing"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "二人目が直した語と、その後で付け加えた根拠を復唱し、戻す条件を答えます。",
+      "answer": "Faster replies, actually, based on last month's records. 修理時間が長くなれば戻します。",
+      "reason": "replies が repairs と対照をなします。they が指すのは直前に評価対象とした repair times です。　音声を確認　You promised faster repairs. // Faster replies, actually, based on last month's records. We still need to assess repair times. If they increase, we'll bring back the old system.　一人目「修理を速くすると約束しましたね」。二人目「正確には応答を速くすることです。先月の記録に基づいています。修理時間はまだ評価が必要です。長くなれば以前の仕組みに戻します」。",
+      "objectiveRefs": [
+        "L09-U12-goal-listening",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ],
+      "sentenceRef": "L09-U12.listening.1"
+    },
+    {
+      "id": "L09-U12.usage.feasible.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。計画は実行可能ですが、速さと正確さを両立しにくいという問題があります。",
+      "answer": "The plan is feasible, but it involves a tradeoff between speed and accuracy.",
+      "reason": "feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "objectiveRefs": [
+        "L09-U12-goal-writing",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.usage.feasible",
+        "L09-U12.scene.feasible",
+        "L09-U12.scene.tradeoff"
+      ]
+    },
+    {
+      "id": "L09-U12.usage.contingency.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。遅延を受け、不測の事態に備える計画が精査の対象になりました。",
+      "answer": "The contingency plan came under scrutiny after the delay.",
+      "reason": "come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "objectiveRefs": [
+        "L09-U12-goal-writing",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.usage.contingency",
+        "L09-U12.scene.contingency",
+        "L09-U12.scene.scrutiny"
+      ]
+    },
+    {
+      "id": "L09-U12-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "Unless a repeat test rules out wear, I would retain the inspection. 点検を続ける判断の例外は何ですか。",
+      "answer": "再試験で摩耗の可能性が排除された場合です。",
+      "reason": "unless が留保条件です。その場合の点検廃止までは明言していません。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading"
+      ],
+      "targets": [
+        "L09-U12.capstone"
+      ]
+    },
+    {
+      "id": "L09-U12-processing",
+      "stage": "processing",
+      "prompt": "A town is considering a single annual grant for a public workshop instead of six small grants for separate events. The proposal promises to reach more first-time participants without reducing the number of places available to returning participants.\n\nLast year the six organizers reported a total of ninety first-time participants. Each organizer counted anyone new to that particular event. The town cannot link names across lists. This year a pilot workshop reported seventy people who had never attended any town event. The coordinator says the proposal must be rejected because seventy is less than ninety.\n\nA second report shows that the old events offered sixty places reserved for returning participants. The workshop reserved fifty places for returning participants and offered ten more places to either group. All ten were taken by newcomers. The funding agreement requires at least sixty places to be reserved for returning participants.\n\n公聴会の委員として、二資料の異なる数え方、採択を妨げる現時点の条件、提案を修正して再検討する場合の比較と撤回条件を英文で示します。",
+      "answer": "The earlier figure may include someone new to more than one event, or someone who had attended another town event. It cannot tell us whether the workshop reached more people new to the town's events. Only fifty places were reserved for returning participants, ten short of the requirement. I would reject the current plan. For a new trial, reserve sixty places under each plan and count distinct newcomers using the same definition. If the workshop reaches no more newcomers than the separate events, I'll drop the case for switching based on reach.",
+      "reason": "九十人の記録は同じ人を重ねている可能性と、町全体では新規でない人を含む可能性があります。一方、誰でも申し込める十枠は、実際の利用者が誰でも予約枠の要件を満たしません。公平に比較できるまで判断を留保する項目と、今すぐ判断できる項目を分けます。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12-audio-task-1",
+      "stage": "listening",
+      "prompt": "反論の核となる数と、その根拠を示す補足を区別し、一人目の解決案だけで足りるか答えます。",
+      "answer": "六点。根拠は貸借契約です。書面での同意が得られても、全作品が収まるかを確かめる必要があります。",
+      "reason": "according to 以下に出所があり、only if 以降が追加条件です。他に条件がないとまでは言えません。　音声を確認　We could close the smaller gallery and show all the paintings upstairs. // Not all of them. Six, according to the loan agreement, must stay on the ground floor. // If the owners agree to a move in writing, will you support it? // Only if the larger room can hold the entire collection as well.　一人目「小さい展示室を閉め、絵を全部上の階に展示することもできます」。二人目「全部は無理です。六点は、貸借契約によれば、地上階に残さなければなりません」。一人目「所有者が書面で移動に同意したら、賛成しますか」。二人目「大きい部屋に全作品が収まるという条件も満たす場合に限ります」。",
+      "objectiveRefs": [
+        "L09-U12-goal-listening"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ],
+      "sentenceRef": "L09-U12.listening.2"
+    },
+    {
+      "id": "L09-U12-writing",
+      "stage": "writing",
+      "prompt": "市民合唱団に「全ての練習を録音すれば欠席者が追いつける」という案があります。欠席者十人中八人は音源を希望し、団員二人は自分の声を録られたくないと言っています。全員の同意が必要という規則の下で、希望と効果を区別し、代案と効果測定、撤回条件を英文で団員へ示します。",
+      "answer": "Eight of ten absent singers want recordings, but we have no evidence yet that recordings help them catch up. Two members object, so we can't record the whole choir. I propose a separate session with volunteers who all consent. Compare how accurately returning singers perform similar passages with and without a practice recording. If accuracy fails to improve, I'll withdraw this proposal.",
+      "reason": "希望を達成の証拠には使えません。別の回を設け同意を確認し、似た難しさの箇所で録音の有無を比較します。",
+      "objectiveRefs": [
+        "L09-U12-goal-writing"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone"
+      ]
+    },
+    {
+      "id": "L09-U12-speaking",
+      "stage": "speaking",
+      "prompt": "市立劇場の休日公演で「全席売れたなら満員だったのですね」と聞かれました。試行では完売しましたが、入場記録はありません。販売という点を強め、試行は一日限りと補足して英語で答えます。「空席が目立てば来年も同じ販売方法を使いますか」と追問されたら、再検討する条件を数で示し合意を求めます。",
+      "answer": "We sold every ticket, on one trial day, but we have no record of who came. Let's count empty seats at the next performance. If more than one seat in ten is empty, I'll propose a different sales policy. Would you accept that threshold?",
+      "reason": "sold に高低の動きを付け、on one trial day で補足します。席の一割を超えるという境目は話者が提案する基準で、会場の合意は別に必要です。",
+      "objectiveRefs": [
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「その定期券で来場者が増えるでしょう」。二人目「来場回数なら、増えるかもしれませんが、来場者数まで増えるとは限りません。実際に来た人数を評価します。減ったら提案を取り下げます」。",
+      "answer": "Your passes will bring in more visitors. // More visits, perhaps, but not necessarily more visitors. We'll assess the number of people who come. If it falls, I'll withdraw the proposal.",
+      "reason": "反論で入れ替える語を際立たせます。その後に短い補足を挟むときは、直前の語句で声の高さを大きく動かし、補足での動きを相対的に小さくする読みを試します。音域とはここでは高い音と低い音の幅です。",
+      "objectiveRefs": [
+        "L09-U12-goal-listening",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ],
+      "sentenceRef": "L09-U12.worked"
+    },
+    {
+      "id": "L09-U12-audio-task-2",
+      "stage": "revisit",
+      "prompt": "話者が今はできないと述べた比較と、判断に使う観測、判断の機会を答えます。",
+      "answer": "冬に二案を比較する時間はありません。雨の中で新しい看板の方が読みにくければ古い方を支持し、審査は金曜です。",
+      "reason": "最初の仮定には We don't. が続きます。後半では雨という条件の下で比べる方針が示されますが、審査までに実際に雨が降るかは不明です。　音声を確認　If we had another month, I would compare both designs in winter. We don't. If the new sign is harder to read in the rain, I'll recommend keeping the old one. The review is on Friday.　もうひと月あれば、冬に両方のデザインを比べるのですが。その時間はありません。雨の中で新しい看板の方が読みにくければ、古い方を残すよう提言します。審査は金曜です。",
+      "objectiveRefs": [
+        "L09-U12-goal-listening",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ],
+      "sentenceRef": "L09-U12.listening.3"
+    },
+    {
+      "id": "L09-U12.usage.feasible.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。費用の安い案が実行できるのは、何を得て何を譲るからですか。",
+      "answer": "Which tradeoff makes the cheaper option feasible?",
+      "reason": "最初の用例と比べましょう。The plan is feasible, but it involves a tradeoff between speed and accuracy.　feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "objectiveRefs": [
+        "L09-U12-goal-writing"
+      ],
+      "targets": [
+        "L09-U12.usage.feasible",
+        "L09-U12.scene.feasible",
+        "L09-U12.scene.tradeoff"
+      ]
+    },
+    {
+      "id": "L09-U12.usage.contingency.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。その不測の事態への対応計画は市民の厳しい検討に耐えるでしょうか。",
+      "answer": "Will the contingency plan stand up to public scrutiny?",
+      "reason": "最初の用例と比べましょう。The contingency plan came under scrutiny after the delay.　come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "objectiveRefs": [
+        "L09-U12-goal-writing"
+      ],
+      "targets": [
+        "L09-U12.usage.contingency",
+        "L09-U12.scene.contingency",
+        "L09-U12.scene.scrutiny"
+      ]
+    },
+    {
+      "id": "L09-U12-read-revisit",
+      "stage": "revisit",
+      "prompt": "Even if costs fall, I would revise my recommendation only if access improves as well. 費用低下だけで提言を変えますか。",
+      "answer": "いいえ。利用しやすさの改善も必要です。",
+      "reason": "Even if で費用低下を仮に認めても、only if の必要条件は残ります。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading"
+      ],
+      "targets": [
+        "L09-U12.capstone"
+      ]
+    },
+    {
+      "id": "L09-U12-audio-task-3",
+      "stage": "transfer",
+      "prompt": "公聴会の記録係です。確認できた結果、反論、撤回条件を英語で書き、次に必要な測定を口頭で提案します。",
+      "answer": "The number of signs fell by half, but the boards are heavier. Nobody reported the weight of the waste. The proposer will withdraw if the switch increases that weight. 口頭では Let's weigh all discarded material under each plan for the same number of events.",
+      "reason": "重い板でも再利用すれば捨てる量は少ないかもしれません。枚数や一枚の重さだけでは撤回の条件を満たしたか判断できません。　音声を確認　Why replace paper signs with painted boards at the festival? // To cut waste. We used half as many signs this year. // Half as many signs, yes, but the boards are heavier. Did you weigh what you threw away? // No. If the boards produce more waste by weight, I'll withdraw the plan.　一人目「祭りで紙の看板を塗装した板に替えるのはなぜですか」。二人目「廃棄物を減らすためです。今年は看板の数が半分でした」。一人目「数なら確かに半分ですが、板は重いですね。廃棄した物の重さは量りましたか」。二人目「いいえ。廃棄物が重さで増えるなら計画を取り下げます」。",
+      "objectiveRefs": [
+        "L09-U12-goal-listening",
+        "L09-U12-goal-writing",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ],
+      "sentenceRef": "L09-U12.listening.4"
+    },
+    {
+      "id": "L09-U12-transfer",
+      "stage": "transfer",
+      "prompt": "最後の対話をもう一度聞き、祭りの反対者と提案者の論点を記録します。追加資料は二つです。Trial log. We discarded twelve kilograms of paper signs last year. This year's complete list of sign waste consists of eight kilograms of boards and six kilograms of material used to wrap them. Each year's signs covered the same ten locations for one festival. \n\nTown policy. We assess all sign waste, including packaging. Materials kept for reuse are counted only when discarded. 公聴会で先ほどの約束を守る立場から、提言を英語で書き、根拠と条件を口頭で擁護します。「来年も使える板が五枚ある」と言われたら、現在の決定と将来の再提案の条件を分けます。最後に、今回足りなかった専門語を一つ選び、今後その用法を確かめる計画も英語で添えます。",
+      "answer": "The proposer promised to withdraw if the weight increased. This year's waste was fourteen kilograms including wrapping. We need last year's packaging figure too. 口頭では If last year's total was below fourteen kilograms, I'll withdraw the proposal. Reusable boards do not cancel this year's waste. I'd reconsider after comparing waste over several festivals at the same locations. 学習計画の例は I'll look up packaging in a dictionary and compare how two reports distinguish it from the product.",
+      "reason": "紙十二キロは包装を含む総量とは書かれていません。昨年の包装が二キロ未満なら今年の方が重く、二キロなら同じ、それを超えれば今年の方が軽くなります。再利用分を今年の廃棄物から引く規則はありません。口頭では十四キロと昨年の未確定部分を区別します。",
+      "objectiveRefs": [
+        "L09-U12-goal-reading",
+        "L09-U12-goal-writing",
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.focus.assess",
+        "L09-U12.capstone",
+        "L09-U12.sound.defense"
+      ]
+    },
+    {
+      "id": "L09-U12.usage.feasible.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。両方の設計とも実行可能です。どのような得失なら推薦を変えるか説明してください。",
+      "answer": "Both designs are feasible. Explain the tradeoff that would change your recommendation.",
+      "reason": "最初の用例と比べましょう。The plan is feasible, but it involves a tradeoff between speed and accuracy.　feasible は条件の下で実行できるという評価です。tradeoff between A and B を説明する際は、どちらをどれだけ譲るかを判断できる数字や条件を添えます。",
+      "objectiveRefs": [
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.usage.feasible",
+        "L09-U12.scene.feasible",
+        "L09-U12.scene.tradeoff"
+      ]
+    },
+    {
+      "id": "L09-U12.usage.contingency.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。さらに精査した後、委員会は非常時の計画を求めました。どんな条件で方針を切り替えますか。",
+      "answer": "After further scrutiny, the board requested a contingency plan. What would trigger a change of course?",
+      "reason": "最初の用例と比べましょう。The contingency plan came under scrutiny after the delay.　come under scrutiny は精査を受ける段階に入ること。stand up to scrutiny は厳しく調べても妥当性を保てることです。",
+      "objectiveRefs": [
+        "L09-U12-goal-speaking"
+      ],
+      "targets": [
+        "L09-U12.usage.contingency",
+        "L09-U12.scene.contingency",
+        "L09-U12.scene.scrutiny"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U12.column.1",
+      "title": "予測が外れたら、どの説明を捨てるか",
+      "category": "科学哲学と反証",
+      "depth": "phenomenon",
+      "summaryQuestion": "「もし記録が増えなければ案を撤回する」と「増えなければ私の仮説は誤りだ」は、同じ約束か。",
+      "requiredUnitRefs": [
+        "L09-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U12-goal-reading",
+        "L09-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "「もし記録が増えなければ案を撤回する」と「増えなければ私の仮説は誤りだ」は、同じ約束か。",
+          "answerRefs": [
+            "L09-U12.column.1.p2",
+            "L09-U12.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U12.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U12.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U12.column.1.p1",
+          "type": "connection",
+          "body": "市の資料館で、新しい案内札を設置し、展示室の入口を通る人数を記録します。担当者は If the count fails to rise, I'll take down the new sign.（記録が増えなければ新しい案内札を外します）と約束しました。案内札があれば道に迷って展示を諦める人が減り、入室が増えるはずだという説明です。実際に記録の数が変わらなかったら、この説明のどこが間違いだったと分かりますか。"
+        },
+        {
+          "id": "L09-U12.column.1.p2",
+          "type": "mechanism",
+          "body": "架空の実験の条件を足してみます。入館者は前後でそれぞれ百人とし、全員がこの展示を一度だけ見ようとします。設置前に二十人が道に迷って諦め、設置後には十人に減ったとします。ほかに諦める理由がなく、入室を一人ずつ漏れなく記録できるなら、記録は八十から九十に増えるはずです。"
+        },
+        {
+          "id": "L09-U12.column.1.p3",
+          "type": "evidence",
+          "body": "ところが、二人組で通ると一回と記録されるとしましょう。設置前は全員が一人ずつ入り、設置後は七十人が一人ずつ、残る二十人が十組で入りました。機械の記録はどちらも八十です。案内札が役立つという仮説と、札には何の効果もなく前後で八十人が一人ずつ入ったという仮説のどちらとも、この数字は両立します。"
+        },
+        {
+          "id": "L09-U12.column.1.p4",
+          "type": "alternative",
+          "body": "科学哲学者デュエムについてのスタンフォード哲学百科事典の解説では、物理学で予測を確かめるとき、試したい一つの仮説だけをほかの想定から切り離せないという論点が紹介されています。予測と観測が食い違えば、どこかに問題があるとしても、それだけでどの想定を捨てるべきかは決まりません。どんな主張でもほかを調整すれば必ず守れるという意味でもありません。"
+        },
+        {
+          "id": "L09-U12.column.1.p5",
+          "type": "limitations",
+          "body": "資料館はこの考えを試す自作例です。担当者は入室記録を条件にした以上、その約束を守って札を外すことができます。一方、効果の説明まで捨てる前には、一人ずつ通った場合と二人で通った場合に記録がどう変わるかを試す理由があります。人数を正しく数え直して増加を確かめたとしても、道に迷う人が減ったからだと確かめるには、その途中の行動を観察する必要が残ります。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U12.column.1.c1",
+          "statement": "物理学での仮説検証について、予測の不成立だけでは、予測と検証に使ったどの想定に問題があったか一つに定まらないという議論がある。",
+          "status": "pedagogical_analogy",
+          "evidence": [
+            {
+              "sourceRef": "ucDisprove",
+              "locator": "§2.1 Against “Newtonian Method”: The Duhem Thesis",
+              "relation": "条件が成立すれば実行できる撤回の約束と、記録を人数に結び付ける別の仮定を要する仮説の検証を分けた。"
+            }
+          ],
+          "limitations": "資料館の計測は考え方を説明する作例。全分野・全主張に同じ議論が無条件で当てはまるとはしていない。",
+          "blockRef": "L09-U12.column.1.p4"
+        }
+      ],
+      "sourceRefs": [
+        "ucDisprove"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U12.column.2",
+      "title": "追加の調査は最大で何人の役に立つか",
+      "category": "意思決定と情報の価値",
+      "depth": "phenomenon",
+      "summaryQuestion": "採択を決める前に結果が完全に分かるとしても、判断に使える情報の価値がゼロになることがあるか。",
+      "requiredUnitRefs": [
+        "L09-U12"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U12-goal-reading",
+        "L09-U12-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "採択を決める前に結果が完全に分かるとしても、判断に使える情報の価値がゼロになることがあるか。",
+          "answerRefs": [
+            "L09-U12.column.2.p2",
+            "L09-U12.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U12.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U12.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U12.column.2.p1",
+          "type": "connection",
+          "body": "市民講座の場所を決める会議で、Let's assess the value of a better forecast.（予報の精度が上がることの価値を評価しましょう）と提案されました。屋外会場と屋内会場から一つだけ選べます。雨と晴れが半々で、晴れなら屋外で百人、雨なら屋外で二十人が参加すると見込みます。屋内は天気によらず七十人です。この例では参加人数の期待値だけを大きくしたいとします。"
+        },
+        {
+          "id": "L09-U12.column.2.p2",
+          "type": "mechanism",
+          "body": "天気が分からないうちに一つを選ぶなら、屋外は百人と二十人を半々で平均して六十人です。屋内なら七十人ですから、屋内を予約します。けれども予約前に当日の天気が必ず分かるとしたら、晴れの日の百人を諦める理由はなくなります。If it rains, we'll move indoors.（雨なら屋内に移ります）と言えるように、結果に応じて会場を選べます。"
+        },
+        {
+          "id": "L09-U12.column.2.p3",
+          "type": "evidence",
+          "body": "パデュー大学グローバルの意思決定教材では、状況ごとに最もよい結果を選んでから確率を掛けて足す場合と、先に各案の期待値を求めてその中の最大を選ぶ場合の差から、完全な情報の価値を求めます。金額の代わりに人数で考えると、晴れは百人、雨は七十人を選べるので平均は八十五人です。差の十五人が、天気が完全に分かれば増やせる参加人数の期待値です。"
+        },
+        {
+          "id": "L09-U12.column.2.p4",
+          "type": "alternative",
+          "body": "次は屋内会場を広げ、天気を問わず百十人が参加するとします。晴れでも雨でも屋内の方がよいので、先ほどと同じ予報があっても判断は変わりません。差はゼロです。最初の条件のままでも、予報が出る頃には予約を変えられずほかの対応もできないなら、会場を選ぶための価値はやはりゼロです。"
+        },
+        {
+          "id": "L09-U12.column.2.p5",
+          "type": "limitations",
+          "body": "十五人というのは、予報が外れず、聞いた後でどちらも選べ、調査のために参加の機会を失うこともないという仮定での上限です。ある一日にちょうど十五人増えるわけではありません。参加できる人の偏りや、講座の内容を変更できる利点まで含めれば別の評価になります。公聴会で調査の追加を求めるときは、どんな結果なら次に何を変えられるのかも同時に伝えましょう。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U12.column.2.c1",
+          "statement": "各状況に応じて選べる最良の結果の期待値と、情報がない状態で選べる最良の期待値との差により、完全な情報がもたらす価値を評価する。",
+          "status": "pedagogical_analogy",
+          "evidence": [
+            {
+              "sourceRef": "ucValue",
+              "locator": "Expected Monetary Value、Expected Value of Perfect Information、EVwPI の計算",
+              "relation": "金額の例を架空の参加人数に移し、結果によって会場を切り替えられる場合と選択が変わらない場合で差を計算した。"
+            }
+          ],
+          "limitations": "評価の基準を参加人数の期待値に限定し、確率と人数は仮定した。現実の予報の精度や調査の効果は推定しない。",
+          "blockRef": "L09-U12.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "ucValue"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

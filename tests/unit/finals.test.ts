@@ -42,12 +42,18 @@ test("four skills are required and neither threshold alone is enough", () => {
   expect(finalExam.safeParse({ ...exam, skillMinimum: 59 }).success).toBe(false);
 });
 test("the guide, both comprehension headings and examiner use the same answer languages", () => {
+  expect(exams.map((f) => f.levelRef).sort()).toEqual(
+    Array.from({ length: 10 }, (_, i) => "L0" + i),
+  );
   for (const f of exams) {
     const { paper, examiner } = examKit(f);
     const both = ["L07", "L08", "L09"].includes(f.levelRef);
     const language = both ? "日本語または英語" : "日本語";
     expect(/日本語または英語|英語または日本語/u.test(f.guide), f.id).toBe(both);
-    if (both) expect(f.guide).not.toMatch(/日本語で答え/u);
+    if (both)
+      expect(f.guide.replaceAll(/日本語または英語|英語または日本語/gu, "両言語")).not.toMatch(
+        /(?:日本語|英語)(?:のみ)?で答え/u,
+      );
     expect(paper).toContain("読解　英文を読み、" + language + "で答えます。");
     expect(paper).toContain("聴解　問題を先に読み、音声を2回聞いて" + language + "で答えます。");
     expect(examiner).toContain("読解と聴解の解答言語は" + language + "です。");

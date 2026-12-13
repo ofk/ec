@@ -1,0 +1,1610 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U10",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "aRespond",
+    "bMean",
+    "ucContrast",
+    "aComplex",
+    "aRepair",
+    "ngsl"
+  ],
+  "introduction": "提案を説明したところ、「それで利用者を締め出した理由は何ですか」と声が上がりました。答えるには、実際の変更と、その影響をどう見るかを分ける必要があります。発表者として自分の説明も修正し、質問者が次に何を判断できるようになるかまで考えましょう。",
+  "summary": "録音を聞き直し、訂正の前と後をそれぞれ一文にしてみます。どの事実を退けたか分かっても、元の心配が手つかずなら、答えられる部分を一つ戻します。次は自分の案に対する一番厳しい質問を作り、どんな追加資料なら自分の判断を動かすか英語で示します。",
+  "words": [
+    {
+      "id": "L09-U10.focus.respond",
+      "lemma": "respond",
+      "pos": "動詞",
+      "forms": [
+        "respond",
+        "responds",
+        "responded",
+        "responding"
+      ],
+      "ipa": "/rɪˈspɑnd/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U10-term-respond",
+        "rightsRef": "formant",
+        "sha256": "de39c791619b282b08c8eb742318374b7b9f7006945c0068b5853989f6784c4c",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "返答する",
+      "register": "質問や意見への返答です。respond to a question では何への返答かを to の後に置きます。発言の一部だけに先に答えるなら、その部分を名指しし、残る論点に戻ります。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1116。語義別の順位ではありません。",
+      "pattern": "Why did you close the reading room to visitors? // Let me respond to that. We closed the room, I mean the main entrance to the room. The side entrance stayed open. Are you asking whether visitors could find it?　一人目「なぜ来館者が閲覧室を利用できないよう閉めたのですか」。二人目「お答えします。閉めたのは部屋、というか部屋の正面入口です。脇の入口は開いていました。来館者がそこを見つけられたかというご質問ですか」。",
+      "exampleRef": "L09-U10.worked"
+    },
+    {
+      "id": "L09-U10.scene.misleading",
+      "lemma": "misleading",
+      "pos": "形容詞",
+      "forms": [
+        "misleading"
+      ],
+      "ipa": "/ˌmɪsˈlidɪŋ/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U10-term-misleading",
+        "rightsRef": "formant",
+        "sha256": "d08e056e459b5735c0c5934af01bae4844516cd5f41e0a828410c48af6d129e8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "誤解を招く",
+      "register": "同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "What makes the premise of the presentation misleading?　発表の前提のどんな点が誤解を招くのでしょうか。",
+      "exampleRef": "L09-U10.usage.misleading.example"
+    },
+    {
+      "id": "L09-U10.scene.premise",
+      "lemma": "premise",
+      "pos": "名詞",
+      "forms": [
+        "premise"
+      ],
+      "ipa": "/ˈprɛmɪs/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U10-term-premise",
+        "rightsRef": "formant",
+        "sha256": "8d71945aef670ec93a29c45d63e84c0b33a115f59ff138cede0918ca49fc7474",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "前提",
+      "register": "同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "selection": "NGSL 1.2 見出し順位 1973。語義別の順位ではありません。",
+      "pattern": "What makes the premise of the presentation misleading?　発表の前提のどんな点が誤解を招くのでしょうか。",
+      "exampleRef": "L09-U10.usage.misleading.example"
+    },
+    {
+      "id": "L09-U10.scene.challenge",
+      "lemma": "challenge",
+      "pos": "動詞",
+      "forms": [
+        "challenge",
+        "challenged"
+      ],
+      "ipa": "/ˈtʃælɪndʒ/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U10-term-challenge",
+        "rightsRef": "formant",
+        "sha256": "763db978d3b33dfc9124ace8dda3c138f0ffeec7e80a7b2c5d3d5e21b0d9ee09",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "疑問を呈する",
+      "register": "challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "selection": "NGSL 1.2 見出し順位 766。語義別の順位ではありません。",
+      "pattern": "Would the new data challenge that assumption?　新しいデータはその仮定を疑わせるでしょうか。",
+      "exampleRef": "L09-U10.usage.challenge.example"
+    },
+    {
+      "id": "L09-U10.scene.assumption",
+      "lemma": "assumption",
+      "pos": "名詞",
+      "forms": [
+        "assumption"
+      ],
+      "ipa": "/əˈsʌmpʃən/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U10-term-assumption",
+        "rightsRef": "formant",
+        "sha256": "2b5906b3e1268dd894539e69b568978480808bb9f00698d02fe2618fa6d60eab",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "仮定",
+      "register": "challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "selection": "NGSL 1.2 見出し順位 1855。語義別の順位ではありません。",
+      "pattern": "Would the new data challenge that assumption?　新しいデータはその仮定を疑わせるでしょうか。",
+      "exampleRef": "L09-U10.usage.challenge.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U10.spontaneous",
+      "form": "Let me respond to … . I mean … . ／ What I meant was that … .",
+      "meaning": "応答の対象を最初に絞ります。直前の自分の言い方を直したり具体化したりするときは I mean、少し前に言おうとしたことに戻るときは What I meant was that の後ろに主語と動詞を備えた文を置けます。",
+      "conditions": "質問に埋め込まれた事実を一度文にし、手元の資料と比べます。自分が誤解を招いた部分はその語句だけを補うか、一文に戻して訂正します。それから質問者が確かめたいことを仮の問いにし、答えがないときには確認方法を述べます。",
+      "contrast": "I mean the second proposal. はどの案かを指定します。What I meant was that the second proposal still needs work. は自分の判断を文で述べ直しています。相手の真意まで自分の判断で確定しません。",
+      "exampleRef": "L09-U10.worked"
+    },
+    {
+      "id": "L09-U10.usage.misleading",
+      "lexicalRefs": [
+        "L09-U10.scene.misleading",
+        "L09-U10.scene.premise"
+      ],
+      "form": "The question rests on a misleading premise about demand.",
+      "meaning": "その質問は需要に関する誤解を招く前提に立っています。",
+      "conditions": "同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "contrast": "What makes the premise of the presentation misleading?　発表の前提のどんな点が誤解を招くのでしょうか。",
+      "exampleRef": "L09-U10.usage.misleading.example"
+    },
+    {
+      "id": "L09-U10.usage.challenge",
+      "lexicalRefs": [
+        "L09-U10.scene.challenge",
+        "L09-U10.scene.assumption"
+      ],
+      "form": "One participant challenged our assumption that demand would remain stable.",
+      "meaning": "ある参加者が需要は安定し続けるという私たちの仮定に疑問を呈しました。",
+      "conditions": "challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "contrast": "Would the new data challenge that assumption?　新しいデータはその仮定を疑わせるでしょうか。",
+      "exampleRef": "L09-U10.usage.challenge.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U10.sound.spontaneous",
+      "rule": "言い直しで新しくなった語に強勢を移し、残る部分を軽く読みます。the main entrance, I mean the side entrance なら main と side が交替する場所を聞きます。",
+      "contrast": "I mean の直後に the などが来たら、最初の音に機械的に強勢を置かず、どこで内容が変わったかを追います。声の強さがあまり変わらなくても、言葉による訂正は成立します。",
+      "exampleRef": "L09-U10.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U10.worked",
+      "en": "Why did you close the reading room to visitors? // Let me respond to that. We closed the room, I mean the main entrance to the room. The side entrance stayed open. Are you asking whether visitors could find it?",
+      "ja": "一人目「なぜ来館者が閲覧室を利用できないよう閉めたのですか」。二人目「お答えします。閉めたのは部屋、というか部屋の正面入口です。脇の入口は開いていました。来館者がそこを見つけられたかというご質問ですか」。",
+      "analysis": "room に置いた強勢を言い直しで main entrance に移します。利用そのものを止めたという問いを修正しても、別の入口が見つけにくかった可能性は残ります。最後はその点を相手に確かめる問いです。",
+      "audio": {
+        "id": "L09-U10-line-0",
+        "rightsRef": "formant",
+        "sha256": "21adaa4ab54afd63860472a477ce8b7af1ab52a58c96fadd736bdf6662e8427f",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.spontaneous"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "gloss": "なぜ"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたは"
+        },
+        {
+          "surface": "close",
+          "gloss": "閉める"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "reading",
+          "gloss": "読書用の"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に対して、〜への、または動作を導く"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "Let",
+          "gloss": "〜させてほしい"
+        },
+        {
+          "surface": "me",
+          "gloss": "私が"
+        },
+        {
+          "surface": "respond",
+          "senseRef": "L09-U10.focus.respond"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に対して、〜への、または動作を導く"
+        },
+        {
+          "surface": "that",
+          "gloss": "そのこと、または説明を導く"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "closed",
+          "gloss": "閉めた"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "言いたいのは〜だ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "main",
+          "gloss": "正面の、主要な"
+        },
+        {
+          "surface": "entrance",
+          "gloss": "入口"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に対して、〜への、または動作を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "room",
+          "gloss": "部屋"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "side",
+          "gloss": "脇の"
+        },
+        {
+          "surface": "entrance",
+          "gloss": "入口"
+        },
+        {
+          "surface": "stayed",
+          "gloss": "〜のままだった"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた、開く"
+        },
+        {
+          "surface": "Are",
+          "gloss": "進行形を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたは"
+        },
+        {
+          "surface": "asking",
+          "gloss": "尋ねている"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "could",
+          "gloss": "〜できた"
+        },
+        {
+          "surface": "find",
+          "gloss": "見つける"
+        },
+        {
+          "surface": "it",
+          "gloss": "入口や冒頭の説明を指す"
+        }
+      ]
+    },
+    {
+      "id": "L09-U10.listening.1",
+      "en": "Let me respond to the question about timing. The show starts at seven. Sorry, I mean the doors open at seven. The first act starts at eight.",
+      "ja": "時刻のご質問にお答えします。公演は七時開始です。失礼しました、七時に開くのは扉です。第一幕は八時に始まります。",
+      "analysis": "訂正されたのは七時に何をするかです。時刻そのものを全て八時に直しません。",
+      "audio": {
+        "id": "L09-U10-line-1",
+        "rightsRef": "formant",
+        "sha256": "c3e0efe1aee570564ae09f05671e2dd6f875dc94e5651118e734b94b99c513cb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.spontaneous"
+      ],
+      "tokens": [
+        {
+          "surface": "Let",
+          "gloss": "〜させてほしい"
+        },
+        {
+          "surface": "me",
+          "gloss": "私が"
+        },
+        {
+          "surface": "respond",
+          "gloss": "返答する"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に対して、〜への、または動作を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "question",
+          "gloss": "質問"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "timing",
+          "gloss": "時刻"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "show",
+          "gloss": "公演"
+        },
+        {
+          "surface": "starts",
+          "gloss": "始まる"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻や場所を示す"
+        },
+        {
+          "surface": "seven",
+          "gloss": "七時"
+        },
+        {
+          "surface": "Sorry",
+          "gloss": "失礼しました"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "言いたいのは〜だ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "doors",
+          "gloss": "扉"
+        },
+        {
+          "surface": "open",
+          "gloss": "開いた、開く"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻や場所を示す"
+        },
+        {
+          "surface": "seven",
+          "gloss": "七時"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "act",
+          "gloss": "幕"
+        },
+        {
+          "surface": "starts",
+          "gloss": "始まる"
+        },
+        {
+          "surface": "at",
+          "gloss": "時刻や場所を示す"
+        },
+        {
+          "surface": "eight",
+          "gloss": "八時"
+        }
+      ]
+    },
+    {
+      "id": "L09-U10.listening.2",
+      "en": "Why have you stopped taking orders from small shops? // We still take their orders. What I meant was that we no longer deliver to individual shops. // So where do we collect the goods? // At the station, I mean the warehouse behind the station.",
+      "ja": "一人目「どうして小さな店からの注文を受けなくなったのですか」。二人目「ご注文は今も受けます。申し上げたかったのは、個別の店舗への配達を終了したということです」。一人目「ではどこで商品を受け取りますか」。二人目「駅で、正確には駅の裏の倉庫です」。",
+      "analysis": "注文することと運んでもらうことは別です。二つ目の I mean は場所をより細かく指定しています。",
+      "audio": {
+        "id": "L09-U10-line-2",
+        "rightsRef": "formant",
+        "sha256": "b7749261be653be0b648757db1b58ab71333dfb4eb3787c59d95465b77b20ce6",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.spontaneous"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "gloss": "なぜ"
+        },
+        {
+          "surface": "have",
+          "gloss": "完了を表す"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたは"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "取りやめた"
+        },
+        {
+          "surface": "taking",
+          "gloss": "受け付けること"
+        },
+        {
+          "surface": "orders",
+          "gloss": "注文"
+        },
+        {
+          "surface": "from",
+          "gloss": "〜から"
+        },
+        {
+          "surface": "small",
+          "gloss": "小さな"
+        },
+        {
+          "surface": "shops",
+          "gloss": "店"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "still",
+          "gloss": "今も"
+        },
+        {
+          "surface": "take",
+          "gloss": "受ける"
+        },
+        {
+          "surface": "their",
+          "gloss": "店の人たちからの"
+        },
+        {
+          "surface": "orders",
+          "gloss": "注文"
+        },
+        {
+          "surface": "What",
+          "gloss": "〜したこと、何"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "meant",
+          "gloss": "意図した"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "that",
+          "gloss": "そのこと、または説明を導く"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "no",
+          "gloss": "no longer で、もはや〜ない"
+        },
+        {
+          "surface": "longer",
+          "gloss": "no と合わせてもはや〜ない"
+        },
+        {
+          "surface": "deliver",
+          "gloss": "配達する"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜に対して、〜への、または動作を導く"
+        },
+        {
+          "surface": "individual",
+          "gloss": "個別の"
+        },
+        {
+          "surface": "shops",
+          "gloss": "店"
+        },
+        {
+          "surface": "So",
+          "gloss": "それでは"
+        },
+        {
+          "surface": "where",
+          "gloss": "どこで"
+        },
+        {
+          "surface": "do",
+          "gloss": "疑問文を作る"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "collect",
+          "gloss": "受け取る"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "goods",
+          "gloss": "商品"
+        },
+        {
+          "surface": "At",
+          "gloss": "時刻や場所を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "言いたいのは〜だ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "warehouse",
+          "gloss": "倉庫"
+        },
+        {
+          "surface": "behind",
+          "gloss": "裏に"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "station",
+          "gloss": "駅"
+        }
+      ]
+    },
+    {
+      "id": "L09-U10.listening.3",
+      "en": "I said the survey was complete. What I meant was that we had finished collecting responses. We haven't checked for duplicate entries yet. That may change the final count.",
+      "ja": "調査は終わったと言いましたが、言いたかったのは回答の収集を終えたことです。まだ記入の重複を調べていません。それによって最終件数が変わるかもしれません。",
+      "analysis": "complete に続く説明が範囲を狭めています。may は確認後に数が変わる余地を残します。",
+      "audio": {
+        "id": "L09-U10-line-3",
+        "rightsRef": "formant",
+        "sha256": "d659c7a78ad30c6b2c49736142b8b25d5fe0556fd7ca503d2b46d4f0c82714fd",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.spontaneous"
+      ],
+      "tokens": [
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "survey",
+          "gloss": "調査"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "complete",
+          "gloss": "完了した"
+        },
+        {
+          "surface": "What",
+          "gloss": "〜したこと、何"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "meant",
+          "gloss": "意図した"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった"
+        },
+        {
+          "surface": "that",
+          "gloss": "そのこと、または説明を導く"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "had",
+          "gloss": "過去の基準より前を示す"
+        },
+        {
+          "surface": "finished",
+          "gloss": "終えた"
+        },
+        {
+          "surface": "collecting",
+          "gloss": "集めること"
+        },
+        {
+          "surface": "responses",
+          "gloss": "回答"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "checked",
+          "gloss": "調べた"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜がないかを"
+        },
+        {
+          "surface": "duplicate",
+          "gloss": "重複した"
+        },
+        {
+          "surface": "entries",
+          "gloss": "記入、複数"
+        },
+        {
+          "surface": "yet",
+          "gloss": "まだ"
+        },
+        {
+          "surface": "That",
+          "gloss": "そのこと、または説明を導く"
+        },
+        {
+          "surface": "may",
+          "gloss": "〜かもしれない"
+        },
+        {
+          "surface": "change",
+          "gloss": "変える"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "final",
+          "gloss": "最終の"
+        },
+        {
+          "surface": "count",
+          "gloss": "件数"
+        }
+      ]
+    },
+    {
+      "id": "L09-U10.listening.4",
+      "en": "Why did you replace the guide with a recording? // We replaced the guide's introduction, I mean the first two minutes of it. The guide still takes questions. // Can visitors ask about a word while the recording is playing? // I haven't seen that tested.",
+      "ja": "一人目「なぜ案内人を録音に替えたのですか」。二人目「替えたのは案内人の冒頭の説明、正確には最初の二分間です。案内人は今も質問を受け付けます」。一人目「再生中でも来場者は言葉の意味を質問できますか」。二人目「それを試したところは見ていません」。",
+      "analysis": "見たことがないという返事は、試験が存在しないとも、質問できないとも言っていません。実演が可能な方法で補います。",
+      "audio": {
+        "id": "L09-U10-line-4",
+        "rightsRef": "formant",
+        "sha256": "57b2a6e0461f35bd2486484a1204c8ae75eb694d9fc07f0fc116c5c605a58345",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.spontaneous"
+      ],
+      "tokens": [
+        {
+          "surface": "Why",
+          "gloss": "なぜ"
+        },
+        {
+          "surface": "did",
+          "gloss": "過去の疑問を作る"
+        },
+        {
+          "surface": "you",
+          "gloss": "あなたが、あなたは"
+        },
+        {
+          "surface": "replace",
+          "gloss": "置き換える"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "with",
+          "gloss": "〜に替える"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "recording",
+          "gloss": "録音"
+        },
+        {
+          "surface": "We",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "replaced",
+          "gloss": "置き換えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "guide's",
+          "gloss": "案内人の"
+        },
+        {
+          "surface": "introduction",
+          "gloss": "冒頭の説明"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "mean",
+          "gloss": "言いたいのは〜だ"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "two",
+          "gloss": "二"
+        },
+        {
+          "surface": "minutes",
+          "gloss": "分"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の"
+        },
+        {
+          "surface": "it",
+          "gloss": "入口や冒頭の説明を指す"
+        },
+        {
+          "surface": "The",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "guide",
+          "gloss": "案内人"
+        },
+        {
+          "surface": "still",
+          "gloss": "今も"
+        },
+        {
+          "surface": "takes",
+          "gloss": "受け付ける"
+        },
+        {
+          "surface": "questions",
+          "gloss": "質問"
+        },
+        {
+          "surface": "Can",
+          "gloss": "〜できる"
+        },
+        {
+          "surface": "visitors",
+          "gloss": "来訪者"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜について"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "word",
+          "gloss": "単語"
+        },
+        {
+          "surface": "while",
+          "gloss": "〜している間"
+        },
+        {
+          "surface": "the",
+          "gloss": "対象を特定する"
+        },
+        {
+          "surface": "recording",
+          "gloss": "録音"
+        },
+        {
+          "surface": "is",
+          "gloss": "進行形を作る"
+        },
+        {
+          "surface": "playing",
+          "gloss": "再生されている"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "haven't",
+          "gloss": "まだ〜していない"
+        },
+        {
+          "surface": "seen",
+          "gloss": "見た"
+        },
+        {
+          "surface": "that",
+          "gloss": "そのこと、または説明を導く"
+        },
+        {
+          "surface": "tested",
+          "gloss": "試された"
+        }
+      ]
+    },
+    {
+      "id": "L09-U10.usage.misleading.example",
+      "en": "The question rests on a misleading premise about demand.",
+      "ja": "その質問は需要に関する誤解を招く前提に立っています。",
+      "analysis": "同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "audio": {
+        "id": "L09-U10-line-5",
+        "rightsRef": "formant",
+        "sha256": "a1b289ca47a5e8e22fe824786bafff875e36667991a3ecd27cc031fba64f6fe7",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.usage.misleading"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "question",
+          "gloss": "質問"
+        },
+        {
+          "surface": "rests",
+          "gloss": "on と合わせて基づく"
+        },
+        {
+          "surface": "on",
+          "gloss": "基づく対象を示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの、ある"
+        },
+        {
+          "surface": "misleading",
+          "senseRef": "L09-U10.scene.misleading"
+        },
+        {
+          "surface": "premise",
+          "senseRef": "L09-U10.scene.premise"
+        },
+        {
+          "surface": "about",
+          "gloss": "〜に関する"
+        },
+        {
+          "surface": "demand",
+          "gloss": "需要"
+        }
+      ]
+    },
+    {
+      "id": "L09-U10.usage.challenge.example",
+      "en": "One participant challenged our assumption that demand would remain stable.",
+      "ja": "ある参加者が需要は安定し続けるという私たちの仮定に疑問を呈しました。",
+      "analysis": "challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "audio": {
+        "id": "L09-U10-line-6",
+        "rightsRef": "formant",
+        "sha256": "04dc5bc30dffb0aa9375829a357541b2bb3780592cc44611ff0693c65d8249b3",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U10.usage.challenge"
+      ],
+      "tokens": [
+        {
+          "surface": "One",
+          "gloss": "ある一人の"
+        },
+        {
+          "surface": "participant",
+          "gloss": "参加者"
+        },
+        {
+          "surface": "challenged",
+          "senseRef": "L09-U10.scene.challenge"
+        },
+        {
+          "surface": "our",
+          "gloss": "私たちの"
+        },
+        {
+          "surface": "assumption",
+          "senseRef": "L09-U10.scene.assumption"
+        },
+        {
+          "surface": "that",
+          "gloss": "仮定の内容を導く"
+        },
+        {
+          "surface": "demand",
+          "gloss": "需要"
+        },
+        {
+          "surface": "would",
+          "gloss": "将来の予測を示す"
+        },
+        {
+          "surface": "remain",
+          "gloss": "〜のままでいる"
+        },
+        {
+          "surface": "stable",
+          "gloss": "安定した"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U10-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "Why did the panel dismiss every comment? The minutes show that it adopted two suggestions and left three open. 質問にそのまま理由を付ける問題を指摘し、答えを確かめられる問いに直してください。",
+      "answer": "The panel didn't dismiss every comment. Which suggestions did it adopt, and what remains open?",
+      "reason": "少なくとも二つは採用しており、全て退けたという前提が崩れます。残る三つも未決で、却下と決まっていません。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「自発的な説明・プレゼン・追質問」の手掛かりを探します。",
+      "answer": "Let me respond to … . I mean … . ／ What I meant was that … .",
+      "reason": "質問や意見への返答です。respond to a question では何への返答かを to の後に置きます。発言の一部だけに先に答えるなら、その部分を名指しし、残る論点に戻ります。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading",
+        "L09-U10-goal-listening",
+        "L09-U10-goal-writing",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.scene.misleading",
+        "L09-U10.scene.premise",
+        "L09-U10.scene.challenge",
+        "L09-U10.scene.assumption",
+        "L09-U10.spontaneous",
+        "L09-U10.usage.misleading",
+        "L09-U10.usage.challenge",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。一人目「なぜ来館者が閲覧室を利用できないよう閉めたのですか」。二人目「お答えします。閉めたのは部屋、というか部屋の正面入口です。脇の入口は開いていました。来館者がそこを見つけられたかというご質問ですか」。",
+      "answer": "Why did you close the reading room to visitors? // Let me respond to that. We closed the room, I mean the main entrance to the room. The side entrance stayed open. Are you asking whether visitors could find it?",
+      "reason": "room に置いた強勢を言い直しで main entrance に移します。利用そのものを止めたという問いを修正しても、別の入口が見つけにくかった可能性は残ります。最後はその点を相手に確かめる問いです。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading",
+        "L09-U10-goal-writing",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-completion",
+      "stage": "completion",
+      "prompt": "先ほどの自分の説明を一文で明確にします。What I ___ was ___ the trial covered one route. に meant と that を使います。ほかの路線への主張も付け加えてよいでしょうか。",
+      "answer": "What I meant was that the trial covered one route. 効果をほかの路線まで広げるには別の根拠が必要です。",
+      "reason": "What I meant が一つの主語で、その内容に当たる文を that から続けます。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading",
+        "L09-U10-goal-writing"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "言い直しを含む部分を復唱します。同じ時刻を残して変える情報を際立たせ、予定を二つ書いてください。",
+      "answer": "The show starts at seven. Sorry, I mean the doors open at seven. doors open を強めます。七時に開場、八時に第一幕が始まります。",
+      "reason": "訂正されたのは七時に何をするかです。時刻そのものを全て八時に直しません。　音声を確認　Let me respond to the question about timing. The show starts at seven. Sorry, I mean the doors open at seven. The first act starts at eight.　時刻のご質問にお答えします。公演は七時開始です。失礼しました、七時に開くのは扉です。第一幕は八時に始まります。",
+      "objectiveRefs": [
+        "L09-U10-goal-listening",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ],
+      "sentenceRef": "L09-U10.listening.1"
+    },
+    {
+      "id": "L09-U10.usage.misleading.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。その質問は需要に関する誤解を招く前提に立っています。",
+      "answer": "The question rests on a misleading premise about demand.",
+      "reason": "同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "objectiveRefs": [
+        "L09-U10-goal-writing",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.usage.misleading",
+        "L09-U10.scene.misleading",
+        "L09-U10.scene.premise"
+      ]
+    },
+    {
+      "id": "L09-U10.usage.challenge.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。ある参加者が需要は安定し続けるという私たちの仮定に疑問を呈しました。",
+      "answer": "One participant challenged our assumption that demand would remain stable.",
+      "reason": "challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "objectiveRefs": [
+        "L09-U10-goal-writing",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.usage.challenge",
+        "L09-U10.scene.challenge",
+        "L09-U10.scene.assumption"
+      ]
+    },
+    {
+      "id": "L09-U10-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "“Why end the pilot?” “The question is where to extend it.” 答え手が退けた前提は何ですか。",
+      "answer": "試行を終えるという前提です。",
+      "reason": "問いを延長する場所の選択に組み替えています。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading"
+      ],
+      "targets": [
+        "L09-U10.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-processing",
+      "stage": "processing",
+      "prompt": "At a public meeting a designer says, “We have removed the need for a receptionist. Visitors now print their own badges.” A resident asks, “Why have you dismissed the only person who could help visitors read the screen?”\n\nThe staffing plan assigns the receptionist to a desk beside the printer during the morning rush. For the rest of the day, visitors can press a button to call a member of staff. The button appears on the second screen, after visitors select a language.\n\nIn the trial, staff stood by the printer all afternoon. The report records that all twenty visitors printed badges. It does not say how many asked for help, or whether anyone tried the call button.\n\n発表者にも修正すべき点があります。雇用、作業、支援の違いを明示し、住民の懸念がどこまで解消されたかを英語で説明します。午後の運用に向け、今の成功件数では判定できない点を試す方法も提案します。",
+      "answer": "Let me correct my opening remark. What I meant was that visitors can print badges themselves. The plan still assigns the receptionist to the morning desk. It doesn't report a dismissal. In the afternoon a visitor may need help even to reach the call button. All twenty trial visitors printed badges with staff nearby. I would test whether visitors can find help from the first screen when nobody is standing beside them.",
+      "reason": "職員が近くにいる状態の結果から、離れた職員を自力で呼べるかは分かりません。誰も手助けを必要としないとも、解雇があったとも言えません。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-audio-task-1",
+      "stage": "listening",
+      "prompt": "最初の問いで訂正された部分と、次の問いへの最終回答を答えます。どの語を強めて受取場所を伝え直しますか。",
+      "answer": "受注は続き、個別配達が終了しました。受け取りは駅の裏の倉庫です。warehouse を強めます。",
+      "reason": "注文することと運んでもらうことは別です。二つ目の I mean は場所をより細かく指定しています。　音声を確認　Why have you stopped taking orders from small shops? // We still take their orders. What I meant was that we no longer deliver to individual shops. // So where do we collect the goods? // At the station, I mean the warehouse behind the station.　一人目「どうして小さな店からの注文を受けなくなったのですか」。二人目「ご注文は今も受けます。申し上げたかったのは、個別の店舗への配達を終了したということです」。一人目「ではどこで商品を受け取りますか」。二人目「駅で、正確には駅の裏の倉庫です」。",
+      "objectiveRefs": [
+        "L09-U10-goal-listening"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ],
+      "sentenceRef": "L09-U10.listening.2"
+    },
+    {
+      "id": "L09-U10-writing",
+      "stage": "writing",
+      "prompt": "「広報を全て自動化した」と発表した直後に、「誤りがあったら誰にも止められないのですか」と聞かれました。実際には公開時刻の設定だけを自動化し、責任者が公開前に取り消せます。公開後の訂正手順は確認中です。自分の発言と質問の前提を順に修正し、次の確認先も英語で提案してください。",
+      "answer": "What I meant was that the system sets the publication time automatically. The editor can still cancel a post before it appears. I'm checking how to correct an error after publication. Could we ask the editor to walk us through that procedure?",
+      "reason": "全作業を自動化したという自己の発言を先に直します。取り消せる時点を示し、掲載後の権限までは保証しません。",
+      "objectiveRefs": [
+        "L09-U10-goal-writing"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-speaking",
+      "stage": "speaking",
+      "prompt": "会場案内の説明会です。「なぜ案内図を廃止したのですか」と問われました。発表で言うつもりだったのは紙の地図の配布終了で、壁の地図は残ります。変更した点を際立たせて英語で応じます。「では地図を持ち歩けないのか」と続いたら、代わりの方法を一つ挙げ、利用できるかどうかを確かめる手順を述べます。",
+      "answer": "What I meant was that we've stopped handing out paper maps. The maps on the walls are still there. I see why you'd want a copy to take with you. A photo might help. Let me check with the staff whether photography is allowed here.",
+      "reason": "handing out と paper を際立たせて配布終了と全面撤去を区別します。携帯したいという希望に応じ、撮影の可否は会場側に確認するまで保留します。",
+      "objectiveRefs": [
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。一人目「なぜ来館者が閲覧室を利用できないよう閉めたのですか」。二人目「お答えします。閉めたのは部屋、というか部屋の正面入口です。脇の入口は開いていました。来館者がそこを見つけられたかというご質問ですか」。",
+      "answer": "Why did you close the reading room to visitors? // Let me respond to that. We closed the room, I mean the main entrance to the room. The side entrance stayed open. Are you asking whether visitors could find it?",
+      "reason": "言い直しで新しくなった語に強勢を移し、残る部分を軽く読みます。the main entrance, I mean the side entrance なら main と side が交替する場所を聞きます。",
+      "objectiveRefs": [
+        "L09-U10-goal-listening",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ],
+      "sentenceRef": "L09-U10.worked"
+    },
+    {
+      "id": "L09-U10-audio-task-2",
+      "stage": "revisit",
+      "prompt": "完了した段階と残る作業を述べ、件数の修正が確定か答えます。",
+      "answer": "収集は終了、重複の確認は未了です。件数の変更は可能性だけです。",
+      "reason": "complete に続く説明が範囲を狭めています。may は確認後に数が変わる余地を残します。　音声を確認　I said the survey was complete. What I meant was that we had finished collecting responses. We haven't checked for duplicate entries yet. That may change the final count.　調査は終わったと言いましたが、言いたかったのは回答の収集を終えたことです。まだ記入の重複を調べていません。それによって最終件数が変わるかもしれません。",
+      "objectiveRefs": [
+        "L09-U10-goal-listening",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ],
+      "sentenceRef": "L09-U10.listening.3"
+    },
+    {
+      "id": "L09-U10.usage.misleading.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。発表の前提のどんな点が誤解を招くのでしょうか。",
+      "answer": "What makes the premise of the presentation misleading?",
+      "reason": "最初の用例と比べましょう。The question rests on a misleading premise about demand.　同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "objectiveRefs": [
+        "L09-U10-goal-writing"
+      ],
+      "targets": [
+        "L09-U10.usage.misleading",
+        "L09-U10.scene.misleading",
+        "L09-U10.scene.premise"
+      ]
+    },
+    {
+      "id": "L09-U10.usage.challenge.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。新しいデータはその仮定を疑わせるでしょうか。",
+      "answer": "Would the new data challenge that assumption?",
+      "reason": "最初の用例と比べましょう。One participant challenged our assumption that demand would remain stable.　challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "objectiveRefs": [
+        "L09-U10-goal-writing"
+      ],
+      "targets": [
+        "L09-U10.usage.challenge",
+        "L09-U10.scene.challenge",
+        "L09-U10.scene.assumption"
+      ]
+    },
+    {
+      "id": "L09-U10-read-revisit",
+      "stage": "revisit",
+      "prompt": "Let me put that differently. We can meet the deadline, provided the review starts today. 無条件で約束しましたか。",
+      "answer": "今日審査が始まる場合に間に合うと述べただけです。",
+      "reason": "言い直しの後の provided 以下を省くと確約の範囲が変わります。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading"
+      ],
+      "targets": [
+        "L09-U10.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10-audio-task-3",
+      "stage": "transfer",
+      "prompt": "変更範囲と残る心配を英語のメモにします。発表者としてその場で試せる確認を提案し、結果によってどう案を修正するか答えます。",
+      "answer": "A recording replaces only the first two minutes of the introduction. The guide still takes questions. Can people ask for help during playback? Let's try asking about a word now. If the guide can't hear us, we could pause the recording for questions.",
+      "reason": "見たことがないという返事は、試験が存在しないとも、質問できないとも言っていません。実演が可能な方法で補います。　音声を確認　Why did you replace the guide with a recording? // We replaced the guide's introduction, I mean the first two minutes of it. The guide still takes questions. // Can visitors ask about a word while the recording is playing? // I haven't seen that tested.　一人目「なぜ案内人を録音に替えたのですか」。二人目「替えたのは案内人の冒頭の説明、正確には最初の二分間です。案内人は今も質問を受け付けます」。一人目「再生中でも来場者は言葉の意味を質問できますか」。二人目「それを試したところは見ていません」。",
+      "objectiveRefs": [
+        "L09-U10-goal-listening",
+        "L09-U10-goal-writing",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ],
+      "sentenceRef": "L09-U10.listening.4"
+    },
+    {
+      "id": "L09-U10-transfer",
+      "stage": "transfer",
+      "prompt": "イベントの記録です。The organizers moved the debate indoors. Two schools joined by video. One school sent a written statement. The minutes record no vote on future meetings. 質問は Why did you permanently exclude schools from the debate? です。記録にない点を英語で訂正し、書面を出した学校の生徒と話すときの問いを作ります。さらに「送れたなら発言の機会は平等ですね」と言われたら、何を確かめるか答えてください。",
+      "answer": "The minutes show some participation by schools and no vote on future meetings. I'd like to ask the students whether they could respond to other speakers. Sending a statement doesn't establish that they had the same chance to reply. We should check whether it was read aloud and whether follow-up questions were allowed.",
+      "reason": "参加方法の違いを消さず、参加できたことと応答できたことを分けます。今後の恒久的な方針もこの記録では確かめられません。",
+      "objectiveRefs": [
+        "L09-U10-goal-reading",
+        "L09-U10-goal-writing",
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.focus.respond",
+        "L09-U10.spontaneous",
+        "L09-U10.sound.spontaneous"
+      ]
+    },
+    {
+      "id": "L09-U10.usage.misleading.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。聞き手があなたの前提は誤解を招くと言いました。比較期間を明示して言い直してください。",
+      "answer": "A listener calls your premise misleading. Restate it with the comparison period made explicit.",
+      "reason": "最初の用例と比べましょう。The question rests on a misleading premise about demand.　同じ数値でも期間や母集団を省くと misleading になり得ます。premise は推論の出発点です。どこまで同意できるかを示して問いに答えます。",
+      "objectiveRefs": [
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.usage.misleading",
+        "L09-U10.scene.misleading",
+        "L09-U10.scene.premise"
+      ]
+    },
+    {
+      "id": "L09-U10.usage.challenge.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。話者の動機を疑うことなく、その仮定に異論を述べてください。",
+      "answer": "Challenge the speaker's assumption without questioning her motives.",
+      "reason": "最初の用例と比べましょう。One participant challenged our assumption that demand would remain stable.　challenge an assumption で検討を迫る相手は仮定の中身です。that 以下で仮定の内容を取り出すと、反論の焦点を絞れます。",
+      "objectiveRefs": [
+        "L09-U10-goal-speaking"
+      ],
+      "targets": [
+        "L09-U10.usage.challenge",
+        "L09-U10.scene.challenge",
+        "L09-U10.scene.assumption"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U10.column.1",
+      "title": "理由を聞かれる前に、何を認めたか",
+      "category": "議論の分析・質問の前提",
+      "depth": "phenomenon",
+      "summaryQuestion": "Why did you waste a week on this test? と聞かれ、試験の目的を述べるだけで十分か。",
+      "requiredUnitRefs": [
+        "L09-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U10-goal-reading",
+        "L09-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "Why did you waste a week on this test? と聞かれ、試験の目的を述べるだけで十分か。",
+          "answerRefs": [
+            "L09-U10.column.1.p2",
+            "L09-U10.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U10.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U10.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U10.column.1.p1",
+          "type": "connection",
+          "body": "新しい案内板の試験に一週間かけたところ、「なぜこの試験に一週間を無駄にしたのですか」と質問されました。To see whether people could find the exit.（出口を見つけられるか調べるためです）と即答します。この返答を聞いた人が「本人も無駄だったと認めた」と議事録に書きました。どの部分なら発表者自身の言葉で裏付けられますか。"
+        },
+        {
+          "id": "L09-U10.column.1.p2",
+          "type": "mechanism",
+          "body": "問いを一度ばらしてみます。試験に一週間を使ったこと、その時間が無駄だったという評価、実施した目的の三つです。最後の一つだけを尋ねるのに waste という動詞は要りません。Why did you spend a week on this test? と替えると、同じ返答を一字も変えずに使えます。すると、目的を尋ねる部分にちゃんと答えたというだけで、評価にも賛成したことにはできません。"
+        },
+        {
+          "id": "L09-U10.column.1.p3",
+          "type": "evidence",
+          "body": "ダウデンによる論理的な誤りの解説は、問いの立て方によって、まさに争点となるはずの主張を前提に組み込んでしまう例を扱っています。この形が問題を生むのは、一つの質問文の中に、返答してほしいことと、既に片付いたかのように扱われる争点が同居できるからです。反論しなかったことと、積極的に同意したことを区別する必要があります。"
+        },
+        {
+          "id": "L09-U10.column.1.p4",
+          "type": "alternative",
+          "body": "ここで逆に、waste が入った問いは常に不当だと決めてみます。発表者が先に We wasted a week testing the old sign by mistake.（間違って古い看板を試し、一週間を無駄にしました）と述べていたらどうでしょう。今度は当人が評価まで表明しています。次の人がその語を引き取るだけなら、評価を一方的に押し付けたという説明は弱くなります。"
+        },
+        {
+          "id": "L09-U10.column.1.p5",
+          "type": "limitations",
+          "body": "最初の議事録に戻ると、発表者の返事から直接記録できるのは出口の見つけやすさを調べるという目的です。一週間に見合う結果を得たかまで説明するには、試験で案内のどこを変え、何人の迷いが解消したかなどが必要です。質問者の悪意を仮定する必要もありません。Did the results justify a full week of testing? と受け直せば、評価の根拠そのものを次の議題にできます。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U10.column.1.c1",
+          "statement": "争いのある主張を質問の表現自体に前提として織り込むと、論点を先取りする場合がある。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aComplex",
+              "locator": "Fallacies、Complex Question の定義と例への説明",
+              "relation": "評価を含む動詞を替えても同じ短い返事が通るかを試し、その評価に先に同意していた場合とも比較した。"
+            }
+          ],
+          "limitations": "一語を発しただけで話し手の悪意や聞き手の同意の有無まで決まるわけではない。",
+          "blockRef": "L09-U10.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aComplex"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U10.column.2",
+      "title": "訂正の言葉は目立つはずか",
+      "category": "発話の修復と韻律",
+      "depth": "phenomenon",
+      "summaryQuestion": "言い直した語をあまり強く発音しなかった人は、単に説明を詳しくしただけだと考えてよいか。",
+      "requiredUnitRefs": [
+        "L09-U10"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U10-goal-reading",
+        "L09-U10-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "言い直した語をあまり強く発音しなかった人は、単に説明を詳しくしただけだと考えてよいか。",
+          "answerRefs": [
+            "L09-U10.column.2.p2",
+            "L09-U10.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U10.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U10.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U10.column.2.p1",
+          "type": "connection",
+          "body": "案内係が The bus leaves at five, I mean at six. と言います。六時を五時と言い間違えたのなら、six は目立たせたいところです。別の日には The bus leaves in the evening, I mean at six. と言いました。夕方という大まかな説明を六時に絞りました。二日とも訂正の目印を six の上に書きますか。二つの six が同じ調子だったら、違いを聞き逃したことになるでしょうか。"
+        },
+        {
+          "id": "L09-U10.column.2.p2",
+          "type": "mechanism",
+          "body": "一度目は同じ便に二つの異なる出発時刻が当てられており、一方を残すために他方を退ける必要があります。二度目は、六時を夕方に含めて話しているなら二通りの言い方がともに成り立ちます。この違いを音で示す人がいるとすれば、最初のような訂正で、言い直す前と後の声の違いが多く現れそうです。"
+        },
+        {
+          "id": "L09-U10.column.2.p3",
+          "type": "evidence",
+          "body": "レヴェルトとカトラーは、オランダ語を母語とする成人に図を説明してもらった資料から、一語を直した例を調べました。二人の判定者は、高さや強さ、長さから、直す前後の言い方に目立つ違いがあるかを独立に判定しました。四百十二件のうち判定の一致した二百九十九件では、誤りを直すときに違いが付いたものは約五三％で、文脈により合う表現に直すときは約一九％でした。"
+        },
+        {
+          "id": "L09-U10.column.2.p4",
+          "type": "alternative",
+          "body": "すると、一度目のような訂正でさえ、ほぼ半分はこの目印がありません。逆に、説明を適切にする言い直しにも目印はあります。原典の表では、目印がなかったもののうち、誤りの訂正が百八件、表現を調整したものが五十七件でした。この標本では、印がないときは誤りの訂正ではないという予想をすると、当たるよりも外れる方が多くなります。"
+        },
+        {
+          "id": "L09-U10.column.2.p5",
+          "type": "limitations",
+          "body": "目印が付く割合を二種類の訂正で比べることと、印のない一例をどちらに分類するかは違う問題です。判定が分かれた資料はこの計算に含まず、英語のバスの案内に同じ比率を移せるわけでもありません。発表で訂正を伝える練習なら six を目立たせる工夫ができます。聞き手になったら、時刻の言葉が両方成り立つかも確かめ、曖昧なときには最終時刻を尋ね直します。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U10.column.2.c1",
+          "statement": "判定の一致したオランダ語の修復例で、韻律上の目印がある割合は誤りの訂正で約五三％、表現の調整で約一九％だった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "aRepair",
+              "locator": "Levelt・Cutler §2 判定方法と §4.1 表3の内訳",
+              "relation": "目印がない場合に限った内訳も計算し、言い直しの種類から予測する場合と、聞いた印から分類を逆算する場合を比べた。"
+            }
+          ],
+          "limitations": "英語での数値や特定の案内人の意図は推定できず、高さ、強さ、長さのうち一つだけで判断した研究でもない。",
+          "blockRef": "L09-U10.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "aRepair"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

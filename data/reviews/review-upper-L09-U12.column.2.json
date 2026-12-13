@@ -1,0 +1,45 @@
+{
+  "id": "review-upper-L09-U12.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U12.column.2",
+  "contentHash": "c3994f402aea0a9fccef1c5b1717b91df2b0bd0387f17d0767e3fb8ed1bc3449",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucValue",
+      "locator": "Purdue University Global、Module 4 Decision Theory の EMV、EVwPI、EVPI",
+      "check": "状態ごとの最大利得を確率で重み付けし、その合計から情報を得る前の最大期待利得を引く計算を確認。金額から参加者数に置き換えても期待値の目的が明示されている。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解の on や to に面や方向を示す旧語注が残り、in と at も状況が不明瞭だった。",
+      "resolution": "記録の根拠、地上階、合意、書面、季節と曜日、祭りの場、廃棄物を減らす目的を文別の語注で再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "補助金資料の五十枠と十枠の区別、祭りの今年と昨年で重量記録の範囲が違うことが明示されていなかった。",
+      "resolution": "五十枠は再参加者用に確保と明記。今年の廃棄物だけが全内訳となり、昨年の包装分を確認する根拠が明らかになった。",
+      "blocking": false
+    },
+    {
+      "problem": "最初のコラムの出典が例の計算段落を指していた。",
+      "resolution": "物理学における検証とその適用範囲を説明する第四段落に参照を合わせた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 24,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "半々の天気で予約前の最適値70人と天気別の最適値の平均85人を再計算。屋内が常に優れる場合と予約後で選び直せない場合で価値ゼロの理由を分ける。完全情報の上限を当日の実人数や不完全な予報の効果に読み替えない。"
+}

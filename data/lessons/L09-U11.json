@@ -1,0 +1,1573 @@
+{
+  "schemaVersion": 1,
+  "id": "L09-U11",
+  "rightsRef": "author",
+  "sourceRefs": [
+    "bIntegrate",
+    "bSynth",
+    "bNetwork",
+    "bDirect",
+    "ngsl"
+  ],
+  "introduction": "新しい案内板の導入に向けて、市の職員とボランティアの報告が集まりました。迷う人が減ったという実感と、案内所の記録が食い違うようです。引用に声の変化を付けて読み、誰がどの地点で何を観察したかを確かめ、次に試す価値のある案を選びます。",
+  "summary": "資料ごとの確かな情報を先に示し、組み合わせて初めて言えることを別の文で述べられましたか。結論を一つ選んで、どの資料を外すとその結論を保てなくなるか調べます。音読では、他人の発言と自分の評価の境目に印を付け、出典を聞き直さずに済むように読み分けます。",
+  "words": [
+    {
+      "id": "L09-U11.focus.integrate",
+      "lemma": "integrate",
+      "pos": "動詞",
+      "forms": [
+        "integrate",
+        "integrates",
+        "integrated",
+        "integrating"
+      ],
+      "ipa": "/ˈɪntəˌɡreɪt/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 3,
+      "audio": {
+        "id": "L09-U11-term-integrate",
+        "rightsRef": "formant",
+        "sha256": "ed704cdae9e8065326c5e92e7d002f557f9fd15c73ea1700fcb6d6c76ef29ec9",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "複数の情報などを統合する",
+      "register": "integrate A with B で二種類を結び付けて使うこと、integrate A into B で全体の中に一つを組み込むことを示せます。単に資料を順番に読み上げる以上の働きを示すときに使います。",
+      "selection": "本章の重点語。NGSL 1.2 見出し順位 1955。語義別の順位ではありません。",
+      "pattern": "Let's integrate the two reports. The volunteer said, “I saw fewer people turn back at the gate.” The desk recorded more requests for maps. Taken together, these findings suggest that the gate and the desk need separate checks.　二つの報告を合わせて考えます。ボランティアは「私が見た限り、門で引き返す人が以前より少なかったです」と言いました。案内所では地図を求める件数が増えたと記録しています。合わせて考えると、門と案内所を別々に確かめる必要がありそうです。",
+      "exampleRef": "L09-U11.worked"
+    },
+    {
+      "id": "L09-U11.scene.corroborate",
+      "lemma": "corroborate",
+      "pos": "動詞",
+      "forms": [
+        "corroborate",
+        "corroborated"
+      ],
+      "ipa": "/kəˈrɑbəˌreɪt/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U11-term-corroborate",
+        "rightsRef": "formant",
+        "sha256": "b20ce153f5cc8d0687ae5ed19b83b035465d3ab033496467018f136ec8eb14cb",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "裏付ける",
+      "register": "独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Which figures corroborate the reported discrepancy?　報告された食い違いを裏付ける数字はどれですか。",
+      "exampleRef": "L09-U11.usage.corroborate.example"
+    },
+    {
+      "id": "L09-U11.scene.discrepancy",
+      "lemma": "discrepancy",
+      "pos": "名詞",
+      "forms": [
+        "discrepancy"
+      ],
+      "ipa": "/dɪˈskrɛpənsi/",
+      "stress": "第2音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U11-term-discrepancy",
+        "rightsRef": "formant",
+        "sha256": "54103668e0726cd5dde52e8f999636da327269530774b362d8c82fed46ca35aa",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "食い違い",
+      "register": "独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Which figures corroborate the reported discrepancy?　報告された食い違いを裏付ける数字はどれですか。",
+      "exampleRef": "L09-U11.usage.corroborate.example"
+    },
+    {
+      "id": "L09-U11.scene.anecdotal",
+      "lemma": "anecdotal",
+      "pos": "形容詞",
+      "forms": [
+        "anecdotal"
+      ],
+      "ipa": "/ˌænɪkˈdoʊtəl/",
+      "stress": "第3音節に主な強勢があります。",
+      "syllables": 4,
+      "audio": {
+        "id": "L09-U11-term-anecdotal",
+        "rightsRef": "formant",
+        "sha256": "7af2cf48f3cf73967afc0e53922b406f25d258f489ec88f3de21ac6fe3a46444",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "個別の体験談に基づく",
+      "register": "anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Are the findings consistent with the anecdotal evidence?　調査結果は体験談による情報と一致していますか。",
+      "exampleRef": "L09-U11.usage.anecdotal.example"
+    },
+    {
+      "id": "L09-U11.scene.findings",
+      "lemma": "findings",
+      "pos": "名詞",
+      "forms": [
+        "findings"
+      ],
+      "ipa": "/ˈfaɪndɪŋz/",
+      "stress": "第1音節に主な強勢があります。",
+      "syllables": 2,
+      "audio": {
+        "id": "L09-U11-term-findings",
+        "rightsRef": "formant",
+        "sha256": "4aa6478129a570f7c5d138b0eefaf3fb43b79f9035b92bfc6dd435364ef2c61a",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "meaning": "調査結果",
+      "register": "anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "selection": "課題の文脈で選んだ補充語です。",
+      "pattern": "Are the findings consistent with the anecdotal evidence?　調査結果は体験談による情報と一致していますか。",
+      "exampleRef": "L09-U11.usage.anecdotal.example"
+    }
+  ],
+  "constructions": [
+    {
+      "id": "L09-U11.integrate",
+      "form": "A reports that …　B records …　Taken together, these findings suggest that …",
+      "meaning": "資料を主語にしてそれぞれから読み取った点を先に述べます。続いて、これらを合わせて考えると何が言えそうかを示します。these findings は前で述べた複数の観察結果を受けます。",
+      "conditions": "何を知りたいかを先に決め、それに直接答える記録と、関係はあるものの別のことを測った資料を区別します。例えば到着時刻は到着記録、説明を聞いて安心したかは本人の発言に戻ります。同じ資料でも問いによって証拠の強さが変わります。",
+      "contrast": "The log shows that the door opened. は記録にある動作です。The door opened because the room was hot. のように理由まで付けるなら、記録に温度や開けた人の判断の裏付けがあるかを別に調べます。",
+      "exampleRef": "L09-U11.worked"
+    },
+    {
+      "id": "L09-U11.usage.corroborate",
+      "lexicalRefs": [
+        "L09-U11.scene.corroborate",
+        "L09-U11.scene.discrepancy"
+      ],
+      "form": "The logs corroborate her account of the discrepancy.",
+      "meaning": "記録は食い違いについての彼女の説明を裏付けています。",
+      "conditions": "独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "contrast": "Which figures corroborate the reported discrepancy?　報告された食い違いを裏付ける数字はどれですか。",
+      "exampleRef": "L09-U11.usage.corroborate.example"
+    },
+    {
+      "id": "L09-U11.usage.anecdotal",
+      "lexicalRefs": [
+        "L09-U11.scene.anecdotal",
+        "L09-U11.scene.findings"
+      ],
+      "form": "The findings differ from earlier anecdotal reports.",
+      "meaning": "調査結果は以前の体験談に基づく報告とは異なります。",
+      "conditions": "anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "contrast": "Are the findings consistent with the anecdotal evidence?　調査結果は体験談による情報と一致していますか。",
+      "exampleRef": "L09-U11.usage.anecdotal.example"
+    }
+  ],
+  "phonology": [
+    {
+      "id": "L09-U11.sound.integration",
+      "rule": "She said の後に短い切れ目を置き、本人の言葉を直接引用する部分で、声の高さの動く幅を広げてみます。自分の意見に移るときは一度区切り、I think などを添えて戻ります。",
+      "contrast": "声の高さを動かす幅と、全体に高い声で話すことは別です。一人が声を変えても、いま会話に加わった人が増えたとは限りません。合成音声の調子だけに頼らず、said の主語と引用内の I が誰かを照合します。",
+      "exampleRef": "L09-U11.worked"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "L09-U11.worked",
+      "en": "Let's integrate the two reports. The volunteer said, “I saw fewer people turn back at the gate.” The desk recorded more requests for maps. Taken together, these findings suggest that the gate and the desk need separate checks.",
+      "ja": "二つの報告を合わせて考えます。ボランティアは「私が見た限り、門で引き返す人が以前より少なかったです」と言いました。案内所では地図を求める件数が増えたと記録しています。合わせて考えると、門と案内所を別々に確かめる必要がありそうです。",
+      "analysis": "said の後は声の幅を広げ、I をボランティアの発言として読みます。地図の希望と門で引き返す動作は同じものを数えていません。最後の一文は二資料を読んだ人の提案で、案内板の効果の断定ではありません。",
+      "audio": {
+        "id": "L09-U11-line-0",
+        "rightsRef": "formant",
+        "sha256": "6a73328b850e10e07ce9dcd43d72e8c96c63ba22065983b606079ecb81d54c25",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.integrate"
+      ],
+      "tokens": [
+        {
+          "surface": "Let's",
+          "gloss": "〜しましょう"
+        },
+        {
+          "surface": "integrate",
+          "senseRef": "L09-U11.focus.integrate"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "two",
+          "gloss": "二つの"
+        },
+        {
+          "surface": "reports",
+          "gloss": "報告"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "volunteer",
+          "gloss": "ボランティア"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "saw",
+          "gloss": "見た"
+        },
+        {
+          "surface": "fewer",
+          "gloss": "以前より少ない"
+        },
+        {
+          "surface": "people",
+          "gloss": "人々"
+        },
+        {
+          "surface": "turn",
+          "gloss": "back と合わせて引き返す"
+        },
+        {
+          "surface": "back",
+          "gloss": "turn と合わせて引き返す"
+        },
+        {
+          "surface": "at",
+          "gloss": "〜で"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "desk",
+          "gloss": "案内所"
+        },
+        {
+          "surface": "recorded",
+          "gloss": "記録した"
+        },
+        {
+          "surface": "more",
+          "gloss": "より多くの"
+        },
+        {
+          "surface": "requests",
+          "gloss": "要望"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を求める・対象を示す"
+        },
+        {
+          "surface": "maps",
+          "gloss": "地図"
+        },
+        {
+          "surface": "Taken",
+          "gloss": "together と合わせて総合すると"
+        },
+        {
+          "surface": "together",
+          "gloss": "一緒に"
+        },
+        {
+          "surface": "these",
+          "gloss": "これらの"
+        },
+        {
+          "surface": "findings",
+          "gloss": "調査で分かったこと"
+        },
+        {
+          "surface": "suggest",
+          "gloss": "〜ではないかと示す"
+        },
+        {
+          "surface": "that",
+          "gloss": "内容を導く"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "gate",
+          "gloss": "門"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "desk",
+          "gloss": "案内所"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "separate",
+          "gloss": "別個の"
+        },
+        {
+          "surface": "checks",
+          "gloss": "確認"
+        }
+      ]
+    },
+    {
+      "id": "L09-U11.listening.1",
+      "en": "The driver said, “I stopped twice.” The ticket machine recorded one sale. I think we need the route log.",
+      "ja": "運転手は「二度停車しました」と言いました。券売機の記録は販売一件です。私たちには運行記録が必要だと思います。",
+      "analysis": "最初の I は運転手、次の I は報告している人です。停車回数と販売件数は違っても矛盾しません。",
+      "audio": {
+        "id": "L09-U11-line-1",
+        "rightsRef": "formant",
+        "sha256": "5f5729f4d7d417a0250b00b7960b43d318b1a4bd860a2fe4e74f20f7159f2a44",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.integrate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "driver",
+          "gloss": "運転手"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "stopped",
+          "gloss": "停車した"
+        },
+        {
+          "surface": "twice",
+          "gloss": "二度"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "ticket",
+          "gloss": "切符用の"
+        },
+        {
+          "surface": "machine",
+          "gloss": "機械"
+        },
+        {
+          "surface": "recorded",
+          "gloss": "記録した"
+        },
+        {
+          "surface": "one",
+          "gloss": "一件の・一時"
+        },
+        {
+          "surface": "sale",
+          "gloss": "販売"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "think",
+          "gloss": "思う"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "need",
+          "gloss": "必要とする"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "route",
+          "gloss": "経路"
+        },
+        {
+          "surface": "log",
+          "gloss": "記録"
+        }
+      ]
+    },
+    {
+      "id": "L09-U11.listening.2",
+      "en": "The keeper told me, “I found six nests near the river.” The map shows four. // When was it drawn? // In April. Her visit was in May. // Then we should check whether the map covers both banks.",
+      "ja": "一人目「管理人が『川近くで六つの巣を見つけました』と言っていました。地図には四つ載っています」。二人目「いつ作った地図ですか」。一人目「四月です。管理人が訪れたのは五月です」。二人目「それなら、地図が両岸を扱っているか確かめるべきですね」。",
+      "analysis": "訪問と地図作成の時点に加え、川のどちら側を調べたかが不明です。四月に全ての巣を数えたとも述べていません。",
+      "audio": {
+        "id": "L09-U11-line-2",
+        "rightsRef": "formant",
+        "sha256": "e39fb4995d97aa6241341d60c60dc20fe5a1edb1658b76b438c47873fa3ecd5e",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.integrate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "keeper",
+          "gloss": "管理人"
+        },
+        {
+          "surface": "told",
+          "gloss": "伝えた"
+        },
+        {
+          "surface": "me",
+          "gloss": "私に"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "found",
+          "gloss": "見つけた"
+        },
+        {
+          "surface": "six",
+          "gloss": "六つの"
+        },
+        {
+          "surface": "nests",
+          "gloss": "巣"
+        },
+        {
+          "surface": "near",
+          "gloss": "〜の近くで"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "river",
+          "gloss": "川"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "shows",
+          "gloss": "示している"
+        },
+        {
+          "surface": "four",
+          "gloss": "四つ"
+        },
+        {
+          "surface": "When",
+          "gloss": "いつ"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった・過去の受け身を作る"
+        },
+        {
+          "surface": "it",
+          "gloss": "それは"
+        },
+        {
+          "surface": "drawn",
+          "gloss": "描かれた"
+        },
+        {
+          "surface": "In",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "April",
+          "gloss": "四月"
+        },
+        {
+          "surface": "Her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "visit",
+          "gloss": "訪問"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった・過去の受け身を作る"
+        },
+        {
+          "surface": "in",
+          "gloss": "〜に"
+        },
+        {
+          "surface": "May",
+          "gloss": "五月"
+        },
+        {
+          "surface": "Then",
+          "gloss": "それなら"
+        },
+        {
+          "surface": "we",
+          "gloss": "私たちは"
+        },
+        {
+          "surface": "should",
+          "gloss": "〜すべきだ"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "map",
+          "gloss": "地図"
+        },
+        {
+          "surface": "covers",
+          "gloss": "対象に含む"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "banks",
+          "gloss": "川岸"
+        }
+      ]
+    },
+    {
+      "id": "L09-U11.listening.3",
+      "en": "The cook said, “I had nothing left by one.” The kitchen log lists twelve meals sent to another school. Taken together, those reports suggest a possible reason for the shortage. I'd check when the meals left.",
+      "ja": "調理担当者は「一時には何も残っていませんでした」と話しました。調理場の記録には別の学校に送った食事が十二食載っています。両方の報告から、不足の理由の候補が一つ浮かびます。私なら食事がいつ出ていったか確かめます。",
+      "analysis": "食事が一時までに出たとは言っていません。二度目の left は出発したという動詞で、nothing left は何も残っていない状態を表します。",
+      "audio": {
+        "id": "L09-U11-line-3",
+        "rightsRef": "formant",
+        "sha256": "2dd9e7fa5e7c1615170e4a8d251afc0e7f2d2fe3da075679e1731120d4ee7254",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.integrate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "cook",
+          "gloss": "調理担当者"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "I",
+          "gloss": "私は"
+        },
+        {
+          "surface": "had",
+          "gloss": "持っていた"
+        },
+        {
+          "surface": "nothing",
+          "gloss": "何もない"
+        },
+        {
+          "surface": "left",
+          "gloss": "残っている・出ていった"
+        },
+        {
+          "surface": "by",
+          "gloss": "〜までに"
+        },
+        {
+          "surface": "one",
+          "gloss": "一件の・一時"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "kitchen",
+          "gloss": "調理場"
+        },
+        {
+          "surface": "log",
+          "gloss": "記録"
+        },
+        {
+          "surface": "lists",
+          "gloss": "列挙する"
+        },
+        {
+          "surface": "twelve",
+          "gloss": "十二の"
+        },
+        {
+          "surface": "meals",
+          "gloss": "食事"
+        },
+        {
+          "surface": "sent",
+          "gloss": "送られた"
+        },
+        {
+          "surface": "to",
+          "gloss": "〜へ"
+        },
+        {
+          "surface": "another",
+          "gloss": "別の"
+        },
+        {
+          "surface": "school",
+          "gloss": "学校"
+        },
+        {
+          "surface": "Taken",
+          "gloss": "together と合わせて総合すると"
+        },
+        {
+          "surface": "together",
+          "gloss": "一緒に"
+        },
+        {
+          "surface": "those",
+          "gloss": "それらの"
+        },
+        {
+          "surface": "reports",
+          "gloss": "報告"
+        },
+        {
+          "surface": "suggest",
+          "gloss": "〜ではないかと示す"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "possible",
+          "gloss": "可能性のある"
+        },
+        {
+          "surface": "reason",
+          "gloss": "理由"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を求める・対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "shortage",
+          "gloss": "不足"
+        },
+        {
+          "surface": "I'd",
+          "gloss": "I would の短縮形、私なら〜する"
+        },
+        {
+          "surface": "check",
+          "gloss": "確認する"
+        },
+        {
+          "surface": "when",
+          "gloss": "いつ"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "meals",
+          "gloss": "食事"
+        },
+        {
+          "surface": "left",
+          "gloss": "残っている・出ていった"
+        }
+      ]
+    },
+    {
+      "id": "L09-U11.listening.4",
+      "en": "The coach said, “My runners finished the first lap faster.” The timing sheet shows a slower time for the whole race. // Did the runners change? // No, but the race was longer this year. // I'd compare the first lap on both sheets and ask whether the course changed.",
+      "ja": "一人目「コーチが『うちの選手は最初の一周を前より速く走りました』と言いました。計時表ではレース全体のゴールタイムは遅くなっています」。二人目「選手が替わりましたか」。一人目「いいえ、でも今年はレースが長くなりました」。二人目「私なら両方の表の一周目を比べ、コースに変更があったか尋ねます」。",
+      "analysis": "My runners は引用中のコーチの言い方です。距離の違う全体記録から能力の低下を断定せず、一周目の比較でもコースの条件を確かめます。",
+      "audio": {
+        "id": "L09-U11-line-4",
+        "rightsRef": "formant",
+        "sha256": "37f97cfec3e21717c6229c4be0c4b37f7475085e063aa3fd103ed602ebc0af7a",
+        "voice": "meSpeak 2.0.2 en-us / en",
+        "variant": "発話ごとに en-us と en の設定を交替する合成音声。自然発話とは異なります。",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.integrate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "coach",
+          "gloss": "コーチ"
+        },
+        {
+          "surface": "said",
+          "gloss": "言った"
+        },
+        {
+          "surface": "My",
+          "gloss": "私の"
+        },
+        {
+          "surface": "runners",
+          "gloss": "走者たち"
+        },
+        {
+          "surface": "finished",
+          "gloss": "走り終えた"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "lap",
+          "gloss": "一周"
+        },
+        {
+          "surface": "faster",
+          "gloss": "より速く"
+        },
+        {
+          "surface": "The",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "timing",
+          "gloss": "計時"
+        },
+        {
+          "surface": "sheet",
+          "gloss": "表"
+        },
+        {
+          "surface": "shows",
+          "gloss": "示している"
+        },
+        {
+          "surface": "a",
+          "gloss": "一つの"
+        },
+        {
+          "surface": "slower",
+          "gloss": "より遅い"
+        },
+        {
+          "surface": "time",
+          "gloss": "タイム"
+        },
+        {
+          "surface": "for",
+          "gloss": "〜を求める・対象を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "whole",
+          "gloss": "全体の"
+        },
+        {
+          "surface": "race",
+          "gloss": "レース"
+        },
+        {
+          "surface": "Did",
+          "gloss": "過去の疑問文を作る"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "runners",
+          "gloss": "走者たち"
+        },
+        {
+          "surface": "change",
+          "gloss": "交替する"
+        },
+        {
+          "surface": "No",
+          "gloss": "いいえ"
+        },
+        {
+          "surface": "but",
+          "gloss": "しかし"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "race",
+          "gloss": "レース"
+        },
+        {
+          "surface": "was",
+          "gloss": "〜だった・過去の受け身を作る"
+        },
+        {
+          "surface": "longer",
+          "gloss": "より長い"
+        },
+        {
+          "surface": "this",
+          "gloss": "この"
+        },
+        {
+          "surface": "year",
+          "gloss": "年"
+        },
+        {
+          "surface": "I'd",
+          "gloss": "I would の短縮形、私なら〜する"
+        },
+        {
+          "surface": "compare",
+          "gloss": "比べる"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "first",
+          "gloss": "最初の"
+        },
+        {
+          "surface": "lap",
+          "gloss": "一周"
+        },
+        {
+          "surface": "on",
+          "gloss": "〜に載っている"
+        },
+        {
+          "surface": "both",
+          "gloss": "両方の"
+        },
+        {
+          "surface": "sheets",
+          "gloss": "複数の表"
+        },
+        {
+          "surface": "and",
+          "gloss": "〜と"
+        },
+        {
+          "surface": "ask",
+          "gloss": "尋ねる"
+        },
+        {
+          "surface": "whether",
+          "gloss": "〜かどうか"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定の"
+        },
+        {
+          "surface": "course",
+          "gloss": "コース"
+        },
+        {
+          "surface": "changed",
+          "gloss": "変わった"
+        }
+      ]
+    },
+    {
+      "id": "L09-U11.usage.corroborate.example",
+      "en": "The logs corroborate her account of the discrepancy.",
+      "ja": "記録は食い違いについての彼女の説明を裏付けています。",
+      "analysis": "独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "audio": {
+        "id": "L09-U11-line-5",
+        "rightsRef": "formant",
+        "sha256": "b9eec1e1d307255b452755927bea4997dfb58cd0a47560d40424fe9db48f4cd8",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.usage.corroborate"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "logs",
+          "gloss": "記録"
+        },
+        {
+          "surface": "corroborate",
+          "senseRef": "L09-U11.scene.corroborate"
+        },
+        {
+          "surface": "her",
+          "gloss": "彼女の"
+        },
+        {
+          "surface": "account",
+          "gloss": "説明"
+        },
+        {
+          "surface": "of",
+          "gloss": "〜の、内容や範囲を示す"
+        },
+        {
+          "surface": "the",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "discrepancy",
+          "senseRef": "L09-U11.scene.discrepancy"
+        }
+      ]
+    },
+    {
+      "id": "L09-U11.usage.anecdotal.example",
+      "en": "The findings differ from earlier anecdotal reports.",
+      "ja": "調査結果は以前の体験談に基づく報告とは異なります。",
+      "analysis": "anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "audio": {
+        "id": "L09-U11-line-6",
+        "rightsRef": "formant",
+        "sha256": "5e0f7cdeb500efb0f2d37d5830963dbab2a5a0d89086249ed6da0852db4dbc81",
+        "voice": "meSpeak 2.0.2 en-us",
+        "variant": "米語の合成音声",
+        "method": "TTS"
+      },
+      "constructionRefs": [
+        "L09-U11.usage.anecdotal"
+      ],
+      "tokens": [
+        {
+          "surface": "The",
+          "gloss": "特定のものを示す"
+        },
+        {
+          "surface": "findings",
+          "senseRef": "L09-U11.scene.findings"
+        },
+        {
+          "surface": "differ",
+          "gloss": "異なる"
+        },
+        {
+          "surface": "from",
+          "gloss": "比較対象を示す"
+        },
+        {
+          "surface": "earlier",
+          "gloss": "以前の"
+        },
+        {
+          "surface": "anecdotal",
+          "senseRef": "L09-U11.scene.anecdotal"
+        },
+        {
+          "surface": "reports",
+          "gloss": "報告"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "L09-U11-diagnosis",
+      "stage": "diagnosis",
+      "prompt": "A review says, “The chairs felt softer.” An invoice lists new covers. Does either source establish that the seats were replaced? 日本語で根拠を示します。",
+      "answer": "どちらも座席の交換までは示していません。",
+      "reason": "感想は柔らかさ、請求書はカバーの情報です。両方を説明できる仮説が座席交換だけなのか、確かめる余地があります。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11-explanation",
+      "stage": "explanation",
+      "prompt": "上の例で「複数資料を統合した専門課題」の手掛かりを探します。",
+      "answer": "A reports that …　B records …　Taken together, these findings suggest that …",
+      "reason": "integrate A with B で二種類を結び付けて使うこと、integrate A into B で全体の中に一つを組み込むことを示せます。単に資料を順番に読み上げる以上の働きを示すときに使います。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading",
+        "L09-U11-goal-listening",
+        "L09-U11-goal-writing",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.scene.corroborate",
+        "L09-U11.scene.discrepancy",
+        "L09-U11.scene.anecdotal",
+        "L09-U11.scene.findings",
+        "L09-U11.integrate",
+        "L09-U11.usage.corroborate",
+        "L09-U11.usage.anecdotal",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11-worked",
+      "stage": "worked",
+      "prompt": "見本を閉じてこの指示や状況を英語で再現します。二つの報告を合わせて考えます。ボランティアは「私が見た限り、門で引き返す人が以前より少なかったです」と言いました。案内所では地図を求める件数が増えたと記録しています。合わせて考えると、門と案内所を別々に確かめる必要がありそうです。",
+      "answer": "Let's integrate the two reports. The volunteer said, “I saw fewer people turn back at the gate.” The desk recorded more requests for maps. Taken together, these findings suggest that the gate and the desk need separate checks.",
+      "reason": "said の後は声の幅を広げ、I をボランティアの発言として読みます。地図の希望と門で引き返す動作は同じものを数えていません。最後の一文は二資料を読んだ人の提案で、案内板の効果の断定ではありません。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading",
+        "L09-U11-goal-writing",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11-completion",
+      "stage": "completion",
+      "prompt": "観察を独立に述べた後、合わせた結果として共通の可能性を示します。Taken ___, these findings suggest a problem with the map. に together と apart のどちらを入れますか。",
+      "answer": "together",
+      "reason": "前で提示した複数の調査結果を一緒に考えるという合図になります。apart では分ける方向になります。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading",
+        "L09-U11-goal-writing"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11-audio-task-0",
+      "stage": "retrieval",
+      "prompt": "引用した一文を声の幅を変えて繰り返します。話し手自身が必要と考えたものは何ですか。",
+      "answer": "I stopped twice. 運行記録が必要だと考えました。",
+      "reason": "最初の I は運転手、次の I は報告している人です。停車回数と販売件数は違っても矛盾しません。　音声を確認　The driver said, “I stopped twice.” The ticket machine recorded one sale. I think we need the route log.　運転手は「二度停車しました」と言いました。券売機の記録は販売一件です。私たちには運行記録が必要だと思います。",
+      "objectiveRefs": [
+        "L09-U11-goal-listening",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ],
+      "sentenceRef": "L09-U11.listening.1"
+    },
+    {
+      "id": "L09-U11.usage.corroborate.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。記録は食い違いについての彼女の説明を裏付けています。",
+      "answer": "The logs corroborate her account of the discrepancy.",
+      "reason": "独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "objectiveRefs": [
+        "L09-U11-goal-writing",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.usage.corroborate",
+        "L09-U11.scene.corroborate",
+        "L09-U11.scene.discrepancy"
+      ]
+    },
+    {
+      "id": "L09-U11.usage.anecdotal.retrieval",
+      "stage": "retrieval",
+      "prompt": "見本を隠し、声に出してから書きましょう。調査結果は以前の体験談に基づく報告とは異なります。",
+      "answer": "The findings differ from earlier anecdotal reports.",
+      "reason": "anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "objectiveRefs": [
+        "L09-U11-goal-writing",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.usage.anecdotal",
+        "L09-U11.scene.anecdotal",
+        "L09-U11.scene.findings"
+      ]
+    },
+    {
+      "id": "L09-U11-read-retrieval",
+      "stage": "retrieval",
+      "prompt": "The memo cites a survey; the survey itself reports no urban data. 都市部への言及を確かめるにはどちらを優先しますか。",
+      "answer": "一次資料の調査自体を確かめ、都市部の結果はないと判断します。",
+      "reason": "cites の主語は引用側で、後半に元の資料の限界が示されています。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading"
+      ],
+      "targets": [
+        "L09-U11.integrate"
+      ]
+    },
+    {
+      "id": "L09-U11-processing",
+      "stage": "processing",
+      "prompt": "A riverside town is deciding whether to replace its printed walking guide with a series of short recordings. Three documents have reached the planning committee.\n\nA. The library recorded every request to borrow the printed guide. Over the four weekends in June, requests fell from 180 last year to 120 this year. The library was closed for repairs on the first two Saturdays this year. The guide cannot be borrowed elsewhere.\n\nB. A counter at the first stop recorded 240 starts of the first recording in June. The counter runs every day. Pressing the button twice counts twice. It stores no information about how much of the recording anyone played.\n\nC. A visitor wrote, “I played the introduction several times because the traffic was so loud. Once I reached the gardens, the commentary made sense of the design.” A councillor quoted only the last sentence in support of ending the print service.\n\nBefore the next holiday, the library can open on every weekend day for a month and recruit people to walk one of two comparable routes. 委員会に送る英文で、各記録が直接答えられる問いを示し、議員の提案を吟味します。二つ以上の資料を結んで仮説を立て、印刷版をやめる判断に役立つ比較を提案してください。",
+      "answer": "A counts requests, not demand on days when the library was shut. B counts starts, not people or completed walks. C explains why one visitor replayed the introduction and describes a benefit in the gardens. Taken together, B and C suggest that some starts may reflect difficulty hearing the guide. Neither that possibility nor a positive comment settles the case for ending print. With the library open, assign volunteers to one format or the other on each route and compare how often people can follow the directions unaided, recording which parts are noisy.",
+      "reason": "貸出希望の減少には開館日、再生開始の多さには繰り返しという別の説明が残ります。庭園での評価を町全体の判断に使う前に、同じ経路で両形式を比べ、交通音の影響も記録します。希望者が形式を自分で選べば、利用者の違いも残ります。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11-audio-task-1",
+      "stage": "listening",
+      "prompt": "六つと四つの出所と時点を整理します。最後の提案は誰のもので、何を断定しないために役立ちますか。",
+      "answer": "六つは管理人の五月の観察、四つは四月作成の地図です。二人目が地図の対象範囲の確認を提案し、巣が二つ増えたと早合点するのを防ぎます。",
+      "reason": "訪問と地図作成の時点に加え、川のどちら側を調べたかが不明です。四月に全ての巣を数えたとも述べていません。　音声を確認　The keeper told me, “I found six nests near the river.” The map shows four. // When was it drawn? // In April. Her visit was in May. // Then we should check whether the map covers both banks.　一人目「管理人が『川近くで六つの巣を見つけました』と言っていました。地図には四つ載っています」。二人目「いつ作った地図ですか」。一人目「四月です。管理人が訪れたのは五月です」。二人目「それなら、地図が両岸を扱っているか確かめるべきですね」。",
+      "objectiveRefs": [
+        "L09-U11-goal-listening"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ],
+      "sentenceRef": "L09-U11.listening.2"
+    },
+    {
+      "id": "L09-U11-writing",
+      "stage": "writing",
+      "prompt": "手芸教室の記録です。受付は「今年は材料の持参を忘れた人が五人」と記録。昨年の一覧は三人ですが、講師は「昨年は初回に来なかった人の分を確認していない」と話しました。英語で両年の報告と講師の留保を示し、増加したと言える範囲と次の調査をまとめます。",
+      "answer": "The desk recorded five people without materials this year. Last year's list shows three, but the teacher said that those who missed the first class were not checked last year. Taken together, these sources show a rise in recorded cases. To assess the underlying trend, I would check who was included in each count and how many people attended.",
+      "reason": "記録上の増加と実態の増加を区別します。確認漏れと参加人数の両方を追わないと、忘れた人の割合の変化も判断できません。",
+      "objectiveRefs": [
+        "L09-U11-goal-writing"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate"
+      ]
+    },
+    {
+      "id": "L09-U11-speaking",
+      "stage": "speaking",
+      "prompt": "港の展示を紹介します。船長は “I used this compass in winter.” と話しています。航海日誌には冬の航海が二回記載され、使った道具の記録はありません。引用だけ声の高低の幅を広げ、両方の資料の意義を英語で述べます。「二回ともその方位磁針を使ったのですね」に答えます。",
+      "answer": "The captain said, “I used this compass in winter.” The log records two winter voyages but does not list the instruments. Taken together, these sources give us a reason to investigate those voyages. I wouldn't say the captain used this compass on both. Could we ask which trip the captain remembers?",
+      "reason": "船長の発言は使用に関する証言です。日誌の回数と組み合わせても、その二回とも使用した証拠にはなりません。",
+      "objectiveRefs": [
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11-repetition",
+      "stage": "repetition",
+      "prompt": "聞いた文を意味のまとまりで区切り、次は目を閉じて言い直します。二つの報告を合わせて考えます。ボランティアは「私が見た限り、門で引き返す人が以前より少なかったです」と言いました。案内所では地図を求める件数が増えたと記録しています。合わせて考えると、門と案内所を別々に確かめる必要がありそうです。",
+      "answer": "Let's integrate the two reports. The volunteer said, “I saw fewer people turn back at the gate.” The desk recorded more requests for maps. Taken together, these findings suggest that the gate and the desk need separate checks.",
+      "reason": "She said の後に短い切れ目を置き、本人の言葉を直接引用する部分で、声の高さの動く幅を広げてみます。自分の意見に移るときは一度区切り、I think などを添えて戻ります。",
+      "objectiveRefs": [
+        "L09-U11-goal-listening",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ],
+      "sentenceRef": "L09-U11.worked"
+    },
+    {
+      "id": "L09-U11-audio-task-2",
+      "stage": "revisit",
+      "prompt": "それぞれの資料にある事実と、話し手が確かめたい点を英語で区別します。",
+      "answer": "The cook had nothing left by one. The log lists twelve meals for another school. The speaker would check when they left.",
+      "reason": "食事が一時までに出たとは言っていません。二度目の left は出発したという動詞で、nothing left は何も残っていない状態を表します。　音声を確認　The cook said, “I had nothing left by one.” The kitchen log lists twelve meals sent to another school. Taken together, those reports suggest a possible reason for the shortage. I'd check when the meals left.　調理担当者は「一時には何も残っていませんでした」と話しました。調理場の記録には別の学校に送った食事が十二食載っています。両方の報告から、不足の理由の候補が一つ浮かびます。私なら食事がいつ出ていったか確かめます。",
+      "objectiveRefs": [
+        "L09-U11-goal-listening",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ],
+      "sentenceRef": "L09-U11.listening.3"
+    },
+    {
+      "id": "L09-U11.usage.corroborate.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。報告された食い違いを裏付ける数字はどれですか。",
+      "answer": "Which figures corroborate the reported discrepancy?",
+      "reason": "最初の用例と比べましょう。The logs corroborate her account of the discrepancy.　独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "objectiveRefs": [
+        "L09-U11-goal-writing"
+      ],
+      "targets": [
+        "L09-U11.usage.corroborate",
+        "L09-U11.scene.corroborate",
+        "L09-U11.scene.discrepancy"
+      ]
+    },
+    {
+      "id": "L09-U11.usage.anecdotal.revisit",
+      "stage": "revisit",
+      "prompt": "どの語を使いましたか。英語で書きましょう。調査結果は体験談による情報と一致していますか。",
+      "answer": "Are the findings consistent with the anecdotal evidence?",
+      "reason": "最初の用例と比べましょう。The findings differ from earlier anecdotal reports.　anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "objectiveRefs": [
+        "L09-U11-goal-writing"
+      ],
+      "targets": [
+        "L09-U11.usage.anecdotal",
+        "L09-U11.scene.anecdotal",
+        "L09-U11.scene.findings"
+      ]
+    },
+    {
+      "id": "L09-U11-read-revisit",
+      "stage": "revisit",
+      "prompt": "According to the draft, all sites complied. The signed record covers two sites only. 署名記録だけから全拠点と結論できますか。",
+      "answer": "全拠点が二つと分からない限りできません。",
+      "reason": "all は草案の主張で、署名記録の対象は二拠点に限られます。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading"
+      ],
+      "targets": [
+        "L09-U11.integrate"
+      ]
+    },
+    {
+      "id": "L09-U11-audio-task-3",
+      "stage": "transfer",
+      "prompt": "スポーツ欄の編集者です。コーチと計時表の報告を短い英語の記事にし、成績が悪化したとの見出しに対し、距離と最後の提案を踏まえて英語で答えます。",
+      "answer": "The coach reported a faster first lap, but the timing sheet shows a slower time overall. This year's race was longer. Before judging performance, we should compare the first laps and check for changes to the course.",
+      "reason": "My runners は引用中のコーチの言い方です。距離の違う全体記録から能力の低下を断定せず、一周目の比較でもコースの条件を確かめます。　音声を確認　The coach said, “My runners finished the first lap faster.” The timing sheet shows a slower time for the whole race. // Did the runners change? // No, but the race was longer this year. // I'd compare the first lap on both sheets and ask whether the course changed.　一人目「コーチが『うちの選手は最初の一周を前より速く走りました』と言いました。計時表ではレース全体のゴールタイムは遅くなっています」。二人目「選手が替わりましたか」。一人目「いいえ、でも今年はレースが長くなりました」。二人目「私なら両方の表の一周目を比べ、コースに変更があったか尋ねます」。",
+      "objectiveRefs": [
+        "L09-U11-goal-listening",
+        "L09-U11-goal-writing",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ],
+      "sentenceRef": "L09-U11.listening.4"
+    },
+    {
+      "id": "L09-U11-transfer",
+      "stage": "transfer",
+      "prompt": "資料展示室で古い写真を説明します。全て同じ年の記録で、裏書きは The hall on opening night.、新聞は The hall opened on 3 May.、写真館の台帳は Print delivered on 8 May. と記しています。撮影日を五月八日と断定する展示案を英語で直し、「新聞と写真が一致するので三日で確定ですね」という声に、さらに確かめるべき関係を指摘して返答します。",
+      "answer": "The print was delivered on 8 May. The caption and the newspaper suggest that the photograph may have been taken on 3 May. We should check who wrote the caption and whether the article describes the same opening before we give a definite date.",
+      "reason": "台帳が直接記すのは納品日です。裏書きが正確で同じ催しを指すなら三日の候補を得ます。裏書き自体を確かめず、資料が複数あることだけで確定とはできません。",
+      "objectiveRefs": [
+        "L09-U11-goal-reading",
+        "L09-U11-goal-writing",
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.focus.integrate",
+        "L09-U11.integrate",
+        "L09-U11.sound.integration"
+      ]
+    },
+    {
+      "id": "L09-U11.usage.corroborate.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。二つ目の報告で日付の裏は取れましたが、費用に食い違いが見つかりました。何が未解決でしょうか。",
+      "answer": "The second report corroborated the dates but revealed a discrepancy in costs. What remains unresolved?",
+      "reason": "最初の用例と比べましょう。The logs corroborate her account of the discrepancy.　独立した資料で一致を示すときに corroborate を使えます。食い違いがある事実を裏付けても、その原因は別途調べる必要があります。",
+      "objectiveRefs": [
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.usage.corroborate",
+        "L09-U11.scene.corroborate",
+        "L09-U11.scene.discrepancy"
+      ]
+    },
+    {
+      "id": "L09-U11.usage.anecdotal.transfer",
+      "stage": "transfer",
+      "prompt": "別の場面で相手に英語で伝えます。体験談が調査結果と食い違います。調査から漏れた可能性のある集団はどれですか。",
+      "answer": "Anecdotal reports conflict with the findings. Which groups might the survey have missed?",
+      "reason": "最初の用例と比べましょう。The findings differ from earlier anecdotal reports.　anecdotal は情報の得られ方を表し、話が虚偽だと決める表現ではありません。findings と比べる前に、対象とした人や状況をそろえます。",
+      "objectiveRefs": [
+        "L09-U11-goal-speaking"
+      ],
+      "targets": [
+        "L09-U11.usage.anecdotal",
+        "L09-U11.scene.anecdotal",
+        "L09-U11.scene.findings"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "L09-U11.column.1",
+      "title": "二台とも手作業に勝った。その二台の勝負は",
+      "category": "比較の方法",
+      "depth": "phenomenon",
+      "summaryQuestion": "同じ手作業と比べた二本の報告から、新しい装置同士の作業時間の差まで見積もれるでしょうか。",
+      "requiredUnitRefs": [
+        "L09-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U11-goal-reading",
+        "L09-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "同じ手作業と比べた二本の報告から、新しい装置同士の作業時間の差まで見積もれるでしょうか。",
+          "answerRefs": [
+            "L09-U11.column.1.p2",
+            "L09-U11.column.1.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U11.column.1.p2"
+      ],
+      "connectionRefs": [
+        "L09-U11.column.1.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U11.column.1.p1",
+          "type": "connection",
+          "body": "印刷工房が箱にラベルを貼る装置を選びます。北の工房では手作業が十分、装置 A で六分。南の工房では手作業が十分、装置 B で八分。どちらも箱百個で、使うラベルと手順書は同じでした。二つの報告を統合して A would save us two more minutes.（A ならさらに二分短縮できる）と書いてよいですか。あなたが働くのは南の工房です。"
+        },
+        {
+          "id": "L09-U11.column.1.p2",
+          "type": "mechanism",
+          "body": "二台を直接比べた記録はありません。計算ではまず北で手作業から四分短縮、南で二分短縮という差を作ります。次に四分から二分を引いて、A の方が二分余計に短縮できそうだと考えます。共通の手作業を介した間接的な比較です。引き算の途中で、北で確かめた A の短縮分を南でも使いました。手作業にかかる時間が同じと分かっても、装置を入れたときの変化まで同じかはまだ別の問いです。"
+        },
+        {
+          "id": "L09-U11.column.1.p3",
+          "type": "evidence",
+          "body": "研究を統合するためのコクランの手引きは、二つの方法を共通の比較相手を介して比べるときの条件を扱っています。方法の違いによって生じる効果の差を左右する要因が、二組の研究でそろっているかが問題になります。ここで見るべきなのは、測った時間に何かの違いがあるかだけでなく、その違いによって手作業と装置の間の差が変わるかです。"
+        },
+        {
+          "id": "L09-U11.column.1.p4",
+          "type": "alternative",
+          "body": "装置 A は箱が次々来る間は速いものの、箱の山が途切れるたびに調整を要するとします。北では一度に百個届き、南では二十個ずつ届きます。箱を待つ時間は全て除き、A の調整だけで南では合計三分余計にかかるとしましょう。ほかの条件が同じでも、南に置いた A は九分、すでに置いた B は八分です。元の二つの報告を一つも書き換えずに予測が逆転します。"
+        },
+        {
+          "id": "L09-U11.column.1.p5",
+          "type": "limitations",
+          "body": "反対に、南で一律に準備が一分長くなるだけで、手作業でもどちらの装置でも同じ一分を足すなら、引き算では消えます。条件が違うと指摘するだけでも、同じ時間を一つ見つけるだけでも十分ではありません。南の箱の届き方に合わせて A と B を交互に試し、調整を含めた時間のばらつきも確かめる、というのがここから導ける提案です。作例の数字から実際の機種選びの答えが出たわけではありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U11.column.1.c1",
+          "statement": "共通の比較相手を介した間接比較の妥当性には、比較する方法の相対的な効果を左右する要因について、研究間の類似が必要になる。",
+          "status": "established",
+          "evidence": [
+            {
+              "sourceRef": "bNetwork",
+              "locator": "Cochrane Handbook §11.2.2.1 Validity of an indirect comparison",
+              "relation": "手作業との短縮幅を別の工房へ移す際に必要な前提を、箱の届き方が装置だけに響く場合と全てに同じ時間を足す場合で調べた。"
+            }
+          ],
+          "limitations": "工房と時間は自作の数値例であり、原典が製造設備を検証したわけではない。ほかの要因や測定の不確かさまで取り除く手順ではない。",
+          "blockRef": "L09-U11.column.1.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bNetwork"
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "L09-U11.column.2",
+      "title": "高く読まなくても引用を示せるか",
+      "category": "発話の音響分析",
+      "depth": "phenomenon",
+      "summaryQuestion": "別の人の話し方を再現する箇所で、声の平均の高さと、上下に動く幅は同じように変わるでしょうか。",
+      "requiredUnitRefs": [
+        "L09-U11"
+      ],
+      "requiredObjectiveRefs": [
+        "L09-U11-goal-reading",
+        "L09-U11-goal-listening"
+      ],
+      "questions": [
+        {
+          "question": "別の人の話し方を再現する箇所で、声の平均の高さと、上下に動く幅は同じように変わるでしょうか。",
+          "answerRefs": [
+            "L09-U11.column.2.p2",
+            "L09-U11.column.2.p5"
+          ]
+        }
+      ],
+      "mechanisms": [
+        "L09-U11.column.2.p2"
+      ],
+      "connectionRefs": [
+        "L09-U11.column.2.p1"
+      ],
+      "blocks": [
+        {
+          "id": "L09-U11.column.2.p1",
+          "type": "connection",
+          "body": "同僚が長い階段の途中で上を見上げたところを想像します。She said, “I can see the top.”（彼女は「上が見えます」と言いました）と報告する役です。引用の間は声を高くすればよい、と助言を受けました。一段高い声を保つ読みと、I から top まで上下の動きを大きくする読みは、どちらも「高く読んだ」と言われそうです。この二つを録音の数字に置き換えると、何が違うでしょうか。"
+        },
+        {
+          "id": "L09-U11.column.2.p2",
+          "type": "mechanism",
+          "body": "説明のため、同じ長さの三か所で声の高さを測れたとして、単位をヘルツとします。最初の読みが一八〇、二〇〇、二二〇なら、平均は二〇〇で、高いところから低いところを引いた幅は四〇です。三か所とも二〇ずつ上げると平均は二二〇に上がりますが、幅は四〇のままです。最初の読みから両端だけを動かして一五〇、二〇〇、二五〇にすると、平均は二〇〇のまま幅を一〇〇にできます。"
+        },
+        {
+          "id": "L09-U11.column.2.p3",
+          "type": "evidence",
+          "body": "ジャンセンらは英語の電話会話を調べ、話者が別の発言を直接引用した部分と、発言内容を間接的に伝えた部分を比べました。論文の表一で、女性話者の直接引用を含む音調上のまとまりでは、声の高さの幅の平均が約一一九ヘルツ、間接的な報告では約六二ヘルツでした。ところが、表二にある全体の高さの平均については、著者らの検定で明確な違いが確認されませんでした。"
+        },
+        {
+          "id": "L09-U11.column.2.p4",
+          "type": "alternative",
+          "body": "表一の結果だけで、幅が大きければそこから引用だと決められるでしょうか。話し手自身が頂上を初めて見て思わず声を弾ませた可能性もあります。論文では引用の前で音調の区切りが生じる傾向も扱われていますが、区切りだけなら話題が変わるところにも入れられます。She said のような導入と、その後でどちらが階段を上ったと説明されるかを併せて確かめます。"
+        },
+        {
+          "id": "L09-U11.column.2.p5",
+          "type": "limitations",
+          "body": "この資料で目立った差を音読で試すなら、引用の全体を一段持ち上げることより、高低の動きに注目できます。表の二群は直接引用二十七例と間接的な報告十九例で、声の高さの分析が対象とした話者も限られます。三点の数値は測り方の違いを見るための作例です。元の話し手の声をそっくり再現する必要も、一定の幅を超えれば聞き手が引用を必ず認識するという根拠もありません。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "L09-U11.column.2.c1",
+          "statement": "英語電話会話の女性話者を対象にした高さの分析では直接引用と間接的な報告で音域の差が確認され、平均の高さには同様に明らかな差が確認されなかった。",
+          "status": "attested",
+          "evidence": [
+            {
+              "sourceRef": "bDirect",
+              "locator": "Jansen, Gregory & Brenier §3 Pitch measurements、表1・2と脚注2、§3.2",
+              "relation": "高さを一律に変えた数列と幅だけを変えた数列を比べ、二種類の測定を分けたうえで引用の始まりの読み方を考えた。"
+            }
+          ],
+          "limitations": "限られた会話標本の発話産出の傾向で、聞き手が引用を検出する閾値、個々の話者の意図や合成音声での再現性は示さない。",
+          "blockRef": "L09-U11.column.2.p3"
+        }
+      ],
+      "sourceRefs": [
+        "bDirect"
+      ],
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

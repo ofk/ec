@@ -1,0 +1,35 @@
+{
+  "id": "review-upper-L09-U10.column.2",
+  "schemaVersion": 1,
+  "entityId": "L09-U10.column.2",
+  "contentHash": "222551a11c79d0554c0bb17a657a8b790cc2867962153a5bdfeec18889a04792",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_c",
+  "author": "codex-root / codex-scenes_a",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "aRepair",
+      "locator": "Levelt と Cutler、§2 および §4.1 表3",
+      "check": "成人オランダ語話者の資料から412件を二人が独立に判定し、一致299件を分析。目印あり121・13、なし108・57件を照合し、種類別の比率と目印なしの内訳を再計算した。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "旧発話は特定の参加者の成功を全体へ広げる問いで、章試験の参加者からの一般化と近かった。",
+      "resolution": "紙地図の配布終了と壁の掲示、撮影許可の未確認を扱う形に変更。変更対象に強勢を置き、追問で代替手段を調べる流れを再確認した。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 19,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "訂正と具体化の対照から出発し、誤りの訂正で目印が多いことと目印がなくても誤りの訂正が多いことの両立を検算できる。判定一致例だけであり対象言語も異なると断り、英語の練習への過度の一般化を防ぐ。"
+}

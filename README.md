@@ -2,7 +2,7 @@
 
 成人の日本語母語話者（特にソフトウェアエンジニア）が、英語をほぼ忘れた状態から自立した専門職英語の運用まで学ぶ、データ駆動の固定教育課程。英語力の低さを知的能力の低さと混同しない。言語学による体系化、検索練習・分散学習、言語処理の自動化、初見課題への転移を統合する。
 
-設計版 0.6。学校版（L00〜L04）は60章、別紙の段階試験5件、発展コラム120本で完結します。重複を除いた学校版の見出し2,300語はL02までの696語とL03・L04の追加1,604語です。全10段階・120章の章仕様を固定し、B2後半のL08まで累積108章・別紙試験9件・発展コラム216本を収録しました。実装済みの範囲は [進捗と未充足項目](design/implementation-status.md) を参照してください。学校の履修範囲と個人の習得・資格、独立AIレビューと人による査読・試聴は区別しています。
+Pre-A1からB2までの本課程108章と、C1を目指す発展課程12章を収録しています。全10段階に章試験120件、別紙の段階試験10件、発展コラム240本があります。[検証結果と未検証事項](design/implementation-status.md) で、独立AIレビューと人による査読・試聴の範囲を確認できます。
 
 ## 初回セットアップと閲覧
 
@@ -12,17 +12,28 @@ mise の導入済み環境で、設定内容を確認してからリポジトリ
 mise trust mise.toml
 mise install
 mise run setup
-mise run build:school
-mise run preview:school
+mise run build
+mise run preview
 ```
 
-表示された 127.0.0.1 の URL をブラウザで開きます。静的ファイルは `dist/school/` に生成されます。終了は Ctrl+C です。既定の `mise run build`、`pnpm build` は完全版専用で、不足がある現在は失敗します。完全版の出力先は `dist/personal/` です。
+表示された 127.0.0.1 の URL をブラウザで開きます。終了は Ctrl+C です。
+
+通常は `mise run build`（または `pnpm build`）で全10段階・120章を `dist/personal/` に生成します。義務教育の範囲だけで学ぶ場合は `mise run build:school` と `mise run preview:school` を使います。
+
+## 課程ごとの進め方
+
+- L00〜L04は、音と意味を結び付け、見本を閉じて使い、時間を置いて確かめます。学校版の見出しはL02までの696語と、L03・L04で追加する1,604語の計2,300語です。
+- L05・L06では、初見の手順書や不具合報告を使い、つまずきに合わせて読み直し、聞き直し、既習章の復習を自分で選びます。
+- L07・L08では、異なる人の意見を整理し、反論や制約を踏まえて設計案を修正します。NGSL 1.2の全2,809見出しはここまでに導入します。
+- L09では、規格と研究の主張を照合し、交渉と質疑を経て提言を書き直します。英語の変種は3種類の設定による合成音声で練習します。実話者の聞き取りは別に確かめてください。
+
+L05以降は「振り返り」の「つまずいたら」から、最初の問題と既習章の解説を確認できます。元の章へ戻って「別の場面で試す」で使い直してください。
 
 ## 章の学習と試験
 
 「場面で覚える」は3場面ほどを一区切りにしてください。音と意味を確かめたら見本を隠して答え、後から別の人や状況に合わせて言い直します。中断したらホームの「続きから読む」で直前の場面に戻れます。章試験には出題範囲の一部が出るので、合格後も単語帳で個々の語を復習してください。
 
-第2章以降の「振り返り」から「前の章の語彙を使う」を開くと、1〜3章前に学んだ語を使う新しい例に取り組めます。最終章には「学校課程の総復習」もあります。全2,433語義を941問に分け、末尾の146語義も上位課程に持ち越しません。1組最大5問で、組へのリンクをブックマークできます。英文を開く前に、音か日本語を頼りに自分で表現してください。答え合わせの有無は成績に入りません。
+第2章以降の「振り返り」から「前の章の語彙を使う」を開くと、1〜3章前に学んだ語を使う新しい例に取り組めます。L04・L06・L08・L09の各最終章には総復習もあります。完全版では全3,074語義を1,216問で復習します。学校版も全2,433語義を941問に分け、末尾の146語義を上位課程へ持ち越しません。1組最大5問で、組へのリンクをブックマークできます。英文を開く前に、音か日本語を頼りに自分で表現してください。答え合わせの有無は成績に入りません。
 
 既習の章は、章の冒頭または試験画面で「章試験をスキップして合格にする」を押して確認します。合格数に含まれ、発展コラムも読めます。得点や既読、定着確認の予定は付きません。「スキップを取り消す」で戻せます。試験で合格した記録は残ります。
 
@@ -40,7 +51,7 @@ mise run preview:school
 
 ## 段階試験の実施
 
-`mise run build:school` で、学習サイトとは別に `generated/finals-school/final-L00/` から `final-L04/` に試験一式を出力します。試験官を担当する人と一緒に使います。
+`mise run build` で、学習サイトとは別に `generated/finals-personal/final-L00/` から `final-L09/` に試験一式を出力します。学校版では `generated/finals-school/` にL04までを出力します。試験官を担当する人と一緒に使います。
 
 1. 受験者には `paper.txt` を渡します。試験官は `examiner.txt` に沿って聴解で `listen.wav` を2回再生し、発話の相手役を務めます。媒体や環境の制限で実施できない技能は未評価とし、合否を出しません。
 2. 生成先の `marks.json` は空の採点票です。次のビルドで上書きされるため、作業用のコピーを別の場所に保存してください。各技能で5つの null を用紙の順に点数へ置き換えます。読解・聴解は0か5、作文・発話は0〜5の整数です。
@@ -61,16 +72,16 @@ mise run preview:school
 
 ## 点検者専用のファイル
 
-`build:school` が作る `generated/audit-school/index.html` をローカルで開きます。別紙試験の台本を含むため、学習者に渡さないでください。範囲と種類で絞り込み、音声は最後まで聴いて原稿・発音と照らし合わせ、教材はリンク先の正本と原典を確認します。記号と所見、判定を入れて1件ずつ記録します。終了前に点検票を手元に書き出し、次回は同じ版のファイルを読み込みます。旧版の記録には変更前の教材を使います。点検票は手元で管理し、審査への転記は手動で行います。
+`mise run build` が作る `generated/audit-personal/index.html`（学校版は `generated/audit-school/index.html`） をローカルで開きます。別紙試験の台本を含むため、学習者に渡さないでください。範囲と種類で絞り込み、音声は最後まで聴いて原稿・発音と照らし合わせ、教材はリンク先の正本と原典を確認します。記号と所見、判定を入れて1件ずつ記録します。終了前に点検票を手元に書き出し、次回は同じ版のファイルを読み込みます。旧版の記録には変更前の教材を使います。点検票は手元で管理し、審査への転記は手動で行います。
 
 ## 検証と正本
 
 - `mise run format` で整形します。`mise run gate` は全入力の部分検証、整形確認、lint、型検査、単体・統合テストを実行します。コミット時にも自動実行します。`mise run test:astro` で不正な Astro の検出を確認します。
 - 学校版は `mise run verify:school` で整形・lint・全60章の検証・テスト・静的生成・ブラウザ検査を順に実行します。`reports/school/coverage.json` の `recap` に全語義の再使用先と不足、`reports/school/reviews/index.json` に現行本文・コラムの審査状況が出ます。
-- B1課程までの累積84章には `mise run verify:b1`、B2課程までの累積108章には `mise run verify:b2` を使います。未完成の課程は検証に失敗します。制作中の上位章は `mise run build:preview` と `mise run preview:partial` で閲覧できます。別紙試験は `generated/finals-preview/` にあります。
+- B1課程までの累積84章には `mise run verify:b1`、B2課程までの累積108章には `mise run verify:b2` を使います。制作途中の教材は `mise run build:preview` と `mise run preview:partial` で閲覧できます。別紙試験は `generated/finals-preview/` にあります。
 - `mise run verify:audio` では正本の全語彙・例文・復習・別紙聴解を再合成し、登録したSHA-256と保存した波形に照合します。単独で再生成する例は `mise exec -- node tools/synthesize.mjs data/lessons/L07-U10.json` です。出力先は `generated/audio/` で、正本と保存音声は上書きしません。発音の自然さや聞き取りやすさは別途試聴が必要です。
 - `mise run build:preview` 後に `mise run test:e2e:preview` で部分版を検査します。`mise run verify` は format:check → lint → validate → test → verify:audio → build → test:e2e の順で、失敗時に停止します。
-- `mise run report` は正式版の不足も検出して非ゼロ終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
+- `mise run report` は完全版を検査し、不足があれば非ゼロで終了します。`reports/validation.json`、`reports/coverage.json`、`reports/reviews/index.json` は既定の完全版の検証結果です。プレビューの検証結果は `reports/preview/` に分けて保存します。
 - `data/curriculum/` が配列・評価範囲、`data/lessons/` が本文、`data/spiral/` が章をまたぐ復習、`data/spiral-reviews/` がその独立審査です。書誌は `data/sources/` にあります。正本は厳密な UTF-8 JSON です。`dist/` と `generated/` は再生成するので編集しません。
 - [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) は Browne, Culligan & Phillips 作成、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) です。配布 CSV をそのまま保持し、派生した見出し語の章割当表にも同じ条件を適用します。語義・CEFR との対応は教材側の判断です。
 

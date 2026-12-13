@@ -83,8 +83,8 @@ test("a single block or a detached Japanese question cannot stand in for two Eng
   a.prompt += "\n\nどのように判断しますか。";
   expect(errors()).toHaveLength(1);
 });
-test("each B1 reading objective has two different short texts for recall and later practice", () => {
-  for (const p of plans.slice(60, 84)) {
+test("each upper reading objective has two different short texts for recall and later practice", () => {
+  for (const p of plans.slice(60)) {
     const l = lesson.parse(json("data/lessons/" + p.id));
     const goal = p.objectives.find((o) => o.skill === "reading")!.id;
     const readings = ["retrieval", "revisit"].map((stage) =>
@@ -116,4 +116,24 @@ test("reading cannot borrow listening credit, reuse the first passage or lose it
   expect(check().some((i) => i.entityId.endsWith("goal-reading") && i.field === "revisit")).toBe(
     true,
   );
+});
+test("the B1, B2 and C1 groups revisit every planned sense before leaving the group", () => {
+  for (const [start, end, last] of [
+    [60, 84, "b1-end"],
+    [84, 108, "b2-end"],
+    [108, 120, "c1-end"],
+  ] as const) {
+    const group = plans.slice(start, end);
+    const expected = group.flatMap((p) => p.senseRefs);
+    const retrieved: string[] = [];
+    for (const [i, p] of group.entries()) {
+      const batch = spiral.parse(json("data/spiral/" + p.id));
+      for (const [n, e] of batch.entries.entries()) {
+        retrieved.push(...e.targets);
+        const next = group[i + 1 + (n % 3)]?.id ?? last;
+        expect(destination(p.id, n), e.id).toBe(next);
+      }
+    }
+    expect(retrieved.toSorted()).toEqual(expected.toSorted());
+  }
 });

@@ -1,0 +1,71 @@
+{
+  "id": "review-upper-L09-U12",
+  "schemaVersion": 1,
+  "entityId": "L09-U12",
+  "contentHash": "152b8819e29f5dae98b95918a8b8b8f1fd4f09f4ed01cdbfc8316e57a872dc9f",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_b",
+  "author": "codex-root / codex-scenes_c",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "ucAssess",
+      "locator": "Collins、COBUILD 他動詞1、British English 1、American English の発音",
+      "check": "資料から判断する意味と assess に名詞句・whether 節を続ける例、assessed を含む語形、第2音節の強勢を照合。人の数や所要時間を評価する用法に整合する。"
+    },
+    {
+      "sourceRef": "ucIf",
+      "locator": "British Council、First conditional と Second conditional",
+      "check": "実際にあり得る未来の条件に現在形、実現から遠い仮定に過去形を使う基本形を確認。今はない予備室と、来月空きが出る可能性の違いに当たる。"
+    },
+    {
+      "sourceRef": "ucContrast",
+      "locator": "Baruch College、Contrasting and Clarifying の解説と例の説明",
+      "check": "対立する語を強める機能が文中にも発話者をまたぐやり取りにもある。repairs と replies や visits と visitors による発言の修正に合う。"
+    },
+    {
+      "sourceRef": "ucAside",
+      "locator": "Bodenbender 結論、カナダ英語話者6人の朗読、挿入句一つの文と対照文の比較",
+      "check": "挿入句自体には対照との差が出ず、直前で基線が12％低く音域が20％広いという記述を照合した。補足直前の高さの動きを試す活動に限定し、自然会話全般や合成音声での再現は主張していない。"
+    },
+    {
+      "sourceRef": "ucDisprove",
+      "locator": "Stanford Encyclopedia of Philosophy、Pierre Duhem §2.1",
+      "check": "予測と観測の不一致から単独の仮説を指定できないという論点と、物理学への範囲の限定を確認。何でも調整で守れるとの混同を避け、資料館は独自の類推と明記している。"
+    },
+    {
+      "sourceRef": "ucValue",
+      "locator": "Purdue University Global、Module 4 Decision Theory の EMV、EVwPI、EVPI",
+      "check": "状態ごとの最大利得を確率で重み付けし、その合計から情報を得る前の最大期待利得を引く計算を確認。金額から参加者数に置き換えても期待値の目的が明示されている。"
+    },
+    {
+      "sourceRef": "ngsl",
+      "locator": "NGSL 1.2 統計表の Lemma と SFI Rank",
+      "check": "原表の指紋と assess の見出し順位1499を照合。feasible、tradeoff、contingency、scrutiny の同綴りは表にない。提案の検討と再評価に用いる補充語として区別している。"
+    }
+  ],
+  "findings": [
+    {
+      "problem": "聴解の on や to に面や方向を示す旧語注が残り、in と at も状況が不明瞭だった。",
+      "resolution": "記録の根拠、地上階、合意、書面、季節と曜日、祭りの場、廃棄物を減らす目的を文別の語注で再照合した。",
+      "blocking": false
+    },
+    {
+      "problem": "補助金資料の五十枠と十枠の区別、祭りの今年と昨年で重量記録の範囲が違うことが明示されていなかった。",
+      "resolution": "五十枠は再参加者用に確保と明記。今年の廃棄物だけが全内訳となり、昨年の包装分を確認する根拠が明らかになった。",
+      "blocking": false
+    },
+    {
+      "problem": "最初のコラムの出典が例の計算段落を指していた。",
+      "resolution": "物理学における検証とその適用範囲を説明する第四段落に参照を合わせた。",
+      "blocking": false
+    }
+  ],
+  "status": "accepted",
+  "kind": "lesson",
+  "english": "見込みの評価と条件付きの撤回を assess と if で分ける。If we had another month に We don’t. を続けた仮定と、現実の降雨時の判断を述べる節が対照的。Only if で所蔵作品の収容が必要だと述べても、賛成までは確定しない。",
+  "translation": "来場回数と実人数、応答と修理の所要時間、六点の絵の貸借契約と所有者の書面の同意を別に訳している。前置詞の on、in、at と不定詞を含む to が場面に合う語注に修正された。",
+  "scope": "予約枠と共通枠、延べ人数と重複を除いた人数を区別し、賛否の留保・反論・追加測定を公聴会で説明する。専門語の用例を翌週に確認する計画まで求めるが、計画の実行やC1到達は保証しない。",
+  "audio": "assess の表記と強勢、文のID、二者の交代と en-us / en、単独の看板の発言で en-us の設定を確認。対照語と補足の聞き取りに関する台本の審査で、声の高さや実音質を試聴した評価ではない。",
+  "assessment": "反例を除く unless と改訂の必要条件 only if の短問を確認。祭りの重量は今年14kg、昨年12kgに不明な包装分が加わる。再利用の扱いも含めて反証条件と保留を説明できる。試験は窓口、施設のエネルギー、交通、少数言語の資料で題材を分けている。"
+}

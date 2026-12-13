@@ -1,0 +1,29 @@
+{
+  "id": "review-upper-L09-U11.column.1",
+  "schemaVersion": 1,
+  "entityId": "L09-U11.column.1",
+  "contentHash": "7172d4f64ad82e4e0aab94120414ac54ebd7700b964fd01ab8874fb6f050300d",
+  "reviewedAt": "2026-12-14",
+  "reviewer": "codex-scenes_a",
+  "author": "codex-root / codex-scenes_b",
+  "method": "independent-ai",
+  "evidence": [
+    {
+      "sourceRef": "bNetwork",
+      "locator": "§11.2.2.1 Validity of an indirect comparison",
+      "check": "共通項を介して相対的な効果を間接比較するため、差に影響する条件の類似が必要であることを確認。機械の例は架空で、手引きの調査結果だと述べていない。"
+    }
+  ],
+  "findings": [],
+  "status": "accepted",
+  "kind": "column",
+  "scores": {
+    "question": 20,
+    "mechanism": 25,
+    "evidence": 20,
+    "alternatives": 15,
+    "uncertainty": 10,
+    "connection": 10
+  },
+  "rationale": "共通の手作業に対する差を比べ、搬入間隔による調整費用三分を加えるとAが九分になり、Bの八分に逆転する。全ての作業に一分を足す対照で、差に影響する条件を説明した。"
+}
