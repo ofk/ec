@@ -1,4 +1,5 @@
 ---
+import { sitePath } from "../lib/site-path.ts";
 import Skip from "./Skip.astro";
 import { practiceLinks, skillLabels } from "../lib/practice.ts";
 import type { Plan, Lesson } from "../../schemas/model.ts";
@@ -11,7 +12,7 @@ const { plan, prompt, lesson } = Astro.props;
 ---
 
 <section data-exam={plan.exam.id}>
-  <a href={"/units/" + plan.id + "/"}>← {plan.id} に戻る</a>
+  <a href={sitePath("/units/" + plan.id + "/")}>← {plan.id} に戻る</a>
   <h1>章試験</h1>
   <p>
     {plan.title} · <span data-status={plan.id}>未合格</span>
@@ -71,7 +72,7 @@ const { plan, prompt, lesson } = Astro.props;
   <div id="skill-links" hidden>
     {practiceLinks(plan, lesson).map((link) => (
       <p hidden data-weak={link.objectiveRef}>
-        <a href={link.href}>{skillLabels[link.skill]}の練習に戻る</a>
+        <a href={sitePath(link.href)}>{skillLabels[link.skill]}の練習に戻る</a>
       </p>
     ))}
   </div>

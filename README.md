@@ -22,6 +22,8 @@ mise run preview
 
 通常は `mise run build`（または `pnpm build`）で全10段階・120章を `dist/personal/` に生成します。義務教育の範囲だけで学ぶ場合は `mise run build:school` と `mise run preview:school` を使います。
 
+閲覧者が限定されている場合は、同じ全課程を `mise run build:restricted` で生成できます。
+
 ## 課程ごとの進め方
 
 - L00〜L04は、音と意味を結び付け、見本を閉じて使い、時間を置いて確かめます。学校版の見出しはL02までの696語と、L03・L04で追加する1,604語の計2,300語です。

@@ -50,7 +50,7 @@ for (const name of readdirSync(out, { recursive: true, encoding: "utf8", withFil
   files[path] = sha(bytes);
 }
 if (paths.size || wav.size) throw Error("missing routes or audio");
-const navigation = checkLinks(html, recordingsByPath);
+const navigation = checkLinks(html, recordingsByPath, process.env.COURSE_BASE);
 console.log("Navigation", navigation);
 writeFileSync(
   "generated/output-" + outputKey + ".json",

@@ -1,3 +1,4 @@
+import { sitePath } from "./site-path.ts";
 import { availableGroups, cardScope } from "./groups.ts";
 import {
   addAttempt,
@@ -100,10 +101,10 @@ if (skipRule) {
   const next = catalog.rules[catalog.rules.indexOf(skipRule) + 1];
   const group = availableGroups(catalog).find((g) => g.last === skipRule.unit);
   if (group) {
-    find<HTMLAnchorElement>("after-skip").href = "/groups/" + group.key + "/";
+    find<HTMLAnchorElement>("after-skip").href = sitePath("/groups/" + group.key + "/");
     find("after-skip").textContent = group.name + "のまとめへ";
   } else if (next) {
-    find<HTMLAnchorElement>("after-skip").href = "/units/" + next.unit + "/";
+    find<HTMLAnchorElement>("after-skip").href = sitePath("/units/" + next.unit + "/");
     find("after-skip").textContent = "次章へ";
   }
   find("skip").onclick = () => {
@@ -153,12 +154,12 @@ function drawLevels() {
       exam = group.exams[0];
     const test = exam && (!unit || exam.id < unit.unit.slice(0, 3));
     link.href = test
-      ? "/progress/#result-" + exam.id
+      ? sitePath("/progress/#result-" + exam.id)
       : unit
-        ? "/units/" + unit.unit + "/"
+        ? sitePath("/units/" + unit.unit + "/")
         : group.complete
           ? "#practice"
-          : "/progress/#finals";
+          : sitePath("/progress/#finals");
     link.textContent = test
       ? exam.id + " の段階試験を確認する"
       : unit
@@ -178,7 +179,7 @@ function drawLevels() {
         const link = find<HTMLAnchorElement>("home-group");
         link.hidden = false;
         link.textContent = group.name + "のまとめ" + (group.complete ? "（修了）" : "");
-        link.href = "/groups/" + group.key + "/";
+        link.href = sitePath("/groups/" + group.key + "/");
       }
       const target = group ? levels.find((l) => group.levels.includes(l.id) && !l.complete) : next;
       find("studying").textContent = (active.complete ? "復習中　" : "学習中　") + active.id;
@@ -205,7 +206,7 @@ function drawLevels() {
         catalog.rules.find((r) => !mastered(state, r)) ??
         catalog.rules.at(-1)!;
       find("current").textContent = r.title ?? r.unit;
-      resume.href = "/units/" + r.unit + "/";
+      resume.href = sitePath("/units/" + r.unit + "/");
       resume.textContent = last ? "続きから読む" : mastered(state, r) ? "復習する" : "学習を始める";
       find("resume-label").textContent = last
         ? "最後に開いた章　" + last.unit
@@ -248,7 +249,7 @@ function drawLevels() {
         .map((m) => ["読解", "聴解", "作文", "発話"][r.objectives.indexOf(m.objective)]),
     );
     const link = document.createElement("a");
-    link.href = "/exam/" + unit + "/";
+    link.href = sitePath("/exam/" + unit + "/");
     link.textContent = unit + "　" + [...skills].join("・");
     missing.append(link, document.createElement("br"));
   }
@@ -287,7 +288,7 @@ function drawLevels() {
           .map((part) => skillLabels[part.skill]);
         const link = document.createElement("a");
         link.textContent = level.id + " で" + names.join("・") + "の練習を選ぶ";
-        link.href = "/groups/" + group.key + "/#practice-" + level.id;
+        link.href = sitePath("/groups/" + group.key + "/#practice-" + level.id);
         p.append("　", link, "　");
       }
       const cancel = add(p, "button", "記録を取り消す");
@@ -304,7 +305,7 @@ function drawLevels() {
     if (group) {
       const back = document.createElement("a");
       back.textContent = group.name + "のまとめで修了状況を確認";
-      back.href = "/groups/" + group.key + "/";
+      back.href = sitePath("/groups/" + group.key + "/");
       section.append(back);
     }
     const details = add(section, "details", "");
@@ -478,7 +479,7 @@ function draw() {
   if (find("resume")) {
     const v = state.visits.toSorted((a, b) => b.last.localeCompare(a.last))[0];
     if (v) {
-      find<HTMLAnchorElement>("resume").href = "/units/" + v.unit + "/#" + v.block;
+      find<HTMLAnchorElement>("resume").href = sitePath("/units/" + v.unit + "/#" + v.block);
       find("resume").textContent = "続きから読む";
       find("resume-label").textContent = "最後に開いた章　" + v.unit;
     }
@@ -489,7 +490,7 @@ function draw() {
     find("history").replaceChildren();
     for (const r of catalog.rules) {
       const link = document.createElement("a");
-      link.href = "/units/" + r.unit + "/";
+      link.href = sitePath("/units/" + r.unit + "/");
       link.textContent = r.unit;
       const v = state.visits.find((row) => row.unit === r.unit);
       const attempts = state.attempts.filter((a) => a.assessmentId === r.exam);
@@ -523,7 +524,7 @@ function draw() {
           " から ";
         if (item.status === "受験時期") {
           const test = document.createElement("a");
-          test.href = "/exam/" + r.unit + "/?mode=retention";
+          test.href = sitePath("/exam/" + r.unit + "/?mode=retention");
           test.textContent = "定着を確認する";
           line.append(test);
         }
@@ -674,7 +675,7 @@ if (exam) {
       const rule = catalog.rules.find((r) => r.exam === exam)!;
       const back = document.createElement("a");
       const passed = mastered(state, rule);
-      back.href = "/units/" + rule.unit + "/" + (passed ? "#review" : "");
+      back.href = sitePath("/units/" + rule.unit + "/" + (passed ? "#review" : ""));
       back.textContent = passed ? "章に戻る・コラムを読む" : "章を復習する";
       find("score").append(" ", back);
       const { weak } = summarize(pending, rule);

@@ -1,4 +1,5 @@
 ---
+import { sitePath } from "../lib/site-path.ts";
 import Workshop from "../components/Workshop.astro";
 import Group from "../components/Group.astro";
 import { availableGroups } from "../lib/groups.ts";
@@ -69,24 +70,28 @@ const position = lessons.findIndex((l) => l.id === unit);
           最初のレッスン
         </p>
         <h2 id="current">{plans[0].title}</h2>
-        <a class="primary" id="resume" href={"/units/" + plans[0].id + "/"}>
+        <a
+          class="primary"
+          id="resume"
+          href={sitePath("/units/" + plans[0].id + "/")}
+        >
           学習を始める
         </a>
       </div>
       <div class="pair">
-        <a class="panel" href="/cards/">
+        <a class="panel" href={sitePath("/cards/")}>
           単語帳
           <br />
           <strong id="due">復習を確認</strong>
         </a>
-        <a class="panel" href="/progress/">
+        <a class="panel" href={sitePath("/progress/")}>
           学習記録
           <br />
           <strong id="count">合格を確認</strong>
         </a>
       </div>
       <h2>次の節目</h2>
-      <a hidden id="home-group" href="/course/">
+      <a hidden id="home-group" href={sitePath("/course/")}>
         課程のまとめ
       </a>
       <p id="milestone">
@@ -94,9 +99,11 @@ const position = lessons.findIndex((l) => l.id === unit);
         {initial.objectives[3].canDo}」が目標です。
       </p>
       <p>
-        <a href="/progress/#finals">段階の成績と修了条件</a>
+        <a href={sitePath("/progress/#finals")}>段階の成績と修了条件</a>
       </p>
-      <a href="/course/">全{outline.levels.length}段階の目標を見る →</a>
+      <a href={sitePath("/course/")}>
+        全{outline.levels.length}段階の目標を見る →
+      </a>
     </>
   )}
   {(slug === "course" || levelPlan) && (
@@ -111,7 +118,7 @@ const position = lessons.findIndex((l) => l.id === unit);
         .filter((g) => !level || g.levels.includes(level))
         .map((g) => (
           <p>
-            <a href={"/groups/" + g.key + "/"}>
+            <a href={sitePath("/groups/" + g.key + "/")}>
               {g.levels.join("・")}　{g.name}のまとめ
             </a>
             　<span data-group-status={g.key}></span>
@@ -126,7 +133,7 @@ const position = lessons.findIndex((l) => l.id === unit);
           )
           .map((at) => (
             <p>
-              <a href={"/recap/" + at + "/"}>
+              <a href={sitePath("/recap/" + at + "/")}>
                 {at} に配当した復習（章は制作中）
               </a>
             </p>
@@ -134,14 +141,17 @@ const position = lessons.findIndex((l) => l.id === unit);
       {(levelPlan ? [levelPlan] : outline.levels).map((l) => (
         <section class="panel">
           <h2>
-            <a href={"/levels/" + l.id + "/"}>
+            <a href={sitePath("/levels/" + l.id + "/")}>
               {l.id}　{marks(l)[0]}
             </a>
           </h2>
           <p>{marks(l).slice(1).join(" · ")}</p>
           {catalog.finals?.some((f) => f.id === l.assessmentId) && (
             <p>
-              <a href={"/progress/#result-" + l.id} data-level-status={l.id}>
+              <a
+                href={sitePath("/progress/#result-" + l.id)}
+                data-level-status={l.id}
+              >
                 段階試験と成績
               </a>
             </p>
@@ -157,7 +167,7 @@ const position = lessons.findIndex((l) => l.id === unit);
                 {l.units.map((u) => (
                   <li>
                     {lessons.some((k) => k.id === u.id) ? (
-                      <a href={"/units/" + u.id + "/"}>{u.title}</a>
+                      <a href={sitePath("/units/" + u.id + "/")}>{u.title}</a>
                     ) : (
                       <span>{u.title}（計画）</span>
                     )}
@@ -173,7 +183,7 @@ const position = lessons.findIndex((l) => l.id === unit);
         L02 は中学卒業時の運用目標の参考です。L04 の履修範囲は、小学校{" "}
         {school.primary} 項目・中学校 {school.junior} 項目のうち{" "}
         {school.assessed} 項目に指導・練習・評価の対応があります。
-        <a href="/progress/#finals">自分の修了状況を確認</a>
+        <a href={sitePath("/progress/#finals")}>自分の修了状況を確認</a>
       </p>
     </>
   )}
@@ -195,10 +205,14 @@ const position = lessons.findIndex((l) => l.id === unit);
 
       <nav>
         {position > 0 && (
-          <a href={"/units/" + lessons[position - 1].id + "/"}>← 前章</a>
+          <a href={sitePath("/units/" + lessons[position - 1].id + "/")}>
+            ← 前章
+          </a>
         )}
         {lessons[position + 1] && (
-          <a href={"/units/" + lessons[position + 1].id + "/"}>次章 →</a>
+          <a href={sitePath("/units/" + lessons[position + 1].id + "/")}>
+            次章 →
+          </a>
         )}
       </nav>
     </>
@@ -209,7 +223,7 @@ const position = lessons.findIndex((l) => l.id === unit);
       <p>
         答えを思い出してから開きます。新規は1回6枚まで。復習は端末の日付で1・3・7・14・30日後、失敗時は翌日に戻ります。
       </p>
-      <form action="/cards/" method="get">
+      <form action={sitePath("/cards/")} method="get">
         <label>
           復習する範囲
           <select name="scope" id="card-scope">
@@ -248,7 +262,7 @@ const position = lessons.findIndex((l) => l.id === unit);
                 controls
                 preload="none"
                 aria-label="聞いて思い出す"
-                src={"/audio/" + w.audio.id + ".wav"}
+                src={sitePath("/audio/" + w.audio.id + ".wav")}
               ></audio>
             ) : dir === "word" ? (
               <p>{w.meaning}</p>
@@ -273,13 +287,13 @@ const position = lessons.findIndex((l) => l.id === unit);
       <h1>{title}</h1>
       {allWords.map((w) => (
         <p>
-          <a lang="en" href={"/words/" + w.id + "/"}>
+          <a lang="en" href={sitePath("/words/" + w.id + "/")}>
             {w.lemma}
           </a>
           　{w.pos}　{w.meaning}
         </p>
       ))}
-      <a class="primary" href="/cards/">
+      <a class="primary" href={sitePath("/cards/")}>
         単語帳へ
       </a>
     </>
@@ -294,7 +308,7 @@ const position = lessons.findIndex((l) => l.id === unit);
         controls
         aria-label={word.lemma}
         preload="none"
-        src={"/audio/" + word.audio.id + ".wav"}
+        src={sitePath("/audio/" + word.audio.id + ".wav")}
       ></audio>
       <p>
         {word.meaning} {word.register}
@@ -310,7 +324,7 @@ const position = lessons.findIndex((l) => l.id === unit);
           </p>
         ))}
       <p>{word.selection}</p>
-      <a href={"/units/" + unit + "/"}>{unit} の本文へ</a>
+      <a href={sitePath("/units/" + unit + "/")}>{unit} の本文へ</a>
     </>
   )}
   {slug === "grammar" && (
@@ -326,7 +340,7 @@ const position = lessons.findIndex((l) => l.id === unit);
                 {g.meaning} {g.conditions}
               </p>
               <p>{g.contrast}</p>
-              <a href={"/units/" + l.id + "/"}>例と練習へ</a>
+              <a href={sitePath("/units/" + l.id + "/")}>例と練習へ</a>
             </section>
           )),
       )}
@@ -340,7 +354,7 @@ const position = lessons.findIndex((l) => l.id === unit);
           <section class="panel">
             <h2>{c.title}</h2>
             <p>{c.summaryQuestion}</p>
-            <a href={"/units/" + l.id + "/#" + c.id}>
+            <a href={sitePath("/units/" + l.id + "/#" + c.id)}>
               {c.requiredUnitRefs.join("・")} の合格で解放
             </a>
           </section>

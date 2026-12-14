@@ -1,4 +1,5 @@
 ---
+import { sitePath } from "../lib/site-path.ts";
 import { terminalReview, reviewSets, cloze } from "../../tools/spiral.ts";
 import { availableGroups } from "../lib/groups.ts";
 import { progressCatalog, readCourse } from "../../tools/site.ts";
@@ -20,7 +21,7 @@ const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
 );
 ---
 
-<a href={back}>
+<a href={sitePath(back)}>
   {pending
     ? "← 課程一覧"
     : end
@@ -53,7 +54,7 @@ const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
             preload="none"
             controls
             aria-label={"問" + n + "の英文"}
-            src={"/audio/" + row.audio.id + ".wav"}
+            src={sitePath("/audio/" + row.audio.id + ".wav")}
           ></audio>
           <p lang="en">{cloze(row, words)}</p>
           <details>
@@ -74,7 +75,7 @@ const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
                 const w = words.find((w) => w.id === ref)!;
                 return (
                   <li>
-                    <a href={"/words/" + ref + "/"} lang="en">
+                    <a href={sitePath("/words/" + ref + "/")} lang="en">
                       {w.lemma}
                     </a>
                     　{w.meaning}
@@ -82,14 +83,16 @@ const groups = Array.from({ length: Math.ceil(entries.length / 5) }, (_, i) =>
                 );
               })}
             </ul>
-            <a href={"/units/" + row.source + "/"}>{row.source} の例に戻る</a>
+            <a href={sitePath("/units/" + row.source + "/")}>
+              {row.source} の例に戻る
+            </a>
           </details>
         </div>
       );
     })}
   </section>
 ))}
-<a class="primary" href={group ? "/groups/" + group.key + "/" : back}>
+<a class="primary" href={sitePath(group ? "/groups/" + group.key + "/" : back)}>
   {pending
     ? "課程一覧へ"
     : group

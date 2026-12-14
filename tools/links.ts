@@ -1,6 +1,7 @@
 // These are the static tags emitted by the shared Astro templates.
 // Dynamic controls are covered separately by the browser tests.
-export function checkLinks(pages: Map<string, string>, recordings: Set<string>) {
+export function checkLinks(pages: Map<string, string>, recordings: Set<string>, base = "") {
+  const root = base.replace(/\/$/u, "") + "/";
   const ids = new Map<string, Set<string>>();
   for (const [file, body] of pages) {
     const anchors = new Set<string>();
@@ -16,19 +17,24 @@ export function checkLinks(pages: Map<string, string>, recordings: Set<string>) 
     for (const [tag] of body.matchAll(/<(?:audio|a)\s[^>]*>/gu)) {
       const sound = tag.startsWith("<audio");
       if (sound) {
-        const path = tag.match(/\ssrc="\/([^"]+)"/u)?.[1];
-        if (!path || !recordings.has(path) || !/\scontrols(?:\s|=|>)/u.test(tag))
+        const path = tag.match(/\ssrc="([^"]+)"/u)?.[1];
+        if (
+          !path?.startsWith(root) ||
+          !recordings.has(path.slice(root.length)) ||
+          !/\scontrols(?:\s|=|>)/u.test(tag)
+        )
           throw Error("invalid player " + file + " " + path);
-        missing.delete(path);
+        missing.delete(path.slice(root.length));
         continue;
       }
       const href = tag.match(/\shref="([^"]+)"/u)?.[1];
       if (!href || href.startsWith("https://")) continue;
-      const url = new URL(href, "https://course.invalid/" + file);
-      const path = url.pathname.slice(1).replace(/\/$/u, "/index.html") || "index.html";
+      const url = new URL(href, "https://course.invalid" + root + file);
+      const path = url.pathname.slice(root.length).replace(/\/$/u, "/index.html") || "index.html";
       const anchors = ids.get(path);
       if (
         !anchors ||
+        !url.pathname.startsWith(root) ||
         url.origin !== "https://course.invalid" ||
         (url.hash && !anchors.has(decodeURIComponent(url.hash.slice(1))))
       )

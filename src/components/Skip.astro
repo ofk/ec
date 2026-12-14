@@ -1,4 +1,5 @@
 ---
+import { sitePath } from "../lib/site-path.ts";
 interface Props {
   unit: string;
 }
@@ -11,8 +12,8 @@ const { unit } = Astro.props;
   </button>
   <div id="skipped" hidden>
     <p role="status">スキップを記録しました。得点は付きません。</p>
-    <a href={"/units/" + unit + "/#columns"}>発展コラムへ</a>{" "}
-    <a id="after-skip" href={"/levels/" + unit.slice(0, 3) + "/"}>
+    <a href={sitePath("/units/" + unit + "/#columns")}>発展コラムへ</a>{" "}
+    <a id="after-skip" href={sitePath("/levels/" + unit.slice(0, 3) + "/")}>
       目次へ
     </a>
   </div>

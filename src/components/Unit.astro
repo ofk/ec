@@ -1,4 +1,5 @@
 ---
+import { sitePath } from "../lib/site-path.ts";
 import type { Workshop } from "../../schemas/workshop.ts";
 import type { Group } from "../lib/groups.ts";
 import Skip from "./Skip.astro";
@@ -59,7 +60,9 @@ const labels = {
 ---
 
 <article data-unit={p.id}>
-  <a href={"/levels/" + p.id.slice(0, 3) + "/"}>← {p.id.slice(0, 3)} の目次</a>
+  <a href={sitePath("/levels/" + p.id.slice(0, 3) + "/")}>
+    ← {p.id.slice(0, 3)} の目次
+  </a>
   <p class="eyebrow">
     {l.id} <span data-status={l.id}>未合格</span>
   </p>
@@ -95,7 +98,7 @@ const labels = {
         <>
           {core.map((w) => (
             <div class="panel">
-              <a lang="en" href={"/words/" + w.id + "/"}>
+              <a lang="en" href={sitePath("/words/" + w.id + "/")}>
                 {w.lemma}
               </a>
               　{w.pos}　{w.ipa}
@@ -106,7 +109,7 @@ const labels = {
                 controls
                 preload="none"
                 aria-label={w.lemma}
-                src={"/audio/" + w.audio.id + ".wav"}
+                src={sitePath("/audio/" + w.audio.id + ".wav")}
               ></audio>
             </div>
           ))}
@@ -138,7 +141,7 @@ const labels = {
                   controls
                   preload="none"
                   aria-label={s.en}
-                  src={"/audio/" + s.audio.id + ".wav"}
+                  src={sitePath("/audio/" + s.audio.id + ".wav")}
                 ></audio>
               </div>
             ))}
@@ -152,11 +155,11 @@ const labels = {
           controls
           preload="none"
           aria-label="課題の音声"
-          src={
+          src={sitePath(
             "/audio/" +
-            l.sentences.find((s) => s.id === a.sentenceRef)!.audio.id +
-            ".wav"
-          }
+              l.sentences.find((s) => s.id === a.sentenceRef)!.audio.id +
+              ".wav",
+          )}
         ></audio>
       )}
       {a.sentenceRef && (
@@ -197,13 +200,13 @@ const labels = {
                 controls
                 preload="none"
                 aria-label={example.en}
-                src={"/audio/" + example.audio.id + ".wav"}
+                src={sitePath("/audio/" + example.audio.id + ".wav")}
               ></audio>
               <p>{example.ja}</p>
               {words.map((w) => (
                 <div>
                   <p>
-                    <a lang="en" href={"/words/" + w.id + "/"}>
+                    <a lang="en" href={sitePath("/words/" + w.id + "/")}>
                       {w.lemma}
                     </a>
                     　{w.ipa}　{w.pos}　{w.meaning}
@@ -212,7 +215,7 @@ const labels = {
                     controls
                     preload="none"
                     aria-label={w.lemma}
-                    src={"/audio/" + w.audio.id + ".wav"}
+                    src={sitePath("/audio/" + w.audio.id + ".wav")}
                   ></audio>
                 </div>
               ))}
@@ -244,7 +247,7 @@ const labels = {
             controls
             preload="none"
             aria-label={"追加の例文 " + (i + 1)}
-            src={"/audio/" + s.audio.id + ".wav"}
+            src={sitePath("/audio/" + s.audio.id + ".wav")}
           ></audio>
           <details>
             <summary>英文と訳を確認する</summary>
@@ -266,7 +269,11 @@ const labels = {
       <strong>つまずいたら</strong>
       <p>{p.coaching.repair}</p>
       <a href={"#" + p.coaching.from}>最初の問題を確かめる</a>　
-      <a href={"/units/" + p.coaching.previous + "/#" + p.coaching.activity}>
+      <a
+        href={sitePath(
+          "/units/" + p.coaching.previous + "/#" + p.coaching.activity,
+        )}
+      >
         {p.coaching.previous} の解説を復習
       </a>
       <p>復習したらブラウザーでここに戻ります。</p>
@@ -282,7 +289,7 @@ const labels = {
         <a href={"#" + p.coaching.retry}>別の場面で試す</a>。
         {listenAgain && <a href={"#" + listenAgain.id}>音声でもう一度試す</a>}
         {group && retry && (
-          <a href={"/groups/" + group.key + "/#practice"}>
+          <a href={sitePath("/groups/" + group.key + "/#practice")}>
             {group.name}の実習に進む
           </a>
         )}
@@ -291,32 +298,40 @@ const labels = {
   )}
   {recapCount && (
     <p>
-      <a href={"/recap/" + p.id + "/"}>前の章の語彙を使う（{recapCount}問）</a>
+      <a href={sitePath("/recap/" + p.id + "/")}>
+        前の章の語彙を使う（{recapCount}問）
+      </a>
       　任意 · 1組5問まで
     </p>
   )}
   {lastReview && (
     <p>
-      <a href={"/recap/" + lastReview.id + "/"}>{lastReview.title}へ</a>
+      <a href={sitePath("/recap/" + lastReview.id + "/")}>
+        {lastReview.title}へ
+      </a>
       　最終章までに再出題されなかった語を使ってみましょう。
     </p>
   )}
   <button id="read" type="button">
     既読にする
   </button>{" "}
-  <a class="primary" href={"/exam/" + p.id + "/"}>
+  <a class="primary" href={sitePath("/exam/" + p.id + "/")}>
     章試験へ
   </a>
   <p>
-    <a href={"/exam/" + p.id + "/?mode=written"}>音声なしで章試験を受ける</a>
+    <a href={sitePath("/exam/" + p.id + "/?mode=written")}>
+      音声なしで章試験を受ける
+    </a>
   </p>
   {p.id.endsWith("U12") && group && (
     <section class="callout">
       <h2>この段階のまとめ</h2>
       <p>
-        <a href={"/groups/" + group.key + "/"}>{group.name}のまとめと復習</a>
+        <a href={sitePath("/groups/" + group.key + "/")}>
+          {group.name}のまとめと復習
+        </a>
       </p>
-      <a href={"/progress/#result-" + p.id.slice(0, 3)}>
+      <a href={sitePath("/progress/#result-" + p.id.slice(0, 3))}>
         段階試験の進め方と成績
       </a>
     </section>
@@ -345,7 +360,7 @@ const labels = {
             <p>
               {claim.statement}（{confidence[claim.status]}）{claim.limitations}{" "}
               {claim.evidence.map((e) => (
-                <a href={"/sources/#" + e.sourceRef}>{e.locator}</a>
+                <a href={sitePath("/sources/#" + e.sourceRef)}>{e.locator}</a>
               ))}
             </p>
           ))}
@@ -356,7 +371,7 @@ const labels = {
   <p>
     参照資料　
     {l.sourceRefs.map((id) => (
-      <a href={"/sources/#" + id}>{id}　</a>
+      <a href={sitePath("/sources/#" + id)}>{id}　</a>
     ))}
   </p>
 </article>

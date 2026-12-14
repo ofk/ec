@@ -17,11 +17,8 @@ test("隔離テスト用の禁止素材を全成果物から排除し、依存�
   const cwd = mkdtempSync(resolve("generated/isolation-"));
   const path = (name: string) => join(cwd, name);
   const marker = "RESTRICTED_TEST_" + crypto.randomUUID();
-  const run = () =>
-    spawnSync(process.execPath, ["tools/build.ts", "personal", "preview"], {
-      cwd,
-      encoding: "utf8",
-    });
+  const run = (profile = "personal", edition = "preview") =>
+    spawnSync(process.execPath, ["tools/build.ts", profile, edition], { cwd, encoding: "utf8" });
   try {
     for (const name of [
       "data",
@@ -103,6 +100,14 @@ test("隔離テスト用の禁止素材を全成果物から排除し、依存�
     writeFileSync(planPath, original);
     const audio = path("data/rights/formant.json");
     const rights = JSON.parse(readFileSync(audio, "utf8"));
+    writeFileSync(audio, JSON.stringify({ ...rights, allowedTargets: ["personal"] }));
+    const restricted = run("restricted", "school");
+    expect(restricted.status).toBe(1);
+    expect(restricted.stderr).toContain("段階試験を収録できません（RGT-01");
+    expect(restricted.stderr).toContain("reports/restricted-school/validation.json");
+    expect(existsSync(path("dist/restricted-school"))).toBe(false);
+    expect(existsSync(path("generated/finals-restricted-school"))).toBe(false);
+    expect(readFileSync(path("generated/course.json"), "utf8")).toBe(site);
     rights.verification = "pending";
     writeFileSync(audio, JSON.stringify(rights));
     const old = readFileSync(index, "utf8");

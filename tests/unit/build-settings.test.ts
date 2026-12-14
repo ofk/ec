@@ -1,6 +1,8 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
+import { rights } from "../../schemas/model.ts";
 import { buildSettings } from "../../tools/build-settings.ts";
-import { requiredUnits } from "../../tools/validate.ts";
+import { permitted, requiredUnits } from "../../tools/validate.ts";
 
 test("既定と明示指定はともに本人利用の完全版", () => {
   expect(buildSettings()).toEqual(buildSettings("personal", "course"));
@@ -46,4 +48,17 @@ test("旧名称や収録範囲を利用区分にできず、限定利用と公�
   for (const profile of ["restricted", "public"]) {
     expect(() => buildSettings(profile, "preview")).toThrow();
   }
+});
+
+test("正本の許可を利用区分ごとに判定し、限定利用から再配布を推定しない", () => {
+  const rows = ["author", "formant", "ngsl-share"].map((id) =>
+    rights.parse(JSON.parse(readFileSync("data/rights/" + id + ".json", "utf8"))),
+  );
+  for (const profile of ["personal", "restricted"] as const) {
+    for (const row of rows) expect(permitted(rows, profile, row.id)).toBe(true);
+    expect(permitted(rows, profile, "formant", true)).toBe(false);
+  }
+  expect(permitted(rows, "public", "author")).toBe(false);
+  expect(permitted(rows, "public", "formant")).toBe(false);
+  expect(permitted(rows, "public", "ngsl-share")).toBe(true);
 });
